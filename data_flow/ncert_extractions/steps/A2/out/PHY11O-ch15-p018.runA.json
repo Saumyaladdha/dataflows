@@ -1,0 +1,101 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "ω₂. Since ω = 2πν, the beat frequency νbeat, is given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [334, 309, 874, 336],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Fig. 15.16 illustrates the phenomenon of beats for two harmonic waves of frequencies 11 Hz and 9 Hz. The amplitude of the resultant wave shows beats at a frequency of 2 Hz.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [317, 481, 829, 1052],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 15.16 Superposition of two harmonic waves, one of frequency 11 Hz (a), and the other of frequency 9Hz (b), giving rise to beats of frequency 2 Hz, as shown in (c)."
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 15.6 Two sitar strings A and B playing the note ‘Dha’ are slightly out of tune and produce beats of frequency 5 Hz. The tension of the string B is slightly increased and the beat frequency is found to decrease to 3 Hz. What is the original frequency of B if the frequency of A is 427 Hz ?",
+      "bold_terms": ["Example 15.6"],
+      "italic_terms": ["Dha"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Answer Increase in the tension of a string increases its frequency. If the original frequency of B (νB) were greater than that of A (νA ), further increase in νB should have resulted in an increase in the beat frequency. But the beat frequency is found to decrease. This shows that νB < νA. Since νA – νB = 5 Hz, and νA = 427 Hz, we get νB = 422 Hz.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "15.8 DOPPLER EFFECT"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "It is an everyday experience that the pitch (or frequency) of the whistle of a fast moving train",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Reflection of sound in an open pipe\nWhen a high pressure pulse of air travelling down an open pipe reaches the other end, its momentum drags the air out into the open, where pressure falls rapidly to the atmospheric pressure. As a result the air following after it in the tube is pushed out. The low pressure at the end of the tube draws air from further up the tube. The air gets drawn towards the open end forcing the low pressure region to move upwards. As a result a pulse of high pressure air travelling down the tube turns into a pulse of low pressure air travelling up the tube. We say a pressure wave has been reflected at the open end with a change in phase of 180°. Standing waves in an open pipe organ like the flute is a result of this phenomenon.\nCompare this with what happens when a pulse of high pressure air arrives at a closed end: it collides and as a result pushes the air back in the opposite direction. Here, we say that the pressure wave is reflected, with no change in phase.",
+      "bold_terms": [],
+      "italic_terms": ["high", "down", "low", "up"]
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [957, 362, 1219, 696],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "decreases as it recedes away. When we approach a stationary source of sound with high speed, the pitch of the sound heard appears to be higher than that of the source. As the observer recedes away from the source, the observed pitch (or frequency) becomes lower than that of the source. This motion-related frequency change is called Doppler effect. The Austrian physicist Johann Christian Doppler first proposed the effect in 1842. Buys Ballot in Holland tested it experimentally in 1845. Doppler effect is a wave phenomenon, it holds not only for sound waves but also for electromagnetic waves. However, here we shall consider only sound waves.",
+      "bold_terms": ["pitch", "Doppler effect"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "We shall analyse changes in frequency under three different situations: (1) observer is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "384",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence (\"ω₂. Since ...\") continuing from page 17. Block 9 (end of left column, \"...of a fast moving train\") continues directly in block 12 (\"decreases as it recedes away...\") at the foot of the right column; the 'Reflection of sound in an open pipe' sidebar box (block 10) and its flute photo (block 11) sit between them in reading order. Box 10 prints '180' with a raised zero (text layer '1800'); transcribed as 180° per the degree rule. Subscripts beat/A/B on ν kept inline as in the text layer (no Unicode subscript letters exist for them). The reprint stamp on this page is '2022-23'."
+}

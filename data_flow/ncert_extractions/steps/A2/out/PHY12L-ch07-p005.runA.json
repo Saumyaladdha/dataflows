@@ -1,0 +1,90 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "7.3 REPRESENTATION OF AC CURRENT AND VOLTAGE BY ROTATING VECTORS — PHASORS"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In the previous section, we learnt that the current through a resistor is in phase with the ac voltage. But this is not so in the case of an inductor, a capacitor or a combination of these circuit elements. In order to show phase relationship between voltage and current in an ac circuit, we use the notion of phasors. The analysis of an ac circuit is facilitated by the use of a phasor diagram. A phasor* is a vector which rotates about the origin with angular speed ω, as shown in Fig. 7.4. The vertical components of phasors V and I represent the sinusoidally varying quantities v and i. The magnitudes of phasors V and I represent the amplitudes or the peak values vₘ and iₘ of these oscillating quantities. Figure 7.4(a) shows the voltage and current phasors and their relationship at time t₁ for the case of an ac source connected to a resistor i.e., corresponding to the circuit shown in Fig. 7.1. The projection of voltage and current phasors on vertical axis, i.e., vₘ sinω t and iₘ sinω t, respectively represent the value of voltage and current at that instant. As they rotate with frequency ω, curves in Fig. 7.4(b) are generated.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["phasors"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "From Fig. 7.4(a) we see that phasors V and I for the case of a resistor are in the same direction. This is so for all times. This means that the phase angle between the voltage and the current is zero.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [853, 545, 1480, 848],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.4 (a) A phasor diagram for the circuit in Fig 7.1. (b) Graph of v and i versus ωt."
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "* Though voltage and current in ac circuit are represented by phasors – rotating vectors, they are not vectors themselves. They are scalar quantities. It so happens that the amplitudes and phases of harmonically varying scalars combine mathematically in the same way as do the projections of rotating vectors of corresponding magnitudes and directions. The rotating vectors that represent harmonically varying scalar quantities are introduced only to provide us with a simple way of adding these quantities using a rule that we already know.",
+      "bold_terms": [],
+      "italic_terms": ["rotating vectors", "represent"]
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "7.4 AC VOLTAGE APPLIED TO AN INDUCTOR"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Figure 7.5 shows an ac source connected to an inductor. Usually, inductors have appreciable resistance in their windings, but we shall assume that this inductor has negligible resistance. Thus, the circuit is a purely inductive ac circuit. Let the voltage across the source be v = vₘ sinω t. Using the Kirchhoff’s loop rule, ∑ε(t) = 0, and since there is no resistor in the circuit,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1636, 907, 1712],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [934, 1423, 1485, 1696],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.5 An ac source connected to an inductor."
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where the second term is the self-induced Faraday emf in the inductor; and L is the self-inductance of",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Alternating Current",
+    "181",
+    "Reprint 2026-27"
+  ],
+  "note": "The starred footnote to 'phasor*' (printed at the page foot) is placed as block 6, at the end of section 7.3 where its reference sits, so that the page's last block is the main-column paragraph that genuinely continues on the next page ('...self-inductance of'). Equation (7.10), v − L di/dt = 0, is deferred to A2S. Text layer renders ω as 'w' and drops subscripts (vm, im, t1); these are written from the image as ω, vₘ, iₘ, t₁. Reprint stamp on this page reads 'Reprint 2026-27'."
+}

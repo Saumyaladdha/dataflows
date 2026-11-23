@@ -1,0 +1,59 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "table",
+   "needs_special": true,
+   "bbox": [
+    300,
+    212,
+    1408,
+    503
+   ],
+   "text": "",
+   "continues_from_previous": true
+  },
+  {
+   "n": 2,
+   "kind": "box",
+   "text": "POINTS TO PONDER\n1. A wave is not motion of matter as a whole in a medium.  A wind is different from the sound wave in air.  The former involves motion of air from one place to the other.  The latter involves compressions and rarefactions of layers of air.\n2. In a wave, energy and not the matter is transferred from one point to the other.\n3. In a mechanical wave, energy transfer takes place because of the coupling through elastic forces between neighbouring oscillating parts of the medium.\n4. Transverse waves can propagate only in medium with shear modulus of elasticity, Longitudinal waves need bulk modulus of elasticity and are therefore, possible in all media, solids, liquids and gases.\n5. In a harmonic progressive wave of a given frequency, all particles have the same amplitude but different phases at a given instant of time.  In a stationary wave, all particles between two nodes have the same phase at a given instant but have different amplitudes.\n6. Relative to an observer at rest in a medium the speed of a mechanical wave in that medium (v) depends only on elastic and other properties (such as mass density) of the medium. It does not depend on the velocity of the source.",
+   "bold_terms": [],
+   "italic_terms": [
+    "not the matter"
+   ]
+  },
+  {
+   "n": 3,
+   "kind": "heading",
+   "text": "EXERCISES"
+  },
+  {
+   "n": 4,
+   "kind": "question",
+   "text": "14.1 A string of mass 2.50 kg is under a tension of 200 N. The length of the stretched string is 20.0 m. If the transverse jerk is struck at one end of the string, how long does the disturbance take to reach the other end?"
+  },
+  {
+   "n": 5,
+   "kind": "question",
+   "text": "14.2 A stone dropped from the top of a tower of height 300 m splashes into the water of a pond near the base of the tower. When is the splash heard at the top given that the speed of sound in air is 340 m s⁻¹ ? (g = 9.8 m s⁻²)"
+  },
+  {
+   "n": 6,
+   "kind": "question",
+   "text": "14.3 A steel wire has a length of 12.0 m and a mass of 2.10 kg. What should be the tension in the wire so that speed of a transverse wave on the wire equals the speed of sound in dry air at 20 °C = 343 m s⁻¹."
+  },
+  {
+   "n": 7,
+   "kind": "question",
+   "text": "14.4 Use the formula $\\footnotesize v = \\sqrt{\\dfrac{\\gamma P}{\\rho}}$ to explain why the speed of sound in air\n(a) is independent of pressure,\n(b) increases with temperature,\n(c) increases with humidity."
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "WAVES",
+  "297",
+  "2024-25"
+ ],
+ "note": "Block 1 is the tail of the chapter's summary table (rows Wavelength, Propagation constant, Wave speed, Beat frequency) with its header row reprinted; previous_page_last_block was null, so the continuation is judged from the image alone. In Points to Ponder item 3, 'mechanical wave' is set in a larger, different typeface rather than clear bold weight, so it is not listed in bold_terms. The '(v)' in item 6 is an italic scalar symbol and is excluded from italic_terms. Question 14.4's radical v = √(γP/ρ) is transcribed inline from the image; the text layer scrambles it. | retry2: 14.4's formula, a stacked root in the book, as inline LaTeX."
+}

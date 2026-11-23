@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "title": "Long straight wire of radius a carrying current I, with Amperian loops 1 (r1 < a) and 2 (r > a)",
+    "width": 495, "height": 295,
+    "draw": [
+      {"kind": "line", "from": [55, 192], "to": [478, 192], "width": 2},
+      {"kind": "line", "from": [58, 100], "to": [478, 100], "width": 2},
+      {"kind": "circle", "centre": [264, 143], "r": 46, "width": 2.5},
+      {"kind": "ellipse", "centre": [264, 143], "rx": 33, "ry": 33, "dashed": true},
+      {"kind": "ellipse", "centre": [264, 143], "rx": 114, "ry": 114, "dashed": true},
+      {"kind": "line", "from": [294.4, 33.3], "to": [302.0, 35.8], "arrow": "end"},
+      {"kind": "dot", "centre": [264, 143], "r": 3},
+      {"kind": "line", "from": [264, 143], "to": [297, 143], "dashed": true, "arrow": "end"},
+      {"kind": "line", "from": [264, 143], "to": [248.1, 99.8], "arrow": "end"},
+      {"kind": "line", "from": [264, 143], "to": [245.2, 255.4], "arrow": "end"},
+      {"kind": "line", "from": [30, 137], "to": [85, 137], "arrow": "end", "width": 2},
+      {"kind": "label", "text": "P", "at": [242, 275]},
+      {"kind": "label", "text": "r", "italic": true, "at": [261, 222]},
+      {"kind": "label", "text": "I", "italic": true, "at": [15, 137]},
+      {"kind": "label", "text": "a", "italic": true, "at": [244, 138]},
+      {"kind": "label", "text": "1", "at": [276, 162]},
+      {"kind": "label", "text": "r", "sub": "1", "italic": true, "at": [273, 128]},
+      {"kind": "label", "text": "2", "at": [330, 20]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty. The blue shading of the wire band and the blue colour of loop 2 and the I arrow are not redrawn (ink kept black; the figure is not about colour)."
+}

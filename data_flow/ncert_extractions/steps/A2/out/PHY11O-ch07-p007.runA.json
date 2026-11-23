@@ -1,0 +1,115 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "With the x–and y–axes chosen as shown in Fig. 7.9, the coordinates of points O, A and B forming the equilateral triangle are respectively (0,0), (0.5,0), (0.25,0.25√3). Let the masses 100 g, 150g and 200g be located at O, A and B be respectively. Then,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [200, 447, 760, 950],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The centre of mass C is shown in the figure. Note that it is not the geometric centre of the triangle OAB. Why?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 7.2 Find the centre of mass of a triangular lamina.",
+      "bold_terms": ["Example 7.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Answer The lamina (∆LMN) may be subdivided into narrow strips each parallel to the base (MN) as shown in Fig. 7.10",
+      "bold_terms": ["Answer"],
+      "italic_terms": ["LMN", "MN"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [212, 1335, 828, 1613],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 7.10"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "By symmetry each strip has its centre of mass at its midpoint. If we join the midpoint of all the strips we get the median LP. The centre of mass of the triangle as a whole therefore, has to lie on the median LP. Similarly, we can argue that it lies on the median MQ and NR. This means the centre of mass lies on the point of concurrence of the medians, i.e. on the centroid G of the triangle.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 7.3 Find the centre of mass of a uniform L-shaped lamina (a thin flat plate) with dimensions as shown. The mass of the lamina is 3 kg.",
+      "bold_terms": ["Example 7.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Answer Choosing the X and Y axes as shown in Fig. 7.11 we have the coordinates of the vertices of the L-shaped lamina as given in the figure. We can think of the L-shape to consist of 3 squares each of length 1m. The mass of each square is 1kg, since the lamina is uniform. The centres of mass C₁, C₂ and C₃ of the squares are, by symmetry, their geometric centres and have coordinates (1/2,1/2), (3/2,1/2), (1/2,3/2) respectively. We take the masses of the squares to be concentrated at these points. The centre of mass of the whole L shape (X, Y) is the centre of mass of these mass points.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [905, 997, 1488, 1433],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "Fig. 7.11"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Hence",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 1608, 1510, 1804],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The centre of mass of the L-shape lies on the line OD. We could have guessed this without calculations. Can you tell why? Suppose, the three squares that make up the L shaped lamina",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "147",
+    "2022-23"
+  ],
+  "note": "Page opens with a new sentence that is the continuation of Example 7.1's answer (ended by the end-of-example marker after 'triangle OAB. Why?'); previous_page_last_block was null so no sentence-level continuation is flagged. Block 8 runs from the foot of the left column into the top of the right column. Both centre-of-mass equation groups (X, Y for Example 7.1; X, Y for Example 7.3) deferred as equation blocks."
+}

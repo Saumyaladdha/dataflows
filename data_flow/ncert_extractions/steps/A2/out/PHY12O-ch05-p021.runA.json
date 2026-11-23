@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The individual atoms (or ions or molecules) of a paramagnetic material possess a permanent magnetic dipole moment of their own. On account of the ceaseless random thermal motion of the atoms, no net magnetisation is seen. In the presence of an external field B₀, which is strong enough, and at low temperatures, the individual atomic dipole moment can be made to align and point in the same direction as B₀. Figure 5.12(b) shows a bar of paramagnetic material placed in an external field. The field lines gets concentrated inside the material, and the field inside is enhanced. In most cases, as is evident from Table 5.2, this enhancement is slight, being one part in 10⁵. When placed in a non-uniform magnetic field, the bar will tend to move from weak field to strong.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Some paramagnetic materials are aluminium, sodium, calcium, oxygen (at STP) and copper chloride. Experimentally, one finds that the magnetisation of a paramagnetic material is inversely proportional to the absolute temperature T,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 845, 1170, 925],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "or equivalently, using Eqs. (5.12) and (5.17)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 975, 1170, 1055],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "This is known as Curie’s law, after its discoverer Pieree Curie (1859-1906). The constant C is called Curie’s constant. Thus, for a paramagnetic material both χ and μᵣ depend not only on the material, but also (in a simple fashion) on the sample temperature. As the field is increased or the temperature is lowered, the magnetisation increases until it reaches the saturation value Mₛ, at which point all the dipoles are perfectly aligned with the field. Beyond this, Curie’s law [Eq. (5.20)] is no longer valid.",
+      "bold_terms": [],
+      "italic_terms": ["Curie’s law", "Curie’s constant"]
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "5.6.3 Ferromagnetism"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Ferromagnetic substances are those which gets strongly magnetised when placed in an external magnetic field. They have strong tendency to move from a region of weak magnetic field to strong magnetic field, i.e., they get strongly attracted to a magnet.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The individual atoms (or ions or molecules) in a ferromagnetic material possess a dipole moment as in a paramagnetic material. However, they interact with one another in such a way that they spontaneously align themselves in a common direction over a macroscopic volume called domain. The explanation of this cooperative effect requires quantum mechanics and is beyond the scope of this textbook. Each domain has a net magnetisation. Typical domain size is 1mm and the domain contains about 10¹¹ atoms. In the first instant, the magnetisation varies randomly from domain to domain and there is no bulk magnetisation. This is shown in Fig. 5.13(a). When we apply an external magnetic field B₀, the domains orient themselves in the direction of B₀ and simultaneously the domain oriented in the direction of B₀ grow in size. This existence of domains and their motion in B₀ are not speculations. One may observe this under a microscope after sprinkling a liquid suspension of powdered",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["domain"]
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1195, 1320, 1485, 1845],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.13\n(a) Randomly oriented domains,\n(b) Aligned domains."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "193",
+    "2022-23"
+  ],
+  "note": "Figure 5.13 and its caption sit in the right margin beside block 9; the page's last prose block (n=9) ends mid-sentence at 'powdered' and continues on the next page. B₀ is bold vector notation and is not listed in bold_terms."
+}

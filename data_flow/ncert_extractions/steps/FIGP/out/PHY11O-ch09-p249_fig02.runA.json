@@ -1,0 +1,32 @@
+{
+  "spec": {
+    "title": "A rod of length 1.05 m hung from a ceiling by wire A at its left end and wire B at its right end, with a mass hung from a point on the rod",
+    "width": 573,
+    "height": 440,
+    "draw": [
+      {"kind": "block", "centre": [286, 415], "w": 548, "h": 42, "hatch": true},
+      {"kind": "dot", "centre": [62, 404], "r": 4},
+      {"kind": "dot", "centre": [512, 404], "r": 4},
+      {"kind": "line", "from": [62, 404], "to": [62, 113]},
+      {"kind": "line", "from": [512, 404], "to": [512, 122]},
+      {"kind": "ellipse", "centre": [62, 113], "rx": 17, "ry": 17},
+      {"kind": "line", "from": [62, 130], "to": [500, 130]},
+      {"kind": "line", "from": [62, 96], "to": [500, 96]},
+      {"kind": "curve", "points": [[500, 130], [509, 127], [514, 113], [509, 99], [500, 96]]},
+      {"kind": "dot", "centre": [135, 113], "r": 4},
+      {"kind": "line", "from": [135, 113], "to": [135, 8]},
+      {"kind": "polygon", "points": [[128, 0], [131, 8], [139, 8], [142, 0]], "fill": "#888888"},
+      {"kind": "label", "text": "A", "at": [46, 257], "style": "serif"},
+      {"kind": "label", "text": "B", "at": [541, 257], "style": "serif"},
+      {"kind": "label", "text": "1.05m", "at": [280, 150], "style": "serif"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [
+    {"text": "A rod of length 1.05 m having negligible mass is supported at its ends by two wires of steel (wire A) and aluminium (wire B) of equal lengths as shown in Fig. 9.15. The cross-sectional areas of wires A and B are 1.0 mm respectively. At what point along the rod should a mass m produce (a) equal stresses and (b) equal strains in both steel and aluminium wires.", "why": "exercise stem text above the figure that falls inside the cut box, not part of the drawing"}
+  ],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "The figure has no caption in the input; printed_text holds only the exercise stem above the drawing, so it is excluded. The cut image ends at the top of the hanging mass, so only its top edge is drawn. The rod's grey shading is decorative and drawn as an outline."
+}

@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "title": "Carnot cycle on a P-V diagram: two isotherms and two adiabats joining states 1 to 4",
+    "width": 540,
+    "height": 355,
+    "draw": [
+      {"kind": "line", "from": [37, 350], "to": [37, 10]},
+      {"kind": "line", "from": [18, 312], "to": [18, 340], "arrow": "end"},
+      {"kind": "label", "text": "P", "at": [18, 278]},
+      {"kind": "curve", "points": [[78, 310], [130, 290], [175, 270], [220, 256], [275, 245]]},
+      {"kind": "curve", "points": [[275, 245], [285, 185], [320, 125], [360, 75], [405, 43]]},
+      {"kind": "curve", "points": [[405, 43], [340, 50], [275, 57], [220, 70], [178, 83]]},
+      {"kind": "curve", "points": [[178, 83], [140, 115], [110, 165], [88, 225], [78, 310]]},
+      {"kind": "line", "from": [165, 273], "to": [185, 267], "arrow": "mid"},
+      {"kind": "line", "from": [316, 133], "to": [328, 117], "arrow": "mid"},
+      {"kind": "line", "from": [285, 56], "to": [265, 58], "arrow": "mid"},
+      {"kind": "line", "from": [126, 143], "to": [116, 163], "arrow": "mid"},
+      {"kind": "label", "text": "(P", "sub": "1", "at": [80, 333]},
+      {"kind": "label", "text": ",V", "sub": "1", "at": [108, 333]},
+      {"kind": "label", "text": ",T", "sub": "1", "at": [134, 333]},
+      {"kind": "label", "text": ")", "at": [150, 333]},
+      {"kind": "label", "text": "(P", "sub": "2", "at": [294, 245]},
+      {"kind": "label", "text": ",V", "sub": "2", "at": [322, 245]},
+      {"kind": "label", "text": ",T", "sub": "1", "at": [348, 245]},
+      {"kind": "label", "text": ")", "at": [393, 245]},
+      {"kind": "label", "text": "(P", "sub": "3", "at": [422, 33]},
+      {"kind": "label", "text": ",V", "sub": "3", "at": [450, 33]},
+      {"kind": "label", "text": ",T", "sub": "2", "at": [476, 33]},
+      {"kind": "label", "text": ")", "at": [521, 33]},
+      {"kind": "label", "text": "(P", "sub": "4", "at": [78, 62]},
+      {"kind": "label", "text": ",V", "sub": "4", "at": [106, 62]},
+      {"kind": "label", "text": ",T", "sub": "2", "at": [132, 62]},
+      {"kind": "label", "text": ")", "at": [177, 62]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Caption not drawn. Arrowheads on the cycle drawn as short mid-arrow segments tangent to each curve where the print places them."
+}

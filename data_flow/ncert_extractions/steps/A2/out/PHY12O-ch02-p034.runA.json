@@ -1,0 +1,25 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "list", "text": "6. Potential energy stored in a system of charges is the work done (by an external agency) in assembling the charges at their locations. Potential energy of two charges q₁, q₂ at r₁, r₂ is given by", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [610, 445, 792, 528], "text": ""},
+    {"n": 3, "kind": "list", "text": "where r₁₂ is distance between q₁ and q₂.", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "list", "text": "7. The potential energy of a charge q in an external potential V(r) is qV(r). The potential energy of a dipole moment p in a uniform electric field E is –p·E.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "list", "text": "8. Electrostatics field E is zero in the interior of a conductor; just outside the surface of a charged conductor, E is normal to the surface given by", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [610, 775, 726, 842], "text": ""},
+    {"n": 7, "kind": "list", "text": "where n̂ is the unit vector along the outward normal to the surface and σ is the surface charge density. Charges in a conductor can reside only at its surface. Potential is constant within and on the surface of a conductor. In a cavity within a conductor (with no charges), the electric field is zero.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "list", "text": "9. A capacitor is a system of two conductors separated by an insulator. Its capacitance is defined by C = Q/V, where Q and –Q are the charges on the two conductors and V is the potential difference between them. C is determined purely geometrically, by the shapes, sizes and relative positions of the two conductors. The unit of capacitance is farad:, 1 F = 1 C V⁻¹. For a parallel plate capacitor (with vacuum between the plates),", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [610, 1237, 732, 1310], "text": ""},
+    {"n": 10, "kind": "list", "text": "where A is the area of each plate and d the separation between them.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "list", "text": "10. If the medium between the plates of a capacitor is filled with an insulating substance (dielectric), the electric field due to the charged plates induces a net dipole moment in the dielectric. This effect, called polarisation, gives rise to a field in the opposite direction. The net electric field inside the dielectric and hence the potential difference between the plates is thus reduced. Consequently, the capacitance C increases from its value C₀ when there is no medium (vacuum),", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [610, 1617, 716, 1652], "text": ""},
+    {"n": 13, "kind": "list", "text": "where K is the dielectric constant of the insulating substance.", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "list", "text": "11. For capacitors in the series combination, the total capacitance C is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [610, 1765, 880, 1840], "text": ""},
+    {"n": 16, "kind": "list", "text": "In the parallel combination, the total capacitance C is:", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [610, 1892, 880, 1931], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": ["Physics", "84", "2022-23"],
+  "note": "Page is the middle of the chapter's Summary box (numbered points 6-11); it opens at point 6 so the box continues from the previous page, and point 11 ends the page with the box still open (later points expected on the next page). previous_page_last_block was null, so the continuation flags are judged from the list numbering and the open box. Display equations (U, E = σ/ε₀ n̂, C = ε₀A/d, C = KC₀, series and parallel capacitance) are deferred as equation blocks. Text layer '–p.E.' printed as '–p·E.' and 'V –1' printed as 'V⁻¹' in the image."
+}

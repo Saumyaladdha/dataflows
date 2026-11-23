@@ -1,0 +1,156 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "∆t₃, respectively. The direction of the average velocity v̄ is shown in figures (a), (b) and (c) for three decreasing values of ∆t, i.e. ∆t₁,∆t₂, and ∆t₃, (∆t₁ > ∆t₂ > ∆t₃). As ∆t → 0, ∆r → 0 and is along the tangent to the path [Fig. 3.13(d)]. Therefore, the direction of velocity at any point on the path of an object is tangential to the path at that point and is in the direction of motion.",
+      "continues_from_previous": true,
+      "bold_terms": ["the direction of velocity at any point on the path of an object is tangential to the path at that point and is in the direction of motion"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We can express v in a component form :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [400, 567, 934, 853],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [302, 864, 934, 1021],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "So, if the expressions for the coordinates x and y are known as functions of time, we can use these equations to find vx and vy.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The magnitude of v is then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [389, 1183, 934, 1237],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "and the direction of v is given by the angle θ :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [400, 1291, 934, 1393],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "vx, vy and angle θ are shown in Fig. 3.14 for a velocity vector v at point p.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "Acceleration"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The average acceleration a of an object for a time interval ∆t moving in x-y plane is the change in velocity divided by the time interval :",
+      "bold_terms": ["average acceleration"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [302, 1642, 934, 1825],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1123, 205, 1404, 497],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "Fig. 3.14 The components vx and vy of velocity v and the angle θ it makes with x-axis. Note that vx = v cos θ, vy = v sin θ."
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "The acceleration (instantaneous acceleration) is the limiting value of the average acceleration as the time interval approaches zero :",
+      "bold_terms": ["acceleration"],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1085, 756, 1615, 848],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [983, 864, 1620, 1177],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "As in the case of velocity, we can understand graphically the limiting process used in defining acceleration on a graph showing the path of the object’s motion. This is shown in Figs. 3.15(a) to (d). P represents the position of the object at time t and P₁, P₂, P₃ positions after time ∆t₁, ∆t₂, ∆t₃, respectively (∆t₁> ∆t₂>∆t₃). The velocity vectors at points P, P₁, P₂, P₃ are also shown in Figs. 3.15 (a), (b) and (c). In each case of ∆t, ∆v is obtained using the triangle law of vector addition. By definition, the direction of average acceleration is the same as that of ∆v. We see that as ∆t decreases, the direction of ∆v changes and consequently, the direction of the acceleration changes. Finally, in the limit ∆t →0 [Fig. 3.15(d)], the average acceleration becomes the instantaneous acceleration and has the direction as shown.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "* In terms of x and y, ax and ay can be expressed as",
+      "bold_terms": [],
+      "italic_terms": ["In terms of x and y, ax and ay can be expressed as"]
+    },
+    {
+      "n": 21,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [340, 1906, 821, 1982],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "36",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although page is 10; the page visibly opens mid-sentence (\"∆t₃, respectively.\") so first block is marked as continuing. Two-column page: left column read first, then right column; the left-column footnote (block 20-21, keyed to eq. 3.32c*) is placed last. Subscript y has no Unicode subscript character, so vx/vy/ax/ay are written as plain letters. The text layer's \"∆t g0\" is printed as \"∆t →0\" in the image. Equations, the inline 'Since ∆v = ...' expression and Fig. 3.14 are deferred to A2S."
+}

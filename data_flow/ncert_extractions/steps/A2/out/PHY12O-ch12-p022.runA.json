@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "one quantum number n. The new theory called quantum mechanics supportes Bohr’s postulate. However in quantum mechanics (more generally accepted), a given energy level may not correspond to just one quantum state. For example, a state is characterised by four quantum numbers (n, l, m, and s), but for a pure Coulomb potential (as in hydrogen atom) the energy depends only on n.\n6. In Bohr model, contrary to ordinary classical expectation, the frequency of revolution of an electron in its orbit is not connected to the frequency of spectral line. The later is the difference between two orbital energies divided by h. For transitions between large quantum numbers (n to n – 1, n very large), however, the two coincide as expected.\n7. Bohr’s semiclassical model based on some aspects of classical physics and some aspects of modern physics also does not provide a true picture of the simplest hydrogenic atoms. The true picture is quantum mechanical affair which differs from Bohr model in a number of fundamental ways. But then if the Bohr model is not strictly correct, why do we bother about it? The reasons which make Bohr’s model still useful are:\n(i) The model is based on just three postulates but accounts for almost all the general features of the hydrogen spectrum.\n(ii) The model incorporates many of the concepts we have learnt in classical physics.\n(iii) The model demonstrates how a theoretical physicist occasionally must quite literally ignore certain problems of approach in hopes of being able to make some predictions. If the predictions of the theory or model agree with experiment, a theoretician then must somehow hope to explain away or rationalise the problems that were ignored along the way.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "12.1 Choose the correct alternative from the clues given at the end of the each statement:\n(a) The size of the atom in Thomson’s model is .......... the atomic size in Rutherford’s model. (much greater than/no different from/much less than.)\n(b) In the ground state of .......... electrons are in stable equilibrium, while in .......... electrons always experience a net force. (Thomson’s model/ Rutherford’s model.)\n(c) A classical atom based on .......... is doomed to collapse. (Thomson’s model/ Rutherford’s model.)\n(d) An atom has a nearly continuous mass distribution in a .......... but has a highly non-uniform mass distribution in .......... (Thomson’s model/ Rutherford’s model.)\n(e) The positively charged part of the atom possesses most of the mass in .......... (Rutherford’s model/both the models.)"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "12.2 Suppose you are given a chance to repeat the alpha-particle scattering experiment using a thin sheet of solid hydrogen in place of the gold foil. (Hydrogen is a solid at temperatures below 14 K.) What results do you expect?"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Atoms",
+    "435",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence inside the shaded 'Points to Ponder' box (continuing item 5: 'one quantum number n. ...'), so continues_from_previous is set true. The box's items 5 (tail), 6 and 7 with sub-items (i)-(iii) are kept as one box block with newline-separated items. In question 12.1(c) the word 'classical' is printed in italic; it is not recorded in italic_terms because that field applies only to paragraph/box/list blocks. Single-letter italic symbols (n, l, m, s, h) are excluded per the scalar-symbol rule. Typos 'supportes', 'The later', 'the each statement' are copied as printed."
+}

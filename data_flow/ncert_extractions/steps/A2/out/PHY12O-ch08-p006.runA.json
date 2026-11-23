@@ -1,0 +1,95 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "along the loop and of the same value.\nThe flux ΦE through this loop is\nΦE = E × area of the loop",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [556, 418, 905, 503],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "The displacement current",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [556, 548, 1065, 622],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "at t = 10⁻³s. Now, applying Ampere-Maxwell law to the loop, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [561, 663, 1305, 748],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "or, B = 0.74 × 10⁻¹³ T",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "8.3 ELECTROMAGNETIC WAVES"
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "8.3.1 Sources of electromagnetic waves"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "How are electromagnetic waves produced? Neither stationary charges nor charges in uniform motion (steady currents) can be sources of electromagnetic waves. The former produces only electrostatic fields, while the latter produces magnetic fields that, however, do not vary with time. It is an important result of Maxwell’s theory that accelerated charges radiate electromagnetic waves. The proof of this basic result is beyond the scope of this book, but we can accept it on the basis of rough, qualitative reasoning. Consider a charge oscillating with some frequency. (An oscillating charge is an example of accelerating charge.) This produces an oscillating electric field in space, which produces an oscillating magnetic field, which in turn, is a source of oscillating electric field, and so on. The oscillating electric and magnetic fields thus regenerate each other, so to speak, as the wave propagates through the space. The frequency of the electromagnetic wave naturally equals the frequency of oscillation of the charge. The energy associated with the propagating wave comes at the expense of the energy of the source – the accelerated charge.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "From the preceding discussion, it might appear easy to test the prediction that light is an electromagnetic wave. We might think that all we needed to do was to set up an ac circuit in which the current oscillate at the frequency of visible light, say, yellow light. But, alas, that is not possible. The frequency of yellow light is about 6 × 10¹⁴ Hz, while the frequency that we get even with modern electronic circuits is hardly about 10¹¹ Hz. This is why the experimental demonstration of electromagnetic wave had to come in the low frequency region (the radio wave region), as in the Hertz’s experiment (1887).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Hertz’s successful experimental test of Maxwell’s theory created a sensation and sparked off other important works in this field. Two important achievements in this connection deserve mention. Seven years after Hertz, Jagdish Chandra Bose, working at Calcutta (now Kolkata),",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "274",
+    "EXAMPLE 8.1",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the Example 8.1 box (previous_page_last_block is null, but the box text starts with a lowercase continuation 'along the loop...'). The box's three display equations are deferred as needs_special equations; its prose lines are box blocks. 'EXAMPLE 8.1' is the vertical side label of the example box, removed as furniture. ΦE is printed as Φ with subscript E (no Unicode subscript capital E exists), kept as 'ΦE'. Bboxes are in original image pixels (1700x2182)."
+}

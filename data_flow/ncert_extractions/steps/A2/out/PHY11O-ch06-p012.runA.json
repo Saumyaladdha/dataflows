@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [425, 212, 632, 245], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "We obtain", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [398, 286, 567, 327], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "We note that we have idealised the situation. The spring is considered to be massless. The surface has been considered to possess negligible friction.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "We conclude this section by making a few remarks on conservative forces.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "list", "text": "(i) Information on time is absent from the above discussions. In the example considered above, we can calculate the compression, but not the time over which the compression occurs. A solution of Newton’s Second Law for this system is required for temporal information.\n(ii) Not all forces are conservative. Friction, for example, is a non-conservative force. The principle of conservation of energy will have to be modified in this case. This is illustrated in Example 6.9.\n(iii) The zero of the potential energy is arbitrary. It is set according to convenience. For the spring force we took V(x) = 0, at x = 0, i.e. the unstretched spring had zero potential energy. For the constant gravitational force mg, we took V = 0 on the earth’s surface. In a later chapter we shall see that for the force due to the universal law of gravitation, the zero is best defined at an infinite distance from the gravitational source. However, once the zero of the potential energy is fixed in a given discussion, it must be consistently adhered to throughout the discussion. You cannot change horses in midstream !", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "box", "text": "Example 6.9 Consider Example 6.8 taking the coefficient of friction, µ, to be 0.5 and calculate the maximum compression of the spring.", "bold_terms": ["Example 6.9"], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "Answer In presence of friction, both the spring force and the frictional force act so as to oppose the compression of the spring as shown in Fig. 6.9.", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "We invoke the work-energy theorem, rather than the conservation of mechanical energy.", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "The change in kinetic energy is", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "figure", "needs_special": true, "bbox": [905, 213, 1510, 491], "text": ""},
+    {"n": 12, "kind": "figure_caption", "text": "Fig. 6.9 The forces acting on the car.", "bold_terms": ["Fig. 6.9"], "italic_terms": ["The forces acting on the car."]},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [981, 567, 1308, 638], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "The work done by the net force is", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [986, 687, 1303, 758], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "Equating we have", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [986, 820, 1330, 888], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "Now µmg = 0.5 × 10³ × 10 = 5 × 10³ N (taking g =10.0 m s⁻²). After rearranging the above equation we obtain the following quadratic equation in the unknown xₘ.", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [970, 1052, 1335, 1096], "text": ""},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [976, 1117, 1444, 1199], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "where we take the positive square root since xₘ is positive. Putting in numerical values we obtain", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [1085, 1308, 1259, 1346], "text": ""},
+    {"n": 23, "kind": "paragraph", "text": "which, as expected, is less than the result in Example 6.8.", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "paragraph", "text": "If the two forces on the body consist of a conservative force Fc and a non-conservative force Fnc , the conservation of mechanical energy formula will have to be modified. By the WE theorem", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [888, 1591, 1346, 1739], "text": ""},
+    {"n": 26, "kind": "paragraph", "text": "where E is the total mechanical energy. Over the path this assumes the form", "bold_terms": [], "italic_terms": []},
+    {"n": 27, "kind": "equation", "needs_special": true, "bbox": [986, 1826, 1172, 1869], "text": ""},
+    {"n": 28, "kind": "paragraph", "text": "where Wnc is the total work done by the non-conservative forces over the path. Note that", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "125",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 12; the page opens with the tail of an equation ('= 1.25 × 10⁴ J') continuing Example 6.8 from the previous page, so first block is marked as a continuation. Block 25 (equation group) includes the printed words 'But' and 'Hence,' that label its rows. Subscripts c/nc on F and W are kept as plain 'Fc', 'Fnc', 'Wnc' (no Unicode subscript c exists); xₘ uses the real subscript."
+}

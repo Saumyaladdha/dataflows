@@ -1,0 +1,91 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "kx + constant. Thus, the shape of the wave (at any fixed instant) as a function of x is a sine wave. Similarly, take a fixed location, say x = x₀. Then, the argument of the sine function in Equation (15.2) is constant -ωt. The displacement y, at a fixed location, thus, varies sinusoidally with time. That is, the constituents of the medium at different positions execute simple harmonic motion. Finally, as t increases, x must increase in the positive direction to keep kx – ωt + φ constant. Thus, Eq. (15.2) represents a sinusiodal (harmonic) wave travelling along the positive direction of the x-axis. On the other hand, a function",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [178, 718, 772, 758],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "represents a wave travelling in the negative direction of x-axis. Fig. (15.5) gives the names of the various physical quantities appearing in Eq. (15.2) that we now interpret.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [140, 926, 773, 1154],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 15.5 The meaning of standard symbols in Eq. (15.2)"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Fig. 15.6 shows the plots of Eq. (15.2) for different values of time differing by equal intervals of time. In a wave, the crest is the point of maximum positive displacement, the trough is the point of maximum negative displacement. To see how a wave travels, we can fix attention on a crest and see how it progresses with time. In the figure, this is shown by a cross (×) on the crest. In the same manner, we can see the motion of a particular constituent of the medium at a fixed location, say at the origin of the x-axis. This is shown by a solid dot (•). The plots of Fig. 15.6 show that with time, the solid dot (•) at the origin moves periodically, i.e., the particle at the origin oscillates about its mean position as the wave progresses. This is true for any other location also. We also see that during the time the solid dot (•) has completed one full oscillation, the crest has moved further by a certain distance.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [888, 248, 1404, 1035],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 15.6 A harmonic wave progressing along the positive direction of x-axis at different times."
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Using the plots of Fig. 15.6, we now define the various quantities of Eq. (15.2).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "15.3.1 Amplitude and Phase"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "In Eq. (15.2), since the sine function varies between 1 and –1, the displacement y (x,t) varies between a and –a. We can take a to be a positive constant, without any loss of generality. Then, a represents the maximum displacement of the constituents of the medium from their equilibrium position. Note that the displacement y may be positive or negative, but a is positive. It is called the amplitude of the wave.",
+      "bold_terms": ["amplitude"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The quantity (kx – ωt + φ) appearing as the argument of the sine function in Eq. (15.2) is called the phase of the wave. Given the amplitude a, the phase determines the displacement of the wave at any position and at any instant. Clearly φ is the phase at x = 0 and t = 0. Hence, φ is called the initial phase angle. By suitable choice of origin on the x-axis and the intial time, it is possible to have φ = 0. Thus there is no loss of generality in dropping φ, i.e., in taking Eq. (15.2) with φ = 0.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WAVES",
+    "371",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 5; the page plainly opens mid-sentence ('kx + constant.'), so first block is marked as continuing. Reprint stamp on this page reads '2022-23', not '2024-25'. Eq. (15.4) deferred as equation; the Fig. 15.5 symbol table deferred as table; Fig. 15.6 wave plots deferred as figure. Misprints 'sinusiodal' and 'intial' kept as printed."
+}

@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "title": "Electric dipole of charges -q and q in a uniform field E, with forces qE and -qE and the torque sense",
+    "width": 375,
+    "height": 260,
+    "draw": [
+      {"kind": "line", "from": [18, 130], "to": [18, 215], "arrow": "end", "width": 2},
+      {"kind": "label", "text": "E", "at": [33, 165]},
+      {"kind": "line", "from": [74, 117.5], "to": [321, 169.5], "dashed": true},
+      {"kind": "line", "from": [197.5, 30], "to": [197.5, 240], "dashed": true},
+      {"kind": "circle", "centre": [62, 115], "r": 12, "fill": "#bbbbbb"},
+      {"kind": "circle", "centre": [333, 172], "r": 12, "fill": "#bbbbbb"},
+      {"kind": "label", "text": "−q", "italic": true, "at": [27, 113]},
+      {"kind": "label", "text": "q", "italic": true, "at": [356, 170]},
+      {"kind": "line", "from": [62, 103], "to": [62, 52], "arrow": "end", "width": 2},
+      {"kind": "label", "text": "−qE", "at": [62, 38]},
+      {"kind": "line", "from": [333, 184], "to": [333, 232], "arrow": "end", "width": 2},
+      {"kind": "label", "text": "qE", "at": [333, 246]},
+      {"kind": "line", "from": [62, 128], "to": [62, 152]},
+      {"kind": "line", "from": [55.8, 144.4], "to": [191.3, 172.9], "arrow": "both"},
+      {"kind": "label", "text": "a", "italic": true, "beside": {"from": [55.8, 144.4], "to": [191.3, 172.9], "offset": 10, "side": 1}},
+      {"kind": "line", "from": [158.4, 135.3], "to": [236.6, 151.7], "arrow": "end", "width": 2.5},
+      {"kind": "label", "text": "p", "at": [183, 124]},
+      {"kind": "label", "text": "θ", "italic": true, "at": [220, 173]},
+      {"kind": "curve", "points": [[193.8, 185.3], [177.1, 180.2], [164.0, 168.8], [156.6, 152.9], [156.3, 135.5], [163.1, 119.4], [175.9, 107.5], [192.4, 101.8], [209.8, 103.3], [225.6, 112.3]]},
+      {"kind": "polygon", "points": [[231.9, 119.4], [221.9, 115.6], [229.3, 109.0]], "fill": "#000000"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "printed_text is empty (no PDF text layer for this figure). theta is a symbolic angle (between the dipole axis and the vertical field direction), not a numeric one, so no angle is claimed; the axis is drawn at its printed slope (about 11.9 deg) and the dotted line vertical. The curved torque arrow is a curve plus a filled arrowhead polygon. Print uses blue arrows; drawn in black ink per the brief."
+}

@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [200, 215, 1525, 1695],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "Theorem of perpendicular axes"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "This theorem is applicable to bodies which are planar. In practice this means the theorem applies to flat bodies whose thickness is very small compared to their other dimensions (e.g. length, breadth or radius). Fig. 7.29 illustrates the theorem. It states that the moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two perpendicular axes concurrent with perpendicular axis and lying in the plane of the body.",
+      "continues_from_previous": false,
+      "bold_terms": ["the moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two perpendicular axes concurrent with perpendicular axis and lying in the plane of the body"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "165",
+    "2022-23"
+  ],
+  "note": "Block 1 is Table 7.1 (Moments of inertia of some regular shaped bodies about specific axes), deferred whole including its caption line 'Table 7.1 Moments of inertia of some regular shaped bodies about specific axes' and its per-row drawings; bbox in original 1825x2182 image pixels. previous_page_last_block was null although page is 25; the page opens with the table caption so no continuation is assumed."
+}

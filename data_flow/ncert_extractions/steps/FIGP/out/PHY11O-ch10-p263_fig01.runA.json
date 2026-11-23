@@ -1,0 +1,834 @@
+{
+ "spec": {
+  "title": "Fig 10.14 (a) liquid layer sheared between two plates, (b) velocity profile of viscous flow in a pipe",
+  "width": 660,
+  "height": 820,
+  "draw": [
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      130,
+      444
+     ],
+     [
+      230,
+      697
+     ],
+     [
+      412,
+      697
+     ],
+     [
+      313,
+      444
+     ]
+    ],
+    "fill": "#cfe9f6"
+   },
+   {
+    "kind": "line",
+    "from": [
+     77,
+     716
+    ],
+    "to": [
+     580,
+     716
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     77,
+     697
+    ],
+    "to": [
+     580,
+     697
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     77,
+     444
+    ],
+    "to": [
+     580,
+     444
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     77,
+     426
+    ],
+    "to": [
+     580,
+     426
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     131,
+     697
+    ],
+    "to": [
+     131,
+     444
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     313,
+     697
+    ],
+    "to": [
+     313,
+     444
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     86,
+     697
+    ],
+    "to": [
+     86,
+     444
+    ],
+    "arrow": "both"
+   },
+   {
+    "kind": "line",
+    "from": [
+     132,
+     798
+    ],
+    "to": [
+     132,
+     750
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     228,
+     798
+    ],
+    "to": [
+     228,
+     750
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     132,
+     774
+    ],
+    "to": [
+     228,
+     774
+    ],
+    "arrow": "both"
+   },
+   {
+    "kind": "line",
+    "from": [
+     410,
+     786
+    ],
+    "to": [
+     515,
+     780
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     450,
+     742
+    ],
+    "to": [
+     555,
+     740
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     450,
+     639
+    ],
+    "to": [
+     567,
+     639
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     450,
+     604
+    ],
+    "to": [
+     550,
+     604
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     450,
+     572
+    ],
+    "to": [
+     523,
+     572
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     450,
+     543
+    ],
+    "to": [
+     509,
+     543
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     450,
+     518
+    ],
+    "to": [
+     489,
+     518
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     450,
+     494
+    ],
+    "to": [
+     475,
+     494
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "label",
+    "text": "F",
+    "at": [
+     419,
+     728
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "A",
+    "at": [
+     136,
+     410
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "l",
+    "italic": true,
+    "at": [
+     86,
+     572
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "F",
+    "at": [
+     524,
+     782
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "(a)",
+    "at": [
+     327,
+     370
+    ]
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      309
+     ],
+     [
+      190,
+      309
+     ],
+     [
+      190,
+      289
+     ],
+     [
+      12,
+      289
+     ]
+    ],
+    "fill": "#b4b4b4"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      63
+     ],
+     [
+      190,
+      63
+     ],
+     [
+      190,
+      43
+     ],
+     [
+      12,
+      43
+     ]
+    ],
+    "fill": "#b4b4b4"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      289
+     ],
+     [
+      190,
+      289
+     ],
+     [
+      190,
+      268.5
+     ],
+     [
+      12,
+      268.5
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      268.5
+     ],
+     [
+      226,
+      268.5
+     ],
+     [
+      226,
+      248
+     ],
+     [
+      12,
+      248
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      248
+     ],
+     [
+      262,
+      248
+     ],
+     [
+      262,
+      227.5
+     ],
+     [
+      12,
+      227.5
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      227.5
+     ],
+     [
+      298,
+      227.5
+     ],
+     [
+      298,
+      207
+     ],
+     [
+      12,
+      207
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      207
+     ],
+     [
+      334,
+      207
+     ],
+     [
+      334,
+      186.5
+     ],
+     [
+      12,
+      186.5
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      186.5
+     ],
+     [
+      370,
+      186.5
+     ],
+     [
+      370,
+      166
+     ],
+     [
+      12,
+      166
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      166
+     ],
+     [
+      334,
+      166
+     ],
+     [
+      334,
+      145.5
+     ],
+     [
+      12,
+      145.5
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      145.5
+     ],
+     [
+      298,
+      145.5
+     ],
+     [
+      298,
+      125
+     ],
+     [
+      12,
+      125
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      125
+     ],
+     [
+      262,
+      125
+     ],
+     [
+      262,
+      104.5
+     ],
+     [
+      12,
+      104.5
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      104.5
+     ],
+     [
+      226,
+      104.5
+     ],
+     [
+      226,
+      84
+     ],
+     [
+      12,
+      84
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      12,
+      84
+     ],
+     [
+      190,
+      84
+     ],
+     [
+      190,
+      63
+     ],
+     [
+      12,
+      63
+     ]
+    ],
+    "fill": "#c6e6f6"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     271
+    ],
+    "to": [
+     168,
+     271
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     248
+    ],
+    "to": [
+     187,
+     248
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     229
+    ],
+    "to": [
+     205,
+     229
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     209
+    ],
+    "to": [
+     228,
+     209
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     188
+    ],
+    "to": [
+     250,
+     188
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     167
+    ],
+    "to": [
+     250,
+     167
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     147
+    ],
+    "to": [
+     228,
+     147
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     127
+    ],
+    "to": [
+     205,
+     127
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     104
+    ],
+    "to": [
+     187,
+     104
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     12,
+     84
+    ],
+    "to": [
+     168,
+     84
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     279
+    ],
+    "to": [
+     512,
+     279
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     258
+    ],
+    "to": [
+     537,
+     258
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     238
+    ],
+    "to": [
+     563,
+     238
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     217
+    ],
+    "to": [
+     588,
+     217
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     197
+    ],
+    "to": [
+     613,
+     197
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     177
+    ],
+    "to": [
+     638,
+     177
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     156
+    ],
+    "to": [
+     613,
+     156
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     136
+    ],
+    "to": [
+     588,
+     136
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     115
+    ],
+    "to": [
+     563,
+     115
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     94
+    ],
+    "to": [
+     537,
+     94
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     432,
+     74
+    ],
+    "to": [
+     512,
+     74
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "label",
+    "text": "(b)",
+    "at": [
+     327,
+     20
+    ]
+   }
+  ],
+  "angles_claimed": [],
+  "netlist": []
+ },
+ "out_of_scope": false,
+ "unreadable": [],
+ "excluded_text": [],
+ "note": "Labels B, E, C, D, the dimension label 'Δx = υΔt', the velocity label v and the profile label υ are outlined art in the PDF (not in its text layer); the check reports them as labels the print does not have, so they are dropped as labels. The blue tonal shading is drawn as flat fills; the line art carries the meaning."
+}

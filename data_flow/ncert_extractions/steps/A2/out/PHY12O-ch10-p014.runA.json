@@ -1,0 +1,167 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "where S₁S₂ = d and OP = x.  Thus",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        763,
+        370,
+        1494,
+        447
+      ],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "If x, d<<D then negligible error will be introduced if S₂P + S₁P (in the denominator) is replaced by 2D. For example, for d = 0.1 cm, D = 100 cm, OP = 1 cm (which correspond to typical values for an interference experiment using light waves), we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        763,
+        627,
+        1494,
+        709
+      ],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Thus if we replace S₂P + S₁P by 2 D, the error involved is about 0.005%. In this approximation, Eq. (10.16) becomes",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        763,
+        834,
+        1494,
+        910
+      ],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Hence we will have constructive interference resulting in a bright region when xd/D = nλ [Eq. (10.15)]. That is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        785,
+        1035,
+        1494,
+        1107
+      ],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "On the other hand, we will have destructive",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "interference resulting in a dark region when xd/D = (n+1/2) λ that is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        540,
+        1243,
+        1494,
+        1319
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Thus dark and bright bands appear on the screen, as shown in Fig. 10.13. Such bands are called fringes. Equations (10.18) and (10.19) show that dark and bright fringes are equally spaced and the distance between two consecutive bright and dark fringes is given by",
+      "bold_terms": [],
+      "italic_terms": [
+        "fringes"
+      ]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        540,
+        1461,
+        1494,
+        1537
+      ],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "which is the expression for the fringe width. Obviously, the central point O (in Fig. 10.12) will be bright because S₁O = S₂O and it will correspond to n = 0 [Eq. (10.18)]. If we consider the line perpendicular to the plane of the paper and passing through O [i.e., along the y-axis] then all points on this line will be equidistant from S₁ and S₂ and we will have a bright central fringe which is a straight line as shown in Fig. 10.13.  In order to determine the shape of the interference pattern on the screen we note that a particular fringe would correspond to the locus of points with a constant value of S₂P – S₁P. Whenever this constant  is an integral multiple of λ, the fringe will be bright and whenever it is an odd integral multiple of λ/2 it will be a dark fringe. Now, the locus of the point P lying in the x-y plane such that S₂P – S₁P (= ∆) is a constant, is a hyperbola. Thus the fringe pattern will strictly be a hyperbola; however, if the distance D is very large compared to the fringe width, the fringes will be very nearly straight lines as shown in Fig. 10.13.",
+      "bold_terms": [],
+      "italic_terms": [
+        "fringe width"
+      ]
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        332,
+        343,
+        597,
+        685
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "box",
+      "text": "Thomas Young (1773 – 1829) English physicist, physician and Egyptologist. Young worked on a wide variety of scientific problems, ranging from the structure of the eye and the mechanism of vision to the decipherment of the Rosetta stone. He revived the wave theory of light and recognised that interference phenomena provide proof of the wave properties of light.",
+      "bold_terms": [
+        "Thomas Young (1773 – 1829)"
+      ],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "364",
+    "2022-23",
+    "THOMAS YOUNG (1773 – 1829)"
+  ],
+  "note": "previous_page_last_block is null, but the page opens with 'where S₁S₂ = d and OP = x.' which completes a sentence ending in an equation on the previous page, so first block is marked as continuing. The Thomas Young biography sidebar (portrait figure n=15 and box n=16) sits in the left margin beside the main text; it is placed after the main flow so the continuation flag applies to the main text. The vertical sidebar label 'THOMAS YOUNG (1773 – 1829)' is listed as removed furniture. The sentence 'On the other hand, we will have destructive / interference resulting in a dark region when ...' is split into blocks n=9 and n=10 at its line break only because the text layer stores the two halves in reverse order (the second half at the top of the layer, the first at the very end) and the check enforces order within a block; they are one sentence on the page. Inline fractions in n=7 and n=10 written as xd/D and (n+1/2). Displayed equations 10.16-10.20 and the S₂P + S₁P ≈ 200.01 cm computation deferred to A2S."
+}

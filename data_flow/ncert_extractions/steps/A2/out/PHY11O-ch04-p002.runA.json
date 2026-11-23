@@ -1,0 +1,101 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "just as the ordinary numbers*. For example, if the length and breadth of a rectangle are 1.0 m and 0.5 m respectively, then its perimeter is the sum of the lengths of the four sides, 1.0 m + 0.5 m +1.0 m + 0.5 m = 3.0 m. The length of each side is a scalar and the perimeter is also a scalar. Take another example: the maximum and minimum temperatures on a particular day are 35.6 °C and 24.2 °C respectively. Then, the difference between the two temperatures is 11.4 °C. Similarly, if a uniform solid cube of aluminium of side 10 cm has a mass of 2.7 kg, then its volume is 10⁻³ m³ (a scalar) and its density is 2.7×10³ kg m⁻³ (a scalar).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "* Addition and subtraction of scalars make sense only for quantities with same units. However, you can multiply and divide scalars of different units.",
+      "bold_terms": [],
+      "italic_terms": ["Addition and subtraction of scalars make sense only for quantities with same units. However, you can multiply and divide scalars of different units."]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "A vector quantity is a quantity that has both a magnitude and a direction and obeys the triangle law of addition or equivalently the parallelogram law of addition. So, a vector is specified by giving its magnitude by a number and its direction. Some physical quantities that are represented by vectors are displacement, velocity, acceleration and force.",
+      "bold_terms": ["vector", "triangle law of addition", "parallelogram law of addition"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "To represent a vector, we use a bold face type in this book. Thus, a velocity vector can be represented by a symbol v. Since bold face is difficult to produce, when written by hand, a vector is often represented by an arrow placed over a letter, say v⃗. Thus, both v and v⃗ represent the velocity vector. The magnitude of a vector is often called its absolute value, indicated by |v| = v. Thus, a vector is represented by a bold face, e.g. by A, a, p, q, r, ... x, y, with respective magnitudes denoted by light face A, a, p, q, r, ... x, y.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "4.2.1 Position and Displacement Vectors"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "To describe the position of an object moving in a plane, we need to choose a convenient point, say O as origin. Let P and P′ be the positions of the object at time t and t′, respectively [Fig. 4.1(a)]. We join O and P by a straight line. Then, OP is the position vector of the object at time t. An arrow is marked at the head of this line. It is represented by a symbol r, i.e. OP = r. Point P′ is represented by another position vector, OP′ denoted by r′. The length of the vector r represents the magnitude of the vector and its direction is the direction in which P lies as seen from O. If the object moves from P to P′, the vector PP′ (with tail at P and tip at P′) is called the displacement vector corresponding to motion from point P (at time t) to point P′ (at time t′).",
+      "bold_terms": ["displacement vector"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [986, 505, 1632, 770],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 4.1 (a) Position and displacement vectors. (b) Displacement vector PQ and different courses of motion.",
+      "bold_terms": ["Fig. 4.1"],
+      "italic_terms": ["Position and displacement vectors.", "Displacement vector", "and different courses of motion."]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "It is important to note that displacement vector is the straight line joining the initial and final positions and does not depend on the actual path undertaken by the object between the two positions. For example, in Fig. 4.1(b), given the initial and final positions as P and Q, the displacement vector is the same PQ for different paths of journey, say PABCQ, PDQ, and PBEFQ. Therefore, the magnitude of displacement is either less or equal to the path length of an object between two points. This fact was emphasised in the previous chapter also while discussing motion along a straight line.",
+      "bold_terms": ["magnitude of displacement is either less or equal to the path length of an object between two points"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "4.2.2 Equality of Vectors"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Two vectors A and B are said to be equal if, and only if, they have the same magnitude and the same direction.**",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "** In our study, vectors do not have fixed locations. So displacing a vector parallel to itself leaves the vector unchanged. Such vectors are called free vectors. However, in some physical applications, location or line of application of a vector is important. Such vectors are called localised vectors.",
+      "bold_terms": [],
+      "italic_terms": ["In our study, vectors do not have fixed locations. So displacing a vector parallel to itself leaves the vector unchanged. Such vectors are called", "However, in some physical applications, location or line of application of a vector is important. Such vectors are called"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Figure 4.2(a) shows two equal vectors A and B. We can easily check their equality. Shift B parallel to itself until its tail Q coincides with that of A, i.e. Q coincides with O. Then, since their tips S and P also coincide, the two vectors are said to be equal. In general, equality is indicated",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "66",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 2; the page visibly opens mid-sentence ('just as the ordinary numbers*.'), so first_block_continues_from_previous is set true from the image. The two page-bottom footnotes (* and **) are placed as their own paragraph blocks directly after the paragraphs that carry their markers (n=2 after n=1, n=12 after n=11), so that the true last block (n=13, ending mid-sentence 'equality is indicated') is the one that continues on the next page. The hand-written arrow-over-v notation (text layer 'rv') is transcribed as v⃗ from the image. Superscripts restored from the image: 10⁻³ m³, 2.7×10³ kg m⁻³. Reprint stamp on this page reads 2022-23."
+}

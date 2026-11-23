@@ -1,0 +1,104 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the same energy needed by the electron in a lower energy state to make transitions to a higher energy state, the process is called absorption. Thus if photons with a continuous range of frequencies pass through a rarefied gas and then are analysed with a spectrometer, a series of dark spectral absorption lines appear in the continuous spectrum. The dark lines indicate the frequencies that have been absorbed by the atoms of the gas.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The explanation of the hydrogen atom spectrum provided by Bohr’s model was a brilliant achievement, which greatly stimulated progress towards the modern quantum theory. In 1922, Bohr was awarded Nobel Prize in Physics.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Example 12.6 Using the Rydberg formula, calculate the wavelengths of the first four spectral lines in the Lyman series of the hydrogen spectrum.",
+      "bold_terms": ["Example 12.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Solution The Rydberg formula is",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [571, 914, 903, 995],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The wavelengths of the first four lines in the Lyman series correspond to transitions from nᵢ = 2,3,4,5 to n_f = 1. We know that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [531, 1093, 990, 1175],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Therefore,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [531, 1229, 1251, 1479],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Substituting nᵢ = 2,3,4,5, we get λ₂₁ = 1218 Å, λ₃₁ = 1028 Å, λ₄₁ = 974.3 Å, and λ₅₁ = 951.4 Å.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "12.6 DE BROGLIE’S EXPLANATION OF BOHR’S SECOND POSTULATE OF QUANTISATION"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Of all the postulates, Bohr made in his model of the atom, perhaps the most puzzling is his second postulate. It states that the angular momentum of the electron orbiting around the nucleus is quantised (that is, Lₙ = nh/2π; n = 1, 2, 3 …). Why should the angular momentum have only those values that are integral multiples of h/2π? The French physicist Louis de Broglie explained this puzzle in 1923, ten years after Bohr proposed his model.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "We studied, in Chapter 11, about the de Broglie’s hypothesis that material particles, such as electrons, also have a wave nature. C. J. Davisson and L. H. Germer later experimentally verified the wave nature of electrons",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "430",
+    "EXAMPLE 12.6",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 17; the page visibly starts mid-sentence (lowercase 'the same energy needed...'), so first block is marked as continuing. Example 12.6 (shaded box) is split into its prose lines plus three deferred equations (Rydberg formula; me^4/8ε0²h² = 13.6 eV = 21.76 ×10⁻¹⁹ J; the λi1 derivation ending '= 913.4 nᵢ²/(nᵢ²–1) Å'). Unicode has no subscript f, so the printed n with subscript f is written n_f. Watermark '© NCERT not to be republished' ignored."
+}

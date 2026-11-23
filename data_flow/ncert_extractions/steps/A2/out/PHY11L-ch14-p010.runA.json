@@ -1,0 +1,130 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "According to Newton’s formula for the speed of sound in a medium, we get for the speed of sound in air at STP,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 300, 840, 396],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The result shown in Eq.(14.23) is about 15% smaller as compared to the experimental value of 331 m s⁻¹ as given in Table 14.1. Where did we go wrong ? If we examine the basic assumption made by Newton that the pressure variations in a medium during propagation of sound are isothermal, we find that this is not correct. It was pointed out by Laplace that the pressure variations in the propagation of sound waves are so fast that there is little time for the heat flow to maintain constant temperature. These variations, therefore, are adiabatic and not isothermal. For adiabatic processes the ideal gas satisfies the relation (see Section 11.8),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [203, 873, 840, 996],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where γ is the ratio of two specific heats, Cₚ/Cᵥ.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Thus, for an ideal gas the adiabatic bulk modulus is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [329, 1148, 516, 1249],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The speed of sound is, therefore, from Eq. (14.19), given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [329, 1343, 840, 1428],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "This modification of Newton’s formula is referred to as the Laplace correction. For air γ = 7/5. Now using Eq. (14.24) to estimate the speed of sound in air at STP, we get a value 331.3 m s⁻¹, which agrees with the measured speed.",
+      "bold_terms": ["Laplace correction"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "14.5 THE PRINCIPLE OF SUPERPOSITION OF WAVES"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "What happens when two wave pulses travelling in opposite directions cross each other (Fig. 14.9)? It turns out that wave pulses continue to retain their identities after they have crossed. However, during the time they overlap, the wave pattern is different from either of the pulses. Figure 14.9 shows the situation when two pulses of equal and opposite shapes move towards each other. When the pulses overlap, the resultant displacement is the algebraic sum of the displacement due to each pulse. This is known as the principle of superposition of waves. According to this principle, each pulse moves as if others are not present. The constituents of the medium, therefore, suffer displacments due to both and since the displacements can be positive and negative, the net displacement is an algebraic sum of the two. Fig. 14.9 gives graphs of the wave shape at different times. Note the dramatic effect in the graph (c); the displacements due to the two pulses have exactly cancelled each other and there is zero displacement throughout.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1004, 203, 1412, 823],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig. 14.9 Two pulses having equal and opposite displacements moving in opposite directions. The overlapping pulses add up to zero displacement in curve (c)."
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "To put the principle of superposition mathematically, let y₁ (x,t) and y₂ (x,t) be the displacements due to two wave disturbances in the medium. If the waves arrive in a region simultaneously, and therefore, overlap, the net displacement y (x,t) is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [948, 1758, 1520, 1806],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "If we have two or more waves moving in the medium the resultant waveform is the sum of wave functions of individual waves. That is, if the wave functions of the moving waves are",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WAVES",
+    "287",
+    "2024-25",
+    "⊳"
+  ],
+  "note": "The §14.5 opening paragraph (n=12) runs from the foot of the left column to the top of the right column below Fig. 14.9; it is kept as one block, with the figure (n=13) and its caption (n=14) placed after it rather than splitting the sentence 'either of the / pulses'. The '⊳' is the blue end-of-section triangle marker after Eq. (14.23), listed as removed furniture. 'displacments' in n=12 is the book's own misspelling, kept as printed. Equations 14.23, the adiabatic relations, B_ad, 14.24 and 14.25 are deferred to the special transcriber."
+}

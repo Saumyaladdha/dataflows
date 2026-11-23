@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 310, 535, 365],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "Calculate the Q-values for these decays and determine that both are energetically allowed.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "13.27 Consider the fission of ²³⁸₉₂U by fast neutrons. In one fission event, no neutrons are emitted and the final end products, after the beta decay of the primary fragments, are ¹⁴⁰₅₈Ce and ⁹⁹₄₄Ru. Calculate Q for this fission process. The relevant atomic and particle masses are\nm( ²³⁸₉₂U ) =238.05079 u\nm( ¹⁴⁰₅₈Ce ) =139.90543 u\nm( ⁹⁹₄₄Ru ) = 98.90594 u",
+      "bold_terms": ["13.27"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "13.28 Consider the D–T reaction (deuterium–tritium fusion)",
+      "bold_terms": ["13.28"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 800, 510, 850],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "(a) Calculate the energy released in MeV in this reaction from the data:\nm( ²₁H )=2.014102 u\nm( ³₁H ) =3.016049 u\n(b) Consider the radius of both deuterium and tritium to be approximately 2.0 fm. What is the kinetic energy needed to overcome the coulomb repulsion between the two nuclei? To what temperature must the gas be heated to initiate the reaction?\n(Hint: Kinetic energy required for one fusion event =average thermal kinetic energy available with the interacting particles = 2(3kT/2); k = Boltzman’s constant, T = absolute temperature.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "13.29 Obtain the maximum kinetic energy of β-particles, and the radiation frequencies of γ decays in the decay scheme shown in Fig. 13.6. You are given that\nm(¹⁹⁸Au) = 197.968233 u\nm(¹⁹⁸Hg) =197.966760 u",
+      "bold_terms": ["13.29"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [360, 1450, 945, 1995],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE13.6"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Nuclei",
+    "465",
+    "2022-23"
+  ],
+  "note": "Page opens mid-exercise 13.26 (its final decay equation and closing sentence), so first block continues from the previous page although previous_page_last_block is null. Exercises are given as question blocks; 13.28 is split around its displayed D–T equation (deferred), with sub-parts (a)/(b) and the hint kept together. Nuclide notation written with real Unicode super/subscripts. Fig. 13.6 decay scheme deferred; QR/watermark omitted."
+}

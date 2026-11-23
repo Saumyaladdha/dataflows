@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "1. The magnetic flux through a surface of area A placed in a uniform magnetic field B is defined as,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 457, 545, 500],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "where θ is the angle between B and A.\n2. Faraday’s laws of induction imply that the emf induced in a coil of N turns is directly related to the rate of change of flux through it,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 618, 420, 683],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Here ΦB is the flux linked with one turn of the coil. If the circuit is closed, a current I = ε/R is set up in it, where R is the resistance of the circuit.\n3. Lenz’s law states that the polarity of the induced emf is such that it tends to produce a current which opposes the change in magnetic flux that produces it. The negative sign in the expression for Faraday’s law indicates this fact.\n4. When a metal rod of length l is placed normal to a uniform magnetic field B and moved with a velocity v perpendicular to the field, the induced emf (called motional emf) across its ends is\nε = Blv\n5. Inductance is the ratio of the flux-linkage to current. It is equal to NΦ/I.\n6. A changing current in a coil (coil 2) can induce an emf in a nearby coil (coil 1). This relation is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 1148, 440, 1222],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "The quantity M₁₂ is called mutual inductance of coil 1 with respect to coil 2. One can similarly define M₂₁. There exists a general equality,\nM₁₂ = M₂₁\n7. When a current in a coil changes, it induces a back emf in the same coil. The self-induced emf is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 1408, 392, 1477],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "L is the self-inductance of the coil. It is a measure of the inertia of the coil against the change of current through it.\n8. The self-inductance of a long solenoid, the core of which consists of a magnetic material of relative permeability μr, is given by\nL = μr μ0 n² A l\nwhere A is the area of cross-section of the solenoid, l its length and n the number of turns per unit length.\n9. In an ac generator, mechanical energy is converted to electrical energy by virtue of electromagnetic induction. If coil of N turn and area A is rotated at ν revolutions per second in a uniform magnetic field B, then the motional emf produced is\nε = NBA (2πν) sin (2πνt)\nwhere we have assumed that at time t = 0 s, the coil is perpendicular to the field.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "173",
+    "Reprint 2026-27"
+  ],
+  "note": "Chapter SUMMARY box. Display equations deferred to A2S: item 1 flux definition (Φ_B = B.A = BA cos θ), item 2 Faraday's law fraction, item 6 mutual-induction fraction, item 7 self-induction fraction. Subscripts printed as small subscript letters (Φ with subscript B, μ with subscript r, μ with subscript 0) have no Unicode subscript form for capital B / are written plainly as ΦB, μr, μ0. Text layer garbles Φ as F, θ as q, ε as e, μ as m, π as p and ν as n; image symbols used. Bold B and A in items 1 are vector notation, so bold_terms left empty. Watermark '© NCERT not to be republished' is decorative and not transcribed."
+}

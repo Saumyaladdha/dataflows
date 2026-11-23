@@ -1,0 +1,36 @@
+{
+  "page": {
+    "width_px": 1653,
+    "height_px": 2339,
+    "page_kind": "ordinary",
+    "body_text_size_px": 19.5,
+    "text_block": [0.146, 0.165, 0.882, 0.853],
+    "fill": 0.97,
+    "columns": [
+      {"id": "full", "x0": 0.324, "x1": 0.882}
+    ]
+  },
+  "elements": [
+    {"n": null, "role": "decorative_image", "bbox": [0.025, 0.070, 0.230, 0.155],
+     "column": "full", "size_rel": 1.0},
+    {"n": null, "role": "page_header_band", "bbox": [0.244, 0.070, 0.975, 0.106],
+     "column": "full", "size_rel": 1.0, "fill": "#4b7d38"},
+    {"n": null, "role": "running_header", "bbox": [0.827, 0.138, 0.882, 0.145],
+     "column": "full", "size_rel": 0.75, "align": "right", "font": "sans"},
+    {"n": 1, "role": "figure", "bbox": [0.146, 0.167, 0.594, 0.694],
+     "column": "full", "size_rel": 1.0, "space_before": 0.022},
+    {"n": 2, "role": "figure_caption", "bbox": [0.146, 0.700, 0.536, 0.730],
+     "column": "full", "size_rel": 0.95, "align": "left", "font": "serif", "fill": "#fdeee0", "space_before": 0.006},
+    {"n": 3, "role": "paragraph", "bbox": [0.613, 0.165, 0.882, 0.393],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.020},
+    {"n": 4, "role": "paragraph", "bbox": [0.613, 0.395, 0.882, 0.454],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.002},
+    {"n": 5, "role": "paragraph", "bbox": [0.324, 0.457, 0.882, 0.793],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.003},
+    {"n": 6, "role": "paragraph", "bbox": [0.324, 0.795, 0.882, 0.853],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.002},
+    {"n": null, "role": "page_number", "bbox": [0.025, 0.742, 0.202, 0.778],
+     "column": "full", "size_rel": 1.2, "align": "right", "font": "sans", "fill": "#f7941d", "text_color": "#ffffff"}
+  ],
+  "note": "Ordinary body page, mirror of p011 (decorative orange/brown corner block with logo at top LEFT, green header band to its right, running head 'BIOLOGY' right-aligned). Single body column x 0.324-0.882. Figure 2.11 (n1: panel (a) on a pale blue gradient plus photograph (b), with their '(a)'/'(b)' labels) and its caption (n2, pale peach tint) hang to the left of the measure into the inner margin from x~0.146. Paragraphs n3, n4 and the top of n5 are set narrow (x0~0.613) beside the figure; n5 widens to the full measure from y~0.748. Page number '30' is white on an orange tab in the left margin with a thin orange rule just below (y~0.779-0.784), folded into page_number. The '2022-23' stamp (y~0.895) and diagonal watermark are omitted. Colours are visual estimates. size_pt omitted: DPI not given in the input. body_text_size_px measured on paragraph n3 in original-image pixels."
+}

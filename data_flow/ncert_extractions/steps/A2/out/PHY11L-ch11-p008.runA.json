@@ -1,0 +1,106 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "not be uniform throughout. Similarly, a mixture of gases undergoing an explosive chemical reaction (e.g. a mixture of petrol vapour and air when ignited by a spark) is not an equilibrium state; again its temperature and pressure are not uniform [Fig. 11.6(b)]. Eventually, the gas attains a uniform temperature and pressure and comes to thermal and mechanical equilibrium with its surroundings.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [335, 567, 713, 999],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 11.6 (a) The partition in the box is suddenly removed leading to free expansion of the gas. (b) A mixture of gases undergoing an explosive chemical reaction. In both situations, the gas is not in equilibrium and cannot be described by state variables."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "In short, thermodynamic state variables describe equilibrium states of systems. The various state variables are not necessarily independent. The connection between the state variables is called the equation of state. For example, for an ideal gas, the equation of state is the ideal gas relation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [292, 1463, 448, 1501],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "For a fixed amount of the gas i.e. given µ, there are thus, only two independent variables, say P and V or T and V.  The pressure-volume curve for a fixed temperature is called an isotherm. Real gases may have more complicated equations of state.",
+      "bold_terms": ["isotherm"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The thermodynamic state variables are of two kinds: extensive and intensive. Extensive variables indicate the ‘size’ of the system. Intensive variables such as pressure and temperature do not. To decide which variable is extensive and which intensive, think of a relevant system in equilibrium, and imagine that it is divided into two equal parts. The variables that remain unchanged for each part are intensive. The variables whose values get halved in each part are extensive. It is easily seen, for example, that internal energy U, volume V, total mass M are extensive variables. Pressure P, temperature T, and density ρ are intensive variables.  It is a good practice to check the consistency of thermodynamic equations using this classification of variables. For example, in the equation",
+      "bold_terms": ["extensive", "intensive"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [999, 675, 1210, 713],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "quantities on both sides are extensive*. (The product of an intensive variable like P and an extensive quantity ∆V is extensive.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "* As emphasised earlier, Q is not a state variable.  However, ∆Q is clearly proportional to the total mass of system and hence is extensive.",
+      "bold_terms": [],
+      "italic_terms": ["As emphasised earlier, Q is not a state variable.  However, ∆Q is clearly proportional to the total mass of system and hence is extensive."]
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "11.8 THERMODYNAMIC PROCESSES"
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "11.8.1 Quasi-static process"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Consider a gas in thermal and mechanical equilibrium with its surroundings. The pressure of the gas in that case equals the external pressure and its temperature is the same as that of its surroundings. Suppose that the external pressure is suddenly reduced (say by lifting the weight on the movable piston in the container).  The piston will accelerate outward. During the process, the gas passes through states that are not equilibrium states. The non-equilibrium states do not have well-defined pressure and temperature. In the same way, if a finite temperature difference exists between the gas and its surroundings, there will be a rapid exchange of heat during which the gas will pass through non-equilibrium states.  In due course, the gas will settle to an equilibrium state with well-defined temperature and pressure equal to those of the surroundings. The free expansion of a gas in vacuum and a mixture of gases undergoing an explosive chemical reaction, mentioned in section 11.7 are also examples where the system goes through non-equilibrium states.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Non-equilibrium states of a system are difficult to deal with.  It is, therefore, convenient to imagine an idealised process in which at every stage the system is an equilibrium state. Such a",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMODYNAMICS",
+    "233",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although page is 8; the page visibly opens mid-sentence ('not be uniform throughout.'), so first block is flagged as a continuation. The page-foot footnote (block 10, entirely italic, marked by the * after 'extensive' in block 9) is placed directly after the paragraph that references it so the chapter's last prose block ('...Such a') remains the page's last block and its continuation onto the next page is reported correctly. Equations P V = µ R T and ∆Q = ∆U + P ∆V are deferred as needs_special. The diagonal '© NCERT not to be republished' watermark was ignored. Bboxes are in original 1825x2164 image pixels."
+}

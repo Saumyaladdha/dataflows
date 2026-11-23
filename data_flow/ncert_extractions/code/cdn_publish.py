@@ -195,7 +195,9 @@ def publish(cid, dry_run=False):
 
 
 def local_refs(cdir):
-    """Every `figures/...` path still written in a deliverable file -- should be none."""
+    """Every `figures/...` path still written in a deliverable file -- should be none.
+
+    The exact page uses the CDN links as its `src` (`render_exact.non_cdn_images` checks it)."""
     out = {}
     for name in ("chapter.json", "chapter.md", "chapter-exact.html"):
         if not os.path.exists(os.path.join(cdir, name)):

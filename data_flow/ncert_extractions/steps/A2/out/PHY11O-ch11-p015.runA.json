@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [322, 228, 805, 405], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig. 11.15"},
+    {"n": 3, "kind": "paragraph", "text": "Answer The insulating material around the rods reduces heat loss from the sides of the rods. Therefore, heat flows only along the length of the rods. Consider any cross section of the rod. In the steady state, heat flowing into the element must equal the heat flowing out of it; otherwise there would be a net gain or loss of heat by the element and its temperature would not be steady. Thus in the steady state, rate of heat flowing across a cross section of the rod is the same at every point along the length of the combined steel-copper rod. Let T be the temperature of the steel-copper junction in the steady state. Then,", "continues_from_previous": false, "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [327, 949, 694, 1021], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "where 1 and 2 refer to the steel and copper rod respectively. For A₁ = 2 A₂, L₁ = 15.0 cm, L₂ = 10.0 cm, K₁ = 50.2 J s⁻¹ m⁻¹ K⁻¹, K₂ = 385 J s⁻¹ m⁻¹ K⁻¹, we have", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [327, 1190, 638, 1265], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "which gives T = 44.4 °C", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "box", "text": "Example 11.7 An iron bar (L₁ = 0.1 m, A₁ = 0.02 m², K₁ = 79 W m⁻¹ K⁻¹) and a brass bar (L₂ = 0.1 m, A₂ = 0.02 m², K₂ = 109 W m⁻¹K⁻¹) are soldered end to end as shown in Fig. 11.16. The free ends of the iron bar and brass bar are maintained at 373 K and 273 K respectively. Obtain expressions for and hence compute (i) the temperature of the junction of the two bars, (ii) the equivalent thermal conductivity of the compound bar, and (iii) the heat current through the compound bar.", "bold_terms": ["Example 11.7"], "italic_terms": []},
+    {"n": 9, "kind": "figure", "needs_special": true, "bbox": [216, 1776, 866, 1909], "text": ""},
+    {"n": 10, "kind": "figure_caption", "text": "Fig 11.16"},
+    {"n": 11, "kind": "paragraph", "text": "Answer\nGiven, L₁ = L₂= L = 0.1 m, A₁ = A₂= A= 0.02 m²\nK₁ = 79 W m⁻¹ K⁻¹, K₂ = 109 W m⁻¹ K⁻¹,\nT₁ = 373 K, and T₂ = 273 K.", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 12, "kind": "paragraph", "text": "Under steady state condition, the heat current (H₁) through iron bar is equal to the heat current (H₂) through brass bar.\nSo, H = H₁ = H₂", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [1027, 510, 1454, 588], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "For A₁ = A₂ = A and L₁ = L₂ = L, this equation leads to", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [912, 666, 1227, 702], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "Thus, the junction temperature T₀ of the two bars is", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [912, 782, 1160, 866], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "Using this equation, the heat current H through either bar is", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [912, 957, 1419, 1177], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "Using these equations, the heat current H′ through the compound bar of length L₁ + L₂ = 2L and the equivalent thermal conductivity K′, of the compound bar are given by", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [912, 1326, 1254, 1465], "text": ""},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [912, 1515, 1537, 1743], "text": ""},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [912, 1754, 1504, 1976], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["292", "PHYSICS", "2022-23"],
+  "note": "Page opens with Fig. 11.15 belonging to Example 11.6 whose statement is on the previous page; previous_page_last_block was null. Two-column page: left column read first. Display equations, the inline equation K1 (T1 – T0) = K2 (T0 – T2), and the worked steps (i)/(ii) are deferred as equations. Solution of Example 11.7 part (iii) presumably continues on the next page, but this page ends on a complete equation."
+}

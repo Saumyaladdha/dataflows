@@ -1,0 +1,32 @@
+{
+  "kind": "table",
+  "header": [
+    "Material",
+    "Resistivity, ρ (Ω m) at 0°C",
+    "Temperature coefficient of resistivity, α (°C)⁻¹ (1/ρ)(dρ/dT) at 0°C"
+  ],
+  "rows": [
+    ["Conductors", "", ""],
+    ["Silver", "1.6 × 10⁻⁸", "0.0041"],
+    ["Copper", "1.7 × 10⁻⁸", "0.0068"],
+    ["Aluminium", "2.7 × 10⁻⁸", "0.0043"],
+    ["Tungsten", "5.6 × 10⁻⁸", "0.0045"],
+    ["Iron", "10 × 10⁻⁸", "0.0065"],
+    ["Platinum", "11 × 10⁻⁸", "0.0039"],
+    ["Mercury", "98 × 10⁻⁸", "0.0009"],
+    ["Nichrome (alloy of Ni, Fe, Cr)", "~100 × 10⁻⁸", "0.0004"],
+    ["Manganin (alloy)", "48 × 10⁻⁸", "0.002 × 10⁻³"],
+    ["Semiconductors", "", ""],
+    ["Carbon (graphite)", "3.5 × 10⁻⁵", "– 0.0005"],
+    ["Germanium", "0.46", "– 0.05"],
+    ["Silicon", "2300", "– 0.07"],
+    ["Insulators", "", ""],
+    ["Pure Water", "2.5 × 10⁵", ""],
+    ["Glass", "10¹⁰ – 10¹⁴", ""],
+    ["Hard Rubber", "10¹³ – 10¹⁶", ""],
+    ["NaCl", "~10¹⁴", ""],
+    ["Fused Quartz", "~10¹⁶", ""]
+  ],
+  "repeated_header": false,
+  "note": "The title bar 'TABLE 3.1 RESISTIVITIES OF SOME MATERIALS' sits above target_box_in_crop and is excluded, as is the surrounding page prose. Superscript exponents written with Unicode superscripts. The third header's printed fraction expression (1 over ρ times dρ over dT) is written inline as (1/ρ)(dρ/dT). 'Nichrome' and '(alloy of Ni, Fe, Cr)' are printed on two lines but form one cell. Group headings Conductors, Semiconductors and Insulators are given as rows with empty value cells; insulators have no printed temperature-coefficient values."
+}

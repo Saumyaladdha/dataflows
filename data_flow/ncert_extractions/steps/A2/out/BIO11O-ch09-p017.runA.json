@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "Concentration of Substrate",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "With the increase in substrate concentration, the velocity of the enzymatic reaction rises at first. The reaction ultimately reaches a maximum velocity (Vₘₐₓ) which is not exceeded by any further rise in concentration of the substrate. This is because the enzyme molecules are fewer than the substrate molecules and after saturation of these molecules, there are no free enzyme molecules to bind with the additional substrate molecules (Figure 9.7).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The activity of an enzyme is also sensitive to the presence of specific chemicals that bind to the enzyme. When the binding of the chemical shuts off enzyme activity, the process is called inhibition and the chemical is called an inhibitor.",
+      "bold_terms": ["inhibition", "inhibitor"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "When the inhibitor closely resembles the substrate in its molecular structure and inhibits the activity of the enzyme, it is known as competitive inhibitor. Due to its close structural similarity with the substrate, the inhibitor competes with the substrate for the substrate-binding site of the enzyme. Consequently, the substrate cannot bind and as a result, the enzyme action declines, e.g., inhibition of succinic dehydrogenase by malonate which closely resembles the substrate succinate in structure. Such competitive inhibitors are often used in the control of bacterial pathogens.",
+      "bold_terms": ["competitive inhibitor"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "9.12.5 Classification and Nomenclature of Enzymes"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Thousands of enzymes have been discovered, isolated and studied. Most of these enzymes have been classified into different groups based on the type of reactions they catalyse. Enzymes are divided into 6 classes each with 4-13 subclasses and named accordingly by a four-digit number.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Oxidoreductases/dehydrogenases: Enzymes which catalyse oxidoreduction between two substrates S and S’ e.g.,",
+      "bold_terms": ["Oxidoreductases/dehydrogenases"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [534, 1478, 1533, 1532],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Transferases: Enzymes catalysing a transfer of a group, G (other than hydrogen) between a pair of substrate S and S’ e.g.,",
+      "bold_terms": ["Transferases"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [534, 1628, 1533, 1682],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Hydrolases: Enzymes catalysing hydrolysis of ester, ether, peptide, glycosidic, C-C, C-halide or P-N bonds.",
+      "bold_terms": ["Hydrolases"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Lyases: Enzymes that catalyse removal of groups from substrates by mechanisms other than hydrolysis leaving double bonds.",
+      "bold_terms": ["Lyases"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [534, 1857, 1537, 1978],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "158",
+    "BIOLOGY",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 17; page opens with a fresh sub-heading so no continuation. Vmax written with real subscript (Vₘₐₓ) as printed; text layer flattens it to Vmax. Three highlighted reaction equations (oxidoreductase, transferase, lyase) deferred as needs_special; prime marks on S’ copied as printed (’)."
+}

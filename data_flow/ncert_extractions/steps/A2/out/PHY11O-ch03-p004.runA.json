@@ -1,0 +1,134 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Now, let us consider the motion of a car that starts from rest at time t = 0 s from the origin O and picks up speed till t = 10 s and thereafter moves with uniform speed till t = 18 s. Then the brakes are applied and the car stops at t = 20 s and x = 296 m. The position-time graph for this case is shown in Fig. 3.3. We shall refer to this graph in our discussion in the following sections.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "3.3 AVERAGE VELOCITY AND AVERAGE SPEED"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "When an object is in motion, its position changes with time. But how fast is the position changing with time and in what direction? To describe this, we define the quantity average velocity. Average velocity is defined as the change in position or displacement (∆x) divided by the time intervals (∆t), in which the displacement occurs :",
+      "bold_terms": ["average velocity"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [327, 905, 937, 987],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where x₂ and x₁ are the positions of the object at time t₂and t₁, respectively. Here the bar over the symbol for velocity is a standard notation used to indicate an average quantity. The SI unit for velocity is m/s or m s⁻¹, although km h⁻¹ is used in many everyday applications.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Like displacement, average velocity is also a vector quantity. But as explained earlier, for motion in a straight line, the directional aspect of the vector can be taken care of by + and – signs and we do not have to use the vector notation for velocity in this chapter.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [316, 1439, 937, 1902],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 3.4 The average velocity is the slope of line P₁P₂."
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Consider the motion of the car in Fig. 3.3. The portion of the x-t graph between t = 0 s and t = 8 s is blown up and shown in Fig. 3.4. As seen from the plot, the average velocity of the car between time t = 5 s and t = 7 s is :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1019, 392, 1521, 469],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Geometrically, this is the slope of the straight line P₁P₂ connecting the initial position P₁ to the final position P₂ as shown in Fig. 3.4.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The average velocity can be positive or negative depending upon the sign of the displacement. It is zero if the displacement is zero. Fig. 3.5 shows the x-t graphs for an object, moving with positive velocity (Fig. 3.5a), moving with negative velocity (Fig. 3.5b) and at rest (Fig. 3.5c).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [986, 796, 1624, 1036],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig. 3.5 Position-time graph for an object (a) moving with positive velocity, (b) moving with negative velocity, and (c) at rest."
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Average velocity as defined above involves only the displacement of the object. We have seen earlier that the magnitude of displacement may be different from the actual path length. To describe the rate of motion over the actual path, we introduce another quantity called average speed.",
+      "bold_terms": ["average speed"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Average speed is defined as the total path length travelled divided by the total time interval during which the motion has taken place :",
+      "bold_terms": ["Average speed"],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1019, 1537, 1619, 1624],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Average speed has obviously the same unit (m s⁻¹) as that of velocity. But it does not tell us in what direction an object is moving. Thus, it is always positive (in contrast to the average velocity which can be positive or negative). If the motion of an object is along a straight line and in the same direction, the magnitude of displacement is equal to the total path length. In that case, the magnitude of average velocity",
+      "continues_on_next": true,
+      "bold_terms": ["same direction"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "42",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Equations (3.1), the worked average-velocity equation, and (3.2) deferred as needs_special; Fig. 3.4 and Fig. 3.5 deferred with captions as separate figure_caption blocks. The text layer scrambles the subscript in 'initial position P₁' as '1P'; transcribed from the image."
+}

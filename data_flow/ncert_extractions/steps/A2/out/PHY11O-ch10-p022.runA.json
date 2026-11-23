@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "8. Bernoulli’s principle states that as we move along a streamline, the sum of the pressure (P), the kinetic energy per unit volume (ρv²/2) and the potential energy per unit volume (ρgy) remains a constant.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["Bernoulli’s principle"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [319, 358, 644, 392],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "list",
+      "text": "The equation is basically the conservation of energy applied to non viscuss fluid motion in steady state. There is no fluid which have zero viscosity, so the above statement is true only approximately. The viscosity is like friction and converts the kinetic energy to heat energy.\n9. Though shear strain in a fluid does not require shear stress, when a shear stress is applied to a fluid, the motion is generated which causes a shear strain growing with time. The ratio of the shear stress to the time rate of shearing strain is known as coefficient of viscosity, η.\nwhere symbols have their usual meaning and are defined in the text.\n10. Stokes’ law states that the viscous drag force F on a sphere of radius a moving with velocity v through a fluid of viscosity is, F = 6πηav.\n11. Surface tension is a force per unit length (or surface energy per unit area) acting in the plane of interface between the liquid and the bounding surface. It is the extra energy that the molecules at the interface have as compared to the interior.",
+      "bold_terms": [],
+      "italic_terms": ["Stokes’ law"]
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "POINTS TO PONDER"
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "1. Pressure is a scalar quantity. The definition of the pressure as “force per unit area” may give one false impression that pressure is a vector. The “force” in the numerator of the definition is the component of the force normal to the area upon which it is impressed. While describing fluids as a concept, shift from particle and rigid body mechanics is required. We are concerned with properties that vary from point to point in the fluid.\n2. One should not think of pressure of a fluid as being exerted only on a solid like the walls of a container or a piece of solid matter immersed in the fluid. Pressure exists at all points in a fluid. An element of a fluid (such as the one shown in Fig. 10.2) is in equilibrium because the pressures exerted on the various faces are equal.\n3. The expression for pressure",
+      "bold_terms": [],
+      "italic_terms": ["scalar quantity"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [317, 1355, 461, 1391],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "holds true if fluid is incompressible. Practically speaking it holds for liquids, which are largely incompressible and hence  is a constant with height.\n4. The gauge pressure is the difference of the actual pressure and the atmospheric pressure.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [317, 1476, 439, 1514],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Many pressure-measuring devices measure the gauge pressure. These include the tyre pressure gauge and the blood pressure gauge (sphygmomanometer).\n5. A streamline is a map of fluid flow. In a steady flow two streamlines do not intersect as it means that the fluid particle will have two possible velocities at the point.\n6. Bernoulli’s principle does not hold in presence of viscous drag on the fluid. The work done by this dissipative viscous force must be taken into account in this case, and P₂ [Fig. 10.9] will be lower than the value given by Eq. (10.12).\n7. As the temperature rises the atoms of the liquid become more mobile and the coefficient of viscosity, η  falls. In a gas the temperature rise increases the random motion of atoms and η  increases.\n8. Surface tension arises due to excess potential energy of the molecules on the surface in comparison to their potential energy in the interior. Such a surface energy is present at the interface separating two substances at least one of which is a fluid. It is not the property of a single fluid alone.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "271",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the chapter's shaded SUMMARY box (items 8-11), so the first block continues from the previous page although previous_page_last_block is null. Inline equation lines (P + ρv²/2 + ρgy = constant; P = Pa + ρgh; P – Pa = Pg, with subscripts a/g) deferred as equation blocks, which splits the summary list and the Points to Ponder box into several blocks. Printed oddities kept as printed: 'non viscuss', 'a fluid of viscosity is,' (no η symbol printed), 'and hence  is a constant' (symbol missing on the page), and the stray 'where symbols have their usual meaning...' line after item 9."
+}

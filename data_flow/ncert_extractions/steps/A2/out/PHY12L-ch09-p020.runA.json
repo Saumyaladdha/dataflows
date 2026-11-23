@@ -1,0 +1,134 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "and e are interchanged. Physically, this is related to the fact that the path of ray in Fig. 9.21 can be traced back, resulting in the same angle of deviation. At the minimum deviation Dₘ, the refracted ray inside the prism becomes parallel to its base. We have",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [128, 277, 745, 788],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.22 Plot of angle of deviation (δ) versus angle of incidence (i) for a triangular prism."
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [820, 505, 1300, 545],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Equation (9.34) gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [820, 600, 1455, 672],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In the same way, Eq. (9.35) gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [820, 722, 1455, 762],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The refractive index of the prism is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [820, 820, 1455, 905],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The angles A and Dₘ can be measured experimentally. Equation (9.38) thus provides a method of determining refractive index of the material of the prism.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "For a small angle prism, i.e., a thin prism, Dₘ is also very small, and we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 1107, 996, 1246],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "It implies that, thin prisms do not deviate light much.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "heading",
+      "text": "9.7 OPTICAL INSTRUMENTS"
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "A number of optical devices and instruments have been designed utilising reflecting and refracting properties of mirrors, lenses and prisms. Periscope, kaleidoscope, binoculars, telescopes, microscopes are some examples of optical devices and instruments that are in common use. Our eye is, of course, one of the most important optical device the nature has endowed us with. We have already studied about the human eye in Class X. We now go on to describe the principles of working of the microscope and the telescope.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "heading",
+      "text": "9.7.1 The microscope"
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "A simple magnifier or microscope is a converging lens of small focal length (Fig. 9.23). In order to use such a lens as a microscope, the lens is held near the object, one focal length away or less, and the eye is positioned close to the lens on the other side. The idea is to get an erect, magnified and virtual image of the object at a distance so that it can be viewed comfortably, i.e., at 25 cm or more. If the object is at a distance f, the image is at infinity. However, if the object is at a distance slightly less",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "240",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('and e are interchanged...'), so first block is flagged as continuing. Inline equation line (δ = Dₘ, i = e which implies r₁ = r₂.) and displayed equations (9.36), (9.37), (9.38) and the thin-prism n₂₁ ≃ ... / Dₘ = (n₂₁–1)A lines deferred to A2S. Figure 9.22 (deviation vs incidence plot) deferred; its caption is a separate figure_caption block."
+}

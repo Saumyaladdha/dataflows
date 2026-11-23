@@ -1,0 +1,54 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "DOES LIGHT TRAVEL IN A STRAIGHT LINE?\nLight travels in a straight line in Class VI; it does not do so in Class XII and beyond! Surprised, aren’t you?\nIn school, you are shown an experiment in which you take three cardboards with pinholes in them, place a candle on one side and look from the other side. If the flame of the candle and the three pinholes are in a straight line, you can see the candle. Even if one of them is displaced a little, you cannot see the candle. This proves, so your teacher says, that light travels in a straight line.\nIn the present book, there are two consecutive chapters, one on ray optics and the other on wave optics. Ray optics is based on rectilinear propagation of light, and deals with mirrors, lenses, reflection, refraction, etc. Then you come to the chapter on wave optics, and you are told that light travels as a wave, that it can bend around objects, it can diffract and interfere, etc.\nIn optical region, light has a wavelength of about half a micrometre. If it encounters an obstacle of about this size, it can bend around it and can be seen on the other side. Thus a micrometre size obstacle will not be able to stop a light ray. If the obstacle is much larger, however, light will not be able to bend to that extent, and will not be seen on the other side.\nThis is a property of a wave in general, and can be seen in sound waves too. The sound wave of our speech has a wavelength of about 50cm to 1 m. If it meets an obstacle of the size of a few metres, it bends around it and reaches points behind the obstacle. But when it comes across a larger obstacle of a few hundred metres, such as a hillock, most of it is reflected and is heard as an echo.\nThen what about the primary school experiment? What happens there is that when we move any cardboard, the displacement is of the order of a few millimetres, which is much larger than the wavelength of light. Hence the candle cannot be seen. If we are able to move one of the cardboards by a micrometer or less, light will be able to diffract, and the candle will still be seen.\nOne could add to the first sentence in this box: It learns how to bend as it grows up!",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["This proves", "that light travels in a straight line", "It learns how to bend as it grows up"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "10.2  HUYGENS PRINCIPLE"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We would first define a wavefront: when we drop a small stone on a calm pool of water, waves spread out from the point of impact. Every point on the surface starts oscillating with time. At any instant, a photograph of the surface would show circular rings on which the disturbance is maximum. Clearly, all points on such a circle are oscillating in phase because they are at the same distance from the source. Such a locus of points, which oscillate in phase is called a wavefront; thus a wavefront is defined as a surface of constant phase. The speed with which the wavefront moves outwards from the source is called the speed of the wave. The energy of the wave travels in a direction perpendicular to the wavefront.",
+      "bold_terms": [],
+      "italic_terms": ["wavefront", "a wavefront is defined as a surface of constant phase"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "If we have a point source emitting waves uniformly in all directions, then the locus of points which have the same amplitude and vibrate in the same phase are spheres and we have what is known as a spherical wave as shown in Fig. 10.1(a). At a large distance from the source, a",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["spherical wave"]
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1195, 1525, 1475, 1825],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.1 (a) A diverging spherical wave emanating from a point source. The wavefronts are spherical.",
+      "bold_terms": ["FIGURE 10.1"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "353",
+    "2022-23"
+  ],
+  "note": "Reading order follows the page: the box at the top, then section 10.2. Block 4 ends mid-sentence ('a') and continues on the next page; the figure caption is printed beside it in the margin."
+}

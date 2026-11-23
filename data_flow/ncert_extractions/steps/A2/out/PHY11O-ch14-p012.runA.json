@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Then, the velocity of the block at x = 5 cm is", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [300, 280, 690, 360], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "Hence the K.E. of the block,", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [300, 420, 720, 590], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "The P.E. of the block,", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [300, 665, 780, 820], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "The total energy of the block at x = 5 cm,", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [300, 855, 600, 945], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "we also know that at maximum displacement, K.E. is zero and hence the total energy of the system is equal to the P.E. Therefore, the total energy of the system,", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [300, 1090, 750, 1180], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "which is same as the sum of the two energies at a displacement of 5 cm. This is in conformity with the principle of conservation of energy.", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "heading", "text": "14.8 SOME SYSTEMS EXECUTING SIMPLE HARMONIC MOTION"},
+    {"n": 13, "kind": "paragraph", "text": "There are no physical examples of absolutely pure simple harmonic motion. In practice we come across systems that execute simple harmonic motion approximately under certain conditions. In the subsequent part of this section, we discuss the motion executed by some such systems.", "bold_terms": ["simple harmonic motion"], "italic_terms": []},
+    {"n": 14, "kind": "heading", "text": "14.8.1 Oscillations due to a Spring"},
+    {"n": 15, "kind": "paragraph", "text": "The simplest observable example of simple harmonic motion is the small oscillations of a block of mass m fixed to a spring, which in turn is fixed to a rigid wall as shown in Fig. 14.17. The block is placed on a frictionless horizontal surface. If the block is pulled on one side and is released, it then executes a to and fro motion about the mean position. Let x = 0, indicate the position of the centre of the block when the spring is in equilibrium. The positions marked as –A and +A indicate the maximum displacements to the left and the right of the mean position. We have already learnt that springs have special properties, which were first discovered by the English physicist Robert Hooke. He had shown that such a system when deformed, is subject to a restoring force, the magnitude of which is proportional to the deformation or the displacement and acts in opposite direction. This is known as Hooke’s law (Chapter 9). It holds good for displacements small in comparison to the length of the spring. At any time t, if the displacement of the block from its mean position is x, the restoring force F acting on the block is,", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "figure", "needs_special": true, "bbox": [1010, 238, 1540, 535], "text": ""},
+    {"n": 17, "kind": "figure_caption", "text": "Fig. 14.17 A linear simple harmonic oscillator consisting of a block of mass m attached to a spring. The block moves over a frictionless surface. The box, when pulled or pushed and released, executes simple harmonic motion."},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [1015, 1272, 1555, 1318], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "The constant of proportionality, k, is called the spring constant, its value is governed by the elastic properties of the spring. A stiff spring has large k and a soft spring has small k. Equation (14.19) is same as the force law for SHM and therefore the system executes a simple harmonic motion. From Eq. (14.14) we have,", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [1020, 1555, 1555, 1655], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "and the period, T, of the oscillator is given by,", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [1030, 1700, 1555, 1790], "text": ""},
+    {"n": 23, "kind": "paragraph", "text": "Stiff springs have high value of k (spring constant). A block of small mass m attached to a stiff spring will have, according to Eq. (14.20), large oscillation frequency, as expected physically.", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "352",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through a worked example (Example 14.x energy calculation begun on the previous page); previous_page_last_block was null, so first-block continuation is judged from content ('Then, the velocity...' continues the example's solution). Example's computation lines (velocity, K.E. = 1/2 m v², P.E. = 1/2 k x², totals) deferred as equation blocks. The example's end-marker triangle after 'conservation of energy.' omitted as decoration. Paragraph n=15 runs from the bottom of the left column to the right column below Fig. 14.17; kept whole, figure and caption placed after it. Caption is entirely italic with bold 'Fig. 14.17'."
+}

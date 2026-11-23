@@ -1,0 +1,25 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [316, 212, 938, 665], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig. 7.29 Theorem of perpendicular axes applicable to a planar body; x and y axes are two perpendicular axes in the plane and the z-axis is perpendicular to the plane."},
+    {"n": 3, "kind": "paragraph", "text": "The figure shows a planar body. An axis perpendicular to the body through a point O is taken as the z-axis. Two mutually perpendicular axes lying in the plane of the body and concurrent with z-axis, i.e., passing through O, are taken as the x and y-axes. The theorem states that", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [349, 1106, 938, 1145], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Let us look at the usefulness of the theorem through an example.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "box", "text": "Example 7.10 What is the moment of inertia of a disc about one of its diameters?", "bold_terms": ["Example 7.10"], "italic_terms": []},
+    {"n": 7, "kind": "figure", "needs_special": true, "bbox": [316, 1346, 938, 1815], "text": ""},
+    {"n": 8, "kind": "figure_caption", "text": "Fig. 7.30 Moment of inertia of a disc about a diameter, given its moment of inertia about the perpendicular axis through its centre."},
+    {"n": 9, "kind": "paragraph", "text": "Answer We assume the moment of inertia of the disc about an axis perpendicular to it and through its centre to be known; it is MR²/2, where M is the mass of the disc and R is its radius (Table 7.1)", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "The disc can be considered to be a planar body. Hence the theorem of perpendicular axes is applicable to it. As shown in Fig. 7.30, we take three concurrent axes through the centre of the disc, O, as the x–, y– and z–axes; x– and y–axes lie in the plane of the disc and z–axis is perpendicular to it. By the theorem of perpendicular axes,", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [1035, 659, 1188, 698], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "Now, x and y axes are along two diameters of the disc, and by symmetry the moment of inertia of the disc is the same about any diameter. Hence", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [1030, 839, 1461, 994], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "Thus the moment of inertia of a disc about any of its diameter is MR²/4 .", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "Find similarly the moment of inertia of a ring about any of its diameters. Will the theorem be applicable to a solid cylinder?", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "figure", "needs_special": true, "bbox": [1046, 1188, 1548, 1788], "text": ""},
+    {"n": 17, "kind": "figure_caption", "text": "Fig.7.31 The theorem of parallel axes The z and z′ axes are two parallel axes separated by a distance a; O is the centre of mass of the body, OO′ = a."}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["166", "PHYSICS", "2022-23"],
+  "note": "Two-column page. Equation block n=13 covers the aligned rows 'Ix = Iy / and Iz = 2Ix / But Iz = MR²/2 / So finally, Ix = Iz/2 = MR²/4' including their lead-in words. Text layer stores MR² as MR2; written with real superscript. Example end-marker glyph omitted."
+}

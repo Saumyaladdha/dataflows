@@ -1,0 +1,132 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [563, 315, 884, 453],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "The potential difference decreases by the factor (K + 3)/4K while the free charge Q₀ on the plates remains unchanged. The capacitance thus increases",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [563, 552, 939, 630],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "2.14 COMBINATION OF CAPACITORS"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We can combine several capacitors of capacitance C₁, C₂,…, Cₙ to obtain a system with some effective capacitance C. The effective capacitance depends on the way the individual capacitors are combined. Two simple possibilities are discussed below.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "2.14.1 Capacitors in series"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Figure 2.26 shows capacitors C₁ and C₂ combined in series.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The left plate of C₁ and the right plate of C₂ are connected to two terminals of a battery and have charges Q and –Q , respectively. It then follows that the right plate of C₁ has charge –Q and the left plate of C₂ has charge Q. If this was not so, the net charge on each capacitor would not be zero. This would result in an electric field in the conductor connecting C₁and C₂. Charge would flow until the net charge on both C₁ and C₂ is zero and there is no electric field in the conductor connecting C₁ and C₂. Thus, in the series combination, charges on the two plates (±Q) are the same on each capacitor. The total potential drop V across the combination is the sum of the potential drops V₁ and V₂ across C₁ and C₂, respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [215, 1077, 801, 1442],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.26 Combination of two capacitors in series."
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [889, 1491, 1535, 1569],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [917, 1591, 1535, 1668],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [226, 1613, 840, 1944],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.27 Combination of n capacitors in series."
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Now we can regard the combination as an effective capacitor with charge Q and potential difference V. The effective capacitance of the combination is",
+      "bold_terms": [],
+      "italic_terms": ["effective capacitance"]
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [917, 1828, 1535, 1906],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "We compare Eq. (2.57) with Eq. (2.56), and obtain",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [917, 1988, 1535, 2071],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "78",
+    "EXAMPLE 2.8",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null, but the page opens mid-way through the Example 2.8 box (the box's working equations continue from the previous page), so first_block_continues_from_previous is true. The 'EXAMPLE 2.8' side tab is the box's margin label and was removed as furniture. Example 2.8 box spans blocks 1-3."
+}

@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "phenomena*. Classical Physics deals mainly with macroscopic phenomena and includes subjects like Mechanics, Electrodynamics, Optics and Thermodynamics. Mechanics founded on Newton’s laws of motion and the law of gravitation is concerned with the motion (or equilibrium) of particles, rigid and deformable bodies, and general systems of particles. The propulsion of a rocket by a jet of ejecting gases, propagation of water waves or sound waves in air, the equilibrium of a bent rod under a load, etc., are problems of mechanics. Electrodynamics deals with electric and magnetic phenomena associated with charged and magnetic bodies. Its basic laws were given by Coulomb, Oersted,",
+      "continues_from_previous": true,
+      "bold_terms": ["Classical Physics", "Mechanics", "Electrodynamics", "Optics", "Thermodynamics"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Ampere and Faraday,and encapsulated by Maxwell in his famous set of equations. The motion of a current-carrying conductor in a magnetic field, the response of a circuit to an ac voltage (signal), the working of an antenna, the propagation of radio waves in the ionosphere, etc., are problems of electrodynamics. Optics deals with the phenomena involving light. The working of telescopes and microscopes, colours exhibited by thin films, etc., are topics in optics. Thermodynamics, in contrast to mechanics, does not deal with the motion of bodies as a whole. Rather, it deals with systems in macroscopic equilibrium and is concerned with changes in internal energy, temperature, entropy, etc., of the system through external work and transfer of heat. The efficiency of heat engines and refrigerators, the direction of a physical or",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "chemical process, etc., are problems of interest in thermodynamics.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The microscopic domain of physics deals with the constitution and structure of matter at the minute scales of atoms and nuclei (and even lower scales of length) and their interaction with different probes such as electrons, photons and other elementary particles. Classical physics is inadequate to handle this domain and Quantum Theory is currently accepted as the proper framework for explaining microscopic phenomena. Overall, the edifice of physics is beautiful and imposing and you will appreciate it more as you pursue the subject.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [430, 795, 1305, 1130],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 1.1 Theory and experiment go hand in hand in physics and help each other’s progress. The alpha scattering experiments of Rutherford gave the nuclear model of the atom."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "You can now see that the scope of physics is truly vast. It covers a tremendous range of magnitude of physical quantities like length, mass, time, energy, etc. At one end, it studies phenomena at the very small scale of length (10⁻¹⁴ m or even less) involving electrons, protons, etc.; at the other end, it deals with astronomical phenomena at the scale of galaxies or even the entire universe whose extent is of the order of 10²⁶ m. The two length scales differ by a factor of 10⁴⁰ or even more. The range of time scales can be obtained by dividing the length scales by the speed of light : 10⁻²² s to 10¹⁸ s. The range of masses goes from, say, 10⁻³⁰ kg (mass of an electron) to 10⁵⁵ kg (mass of known observable universe). Terrestrial phenomena lie somewhere in the middle of this range.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "* Recently, the domain intermediate between the macroscopic and the microscopic (the so-called mesoscopic physics), dealing with a few tens or hundreds of atoms, has emerged as an exciting field of research.",
+      "bold_terms": [],
+      "italic_terms": ["Recently, the domain intermediate between the macroscopic and the microscopic (the so-called mesoscopic physics), dealing with a few tens or hundreds of atoms, has emerged as an exciting field of research."]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICAL WORLD",
+    "3",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-sentence with lowercase 'phenomena*.', so the first block is marked as continuing from page 2. Reading order follows the column flow: top-left column runs into bottom-left ('Oersted, / Ampere and Faraday'), which runs into top-right ('a physical or / chemical process'), then bottom-right. Blocks 1-3 are ONE printed paragraph, split at the two column breaks only because the text layer stores the column pieces out of reading order and the check enforces order within a block; downstream should rejoin them (n=1 -> n=2 -> n=3). Block 8 is the page-foot footnote attached to 'phenomena*' (entirely italic), kept as a paragraph since there is no footnote kind. Block 6 is the Fig. 1.1 caption (italic, with bold-italic label). Reprint stamp on this page is 2022-23, not 2024-25."
+}

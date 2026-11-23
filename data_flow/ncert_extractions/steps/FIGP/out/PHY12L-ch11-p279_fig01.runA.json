@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "title": "Photoelectric current against collector plate potential for three frequencies",
+    "width": 675,
+    "height": 353,
+    "draw": [
+      {"kind": "line", "from": [6, 80], "to": [660, 80]},
+      {"kind": "line", "from": [305, 80], "to": [305, 353]},
+      {"kind": "line", "from": [282.5, 292], "to": [282.5, 341], "arrow": "end"},
+      {"kind": "line", "from": [439, 80], "to": [439, 246], "arrow": "both"},
+      {"kind": "curve", "points": [[68, 81], [90, 89], [120, 103], [150, 121], [180, 142], [210, 167], [240, 193], [270, 213], [300, 227], [330, 237], [360, 243], [400, 248], [450, 251], [500, 252], [540, 251]]},
+      {"kind": "curve", "points": [[147, 81], [160, 85], [180, 95], [200, 105], [220, 118], [240, 135], [260, 156], [280, 186], [290, 201], [300, 213], [310, 223], [320, 232], [340, 239], [360, 243]]},
+      {"kind": "curve", "points": [[232, 81], [240, 86], [250, 92], [260, 99], [270, 107], [280, 117], [290, 131], [300, 150], [310, 178], [320, 205], [330, 223], [340, 233], [350, 240], [370, 245], [400, 248]]},
+      {"kind": "label", "text": "Photoelectric", "at": [225, 278]},
+      {"kind": "label", "text": "current", "at": [225, 255]},
+      {"kind": "label", "text": "ν", "sub": "3", "italic": true, "at": [72, 201]},
+      {"kind": "label", "text": ">", "at": [97, 201]},
+      {"kind": "label", "text": "ν", "sub": "2", "italic": true, "at": [122, 201]},
+      {"kind": "label", "text": ">", "at": [145, 201]},
+      {"kind": "label", "text": "ν", "sub": "1", "italic": true, "at": [165, 201]},
+      {"kind": "label", "text": "ν", "sub": "3", "italic": true, "at": [155, 145]},
+      {"kind": "label", "text": "ν", "sub": "2", "italic": true, "at": [215, 140]},
+      {"kind": "label", "text": "ν", "sub": "1", "italic": true, "at": [265, 133]},
+      {"kind": "label", "text": "Saturation current", "at": [553, 173]},
+      {"kind": "label", "text": "−V", "sub": "03", "at": [65, 58]},
+      {"kind": "label", "text": "−V", "sub": "02", "at": [145, 58]},
+      {"kind": "label", "text": "−V", "sub": "01", "at": [228, 58]},
+      {"kind": "label", "text": "0", "at": [306, 60]},
+      {"kind": "label", "text": "Collector plate potential", "at": [468, 60]},
+      {"kind": "line", "from": [613, 62], "to": [647, 62], "arrow": "end"},
+      {"kind": "label", "text": "Retarding potential", "at": [190, 27]},
+      {"kind": "line", "from": [70, 27], "to": [12, 27], "arrow": "end"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty (no PDF text layer in the figure box); labels copied from the image."
+}

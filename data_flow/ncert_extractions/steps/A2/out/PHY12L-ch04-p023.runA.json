@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 286, 626, 373],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We then obtain,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 421, 400, 502],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "which is precisely the field for an electric dipole at a point on its axis. considered in Chapter 1, Section 1.9 [Eq. (1.20)].",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "It can be shown that the above analogy can be carried further. We had found in Chapter 1 that the electric field on the perpendicular bisector of the dipole is given by [See Eq.(1.21)],",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 700, 378, 772],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where x is the distance from the dipole. If we replace p → m and μ₀ → 1/ε₀ in the above expression, we obtain the result for B for a point in the plane of the loop at a distance x from the centre. For x >>R,",
+      "bold_terms": [],
+      "italic_terms": ["in the plane of the loop"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 907, 1172, 972],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The results given by Eqs. [4.25(a)] and [4.25(b)] become exact for a point magnetic dipole.",
+      "bold_terms": [],
+      "italic_terms": ["point"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The results obtained above can be shown to apply to any planar loop: a planar current loop is equivalent to a magnetic dipole of dipole moment m = I A, which is the analogue of electric dipole moment p. Note, however, a fundamental difference: an electric dipole is built up of two elementary units — the charges (or electric monopoles). In magnetism, a magnetic dipole (or a current loop) is the most elementary element. The equivalent of electric charges, i.e., magnetic monopoles, are not known to exist.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "We have shown that a current loop (i) produces a magnetic field (see Fig. 4.10) and behaves like a magnetic dipole at large distances, and (ii) is subject to torque like a magnetic needle. This led Ampere to suggest that all magnetism is due to circulating currents. This seems to be partly true and no magnetic monopoles have been seen so far. However, elementary particles such as an electron or a proton also carry an intrinsic magnetic moment, not accounted by circulating currents.",
+      "bold_terms": [],
+      "italic_terms": ["intrinsic"]
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "4.10 THE MOVING COIL GALVANOMETER"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Currents and voltages in circuits have been discussed extensively in Chapters 3. But how do we measure them? How do we claim that current in a circuit is 1.5 A or the voltage drop across a resistor is 1.2 V? Figure 4.20 exhibits a very useful instrument for this purpose: the moving coil galvanometer (MCG). It is a device whose principle can be understood on the basis of our discussion in Section 4.9.",
+      "bold_terms": [],
+      "italic_terms": ["moving coil galvanometer"]
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The galvanometer consists of a coil, with many turns, free to rotate about a fixed axis (Fig. 4.20), in a uniform radial magnetic field. There is a cylindrical soft iron core which not only makes the field radial but also increases the strength of the magnetic field. When a current flows through the coil, a torque acts on it. This torque is given by Eq. (4.20) to be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 2007, 351, 2047],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "129",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-way through the list of replacements (m → pₑ (electrostatic dipole), B → E (electrostatic field)) begun on the previous page; previous_page_last_block was null, so the continuation is judged from the image. Those two mapping lines are deferred as one equation block. Page ends with the displayed equation τ = NI AB completing the sentence of block 14; whether a 'where ...' clause follows on the next page cannot be seen. Text layer garbles 'p → m' as 'p à m' and scrambles 'μ₀ → 1/ε₀'; both written from the image. Bold vector symbols (p, m, B, A) and italic scalars (x, R, I) excluded from term lists per brief. 'Chapters 3.' and 'axis. considered' are printed as-is."
+}

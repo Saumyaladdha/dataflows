@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "heading", "text": "3.7.1 Position Vector and Displacement"},
+    {"n": 2, "kind": "paragraph", "text": "The position vector r of a particle P located in a plane with reference to the origin of an x-y reference frame (Fig. 3.12) is given by", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [390, 355, 570, 400], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "where x and y are components of r along x-, and y- axes or simply they are the coordinates of the object.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "figure", "needs_special": true, "bbox": [255, 525, 760, 1430], "text": ""},
+    {"n": 6, "kind": "figure_caption", "text": "Fig. 3.12 (a) Position vector r. (b) Displacement ∆r and average velocity v of a particle."},
+    {"n": 7, "kind": "paragraph", "text": "Suppose a particle moves along the curve shown by the thick line and is at P at time t and P′ at time t′ [Fig. 3.12(b)]. Then, the displacement is :", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [995, 305, 1525, 342], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "and is directed from P to P′.", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "We can write Eq. (3.25) in a component form:", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [990, 432, 1365, 548], "text": ""},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [885, 553, 1525, 597], "text": ""},
+    {"n": 13, "kind": "heading", "text": "Velocity"},
+    {"n": 14, "kind": "paragraph", "text": "The average velocity (v̄) of an object is the ratio of the displacement and the corresponding time interval :", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [995, 778, 1525, 868], "text": ""},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [885, 887, 1190, 937], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "Since v̄ = ∆r/∆t , the direction of the average velocity is the same as that of ∆r (Fig. 3.12). The velocity (instantaneous velocity) is given by the limiting value of the average velocity as the time interval approaches zero :", "bold_terms": ["velocity"], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [1000, 1183, 1525, 1262], "text": ""},
+    {"n": 19, "kind": "figure", "needs_special": true, "bbox": [255, 1520, 1485, 1872], "text": ""},
+    {"n": 20, "kind": "figure_caption", "text": "Fig. 3.13 As the time interval ∆t approaches zero, the average velocity approaches the velocity v. The direction of v̄ is parallel to the line tangent to the path."},
+    {"n": 21, "kind": "paragraph", "text": "The meaning of the limiting process can be easily understood with the help of Fig 3.13(a) to (d). In these figures, the thick line represents the path of an object, which is at P at time t. P₁, P₂ and P₃ represent the positions of the object after times ∆t₁,∆t₂, and ∆t₃. ∆r₁, ∆r₂, and ∆r₃ are the displacements of the object in times ∆t₁, ∆t₂, and", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "35",
+    "2024-25"
+  ],
+  "note": "Two-column page with a full-width Fig. 3.13 at the bottom. Fig. 3.13 and its caption (n=19, n=20) are placed before the right column's final paragraph (n=21) so that the page's last block is the paragraph that continues on the next page ('...in times ∆t1, ∆t2, and'). previous_page_last_block was null although this is page 9; page opens with heading 3.7.1, so no continuation from previous. Bold single-letter vector symbols (r, v, ∆r) excluded from bold_terms; italic scalars excluded from italic_terms. Inline fraction in n=17 written as ∆r/∆t; the page prints it as a stacked fraction."
+}

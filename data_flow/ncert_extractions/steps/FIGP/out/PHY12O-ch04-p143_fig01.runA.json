@@ -1,0 +1,22 @@
+{"spec": {"title": "Biot-Savart law: current element I dl on a wire XY, vector r to point P, field dB into the page", "width": 423, "height": 419, "draw": [
+{"kind": "curve", "points": [[70, 339], [100, 324], [120, 299], [130, 271], [133, 239], [129, 204], [120, 177], [112, 151], [109, 119], [113, 81], [133, 54], [178, 33]]},
+{"kind": "curve", "points": [[71, 343], [103, 328], [124, 301], [134, 272], [137, 239], [133, 203], [124, 175], [116, 150], [113, 119], [117, 82], [136, 57], [180, 37]]},
+{"kind": "line", "from": [42, 345], "to": [67, 339], "dashed": true},
+{"kind": "line", "from": [180, 34], "to": [207, 23], "dashed": true},
+{"kind": "line", "from": [95, 381], "to": [177, 152], "dashed": true},
+{"kind": "line", "from": [131, 282], "to": [215, 387], "arrow": "end"},
+{"kind": "line", "from": [131, 282], "to": [305, 251], "arrow": "end"},
+{"kind": "line", "from": [131, 279], "to": [127, 293], "arrow": "end"},
+{"kind": "angle", "vertex": [131, 282], "r": 60, "from_deg": -15, "to_deg": 109},
+{"kind": "line", "from": [95, 94], "to": [97, 177], "arrow": "end"},
+{"kind": "label", "text": "Current element", "at": [222, 399], "anchor": "start", "style": "serif"},
+{"kind": "label", "text": "Y", "at": [18, 344], "italic": true},
+{"kind": "label", "text": "θ", "at": [190, 308]},
+{"kind": "label", "text": "Idl", "at": [100, 268], "italic": true},
+{"kind": "label", "text": "r", "at": [232, 238]},
+{"kind": "label", "text": "P", "at": [293, 228], "style": "serif"},
+{"kind": "label", "text": "⊗", "at": [318, 247]},
+{"kind": "label", "text": "dB", "at": [342, 210], "italic": true},
+{"kind": "label", "text": "I", "at": [76, 130], "italic": true},
+{"kind": "label", "text": "X", "at": [228, 11], "italic": true}
+], "angles_claimed": [{"degrees": 120.08, "vertex": [131, 282], "ray_to": [95, 381], "measured_from": [305, 251]}], "netlist": []}, "out_of_scope": false, "unreadable": [], "excluded_text": [], "note": "printed_text is empty, so the labels may be outlined art. The printed theta arc carries an arrowhead at its lower end, which the angle primitive cannot draw. Angle theta is symbolic; the claimed value is computed from the drawn tangent and r directions."}

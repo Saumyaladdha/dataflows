@@ -1,0 +1,59 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "which gives\nx = 45 cm\nThus, electric potential is zero at 9 cm and 45 cm away from the positive charge on the side of the negative charge. Note that the formula for potential used in the calculation required choosing potential to be zero at infinity.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 2.3 Figures 2.8 (a) and (b) show the field lines of a positive and negative point charge respectively.",
+      "bold_terms": ["Example 2.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [320, 655, 1000, 1045],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.8"
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "(a) Give the signs of the potential difference VP – VQ; VB – VA.\n(b) Give the sign of the potential energy difference of a small negative charge between the points Q and P; A and B.\n(c) Give the sign of the work done by the field in moving a small positive charge from Q to P.\n(d) Give the sign of the work done by the external agency in moving a small negative charge from B to A.\n(e) Does the kinetic energy of a small negative charge increase or decrease in going from B to A?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Solution\n(a) As V ∝ 1/r, VP > VQ. Thus, (VP – VQ) is positive. Also VB is less negative than VA . Thus, VB > VA or (VB – VA) is positive.\n(b) A small negative charge will be attracted towards positive charge. The negative charge moves from higher potential energy to lower potential energy. Therefore the sign of potential energy difference of a small negative charge between Q and P is positive.\nSimilarly, (P.E.)A > (P.E.)B and hence sign of potential energy differences is positive.\n(c) In moving a small positive charge from Q to P, work has to be done by an external agency against the electric field. Therefore, work done by the field is negative.\n(d) In moving a small negative charge from B to A work has to be done by the external agency. It is positive.\n(e) Due to force of repulsion on the negative charge, velocity decreases and hence the kinetic energy decreases in going from B to A.",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electrostatic Potential",
+    "and Capacitance",
+    "59",
+    "EXAMPLE 2.2",
+    "EXAMPLE 2.3",
+    "Electric potential, equipotential surfaces:",
+    "http://video.mit.edu/watch/4-electrostatic-potential-elctric-energy-ev-conservative-field-",
+    "equipotential-sufaces-12584/",
+    "2022-23"
+  ],
+  "note": "Page opens mid Example 2.2 (previous_page_last_block was null, but the page plainly starts with the tail of Example 2.2's solution). The book prints capital-letter subscripts V_P, V_Q, V_A, V_B and (P.E.)_A, (P.E.)_B; Unicode has no subscript P/Q/A/B, so these are kept as in the text layer (VP, VQ, VB, VA, (P.E.)A, (P.E.)B). The inline stacked fraction 1/r in Solution (a) is written as 1/r. The margin web-resource link (Electric potential, equipotential surfaces + MIT video URL) and the PHYSICS logo are treated as margin furniture, not chapter prose."
+}

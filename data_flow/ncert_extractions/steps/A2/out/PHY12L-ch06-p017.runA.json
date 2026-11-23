@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [670, 300, 1225, 482],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "(b) The magnetic energy per unit volume is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [630, 522, 1492, 756],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "We have already obtained the relation for the electrostatic energy stored per unit volume in a parallel plate capacitor (refer to Chapter 2, Eq. 2.73),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [614, 862, 1492, 936],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "In both the cases energy is proportional to the square of the field strength. Equations (6.18) and (2.73) have been derived for special cases: a solenoid and a parallel plate capacitor, respectively. But they are general and valid for any region of space in which a magnetic field or/and an electric field exist.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Interactive animation on ac generator:\nhttp://micro.magnet.fsu.edu/electromag/java/generator/ac.html",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [205, 1250, 855, 1902],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.13 AC Generator"
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "6.8 AC GENERATOR"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The phenomenon of electromagnetic induction has been technologically exploited in many ways. An exceptionally important application is the generation of alternating currents (ac). The modern ac generator with a typical output capacity of 100 MW is a highly evolved machine. In this section, we shall describe the basic principles behind this machine. The Yugoslav inventor Nicola Tesla is credited with the development of the machine. As was pointed out in Section 6.3, one method to induce an emf or current in a loop is through a change in the loop’s orientation or a change in its effective area. As the coil rotates in a magnetic field B, the effective area of the loop (the face perpendicular to the field) is A cos θ, where θ is the angle between A and B. This method of producing a flux change is the principle of operation of a",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "170",
+    "EXAMPLE 6.9",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-way through the solution of Example 6.9 (a continuing chain of equalities, then part (b)), so first_block_continues_from_previous is set true. The Example 6.9 box ends on this page after the paragraph ending 'or/and an electric field exist.' The text layer's 'A cos q, where q' is the theta symbol lost by the layer; the image prints θ. Bold B, A and B in the last paragraph are vector notation and italic A, θ are scalar symbols, so neither is recorded in bold_terms/italic_terms. The vertical side-margin note (ac generator animation link) is kept as a box block; the PHYSICS logo beside it is decoration with no text-layer text."
+}

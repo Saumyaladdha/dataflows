@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [285, 210, 1435, 1400],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "contact with fluids, the force due to pressure of a fluid, the force due to surface tension of a liquid, and so on. There are also forces involving charged and magnetic bodies. In the microscopic domain again, we have electric and magnetic forces, nuclear forces involving protons and neutrons, interatomic and intermolecular forces, etc.  We shall get familiar with some of these forces in later parts of this course.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "A great insight of the twentieth century physics is that these different forces occurring in different contexts actually arise from only a small number of fundamental forces in nature. For example, the elastic spring force arises due to the net attraction/repulsion between the neighbouring atoms of the spring when the spring is elongated/compressed. This net attraction/repulsion can be traced to the (unbalanced) sum of electric forces between the charged constituents of the atoms.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "In principle, this means that the laws for ‘derived’ forces (such as spring force, friction) are not independent of the laws of fundamental forces in nature. The  origin of these derived forces is, however, very complex.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "At the present stage of our understanding, we know of four fundamental forces in nature, which are described in brief here :",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICAL WORLD",
+    "7",
+    "2022-23"
+  ],
+  "note": "Table 1.2 (title line 'Table 1.2 Link between technology and physics' plus the full two-column table) is deferred whole as one needs_special table block; its bbox covers the title and table. previous_page_last_block was null although this is page 7; the first prose block begins mid-sentence in lowercase ('contact with fluids, ...'), so it is judged to continue from the previous page. The page's reprint stamp is '2022-23' (not 2024-25). The last paragraph ends with 'here :' introducing the list of fundamental forces on the next page; it is not cut mid-sentence."
+}

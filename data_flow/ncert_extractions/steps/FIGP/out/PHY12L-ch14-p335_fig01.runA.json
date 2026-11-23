@@ -1,0 +1,76 @@
+{
+  "spec": {
+    "title": "(a) p-n junction diode under forward bias; (b) barrier potential curves 1, 2, 3",
+    "width": 410,
+    "height": 525,
+    "draw": [
+      {"kind": "line", "from": [12, 495], "to": [178, 495]},
+      {"kind": "battery", "id": "E", "from": [178, 495], "to": [212, 495], "plates": 2},
+      {"kind": "line", "from": [212, 495], "to": [400, 495]},
+      {"kind": "line", "from": [12, 495], "to": [12, 362]},
+      {"kind": "line", "from": [12, 362], "to": [50, 362]},
+      {"kind": "line", "from": [400, 495], "to": [400, 365]},
+      {"kind": "line", "from": [400, 365], "to": [358, 365]},
+      {"kind": "polygon", "points": [[50, 305], [358, 305], [358, 417], [50, 417]], "fill": "#d6eef9"},
+      {"kind": "polygon", "points": [[190, 305], [224, 305], [224, 417], [190, 417]], "fill": "#e6e6e6"},
+      {"kind": "line", "from": [50, 303], "to": [50, 420], "width": 3},
+      {"kind": "line", "from": [358, 303], "to": [358, 420], "width": 3},
+      {"kind": "line", "from": [190, 421], "to": [190, 445]},
+      {"kind": "line", "from": [224, 421], "to": [224, 445]},
+      {"kind": "line", "from": [125, 433], "to": [188, 433], "arrow": "end"},
+      {"kind": "line", "from": [290, 433], "to": [226, 433], "arrow": "end"},
+      {"kind": "label", "text": "W", "italic": true, "at": [207, 433]},
+      {"kind": "label", "text": "p", "at": [110, 362]},
+      {"kind": "label", "text": "n", "at": [296, 362]},
+
+      {"kind": "circle", "centre": [200, 398], "r": 6},
+      {"kind": "line", "from": [196, 398], "to": [204, 398]},
+      {"kind": "circle", "centre": [214, 398], "r": 6},
+      {"kind": "line", "from": [210, 398], "to": [218, 398]},
+      {"kind": "line", "from": [214, 394], "to": [214, 402]},
+
+      {"kind": "circle", "centre": [200, 380], "r": 6},
+      {"kind": "line", "from": [196, 380], "to": [204, 380]},
+      {"kind": "circle", "centre": [214, 380], "r": 6},
+      {"kind": "line", "from": [210, 380], "to": [218, 380]},
+      {"kind": "line", "from": [214, 376], "to": [214, 384]},
+
+      {"kind": "circle", "centre": [200, 362], "r": 6},
+      {"kind": "line", "from": [196, 362], "to": [204, 362]},
+      {"kind": "circle", "centre": [214, 362], "r": 6},
+      {"kind": "line", "from": [210, 362], "to": [218, 362]},
+      {"kind": "line", "from": [214, 358], "to": [214, 366]},
+
+      {"kind": "circle", "centre": [200, 343], "r": 6},
+      {"kind": "line", "from": [196, 343], "to": [204, 343]},
+      {"kind": "circle", "centre": [214, 343], "r": 6},
+      {"kind": "line", "from": [210, 343], "to": [218, 343]},
+      {"kind": "line", "from": [214, 339], "to": [214, 347]},
+
+      {"kind": "circle", "centre": [200, 324], "r": 6},
+      {"kind": "line", "from": [196, 324], "to": [204, 324]},
+      {"kind": "circle", "centre": [214, 324], "r": 6},
+      {"kind": "line", "from": [210, 324], "to": [218, 324]},
+      {"kind": "line", "from": [214, 320], "to": [214, 328]},
+
+      {"kind": "label", "text": "(a)", "at": [200, 229]},
+
+      {"kind": "line", "from": [52, 58], "to": [165, 58]},
+      {"kind": "curve", "points": [[165, 58], [178, 60], [186, 72], [196, 105], [206, 145], [216, 172], [228, 183], [240, 185], [358, 185]]},
+      {"kind": "curve", "points": [[165, 58], [182, 60], [192, 72], [202, 100], [212, 135], [222, 158], [234, 166], [246, 167], [358, 167]]},
+      {"kind": "curve", "points": [[165, 58], [188, 60], [198, 72], [208, 96], [218, 117], [228, 131], [240, 136], [252, 137], [358, 137]]},
+      {"kind": "line", "from": [105, 185], "to": [225, 185]},
+      {"kind": "line", "from": [137, 185], "to": [137, 58], "arrow": "both"},
+      {"kind": "label", "text": "V", "sub": "0", "italic": true, "at": [103, 115]},
+      {"kind": "label", "text": "1", "at": [377, 185]},
+      {"kind": "label", "text": "2", "at": [377, 165]},
+      {"kind": "label", "text": "3", "at": [377, 135]},
+      {"kind": "label", "text": "(b)", "at": [204, 20]}
+    ],
+    "angles_claimed": [],
+    "netlist": [{"id": "E", "between": ["a", "b"]}]
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty (no text layer in the figure box); labels copied from the image."
+}

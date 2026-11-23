@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "title": "Displacement y of one string element against time t: a sine curve of amplitude a and period T",
+    "width": 602,
+    "height": 305,
+    "draw": [
+      {"kind": "line", "from": [14, 152], "to": [570, 152], "colour": "blue"},
+      {"kind": "line", "from": [105, 42], "to": [105, 291]},
+      {"kind": "curve", "points": [[12, 238.0], [22, 250.0], [32, 258.5], [42, 260.0], [52, 255.0], [62, 243.5], [72, 227.0], [82, 206.5], [92, 183.5], [102, 161.5], [112, 134.5], [122, 109.0], [132, 88.5], [142, 72.0], [152, 59.5], [162, 51.0], [172, 45.5], [182, 44.0], [192, 45.5], [202, 50.0], [212, 58.0], [222, 69.0], [232, 85.5], [242, 101.5], [252, 122.5], [262, 149.0], [272, 178.5], [282, 205.0], [292, 226.5], [302, 244.0], [312, 255.5], [322, 261.5], [332, 261.5], [342, 256.5], [352, 247.0], [362, 233.5], [372, 216.5], [382, 196.0], [392, 173.5], [402, 149.0], [412, 123.5], [422, 101.0], [432, 82.0], [442, 66.5], [452, 54.5], [462, 47.0], [472, 44.0], [482, 46.5], [492, 53.0], [502, 65.0], [512, 81.0], [522, 98.5], [532, 123.5], [542, 144.5], [552, 170.5], [562, 192.0], [570, 204.5]], "width": 3, "colour": "blue"},
+      {"kind": "dot", "centre": [234, 87], "r": 5, "colour": "blue"},
+      {"kind": "dot", "centre": [517, 93], "r": 5, "colour": "blue"},
+      {"kind": "line", "from": [331, 152], "to": [331, 257], "arrow": "both"},
+      {"kind": "line", "from": [233, 26], "to": [355, 26], "arrow": "start"},
+      {"kind": "line", "from": [387, 26], "to": [508, 26], "arrow": "end"},
+      {"kind": "label", "text": "y", "italic": true, "at": [104, 285]},
+      {"kind": "label", "text": "t", "italic": true, "at": [585, 152]},
+      {"kind": "label", "text": "a", "italic": true, "at": [314, 203]},
+      {"kind": "label", "text": "T", "italic": true, "at": [371, 25]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Curve sampled from the printed sine curve (amplitude a, period T). The book prints the curve, the t axis and the two marked points in blue (the PDF strokes them in colour), so they carry colour blue; without it the check counted them as unprinted. printed_text is empty: y, t, a, T are drawn as outlined glyphs in the PDF; kept as labels since the check did not flag them."
+}

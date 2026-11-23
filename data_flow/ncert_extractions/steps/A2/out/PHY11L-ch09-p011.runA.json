@@ -1,0 +1,122 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [302, 259, 1620, 605],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig 9.11 (a) Fluid streaming past a static sphere. (b) Streamlines for a fluid around a sphere spinning  clockwise.\n(c) Air flowing past an aerofoil."
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Example 9.7 A fully loaded Boeing aircraft has a mass of 3.3 × 10⁵ kg. Its total wing area is 500 m². It is in level flight with a speed of 960 km/h. (a) Estimate the pressure difference between the lower and upper surfaces of the wings (b) Estimate the fractional increase in the speed of the air on the upper surface of the wing relative to the lower surface. [The density of air is ρ = 1.2 kg m⁻³]",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 9.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Answer (a) The weight of the Boeing aircraft is balanced by the upward force due to the pressure difference",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [302, 1290, 843, 1426],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(b) We ignore the small height difference between the top and bottom sides in Eq. (9.12). The pressure difference between them is then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [335, 1593, 540, 1652],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where v₂ is the speed of air over the upper surface and v₁ is the speed under the bottom surface.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [335, 1787, 594, 1863],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Taking the average speed",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1015, 734, 1555, 778],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1015, 832, 1361, 907],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The speed above the wing needs to be only 8 % higher than that below.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "heading",
+      "text": "9.5 VISCOSITY"
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Most of the fluids are not ideal ones and offer some resistance to motion. This resistance to fluid motion is like an internal friction analogous to friction when a solid moves on a surface. It is called  viscosity. This force exists when there is relative motion between layers of the liquid. Suppose we consider a fluid  like oil  enclosed between two glass plates as shown in Fig. 9.12 (a). The bottom plate is fixed while the top plate is moved with a constant velocity v relative to the fixed plate. If oil is replaced by honey, a greater force is required to move the plate with the same velocity. Hence we say that honey is more viscous than oil. The fluid in contact with a surface has the same velocity as that of the surfaces. Hence, the layer of the liquid in contact with top surface moves with a velocity v and the layer of the liquid in contact with the fixed surface is stationary. The velocities of layers increase uniformly from bottom (zero velocity) to the top layer (velocity v). For any layer of liquid, its upper layer pulls it forward while lower layer pulls it backward. This results in force between the layers. This",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "190",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although page is 11; page opens with Fig 9.11 and a new Example 9.7, so no continuation. The bold 'v' in the viscosity paragraph is vector notation and is not listed in bold_terms. Display equations (Delta P x A lines, Delta P = rho/2(v2^2 - v1^2), (v2 - v1) = 2 Delta P / rho(v2 + v1), v_av line, (v2 - v1)/v_av approx 0.08) deferred as needs_special. Decorative triangle markers omitted."
+}

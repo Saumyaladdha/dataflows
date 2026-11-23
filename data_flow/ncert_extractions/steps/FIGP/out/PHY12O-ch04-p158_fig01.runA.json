@@ -1,0 +1,61 @@
+{
+  "spec": {
+    "title": "Rectangular loop ABCD between magnet poles N and S, (a) perspective and (b) top view with forces F1 and F2",
+    "width": 620,
+    "height": 790,
+    "draw": [
+      {"kind": "polygon", "points": [[12, 543], [140, 543], [198, 748], [70, 748]], "fill": "#e6e6e6"},
+      {"kind": "polygon", "points": [[420, 543], [548, 543], [606, 748], [478, 748]], "fill": "#e6e6e6"},
+      {"kind": "label", "text": "N", "italic": true, "at": [90, 645]},
+      {"kind": "label", "text": "S", "italic": true, "at": [510, 645]},
+
+      {"kind": "line", "from": [198, 552], "to": [245, 693], "arrow": "mid"},
+      {"kind": "line", "from": [245, 693], "to": [398, 762], "arrow": "mid"},
+      {"kind": "line", "from": [398, 762], "to": [352, 620], "arrow": "mid"},
+      {"kind": "line", "from": [352, 620], "to": [297, 593]},
+      {"kind": "line", "from": [297, 593], "to": [293, 568], "arrow": "mid"},
+      {"kind": "line", "from": [198, 552], "to": [265, 582]},
+      {"kind": "line", "from": [262, 562], "to": [265, 582], "arrow": "mid"},
+      {"kind": "label", "text": "A", "at": [196, 535]},
+      {"kind": "label", "text": "B", "at": [242, 712]},
+      {"kind": "label", "text": "C", "at": [410, 772]},
+      {"kind": "label", "text": "D", "at": [366, 610]},
+      {"kind": "label", "text": "I", "at": [232, 613]},
+      {"kind": "label", "text": "I", "at": [372, 717]},
+
+      {"kind": "line", "from": [290, 650], "to": [385, 650], "arrow": "end"},
+      {"kind": "label", "text": "B", "at": [395, 665]},
+      {"kind": "line", "from": [290, 650], "to": [347.55, 623.16], "arrow": "end"},
+      {"kind": "label", "text": "m", "at": [322, 620]},
+      {"kind": "angle", "vertex": [290, 650], "r": 22, "from_deg": -25, "to_deg": 0},
+      {"kind": "label", "text": "θ", "italic": true, "at": [322, 643]},
+      {"kind": "label", "text": "(a)", "at": [285, 478]},
+
+      {"kind": "line", "from": [232, 230.95], "to": [368, 294.37]},
+      {"kind": "line", "from": [232, 230.95], "to": [232, 85], "arrow": "end"},
+      {"kind": "line", "from": [368, 294.37], "to": [368, 440], "arrow": "end"},
+      {"kind": "label", "text": "F", "sub": "1", "at": [232, 65]},
+      {"kind": "label", "text": "F", "sub": "2", "at": [392, 435]},
+      {"kind": "line", "from": [232, 258], "to": [290, 258], "dashed": true},
+      {"kind": "line", "from": [232, 258], "to": [232, 230.95], "dashed": true},
+      {"kind": "line", "from": [368, 258], "to": [368, 294.37], "dashed": true},
+      {"kind": "line", "from": [290, 258], "to": [378, 258], "arrow": "end"},
+      {"kind": "label", "text": "B", "at": [397, 255]},
+      {"kind": "line", "from": [290, 258], "to": [342.98, 229.83], "arrow": "end"},
+      {"kind": "label", "text": "m", "at": [360, 226]},
+      {"kind": "angle", "vertex": [290, 258], "r": 22, "from_deg": -28, "to_deg": 0},
+      {"kind": "label", "text": "θ", "italic": true, "at": [328, 250]},
+      {"kind": "label", "text": "a/2 sinθ", "at": [255, 268]},
+      {"kind": "label", "text": "a/2", "at": [330, 292]},
+      {"kind": "label", "text": "a/2", "at": [264, 228]},
+      {"kind": "label", "text": "(b)", "at": [285, 22]}
+    ],
+    "angles_claimed": [
+      {"degrees": 25, "vertex": [290, 650], "ray_to": [347.55, 623.16], "measured_from": [385, 650]},
+      {"degrees": 28, "vertex": [290, 258], "ray_to": [342.98, 229.83], "measured_from": [378, 258]}
+    ]
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty; labels copied from the image. The angle theta is arbitrary in the print; 25 deg (a) and 28 deg (b) are the printed slopes of m. Dashed guides in (b) are printed in blue; drawn black dashed. Magnet poles N and S drawn as grey-filled parallelograms."
+}

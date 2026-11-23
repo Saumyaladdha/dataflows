@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "When the induced emf is non-zero, the current I is (in magnitude)",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 354, 371, 420],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [360, 425, 970, 1461],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "(b)\nFIGURE 6.12"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The force required to keep the arm PQ in constant motion is I lB. Its direction is to the left. In magnitude",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 1608, 578, 1711],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The Joule heating loss is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 1755, 594, 1924],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "One obtains similar expressions for the inward motion from x = 2b to x = 0. One can appreciate the whole process by examining the sketch of various quantities displayed in Fig. 6.12(b).",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "217",
+    "EXAMPLE 6.8",
+    "2022-23"
+  ],
+  "note": "Whole page is the continuation of the Example 6.8 box (side tab 'EXAMPLE 6.8' removed as furniture); previous_page_last_block is null but the page opens mid-example, so first block is marked as continuing. The example appears to end on this page with 'Fig. 6.12(b).'. Equations (I = Blv/r; F piecewise; P_J = I²r piecewise) and Figure 6.12(b) (flux/EMF/force/power vs x sketch) deferred to A2S."
+}

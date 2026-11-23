@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [356, 205, 940, 238], "text": ""},
+    {"n": 2, "kind": "paragraph", "text": "Since the motion has a period T, x (t) is equal to x (t + T). That is,", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [356, 351, 940, 389], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "Now the cosine function is periodic with period 2π, i.e., it first repeats itself when the argument changes by 2π. Therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [324, 529, 940, 567], "text": ""},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [297, 599, 940, 637], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "ω is called the angular frequency of SHM. Its S.I. unit is radians per second. Since the frequency of oscillations is simply 1/T, ω is 2π times the frequency of oscillation. Two simple harmonic motions may have the same A and φ, but different ω, as seen in Fig. 13.8. In this plot the curve (b) has half the period and twice the frequency of the curve (a).", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "figure", "needs_special": true, "bbox": [297, 1020, 940, 1328], "text": ""},
+    {"n": 9, "kind": "figure_caption", "text": "Fig. 13.8 Plots of Eq. (13.4) for φ = 0 for two different periods."},
+    {"n": 10, "kind": "box", "text": "Example 13.3 Which of the following functions of time represent (a) simple harmonic motion and (b) periodic but not simple harmonic? Give the period for each case.\n(1) sin ωt – cos ωt\n(2) sin² ωt", "bold_terms": ["Example 13.3"], "italic_terms": []},
+    {"n": 11, "kind": "box", "text": "Answer\n(a) sin ωt – cos ωt\n= sin ωt – sin (π/2 – ωt)\n= 2 cos (π/4) sin (ωt – π/4)\n= √2 sin (ωt – π/4)", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 12, "kind": "box", "text": "This function represents a simple harmonic motion having a period T = 2π/ω and a phase angle (–π/4) or (7π/4)\n(b) sin² ωt\n= ½ – ½ cos 2 ωt\nThe function is periodic having a period T = π/ω. It also represents a harmonic motion with the point of equilibrium occurring at ½ instead of zero.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "heading", "text": "13.4 SIMPLE HARMONIC MOTION AND UNIFORM CIRCULAR MOTION"},
+    {"n": 14, "kind": "paragraph", "text": "In this section, we show that the projection of uniform circular motion on a diameter of the circle follows simple harmonic motion. A simple experiment (Fig. 13.9) helps us visualise this connection. Tie a ball to the end of a string and make it move in a horizontal plane about a fixed point with a constant angular speed. The ball would then perform a uniform circular motion in the horizontal plane. Observe the ball sideways or from the front, fixing your attention in the plane of motion. The ball will appear to execute to and fro motion along a horizontal line with the point of rotation as the midpoint. You could alternatively observe the shadow of the ball on a wall which is perpendicular to the plane of the circle. In this process what we are observing is the motion of the ball on a diameter of the circle normal to the direction of viewing.", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "figure", "needs_special": true, "bbox": [1004, 1253, 1593, 1534], "text": ""},
+    {"n": 16, "kind": "figure_caption", "text": "Fig. 13.9 Circular motion of a ball in a plane viewed edge-on is SHM."},
+    {"n": 17, "kind": "paragraph", "text": "Fig. 13.10 describes the same situation mathematically. Suppose a particle P is moving uniformly on a circle of radius A with angular speed ω. The sense of rotation is anticlockwise. The initial position vector of the particle, i.e., the vector OP at t = 0 makes an angle of φ with the positive direction of x-axis. In time t, it will cover a further angle ωt and its position vector", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "264",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 6, so continuation from the previous page could not be judged; the page opens with display equation (13.5), which may complete a sentence from page 5. Equations (13.5), (13.6), the unnumbered omega(t+T) line and (13.7) (including its 'that is' lead-in) deferred as needs_special. Example 13.3 split into question box, its Answer (left column) and the answer's continuation (right column top). Vector OP is printed bold with an overbar; written as plain OP. End-of-example marker and example arrow glyphs omitted."
+}

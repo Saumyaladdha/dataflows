@@ -1,0 +1,90 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "charge on each capacitor is then Q′ = CV′. By charge conservation, Q′ = Q/2. This implies V′ = V/2. The total energy of the system is",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [400, 430, 910, 500],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Thus in going from (a) to (b), though no charge is lost; the final energy is only half the initial energy. Where has the remaining energy gone?\nThere is a transient period before the system settles to the situation (b). During this period, a transient current flows from the first capacitor to the second. Energy is lost during this time in the form of heat and electromagnetic radiation.",
+      "bold_terms": [],
+      "italic_terms": ["Where has the remaining energy gone"]
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "1. Electrostatic force is a conservative force. Work done by an external force (equal and opposite to the electrostatic force) in bringing a charge q from a point R to a point P is q(VP–VR), which is the difference in potential energy of charge q between the final and initial points.\n2. Potential at a point is the work done per unit charge (by an external agency) in bringing a charge from infinity to that point. Potential at a point is arbitrary to within an additive constant, since it is the potential difference between two points which is physically significant. If potential at infinity is chosen to be zero; potential at a point with position vector r due to a point charge Q placed at the origin is given is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [248, 1272, 435, 1346],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "3. The electrostatic potential at a point with position vector r due to a point dipole of dipole moment p placed at the origin is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [248, 1440, 450, 1516],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "list",
+      "text": "The result is true also for a dipole (with charges –q and q separated by 2a) for r >> a.\n4. For a charge configuration q₁, q₂, ..., qₙ with position vectors r₁, r₂, ... rₙ, the potential at a point P is given by the superposition principle",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [248, 1682, 605, 1760],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "list",
+      "text": "where r1P is the distance between q₁ and P, as and so on.\n5. An equipotential surface is a surface over which potential has a constant value. For a point charge, concentric spheres centred at a location of the charge are equipotential surfaces. The electric field E at a point is perpendicular to the equipotential surface through the point. E is in the direction of the steepest decrease of potential.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electrostatic Potential",
+    "and Capacitance",
+    "EXAMPLE 2.10",
+    "83",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-Example 2.10 (\"charge on each capacitor is then Q′ = CV′\"), so the first block is marked as continuing. The inline energy expression (= 2 × ½ Q′V′ = ¼ QV = 2.25 × 10⁻⁶ J) is deferred as an equation. The book prints V with subscripts P and R in \"q(VP–VR)\", and r with subscript 1P in \"r1P\". Unicode has no subscript capital P or R, so these are kept as the text layer gives them. The SUMMARY list continues on the next page, so last_block_continues_on_next is true. \"given is given by\" and \"as and so on\" are the book's own misprints and are kept. Bold single-letter vectors (r, p, E, r₁…) are excluded from bold_terms by rule. The 'EXAMPLE 2.10' side tab is removed as furniture."
+}

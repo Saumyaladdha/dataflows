@@ -1,0 +1,138 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Now, let us recollect Experiment 6.3 in Section 6.2. In that experiment, emf is induced in coil C₁ wherever there was any change in current through coil C₂. Let Φ₁ be the flux through coil C₁ (say of N₁ turns) when current in coil C₂ is I₂.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Then, from Eq. (6.9), we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 468, 732, 505],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "For currents varrying with time,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 548, 832, 636],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Since induced emf in coil C₁ is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 685, 780, 773],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We get,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 823, 752, 903],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "It shows that varying current in a coil can induce emf in a neighbouring coil. The magnitude of the induced emf depends upon the rate of change of current and mutual inductance of the two coils.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "6.9.2  Self-inductance"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "In the previous sub-section, we considered the flux in one solenoid due to the current in the other.  It is also possible that emf is induced in a single isolated coil due to change of flux through the coil by means of varying the current through the same coil. This phenomenon is called self-induction. In this case, flux linkage through a coil of N turns is proportional to the current through the coil and is expressed as",
+      "bold_terms": [],
+      "italic_terms": ["self-induction"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1305, 1538, 1400],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "where constant of proportionality L is called self-inductance of the coil. It is also called the coefficient of self-induction of the coil. When the current is varied, the flux linked with the coil also changes and an emf is induced in the coil. Using Eq. (6.15), the induced emf is given by",
+      "bold_terms": [],
+      "italic_terms": ["self-inductance", "coefficient of self-induction"]
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1556, 1538, 1738],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Thus, the self-induced emf always opposes any change  (increase or decrease) of current in the coil.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "It is possible to calculate the self-inductance for circuits with simple geometries. Let us calculate the self-inductance of a long solenoid of cross-sectional area A and length l, having n turns per unit length. The magnetic field due to a current I flowing in the solenoid is B = µ₀ n I  (neglecting edge effects, as before). The total flux linked with the solenoid is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 2000, 862, 2048],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "222",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null; page opens with a new indented paragraph, so no continuation from previous. Page ends on the displayed equation NΦ_B = (nl)(µ₀nI)(A), whose derivation (and the sentence it completes) appears to continue on the next page, so last_block_continues_on_next is true. 'varrying' is a misprint kept as printed. Diagonal '© NCERT not to be republished' watermark ignored (not in text layer)."
+}

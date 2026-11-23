@@ -1,0 +1,85 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "drift velocity vd (see Chapter 3). In the presence of an external magnetic field B, the force on these carriers is:",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 380, 822, 426],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "where q is the value of the charge on a carrier. Now nq vd is the current density j and |(nq vd)|A is the current I (see Chapter 3 for the discussion of current and current density). Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 539, 1535, 622],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where l is a vector of magnitude l, the length of the rod, and with a direction identical to the current I. Note that the current I is not a vector. In the last step leading to Eq. (4.4), we have transferred the vector sign from j to l.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Equation (4.4) holds for a straight rod. In this equation, B is the external magnetic field. It is not the field produced by the current-carrying rod. If the wire has an arbitrary shape we can calculate the Lorentz force on it by considering it as a collection of linear strips dlⱼ and summing",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 880, 790, 955],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "This summation can be converted to an integral in most cases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "ON PERMITTIVITY AND PERMEABILITY\nIn the universal law of gravitation, we say that any two point masses exert a force on each other which is proportional to the product of the masses m₁, m₂ and inversely proportional to the square of the distance r between them. We write it as F = Gm₁m₂/r² where G is the universal constant of gravitation. Similarly, in Coulomb’s law of electrostatics we write the force between two point charges q₁, q₂, separated by a distance r as F = kq₁q₂/r² where k is a constant of proportionality. In SI units, k is taken as 1/4πε where ε is the permittivity of the medium. Also in magnetism, we get another constant, which in SI units, is taken as µ/4π where µ is the permeability of the medium.\nAlthough G, ε and µ arise as proportionality constants, there is a difference between gravitational force and electromagnetic force. While the gravitational force does not depend on the intervening medium, the electromagnetic force depends on the medium between the two charges or magnets. Hence, while G is a universal constant, ε and µ depend on the medium. They have different values for different media. The product εµ turns out to be related to the speed v of electromagnetic radiation in the medium through εµ =1/ v².\nElectric permittivity ε is a physical quantity that describes how an electric field affects and is affected by a medium. It is determined by the ability of a material to polarise in response to an applied field, and thereby to cancel, partially, the field inside the material. Similarly, magnetic permeability µ is the ability of a substance to acquire magnetisation in magnetic fields. It is a measure of the extent to which magnetic field can penetrate matter.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Example 4.1 A straight wire of mass 200 g and length 1.5 m carries a current of 2 A. It is suspended in mid-air by a uniform horizontal magnetic field B (Fig. 4.3). What is the magnitude of the magnetic field?",
+      "continues_on_next": true,
+      "bold_terms": ["Example 4.1"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "136",
+    "EXAMPLE 4.1",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 5; the page plainly opens mid-sentence ('drift velocity vd ...'), so first block is marked as continuing. Subscript d on vd has no Unicode subscript character, kept as 'vd'; subscript j on dl written as 'dlⱼ'. The three display equations (F = (nlA)q vd × B; Eq. 4.4; F = Σj Idlj × B) are deferred to A2S. Example 4.1 box ends with the question; its solution (and Fig. 4.3) continue on the next page. The vertical 'EXAMPLE 4.1' side tab is margin furniture."
+}

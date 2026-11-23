@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Now, let us calculate the strength of the magnetic field. It is",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [610, 349, 1145, 428],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Again, since the field in the light beam is sinusoidal, the peak magnetic field is B₀ = √2 Bᵣₘₛ = 1.4 × 10⁻⁸ T. Note that although the energy in the magnetic field is equal to the energy in the electric field, the magnetic field strength is evidently very weak.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "8.4 ELECTROMAGNETIC SPECTRUM"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "At the time Maxwell predicted the existence of electromagnetic waves, the only familiar electromagnetic waves were the visible light waves. The existence of ultraviolet and infrared waves was barely established. By the end of the nineteenth century, X-rays and gamma rays had also been discovered.  We now know that, electromagnetic waves include visible light waves, X-rays, gamma rays, radio waves, microwaves, ultraviolet and infrared waves. The classification of em waves according to frequency is the electromagnetic spectrum (Fig. 8.5). There is no sharp division between one kind of wave and the next. The classification is based roughly on how the waves are produced and/or detected.",
+      "bold_terms": [],
+      "italic_terms": ["There is no sharp division between one kind of wave and the next"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [534, 1025, 1537, 1951],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 8.5 The electromagnetic spectrum, with common names for various part of it. The various regions do not have sharply defined boundaries."
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Electromagnetic spectrum\nhttp://www.fnal.gov/pub/inquiring/more/light\nhttp://imagine.gsfc.nasa.gov/docs/science/",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "280",
+    "EXAMPLE 8.5",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the Example 8.5 box (previous_page_last_block is null, but the box clearly continues from the previous page), so block 1 is marked continues_from_previous. The B_rms equation is deferred as needs_special; the inline 'B₀ = √2 Bᵣₘₛ' keeps the radical that the text layer drops. 'EXAMPLE 8.5' is the box's vertical side tab, removed as margin furniture. Block 8 is the vertical margin web-link sidebar printed left of the paragraph (the PHYSICS logo beside it is decoration and omitted). The reprint stamp on this page reads '2022-23'."
+}

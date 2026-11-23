@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "SUMMARY",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "1. Mechanical waves can exist in material media and are governed by Newton’s Laws.\n2. Transverse waves are waves in which the particles of the medium oscillate perpendicular to the direction of wave propagation.\n3. Longitudinal waves are waves in which the particles of the medium oscillate along the direction of wave propagation.\n4. Progressive wave is a wave that moves from one point of medium to another.\n5. The displacement in a sinusoidal wave propagating in the positive x direction is given by\ny (x, t) = a sin (kx – ωt + φ)\nwhere a is the amplitude of the wave, k is the angular wave number, ω is the angular frequency, (kx – ωt + φ) is the phase, and φ is the phase constant or phase angle.\n6. Wavelength λ of a progressive wave is the distance between two consecutive points of the same phase at a given time. In a stationary wave, it is twice the distance between two  consecutive nodes or antinodes.\n7. Period T of oscillation of a wave is defined as the time any element of the medium takes to move through one complete oscillation. It is related to the angular frequency ω through the relation",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["Mechanical waves", "Transverse waves", "Longitudinal waves", "Progressive wave", "The displacement", "a is the", "ω is the", "is the", "and φ is the", "Wavelength", "Period", "angular frequency"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [432, 930, 530, 1006],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "8. Frequency v of a wave is defined as 1/T and is related to angular frequency by",
+      "bold_terms": [],
+      "italic_terms": ["Frequency"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [438, 1082, 541, 1158],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "9. Speed of a progressive wave is given by",
+      "bold_terms": [],
+      "italic_terms": ["Speed"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [855, 1179, 1039, 1244],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "10. The speed of a transverse wave on a stretched string is set by the properties of the string. The speed on a string with tension T and linear mass density µ is",
+      "bold_terms": [],
+      "italic_terms": ["The speed of a transverse wave"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [433, 1333, 530, 1417],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "11. Sound waves are longitudinal mechanical waves that can travel through solids, liquids, or gases. The speed v of sound wave in a fluid having bulk modulus B and density ρ is",
+      "bold_terms": [],
+      "italic_terms": ["Sound waves", "bulk modulus"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [433, 1515, 530, 1601],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "The speed of longitudinal waves in a metallic bar is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [433, 1661, 530, 1744],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "For  gases,  since B = γP, the speed of sound is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [433, 1801, 536, 1888],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WAVES",
+    "295",
+    "2024-25"
+  ],
+  "note": "Whole page is the chapter SUMMARY box (items 1-11); its text is split into box blocks around the display equations, which are deferred as equation blocks (n=3 T = 2π/ω, n=5 ν = ω/2π, n=7 inline v = ω/k = λ/T = λν in item 9, n=9/11/13/15 square-root speed formulas). Item 5's simple inline equation y (x, t) = a sin (kx – ωt + φ) is kept in the text. Item 8's symbol after 'Frequency' is copied as 'v' from the text layer; the printed glyph appears to be Greek nu (ν). Several short phrases in item 5 ('a is the', 'ω is the', 'is the', 'and φ is the') are printed in italic and recorded as italic_terms as printed. previous_page_last_block was null although page is 18; the page opens with a fresh SUMMARY heading so no continuation. The summary box closes with padding before the footer; whether further summary items follow on the next page cannot be seen from this page, so last_block_continues_on_next is false."
+}

@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "phenomenon of echo is an example of reflection by a rigid boundary. If the boundary is not completely rigid or is an interface between two different elastic media, the situation is some what complicated. A part of the incident wave is reflected and a part is transmitted into the second medium. If a wave is incident obliquely on the boundary between two different media the transmitted wave is called the refracted wave. The incident and refracted waves obey Snell’s law of refraction, and the incident and reflected waves obey the usual laws of reflection.",
+      "continues_from_previous": true,
+      "bold_terms": ["refracted wave"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Fig. 14.11 shows a pulse travelling along a stretched string and being reflected by the boundary. Assuming there is no absorption of energy by the boundary, the reflected wave has the same shape as the incident pulse but it suffers a phase change of π or 180° on reflection. This is because the boundary is rigid and the disturbance must have zero displacement at all times at the boundary. By the principle of superposition, this is possible only if the reflected and incident waves differ by a phase of π, so that the resultant displacement is zero. This reasoning is based on boundary condition on a rigid wall. We can arrive at the same conclusion dynamically also. As the pulse arrives at the wall, it exerts a force on the wall. By Newton’s Third Law, the wall exerts an equal and opposite force on the string generating a reflected pulse that differs by a phase of π.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [232, 1301, 805, 1858],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 14.11 Reflection of a pulse meeting a rigid boundary."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "If on the other hand, the boundary point is not rigid but completely free to move (such as in the case of a string tied to a freely moving ring on a rod), the reflected pulse has the same phase and amplitude (assuming no energy dissipation) as the incident pulse. The net maximum displacement at the boundary is then twice the amplitude of each pulse. An example of non- rigid boundary is the open end of an organ pipe.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "To summarise, a travelling wave or pulse suffers a phase change of π on reflection at a rigid boundary and no phase change on reflection at an open boundary. To put this mathematically, let the incident travelling wave be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [918, 718, 1253, 761],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "At a rigid boundary, the reflected wave is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [913, 842, 1517, 907],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "At an open boundary, the reflected wave is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [913, 972, 1517, 1042],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Clearly, at the rigid boundary, y = y₂ + yᵣ = 0 at all times.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "14.6.1 Standing Waves and Normal Modes"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "We considered above reflection at one boundary. But there are familiar situations (a string fixed at either end or an air column in a pipe with either end closed) in which reflection takes place at two or more boundaries. In a string, for example, a wave travelling in one direction will get reflected at one end, which in turn will travel and get reflected from the other end. This will go on until there is a steady wave pattern set up on the string. Such wave patterns are called standing waves or stationary waves. To see this mathematically, consider a wave travelling along the positive direction of x-axis and a reflected wave of the same amplitude and wavelength in the negative direction of x-axis. From Eqs. (14.2) and (14.4), with φ = 0, we get:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [913, 1723, 1231, 1825],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "The resultant wave on the string is, according to the principle of superposition:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [913, 1895, 1253, 1939],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WAVES",
+    "289",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although page is 12; the page visibly opens mid-sentence ('phenomenon of echo ...') so first block is marked as continuing. Page prints '180' with a raised zero (text layer '1800'); written as 180° per the degree-sign rule. The incident-wave equation (n=7) prints y₂(x,t) for the incident wave, as in the book. The inline 'y = y₂ + yᵣ = 0' was transcribed from the image (text layer scrambles it). Page ends on the complete display equation y(x, t) = y1(x, t) + y2(x, t); the derivation likely continues on the next page but the printed equation itself is complete, so last_block_continues_on_next is false. Bboxes are in original 1825x2164 image pixels."
+}

@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 9.1 Suppose that the lower half of the concave mirror’s reflecting surface in Fig. 9.5 is covered with an opaque (non-reflective) material. What effect will this have on the image of an object placed in front of the mirror?\nSolution You may think that the image will now show only half of the object, but taking the laws of reflection to be true for all points of the remaining part of the mirror, the image will be that of the whole object. However, as the area of the reflecting surface has been reduced, the intensity of the image will be low (in this case, half).",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 9.1", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 9.2 A mobile phone lies along the principal axis of a concave mirror, as shown in Fig. 9.7. Show by suitable diagram, the formation of its image. Explain why the magnification is not uniform. Will the distortion of image depend on the location of the phone with respect to the mirror?",
+      "bold_terms": ["Example 9.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [325, 845, 1083, 1202],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.7"
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Solution\nThe ray diagram for the formation of the image of the phone is shown in Fig. 9.7. The image of the part which is on the plane perpendicular to principal axis will be on the same plane. It will be of the same size, i.e., B′C = BC. You can yourself realise why the image is distorted.",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 9.3 An object is placed at (i) 10 cm, (ii) 5 cm in front of a concave mirror of radius of curvature 15 cm. Find the position, nature, and magnification of the image in each case.\nSolution\nThe focal length f = –15/2 cm = –7.5 cm\n(i) The object distance u = –10 cm. Then Eq. (9.7) gives",
+      "bold_terms": ["Example 9.3", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [249, 1700, 964, 1863],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "The image is 30 cm from the mirror on the same side as the object.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [271, 1912, 823, 1982],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "The image is magnified, real and inverted.",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "315",
+    "EXAMPLE 9.3",
+    "EXAMPLE 9.2",
+    "EXAMPLE 9.1",
+    "2022-23"
+  ],
+  "note": "Example 9.3 box continues on the next page (part (ii) not yet solved on this page). Block 9 is the line 'Also, magnification m = –v/u = –(–30)/(–10) = –3', deferred whole as an equation. Block 7 covers both the 1/v + 1/–10 = 1/–7.5 line and the 'or v = 10×7.5/–2.5 = – 30 cm' line."
+}

@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [305, 223, 937, 316], "text": ""},
+    {"n": 2, "kind": "paragraph", "text": "Now, since g, θₒ and vₒ are constants, Eq. (4.40) is of the form y = a x + b x², in which a and b are constants.  This is the equation of a parabola, i.e. the path of the projectile is a parabola (Fig. 4.18).", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "figure", "needs_special": true, "bbox": [316, 523, 927, 1052], "text": ""},
+    {"n": 4, "kind": "figure_caption", "text": "Fig. 4.18 The path of a projectile is a parabola."},
+    {"n": 5, "kind": "heading", "text": "Time of maximum height"},
+    {"n": 6, "kind": "paragraph", "text": "How much time does the projectile take to reach the maximum height ?  Let this time be denoted by tₘ.  Since at this point, vy= 0, we have from Eq. (4.39):", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [305, 1324, 937, 1401], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "The total time Tf during which the projectile is in flight can be obtained by putting y = 0 in Eq. (4.38). We get :", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [370, 1520, 937, 1564], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "Tf is known as the time of flight of the projectile. We note that Tf = 2 tₘ , which is expected because of the symmetry of the parabolic path.", "bold_terms": ["time of flight"], "italic_terms": []},
+    {"n": 11, "kind": "heading", "text": "Maximum height of a projectile"},
+    {"n": 12, "kind": "paragraph", "text": "The maximum height hₘ reached by the projectile can be calculated by substituting t = tₘ in Eq. (4.38) :", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [332, 1842, 937, 1940], "text": ""},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [986, 223, 1624, 316], "text": ""},
+    {"n": 15, "kind": "heading", "text": "Horizontal range of a projectile"},
+    {"n": 16, "kind": "paragraph", "text": "The horizontal distance travelled by a projectile from its initial position (x = y = 0) to the position where it passes y = 0 during its fall is called the horizontal range, R. It is the distance travelled during the time of flight Tf . Therefore, the range R is", "bold_terms": ["horizontal range"], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [986, 572, 1624, 768], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "Equation (4.43a) shows that for a given projection velocity vₒ , R is maximum when sin 2θ₀ is maximum, i.e., when θ₀ = 45°.", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "paragraph", "text": "The maximum horizontal range is, therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [1063, 932, 1624, 1014], "text": ""},
+    {"n": 21, "kind": "box", "text": "Example 4.7 Galileo, in his book Two new sciences, stated that “for elevations which exceed or fall short of 45° by equal amounts, the ranges are equal”. Prove this statement.", "bold_terms": ["Example 4.7", "Two new sciences"], "italic_terms": []},
+    {"n": 22, "kind": "paragraph", "text": "Answer  For a projectile launched with velocity vₒ at an angle θₒ , the range is given by", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [1144, 1346, 1357, 1439], "text": ""},
+    {"n": 24, "kind": "paragraph", "text": "Now, for angles, (45° + α) and ( 45° – α),  2θₒ is (90° + 2α) and  ( 90° – 2α) , respectively. The values of  sin (90° + 2α) and  sin (90° – 2α) are the same, equal to that of cos 2α. Therefore, ranges are equal for elevations which exceed or fall short of 45° by equal amounts α.", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "box", "text": "Example 4.8  A hiker stands on the edge of a cliff 490 m above the ground and throws a stone horizontally with an initial speed of 15 m s⁻¹. Neglecting air resistance, find the time taken by the stone to reach the ground, and the speed with which it hits the ground. (Take g = 9.8 m s⁻² ).", "bold_terms": ["Example 4.8"], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["PHYSICS", "78", "2022-23"],
+  "note": "Two-column page; left column read first. All display equations (4.40, 4.41a with the v_y line, 4.41b, the h_m substitution, 4.42, the R lines with 4.43a, 4.43b, and the unnumbered R in the Example 4.7 answer) deferred as needs_special. Subscripts y and f have no Unicode subscript form, so v_y and T_f are written 'vy' and 'Tf' as in the text layer; o/0/m subscripts use ₒ/₀/ₘ. Page prints '45⁰' (superscript zero) in the line after Eq. 4.43a, written as 45° per the degree-sign rule. previous_page_last_block was null although page is 14; the page opens on a display equation, so no continuation is flagged. Example 4.8's question box is complete on this page; its solution follows on the next page. Bold vector symbol v (in 'vₒ at an angle') excluded from bold_terms."
+}

@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [219, 281, 1534, 1372],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "POINTS TO PONDER"
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "1. When a value is given for ac voltage or current, it is ordinarily the rms value. The voltage across the terminals of an outlet in your room is normally 240 V. This refers to the rms value of the voltage. The amplitude of this voltage is\nvₘ = √2V = √2(240) = 340 V\n2. The power rating of an element used in ac circuits refers to its average power rating.\n3. The power consumed in an ac circuit is never negative.\n4. Both alternating current and direct current are measured in amperes. But how is the ampere defined for an alternating current? It cannot be derived from the mutual attraction of two parallel wires carrying ac currents, as the dc ampere is derived. An ac current changes direction",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["rms"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "198",
+    "Reprint 2026-27"
+  ],
+  "note": "Table (Physical quantity / Symbol / Dimensions / Unit / Remarks summary table: rms voltage through Power factor) deferred whole to A2S; it prints its own header row, and previous_page_last_block is null so it is treated as not continuing, though it may be the tail of the chapter summary table begun on the previous page. The POINTS TO PONDER box continues on the next page mid-sentence in point 4. Its inline equation was transcribed from the image (text layer scrambles it). Only the second 'rms' in point 1 is italic."
+}

@@ -1,0 +1,107 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the value of x between –A and A, the acceleration a(t) is always directed towards the centre.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "For simplicity, let us put φ = 0 and write the expression for x (t), v (t) and a(t)\nx(t) = A cos ωt, v(t) = – ω Asin ωt, a(t)=–ω² A cos ωt\nThe corresponding plots are shown in Fig. 14.13. All quantities vary sinusoidally with time; only their maxima differ and the different plots differ in phase. x varies between –A to A; v(t) varies from –ωA to ωA and a(t) from –ω²A to ω²A. With respect to displacement plot, velocity plot has a phase difference of π/2 and acceleration plot has a phase difference of π.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [165, 690, 780, 1320],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 14.13 Displacement, velocity and acceleration of a particle in simple harmonic motion have the same period T, but they differ in phase"
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 14.5 A body oscillates with SHM according to the equation (in SI units),\nx = 5 cos [2π t + π/4].\nAt t = 1.5 s, calculate the (a) displacement, (b) speed and (c) acceleration of the body.",
+      "bold_terms": ["Example 14.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Answer The angular frequency ω of the body = 2π s⁻¹ and its time period T = 1 s.\nAt t = 1.5 s\n(a) displacement = (5.0 m) cos [(2π s⁻¹) × 1.5 s + π/4]\n= (5.0 m) cos [(3π + π/4)]\n= –5.0 × 0.707 m\n= –3.535 m",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(b) Using Eq. (14.9), the speed of the body\n= – (5.0 m)(2π s⁻¹) sin [(2π s⁻¹) ×1.5 s + π/4]\n= – (5.0 m)(2π s⁻¹) sin [(3π + π/4)]\n= 10π × 0.707 m s⁻¹\n= 22 m s⁻¹",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(c) Using Eq.(14.10), the acceleration of the body\n= –(2π s⁻¹)² × displacement\n= – (2π s⁻¹)² × (–3.535 m)\n= 140 m s⁻²",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "14.6 FORCE LAW FOR SIMPLE HARMONIC MOTION"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Using Newton’s second law of motion, and the expression for acceleration of a particle undergoing SHM (Eq. 14.11), the force acting on a particle of mass m in SHM is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [815, 850, 1455, 1135],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Like acceleration, force is always directed towards the mean position—hence it is sometimes called the restoring force in SHM. To summarise the discussion so far, simple harmonic motion can be defined in two equivalent ways, either by Eq. (14.4) for displacement or by Eq. (14.13) that gives its force law. Going from Eq. (14.4) to Eq. (14.13) required us to differentiate two times. Likewise, by integrating the force law Eq. (14.13) two times, we can get back Eq. (14.4).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Note that the force in Eq. (14.13) is linearly proportional to x(t). A particle oscillating under such a force is, therefore, calling a linear harmonic oscillator. In the real world, the force may contain small additional terms proportional to x², x³, etc. These then are called non-linear oscillators.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Example 14.6 Two identical springs of spring constant k are attached to a block of mass m and to fixed supports as shown in Fig. 14.14. Show that when the mass is displaced from its equilibrium position on either side, it executes a simple harmonic motion. Find the period of oscillations.",
+      "bold_terms": ["Example 14.6"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "349",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null, but the page plainly opens mid-sentence ('the value of x between –A and A...'), so first block is marked as continuing. Worked answer to Example 14.5 split into three blocks ((a) in left column, (b) and (c) in right column) following the column break; end-of-example triangle marker omitted. Equations 14.13-14.14b (incl. radical) deferred as one equation block. 'calling a linear harmonic oscillator' is the book's own wording, kept as printed. Example 14.6 box is complete on this page; its answer follows on the next page."
+}

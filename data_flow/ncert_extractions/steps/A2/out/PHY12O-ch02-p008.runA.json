@@ -1,0 +1,125 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [574, 320, 1541, 409],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "If we have a continuous charge distribution characterised by a charge density ρ (r), we divide it, as before, into small volume elements each of size ∆v and carrying a charge ρ∆v. We then determine the potential due to each volume element and sum (strictly speaking , integrate) over all such contributions, and thus determine the potential due to the entire distribution.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We have seen in Chapter 1 that for a uniformly charged spherical shell, the electric field outside the shell is as if the entire charge is concentrated at the centre. Thus, the potential outside the shell is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 757, 1541, 840],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where q is the total charge on the shell and R its radius. The electric field inside the shell is zero. This implies (Section 2.6) that potential is constant inside the shell (as no work is done in moving a charge inside the shell), and, therefore, equals its value at the surface, which is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1000, 1541, 1083],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Example 2.2 Two charges 3 × 10⁻⁸ C and –2 × 10⁻⁸ C are located 15 cm apart. At what point on the line joining the two charges is the electric potential zero? Take the potential at infinity to be zero.",
+      "bold_terms": ["Example 2.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Solution Let us take the origin O at the location of the positive charge. The line joining the two charges is taken to be the x-axis;  the negative charge is taken to be on the right side of the origin (Fig. 2.7).",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [729, 1359, 1337, 1453],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.7"
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Let P be the required point on the x-axis where the potential is zero. If x is the x-coordinate of P, obviously x must be positive. (There is no possibility of potentials due to the two charges adding up to zero for x < 0.) If x lies between O and A, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [563, 1690, 994, 1767],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "where x is in cm. That is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [607, 1823, 795, 1891],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "which gives x  =  9 cm.\nIf x lies on the extended line OA, the required condition is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [563, 1966, 751, 2035],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "58",
+    "EXAMPLE 2.2",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 8; the page opens with the second line of Eq. (2.18) ('= 1/4πε0 (q1/r1P + ...)'), which plainly continues the equation from the previous page, so first_block_continues_from_previous is true. Example 2.2 (blocks 7-16) is set in a shaded box with a side tab 'EXAMPLE 2.2' (removed as margin furniture); its solution continues on the next page. Eq. (2.18), 2.19(a), 2.19(b) and the example's three working equations are deferred to the special transcriber."
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "table",
+  "header": [
+    "",
+    "Electrostatics",
+    "Magnetism"
+  ],
+  "rows": [
+    [
+      "",
+      "1/ε₀",
+      "μ₀"
+    ],
+    [
+      "Dipole moment",
+      "p",
+      "m"
+    ],
+    [
+      "Equatorial Field for a short dipole",
+      "–p/4πε₀r³",
+      "– μ₀ m / 4π r³"
+    ],
+    [
+      "Axial Field for a short dipole",
+      "2p/4πε₀r³",
+      "μ₀ 2m / 4π r³"
+    ],
+    [
+      "External Field: torque",
+      "p × E",
+      "m × B"
+    ],
+    [
+      "External Field: Energy",
+      "–p·E",
+      "–m·B"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Table title printed in the grey bar above the header: \"TABLE 5.1 THE DIPOLE ANALOGY\" (small caps). The header's first cell is printed blank, as is the first-column cell of the 1/ε₀ | μ₀ row. Vector symbols p, m, E, B are printed bold; bold is not representable in plain cells. Excluded as outside target_box_in_crop: the prose line above the table and the Example 5.4 box below it."
+}

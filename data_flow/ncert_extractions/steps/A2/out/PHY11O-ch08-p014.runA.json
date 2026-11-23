@@ -1,0 +1,166 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Considering gravitational potential energy at infinity to be zero, the potential energy at distance (RE+h) from the centre of the earth is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [371, 327, 937, 403],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The K.E is positive whereas the P.E is negative. However, in magnitude the K.E. is half the P.E, so that the total E is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [371, 523, 937, 600],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The total energy of an circularly orbiting satellite is thus negative, with the potential energy being negative but twice is magnitude of the positive kinetic energy.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "When the orbit of a satellite becomes elliptic, both the K.E. and P.E. vary from point to point.  The total energy which remains constant is negative as in the circular orbit case. This is what we expect, since as we have discussed before if the total energy is positive or zero, the object escapes to infinity.   Satellites are always at finite distance from the earth and hence their energies cannot be positive or zero.",
+      "bold_terms": [],
+      "italic_terms": ["K.E.", "P.E."]
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Example 8.8  A 400 kg satellite is in a circular orbit of radius 2RE about the Earth. How much energy is required to transfer it to a circular orbit of radius 4RE? What are the changes in the kinetic and potential energies ?",
+      "bold_terms": ["Example 8.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Answer  Initially,",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [371, 1319, 556, 1390],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "While finally",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [371, 1439, 561, 1510],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The change in the total energy is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [305, 1548, 937, 1777],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The kinetic energy is reduced and it mimics ∆E, namely,  ∆K = Kf – Ki = – 3.13 × 10⁹ J.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The change in potential energy is twice the change in the total energy, namely\n∆V = Vf  – Vi = – 6.25 × 10⁹ J",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "heading",
+      "text": "8.11 GEOSTATIONARY AND POLAR SATELLITES"
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "An interesting phenomenon arises if in we arrange the value of (RE+ h)  such that T in Eq. (8.37) becomes equal to 24 hours.  If the circular orbit is in the equatorial plane of the earth, such a satellite, having the same period as the period of rotation of the earth about its own axis would appear stationery viewed from a point on earth.  The (RE + h) for this purpose works out to be large as compared to RE :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1046, 616, 1624, 703],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "and for T = 24 hours, h works out to be 35800 km. which is  much larger than RE.  Satellites in a circular orbits around the earth in the equatorial plane with T = 24 hours are called Geostationery Satellites. Clearly, since the earth rotates with the same period, the satellite would appear fixed from any point on earth. It takes very powerful rockets to throw up a satellite to such large heights above the earth but this has been done in view of the several benefits of many practical applications.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1052, 1095, 1548, 1537],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "figure_caption",
+      "text": "Fig. 8.11 A Polar satellite. A strip on earth’s surface (shown shaded) is visible from the satellite during one cycle. For the next revolution of the satellite, the earth has rotated a little on its axis so that an adjacent strip becomes visible.",
+      "bold_terms": ["Fig. 8.11"],
+      "italic_terms": ["A Polar satellite. A strip on earth’s surface (shown shaded) is visible from the satellite during one cycle. For the next revolution of the satellite, the earth has rotated a little on its axis so that an adjacent strip becomes visible."]
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "It is known that electromagnetic waves above a certain frequency are not reflected from ionosphere. Radio waves used for radio broadcast which are in the frequency range 2 MHz to 10 MHz, are below the critical frequency. They are therefore reflected by the ionosphere.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "196",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null; page opens with a fresh indented paragraph, so no continuation. Subscript capital E (R_E) and letter subscripts f/i (E_f, K_f, K_i, V_f, V_i) have no Unicode subscript form and are written inline as in the text layer (RE, Kf, Ki, Vf, Vi). Example 8.8 question is the boxed block; its Answer follows outside the box, ending at the end-of-example marker after the ∆V line. Equations 8.41, 8.42, 8.43, E_i, E_f and the ∆E derivation are deferred to A2S. Bboxes are in original image pixels (1825x2182)."
+}

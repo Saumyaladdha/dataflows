@@ -1,0 +1,103 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 6.7\nA wheel with 10 metallic spokes each 0.5 m long is rotated with a speed of 120 rev/min in a plane normal to the horizontal component of earth’s magnetic field H_E at a place. If H_E = 0.4 G at the place, what is the induced emf between the axle and the rim of the wheel? Note that 1 G = 10⁻⁴ T.\nSolution\nInduced emf = (1/2) ω B R²\n= (1/2) × 4π × 0.4 × 10⁻⁴ × (0.5)²\n= 6.28 × 10⁻⁵ V\nThe number of spokes is immaterial because the emf’s across the spokes are in parallel.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 6.7", "Solution"],
+      "italic_terms": ["in parallel"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "6.7 ENERGY CONSIDERATION: A QUANTITATIVE STUDY"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In Section 6.5, we discussed qualitatively that Lenz’s law is consistent with the law of conservation of energy. Now we shall explore this aspect further with a concrete example.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Let r be the resistance of movable arm PQ of the rectangular conductor shown in Fig. 6.10. We assume that the remaining arms QR, RS and SP have negligible resistances compared to r. Thus, the overall resistance of the rectangular loop is r and this does not change as PQ is moved. The current I in the loop is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1193, 1172, 1346],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "On account of the presence of the magnetic field, there will be a force on the arm PQ. This force I (l × B), is directed outwards in the direction opposite to the velocity of the rod. The magnitude of this force is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1455, 447, 1526],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where we have used Eq. (6.7). Note that this force arises due to drift velocity of charges (responsible for current) along the rod and the consequent Lorentz force acting on them.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Alternatively, the arm PQ is being pushed with a constant speed v, the power required to do this is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1706, 1172, 1831],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The agent that does this work is mechanical. Where does this mechanical energy go? The answer is: it is dissipated as Joule heat, and is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 1929, 654, 2017],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "which is identical to Eq. (6.8).",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "215",
+    "EXAMPLE 6.7",
+    "2022-23"
+  ],
+  "note": "H_E is written with an underscore because the page prints H with an italic subscript capital E and Unicode has no subscript capital E. In block n=6 the l and B in I (l × B) are bold vectors. Four displayed equations (6.7, F = IlB, 6.8, P_J) are deferred to the special transcriber. bbox values are in original-image pixels (1700x2178)."
+}

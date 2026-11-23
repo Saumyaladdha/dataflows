@@ -1,0 +1,37 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "(b) Wrong. Magnetic field lines (like electric field lines) can never cross each other, because otherwise the direction of field at the point of intersection is ambiguous. There is further error in the figure. Magnetostatic field lines can never form closed loops around empty space. A closed loop of static magnetic field line must enclose a region across which a current is passing. By contrast, electrostatic field lines can never form closed loops, neither in empty space, nor when the loop encloses charges.\n(c) Right. Magnetic lines are completely confined within a toroid. Nothing wrong here in field lines forming closed loops, since each loop encloses a region across which a current passes. Note, for clarity of figure, only a few field lines within the toroid have been shown. Actually, the entire region enclosed by the windings contains magnetic field.\n(d) Wrong. Field lines due to a solenoid at its ends and outside cannot be so completely straight and confined; such a thing violates Ampere’s law. The lines should curve out at both ends, and meet eventually to form closed loops.\n(e) Right. These are field lines outside and inside a bar magnet. Note carefully the direction of field lines inside. Not all field lines emanate out of a north pole (or converge into a south pole). Around both the N-pole, and the S-pole, the net flux of the field is zero.\n(f ) Wrong. These field lines cannot possibly represent a magnetic field. Look at the upper region. All the field lines seem to emanate out of the shaded plate. The net flux through a surface surrounding the shaded plate is not zero. This is impossible for a magnetic field. The given field lines, in fact, show the electrostatic field lines around a positively charged upper plate and a negatively charged lower plate. The difference between Fig. [5.7(e) and (f)] should be carefully grasped.\n(g) Wrong. Magnetic field lines between two pole pieces cannot be precisely straight at the ends. Some fringing of lines is inevitable. Otherwise, Ampere’s law is violated. This is also true for electric field lines.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["Wrong", "Right"]
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 5.7\n(a) Magnetic field lines show the direction (at every point) along which a small magnetised needle aligns (at the point). Do the magnetic field lines also represent the lines of force on a moving charged particle at every point?\n(b) Magnetic field lines can be entirely confined within the core of a toroid, but not within a straight solenoid. Why?\n(c) If magnetic monopoles existed, how would the Gauss’s law of magnetism be modified?\n(d) Does a bar magnet exert a torque on itself due to its own field? Does one element of a current-carrying wire exert a force on another element of the same wire?\n(e) Magnetic field arises due to charges in motion. Can a system have magnetic moments even though its net charge is zero?",
+      "bold_terms": ["Example 5.7"],
+      "italic_terms": ["lines of force", "same wire"]
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Solution\n(a) No. The magnetic force is always normal to B (remember magnetic force = qv × B). It is misleading to call magnetic field lines as lines of force.",
+      "continues_on_next": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": ["No", "magnetic field lines", "lines of force"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "184",
+    "EXAMPLE 5.6",
+    "EXAMPLE 5.7",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the solution of Example 5.6 (part (b) onward); previous_page_last_block was null but the page clearly continues the Example 5.6 box. Ends after Solution (a) of Example 5.7, which continues on the next page. The vertical 'EXAMPLE 5.6' / 'EXAMPLE 5.7' side-tab labels are margin furniture and were removed; the bold 'Example 5.7' heading inside the box is kept. In Solution (a), 'B' and 'v' are bold vectors and 'q' an italic scalar, excluded from bold/italic terms."
+}

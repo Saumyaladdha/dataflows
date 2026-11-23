@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 2,
+      "kind": "list",
+      "text": "1. Scalar quantities are quantities with magnitudes only. Examples are distance, speed, mass and temperature.\n2. Vector quantities are quantities with magnitude and direction both. Examples are displacement, velocity and acceleration. They obey special rules of vector algebra.\n3. A vector A multiplied by a real number λ is also a vector, whose magnitude is λ times the magnitude of the vector A and whose direction is the same or opposite depending upon whether λ is positive or negative.\n4. Two vectors A and B may be added graphically using head-to-tail method or parallelogram method.\n5. Vector addition is commutative :\nA + B = B + A\nIt also obeys the associative law :\n(A + B) + C = A + (B + C)\n6. A null or zero vector is a vector with zero magnitude. Since the magnitude is zero, we don’t have to specify its direction. It has the properties :\nA + 0 = A\nλ0 = 0\n0 A = 0\n7. The subtraction of vector B from A is defined as the sum of A and –B :\nA – B = A+ (–B)\n8. A vector A can be resolved into component along two given vectors a and b lying in the same plane :\nA = λ a + µ b\nwhere λ and µ are real numbers.\n9. A unit vector associated with a vector A has magnitude 1 and is along the vector A:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["Scalar quantities", "Vector quantities", "added graphically", "head-to-tail method", "parallelogram method", "commutative", "associative law", "null", "zero vector", "subtraction", "resolved", "unit vector"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [719, 1127, 828, 1203],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "The unit vectors î, ĵ, k̂ are vectors of unit magnitude and point in the direction of the x-, y-, and z-axes, respectively in a right-handed coordinate system.\n10. A vector A can be expressed as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [474, 1328, 1519, 1503],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "list",
+      "text": "11. Vectors can be conveniently added using analytical method. If sum of two vectors A and B, that lie in x-y plane, is R, then :",
+      "bold_terms": [],
+      "italic_terms": ["analytical method"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [474, 1573, 1143, 1617],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "list",
+      "text": "12. The position vector of an object in x-y plane is given by r = x î + y ĵ and the displacement from position r to position r’ is given by",
+      "bold_terms": [],
+      "italic_terms": ["position vector", "displacement"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [561, 1699, 838, 1829],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "list",
+      "text": "13. If an object undergoes a displacement ∆r in time ∆t, its average velocity is given by v = ∆r/∆t. The velocity of an object at time t is the limiting value of the average velocity",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["average velocity", "velocity"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "82",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Whole page is the chapter SUMMARY box (items 1-13, item 13 continues on next page). Display equations for items 9 (n̂ = A/|A|), 10 (A = Axî + Ayĵ, the 'where Ax, Ay...' line and the 'with the x-axis... A = |A| = √(Ax² + Ay²), tanθ = Ay/Ax' line, deferred together because of subscripts and the radical), 11 (R = Rxî + Ryĵ, Rx = Ax + Bx, Ry = Ay + By) and 12 (∆r = r′ − r = (x′ − x)î + (y′ − y)ĵ = ∆xî + ∆yĵ) are deferred as needs_special. Simple one-line vector identities in items 5-8 are transcribed inline on their own lines. Item 13's inline fraction v = ∆r/∆t is written with a slash. Bold vector symbols (A, B, r, v, etc.) excluded from bold_terms per convention. Reprint stamp on this page reads 2022-23."
+}

@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [217, 303, 1533, 1131],
+      "text": "",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "POINTS TO PONDER\n1. Current is a scalar although we represent current with an arrow. Currents do not obey the  law of vector addition. That current is a scalar also follows from it’s  definition. The current I through an area of cross-section is given by the scalar product of two vectors:\nI = j · ∆S\nwhere j and ∆S are vectors.\n2. Refer to V-I curves of a resistor and a diode as drawn in the text. A resistor obeys Ohm’s law while a diode does not. The assertion that V = IR is a statement of Ohm’s law is not true. This equation defines resistance and it may be applied to all conducting devices whether they obey Ohm’s law or not. The Ohm’s law asserts that the plot of I versus V is linear i.e., R is independent of V.\nEquation E = ρ j leads to another statement of Ohm’s law, i.e., a conducting material obeys Ohm’s law when the resistivity of the material does not depend on the magnitude and direction of applied electric field.\n3. Homogeneous conductors like silver or semiconductors like pure germanium or germanium containing impurities obey Ohm’s law within some range of electric field values. If the field becomes too strong, there are departures from Ohm’s law in all cases.\n4. Motion of conduction electrons in electric field E is the sum of (i) motion due to random collisions and (ii) that due to E. The motion",
+      "continues_from_previous": false,
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["Ohm’s"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "126",
+    "2022-23"
+  ],
+  "note": "Table of physical quantities (Physical Quantity / Symbol / Dimensions / Unit / Remark) deferred whole to the special transcriber; it carries its own header row on this page. Points to Ponder box breaks mid-sentence at item 4 and continues on the next page. In item 2's second paragraph only the word 'Ohm’s' in 'statement of Ohm’s law' is printed italic. Bold E, j, ∆S are vector notation and not listed as bold terms. Watermark text '© NCERT not to be republished' ignored."
+}

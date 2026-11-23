@@ -1,0 +1,97 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "one of the two bars is a magnet, pick up one, (say, A) and lower one of its ends; first on one of the ends of the other (say, B), and then on the middle of B. If you notice that in the middle of B, A experiences no force, then B is magnetised. If you do not notice any change from the end to the middle of B, then A is magnetised.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "5.2.4 The electrostatic analog"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Comparison of Eqs. (5.2), (5.3) and (5.6) with the corresponding equations for electric dipole (Chapter 1), suggests that magnetic field at large distances due to a bar magnet of magnetic moment m can be obtained from the equation for electric field due to an electric dipole of dipole moment p, by making the following replacements:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 795, 978, 873],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In particular, we can write down the equatorial field (BE) of a bar magnet at a distance r, for r >> l, where l is the size of the magnet:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 966, 1535, 1044],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Likewise, the axial field (BA) of a bar magnet for r >> l is:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1099, 1535, 1180],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Equation (5.8) is just Eq. (5.2) in the vector form. Table 5.1 summarises the analogy between electric and magnetic dipoles.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [215, 1272, 1535, 1662],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 5.4 What is the magnitude of the equatorial and axial fields due to a bar magnet of length 5.0 cm at a distance of 50 cm from its mid-point? The magnetic moment of the bar magnet is 0.40 A m², the same as in Example 5.2.\nSolution From Eq. (5.7)",
+      "bold_terms": ["Example 5.4", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [563, 1878, 1193, 2043],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "180",
+    "EXAMPLE 5.3",
+    "EXAMPLE 5.4",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the Example 5.3 box (previous_page_last_block was null, but the text starts mid-sentence 'one of the two bars is a magnet...'), so block 1 is marked as continuing. In blocks 5 and 7 the page prints B with a subscript E / A (bold vector B); Unicode has no capital subscript E or A, so they are written as 'BE' and 'BA' as in the text layer. The Table 5.1 title bar is included in the table block's bbox. Block 12 covers the Example 5.4 solution equations, including the inline lead-in 'From Eq. (5.8),'; Example 5.4 appears complete on this page."
+}

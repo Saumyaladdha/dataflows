@@ -1,0 +1,102 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [217, 305, 1186, 352],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Using Eq. (12.16), for Enf and Eni, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [217, 410, 1186, 512],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [217, 524, 1186, 624],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Equation (12.21) is the Rydberg formula, for the spectrum of the hydrogen atom. In this relation, if we take nf = 2 and ni = 3, 4, 5..., it reduces to a form similar to Eq. (12.10) for the Balmer series. The Rydberg constant R is readily identified to be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [217, 792, 1186, 878],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "If we insert the values of various constants in Eq. (12.23), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 916, 600, 958],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "This is a value very close to the value (1.097 × 10⁷ m⁻¹) obtained from the empirical Balmer formula. This agreement between the theoretical and experimental values of the Rydberg constant provided a direct and striking confirmation of the Bohr’s model.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Since both nf and ni are integers, this immediately shows that in transitions between different atomic levels, light is radiated in various discrete frequencies. For hydrogen spectrum, the Balmer formula corresponds to nf = 2 and ni = 3, 4, 5, etc. The results of the Bohr’s model suggested the presence of other series spectra for hydrogen atom–those corresponding to transitions resulting from nf = 1 and ni = 2, 3, etc.; nf = 3 and ni = 4, 5, etc., and so on. Such series were identified in the course of spectroscopic investigations and are known as the Lyman, Balmer, Paschen, Brackett, and Pfund series. The electronic transitions corresponding to these series are shown in Fig. 12.9.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [717, 1122, 1490, 2000],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 12.9 Line spectra originate in transitions between energy levels."
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The various lines in the atomic spectra are produced when electrons jump from higher energy state to a lower energy state and photons are emitted. These spectral lines are called emission lines. But when an atom absorbs a photon that has precisely",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Atoms",
+    "429",
+    "2022-23"
+  ],
+  "note": "Page opens with displayed Eq. (12.20); previous_page_last_block is null so a continuation from page 15 cannot be confirmed (the equation may complete a sentence from the previous page). Displayed equations (12.20)-(12.23) and the line R = 1.03 × 10⁷ m⁻¹ are deferred as needs_special. Inline n_f, n_i, E_{n_f}, E_{n_i} print with subscript f/i; written as nf/ni/Enf/Eni because Unicode has no subscript f. Reprint stamp on this page is 2022-23, not 2024-25. Watermark 'NCERT not to be republished' ignored."
+}

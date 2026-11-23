@@ -1,0 +1,115 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "quantity.  Thus, the dimensional equations are the equations, which represent the dimensions of a physical quantity in terms of the base quantities. For example, the dimensional equations of volume [V],  speed [v], force [F] and mass density [ρ] may be expressed as",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [330, 425, 540, 565],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The dimensional equation can be obtained from the equation representing the relations between the physical quantities. The dimensional formulae of a large number and wide variety of physical quantities, derived from the equations representing the relationships among other physical quantities and expressed in terms of base quantities are given in Appendix 9 for your guidance and ready reference.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "2.10 DIMENSIONAL ANALYSIS AND ITS APPLICATIONS"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The recognition of concepts of dimensions, which guide the description of physical behaviour is of basic importance as only those physical quantities can be added or subtracted which have the same dimensions.  A thorough understanding of dimensional analysis helps us in deducing certain relations among different physical quantities and checking the derivation, accuracy and dimensional consistency or homogeneity of various mathematical expressions.  When magnitudes of two or more physical quantities are multiplied, their units should be treated in the same manner as ordinary algebraic symbols. We can cancel identical units in the numerator and denominator.  The same is true for dimensions of a physical quantity.  Similarly, physical quantities represented by symbols on both sides of a mathematical equation must have the same dimensions.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "2.10.1 Checking the Dimensional Consistency of Equations"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The magnitudes of physical quantities may be added together or subtracted from one another only if they have the same dimensions.  In other words, we can add or subtract similar physical quantities. Thus, velocity cannot be added to force, or an electric current cannot be subtracted from the thermodynamic temperature. This simple principle called the principle of homogeneity of dimensions in an equation is extremely useful in checking the correctness of an equation.  If the dimensions of all the terms are not same, the equation is wrong.  Hence, if we derive an expression for the length (or distance) of an object, regardless of the symbols appearing in the original mathematical relation, when all the individual dimensions are simplified, the remaining dimension must be that of length.  Similarly, if we derive an equation of speed, the dimensions on both the sides of equation, when simplified, must be of length/time, or [L T⁻¹].",
+      "bold_terms": ["the principle of homogeneity of dimensions"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Dimensions are customarily used as a preliminary test of the consistency of an equation, when there is some doubt about the correctness of the equation. However, the dimensional consistency does not guarantee correct equations. It is uncertain to the extent of dimensionless quantities or functions. The arguments of special functions, such as the trigonometric, logarithmic and exponential functions must be dimensionless. A pure number, ratio of similar physical quantities, such as angle as the ratio (length/length), refractive index as the ratio (speed of light in vacuum/speed of light in medium) etc., has no dimensions.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Now we can test the dimensional consistency or homogeneity of the equation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1065, 1295, 1400, 1342],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "for the distance x travelled by a particle or body in time t which starts from the position x₀ with an initial velocity v₀ at time t = 0 and has uniform acceleration a along the direction of motion.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The dimensions of each term may be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1040, 1505, 1370, 1715],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "As each term on the right hand side of this equation has the same dimension, namely that of length, which is same as the dimension of left hand side of the equation, hence this equation is a dimensionally correct equation.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "It may be noted that a test of consistency of dimensions tells us no more and no less than a",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "32",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 17; the page visibly opens mid-sentence ('quantity.  Thus, ...'), so first_block_continues_from_previous is set true from the image. Reprint stamp printed on this page is '2022-23' (not 2024-25). Deferred to A2S: the four dimensional equations [V], [v], [F], [ρ] (n=2), the displayed equation x = x₀ + v₀ t + (1/2) a t² (n=10), and the per-term dimension list (n=13). Bboxes are in original image pixels (1825x2174)."
+}

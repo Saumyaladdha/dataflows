@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Eq. (12.12). This is also the work done (W₁ → ₂) by the gas on the environment.", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [189, 322, 766, 405], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "(b) Step 2 → 3 Adiabatic expansion of the gas from (P₂, V₂, T₁) to (P₃, V₃, T₂) Work done by the gas, using Eq. (12.16), is", "bold_terms": [], "italic_terms": ["Step"]},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [189, 577, 766, 655], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "(c) Step 3 → 4 Isothermal compression of the gas from (P₃, V₃, T₂) to (P₄, V₄, T₂).", "bold_terms": [], "italic_terms": ["Step"]},
+    {"n": 6, "kind": "paragraph", "text": "Heat released (Q₂) by the gas to the reservoir at temperature T₂ is given by Eq. (12.12). This is also the work done (W₃ → ₄) on the gas by the environment.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [189, 910, 766, 993], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "(d) Step 4 → 1 Adiabatic compression of the gas from (P₄, V₄, T₂) to (P₁,V₁, T₁).", "bold_terms": [], "italic_terms": ["Step"]},
+    {"n": 9, "kind": "paragraph", "text": "Work done on the gas, [using Eq.(12.16), is", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [189, 1149, 766, 1232], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "From Eqs. (12.23) to (12.26) total work done by the gas in one complete cycle is", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [189, 1349, 766, 1487], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "The efficiency η of the Carnot engine is", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [189, 1548, 766, 1809], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "Now since step 2 → 3 is an adiabatic process,", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [189, 1876, 766, 1954], "text": ""},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [810, 239, 1449, 333], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "Similarly, since step 4 → 1 is an adiabatic process", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [810, 450, 1449, 627], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "From Eqs. (12.29) and (12.30),", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [810, 699, 1449, 788], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "Using Eq. (12.31) in Eq. (12.28), we get", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [810, 866, 1449, 944], "text": ""},
+    {"n": 24, "kind": "paragraph", "text": "We have already seen that a Carnot engine is a reversible engine. Indeed it is the only reversible engine possible that works between two reservoirs at different temperatures. Each step of the Carnot cycle given in Fig. 12.11 can be reversed. This will amount to taking heat Q₂ from the cold reservoir at T₂, doing work W on the system, and transferring heat Q₁ to the hot reservoir. This will be a reversible refrigerator.", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "paragraph", "text": "We next establish the important result (sometimes called Carnot’s theorem) that (a) working between two given temperatures T₁ and T₂ of the hot and cold reservoirs respectively, no engine can have efficiency more than that of the Carnot engine and (b) the efficiency of the Carnot engine is independent of the nature of the working substance.", "bold_terms": [], "italic_terms": []},
+    {"n": 26, "kind": "paragraph", "text": "To prove the result (a), imagine a reversible (Carnot) engine R and an irreversible engine I working between the same source (hot reservoir) and sink (cold reservoir). Let us couple the engines, I and R, in such a way so that I acts like a heat engine and R acts as a refrigerator. Let I absorb heat Q₁ from the source, deliver work W ′ and release the heat Q₁- W′ to the sink. We arrange so that R returns the same heat Q₁ to the source, taking heat Q₂ from the sink and requiring work W = Q₁ – Q₂ to be done on it.", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "THERMODYNAMICS",
+    "317",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but the page opens mid-sentence ('Eq. (12.12). This is also the work done...'), continuing step (a) of the Carnot cycle from the previous page, so first block is marked as continuing. Equations 12.23-12.32 and the unnumbered adiabatic relations (T1 V2^(γ-1) = T2 V3^(γ-1), T2 V4^(γ-1) = T1 V1^(γ-1)) deferred as needs_special; the equation before (12.29) at the foot of the left column continues at the top of the right column ('i.e. ... (12.29)'). The word 'Step' in items (b)-(d) is italic. Page ends at a sentence end."
+}

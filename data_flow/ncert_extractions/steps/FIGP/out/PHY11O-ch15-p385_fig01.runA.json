@@ -1,0 +1,32 @@
+{
+  "spec": {
+    "title": "Observer O at rest, source moving from S1 to S2 with speed vs during one period To",
+    "width": 570,
+    "height": 420,
+    "draw": [
+      {"kind": "line", "from": [33, 15], "to": [33, 380]},
+      {"kind": "line", "from": [432, 15], "to": [432, 380]},
+      {"kind": "line", "from": [533, 15], "to": [533, 380], "dashed": true},
+      {"kind": "line", "from": [33, 258], "to": [205, 258], "arrow": "start"},
+      {"kind": "line", "from": [260, 258], "to": [432, 258], "arrow": "end"},
+      {"kind": "line", "from": [33, 110], "to": [533, 110], "arrow": "both"},
+      {"kind": "line", "from": [432, 67], "to": [533, 67], "arrow": "both"},
+      {"kind": "line", "from": [474, 404], "to": [497, 404], "arrow": "end"},
+      {"kind": "label", "text": "O", "at": [18, 375]},
+      {"kind": "label", "text": "S", "sub": "1", "at": [410, 375]},
+      {"kind": "label", "text": "S", "sub": "2", "at": [547, 375]},
+      {"kind": "label", "text": "υ", "sub": "s", "at": [452, 402]},
+      {"kind": "label", "text": "L", "at": [233, 258]},
+      {"kind": "label", "text": "L +", "at": [160, 95]},
+      {"kind": "label", "text": "υ", "sub": "s", "at": [192, 95]},
+      {"kind": "label", "text": "T", "sub": "o", "at": [212, 95]},
+      {"kind": "label", "text": "υ", "sub": "s", "at": [472, 42]},
+      {"kind": "label", "text": "T", "sub": "o", "at": [492, 42]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty; labels copied from the image."
+}

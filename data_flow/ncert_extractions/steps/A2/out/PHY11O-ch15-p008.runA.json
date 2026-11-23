@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "in general) and elastic properties (Young’s modulus for linear media/ shear modulus, bulk modulus) of the medium. The medium determines the speed; Eq. (15.12) then relates wavelength to frequency for the given speed. Of course, as remarked earlier, the medium can support both transverse and longitudinal waves, which will have different speeds in the same medium. Later in this chapter, we shall obtain specific expressions for the speed of mechanical waves in some media.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "15.4.1 Speed of a Transverse Wave on Stretched String"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The speed of a mechanical wave is determined by the restoring force setup in the medium when it is disturbed and the inertial properties (mass density) of the medium. The speed is expected to be directly related to the former and inversely to the latter. For waves on a string, the restoring force is provided by the tension T in the string. The inertial property will in this case be linear mass density µ, which is mass m of the string divided by its length L. Using Newton’s Laws of Motion, an exact formula for the wave speed on a string can be derived, but this derivation is outside the scope of this book. We shall, therefore, use dimensional analysis. We already know that dimensional analysis alone can never yield the exact formula. The overall dimensionless constant is always left undetermined by dimensional analysis.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The dimension of µ is [ML⁻¹] and that of T is like force, namely [MLT⁻²]. We need to combine these dimensions to get the dimension of speed v [LT⁻¹]. Simple inspection shows that the quantity T/µ has the relevant dimension",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 416, 1232, 522],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Thus if T and µ are assumed to be the only relevant physical quantities,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [949, 627, 1554, 712],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where C is the undetermined constant of dimensional analysis. In the exact formula, it turms out, C=1. The speed of transverse waves on a stretched string is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [949, 877, 1554, 952],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Note the important point that the speed v depends only on the properties of the medium T and µ (T is a property of the stretched string arising due to an external force). It does not depend on wavelength or frequency of the wave itself. In higher studies, you will come across waves whose speed is not independent of frequency of the wave. Of the two parameters λ and ν the source of disturbance determines the frequency of the wave generated. Given the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Propagation of a pulse on a rope\nYou can easily see the motion of a pulse on a rope. You can also see its reflection from a rigid boundary and measure its velocity of travel. You will need a rope of diameter 1 to 3 cm, two hooks and some weights. You can perform this experiment in your classroom or laboratory.\nTake a long rope or thick string of diameter 1 to 3 cm, and tie it to hooks on opposite walls in a hall or laboratory. Let one end pass on a hook and hang some weight (about 1 to 5 kg) to it. The walls may be about 3 to 5 m apart.\nTake a stick or a rod and strike the rope hard at a point near one end. This creates a pulse on the rope which now travels on it. You can see it reaching the end and reflecting back from it. You can check the phase relation between the incident pulse and reflected pulse. You can easily watch two or three reflections before the pulse dies out. You can take a stopwatch and find the time for the pulse to travel the distance between the walls, and thus measure its velocity. Compare it with that obtained from Eq. (15.14).\nThis is also what happens with a thin metallic string of a musical instrument. The major difference is that the velocity on a string is fairly high because of low mass per unit length, as compared to that on a thick rope. The low velocity on a rope allows us to watch the motion and make measurements beautifully.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [255, 1382, 666, 1720],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "374",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence ('in general) and elastic properties...'); previous_page_last_block was null so continuation judged from the text itself. Running prose (block n=10, right column) ends mid-sentence 'Given the' and continues on the next page; the full-width box 'Propagation of a pulse on a rope' (n=11, with its unlabelled rope/hooks illustration n=12) sits at the foot of the page and is complete, so last_block_continues_on_next refers to the running prose of n=10. Three displayed equations (dimensional check, Eq. 15.13, Eq. 15.14, all with fractions/radicals) deferred to A2S. 'turms out' is a misprint on the page, kept as printed."
+}

@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "like in pigtails, for ease in manufacture, flexibility and strength.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "A bridge has to be designed such that it can withstand the load of the flowing traffic, the force of winds and its own weight. Similarly, in the design of buildings the use of beams and columns is very common. In both the cases, the overcoming of the problem of bending of beam under a load is of prime importance. The beam should not bend too much or break. Let us consider the case of a beam loaded at the centre and supported near its ends as shown in Fig. 9.8. A bar of length l, breadth b, and depth d when loaded at the centre by a load W sags by an amount given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [155, 740, 770, 785],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [178, 845, 712, 1135],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 9.8 A beam supported at the ends and loaded at the centre."
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "This relation can be derived using what you have already learnt and a little calculus. From Eq. (9.16), we see that to reduce the bending for a given load, one should use a material with a large Young’s modulus Y. For a given material, increasing the depth d rather than the breadth b is more effective in reducing the bending, since δ is proportional to d⁻³ and only to b⁻¹(of course the length l of the span should be as small as possible). But on increasing the depth, unless the load is exactly at the right place (difficult to arrange in a bridge with moving traffic), the deep bar may bend as shown in Fig. 9.9(b). This is called buckling. To avoid this, a common compromise is the cross-sectional shape shown in Fig. 9.9(c). This section provides a large load-bearing surface and enough depth to prevent bending. This shape reduces the weight of the beam without sacrificing the strength and hence reduces the cost.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [879, 245, 1358, 573],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 9.9 Different cross-sectional shapes of a beam. (a) Rectangular section of a bar; (b) A thin bar and how it can buckle; (c) Commonly used section for a load bearing bar."
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The use of pillars or columns is also very common in buildings and bridges. A pillar with rounded ends as shown in Fig. 9.10(a) supports less load than that with a distributed shape at the ends [Fig. 9.10(b)]. The precise design of a bridge or a building has to take into account the conditions under which it will function, the cost and long period, reliability of usable material, etc.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [957, 1052, 1308, 1419],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "Fig. 9.10 Pillars or columns: (a) a pillar with rounded ends, (b) Pillar with distributed ends."
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The answer to the question why the maximum height of a mountain on earth is ~10 km can also be provided by considering the elastic properties of rocks. A mountain base is not under uniform compression and this provides some shearing stress to the rocks under which they can flow. The stress due to all the material on the top should be less than the critical shearing stress at which the rocks flow.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF SOLIDS",
+    "245",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page 11 opens mid-sentence ('like in pigtails, ...'), so first_block_continues_from_previous is set true from the page itself. Eq. (9.17) deferred as an equation; Figs. 9.8, 9.9, 9.10 deferred as figures with their (a)/(b)/(c) and l, d, b, W, δ labels. The text layer flattens d⁻³ and b⁻¹ as 'd -3' and 'b-1'; written as printed."
+}

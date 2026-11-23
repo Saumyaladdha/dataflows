@@ -1,0 +1,10 @@
+{
+  "item_id": "PHY11O-ch10-p253_fig02",
+  "step": "FIGP",
+  "status": "pass",
+  "prompt_version": "v1",
+  "run": "runA",
+  "check_message": "out of scope: Fig 10.4 (vessels C, A, B joined by a common base) is printed as a raster image, not vector line art: its meaning is carried by the blue tonal wash of the liquid standing at one common height in all three vessels, and the labels C, A, B are part of that image (printed_text is empty). The only vector drawing inside the bbox belongs to the previous figure (the immersed cylinder with arrows and h), which the crop also shows on its left, so a redraw cannot be checked against the print.",
+  "layout": null,
+  "svg": null
+}

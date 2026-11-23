@@ -1,0 +1,25 @@
+{
+  "kind": "table",
+  "header": [
+    "Physical quantity",
+    "Symbol",
+    "Dimensions",
+    "Unit",
+    "Remarks"
+  ],
+  "rows": [
+    ["Path length", "", "[L]", "m", ""],
+    ["Displacement", "$\\Delta x$", "[L]", "m", "$= x_2 - x_1$ In one dimension, its sign indicates the direction."],
+    ["Velocity", "", "[LT$^{-1}$]", "m s$^{-1}$", ""],
+    ["(a) Average", "$\\bar{v}$", "", "", "$= \\frac{\\Delta x}{\\Delta t}$"],
+    ["(b) Instantaneous", "$v$", "", "", "$= \\lim_{\\Delta t \\to 0} \\frac{\\Delta x}{\\Delta t} = \\frac{dx}{dt}$ In one dimension, its sign indicates the direction."],
+    ["Speed", "", "[LT$^{-1}$]", "m s$^{-1}$", ""],
+    ["(a) Average", "", "", "", "$= \\frac{\\textit{Path length}}{\\textit{Time interval}}$"],
+    ["(b) Instantaneous", "", "", "", "$= \\frac{dx}{dt}$"],
+    ["Acceleration", "", "[LT$^{-2}$]", "m s$^{-2}$", ""],
+    ["(a) Average", "$\\bar{a}$", "", "", "$= \\frac{\\Delta v}{\\Delta t}$"],
+    ["(b) Instantaneous", "$a$", "", "", "$= \\lim_{\\Delta t \\to 0} \\frac{\\Delta v}{\\Delta t} = \\frac{dv}{dt}$ In one dimension, its sign indicates the direction."]
+  ],
+  "repeated_header": false,
+  "note": "Table has no printed caption inside the box. Velocity, Speed and Acceleration are each one printed row containing (a) Average and (b) Instantaneous sub-entries; these are given here as separate rows (parent row carries Dimensions and Unit, sub-rows carry Symbol and Remarks), so the grouping of sub-rows under their parent quantity is flattened. Math is written as inline LaTeX in $...$. Excluded the end of the blue box text above the table and the '2022-23' page footer, both outside target_box_in_crop."
+}

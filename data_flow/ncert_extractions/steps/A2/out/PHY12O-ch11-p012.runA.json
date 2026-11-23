@@ -1,0 +1,93 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [196, 321, 1177, 714],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Example 11.3 The wavelength of light in the visible region is about 390 nm for violet colour, about 550 nm (average wavelength) for yellow-green colour and about 760 nm for red colour.\n(a) What are the energies of photons in (eV) at the (i) violet end, (ii) average wavelength, yellow-green colour, and (iii) red end of the visible spectrum? (Take h = 6.63×10⁻³⁴ J s and 1 eV = 1.6×10 ⁻¹⁹J.)\n(b) From which of the photosensitive materials with work functions listed in Table 11.1 and using the results of (i), (ii) and (iii) of (a), can you build a photoelectric device that operates with visible light?",
+      "bold_terms": ["Example 11.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Solution\n(a) Energy of the incident photon, E = hν = hc/λ\nE = (6.63×10⁻³⁴J s) (3×10⁸ m/s)/λ",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [294, 1194, 545, 1259],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "(i) For violet light, λ₁ = 390 nm (lower wavelength end)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [321, 1297, 948, 1515],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(ii) For yellow-green light, λ₂ = 550 nm (average wavelength)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [321, 1548, 1025, 1651],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "(iii) For red light, λ₃ = 760 nm (higher wavelength end)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [321, 1690, 1025, 1793],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "(b) For a photoelectric device to operate, we require incident light energy E to be equal to or greater than the work function φ₀ of the material. Thus, the photoelectric device will operate with violet light (with E = 3.19 eV) photosensitive material Na (with φ₀ = 2.75 eV), K (with φ₀ = 2.30 eV) and Cs (with φ₀ = 2.14 eV). It will also operate with yellow-green light (with E = 2.26 eV) for Cs (with φ₀ = 2.14 eV) only. However, it will not operate with red light (with E = 1.64 eV) for any of these photosensitive materials.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "397",
+    "Dual Nature of Radiation",
+    "and Matter",
+    "EXAMPLE 11.3",
+    "EXAMPLE 11.2",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-way through the Example 11.2 solution box (the side label EXAMPLE 11.2 runs beside it), so the first block (the closing equations of Example 11.2) is marked as continuing from the previous page. The fraction-form steps of the Example 11.3 solution are deferred as equation blocks; the prose lines (i)-(iii) introducing them are transcribed. Example 11.3 ends on this page."
+}

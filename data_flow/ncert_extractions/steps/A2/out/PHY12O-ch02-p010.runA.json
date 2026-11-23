@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [215, 304, 514, 1000],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.9 For a single charge q (a) equipotential surfaces are spherical surfaces centred at the charge, and (b) electric field lines are radial, starting from the charge if q > 0."
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "2.6  EQUIPOTENTIAL SURFACES"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "An equipotential surface is a surface with a constant value of potential at all points on the surface. For a single charge q, the potential is given by Eq. (2.8):",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [596, 486, 762, 563],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "This shows that V is a constant if r is constant. Thus, equipotential surfaces of a single point charge are concentric spherical surfaces centred at the charge.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Now the electric field lines for a single charge q are radial lines starting from or ending at the charge, depending on whether q is positive or negative. Clearly, the electric field at every point is normal to the equipotential surface passing through that point. This is true in general: for any charge configuration, equipotential surface through a point is normal to the electric field at that point. The proof of this statement is simple.",
+      "bold_terms": [],
+      "italic_terms": ["for any charge configuration, equipotential surface through a point is normal to the electric field at that point"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "If the field were not normal to the equipotential surface, it would have non-zero component along the surface. To move a unit test charge against the direction of the component of the field, work would have to be done. But this is in contradiction to the definition of an equipotential surface: there is no potential difference between any two points on the surface and no work is required to move a test charge on the surface. The electric field must, therefore, be normal to the equipotential surface at every point. Equipotential surfaces offer an alternative visual picture in addition to the picture of electric field lines around a charge configuration.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [696, 1220, 1348, 1469],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.10 Equipotential surfaces for a uniform electric field."
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "For a uniform electric field E, say, along the x -axis, the equipotential surfaces are planes normal to the x -axis, i.e., planes parallel to the y-z plane (Fig. 2.10). Equipotential surfaces for (a) a dipole and (b) two identical positive charges  are shown in Fig. 2.11.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [574, 1684, 1447, 1988],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.11 Some equipotential surfaces for (a) a dipole, (b) two identical positive charges."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "60",
+    "2022-23"
+  ],
+  "note": "Margin Figure 2.9 and its caption sit in the left column and are listed first per the left-column-first rule. Equation V = (1/4πε_o)(q/r) deferred: text layer scrambles it. Bold E in the last paragraph is vector notation, not recorded as a bold term."
+}

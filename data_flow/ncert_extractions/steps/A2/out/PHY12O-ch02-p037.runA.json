@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "2.9 Explain what would happen if in the capacitor given in Exercise 2.8, a 3 mm thick mica sheet (of dielectric constant = 6) were inserted between the plates,\n(a) while the voltage supply remained connected.\n(b) after the supply was disconnected.",
+      "continues_from_previous": false,
+      "bold_terms": ["2.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "2.10 A 12pF capacitor is connected to a 50V battery. How much electrostatic energy is stored in the capacitor?",
+      "bold_terms": ["2.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "2.11 A 600pF capacitor is charged by a 200V supply. It is then disconnected from the supply and is connected to another uncharged 600 pF capacitor. How much electrostatic energy is lost in the process?",
+      "bold_terms": ["2.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "2.12 A charge of 8 mC is located at the origin. Calculate the work done in taking a small charge of –2 × 10⁻⁹ C from a point P (0, 0, 3 cm) to a point Q (0, 4 cm, 0), via a point R (0, 6 cm, 9 cm).",
+      "bold_terms": ["2.12"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "2.13 A cube of side b has a charge q at each of its vertices. Determine the potential and electric field due to this charge array at the centre of the cube.",
+      "bold_terms": ["2.13"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "2.14 Two tiny spheres carrying charges 1.5 µC and 2.5 µC are located 30 cm apart. Find the potential and electric field:\n(a) at the mid-point of the line joining the two charges, and\n(b) at a point 10 cm from this midpoint in a plane normal to the line and passing through the mid-point.",
+      "bold_terms": ["2.14"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "2.15 A spherical conducting shell of inner radius r₁ and outer radius r₂ has a charge Q.\n(a) A charge q is placed at the centre of the shell. What is the surface charge density on the inner and outer surfaces of the shell?\n(b) Is the electric field inside a cavity (with no charge) zero, even if the shell is not spherical, but has any irregular shape? Explain.",
+      "bold_terms": ["2.15"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "2.16 (a) Show that the normal component of electrostatic field has a discontinuity from one side of a charged surface to another given by",
+      "bold_terms": ["2.16"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [320, 1755, 560, 1850],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "where n̂ is a unit vector normal to the surface at a point and σ is the surface charge density at that point. (The direction of n̂ is from side 1 to side 2.) Hence, show that just outside a conductor, the electric field is σ n̂ /ε₀.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electrostatic Potential",
+    "and Capacitance",
+    "87",
+    "2022-23"
+  ],
+  "note": "Exercises page. previous_page_last_block was null although this is page 37; the page opens with a fresh exercise number (2.9), so no continuation is flagged. Block 9-11 are one exercise (2.16(a)) split around its display equation (E₂ − E₁)•n̂ = σ/ε₀, which is deferred as block 10; block 11 is the rest of 2.16(a). The page ends at a complete sentence; 2.16 may have further parts on the next page, which cannot be seen here. Bold n̂ is vector notation and not listed as a bold term; italic single-letter symbols (b, q, Q, r₁, r₂, σ) are not listed as italic terms."
+}

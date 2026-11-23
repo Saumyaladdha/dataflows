@@ -1,0 +1,27 @@
+{
+  "kind": "table",
+  "header": [],
+  "rows": [
+    ["96.", "GSAT-9", "May 05, 2017", "GSLV-F09/GSAT-9ᵇ", "Communication"],
+    ["97.", "GSAT-19", "Jun. 05, 2017", "GSLV Mk III-D1/ GSAT-19 Missionᵇ", "Communication"],
+    ["98.", "Cartosat-2 Series Satellite", "Jun. 23, 2017", "PSLV-C38/Cartosat-2 Series Satelliteᵇ", "Earth Observation"],
+    ["99.", "NIUSAT", "Jun. 23, 2017", "PSLV-C38/Cartosat-2 Series Satelliteᵇ", "University/ Academic Institute"],
+    ["100.", "GSAT-17", "Jun. 29, 2017", "Ariane-5 VA-238ᶜ", "Communication"],
+    ["101.", "IRNSS-1H", "Aug. 31, 2017", "PSLV-C39/IRNSS-1H Missionᵇ", "Navigation"],
+    ["102.", "INS-1C", "Jan. 12, 2018", "PSLV-C40/Cartosat-2 Series Satellite Missionᵇ", "Experimental"],
+    ["103.", "Mircosat", "Jan. 12, 2018", "PSLV-C40/Cartosat-2 Series Satellite Missionᵇ", "Experimental"],
+    ["104.", "Cartosat-2 Series Satellite", "Jan. 12, 2018", "PSLV-C40/Cartosat-2 Series Satellite Missionᵇ", "Earth Observation"],
+    ["105.", "GSAT-6A", "Mar. 29, 2018", "GSLV-F08/GSAT-6A Missionᵇ", "Communication"],
+    ["106.", "IRNSS-1I", "Apr. 12, 2018", "PSLV-C41/IRNSS-1Iᵇ", "Navigation"],
+    ["107.", "GSAT-29", "Nov. 14, 2018", "GSLV Mk III-D2/ GSAT-29 Mission", "Communication"],
+    ["108.", "GSAT-11 Mission", "Dec. 05, 2018", "Ariane-5 VA-246", "Communication"],
+    ["109.", "GSAT-7A", "Dec. 19, 2018", "GSLV-F11/GSAT-7A Mission", "Communication"],
+    ["110.", "GSAT-31", "Feb 06, 2019", "Ariane-5 VA-247", "Communication"],
+    ["111.", "HysIS", "Nov. 29, 2018", "PSLV-C43/HysIS Mission", "Earth Observation"],
+    ["112.", "RISAT-2B", "May 22, 2019", "PSLV-C46 Mission", "Disaster Management System, Earth Observation"],
+    ["113.", "Kalamsat-V2", "Jan. 24, 2019", "PSLV-C44", "University/ Academic Institute"],
+    ["GSLV MkIII-MI Successfully Launches Chandrayaan-2 spacecraft on July 22, 2019", "", "", "", ""]
+  ],
+  "repeated_header": false,
+  "note": "Table continues from the previous page; no header row is printed on this page, so header is empty. Superscript footnote markers b and c are written as Unicode superscripts (ᵇ, ᶜ). Wrapped cell lines joined with a single space; 'IRNSS-' / '1H' joined as 'IRNSS-1H'. Final row is one printed line spanning the first four columns, put in the first cell with the rest empty. 'Mircosat' and 'Feb 06, 2019' (no period) kept as printed. Running header '206 PHYSICS' and the prose paragraph below the table are outside target_box_in_crop and were excluded."
+}

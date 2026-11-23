@@ -1,0 +1,158 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "a rectangular coordinate system consisting of three mutually perpenducular axes, labelled X-, Y-, and Z- axes. The point of intersection of these three axes is called origin (O) and serves as the reference point. The coordinates (x, y. z) of an object describe the position of the object with respect to this coordinate system. To measure time, we position a clock in this system. This coordinate system along with a clock constitutes a frame of reference.",
+      "continues_from_previous": true,
+      "bold_terms": [
+        "reference point",
+        "frame of reference"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "If one or more coordinates of an object change with time, we say that the object is in motion. Otherwise, the object is said to be at rest with respect to this frame of reference.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The choice of a set of axes in a frame of reference depends upon the situation. For example, for describing motion in one dimension, we need only one axis. To describe motion in two/three dimensions, we need a set of two/ three axes.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Description of an event depends on the frame of reference chosen for the description. For example, when you say that a car is moving on a road, you are describing the car with respect to a frame of reference attached to you or to the ground. But with respect to a frame of reference attached with a person sitting in the car, the car is at rest.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "To describe motion along a straight line, we can choose an axis, say X-axis, so that it coincides with the path of the object. We then measure the position of the object with reference to a conveniently chosen origin, say O, as shown in Fig. 3.1. Positions to the right of O are taken as positive and to the left of O, as negative. Following this convention, the position coordinates of point P and Q in Fig. 3.1 are +360 m and +240 m. Similarly, the position coordinate of point R is –120 m.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "Path length"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Consider the motion of a car along a straight line. We choose the x-axis such that it coincides",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "with the path of the car’s motion and origin of the axis as the point from where the car started moving, i.e. the car was at x = 0 at t = 0 (Fig. 3.1). Let P, Q and R represent the positions of the car at different instants of time. Consider two cases of motion. In the first case, the car moves from O to P. Then the distance moved by the car is OP = +360 m. This distance is called the path length traversed by the car. In the second case, the car moves from O to P and then moves back from P to Q. During this course of motion, the path length traversed is OP + PQ = + 360 m + (+120 m) = + 480 m. Path length is a scalar quantity — a quantity that has a magnitude only and no direction (see Chapter 4).",
+      "bold_terms": [
+        "This distance is called the path length"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "Displacement"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "It is useful to define another quantity displacement as the change in position. Let x₁ and x₂ be the positions of an object at time t₁ and t₂. Then its displacement, denoted by ∆x, in time ∆t = (t₂ - t₁), is given by the difference between the final and initial positions :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1177,
+        1014,
+        1330,
+        1052
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "(We use the Greek letter delta (∆) to denote a change in a quantity.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "If x₂ > x₁, ∆x is positive; and if x₂ < x₁, ∆x is negative.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Displacement has both magnitude and direction. Such quantities are represented by vectors. You will read about vectors in the next chapter. Presently, we are dealing with motion along a straight line (also called rectilinear motion) only. In one-dimensional motion, there are only two directions (backward and forward, upward and downward) in which an object can move, and these two directions can easily be specified by + and – signs. For example, displacement of the car in moving from O to P is :",
+      "bold_terms": [
+        "rectilinear motion"
+      ],
+      "italic_terms": [
+        "only two"
+      ]
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1019,
+        1548,
+        1542,
+        1589
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "The displacement has a magnitude of 360 m and is directed in the positive x direction as indicated by the + sign. Similarly, the displacement of the car from P to Q is 240 m – 360 m = – 120 m. The",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        338,
+        1750,
+        1581,
+        1902
+      ],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "figure_caption",
+      "text": "Fig. 3.1 x-axis, origin and positions of a car at different times."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "40",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('a rectangular coordinate system consisting of...'), so first_block_continues_from_previous is true. The page's prose ends mid-sentence in block 16 ('...= – 120 m. The'); the full-width Fig. 3.1 and its caption (blocks 17-18) sit below both columns and are listed last, so last_block_continues_on_next refers to block 16's prose. Reprint stamp on this page is '2022-23'. 'perpenducular' and '(x, y. z)' kept as printed. The 'Path length' paragraph runs from the foot of the left column to the top of the right column; the text layer stores the right column first, so it is split at the column break into blocks 7 ('...such that it coincides') and 8 ('with the path of the car’s motion...'), which are one continuous sentence/paragraph on the page."
+}

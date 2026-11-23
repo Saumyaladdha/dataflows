@@ -1,0 +1,42 @@
+{
+  "spec": {
+    "title": "Two long parallel conductors a and b carrying currents Ia and Ib, separated by d; field Ba at b and force Fba on a length L of b",
+    "width": 512,
+    "height": 430,
+    "draw": [
+      {"kind": "line", "from": [44.36, 144.02], "to": [329.36, 373.02]},
+      {"kind": "line", "from": [55.64, 129.98], "to": [340.64, 358.98]},
+      {"kind": "ellipse", "centre": [50, 137], "rx": 3.5, "ry": 9, "deg": 38.78},
+      {"kind": "ellipse", "centre": [335, 366], "rx": 3.5, "ry": 9, "deg": 38.78},
+      {"kind": "line", "from": [144.36, 82.02], "to": [426.36, 306.02]},
+      {"kind": "line", "from": [155.64, 67.98], "to": [437.64, 291.98]},
+      {"kind": "ellipse", "centre": [150, 75], "rx": 3.5, "ry": 9, "deg": 38.78},
+      {"kind": "ellipse", "centre": [432, 299], "rx": 3.5, "ry": 9, "deg": 38.78},
+      {"kind": "line", "from": [338, 368.4], "to": [400, 418], "width": 0.6},
+      {"kind": "line", "from": [435, 301.4], "to": [495, 349], "width": 0.6},
+      {"kind": "line", "from": [376, 393], "to": [474, 334], "arrow": "both", "width": 0.8},
+      {"kind": "line", "from": [243.4, 161.6], "to": [254.6, 147.6]},
+      {"kind": "line", "from": [334.4, 234.7], "to": [345.6, 220.7]},
+      {"kind": "line", "from": [345.6, 220.7], "to": [400, 172], "width": 0.6},
+      {"kind": "line", "from": [254.6, 147.6], "to": [312, 94], "width": 0.6},
+      {"kind": "line", "from": [396, 172], "to": [306, 99], "arrow": "both", "width": 0.8},
+      {"kind": "line", "from": [295, 175], "to": [295, 65], "arrow": "end", "width": 1.5},
+      {"kind": "line", "from": [295, 175], "to": [243, 218], "arrow": "end", "width": 1.5},
+      {"kind": "line", "from": [12, 102], "to": [45, 133], "dashed": true, "arrow": "end"},
+      {"kind": "line", "from": [110, 38], "to": [143, 70], "dashed": true, "arrow": "end"},
+      {"kind": "label", "text": "a", "at": [211, 299], "style": "serif"},
+      {"kind": "label", "text": "b", "at": [405, 240], "style": "serif"},
+      {"kind": "label", "text": "d", "at": [424, 363], "italic": true},
+      {"kind": "label", "text": "L", "at": [352, 134], "italic": true},
+      {"kind": "label", "text": "F", "sub": "ba", "at": [228, 208]},
+      {"kind": "label", "text": "B", "sub": "a", "at": [297, 48]},
+      {"kind": "label", "text": "I", "sub": "a", "italic": true, "at": [28, 92]},
+      {"kind": "label", "text": "I", "sub": "b", "italic": true, "at": [124, 25]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Conductors drawn as outlined cylinders (side edges and end ellipses); the printed blue tint is not reproduced. Positions taken from the printed cut-out (y flipped)."
+}

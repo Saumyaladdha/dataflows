@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "(d) Magnetic field arises due to charges in motion. Can a system have magnetic moments even though its net charge is zero?\nSolution\n(a) No. The magnetic force is always normal to B (remember magnetic force = qv × B). It is misleading to call magnetic field lines as lines of force.\n(b) Gauss’s law of magnetism states that the flux of B through any closed surface is always zero ∫_S B.∆s = 0 .\nIf monopoles existed, the right hand side would be equal to the monopole (magnetic charge) qₘ enclosed by S. [Analogous to Gauss’s law of electrostatics, ∫_S B.∆s = µ₀qₘ where qₘ is the (monopole) magnetic charge enclosed by S.]\n(c) No. There is no force or torque on an element due to the field produced by that element itself. But there is a force (or torque) on an element of the same wire. (For the special case of a straight wire, this force is zero.)\n(d) Yes. The average of the charge in the system may be zero. Yet, the mean of the magnetic moments due to various current loops may not be zero. We will come across such examples in connection with paramagnetic material where atoms have net dipole moment through their net charge is zero.",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": ["No", "magnetic field lines", "lines of force", "Yes"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "5.4 MAGNETISATION AND MAGNETIC INTENSITY"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The earth abounds with a bewildering variety of elements and compounds. In addition, we have been synthesising new alloys, compounds and even elements. One would like to classify the magnetic properties of these substances. In the present section, we define and explain certain terms which will help us to carry out this exercise.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "We have seen that a circulating electron in an atom has a magnetic moment. In a bulk material, these moments add up vectorially and they can give a net magnetic moment which is non-zero. We define magnetisation M of a sample to be equal to its net magnetic moment per unit volume:",
+      "bold_terms": [],
+      "italic_terms": ["magnetisation"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1580, 1172, 1662],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "M is a vector with dimensions L⁻¹ A and is measured in a units of A m⁻¹.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Consider a long solenoid of n turns per unit length and carrying a current I. The magnetic field in the interior of the solenoid was shown to be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1808, 1172, 1854],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "If the interior of the solenoid is filled with a material with non-zero magnetisation, the field inside the solenoid will be greater than B₀. The net B field in the interior of the solenoid may be expressed as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1978, 1172, 2030],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and Matter",
+    "EXAMPLE 5.4",
+    "145",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-box: Example 5.4 continues from the previous page with question part (d) and the Solution (previous_page_last_block was null, judged from the image). The image renders the cross-product sign in 'qv × B' as a blank; the text layer has '×', which is kept. The two inline surface integrals in solution (b) are transcribed inline as '∫_S B.∆s = 0' and '∫_S B.∆s = µ₀qₘ' (subscript S on the integral). Displayed equations (5.7), (5.8), (5.9) are deferred to A2S. Bold M, B, B₀ vector symbols and italic single-letter scalars (n, I, S, V, q) are excluded from bold/italic terms per the vector/scalar convention. The page ends on equation (5.9); the sentence 'may be expressed as' is completed by it, though the next page may continue with an explanation of Bm."
+}

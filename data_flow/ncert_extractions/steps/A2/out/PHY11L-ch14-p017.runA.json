@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "ω₂. Since ω = 2πν, the beat frequency νbeat, is given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1080, 289, 1620, 326],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Fig. 14.16 illustrates the phenomenon of beats for two harmonic waves of frequencies 11 Hz and 9 Hz. The amplitude of the resultant wave shows beats at a frequency of 2 Hz.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1064, 551, 1544, 1123],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 14.16 Superposition of two harmonic waves, one of frequency 11 Hz (a), and the other of frequency 9Hz (b), giving rise to beats of frequency 2 Hz, as shown in (c)."
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 14.6 Two sitar strings A and B playing the note ‘Dha’ are slightly out of tune and produce beats of frequency 5 Hz. The tension of the string B is slightly increased and the beat frequency is found to decrease to 3 Hz. What is the original frequency of B if the frequency of A is 427 Hz ?",
+      "bold_terms": ["Example 14.6"],
+      "italic_terms": ["Dha"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Answer Increase in the tension of a string increases its frequency. If the original frequency of B (νB) were greater than that of A (νA), further increase in νB should have resulted in an increase in the beat frequency. But the beat frequency is found to decrease. This shows that νB < νA. Since νA – νB = 5 Hz, and νA = 427 Hz, we get νB = 422 Hz.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [437, 234, 822, 777],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Musical Pillars\nTemples often have some pillars portraying human figures playing musical instruments, but seldom do these pillars themselves produce music. At the Nellaiappar temple in Tamil Nadu, gentle taps on a cluster of pillars carved out of a single piece of rock produce the basic notes of Indian classical music, viz. Sa, Re, Ga, Ma, Pa, Dha, Ni, Sa. Vibrations of these pillars depend on elasticity of the stone used, its density and shape.\nMusical pillars are categorised into three types: The first is called the Shruti Pillar, as it can produce the basic notes — the “swaras”. The second type is the Gana Thoongal, which generates the basic tunes that make up the “ragas”. The third variety is the Laya Thoongal pillars that produce “taal” (beats) when tapped. The pillars at the Nellaiappar temple are a combination of the Shruti and Laya types.\nArchaeologists date the Nelliappar temple to the 7th century and claim it was built by successive rulers of the Pandyan dynasty.\nThe musical pillars of Nelliappar and several other temples in southern India like those at Hampi (picture), Kanyakumari, and Thiruvananthapuram are unique to the country and have no parallel in any other part of the world.",
+      "bold_terms": ["Shruti Pillar", "Gana Thoongal", "Laya Thoongal"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "294",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "Two-column page. The left column is entirely a self-contained 'Musical Pillars' sidebar box (photo of Hampi pillars + box text); the right column carries the main text flow, which opens mid-sentence ('ω₂. Since ...') continuing from page 16. To keep the cross-page continuation on the first block, the main-flow right column is listed first and the sidebar box (blocks 8-9) last. previous_page_last_block was null although this is page 17; continuation judged from the page itself (starts mid-sentence with 'ω₂.'). Subscripts 'beat', 'B', 'A' on ν have no Unicode subscript form and are written inline as in the text layer (νbeat, νB, νA). Line-break hyphen 'instru-/ments' joined as 'instruments'. The example's start/end triangle markers (text layer 'u' and '⊳') are decorative glyphs and omitted. 'Nellaiappar'/'Nelliappar' spelling variation is as printed."
+}

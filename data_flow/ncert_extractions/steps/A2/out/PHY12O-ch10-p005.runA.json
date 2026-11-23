@@ -1,0 +1,95 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "10.3 REFRACTION AND REFLECTION OF PLANE WAVES USING HUYGENS PRINCIPLE"
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "10.3.1 Refraction of a plane wave"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We will now use Huygens principle to derive the laws of refraction. Let PP′ represent the surface separating medium 1 and medium 2, as shown in Fig. 10.4. Let v₁ and v₂ represent the speed of light in medium 1 and medium 2, respectively. We assume a plane wavefront AB propagating in the direction A′A incident on the interface at an angle i as shown in the figure. Let τ be the time taken by the wavefront to travel the distance BC. Thus,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [272, 845, 414, 883],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [311, 916, 899, 1363],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.4 A plane wave AB is incident at an angle i on the surface PP′ separating medium 1 and medium 2. The plane wave undergoes refraction and CE represents the refracted wavefront. The figure corresponds to v₂ < v₁ so that the refracted waves bends towards the normal.",
+      "bold_terms": ["FIGURE 10.4"],
+      "italic_terms": ["A plane wave"]
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Christiaan Huygens (1629 – 1695) Dutch physicist, astronomer, mathematician and the founder of the wave theory of light. His book, Treatise on light, makes fascinating reading even today. He brilliantly explained the double refraction shown by the mineral calcite in this work in addition to reflection and refraction. He was the first to analyse circular and simple harmonic motion and designed and built improved clocks and telescopes. He discovered the true geometry of Saturn’s rings.",
+      "bold_terms": ["Christiaan Huygens (1629 – 1695)"],
+      "italic_terms": ["Treatise on light"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "In order to determine the shape of the refracted wavefront, we draw a sphere of radius v₂τ from the point A in the second medium (the speed of the wave in the second medium is v₂). Let CE represent a tangent plane drawn from the point C on to the sphere. Then, AE = v₂ τ and CE would represent the refracted wavefront. If we now consider the triangles ABC and AEC, we readily obtain",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 1804, 1177, 1891],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "and",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 1940, 1177, 2022],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where i and r are the angles of incidence and refraction, respectively.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "355",
+    "Wave Optics",
+    "2022-23",
+    "CHRISTIAAN HUYGENS (1629 – 1695)"
+  ],
+  "note": "Reprint stamp on this page reads 2022-23 (not 2024-25). The vertical side label 'CHRISTIAAN HUYGENS (1629 – 1695)' beside the biography box is margin furniture and is listed as removed; the box's own text is kept as block 7. The portrait inside the box is not deferred. Bboxes are in original image pixels (1675x2187)."
+}

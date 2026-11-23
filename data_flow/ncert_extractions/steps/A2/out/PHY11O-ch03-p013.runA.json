@@ -1,0 +1,156 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "initial velocity increases the stopping distance by a factor of 4 (for the same deceleration).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "For the car of a particular make, the braking distance was found to be 10 m, 20 m, 34 m and 50 m corresponding to velocities of 11, 15, 20 and 25 m/s which are nearly consistent with the above formula.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Stopping distance is an important factor considered in setting speed limits, for example, in school zones.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 3.8 Reaction time : When a situation demands our immediate action, it takes some time before we really respond. Reaction time is the time a person takes to observe, think and act. For example, if a person is driving and suddenly a boy appears on the road, then the time elapsed before he slams the brakes of the car is the reaction time. Reaction time depends on complexity of the situation and on an individual.\nYou can measure your reaction time by a simple experiment. Take a ruler and ask your friend to drop it vertically through the gap between your thumb and forefinger (Fig. 3.15). After you catch it, find the distance d travelled by the ruler. In a particular case, d was found to be 21.0 cm. Estimate reaction time.",
+      "bold_terms": ["Example 3.8", "Reaction time :"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [370, 1338, 626, 1733],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 3.15 Measuring the reaction time."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Answer The ruler drops under free fall. Therefore, vₒ = 0, and a = – g = –9.8 m s⁻². The distance travelled d and the reaction time tᵣ are related by",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [992, 242, 1134, 305],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [885, 327, 1128, 403],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Given d = 21.0 cm and g = 9.8 m s⁻² the reaction time is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [970, 482, 1275, 554],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "3.7 RELATIVE VELOCITY"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "You must be familiar with the experience of travelling in a train and being overtaken by another train moving in the same direction as you are. While that train must be travelling faster than you to be able to pass you, it does seem slower to you than it would be to someone standing on the ground and watching both the trains. In case both the trains have the same velocity with respect to the ground, then to you the other train would seem to be not moving at all. To understand such observations, we now introduce the concept of relative velocity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Consider two objects A and B moving uniformly with average velocities $v_A$ and $v_B$ in one dimension, say along x-axis. (Unless otherwise specified, the velocities mentioned in this chapter are measured with reference to the ground). If $x_A$ (0) and $x_B$ (0) are positions of objects A and B, respectively at time t = 0, their positions $x_A$ (t) and $x_B$ (t) at time t are given by:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [959, 1321, 1521, 1393],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Then, the displacement from object A to object B is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [959, 1480, 1521, 1557],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Equation (3.13) is easily interpreted. It tells us that as seen from object A, object B has a velocity $v_B$ – $v_A$ because the displacement from A to B changes steadily by the amount $v_B$ – $v_A$ in each unit of time. We say that the velocity of object B relative to object A is $v_B$ – $v_A$ :",
+      "bold_terms": [],
+      "italic_terms": ["relative to object A"]
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1041, 1782, 1521, 1818],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Similarly, velocity of object A relative to object B is:",
+      "bold_terms": [],
+      "italic_terms": ["relative to object B"]
+    },
+    {
+      "n": 21,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1041, 1897, 1521, 1935],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MOTION IN A STRAIGHT LINE",
+    "51",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but page 13 opens mid-sentence ('initial velocity increases the stopping distance...'), so first block is marked as continuing. The word 'Or,' printed beside the t_r = sqrt(2d/g) equation is included inside that equation's bbox (n=9). Inline symbols with capital-letter subscripts (v_A, x_B, ...) are written as inline LaTeX because Unicode has no capital subscript letters. The worked-example Answer (n=7 to n=11) sits outside the shaded box and runs from the left column into the right column."
+}

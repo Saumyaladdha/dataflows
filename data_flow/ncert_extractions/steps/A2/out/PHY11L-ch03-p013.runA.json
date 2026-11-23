@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [325, 200, 703, 552], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig 3.16 Motion of an object projected with velocity vₒ at angle θₒ."},
+    {"n": 3, "kind": "paragraph", "text": "If we take the initial position to be the origin of the reference frame as shown in Fig. 3.16, we have :", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [292, 735, 480, 780], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Then, Eq.(3.34b) becomes :", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [200, 835, 840, 922], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "The components of velocity at time t can be obtained using Eq.(3.33b) :", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [292, 1008, 840, 1106], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "Equation (3.37) gives the x-, and y-coordinates of the position of a projectile at time t in terms of two parameters — initial speed vₒ and projection angle θₒ. Notice that the choice of mutually perpendicular x-, and y-directions for the analysis of the projectile motion has resulted in a simplification. One of the components of velocity, i.e. x-component remains constant throughout the motion and only the y- component changes, like an object in free fall in vertical direction. This is shown graphically at few instants in Fig. 3.17. Note that at the point of maximum height, vy= 0 and therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [203, 1565, 415, 1648], "text": ""},
+    {"n": 11, "kind": "heading", "text": "Equation of path of a projectile"},
+    {"n": 12, "kind": "paragraph", "text": "What is the shape of the path followed by the projectile? This can be seen by eliminating the time between the expressions for x and y as given in Eq. (3.37). We obtain:", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [280, 1843, 840, 1950], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "Now, since g, θₒ and vₒ are constants, Eq. (3.39) is of the form y = a x + b x², in which a and b are constants. This is the equation of a parabola, i.e. the path of the projectile is a parabola (Fig. 3.17).", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "figure", "needs_special": true, "bbox": [918, 376, 1506, 846], "text": ""},
+    {"n": 16, "kind": "figure_caption", "text": "Fig. 3.17 The path of a projectile is a parabola."},
+    {"n": 17, "kind": "heading", "text": "Time of maximum height"},
+    {"n": 18, "kind": "paragraph", "text": "How much time does the projectile take to reach the maximum height ? Let this time be denoted by tₘ. Since at this point, vy= 0, we have from Eq. (3.38):", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [890, 1068, 1522, 1155], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "The total time Tf during which the projectile is in flight can be obtained by putting y = 0 in Eq. (3.37). We get :", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [985, 1263, 1522, 1307], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "Tf is known as the time of flight of the projectile. We note that Tf = 2 tₘ , which is expected because of the symmetry of the parabolic path.", "bold_terms": ["time of flight"], "italic_terms": []},
+    {"n": 23, "kind": "heading", "text": "Maximum height of a projectile"},
+    {"n": 24, "kind": "paragraph", "text": "The maximum height hₘ reached by the projectile can be calculated by substituting t = tₘ in Eq. (3.37) :", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [890, 1578, 1522, 1794], "text": ""},
+    {"n": 26, "kind": "heading", "text": "Horizontal range of a projectile"},
+    {"n": 27, "kind": "paragraph", "text": "The horizontal distance travelled by a projectile from its initial position (x = y = 0) to the position where it passes y = 0 during its fall is called the horizontal", "continues_on_next": true, "bold_terms": ["horizontal"], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "39",
+    "2024-25"
+  ],
+  "note": "Two-column page; left column read first. All display equations (xₒ = 0, yₒ = 0; 3.37; 3.38; θ = tan⁻¹(vy/vx); 3.39; 3.40a; 3.40b; hₘ derivation and 3.41) deferred as needs_special. Subscripts written with real Unicode where a character exists (ₒ, ₘ); subscript y and f have no Unicode subscript letter, so vy and Tf are written plain. The page prints θ = tan⁻¹ (vy/vx) = o (letter o where 0 is meant), inside a deferred equation. 'horizontal' at page end is bold and continues to 'range' on the next page. previous_page_last_block was null although this is page 13; page begins with a figure and a fresh sentence, so no continuation."
+}

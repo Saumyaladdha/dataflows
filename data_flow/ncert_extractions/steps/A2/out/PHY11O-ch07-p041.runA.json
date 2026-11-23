@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "are the linear velocities of the points A, B and C on the disc shown in Fig. 7.41? Will the disc roll in the direction indicated ?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [567, 294, 1166, 670],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 7.41"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "7.29 Explain why friction is necessary to make the disc in Fig. 7.41 roll in the direction indicated.\n(a) Give the direction of frictional force at B, and the sense of frictional torque, before perfect rolling begins.\n(b) What is the force of friction after perfect rolling begins ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "7.30 A solid disc and a ring, both of radius 10 cm are placed on a horizontal table simultaneously, with initial angular speed equal to 10 π rad s⁻¹. Which of the two will start to roll earlier ? The co-efficient of kinetic friction is µₖ = 0.2.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "7.31 A cylinder of mass 10 kg and radius 15 cm is rolling perfectly on a plane of inclination 30°. The co-efficient of static friction µₛ = 0.25.\n(a) How much is the force of friction acting on the cylinder ?\n(b) What is the work done against friction during rolling ?\n(c) If the inclination θ of the plane is increased, at what value of θ does the cylinder begin to skid, and not roll perfectly ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "7.32 Read each statement below carefully, and state, with reasons, if it is true or false;\n(a) During rolling, the force of friction acts in the same direction as the direction of motion of the CM of the body.\n(b) The instantaneous speed of the point of contact during rolling is zero.\n(c) The instantaneous acceleration of the point of contact during rolling is zero.\n(d) For perfect rolling motion, work done against friction is zero.\n(e) A wheel moving down a perfectly frictionless inclined plane will undergo slipping (not rolling) motion.",
+      "bold_terms": [],
+      "italic_terms": ["frictionless"]
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "7.33 Separation of Motion of a system of particles into motion of the centre of mass and motion about the centre of mass :\n(a) Show p = p′ᵢ + mᵢV\nwhere pᵢ is the momentum of the ith particle (of mass mᵢ) and p′ᵢ = mᵢ v′ᵢ. Note v′ᵢ is the velocity of the ith particle relative to the centre of mass.\nAlso, prove using the definition of the centre of mass ∑ p′ᵢ = 0\n(b) Show K = K′ + ½MV²\nwhere K is the total kinetic energy of the system of particles, K′ is the total kinetic energy of the system when the particle velocities are taken with respect to the centre of mass and MV²/2 is the kinetic energy of the translation of the system as a whole (i.e. of the centre of mass motion of the system). The result has been used in Sec. 7.14.\n(c) Show L = L′ + R × MV\nwhere L′ = ∑r′ᵢ × p′ᵢ is the angular momentum of the system about the centre of mass with",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "181",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence: block 1 is the tail of exercise 7.28 from the previous page, so it is marked as continuing. Exercise 7.33 (a) prints 'p = p′ᵢ + mᵢV' with no subscript on the left-hand p; copied as printed. Vector symbols in 7.33 are bold in print (vector notation, not recorded as bold_terms). Page ends mid-sentence in 7.33(c)."
+}

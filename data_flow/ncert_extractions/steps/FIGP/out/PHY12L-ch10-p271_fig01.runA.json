@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "title": "Two polaroids P2 and P1 at 0, 45 and 90 degrees (a) and the electric vector through two polaroids (b)",
+    "width": 500,
+    "height": 510,
+    "draw": [
+      {"kind": "line", "from": [12, 472], "to": [94, 472]},
+      {"kind": "line", "from": [12, 472], "to": [12, 362]},
+      {"kind": "line", "from": [12, 362], "to": [36, 362]},
+      {"kind": "line", "from": [36, 362], "to": [94, 362], "dashed": true},
+      {"kind": "line", "from": [94, 472], "to": [94, 444]},
+      {"kind": "line", "from": [94, 444], "to": [94, 362], "dashed": true},
+      {"kind": "polygon", "points": [[36, 444], [118, 444], [118, 333], [36, 333]]},
+      {"kind": "label", "text": "P", "sub": "2", "at": [50, 492]},
+      {"kind": "label", "text": "P", "sub": "1", "at": [86, 300]},
+
+      {"kind": "polygon", "points": [[182, 407], [248, 453], [248, 360], [213, 360]], "fill": "#999999"},
+      {"kind": "polygon", "points": [[166, 470], [248, 470], [248, 360], [166, 360]]},
+      {"kind": "polygon", "points": [[248, 453], [310, 340], [242, 316], [182, 407]]},
+      {"kind": "label", "text": "P", "sub": "2", "at": [202, 490]},
+      {"kind": "label", "text": "P", "sub": "1", "at": [268, 300]},
+
+      {"kind": "polygon", "points": [[362, 414], [408, 414], [408, 360], [362, 360]], "fill": "#222222"},
+      {"kind": "polygon", "points": [[326, 472], [408, 472], [408, 360], [326, 360]]},
+      {"kind": "polygon", "points": [[362, 414], [473, 414], [473, 332], [362, 332]]},
+      {"kind": "label", "text": "P", "sub": "2", "at": [366, 492]},
+      {"kind": "label", "text": "P", "sub": "1", "at": [404, 296]},
+
+      {"kind": "label", "text": "(a)", "at": [245, 255]},
+
+      {"kind": "polygon", "points": [[38, 194], [94, 221], [94, 133], [38, 107]]},
+      {"kind": "polygon", "points": [[134, 155], [190, 183], [190, 98], [134, 71]]},
+      {"kind": "line", "from": [66, 161], "to": [134, 127.4]},
+      {"kind": "line", "from": [170, 109.6], "to": [232, 79]},
+      {"kind": "line", "from": [115, 167], "to": [115, 117], "arrow": "both"},
+      {"kind": "line", "from": [215, 113], "to": [215, 63], "arrow": "both"},
+
+      {"kind": "line", "from": [258, 195], "to": [278, 186]},
+      {"kind": "polygon", "points": [[278, 192], [330, 216], [330, 130], [278, 104]]},
+      {"kind": "polygon", "points": [[352, 97], [415, 166], [470, 142], [408, 73]]},
+      {"kind": "line", "from": [312, 168], "to": [384.5, 132.5]},
+      {"kind": "line", "from": [420, 115.2], "to": [488, 82]},
+      {"kind": "line", "from": [352, 170], "to": [352, 122], "arrow": "both"},
+      {"kind": "line", "from": [446, 74], "to": [486, 106], "arrow": "both"},
+
+      {"kind": "label", "text": "(b)", "at": [255, 20]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Coordinates traced from the printed image (y up). The hidden edges of P2 behind P1 in the first panel are printed dotted (in blue); drawn dashed in black. Shaded overlaps drawn as filled polygons: grey at 45 degrees, black at 90 degrees. printed_text is empty, so the labels P2, P1, (a), (b) may be outlined art in the PDF."
+}

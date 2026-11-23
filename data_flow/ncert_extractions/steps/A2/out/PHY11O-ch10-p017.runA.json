@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Suppose that we move the bar by a small distance d as shown. Since the area of the surface increases, the system now has more energy, this means that some work has been done against an internal force. Let this internal force be F, the work done by the applied force is F·d = Fd. From conservation of energy, this is stored as additional energy in the film. If the surface energy of the film is S per unit area, the extra area is 2dl. A film has two sides and the liquid in between, so there are two surfaces and the extra energy is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 720, 890, 768],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 775, 890, 820],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "This quantity S is the magnitude of surface tension. It is equal to the surface energy per unit area of the liquid interface and is also equal to the force per unit length exerted by the fluid on the movable bar.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "So far we have talked about the surface of one liquid. More generally, we need to consider fluid surface in contact with other fluids or solid surfaces. The surface energy in that case depends on the materials on both sides of the surface. For example, if the molecules of the materials attract each other, surface energy is reduced while if they repel each other the surface energy is increased. Thus, more appropriately, the surface energy is the energy of the interface between two materials and depends on both of them.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "We make the following observations from above:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "(i) Surface tension is a force per unit length (or surface energy per unit area) acting in the plane of the interface between the plane of the liquid and any other substance; it also is the extra energy that the molecules at the interface have as compared to molecules in the interior.\n(ii) At any point on the interface besides the boundary, we can draw a line and imagine equal and opposite surface tension forces S per unit length of the line acting perpendicular to the line, in the plane of the interface. The line is in equilibrium. To be more specific, imagine a line of atoms or molecules at the surface. The atoms to the left pull the line towards them; those to the right pull it towards them! This line of atoms is in equilibrium under tension. If the line really marks the end of the interface, as in Figure 10.16 (a) and (b) there is only the force S per unit length acting inwards.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Table 10.3 gives the surface tension of various liquids. The value of surface tension depends on temperature. Like viscosity, the surface tension of a liquid usually falls with temperature.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [930, 930, 1575, 1465],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "A fluid will stick to a solid surface if the surface energy between fluid and the solid is smaller than the sum of surface energies between solid-air, and fluid-air. Now there is attraction between the solid surface and the liquid. It can be directly measured experimentaly as schematically shown in Fig. 10.18. A flat vertical glass plate, below which a vessel of some liquid is kept, forms one arm of the balance. The plate is balanced by weights",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "266",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Two-column page. Equations (10.21) and (10.22) deferred as equation blocks; Table 10.3 deferred whole, its bbox includes the caption 'Table 10.3 Surface tension of some liquids at the temperatures indicated with the heats of the vaporisation' (table header 'Temp (°C)' is printed with a degree sign; text layer shows 'oC'). The image prints F·d with a middle dot and bold vector F and d; text layer has 'F.d'. 'experimentaly' misspelling kept as printed. previous_page_last_block was null although page is 17; first block starts a new sentence so no continuation flagged. Bboxes are in original 1698x2234 image pixels."
+}

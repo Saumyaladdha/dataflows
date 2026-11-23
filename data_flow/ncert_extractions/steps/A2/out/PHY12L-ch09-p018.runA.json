@@ -1,0 +1,125 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 295, 630, 375],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "so that we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 432, 1450, 512],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The derivation is valid for any number of thin lenses in contact. If several thin lenses of focal length f₁, f₂, f₃,... are in contact, the effective focal length of their combination is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 640, 1450, 722],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "In terms of power, Eq. (9.31) can be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 770, 1450, 812],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where P is the net power of the lens combination. Note that the sum in Eq. (9.32) is an algebraic sum of individual powers, so some of the terms on the right side may be positive (for convex lenses) and some negative (for concave lenses). Combination of lenses helps to obtain diverging or converging lenses of desired magnification. It also enhances sharpness of the image. Since the image formed by the first lens becomes the object for the second, Eq. (9.25) implies that the total magnification m of the combination is a product of magnification (m₁, m₂, m₃,...) of individual lenses",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 1142, 1450, 1180],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Such a system of combination of lenses is commonly used in designing lenses for cameras, microscopes, telescopes and other optical instruments.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 9.8 Find the position of the image formed by the lens combination given in the Fig. 9.20.",
+      "bold_terms": ["Example 9.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [668, 1400, 1220, 1690],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.20"
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Solution  Image formed by the first lens",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [477, 1790, 660, 1955],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "box",
+      "text": "or v₁ = 15 cm",
+      "bold_terms": [],
+      "italic_terms": [],
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "238",
+    "EXAMPLE 9.8",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although page is 18; page opens mid-derivation with the lens equation 1/v - 1/u = 1/f followed by 'so that we get', so the first block is judged to continue from the previous page. Example 9.8 box (problem, Fig. 9.20, start of solution) runs onto the next page. 'EXAMPLE 9.8' in the removed list is the vertical side tab of the example box, not the bold 'Example 9.8' lead-in kept in block 11. Equations 9.30-9.33 and the Example's lens equations deferred as needs_special."
+}

@@ -1,0 +1,119 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [215, 303, 821, 1080],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.22 (a) The area vector of the loop ABCD makes an arbitrary angle θ with the magnetic field. (b) Top view of the loop. The forces F₁ and F₂ acting on the arms AB and CD are indicated.",
+      "bold_terms": ["FIGURE 4.22"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "the coil to be angle θ (The previous case corresponds to θ = π/2). Figure 4.22 illustrates this general case.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The forces on the arms BC and DA are equal, opposite, and act along the axis of the coil, which connects the centres of mass of BC and DA. Being collinear along the axis they cancel each other, resulting in no net force or torque. The forces on arms AB and CD are F₁ and F₂. They too are equal and opposite, with magnitude,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [898, 667, 1103, 706],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "But they are not collinear!  This results in a couple as before. The torque is, however, less than the earlier case when plane of loop was along the magnetic field. This is because the perpendicular distance between the forces of the couple has decreased. Figure 4.22(b) is a view of the arrangement from the AD end and it illustrates these two forces constituting a couple. The magnitude of the torque on the loop is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [898, 1047, 1538, 1213],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "As θ → 0, the perpendicular distance between the forces of the couple also approaches zero. This makes the forces collinear and the net force and torque zero. The torques in Eqs. (4.26) and (4.27) can be expressed as vector product of the magnetic moment of the coil and the magnetic field. We define the magnetic moment of the current loop as,",
+      "bold_terms": [],
+      "italic_terms": ["magnetic moment"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [579, 1472, 1538, 1510],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where the direction of the area vector A is given by the right-hand thumb rule and is directed into the plane of the paper in Fig. 4.21. Then as the angle between m and B is θ ,  Eqs. (4.26) and (4.27) can be expressed by one expression",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [579, 1665, 1538, 1703],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "This  is analogous to the electrostatic case (Electric dipole of dipole moment pₑ in an electric field E).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [579, 1792, 739, 1836],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "As is clear from Eq. (4.28), the dimensions of the magnetic moment are [A][L²] and its unit is Am².",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "From Eq. (4.29), we see that the torque τ vanishes when m is either parallel or antiparallel to the magnetic field B. This indicates a state of equilibrium as there is no torque on the coil (this also applies to any object with a magnetic moment m). When m and B are parallel the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "158",
+    "2022-23"
+  ],
+  "note": "Page starts mid-sentence (previous_page_last_block is null but the text opens with lowercase 'the coil to be angle θ'). Figure 4.22 (a)/(b) sits in the left column and is listed first. Text layer's 'θ à 0' rendered as 'θ → 0' per the image. Bold single-letter vectors (F₁, F₂, A, m, B, E, pₑ, τ) excluded from bold_terms per the vector-notation rule. Equations F₁ = F₂ = I b B, (4.27), (4.28), (4.29) and τ = pₑ × E deferred to A2S."
+}

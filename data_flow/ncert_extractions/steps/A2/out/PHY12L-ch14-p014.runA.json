@@ -1,0 +1,63 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "is not limited by the magnitude of the applied voltage but is limited due to the concentration of the minority carrier on either side of the junction.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The current under reverse bias is essentially voltage independent upto a critical reverse bias voltage, known as breakdown voltage (Vbr). When V = Vbr, the diode reverse current increases sharply. Even a slight increase in the bias voltage causes large change in the current. If the reverse current is not limited by an external circuit below the rated value (specified by the manufacturer) the p-n junction will get destroyed. Once it exceeds the rated value, the diode gets destroyed due to overheating. This can happen even for the diode under forward bias, if the forward current exceeds the rated value.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The circuit arrangement for studying the V-I characteristics of a diode, (i.e., the variation of current as a function of applied voltage) are shown in Fig. 14.16(a) and (b). The battery is connected to the diode through a potentiometer (or reheostat) so that the applied voltage to the diode can be changed. For different values of voltages, the value of the current is noted. A graph between V and I is obtained as in Fig. 14.16(c). Note that in forward bias measurement, we use a milliammeter since the expected current is large (as explained in the earlier section) while a micrometer is used in reverse bias to measure the current. You can see in Fig. 14.16(c) that in forward",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [133, 288, 527, 794],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 14.15 (a) Diode under reverse bias, (b) Barrier potential under reverse bias.",
+      "bold_terms": ["FIGURE 14.15"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [138, 1160, 1438, 1906],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 14.16 Experimental circuit arrangement for studying V-I characteristics of a p-n junction diode (a) in forward bias, (b) in reverse bias. (c) Typical V-I characteristics of a silicon diode.",
+      "bold_terms": ["FIGURE 14.16"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "336",
+    "Reprint 2025-26"
+  ],
+  "note": "previous_page_last_block is null but the page visibly opens mid-sentence ('is not limited by ...'), so the first prose block is marked as continuing. The prose ends mid-sentence ('... in forward') in block n=3 and continues on the next page; the two figures with their captions (left-column Fig. 14.15 and bottom-of-page Fig. 14.16) are listed after the prose. 'Vbr' is printed as V with subscript 'br' (no Unicode subscript b exists, so kept as text-layer 'Vbr'); V and I are italic scalar symbols and are not listed as italic terms. Misprints 'reheostat' and 'micrometer' (for microammeter) are kept as printed."
+}

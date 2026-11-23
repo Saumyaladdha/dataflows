@@ -1,0 +1,54 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "for p-type semiconductor, the acceptor energy level EA is slightly above the top EV of the valence band as shown in Fig. 14.9(b). With very small supply of energy an electron from the valence band can jump to the level EA and ionise the acceptor negatively. (Alternately, we can also say that with very small supply of energy the hole from level EA sinks down into the valence band. Electrons rise up and holes fall down when they gain external energy.) At room temperature, most of the acceptor atoms get ionised leaving holes in the valence band. Thus at room temperature the density of holes in the valence band is predominantly due to impurity in the extrinsic semiconductor. The electron and hole concentration in a semiconductor in thermal equilibrium is given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["in thermal equilibrium"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 675, 1460, 730],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Though the above description is grossly approximate and hypothetical, it helps in understanding the difference between metals, insulators and semiconductors (extrinsic and intrinsic) in a simple manner. The difference in the resistivity of C, Si and Ge depends upon the energy gap between their conduction and valence bands. For C (diamond), Si and Ge, the energy gaps are 5.4 eV, 1.1 eV and 0.7 eV, respectively. Sn also is a group IV element but it is a metal because the energy gap in its case  is 0 eV.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [165, 1030, 1410, 1510],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 14.9 Energy bands of (a) n-type semiconductor at T > 0K, (b) p-type semiconductor at T > 0K."
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 14.2 Suppose a pure Si crystal has 5 × 10²⁸ atoms m⁻³. It is doped by 1 ppm concentration of pentavalent As. Calculate the number of electrons and holes. Given that nᵢ =1.5 × 10¹⁶ m⁻³.\nSolution Note that thermally generated electrons (nᵢ ~10¹⁶ m⁻³) are negligibly small as compared to those produced by doping.\nTherefore, nₑ ≈ ND.\nSince nₑnₕ = nᵢ², The number of holes\nnₕ = (2.25 × 10³²)/(5 ×10²²)\n~ 4.5 × 10⁹ m⁻³",
+      "bold_terms": ["Example 14.2", "Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "332",
+    "EXAMPLE 14.2",
+    "Reprint 2025-26"
+  ],
+  "note": "previous_page_last_block is null although this is page 10; the page opens mid-sentence in lowercase ('for p-type semiconductor, ...'), so first block is marked as continuing from the previous page. Subscripted capital symbols EA, EV, ND (E sub A, E sub V, N sub D) are written as plain letters because Unicode has no subscript capital A/V/D. Text layer's '»' read from the image as '≈' and 'm–3' as 'm⁻³'. Equation 14.5 (nₑnₕ = nᵢ²) deferred to A2S. 'EXAMPLE 14.2' removed is the vertical side tab of the example box. Figure 14.9 internal labels left to the figure transcriber."
+}

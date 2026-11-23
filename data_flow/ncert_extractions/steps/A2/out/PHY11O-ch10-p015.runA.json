@@ -1,0 +1,124 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [248, 238, 884, 700],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "10.5.1 Stokes’ Law"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "When a body falls through a fluid it drags the layer of the fluid in contact with it. A relative motion between the different layers of the fluid is set and, as a result, the body experiences a retarding force. Falling of a raindrop and swinging of a pendulum bob are some common examples of such motion. It is seen that the viscous force is proportional to the velocity of the object and is opposite to the direction of motion. The other quantities on which the force F depends are viscosity η of the fluid and radius a of the sphere. Sir George G. Stokes (1819–1903), an English scientist enunciated clearly the viscous drag force F as",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [278, 1300, 884, 1345],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "This is known as Stokes’ law. We shall not derive Stokes’ law.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "This law is an interesting example of retarding force, which is proportional to velocity. We can study its consequences on an object falling through a viscous medium. We consider a raindrop in air. It accelerates initially due to gravity. As the velocity increases, the retarding force also increases. Finally, when viscous force plus buoyant force becomes equal to the force due to gravity, the net force becomes zero and so does the acceleration. The sphere (raindrop) then descends with a constant velocity. Thus, in equilibrium, this terminal velocity vₜ is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [272, 1866, 630, 1912],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where ρ and σ are mass densities of sphere and the fluid, respectively. We obtain",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [960, 322, 1566, 366],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "So the terminal velocity vₜ depends on the square of the radius of the sphere and inversely on the viscosity of the medium.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "You may like to refer back to Example 6.2 in this context.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Example 10.10 The terminal velocity of a copper ball of radius 2.0 mm falling through a tank of oil at 20°C is 6.5 cm s⁻¹. Compute the viscosity of the oil at 20°C. Density of oil is 1.5 ×10³ kg m⁻³, density of copper is 8.9 × 10³ kg m⁻³.",
+      "bold_terms": ["Example 10.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Answer We have vₜ = 6.5 × 10⁻² ms⁻¹, a = 2 × 10⁻³ m, g = 9.8 ms⁻², ρ = 8.9 × 10³ kg m⁻³, σ =1.5 ×10³ kg m⁻³. From Eq. (10.20)",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [930, 1028, 1566, 1162],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "heading",
+      "text": "10.6 SURFACE TENSION"
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "You must have noticed that, oil and water do not mix; water wets you and me but not ducks; mercury does not wet glass but water sticks to it, oil rises up a cotton wick, inspite of gravity, Sap and water rise up to the top of the leaves of the tree, hair of a paint brush do not cling together when dry and even when dipped in water but form a fine tip when taken out of it. All these and many more such experiences are related with the free surfaces of liquids. As liquids have no definite shape but have a definite volume, they acquire a free surface when poured in a container. These surfaces possess some additional energy. This phenomenon is known as surface tension and it is concerned with only liquid as gases do not have free surfaces. Let us now understand this phenomena.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "264",
+    "PHYSICS",
+    "2022-23",
+    "◁",
+    "◁"
+  ],
+  "note": "Two-column page; left column read first (Table 10.2 with its caption, 10.5.1 Stokes' Law, Eq. 10.19, terminal-velocity derivation ending in the unnumbered equation 6πηavt = (4π/3) a³ (ρ-σ)g), then right column. Table 10.2 bbox includes its caption 'Table10.2 The viscosities of some fluids'. Equation block n=14 covers the η fraction and its result line '= 9.9 × 10⁻¹ kg m⁻¹ s⁻¹'. The two '◁' entries are the example start/end marker glyphs the text layer carries (printed as blue triangles), not content. Text layer '20oC' written as 20°C and flattened exponents restored from the image. previous_page_last_block was null although page is 15; page opens with a table caption, so no continuation assumed."
+}

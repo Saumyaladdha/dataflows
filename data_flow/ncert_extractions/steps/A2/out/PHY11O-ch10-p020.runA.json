@@ -1,0 +1,114 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "and glass is acute. Thus the surface of water in the capillary is concave. This means that there is a pressure difference between the two sides of the top surface. This is given by",
+      "continues_from_previous": true,
+      "bold_terms": ["the capillary is concave. This means that there is a pressure difference between the two sides of the top surface. This is given by"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [179, 391, 788, 475],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Thus the pressure of the water inside the tube, just at the meniscus (air-water interface) is less than the atmospheric pressure. Consider the two points A and B in Fig. 10.21(a). They must be at the same pressure, namely",
+      "bold_terms": ["Thus the pressure of the water inside the tube, just at the meniscus (air-water interface) is less than the atmospheric pressure. Consider the two points A and B in Fig. 10.21(a). They must be at the same pressure, namely"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [179, 661, 788, 698],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where ρ is the density of water and h is called the capillary rise [Fig. 10.21(a)]. Using Eq. (10.29) and (10.30) we have",
+      "bold_terms": ["where ρ is the density of water and h is called", "the capillary rise"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [179, 813, 788, 855],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The discussion here, and the Eqs. (10.26) and (10.27) make it clear that the capillary rise is due to surface tension. It is larger, for a smaller a. Typically it is of the order of a few cm for fine capillaries. For example, if a = 0.05 cm, using the value of surface tension for water (Table 10.3), we find that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [246, 1117, 726, 1301],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Notice that if the liquid meniscus is convex, as for mercury, i.e., if cos θ is negative then from Eq. (10.30) for example, it is clear that the liquid will be lower in the capillary !",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "10.6.6 Detergents and Surface Tension"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "We clean dirty clothes containing grease and oil stains sticking to cotton or other fabrics by adding detergents or soap to water, soaking clothes in it and shaking. Let us understand this process better.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Washing with water does not remove grease stains. This is because water does not wet greasy dirt; i.e., there is very little area of contact between them. If water could wet grease, the flow of water could carry some grease away. Something of this sort is achieved through detergents. The molecules of detergents are hairpin shaped, with one end attracted to water and the other to molecules of grease, oil or wax, thus tending to form water-oil interfaces. The result is shown in Fig. 10.22 as a sequence of figures.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "In our language, we would say that addition of detergents, whose molecules attract at one end and say, oil on the other, reduces drastically the surface tension S (water-oil). It may even become energetically favourable to form such interfaces, i.e., globs of dirt surrounded by detergents and then by water. This kind of process using surface active detergents or surfactants is important not only for cleaning, but also in recovering oil, mineral ores etc.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [977, 726, 1346, 1899],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "Fig. 10.22 Detergent action in terms of what detergent molecules do."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "269",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('and glass is acute.'), so the first block is marked as continuing. Blocks 1, 3 and 5 print in a heavier (bold-looking) weight in the image across whole sentences; recorded as bold_terms as printed, though this looks like a font-rendering quirk of the old PDF rather than deliberate key vocabulary. Equations (10.29), (10.30), (10.31) and the worked capillary-rise calculation are deferred as needs_special. Figure 10.22's internal panel labels (Soap molecules, Water, Platter with particles of greasy dirt, etc.) are part of the figure and left to the special transcriber. A stray '.' in the text layer near the caption has no printed counterpart."
+}

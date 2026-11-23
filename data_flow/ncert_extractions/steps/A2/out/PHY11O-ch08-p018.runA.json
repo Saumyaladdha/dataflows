@@ -1,0 +1,64 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "POINTS TO PONDER",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "1. In considering motion of an object under the gravitational influence of another object the following quantities are conserved:\n(a) Angular momentum\n(b) Total mechanical energy\nLinear momentum is not conserved\n2. Angular momentum conservation leads to Kepler’s second law. However, it is not special to the inverse square law of gravitation. It holds for any central force.\n3. In Kepler’s third law (see Eq. (8.1) and T² = KS R³. The constant KS is the same for all planets in circular orbits. This applies to satellites orbiting the Earth [(Eq. (8.38)].\n4. An astronaut experiences weightlessness in a space satellite. This is not because the gravitational force is small at that location in space. It is because both the astronaut and the satellite are in “free fall” towards the Earth.\n5. The gravitational potential energy associated with two particles separated by a distance r is given by",
+      "bold_terms": ["not"],
+      "italic_terms": ["gravitational potential energy"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [605, 725, 960, 800],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "The constant can be given any value. The simplest choice is to take it to be zero. With this choice",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [605, 872, 800, 950],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "This choice implies that V → 0 as r → ∞. Choosing location of zero of the gravitational energy is the same as choosing the arbitrary constant in the potential energy. Note that the gravitational force is not altered by the choice of this constant.\n6. The total mechanical energy of an object is the sum of its kinetic energy (which is always positive) and the potential energy. Relative to infinity (i.e. if we presume that the potential energy of the object at infinity is zero), the gravitational potential energy of an object is negative. The total energy of a satellite is negative.\n7. The commonly encountered expression m g h for the potential energy is actually an approximation to the difference in the gravitational potential energy discussed in the point 6, above.\n8. Although the gravitational force between two particles is central, the force between two finite rigid bodies is not necessarily along the line joining their centre of mass. For a spherically symmetric body however the force on a particle external to the body is as if the mass is concentrated at the centre and this force is therefore central.\n9. The gravitational force on a particle inside a spherical shell is zero. However, (unlike a metallic shell which shields electrical forces) the shell does not shield other bodies outside it from exerting gravitational forces on a particle inside. Gravitational shielding is not possible.",
+      "bold_terms": [],
+      "italic_terms": ["Gravitational shielding is not possible"]
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "8.1 Answer the following :\n(a) You can shield a charge from electrical forces by putting it inside a hollow conductor. Can you shield a body from the gravitational influence of nearby matter by putting it inside a hollow sphere or by some other means ?\n(b) An astronaut inside a small space ship orbiting around the earth cannot detect gravity. If the space station orbiting around the earth has a large size, can he hope to detect gravity ?\n(c) If you compare the gravitational force on the earth due to the sun to that due to the moon, you would find that the Sun’s pull is greater than the moon’s pull. (you can check this yourself using the data available in the succeeding exercises). However, the tidal effect of the moon’s pull is greater than the tidal effect of sun. Why ?",
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "200",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Points to Ponder box split into box blocks around its two deferred display equations (V = -G m1 m2/r + constant; V = -G m1 m2/r). In point 3 the page prints K with a subscript capital S (no Unicode subscript capital S exists), written as 'KS' as in the text layer; T² and R³ are real superscripts. Page opens with the box (no carry-over); exercise 8.1 ends complete on this page."
+}

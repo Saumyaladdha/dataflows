@@ -1,0 +1,65 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "(b) To enable them to conduct charge (produced by friction) to the ground;  as too much of static electricity accumulated may result in spark and result in fire.\n(c) Reason similar to (b).\n(d) Current passes only when there is difference in potential.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "2.10 DIELECTRICS AND POLARISATION"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Dielectrics are non-conducting substances. In contrast to conductors, they have no (or negligible number of ) charge carriers. Recall from Section 2.9 what happens when a conductor is placed in an external electric field. The free charge carriers move and charge distribution in the conductor adjusts itself in such a way that the electric field due to induced charges opposes the external field within the conductor. This happens until, in the static situation, the two fields cancel each other and the net electrostatic field in the conductor is zero. In a dielectric, this free movement of charges is not possible. It turns out that the external field induces dipole moment by stretching or re-orienting molecules of the dielectric. The collective effect of all the molecular dipole moments is net charges on the surface of the dielectric which produce a field that opposes the external field. Unlike in a conductor, however, the opposing field so induced does not exactly cancel the external field. It only reduces it. The extent of the effect depends on the nature of the dielectric. To understand the effect, we need to look at the charge distribution of a dielectric at the molecular level.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The molecules of a substance may be polar or non-polar. In a non-polar molecule, the centres of positive and negative charges coincide. The molecule then has no permanent (or intrinsic) dipole moment. Examples of non-polar molecules are oxygen (O₂) and hydrogen (H₂) molecules which, because of their symmetry, have no dipole moment. On the other hand, a polar molecule is one in which the centres of positive and negative charges are separated (even when there is no external field). Such molecules have a permanent dipole moment. An ionic molecule such as HCl or a molecule of water (H₂O) are examples of polar molecules.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [915, 745, 1490, 1150],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.20 Difference in behaviour of a conductor and a dielectric in an external electric field."
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [775, 1345, 1490, 1890],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.21 Some examples of polar and non-polar molecules."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electrostatic Potential",
+    "and Capacitance",
+    "EXAMPLE 2.7",
+    "71",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the Example 2.7 answer box (parts (b)-(d)); previous_page_last_block was null, so the continuation is judged from the image. The 'EXAMPLE 2.7' side tab is margin furniture. Figure 2.20 (conductor vs dielectric) and Figure 2.21 (polar/non-polar molecules) deferred to the special transcriber; bboxes are in original 1700x2209 image pixels."
+}

@@ -1,0 +1,87 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [393, 218, 873, 655],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 8.5 Three equal masses are placed at the three vertices of the ∆ ABC. A mass 2m is placed at the centroid G."
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [371, 818, 878, 1075],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "From the principle of superposition and the law of vector addition, the resultant gravitational force FR on (2m) is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [376, 1184, 884, 1320],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Alternatively, one expects on the basis of symmetry that the resultant force ought to be zero.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(b) Now if the mass at vertex A is doubled then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1031, 303, 1407, 535],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "For the gravitational force between an extended object (like the earth) and a point mass, Eq. (8.5) is not directly applicable. Each point mass in the extended object will exert a force on the given point mass and these force will not all be in the same direction. We have to add up these forces vectorially for all the point masses in the extended object to get the total force. This is easily done using calculus. For two special cases, a simple law results when you do that :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "list",
+      "text": "(1) The force of attraction between a hollow spherical shell of uniform density and a point mass situated outside is just as if the entire mass of the shell is concentrated at the centre of the shell. Qualitatively this can be understood as follows: Gravitational forces caused by the various regions of the shell have components along the line joining the point mass to the centre as well as along a direction prependicular to this line. The components prependicular to this line cancel out when summing over all regions of the shell leaving only a resultant force along the line joining the point to the centre. The magnitude of this force works out to be as stated above.",
+      "bold_terms": ["The force of attraction between a hollow spherical shell of uniform density and a point mass situated outside is just as if the entire mass of the shell is concentrated at the centre of the shell."],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Newton’s Principia\nKepler had formulated his third law by 1619. The announcement of the underlying universal law of gravitation came about seventy years later with the publication in 1687 of Newton’s masterpiece Philosophiae Naturalis Principia Mathematica, often simply called the Principia.\nAround 1685, Edmund Halley (after whom the famous Halley’s comet is named), came to visit Newton at Cambridge and asked him about the nature of the trajectory of a body moving under the influence of an inverse square law. Without hesitation Newton replied that it had to be an ellipse, and further that he had worked it out long ago around 1665 when he was forced to retire to his farm house from Cambridge on account of a plague outbreak. Unfortunately, Newton had lost his papers. Halley prevailed upon Newton to produce his work in book form and agreed to bear the cost of publication. Newton accomplished this feat in eighteen months of superhuman effort. The Principia is a singular scientific masterpiece and in the words of Lagrange it is “the greatest production of the human mind.” The Indian born astrophysicist and Nobel laureate S. Chandrasekhar spent ten years writing a treatise on the Principia. His book, Newton’s Principia for the Common Reader brings into sharp focus the beauty, clarity and breath taking economy of Newton’s methods.",
+      "bold_terms": ["Philosophiae Naturalis Principia Mathematica", "Principia", "Principia for the Common Reader"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "188",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page is the continuation of a worked example (Fig. 8.5, masses at triangle vertices); previous_page_last_block was null so the page is treated as starting at a figure, not mid-sentence. In block 4 'FR' is bold vector F with subscript R (no Unicode subscript capital R exists), kept as the text layer prints it. Example-end marker glyph (triangle) after F'R = 2Gm² ĵ omitted. 'prependicular' and 'these force' are book misprints, kept. Left-column equations (F_GA, F_GB, F_GC; F_R sum) and right-column (b) equations deferred to A2S. Box title 'Newton’s Principia' kept as the box's first line."
+}

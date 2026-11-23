@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "In both β⁻ and β⁺ decay, the mass number A remains unchanged. In β⁻ decay, the atomic number Z of the nucleus goes up by 1, while in β⁺ decay Z goes down by 1. The basic nuclear process underlying β⁻ decay is the conversion of neutron to proton",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 463, 1177, 496],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "while for β⁺ decay, it is the conversion of proton into neutron",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 551, 1177, 590],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Note that while a free neutron decays to proton, the decay of proton to neutron [Eq. (13.25)] is possible only inside the nucleus, since proton has smaller mass than neutron.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "13.6.4 Gamma decay"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Like an atom, a nucleus also has discrete energy levels - the ground state and excited states. The scale of energy is, however, very different. Atomic energy level spacings are of the order of eV, while the difference in nuclear energy levels is of the order of MeV. When a nucleus in an excited state spontaneously decays to its ground state (or to a lower energy state), a photon is emitted with energy equal to the difference in the two energy levels of the nucleus. This is the so-called gamma decay. The energy (MeV) corresponds to radiation of extremely short wavelength, shorter than the hard X-ray region.",
+      "bold_terms": [],
+      "italic_terms": ["gamma decay"]
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [910, 937, 1493, 1286],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 13.4 β-decay of ⁶⁰₂₈Ni nucleus followed by emission of two γ rays from deexcitation of the daughter nucleus ⁶⁰₂₈Ni ."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Typically, a gamma ray is emitted when a α or β decay results in a daughter nucleus in an excited state. This then returns to the ground state by a single photon transition or successive transitions involving more than one photon. A familiar example is the successive emmission of gamma rays of energies 1.17 MeV and 1.33 MeV from the deexcitation of ⁶⁰₂₈Ni nuclei formed from β⁻ decay of ⁶⁰₂₇Co.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "13.7 NUCLEAR ENERGY"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The curve of binding energy per nucleon Ebn, given in Fig. 13.1, has a long flat middle region between A = 30 and A = 170. In this region the binding energy per nucleon is nearly constant (8.0 MeV). For the lighter nuclei region, A < 30, and for the heavier nuclei region, A > 170, the binding energy per nucleon is less than 8.0 MeV, as we have noted earlier. Now, the greater the binding energy, the less is the total mass of a bound system, such as a nucleus. Consequently, if nuclei with less total binding energy transform to nuclei with greater binding energy, there will be a net energy release. This is what happens when a heavy nucleus decays into two or more intermediate mass fragments (fission) or when light nuclei fuse into a havier nucleus (fusion.)",
+      "bold_terms": [],
+      "italic_terms": ["fission", "fusion"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Exothermic chemical reactions underlie conventional energy sources such as coal or petroleum. Here the energies involved are in the range of",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Nuclei",
+    "451",
+    "2022-23"
+  ],
+  "note": "Equations (13.24) n → p + e⁻ + ν̄ and (13.25) p → n + e⁺ + ν deferred to A2S. In block 12 the page prints E with subscript 'bn' (E_bn); Unicode has no subscript 'b', so it is written as the text layer's 'Ebn'. Page misprints kept as printed: 'emmission', 'havier', '(fusion.)'. The figure caption reads 'β-decay of 60/28 Ni nucleus' as printed (the decaying nucleus in the diagram is 60/27 Co)."
+}

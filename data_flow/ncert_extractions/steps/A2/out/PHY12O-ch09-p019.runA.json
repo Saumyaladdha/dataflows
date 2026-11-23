@@ -1,0 +1,105 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the laws of refraction and find the point where the refracted rays meet (or appear to meet). In practice, however, it is convenient to choose any two of the following rays:",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "list",
+      "text": "(i) A ray emanating from the object parallel to the principal axis of the lens after refraction passes through the second principal focus F′ (in a convex lens) or appears to diverge (in a concave lens) from the first principal focus F.\n(ii) A ray of light, passing through the optical centre of the lens, emerges without any deviation after refraction.\n(iii) (a) A ray of light passing through the first principal focus of a convex lens [Fig. 9.19(a)] emerges parallel to the principal axis after refraction.\n(b) A ray of light incident on a concave lens appearing to meet the principal axis at second focus point emerges parallel to the principal axis after refraction [Fig. 9.19(b)].",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Figures 9.19(a) and (b) illustrate these rules for a convex and a concave lens, respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [875, 300, 1495, 990],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.19 Tracing rays through (a) convex lens (b) concave lens.",
+      "bold_terms": ["FIGURE 9.19"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "You should practice drawing similar ray diagrams for different positions of the object with respect to the lens and also verify that the lens formula, Eq. (9.23), holds good for all cases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Here again it must be remembered that each point on an object gives out infinite number of rays. All these rays will pass through the same image point after refraction at the lens.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Magnification (m) produced by a lens is defined, like that for a mirror, as the ratio of the size of the image to that of the object. Proceeding in the same way as for spherical mirrors, it is easily seen that for a lens",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 1410, 1180, 1490],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "When we apply the sign convention, we see that, for erect (and virtual) image formed by a convex or concave lens, m is positive, while for an inverted (and real) image, m is negative.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 9.7 A magician during a show makes a glass lens with n = 1.47 disappear in a trough of liquid. What is the refractive index of the liquid? Could the liquid be water?\nSolution\nThe refractive index of the liquid must be equal to 1.47 in order to make the lens disappear. This means n₁ = n₂. This gives 1/f =0 or f → ∞. The lens in the liquid will act like a plane sheet of glass. No, the liquid is not water. It could be glycerine.",
+      "bold_terms": ["Example 9.7", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "9.5.3 Power of a lens"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Power of a lens is a measure of the convergence or divergence, which a lens introduces in the light falling on it. Clearly, a lens of shorter focal",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "327",
+    "EXAMPLE 9.7",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 19; the page plainly opens mid-sentence ('the laws of refraction...'), so first block is marked as continuing. Reprint stamp on this page is 2022-23 (not 2024-25). Equation (9.24) m = h′/h = v/u deferred to A2S. Figure 9.19 (a) and (b) deferred; its caption is a separate figure_caption block."
+}

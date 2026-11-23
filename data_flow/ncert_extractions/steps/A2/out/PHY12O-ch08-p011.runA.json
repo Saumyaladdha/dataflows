@@ -1,0 +1,120 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 8.4 Light with an energy flux of 18 W/cm² falls on a non-reflecting surface at normal incidence. If the surface has an area of 20 cm², find the average force exerted on the surface during a 30 minute time span.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 8.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Solution\nThe total energy falling on the surface is\nU = (18 W/cm²) × (20 cm²) × (30 × 60 s)\n= 6.48 × 10⁵ J\nTherefore, the total momentum delivered (for complete absorption) is",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [240, 650, 785, 726],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "The average force exerted on the surface is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [240, 779, 670, 850],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "How will your result be modified if the surface is a perfect reflector?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Example 8.5 Calculate the electric and magnetic fields produced by the radiation coming from a 100 W bulb at a distance of 3 m. Assume that the efficiency of the bulb is 2.5% and it is a point source.\nSolution The bulb, as a point source, radiates light in all directions uniformly. At a distance of 3 m, the surface area of the surrounding sphere is",
+      "bold_terms": ["Example 8.5", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [245, 1164, 600, 1199],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "The intensity I at this distance is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [245, 1248, 660, 1363],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Half of this intensity is provided by the electric field and half by the magnetic field.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [245, 1444, 698, 1744],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "The value of E found above is the root mean square value of the electric field. Since the electric field in a light beam is sinusoidal, the peak electric field, E₀ is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [240, 1848, 594, 1924],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Thus, you see that the electric field strength of the light that you use for reading is fairly large. Compare it with electric field strength of TV or FM waves, which is of the order of a few microvolts per metre.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Waves",
+    "EXAMPLE 8.4",
+    "EXAMPLE 8.5",
+    "279",
+    "2022-23"
+  ],
+  "note": "Page holds the whole of Examples 8.4 and 8.5 (boxed worked examples), split into box text blocks with each displayed fraction/radical equation deferred as needs_special. Reprint stamp on this page is 2022-23. Text layer hyphen break 'non-\\nreflecting' transcribed as the printed compound 'non-reflecting'."
+}

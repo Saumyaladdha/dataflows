@@ -1,0 +1,91 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Here μ = A_m/A_c is the modulation index; in practice, μ is kept ≤ 1 to avoid distortion.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["modulation index"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Using the trignomatric relation sinA sinB = ½ (cos(A – B) – cos (A + B), we can write c_m (t) of Eq. (15.4) as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [193, 488, 1188, 564],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Here ω_c – ω_m and ω_c + ω_m are respectively called the lower side and upper side frequencies. The modulated signal now consists of the carrier wave of frequency ω_c plus two sinusoidal waves each with a frequency slightly different from, known as side bands. The frequency spectrum of the amplitude modulated signal is shown in Fig. 15.9.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [210, 776, 1106, 996],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.9 A plot of amplitude versus ω for an amplitude modulated signal."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "As long as the broadcast frequencies (carrier waves) are sufficiently spaced out so that sidebands do not overlap, different stations can operate without interfering with each other.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 15.2 A message signal of frequency 10 kHz and peak voltage of 10 volts is used to modulate a carrier of frequency 1 MHz and peak voltage of 20 volts. Determine (a) modulation index, (b) the side bands produced.\nSolution\n(a) Modulation index =10/20 = 0.5\n(b) The side bands are at (1000+10 kHz)=1010 kHz and (1000 –10 kHz) = 990 kHz.",
+      "bold_terms": ["Example 15.2", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "15.9 PRODUCTION OF AMPLITUDE MODULATED WAVE"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Amplitude modulation can be produced by a variety of methods. A conceptually simple method is shown in the block diagram of Fig. 15.10.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [234, 1753, 1176, 1985],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.10 Block diagram of a simple modulator for obtaining an AM signal."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Communication System",
+    "525",
+    "EXAMPLE 15.2"
+  ],
+  "note": "Old-edition page: no '2024-25' reprint stamp is printed on this page or present in its text layer, so none is listed. Subscripts with no Unicode subscript form (c) are written with underscore notation (A_m/A_c, ω_c, ω_m, c_m) consistently. Misprints kept as printed: 'trignomatric', unbalanced parenthesis in 'cos (A + B),', and 'slightly different from, known as side bands'. The vertical 'EXAMPLE 15.2' margin tab is treated as furniture. Eq. (15.5) and Figs. 15.9 and 15.10 deferred to the special transcriber."
+}

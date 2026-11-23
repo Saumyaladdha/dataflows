@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "Central Forces"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We know the time rate of change of the angular momentum of a single particle about the origin is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [400, 415, 540, 492],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The angular momentum of the particle is conserved, if the torque τ = r × F due to the force F on it vanishes. This happens either when F is zero or when F is along r. We are interested in forces which satisfy the latter condition. Central forces satisfy this condition. A ‘central’ force is always directed towards or away from a fixed point, i.e., along the position vector of the point of application of the force with respect to the fixed point. (See Figure below.) Further, the magnitude of a central force F depends on r, the distance of the point of application of the force from the fixed point; F = F(r).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In the motion under a central force the angular momentum is always conserved. Two important results follow from this:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "list",
+      "text": "(1) The motion of a particle under the central force is always confined to a plane.\n(2) The position vector of the particle with respect to the centre of the force (i.e. the fixed point) has a constant areal velocity. In other words the position vector sweeps out equal areas in equal times as the particle moves under the influence of the central force.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Try to prove both these results. You may need to know that the areal velocity is given by : dA/dt = ½ r v sin α.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "An immediate application of the above discussion can be made to the motion of a planet under the gravitational force of the sun. For convenience the sun may be taken to be so heavy that it is at rest. The gravitational force of the sun on the planet is directed towards the sun. This force also satisfies the requirement F = F(r), since F = G m₁m₂/r² where m₁ and m₂ are respectively the masses of the planet and the sun and G is the universal constant of gravitation. The two results (1) and (2) described above, therefore, apply to the motion of the planet. In fact, the result (2) is the well-known second law of Kepler.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [835, 1255, 1115, 1645],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Tr is the trejectory of the particle under the central force. At a position P, the force is directed along OP, O is the centre of the force taken as the origin. In time ∆t, the particle moves from P to P′, arc PP′ = ∆s = v ∆t. The tangent PQ at P to the trajectory gives the direction of the velocity at P. The area swept in ∆t is the area of sector POP′ ≈ (r sin α) PP′/2 = (r v sin a) ∆t/2.)"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "186",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "The whole page is one shaded boxed feature titled 'Central Forces' (heading, prose, a displayed equation dl/dt = r × F, a numbered list, a figure and its italic caption); it is split into blocks so the equation and figure can be deferred. Vector symbols (l, r, F, τ, OP) print bold but are vector notation, so bold_terms is empty. The caption's 'trejectory' and '(r v sin a)' are copied as printed in the text layer (apparent misprints for trajectory / sin α)."
+}

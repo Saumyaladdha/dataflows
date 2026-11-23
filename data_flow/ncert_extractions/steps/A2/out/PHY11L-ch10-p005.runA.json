@@ -1,0 +1,94 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "like pyrex glass and invar (a special iron-nickel alloy) having particularly low values of αV. From this Table we find that the value of αᵥ for alcohol (ethanol) is more than mercury and expands more than mercury for the same rise in temperature.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "Table 10.2 Values of coefficient of volume expansion for some substances"
+    },
+    {
+      "n": 3,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [354, 534, 892, 983],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Water exhibits an anomalous behaviour; it contracts on heating between 0 °C and 4 °C. The volume of a given amount of water decreases as it is cooled from room temperature, until its temperature reaches 4 °C, [Fig. 10.7(a)]. Below 4 °C, the volume increases, and therefore, the density decreases [Fig. 10.7(b)].",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "This means that water has the maximum density at 4 °C. This property has an important environmental effect: bodies of water, such as lakes and ponds, freeze at the top first. As a lake cools toward 4 °C, water near the surface loses energy to the atmosphere, becomes denser, and sinks; the warmer, less dense water near the bottom rises. However, once the colder water on top reaches temperature below 4 °C, it becomes less dense and remains at the surface, where it freezes. If water did not have this property, lakes and ponds would freeze from the bottom up, which would destroy much of their animal and plant life.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [376, 1400, 1548, 1897],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 10.7 Thermal expansion of water."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Gases, at ordinary temperature, expand more than solids and liquids. For liquids, the coefficient of volume expansion is relatively independent of the temperature. However, for gases it is dependent on temperature. For an ideal gas, the coefficient of volume expansion at constant pressure can be found from the ideal gas equation:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1020, 855, 1160, 888],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "At constant pressure",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1018, 918, 1630, 1125],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "At 0 °C, αᵥ = 3.7 × 10⁻³ K⁻¹, which is much larger than that for solids and liquids. Equation (10.6) shows the temperature dependence of αᵥ; it decreases with increasing temperature. For a gas at room temperature and constant pressure, αᵥ is about 3300 × 10⁻⁶ K⁻¹, as",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "206",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('like pyrex glass and invar ...'), so first block is marked as continuing. Fig. 10.7 (printed across the foot of both columns) and its caption are placed after the left-column prose so the right column's final paragraph, which breaks mid-sentence at 'as', stays the last block. The first alpha is printed with a capital subscript V (no Unicode subscript capital V exists), kept as 'αV'. Equation blocks: PV = µRT, and P∆V = µR∆T / ∆V/V = ∆T/T / i.e., αv = 1/T for ideal gas (10.6), deferred to the special transcriber."
+}

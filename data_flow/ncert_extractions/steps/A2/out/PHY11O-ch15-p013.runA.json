@@ -1,0 +1,173 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "If on the other hand, the boundary point is not rigid but completely free to move (such as in the case of a string tied to a freely moving ring on a rod), the reflected pulse has the same phase and amplitude (assuming no energy dissipation) as the incident pulse. The net maximum displacement at the boundary is then twice the amplitude of each pulse. An example of non- rigid boundary is the open end of an organ pipe.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "To summarise, a travelling wave or pulse suffers a phase change of π on reflection at a rigid boundary and no phase change on reflection at an open boundary. To put this mathematically, let the incident travelling wave be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [155, 744, 533, 794],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "At a rigid boundary, the reflected wave is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [155, 871, 777, 938],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "At an open boundary, the reflected wave is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [155, 1005, 777, 1071],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Clearly, at the rigid boundary, y = y₂ + yᵣ = 0 at all times.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "15.6.1  Standing Waves and Normal Modes"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We considered above reflection at one boundary. But there are familiar situations (a string fixed at either end or an air column in a pipe with either end closed) in which reflection takes place at two or more boundaries. In a string, for example, a wave travelling in one direction will get reflected at one end, which in turn will travel and get reflected from the other end. This will go on until there is a steady wave pattern set up on the string. Such wave patterns are called standing waves or stationary waves. To see this mathematically, consider a wave travelling along the positive direction of x-axis and a reflected wave of the same amplitude and wavelength in the negative direction of x-axis. From Eqs. (15.2) and (15.4), with φ = 0, we get:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [155, 1765, 500, 1876],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The resultant wave on the string is, according to the principle of superposition:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [155, 1937, 511, 1976],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [877, 233, 1321, 272],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Using the familiar trignometric identity\nSin (A+B) + Sin (A–B) = 2 sin A cosB we get,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [849, 355, 1454, 394],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Note the important difference in the wave pattern described by Eq. (15.37) from that described by Eq. (15.2) or Eq. (15.4). The terms kx and ωt appear separately, not in the combination kx - ωt. The amplitude of this wave is 2a sin kx. Thus, in this wave pattern, the amplitude varies from point-to-point, but each element of the string oscillates with the same angular frequency ω or time period. There is no phase difference between oscillations of different elements of the wave. The string as a whole vibrates in phase with differing amplitudes at different points. The wave pattern is neither moving to the right nor to the left. Hence, they are called standing or stationary waves. The amplitude is fixed at a given location but, as remarked earlier, it is different at different locations. The points at which the amplitude is zero (i.e., where there is no motion at all) are nodes; the points at which the amplitude is the largest are called antinodes. Fig. 15.12 shows a stationary wave pattern resulting from superposition of two travelling waves in opposite directions.",
+      "bold_terms": ["nodes", "antinodes"],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "The most significant feature of stationary waves is that the boundary conditions constrain the possible wavelengths or frequencies of vibration of the system. The system cannot oscillate with any arbitrary frequency (contrast this with a harmonic travelling wave), but is characterised by a set of natural frequencies or normal modes of oscillation. Let us determine these normal modes for a stretched string fixed at both ends.",
+      "bold_terms": ["normal modes"],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "First, from Eq. (15.37), the positions of nodes (where the amplitude is zero) are given by\nsin kx = 0 .\nwhich implies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [888, 1665, 1243, 1704],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "Since, k = 2π/λ , we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [888, 1765, 1454, 1848],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "Clearly, the distance between any two successive nodes is λ/2. In the same way, the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WAVES",
+    "379",
+    "2022-23"
+  ],
+  "note": "Two-column page. Display equations (incident wave, 15.35, 15.36, y1/y2 pair, superposition sum split across the column break as blocks 13 and 14, 15.37, kx = nπ, 15.38) deferred as needs_special. Inline y = y₂ + yᵣ = 0 transcribed from the image (text layer scrambled it). Final block's inline fraction printed as a stacked λ over 2 is written λ/2. Page starts a new paragraph; previous_page_last_block was null. Image shows ϕ in 'with ϕ = 0'; text layer's φ kept."
+}

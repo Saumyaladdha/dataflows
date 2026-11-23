@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "having a span of 25 m, if the Earth’s magnetic field at the location has a magnitude of 5 × 10⁻⁴ T and the dip angle is 30°.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "6.11 Suppose the loop in Exercise 6.4 is stationary but the current feeding the electromagnet that produces the magnetic field is gradually reduced so that the field decreases from its initial value of 0.3 T at the rate of 0.02 T s⁻¹. If the cut is joined and the loop has a resistance of 1.6 Ω, how much power is dissipated by the loop as heat? What is the source of this power?",
+      "bold_terms": ["6.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "6.12 A square loop of side 12 cm with its sides parallel to X and Y axes is moved with a velocity of 8 cm s⁻¹ in the positive x-direction in an environment containing a magnetic field in the positive z-direction. The field is neither uniform in space nor constant in time. It has a gradient of 10⁻³ T cm⁻¹ along the negative x-direction (that is it increases by 10⁻³ T cm⁻¹ as one moves in the negative x-direction), and it is decreasing in time at the rate of 10⁻³ T s⁻¹. Determine the direction and magnitude of the induced current in the loop if its resistance is 4.50 mΩ.",
+      "bold_terms": ["6.12"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "6.13 It is desired to measure the magnitude of field between the poles of a powerful loud speaker magnet. A small flat search coil of area 2 cm² with 25 closely wound turns, is positioned normal to the field direction, and then quickly snatched out of the field region. Equivalently, one can give it a quick 90° turn to bring its plane parallel to the field direction). The total charge flown in the coil (measured by a ballistic galvanometer connected to coil) is 7.5 mC. The combined resistance of the coil and the galvanometer is 0.50 Ω. Estimate the field strength of magnet.",
+      "bold_terms": ["6.13"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "6.14 Figure 6.20 shows a metal rod PQ resting on the smooth rails AB and positioned between the poles of a permanent magnet. The rails, the rod, and the magnetic field are in three mutual perpendicular directions. A galvanometer G connects the rails through a switch K. Length of the rod = 15 cm, B = 0.50 T, resistance of the closed loop containing the rod = 9.0 mΩ. Assume the field to be uniform.\n(a) Suppose K is open and the rod is moved with a speed of 12 cm s⁻¹ in the direction shown. Give the polarity and magnitude of the induced emf.",
+      "bold_terms": ["6.14"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [325, 1630, 905, 1855],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.20"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "(b) Is there an excess charge built up at the ends of the rods when K is open? What if K is closed?\n(c) With K open and the rod moving uniformly, there is no net force on the electrons in the rod PQ even though they do",
+      "bold_terms": [],
+      "italic_terms": ["no net force"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electromagnetic",
+    "Induction",
+    "231",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null, but the page plainly opens mid-sentence ('having a span of 25 m, ...'), the tail of an exercise question from the previous page, so first block is marked as continuing. Exercise 6.14 is split around Figure 6.20: block 6 holds the stem and part (a), block 9 holds parts (b)-(c) printed after the figure; (c) runs on to the next page. Running header 'Electromagnetic Induction' prints on two lines and is listed as its two printed lines."
+}

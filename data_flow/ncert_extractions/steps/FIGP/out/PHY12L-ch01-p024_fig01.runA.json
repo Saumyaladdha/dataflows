@@ -1,0 +1,469 @@
+{
+ "spec": {
+  "title": "Electric field of a dipole at (a) an axial point, (b) an equatorial point",
+  "width": 525,
+  "height": 720,
+  "draw": [
+   {
+    "kind": "line",
+    "from": [
+     122,
+     645
+    ],
+    "to": [
+     12,
+     645
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "dot",
+    "centre": [
+     122,
+     645
+    ],
+    "r": 2.5
+   },
+   {
+    "kind": "line",
+    "from": [
+     130,
+     645
+    ],
+    "to": [
+     185,
+     645
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     185,
+     645
+    ],
+    "to": [
+     262,
+     645
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "circle",
+    "centre": [
+     270,
+     645
+    ],
+    "r": 8
+   },
+   {
+    "kind": "line",
+    "from": [
+     278,
+     645
+    ],
+    "to": [
+     340,
+     645
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     438,
+     645
+    ],
+    "to": [
+     340,
+     645
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     438,
+     645
+    ],
+    "to": [
+     489,
+     645
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "circle",
+    "centre": [
+     497,
+     645
+    ],
+    "r": 8
+   },
+   {
+    "kind": "line",
+    "from": [
+     272,
+     685
+    ],
+    "to": [
+     492,
+     685
+    ],
+    "arrow": "both"
+   },
+   {
+    "kind": "line",
+    "from": [
+     272,
+     678
+    ],
+    "to": [
+     272,
+     692
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     492,
+     678
+    ],
+    "to": [
+     492,
+     692
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     122,
+     605
+    ],
+    "to": [
+     122,
+     578
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     392,
+     605
+    ],
+    "to": [
+     392,
+     578
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     122,
+     592
+    ],
+    "to": [
+     392,
+     592
+    ],
+    "arrow": "both"
+   },
+   {
+    "kind": "label",
+    "text": "P",
+    "at": [
+     122,
+     622
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "p",
+    "at": [
+     390,
+     666
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "r",
+    "italic": true,
+    "at": [
+     256,
+     590
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "(a)",
+    "at": [
+     265,
+     545
+    ]
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      153,
+      415
+     ],
+     [
+      288,
+      515
+     ],
+     [
+      288,
+      132
+     ],
+     [
+      153,
+      30
+     ]
+    ]
+   },
+   {
+    "kind": "circle",
+    "centre": [
+     104,
+     180
+    ],
+    "r": 9
+   },
+   {
+    "kind": "circle",
+    "centre": [
+     338,
+     180
+    ],
+    "r": 9
+   },
+   {
+    "kind": "line",
+    "from": [
+     113,
+     180
+    ],
+    "to": [
+     329,
+     180
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     265,
+     180
+    ],
+    "to": [
+     170,
+     180
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     104,
+     180
+    ],
+    "to": [
+     221,
+     357
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     221,
+     357
+    ],
+    "to": [
+     221,
+     180
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     221,
+     357
+    ],
+    "to": [
+     291.2,
+     463.2
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     221,
+     357
+    ],
+    "to": [
+     291.2,
+     250.8
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     291.2,
+     250.8
+    ],
+    "to": [
+     338,
+     180
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     221,
+     357
+    ],
+    "to": [
+     361.4,
+     357
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     291.2,
+     463.2
+    ],
+    "to": [
+     361.4,
+     357
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "line",
+    "from": [
+     291.2,
+     250.8
+    ],
+    "to": [
+     361.4,
+     357
+    ],
+    "dashed": true
+   },
+   {
+    "kind": "angle",
+    "vertex": [
+     104,
+     180
+    ],
+    "r": 22,
+    "from_deg": 0,
+    "to_deg": 56.53
+   },
+   {
+    "kind": "line",
+    "from": [
+     104,
+     145
+    ],
+    "to": [
+     332,
+     145
+    ],
+    "dashed": true,
+    "arrow": "both"
+   },
+   {
+    "kind": "line",
+    "from": [
+     104,
+     160
+    ],
+    "to": [
+     104,
+     132
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     332,
+     160
+    ],
+    "to": [
+     332,
+     132
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "P",
+    "at": [
+     208,
+     366
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "E at P",
+    "at": [
+     405,
+     357
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "r",
+    "italic": true,
+    "at": [
+     212,
+     268
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "p",
+    "at": [
+     221,
+     162
+    ]
+   }
+  ],
+  "angles_claimed": [
+   {
+    "degrees": 56.53,
+    "vertex": [
+     104,
+     180
+    ],
+    "ray_to": [
+     221,
+     357
+    ],
+    "measured_from": [
+     338,
+     180
+    ]
+   }
+  ],
+  "netlist": []
+ },
+ "out_of_scope": false,
+ "unreadable": [],
+ "excluded_text": [
+  {
+   "text": "Physics",
+   "why": "running page header above the figure, not part of the drawing"
+  }
+ ],
+ "note": "Coordinates follow the printed layout. In (b) P sits midway above q and -q; E+q lies along q->P extended, E-q along P->-q, and E at P is their parallelogram sum (dashed guides), drawn from those directions. Theta is the angle at q between the q-(-q) line and q->P (56.53 deg from the drawn coordinates; the print states no value). Colour (blue arrows) not reproduced: the figure is not about colour. The checker found no printed text for the labels E+q, E-q, q, -q, 2a, theta and (b): they are outlined art in the PDF, so they are dropped as labels."
+}

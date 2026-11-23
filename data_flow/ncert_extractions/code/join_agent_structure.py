@@ -50,7 +50,7 @@ import json
 import os
 import re
 
-_RUN_PRIORITY = {"adjudicated": 0, "retry2": 1, "retry1": 2, "runB": 3, "runA": 4}
+_RUN_PRIORITY = {"adjudicated": 0, "retry3": 1, "retry2": 2, "retry1": 3, "runB": 4, "runA": 5}
 
 
 def _best(paths):

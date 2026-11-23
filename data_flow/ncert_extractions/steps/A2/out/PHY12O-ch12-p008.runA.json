@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "consists of bright lines on a dark background. The spectrum emitted by atomic hydrogen is shown in Fig. 12.5. Study of emission line spectra of a material can therefore serve as a type of “fingerprint” for identification of the gas. When white light passes through a gas and we analyse the transmitted light using a spectrometer we find some dark lines in the spectrum. These dark lines correspond precisely to those wavelengths which were found in the emission line spectrum of the gas. This is called the absorption spectrum of the material of the gas.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["absorption spectrum"]
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [631, 310, 1496, 734],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 12.5 Emission lines in the spectrum of hydrogen."
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "12.3.1 Spectral series"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We might expect that the frequencies of the light emitted by a particular element would exhibit some regular pattern. Hydrogen is the simplest atom and therefore, has the simplest spectrum. In the observed spectrum, however, at first sight, there does not seem to be any resemblance of order or regularity in spectral lines. But the spacing between lines within certain sets of the hydrogen spectrum decreases in a regular way (Fig. 12.5). Each of these sets is called a spectral series. In 1885, the first such series was observed by a Swedish school teacher Johann Jakob Balmer (1825–1898) in the visible region of the hydrogen spectrum. This series is called Balmer series (Fig. 12.6). The line with the longest wavelength, 656.3 nm in the red is called Hα; the next line with wavelength 486.1 nm in the blue-green is called Hβ, the third line 434.1 nm in the violet is called Hγ; and so on. As the wavelength decreases, the lines appear closer together and are weaker in intensity. Balmer found a simple empirical formula for the observed wavelengths",
+      "bold_terms": [],
+      "italic_terms": ["spectral series", "Balmer series"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [914, 1131, 1496, 1463],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 12.6 Balmer series in the emission spectrum of hydrogen."
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1675, 1180, 1751],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where λ is the wavelength, R is a constant called the Rydberg constant, and n may have integral values 3, 4, 5, etc. The value of R is 1.097 × 10⁷ m⁻¹. This equation is also called Balmer formula.",
+      "bold_terms": [],
+      "italic_terms": ["Rydberg constant"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Taking n = 3 in Eq. (12.5), one obtains the wavelength of the Hα line:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1909, 696, 2072],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Atoms",
+    "421",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 8; the page visibly opens mid-sentence (\"consists of bright lines on a dark background\"), so block 1 is marked as continuing from the previous page. The page prints the Balmer line labels as H with a subscript Greek letter (Hα, Hβ, Hγ); Unicode has no subscript alpha, so all three are written as plain Hα/Hβ/Hγ for consistency with the text layer. Block 11 (Hα worked calculation) includes the closing line \"i.e., λ = 656.3 nm\". The reprint stamp on this page is 2022-23, not 2024-25."
+}

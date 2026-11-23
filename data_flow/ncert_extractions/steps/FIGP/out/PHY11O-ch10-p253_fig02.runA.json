@@ -1,0 +1,7 @@
+{
+  "spec": {"width": 1, "height": 1, "draw": []},
+  "excluded_text": [],
+  "out_of_scope": true,
+  "unreadable": ["Fig 10.4 (vessels C, A, B joined by a common base) is printed as a raster image, not vector line art: its meaning is carried by the blue tonal wash of the liquid standing at one common height in all three vessels, and the labels C, A, B are part of that image (printed_text is empty). The only vector drawing inside the bbox belongs to the previous figure (the immersed cylinder with arrows and h), which the crop also shows on its left, so a redraw cannot be checked against the print."],
+  "note": "A redraw of the vessels (walls plus one filled liquid polygon) was tried at the printed place; the check scored it against the vector paths in the bbox, which are all from the neighbouring cylinder figure (PDF image bbox approx x 326-512, y 87-183 pt holds the vessels), and failed at 44% unmatched. The bbox_frac also spans that neighbouring figure (x from 0.1377), so the crop should probably be narrowed to the right-hand image. Keep the printed image for this figure."
+}

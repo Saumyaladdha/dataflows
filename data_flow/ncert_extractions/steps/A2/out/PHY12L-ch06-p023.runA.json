@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(b) A circular loop being deformed into a narrow straight wire.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [734, 319, 1339, 655],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.16"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "6.3 A long solenoid with 15 turns per cm has a small loop of area 2.0 cm² placed inside the solenoid normal to its axis. If the current carried by the solenoid changes steadily from 2.0 A to 4.0 A in 0.1 s, what is the induced emf in the loop while the current is changing?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "6.4 A rectangular wire loop of sides 8 cm and 2 cm with a small cut is moving out of a region of uniform magnetic field of magnitude 0.3 T directed normal to the loop. What is the emf developed across the cut if the velocity of the loop is 1 cm s⁻¹ in a direction normal to the (a) longer side, (b) shorter side of the loop? For how long does the induced voltage last in each case?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "6.5 A 1.0 m long metallic rod is rotated with an angular frequency of 400 rad s⁻¹ about an axis normal to the rod passing through its one end. The other end of the rod is in contact with a circular metallic ring. A constant and uniform magnetic field of 0.5 T parallel to the axis exists everywhere. Calculate the emf developed between the centre and the ring.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "6.6 A horizontal straight wire 10 m long extending from east to west is falling with a speed of 5.0 m s⁻¹, at right angles to the horizontal component of the earth’s magnetic field, 0.30 × 10⁻⁴ Wb m⁻².\n(a) What is the instantaneous value of the emf induced in the wire?\n(b) What is the direction of the emf?\n(c) Which end of the wire is at the higher electrical potential?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "6.7 Current in a circuit falls from 5.0 A to 0.0 A in 0.1 s. If an average emf of 200 V induced, give an estimate of  the self-inductance of the circuit.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "6.8 A pair of adjacent coils has a mutual inductance of 1.5 H. If the current in one coil changes from 0 to 20 A in 0.5 s, what is the change of flux linkage with the other coil?",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "176",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with sub-part (b) of exercise 6.2 continued from the previous page (previous_page_last_block was null, judged from the page itself). Figure 6.16 (a)/(b) deferred to the special transcriber; its caption is only 'FIGURE 6.16'. Text layer '´' read as '×' and flattened exponents restored from the image (cm², s⁻¹, 10⁻⁴, m⁻²). Question 6.7 keeps the double space and missing 'is' exactly as printed."
+}

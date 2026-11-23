@@ -1,0 +1,103 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Pioneers of Thermodynamics\nLord Kelvin (William Thomson)  (1824-1907), born in Belfast, Ireland, is among the foremost British scientists of the nineteenth century.  Thomson played a key role in the development of the law of conservation of energy suggested by the work of James Joule (1818-1889), Julius Mayer (1814-1878) and Hermann Helmholtz (1821-1894). He collaborated with Joule on the so-called Joule-Thomson effect : cooling of a gas when it expands into vacuum.  He introduced the notion of the absolute zero of temperature and proposed the absolute temperature scale, now called the Kelvin scale in his honour.  From the work of Sadi Carnot (1796-1832), Thomson arrived at a form of the Second Law of Thermodynamics.  Thomson was a versatile physicist, with notable contributions to electromagnetic theory and hydrodynamics.\nRudolf Clausius (1822-1888), born in Poland, is generally regarded as the discoverer of the Second Law of Thermodynamics.  Based on the work of Carnot and Thomson, Clausius arrived at the important notion of entropy that led him to a fundamental version of the Second Law of Thermodynamics that states that the entropy of an isolated system can never decrease. Clausius also worked on the kinetic theory of gases and obtained the first reliable estimates of molecular size, speed, mean free path, etc.",
+      "continues_from_previous": false,
+      "bold_terms": ["Lord Kelvin (William Thomson)  (1824-1907)", "Rudolf Clausius (1822-1888)"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [254, 323, 567, 645],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [271, 666, 574, 1047],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "A heat pump is the same as a refrigerator. What term we use depends on the purpose of the device.  If the purpose is to cool a portion of space, like the inside of a chamber, and higher temperature reservoir is surrounding, we call the device a refrigerator; if the idea is to pump heat into a portion of space (the room in a building when the outside environment is cold), the device is called a heat pump.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In a refrigerator the working substance (usually, in gaseous form) goes through the following steps : (a) sudden expansion of the gas from high to low pressure which cools it and converts it into a vapour-liquid mixture, (b) absorption by the cold fluid of heat from the region to be cooled converting it into vapour, (c) heating up of the vapour due to external work done on the system, and (d) release of heat by the vapour to the surroundings, bringing it to the initial state and completing the cycle.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The coefficient of performance (α) of a refrigerator is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [294, 1904, 860, 1981],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where Q₂ is the heat extracted from the cold reservoir and W is the work done on the system–the refrigerant. (α for heat pump is defined as Q₁/W) Note that while η by definition can never exceed 1, α can be greater than 1. By energy conservation, the heat released to the hot reservoir is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [977, 1382, 1143, 1421],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [910, 1437, 1545, 1515],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "In a heat engine, heat cannot be fully converted to work; likewise a refrigerator cannot work without some external work done on the system, i.e., the coefficient of performance in Eq. (12.21) cannot be infinite.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "12.11  SECOND LAW OF THERMODYNAMICS"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The First Law of Thermodynamics is the principle of conservation of energy.  Common experience shows that there are many conceivable processes that are perfectly allowed by the First Law and yet are never observed.  For example, nobody has ever seen a book lying on a table jumping to a height by itself.  But such a thing",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "314",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens with the 'Pioneers of Thermodynamics' box (top of page), followed by two-column text; the box's two portrait photographs are emitted as figure blocks. Block 10 is the 'i.e., α = Q2/(Q1 – Q2)' line with Eq. (12.22). previous_page_last_block was null, but page begins with a fresh indented paragraph so no continuation. Footer stamp on this page reads '2022-23'."
+}

@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "recorded in the spring balance is zero since the spring is not stretched at all.  If the object were a human being, he or she will not feel his weight since there is no upward force on him.  Thus, when an object is in free fall, it is weightless and this phenomenon is usually called the phenomenon of weightlessness.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In a satellite around the earth, every part and parcel of the satellite has an acceleration towards the centre of the earth which is exactly the value of earth’s acceleration due to gravity at that position. Thus in the satellite everything inside it is in a state of free fall.  This is just as if we were falling towards the earth from a height. Thus, in a manned satellite, people inside experience no gravity.  Gravity for us defines the vertical direction and thus for them there are no horizontal or vertical directions, all directions are the same. Pictures of astronauts floating in a satellite show this fact.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "1. Newton’s law of universal gravitation states that the gravitational force of attraction between any two particles of masses m₁ and m₂ separated by a distance r has the magnitude",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [698, 728, 872, 807],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "where G is the universal gravitational constant, which has the value  6.672 ×10⁻¹¹ N m² kg⁻².",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "2. If we have to find the resultant gravitational force acting on the particle m due to a number of masses M₁, M₂, ….Mₙ etc. we use the principle of superposition. Let F₁, F₂, ….Fₙ be the individual forces due to M₁, M₂, ….Mₙ, each given by the law of gravitation. From the principle of superposition each force acts independently  and uninfluenced by the other bodies. The resultant force FR is then found by vector addition",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [698, 1005, 1095, 1081],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "where the symbol ‘Σ’ stands for summation.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "3. Kepler’s laws of planetary motion state that\n(a) All planets move in elliptical orbits with the Sun at one of the focal points\n(b) The radius vector drawn from the Sun to a planet sweeps out equal areas in equal time intervals. This follows from the fact that the force of gravitation on the planet is central and hence angular momentum is conserved.\n(c) The square of the orbital period of a planet is proportional to the cube of the   semi-major axis of the elliptical orbit of the planet\nThe period T and radius R of the circular orbit of a planet about the Sun are related by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [703, 1430, 894, 1513],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "where Mₛ is the mass of the Sun. Most planets have nearly circular orbits about the Sun. For elliptical orbits, the above equation is valid if R is replaced by the semi-major axis, a.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "4. The acceleration due to gravity.\n(a) at a height h above the earth’s surface",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [698, 1690, 1335, 1984],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "198",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('recorded in the spring balance is zero since the'), so the first block is marked as continuing. The SUMMARY box continues onto the next page (item 4 is unfinished). The subscript R in 'FR' (resultant force F with subscript R) has no Unicode subscript capital R and is written as 'FR' as in the text layer. Equations deferred: Newton's law F = G m1m2/r^2, the superposition sum, Kepler's T^2 relation, and the g(h) group (three rows)."
+}

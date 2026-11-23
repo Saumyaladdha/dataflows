@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "14.5 You have learnt that a travelling wave in one dimension is represented by a function y = f (x, t) where x and t must appear in the combination x – v t or x + v t, i.e. y = f (x ± v t). Is the converse true? Examine if the following functions for y can possibly represent a travelling wave :\n(a) (x – vt )²\n(b) log [(x + vt)/x₀]\n(c) 1/(x + vt)",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "14.6 A bat emits ultrasonic sound of frequency 1000 kHz in air. If the sound meets a water surface, what is the wavelength of (a) the reflected sound, (b) the transmitted sound? Speed of sound in air is 340 m s⁻¹ and in water 1486 m s⁻¹.",
+      "continues_from_previous": false
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "14.7 A hospital uses an ultrasonic scanner to locate tumours in a tissue. What is the wavelength of sound in the tissue in which the speed of sound is 1.7 km s⁻¹ ? The operating frequency of the scanner is 4.2 MHz.",
+      "continues_from_previous": false
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "14.8 A transverse harmonic wave on a string is described by\ny(x, t) = 3.0 sin (36 t + 0.018 x + π/4)\nwhere x and y are in cm and t in s. The positive direction of x is from left to right.\n(a) Is this a travelling wave or a stationary wave ?\nIf it is travelling, what are the speed and direction of its propagation ?\n(b) What are its amplitude and frequency ?\n(c) What is the initial phase at the origin ?\n(d) What is the least distance between two successive crests in the wave ?",
+      "continues_from_previous": false
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "14.9 For the wave described in Exercise 14.8, plot the displacement (y) versus (t) graphs for x = 0, 2 and 4 cm. What are the shapes of these graphs? In which aspects does the oscillatory motion in travelling wave differ from one point to another: amplitude, frequency or phase ?",
+      "continues_from_previous": false
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "14.10 For the travelling harmonic wave\ny(x, t) = 2.0 cos 2π (10t – 0.0080 x + 0.35)\nwhere x and y are in cm and t in s. Calculate the phase difference between oscillatory motion of two points separated by a distance of\n(a) 4 m,\n(b) 0.5 m,\n(c) λ/2,\n(d) 3λ/4",
+      "continues_from_previous": false
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "14.11 The transverse displacement of a string (clamped at its both ends) is given by",
+      "continues_from_previous": false
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1595, 1030, 1690],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where x and y are in m and t in s. The length of the string is 1.5 m and its mass is 3.0 ×10⁻² kg.\nAnswer the following :\n(a) Does the function represent a travelling wave or a stationary wave?\n(b) Interpret the wave as a superposition of two waves travelling in opposite directions. What is the wavelength, frequency, and speed of each wave ?",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "298",
+    "2024-25"
+  ],
+  "note": "Exercises page: one block per question (14.5-14.11). Exercise 14.11's displayed equation y(x, t) = 0.06 sin (2π/3 x) cos (120 πt) has a stacked fraction scrambled in the text layer, so it is deferred as equation block n=8; blocks n=7, n=8 and n=9 together are question 14.11 (n=9 is its remaining text and sub-parts). 14.8 equation prints a visible gap in '(36  t' (no symbol visible between 36 and t); transcribed as printed with one space. 14.11 appears to continue on the next page with further sub-parts, so last_block_continues_on_next is true. previous_page_last_block was null although this is page 21; page starts with a fresh exercise number 14.5, so no continuation. Bold blue exercise numbers are labels, not terms; italic symbols are scalar notation and excluded."
+}

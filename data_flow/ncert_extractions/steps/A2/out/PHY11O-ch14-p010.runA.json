@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [236, 241, 867, 483], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig. 14.14"},
+    {"n": 3, "kind": "paragraph", "text": "Answer Let the mass be displaced by a small distance x to the right side of the equilibrium position, as shown in Fig. 14.15. Under this situation the spring on the left side gets elongated by a length equal to x and that on the right side gets compressed by the same length. The forces acting on the mass are then,", "continues_from_previous": false, "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 4, "kind": "figure", "needs_special": true, "bbox": [286, 714, 846, 977], "text": ""},
+    {"n": 5, "kind": "figure_caption", "text": "Fig. 14.15"},
+    {"n": 6, "kind": "paragraph", "text": "F₁ = –k x (force exerted by the spring on the left side, trying to pull the mass towards the mean position)", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "F₂ = –k x (force exerted by the spring on the right side, trying to push the mass towards the mean position)", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "The net force, F, acting on the mass is then given by,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [300, 1582, 444, 1615], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "Hence the force acting on the mass is proportional to the displacement and is directed towards the mean position; therefore, the motion executed by the mass is simple harmonic. The time period of oscillations is,", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [300, 1820, 466, 1915], "text": ""},
+    {"n": 12, "kind": "heading", "text": "14.7 ENERGY IN SIMPLE HARMONIC MOTION"},
+    {"n": 13, "kind": "paragraph", "text": "Both kinetic and potential energies of a particle in SHM vary between zero and their maximum values.", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "In section14.5 we have seen that the velocity of a particle executing SHM, is a periodic function of time. It is zero at the extreme positions of displacement. Therefore, the kinetic energy (K) of such a particle, which is defined as", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [977, 622, 1554, 894], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "is also a periodic function of time, being zero when the displacement is maximum and maximum when the particle is at the mean position. Note, since the sign of v is immaterial in K, the period of K is T/2.", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "paragraph", "text": "What is the potential energy (U) of a particle executing simple harmonic motion? In Chapter 6, we have seen that the concept of potential energy is possible only for conservative forces. The spring force F = –kx is a conservative force, with associated potential energy", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [1016, 1315, 1554, 1388], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "Hence the potential energy of a particle executing simple harmonic motion is,", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [982, 1515, 1554, 1715], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "Thus, the potential energy of a particle executing simple harmonic motion is also periodic, with period T/2, being zero at the mean position and maximum at the extreme displacements.", "continues_on_next": false, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["350", "PHYSICS", "2022-23", "◁"],
+  "note": "Page opens with Fig. 14.14 and the Answer to a worked example whose question is on the previous page (previous_page_last_block was null). The Answer paragraph is split on the page by Fig. 14.15; it is returned as one paragraph block with the figure and its caption placed after it. The ◁ end-of-example marker is removed as decoration. Equations F = –2kx, T = 2π√(m/2k), (14.15), (14.16) and (14.17) are deferred as needs_special."
+}

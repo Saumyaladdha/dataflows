@@ -1,0 +1,136 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "reference frame of the moving observer. In this reference frame the source and medium are approaching at speed vₒ and the speed with which the wave approaches is vₒ + v. Following a similar procedure as in the previous case, we find that the time interval between the arrival of the first and the (n+1) th crests is",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [334, 478, 668, 557],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The observer thus, measures the period of the wave to be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [334, 640, 545, 818],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "giving",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [334, 851, 874, 935],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "If v₀/v is small, the Doppler shift is almost same whether it is the observer or the source moving since Eq. (15.53) and the approximate relation Eq. (15.51 ) are the same.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "15.8.3 Both Source and Observer Moving"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "We will now derive a general expression for Doppler shift when both the source and the observer are moving. As before, let us take the direction from the observer to the source as the positive direction. Let the source and the observer be moving with velocities vₛ and vₒ respectively as shown in Fig.15.18. Suppose at time t = 0, the observer is at O₁ and the source is at S₁, O₁ being to the left of S₁. The source emits a wave of velocity v, of frequency v and period T₀ all measured by an observer at rest with respect to the medium. Let L be the distance between O₁ and S₁ at t = 0, when the source emits the first crest. Now, since the observer is moving, the velocity of the wave relative to the observer is v+v₀. Therefore, the first crest reaches the observer at time t₁ = L/ (v+v₀). At time t = T₀, both the observer and the source have moved to their new positions O₂ and S₂ respectively. The new distance between the observer and the source, O₂ S₂, would be L+(vₛ–v₀) T₀]. At S₂, the source emits a second crest.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [957, 234, 1558, 657],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "Fig. 15.18 Doppler effect when both the source and observer are moving with different velocities."
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Application of Doppler effect\nThe change in frequency caused by a moving object due to Doppler effect is used to measure their velocities in diverse areas such as military, medical science, astrophysics, etc. It is also used by police to check over-speeding of vehicles.\nA sound wave or electromagnetic wave of known frequency is sent towards a moving object. Some part of the wave is reflected from the object and its frequency is detected by the monitoring station. This change in frequency is called Doppler shift.\nIt is used at airports to guide aircraft, and in the military to detect enemy aircraft. Astrophysicists use it to measure the velocities of stars.\nDoctors use it to study heart beats and blood flow in different parts of the body. Here they use ulltrasonic waves, and in common practice, it is called sonography. Ultrasonic waves enter the body of the person, some of them are reflected back, and give information about motion of blood and pulsation of heart valves, as well as pulsation of the heart of the foetus. In the case of heart, the picture generated is called echocardiogram.",
+      "bold_terms": ["Doppler shift", "sonography", "echocardiogram"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "This reaches the observer at time.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1024, 1692, 1469, 1736],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "At time nTₒ the source emits its (n+1) th crest and this reaches the observer at time",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1024, 1836, 1525, 1881],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Hence, in a time interval tₙ₊₁ –t₁, i.e.,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [990, 1942, 1558, 1987],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "386",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('reference frame of the moving observer...'), so first block is marked as continuing. Page ends on a displayed expression ending in a comma, so it continues on the next page. Inline fraction v0/v in block 7 written as 'v₀/v'. 'ulltrasonic' is a misprint on the page, kept as printed. The Application of Doppler effect box heading is in the box text; its bold heading type is not listed as a bold term."
+}

@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "10.24 During blood transfusion the needle is inserted in a vein where the gauge pressure is 2000 Pa. At what height must the blood container be placed so that blood may just enter the vein ? [Use the density of whole blood from Table 10.1].",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "10.25 In deriving Bernoulli’s equation, we equated the work done on the fluid in the tube to its change in the potential and kinetic energy. (a) What is the largest average velocity of blood flow in an artery of diameter 2 × 10⁻³ m if the flow must remain laminar ? (b) Do the dissipative forces become more important as the fluid velocity increases ? Discuss qualitatively."
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "10.26 (a) What is the largest average velocity of blood flow in an artery of radius 2×10⁻³m if the flow must remain lanimar? (b) What is the corresponding flow rate ? (Take viscosity of blood to be 2.084 × 10⁻³ Pa s)."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "10.27 A plane is in level flight at constant speed and each of its two wings has an area of 25 m². If the speed of the air is 180 km/h over the lower wing and 234 km/h over the upper wing surface, determine the plane’s mass. (Take air density to be 1 kg m⁻³)."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "10.28 In Millikan’s oil drop experiment, what is the terminal speed of an uncharged drop of radius 2.0 × 10⁻⁵ m and density 1.2 × 10³ kg m⁻³. Take the viscosity of air at the temperature of the experiment to be 1.8 × 10⁻⁵ Pa s. How much is the viscous force on the drop at that speed ? Neglect buoyancy of the drop due to air."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "10.29 Mercury has an angle of contact equal to 140° with soda lime glass. A narrow tube of radius 1.00 mm made of this glass is dipped in a trough containing mercury. By what amount does the mercury dip down in the tube relative to the liquid surface outside ? Surface tension of mercury at the temperature of the experiment is 0.465 N m⁻¹. Density of mercury = 13.6 × 10³ kg m⁻³."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "10.30 Two narrow bores of diameters 3.0 mm and 6.0 mm are joined together to form a U-tube open at both ends. If the U-tube contains water, what is the difference in its levels in the two limbs of the tube ? Surface tension of water at the temperature of the experiment is 7.3 × 10⁻² N m⁻¹. Take the angle of contact to be zero and density of water to be 1.0 × 10³ kg m⁻³ (g = 9.8 m s⁻²) ."
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "Calculator/Computer – Based Problem"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "10.31 (a) It is known that density ρ of air decreases with height y as"
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [770, 1245, 950, 1292],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "where ρ₀ = 1.25 kg m⁻³ is the density at sea level, and y₀ is a constant. This density variation is called the law of atmospheres. Obtain this law assuming that the temperature of atmosphere remains a constant (isothermal conditions). Also assume that the value of g remains constant.\n(b) A large He balloon of volume 1425 m³ is used to lift a payload of 400 kg. Assume that the balloon maintains constant radius as it rises. How high does it rise ?\n[Take y₀ = 8000 m and ρHe = 0.18 kg m⁻³].",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "275",
+    "2022-23"
+  ],
+  "note": "Exercises page: one question block per exercise. Exercise 10.31 is split around its display equation ρ = ρ₀e^(−y/y₀) (deferred as equation, needs_special); blocks 9-11 together form exercise 10.31. 'lanimar' is the book's own misprint, kept. Subscript He in ρHe printed as italic subscript; kept as plain 'ρHe' per text layer."
+}

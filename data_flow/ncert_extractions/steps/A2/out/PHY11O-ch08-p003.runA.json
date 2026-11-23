@@ -1,0 +1,144 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [202, 216, 839, 834],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The law of areas can be understood as a consequence of conservation of angular momentum whch is valid for any central force . A central force is such that the force on the planet is along the vector joining the Sun and the planet. Let the Sun be at the origin and let the position and momentum of the planet be denoted by r and p respectively. Then the area swept out by the planet of mass m in time interval ∆t is (Fig. 8.2) ∆A given by",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [275, 1180, 839, 1218],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Hence",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [272, 1253, 839, 1325],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where v is the velocity, L is the angular momentum equal to (r × p). For a central force, which is directed along r, L is a constant as the planet goes around. Hence, ∆A /∆t is a constant according to the last equation. This is the law of areas. Gravitation is a central force and hence the law of areas follows.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Example 8.1 Let the speed of the planet at the perihelion P in Fig. 8.1(a) be vP and the Sun-planet distance SP be rP. Relate {rP, vP} to the corresponding quantities at the aphelion {rA, vA}. Will the planet take equal times to traverse BAC and CPB ?",
+      "bold_terms": ["Example 8.1"],
+      "italic_terms": ["BAC", "CPB"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Answer The magnitude of the angular momentum at P is Lₚ = mₚ rₚ vₚ, since inspection tells us that rₚ and vₚ are mutually perpendicular. Similarly, LA = mₚ rA vA. From angular momentum conservation",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [948, 790, 1177, 826],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [883, 845, 1063, 929],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Since rA > rₚ, vₚ > vA .",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The area SBAC bounded by the ellipse and the radius vectors SB and SC is larger than SBPC in Fig. 8.1. From Kepler’s second law, equal areas are swept in equal times. Hence the planet will take a longer time to traverse BAC than CPB.",
+      "bold_terms": [],
+      "italic_terms": ["SBAC", "SB", "SC", "BAC", "CPB"]
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "8.3 UNIVERSAL LAW OF GRAVITATION"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Legend has it that observing an apple falling from a tree, Newton was inspired to arrive at an universal law of gravitation that led to an explanation of terrestrial gravitation as well as of Kepler’s laws. Newton’s reasoning was that the moon revolving in an orbit of radius Rₘ was subject to a centripetal acceleration due to earth’s gravity of magnitude",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [954, 1491, 1521, 1572],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "where V is the speed of the moon related to the time period T by the relation V = 2πRₘ / T. The time period T is about 27.3 days and Rₘ was already known then to be about 3.84 × 10⁸m. If we substitute these numbers in Eq. (8.3), we get a value of aₘ much smaller than the value of acceleration due to gravity g on the surface of the earth, arising also due to earth’s gravitational attraction.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [234, 1458, 477, 1692],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "box",
+      "text": "Johannes Kepler (1571–1630) was a scientist of German origin. He formulated the three laws of planetary motion based on the painstaking observations of Tycho Brahe and coworkers. Kepler himself was an assistant to Brahe and it took him sixteen long years to arrive at the three planetary laws. He is also known as the founder of geometrical optics, being the first to describe what happens to light after it enters a telescope.",
+      "bold_terms": ["Johannes Kepler (1571–1630)"],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "* Refer to information given in the Box on Page 182",
+      "bold_terms": [],
+      "italic_terms": ["Refer to information given in the Box on Page 182"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "GRAVITATION",
+    "185",
+    "2022-23"
+  ],
+  "note": "Block 1 is Table 8.1 deferred whole with its caption and (a/T/Q) legend. Block 17 is the Kepler portrait inside the biography box (block 18); the box sits at the foot of the left column and is placed after the right-column text. Block 19 is the page footnote for the Pluto asterisk in Table 8.1. Inline subscripts: lowercase p and m written as real subscripts (ₚ, ₘ); capital-letter subscripts P and A (vP, rP, rA, vA, LA) have no Unicode subscript form and are kept inline as the text layer has them. Printed misprint 'whch' kept."
+}

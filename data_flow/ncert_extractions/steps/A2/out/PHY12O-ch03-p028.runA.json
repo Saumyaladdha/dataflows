@@ -1,0 +1,137 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "A galvanometer of 15Ω resistance is connected across BD. Calculate the current through the galvanometer when a potential difference of 10 V is maintained across AC.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Solution Considering the mesh BADB, we have",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 473, 1485, 556],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Considering the mesh BCDB, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 616, 1485, 759],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Considering the mesh ADCEA,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 812, 1485, 952],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Multiplying Eq. (3.84b) by 10",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1006, 1485, 1045],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "From Eqs. (3.84d) and (3.84a) we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1103, 1485, 1199],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Substituting the value of I₂ into Eq. [3.84(c)], we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1248, 1485, 1392],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "3.15 METER BRIDGE"
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [214, 1452, 770, 1788],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.27 A meter bridge. Wire AC is 1 m long. R is a resistance to be measured and S is a standard resistance."
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "The meter bridge is shown in Fig. 3.27. It consists of a wire of length 1m and of uniform cross sectional area stretched taut and clamped between two thick metallic strips bent at right angles, as shown. The metallic strip has two gaps across which resistors can be connected. The end points where the wire is clamped are connected to a cell through a key. One end of a galvanometer is connected to the metallic strip midway between the two gaps. The other end of the galvanometer is connected to a ‘jockey’. The jockey is essentially a metallic rod whose one end has a knife-edge which can slide over the wire to make electrical connection.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "R is an unknown resistance whose value we want to determine. It is connected across one of the gaps. Across the other gap, we connect a",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "120",
+    "2022-23",
+    "EXAMPLE 3.8"
+  ],
+  "note": "Page opens inside the Example 3.8 box (no box top or example heading on this page; the 'A galvanometer of 15Ω...' sentence refers to a bridge BD/AC defined earlier), so the first block is marked as continuing; previous_page_last_block was null. Blocks 1-13 are the remainder of the Example 3.8 box; 'EXAMPLE 3.8' is the box's vertical side label and was removed as furniture. The six groups of worked equations [3.84(a)]-[3.84(e)] and the final Ig = 4.87 mA lines are deferred as equation blocks."
+}

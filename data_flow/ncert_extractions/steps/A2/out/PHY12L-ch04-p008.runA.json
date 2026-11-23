@@ -1,0 +1,104 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The magnitude of this field is,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 324, 1534, 400],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "where we have used the property of cross-product. Equation [4.7 (a)] constitutes our basic equation for the magnetic field. The proportionality constant in SI units has the exact value,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 529, 1534, 594],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We call µ₀ the permeability of free space (or vacuum).",
+      "bold_terms": [],
+      "italic_terms": ["permeability"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The Biot-Savart law for the magnetic field has certain similarities, as well as, differences with the Coulomb’s law for the electrostatic field. Some of these are:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "(i) Both are long range, since both depend inversely on the square of distance from the source to the point of interest. The principle of superposition applies to both fields. [In this connection, note that the magnetic field is linear in the source I dl just as the electrostatic field is linear in its source: the electric charge.]\n(ii) The electrostatic field is produced by a scalar source, namely, the electric charge. The magnetic field is produced by a vector source I dl.\n(iii) The electrostatic field is along the displacement vector joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector r and the current element I dl.\n(iv) There is an angle dependence in the Biot-Savart law which is not present in the electrostatic case. In Fig. 4.7, the magnetic field at any point in the direction of dl (the dashed line) is zero. Along this line, θ = 0, sin θ = 0 and from Eq. [4.7(a)], |dB| = 0.",
+      "bold_terms": [],
+      "italic_terms": ["linear", "source"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "There is an interesting relation between ε₀, the permittivity of free space; µ₀, the permeability of free space; and c, the speed of light in vacuum:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1323, 1345, 1399],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We will discuss this connection further in Chapter 8 on the electromagnetic waves. Since the speed of light in vacuum is constant, the product µ₀ε₀ is fixed in magnitude. Choosing the value of either ε₀ or µ₀, fixes the value of the other. In SI units, µ₀ is fixed to be equal to 4π × 10⁻⁷ in magnitude.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 4.4 An element ∆l = ∆x î is placed at the origin and carries a large current I = 10 A (Fig. 4.8). What is the magnetic field on the y-axis at a distance of 0.5 m. ∆x = 1 cm.",
+      "bold_terms": ["Example 4.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [837, 1739, 1188, 1980],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.8",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "114",
+    "EXAMPLE 4.4",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block was null although this is page 8; page opens with a complete sentence ('The magnitude of this field is,') so first_block_continues_from_previous is false. Equations [4.7(b)], [4.7(c)] and the epsilon0-mu0 relation deferred to A2S. 'EXAMPLE 4.4' removed is the vertical side tab of the example box. Example 4.4 box ends at the page bottom with only the question and Figure 4.8; its Solution presumably continues on the next page, so last_block_continues_on_next is true. Example 4.4 inline vector expression (bold l, unit vector i-hat) is scrambled in the text layer; transcribed from the image."
+}

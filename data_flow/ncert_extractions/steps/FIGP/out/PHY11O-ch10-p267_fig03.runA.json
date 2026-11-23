@@ -1,0 +1,30 @@
+{
+  "spec": {
+    "title": "A plate hung from a balance beam touches the liquid surface in a beaker; a weight W in the pan on the other arm",
+    "width": 550,
+    "height": 370,
+    "draw": [
+      {"kind": "polygon", "points": [[14, 225], [298, 225], [298, 6], [14, 6]], "fill": "#bfe3f3"},
+      {"kind": "line", "from": [12, 295], "to": [12, 5]},
+      {"kind": "line", "from": [12, 5], "to": [300, 5]},
+      {"kind": "line", "from": [300, 5], "to": [300, 295]},
+      {"kind": "line", "from": [12, 225], "to": [300, 225]},
+      {"kind": "polygon", "points": [[103, 248], [205, 248], [205, 223], [103, 223]], "fill": "#c8c8c8"},
+      {"kind": "line", "from": [155, 358], "to": [155, 248]},
+      {"kind": "line", "from": [112, 358], "to": [485, 358]},
+      {"kind": "polygon", "points": [[317, 358], [345, 320], [290, 320]], "fill": "#808080"},
+      {"kind": "line", "from": [485, 358], "to": [428, 125]},
+      {"kind": "line", "from": [485, 358], "to": [540, 125]},
+      {"kind": "line", "from": [428, 125], "to": [540, 125]},
+      {"kind": "polygon", "points": [[465, 170], [508, 170], [508, 125], [465, 125]], "fill": "#c8c8c8"},
+      {"kind": "polygon", "points": [[479, 190], [493, 190], [493, 170], [479, 170]], "fill": "#c8c8c8"},
+      {"kind": "label", "text": "I", "at": [137, 102], "style": "serif"},
+      {"kind": "label", "text": "W", "at": [490, 87], "style": "serif"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Unnumbered, uncaptioned figure: a plate hung from one arm of a balance rests on the liquid surface in a beaker; a weight W sits in the pan on the other arm. printed_text is empty, so the labels I and W may be outlined art in the PDF."
+}

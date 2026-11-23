@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "EXAMPLE 4.12\nSolution\n(a) Total resistance in the circuit is,",
+      "continues_from_previous": true,
+      "bold_terms": ["EXAMPLE 4.12", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [630, 383, 1190, 422],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "(b) Resistance of the galvanometer converted to an ammeter is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [630, 466, 1070, 542],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Total resistance in the circuit is,\n0.02 Ω + 3 Ω = 3.02 Ω. Hence, I = 3/3.02 = 0.99 A.\n(c) For the ideal ammeter with zero resistance,\nI = 3/3 = 1.00 A",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "1. The total force on a charge q moving with velocity v in the presence of magnetic and electric fields B and E, respectively is called the Lorentz force. It is given by the expression:\nF = q (v × B + E)\nThe magnetic force q (v × B) is normal to v and work done by it is zero.\n2. A straight conductor of length l and carrying a steady current I experiences a force F in a uniform external magnetic field B,\nF = I l × B\nwhere |l| = l and the direction of l is given by the direction of the current.\n3. In a uniform magnetic field B, a charge q executes a circular orbit in a plane normal to B. Its frequency of uniform circular motion is called the cyclotron frequency and is given by:",
+      "bold_terms": [],
+      "italic_terms": ["Lorentz force", "cyclotron frequency"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [637, 1398, 767, 1463],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "list",
+      "text": "This frequency is independent of the particle’s speed and radius. This fact is exploited in a machine, the cyclotron, which is used to accelerate charged particles.\n4. The Biot-Savart law asserts that the magnetic field dB due to an element dl carrying a steady current I at a point P at a distance r from the current element is:",
+      "bold_terms": [],
+      "italic_terms": ["Biot-Savart"]
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [637, 1679, 832, 1744],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "list",
+      "text": "To obtain the total field at P, we must integrate this vector expression over the entire length of the conductor.\n5. The magnitude of the magnetic field due to a circular coil of radius R carrying a current I at an axial distance x from the centre is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "132",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with the Solution of Example 4.12 (side tab 'EXAMPLE 4.12'), whose question is on the previous page, so the first block continues from the previous page although previous_page_last_block is null. Display equations in the solution (R_G + 3 = 63 Ω line, the R_G r_s/(R_G + r_s) fraction) and in the Summary (cyclotron frequency, Biot-Savart dB expression) are deferred as needs_special. Bold single-letter vector symbols (v, B, E, F, l, dB, dl) are not listed in bold_terms per the vector-notation rule. Summary continues on the next page mid-item 5. The diagonal '© NCERT not to be republished' watermark is not content and was ignored."
+}

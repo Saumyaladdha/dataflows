@@ -1,0 +1,22 @@
+{"spec": {"title": "Energy level diagram of the beta decay of 198Au to 198Hg followed by gamma emission", "width": 457, "height": 545, "draw": [
+{"kind": "line", "from": [16.1, 493.7], "to": [143.7, 493.7], "width": 2},
+{"kind": "line", "from": [272.1, 362.8], "to": [457, 362.8], "width": 2},
+{"kind": "line", "from": [272.1, 160.4], "to": [457, 160.4], "width": 2},
+{"kind": "line", "from": [272.1, 61.5], "to": [457, 61.5], "width": 2},
+{"kind": "line", "from": [123.6, 493.7], "to": [307.8, 364.2], "arrow": "end"},
+{"kind": "line", "from": [38.1, 493.7], "to": [289.7, 157.3], "arrow": "end"},
+{"kind": "line", "from": [300.8, 363.1], "to": [300.8, 61.5], "arrow": "end"},
+{"kind": "line", "from": [424.5, 362.0], "to": [424.5, 160.4], "arrow": "end"},
+{"kind": "line", "from": [359.3, 159.8], "to": [359.3, 61.5], "arrow": "end"},
+{"kind": "label", "text": "198", "at": [31, 528], "size": 11},
+{"kind": "label", "text": "79", "at": [26, 507], "size": 11},
+{"kind": "label", "text": "Au", "at": [56, 515]},
+{"kind": "label", "text": "198", "at": [318, 37], "size": 11},
+{"kind": "label", "text": "80", "at": [316, 17], "size": 11},
+{"kind": "label", "text": "Hg", "at": [350, 23]},
+{"kind": "label", "text": "β", "sub": "1", "sup": "−", "italic": true, "at": [245, 439]},
+{"kind": "label", "text": "β", "sub": "2", "sup": "−", "italic": true, "at": [127, 415]},
+{"kind": "label", "text": "γ", "sub": "1", "at": [282, 263]},
+{"kind": "label", "text": "γ", "sub": "3", "at": [439, 263]},
+{"kind": "label", "text": "γ", "sub": "2", "at": [370, 110]}
+], "angles_claimed": [], "netlist": []}, "excluded_text": [], "out_of_scope": false, "unreadable": [], "note": "Energy level diagram: 198/79 Au level, two excited 198/80 Hg levels and the Hg ground level; beta1-, beta2- decay arrows and gamma1, gamma2, gamma3 transitions. Arrows printed in cyan, drawn in default ink; nuclide mass/atomic numbers drawn as separate small pre-script labels; all labels are outlined glyph art in the PDF (printed_text is empty). Retry: geometry re-verified against the PDF vector paths on page_index 27 (level strokes at page y 541.0/588.0/660.7/696.2, Au level x 135.6-181.4, Hg levels x 227.5-322.8, beta curves 143.5,541->232.0,659.1 and 174.2,541->238.1,585.2, gamma strokes at x 237.8/258.8/282.2); this spec maps those exactly onto the crop frame (x=(X-129.8)*2.786, y=(718.3-Y)*2.786). The checker still reports ~30% on-print regardless of fix: a single horizontal line alone, or arrows alone, give the same ~19-30% score; changing line widths, adding corner extents, or extending the Hg level lines to their full printed length (past the crop edge, scored 21%) did not help, and a y-flip drops it to 3% (so orientation is right). The mismatch appears to be on the checker side (possibly the level lines running past the bbox, the cyan strokes, or a page-sized filled rectangle at page y 684.1 inside the bbox); needs a human look."}

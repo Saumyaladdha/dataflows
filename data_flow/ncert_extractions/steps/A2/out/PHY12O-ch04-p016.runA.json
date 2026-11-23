@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution\n(a) dl and r for each element of the straight segments are parallel. Therefore, dl × r = 0. Straight segments do not contribute to |B|.\n(b) For all segments of the semicircular arc, dl × r are all parallel to each other (into the plane of the paper). All such contributions add up in magnitude. Hence direction of B for a semicircular arc is given by the right-hand rule and magnitude is half that of a circular loop. Thus B is 1.9 × 10⁻⁴ T normal to the plane of the paper going into it.\n(c) Same magnitude of B but opposite in direction to that in (b).",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 4.7 Consider a tightly wound 100 turn coil of radius 10 cm, carrying a current of 1 A. What is the magnitude of the magnetic field at the centre of the coil?\nSolution Since the coil is tightly wound, we may take each circular element to have the same radius R = 10 cm = 0.1 m. The number of turns N = 100. The magnitude of the magnetic field is,",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 4.7", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 960, 930, 1035],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "4.7 AMPERE’S CIRCUITAL LAW"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "There is an alternative and appealing way in which the Biot-Savart law may be expressed. Ampere’s circuital law considers an open surface with a boundary (Fig. 4.14). The surface has current passing through it. We consider the boundary to be made up of a number of small line elements. Consider one such element of length dl. We take the value of the tangential component of the magnetic field, Bₜ, at this element and multiply it by the length of that element dl [Note: Bₜdl=B.dl]. All such products are added together. We consider the limit as the lengths of elements get smaller and their number gets larger. The sum then tends to an integral. Ampere’s law states that this integral is equal to µ₀ times the total current passing through the surface, i.e.,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1115, 1275, 1485, 1590],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.14"
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1620, 1168, 1675],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where I is the total current through the surface. The integral is taken over the closed loop coinciding with the boundary C of the surface. The relation above involves a sign-convention, given by the right-hand rule. Let the fingers of the right-hand be curled in the sense the boundary is traversed in the loop integral ∮B.dl. Then the direction of the thumb gives the sense in which the current I is regarded as positive.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "For several applications, a much simplified version of Eq. [4.17(a)] proves sufficient. We shall assume that, in such cases, it is possible to choose the loop (called an amperian loop) such that at each point of the loop, either",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["amperian loop", "either"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "147",
+    "EXAMPLE 4.6",
+    "EXAMPLE 4.7",
+    "2022-23"
+  ],
+  "note": "Page opens with the Solution of Example 4.6, whose statement is on the previous page (previous_page_last_block was null, judged from the image). Bounding boxes are in original 1700x2205 image pixels. Block 3 is the Example 4.7 working equation for B; block 8 is Eq. [4.17(a)]. The text layer renders the closed-loop integral sign as a quote mark; the image prints ∮. Ampere's law statement continues on the next page after 'either'. The 'not to be republished' watermark is ignored."
+}

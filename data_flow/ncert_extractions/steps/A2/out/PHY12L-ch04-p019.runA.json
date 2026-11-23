@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "We first consider the simple case when the rectangular loop is placed such that the uniform magnetic field B is in the plane of the loop. This is illustrated in Fig. 4.18(a).",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The field exerts no force on the two arms AD and BC of the loop. It is perpendicular to the arm AB of the loop and exerts a force F₁ on it which is directed into the plane of the loop. Its magnitude is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 570, 370, 615],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Similarly, it exerts a force F₂ on the arm CD and F₂ is directed out of the plane of the paper.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 695, 420, 740],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Thus, the net force on the loop is zero. There is a torque on the loop due to the pair of forces F₁ and F₂. Figure 4.18(b) shows a view of the loop from the AD end. It shows that the torque on the loop tends to rotate it anticlockwise. This torque is (in magnitude),",
+      "bold_terms": [],
+      "italic_terms": ["net force", "is zero"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 930, 935, 1145],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where A = ab is the area of the rectangle.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "We next consider the case when the plane of the loop, is not along the magnetic field, but makes an angle with it. We take the angle between the field and the normal to the coil to be angle θ (The previous case corresponds to θ = π/2). Figure 4.19 illustrates this general case.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [965, 270, 1490, 1085],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.18 (a) A rectangular current-carrying coil in uniform magnetic field. The magnetic moment m points downwards. The torque τ is along the axis and tends to rotate the coil anticlockwise. (b) The couple acting on the coil.",
+      "bold_terms": ["FIGURE 4.18"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The forces on the arms BC and DA are equal, opposite, and act along the axis of the coil, which connects the centres of mass of BC and DA. Being collinear along the axis they cancel each other, resulting in no net force or torque. The forces on arms AB and CD are F₁ and F₂. They too are equal and opposite, with magnitude,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 1555, 400, 1600],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "But they are not collinear!  This results in a couple as before. The torque is, however, less than the earlier case when plane of loop was along the magnetic field. This is because the perpendicular distance between the forces of the couple has decreased. Figure 4.19(b) is a view of the arrangement from the AD end and it illustrates these two forces constituting a couple. The magnitude of the torque on the loop is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 1825, 1175, 2005],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Moving Charges and Magnetism",
+    "125",
+    "Reprint 2026-27"
+  ],
+  "note": "Display equations F₁ = I b B, F₂ = I b B = F₁, (4.20), F₁ = F₂ = I b B and (4.21) deferred as equation blocks. Figure 4.18 (a)/(b) deferred; its caption kept as a figure_caption block. Bold single-letter vectors (B, F₁, F₂, m, τ) and italic scalar symbols excluded from bold/italic terms."
+}

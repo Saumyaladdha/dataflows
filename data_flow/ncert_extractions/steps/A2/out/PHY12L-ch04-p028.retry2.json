@@ -1,0 +1,59 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "table",
+   "needs_special": true,
+   "bbox": [
+    216,
+    281,
+    1534,
+    623
+   ],
+   "text": ""
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "text": "POINTS TO PONDER"
+  },
+  {
+   "n": 3,
+   "kind": "list",
+   "text": "1. Electrostatic field lines originate at a positive charge and terminate at a negative charge or fade at infinity. Magnetic field lines always form closed loops.\n2. The discussion in this Chapter holds only for steady currents which do not vary with time.\nWhen currents vary with time Newton’s third law is valid only if momentum carried by the electromagnetic field is taken into account.\n3. Recall the expression for the Lorentz force,\nF = q (v × B + E)\nThis velocity dependent force has occupied the attention of some of the greatest scientific thinkers. If one switches to a frame with instantaneous velocity v, the magnetic part of the force vanishes. The motion of the charged particle is then explained by arguing that there exists an appropriate electric field in the new frame. We shall not discuss the details of this mechanism. However, we stress that the resolution of this paradox implies that electricity and magnetism are linked phenomena (electromagnetism) and that the Lorentz force expression does not imply a universal preferred frame of reference in nature.\n4. Ampere’s Circuital law is not independent of the Biot-Savart law. It can be derived from the Biot-Savart law. Its relationship to the Biot-Savart law is similar to the relationship between Gauss’s law and Coulomb’s law.",
+   "bold_terms": [],
+   "italic_terms": [
+    "electromagnetism",
+    "does not"
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "heading",
+   "text": "EXERCISES"
+  },
+  {
+   "n": 5,
+   "kind": "question",
+   "text": "4.1 A circular coil of wire consisting of 100 turns, each of radius 8.0 cm carries a current of 0.40 A. What is the magnitude of the magnetic field B at the centre of the coil?"
+  },
+  {
+   "n": 6,
+   "kind": "question",
+   "text": "4.2 A long straight wire carries a current of 35 A. What is the magnitude of the field B at a point 20 cm from the wire?"
+  },
+  {
+   "n": 7,
+   "kind": "question",
+   "text": "4.3 A long straight wire in the horizontal plane carries a current of 50 A in north to south direction. Give the magnitude and direction of B at a point 2.5 m east of the wire."
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "Physics",
+  "134",
+  "Reprint 2026-27"
+ ],
+ "note": "Page opens with a summary table (Permeability of free space, Magnetic Field, Magnetic Moment, Torsion Constant) printed with its own header row; it is likely the tail of the chapter-summary table begun on the previous page, but previous_page_last_block is null so continuation is not asserted. Table deferred to A2S. Table cell 'T (telsa)' is a misprint for tesla, kept as printed. Equation F = q (v × B + E) kept inline inside the Points to Ponder box (F, v, B, E bold vectors; q italic scalar). Single-letter vector/scalar symbols excluded from bold/italic terms. 'question' kind used for exercises per the brief's exercises rule. | retry2: POINTS TO PONDER split off block 2 as a heading; the points a list."
+}

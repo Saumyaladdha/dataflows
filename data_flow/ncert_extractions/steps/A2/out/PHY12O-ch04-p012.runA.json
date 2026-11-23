@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "4.5 MAGNETIC FIELD DUE TO A CURRENT ELEMENT, BIOT-SAVART LAW"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "All magnetic fields that we know are due to currents (or moving charges) and due to intrinsic magnetic moments of particles. Here, we shall study the relation between current and the magnetic field it produces. It is given by the Biot-Savart’s law. Figure 4.9 shows a finite conductor XY carrying current I. Consider an infinitesimal element dl of the conductor. The magnetic field dB due to this element is to be determined at a point P which is at a distance r from it. Let θ be the angle between dl and the displacement vector r. According to Biot-Savart’s law, the magnitude of the magnetic field dB is proportional to the current I, the element length |dl|, and inversely proportional to the square of the distance r. Its direction* is perpendicular to the plane containing dl and r . Thus, in vector notation,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1072, 528, 1502, 935],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.9 Illustration of the Biot-Savart law. The current element I dl produces a field dB at a distance r. The ⊗ sign indicates that the field is perpendicular to the plane of this page and directed into it."
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 896, 1045, 1078],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where µ₀/4π is a constant of proportionality. The above expression holds when the medium is vacuum.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The magnitude of this field is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1204, 1045, 1287],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where we have used the property of cross-product. Equation [4.11 (a)] constitutes our basic equation for the magnetic field. The proportionality constant in SI units has the exact value,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1408, 1166, 1474],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "We call µ₀ the permeability of free space (or vacuum).",
+      "bold_terms": [],
+      "italic_terms": ["permeability"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The Biot-Savart law for the magnetic field has certain similarities, as well as, differences with the Coulomb’s law for the electrostatic field. Some of these are:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "list",
+      "text": "(i) Both are long range, since both depend inversely on the square of distance from the source to the point of interest. The principle of superposition applies to both fields. [In this connection, note that the magnetic field is linear in the source I dl just as the electrostatic field is linear in its source: the electric charge.]\n(ii) The electrostatic field is produced by a scalar source, namely, the electric charge. The magnetic field is produced by a vector source I dl.",
+      "bold_terms": [],
+      "italic_terms": ["linear", "source"]
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "* The sense of dl × r is also given by the Right Hand Screw rule : Look at the plane containing vectors dl and r. Imagine moving from the first vector towards second vector. If the movement is anticlockwise, the resultant is towards you. If it is clockwise, the resultant is away from you.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": ["Right Hand Screw rule"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "143",
+    "2022-23"
+  ],
+  "note": "Block 14 is the page footnote (marked by the asterisk on 'direction*' in block 2). The list of Biot-Savart vs Coulomb comparisons (block 13) likely continues with further items on the next page, but item (ii) ends in a complete sentence on this page; the page's last block (the footnote) is complete. Bold single-letter vector symbols (dl, dB, r) excluded from bold_terms per brief."
+}

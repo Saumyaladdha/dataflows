@@ -1,0 +1,55 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "POINTS TO PONDER\n1. In the process of transmission of message/ information signal, noise gets added to the signal anywhere between the information source and the receiving end. Can you think of some sources of noise?\n2. In the process of modulation, new frequencies called sidebands are generated on either side (higher and lower than the carrier frequency) of the carrier by an amount equal to the highest modulating frequency. Is it possible to retrieve the message by transmitting (a) only the side bands, (b) only one side band?\n3. In amplitude modulation, modulation index μ ≤ 1 is used. What will happen if μ > 1?",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "15.1 Which of the following frequencies will be suitable for beyond-the-horizon communication using sky waves?\n(a) 10 kHz\n(b) 10 MHz\n(c) 1 GHz\n(d) 1000 GHz"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "15.2 Frequencies in the UHF range normally propagate by means of:\n(a) Ground waves.\n(b) Sky waves.\n(c) Surface waves.\n(d) Space waves."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "15.3 Digital signals\n(i) do not provide a continuous set of values,\n(ii) represent values as discrete steps,\n(iii) can utilize binary system, and\n(iv) can utilize decimal as well as binary systems.\nWhich of the above statements are true?\n(a) (i) and (ii) only\n(b) (ii) and (iii) only\n(c) (i), (ii) and (iii) but not (iv)\n(d) All of (i), (ii), (iii) and (iv)."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "15.4 Is it necessary for a transmitting antenna to be at the same height as that of the receiving antenna for line-of-sight communication? A TV transmitting antenna is 81m tall. How much service area can it cover if the receiving antenna is at the ground level?"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "15.5 A carrier wave of peak voltage 12V is used to transmit a message signal. What should be the peak voltage of the modulating signal in order to have a modulation index of 75%?"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "15.6 A modulating signal is a square wave, as shown in Fig. 15.14.",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "530"
+  ],
+  "note": "No '2024-25' reprint stamp is printed on this page or present in its text layer, so none is listed. Text layer garbles the box's mu symbols as control characters; read from image as 'μ ≤ 1' and 'μ > 1'. Question 15.6 continues on the next page (its figure and sub-parts follow)."
+}

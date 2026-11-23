@@ -1,0 +1,43 @@
+{
+  "spec": {
+    "title": "Magnetic field dB at P on the axis of a circular current loop of radius R",
+    "width": 540,
+    "height": 450,
+    "draw": [
+      {"kind": "line", "from": [100, 202], "to": [100, 422]},
+      {"kind": "line", "from": [100, 202], "to": [505, 202], "arrow": "end"},
+      {"kind": "line", "from": [100, 202], "to": [25, 35], "arrow": "end"},
+      {"kind": "ellipse", "centre": [100, 200], "rx": 33, "ry": 126},
+      {"kind": "dot", "centre": [100, 326], "r": 3},
+      {"kind": "dot", "centre": [100, 74], "r": 3},
+      {"kind": "line", "from": [100, 326], "to": [66, 308], "arrow": "end"},
+      {"kind": "line", "from": [100, 74], "to": [130, 90], "arrow": "end"},
+      {"kind": "line", "from": [67, 212], "to": [67, 199], "arrow": "end"},
+      {"kind": "line", "from": [133, 213], "to": [133, 226], "arrow": "end"},
+      {"kind": "line", "from": [100, 326], "to": [432, 202]},
+      {"kind": "line", "from": [432, 202], "to": [432, 285], "arrow": "end"},
+      {"kind": "line", "from": [432, 202], "to": [462, 280], "arrow": "end"},
+      {"kind": "angle", "vertex": [432, 202], "r": 10, "from_deg": 0, "to_deg": 69},
+      {"kind": "label", "text": "Y", "italic": true, "at": [116, 430]},
+      {"kind": "label", "text": "X", "italic": true, "at": [518, 202]},
+      {"kind": "label", "text": "Z", "italic": true, "at": [18, 14]},
+      {"kind": "label", "text": "O", "at": [90, 205]},
+      {"kind": "label", "text": "I", "italic": true, "at": [55, 205]},
+      {"kind": "label", "text": "R", "italic": true, "at": [88, 255]},
+      {"kind": "label", "text": "dl", "at": [48, 310]},
+      {"kind": "label", "text": "dl", "at": [150, 105]},
+      {"kind": "label", "text": "r", "at": [222, 292]},
+      {"kind": "label", "text": "x", "italic": true, "at": [258, 190]},
+      {"kind": "label", "text": "P", "at": [428, 182]},
+      {"kind": "label", "text": "dB", "sub": "⊥", "at": [425, 307]},
+      {"kind": "label", "text": "dB", "at": [485, 277]},
+      {"kind": "label", "text": "dB", "sub": "x", "at": [465, 188]},
+      {"kind": "label", "text": "θ", "italic": true, "at": [455, 214]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Coordinates taken from the printed figure (y up). theta is a symbolic angle (no degree value printed), so it is drawn as an arc between the X axis and dB but not claimed numerically. In print 'l' in dl and 'r', 'B' are bold; the label primitive has no bold option. Axes X, Z, r and the dB vectors are blue in print; drawn black per the line-art rule."
+}

@@ -1,0 +1,26 @@
+{
+  "kind": "table",
+  "header": [
+    "Material Solids",
+    "B (10⁹ N m⁻² or GPa)"
+  ],
+  "rows": [
+    ["Aluminium", "72"],
+    ["Brass", "61"],
+    ["Copper", "140"],
+    ["Glass", "37"],
+    ["Iron", "100"],
+    ["Nickel", "260"],
+    ["Steel", "160"],
+    ["Liquids", ""],
+    ["Water", "2.2"],
+    ["Ethanol", "0.9"],
+    ["Carbon disulphide", "1.56"],
+    ["Glycerine", "4.76"],
+    ["Mercury", "25"],
+    ["Gases", ""],
+    ["Air (at STP)", "1.0 × 10⁻⁴"]
+  ],
+  "repeated_header": false,
+  "note": "Table title printed above the grid inside the target box: \"Table 8.3 Bulk moduli (B) of some common Materials\" (B italic). The first header cell prints \"Material\" on one line and \"Solids\" on the next, joined with a space; \"Solids\" is the group label for the rows down to Steel, and \"Liquids\" and \"Gases\" are bold group-label rows printed with an empty value cell. Header B is italic; superscripts written as Unicode (10⁹, m⁻², 10⁻⁴). Excluded as outside the target box: the left-column prose with equation numbers (8.12)/(8.13), the page number 173, and the Table 8.4 title fragment below the grid. All 15 data rows are complete; nothing clipped."
+}

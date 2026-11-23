@@ -1,0 +1,81 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 10.11 The lower end of a capillary tube of diameter 2.00 mm is dipped 8.00 cm below the surface of water in a beaker. What is the pressure required in the tube in order to blow a hemispherical bubble at its end in water? The surface tension of water at temperature of the experiments is 7.30×10⁻² Nm⁻¹. 1 atmospheric pressure = 1.01 × 10⁵ Pa, density of water = 1000 kg/m³, g = 9.80 m s⁻². Also calculate the excess pressure.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 10.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Answer The excess pressure in a bubble of gas in a liquid is given by 2S/r, where S is the surface tension of the liquid-gas interface. You should note there is only one liquid surface in this case. (For a bubble of liquid in a gas, there are two liquid surfaces, so the formula for excess pressure in that case is 4S/r.) The radius of the bubble is r. Now the pressure outside the bubble Pₒ equals atmospheric pressure plus the pressure due to 8.00 cm of water column. That is",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [966, 400, 1580, 508],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Therefore, the pressure inside the bubble is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 535, 1580, 675],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where the radius of the bubble is taken to be equal to the radius of the capillary tube, since the bubble is hemispherical ! (The answer has been rounded off to three significant figures.) The excess pressure in the bubble is 146 Pa.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 8,
+      "kind": "list",
+      "text": "1. The basic property of a fluid is that it can flow. The fluid does not have any resistance to change of its shape. Thus, the shape of a fluid is governed by the shape of its container.\n2. A liquid is incompressible and has a free surface of its own. A gas is compressible and it expands to occupy all the space available to it.\n3. If F is the normal force exerted by a fluid on an area A then the average pressure Pₐᵥ is defined as the ratio of the force to area",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [415, 1262, 525, 1338],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "list",
+      "text": "4. The unit of the pressure is the pascal (Pa). It is the same as N m⁻². Other common units of pressure are\n1 atm = 1.01×10⁵ Pa\n1 bar = 10⁵ Pa\n1 torr = 133 Pa = 0.133 kPa\n1 mm of Hg = 1 torr = 133 Pa\n5. Pascal’s law states that: Pressure in a fluid at rest is same at all points which are at the same height. A change in pressure applied to an enclosed fluid is transmitted undiminished to every point of the fluid and the walls of the containing vessel.\n6. The pressure in a fluid varies with depth h according to the expression\nP = Pₐ + ρgh\nwhere ρ is the density of the fluid, assumed uniform.\n7. The volume of an incompressible fluid passing any point every second in a pipe of non uniform crossection is the same in the steady flow.\nv A = constant ( v is the velocity and A is the area of crossection)\nThe equation is due to mass conservation in incompressible fluid flow.",
+      "bold_terms": [],
+      "italic_terms": ["Pascal’s law"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "270",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Example 10.11 box and its Answer split across two columns; display equations for Po, Pi and Pav = F/A deferred to A2S. SUMMARY box continues on the next page (items 1-7 here end at a full stop). Text layer flattens superscripts/subscripts (10-2, Po, Pav, Pa); transcribed as printed."
+}

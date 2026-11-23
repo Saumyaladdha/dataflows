@@ -1,0 +1,139 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "oscillators, which take up the frequency of the external agency (light) causing forced oscillations. The frequency of light emitted by a charged oscillator equals its frequency of oscillation. Thus, the frequency of scattered light equals the frequency of incident light.\n(b) No. Energy carried by a wave depends on the amplitude of the wave, not on the speed of wave propagation.\n(c) For a given frequency, intensity of light in the photon picture is determined by the number of photons crossing an unit area per unit time.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "10.4 COHERENT AND INCOHERENT ADDITION OF WAVES"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In this section we will discuss the interference pattern produced by the superposition of two waves. You may recall that we had discussed the superposition principle in Chapter 15 of your Class XI textbook. Indeed the entire field of interference is based on the superposition principle according to which at a particular point in the medium, the resultant displacement produced by a number of waves is the vector sum of the displacements produced by each of the waves.",
+      "bold_terms": [],
+      "italic_terms": [
+        "superposition principle",
+        "at a particular point in the medium, the resultant displacement produced by a number of waves is the vector sum of the displacements produced by each of the waves"
+      ]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Consider two needles S₁ and S₂ moving periodically up and down in an identical fashion in a trough of water [Fig. 10.8(a)]. They produce two water waves, and at a particular point, the phase difference between the displacements produced by each of the waves does not change with time; when this happens the two sources are said to be coherent. Figure 10.8(b) shows the position of crests (solid circles) and troughs (dashed circles) at a given instant of time. Consider a point P for which",
+      "bold_terms": [],
+      "italic_terms": [
+        "coherent"
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [174, 676, 501, 1466],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.8 (a) Two needles oscillating in phase in water represent two coherent sources.\n(b) The pattern of displacement of water molecules at an instant on the surface of water showing nodal N (no displacement) and antinodal A (maximum displacement) lines.",
+      "bold_terms": [
+        "FIGURE 10.8"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [572, 1297, 763, 1341],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Since the distances S₁ P and S₂ P are equal, waves from S₁ and S₂ will take the same time to travel to the point P and waves that emanate from S₁ and S₂ in phase will also arrive, at the point P, in phase.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Thus, if the displacement produced by the source S₁ at the point P is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [572, 1526, 763, 1570],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "then, the displacement produced by the source S₂ (at the point P) will also be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [572, 1651, 763, 1695],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Thus, the resultant of displacement at P would be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [572, 1755, 905, 1799],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Since the intensity is proportional to the square of the amplitude, the resultant intensity will be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [572, 1897, 676, 1946],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "where I₀ represents the intensity produced by each one of the individual sources; I₀ is proportional to a². In fact at any point on the perpendicular bisector of S₁S₂, the intensity will be 4I₀. The two sources are said to",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "360",
+    "2022-23",
+    "EXAMPLE 10.2"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-box: the grey Example 10.2 solution box begins with 'oscillators, which take up...' (the continuation of part (a) of the solution), so first_block_continues_from_previous is true. 'EXAMPLE 10.2' is the vertical side-tab label of the continued example box, removed as margin furniture. The page's reprint stamp is '2022-23' (not 2024-25). Figure 10.8(a)/(b) sits in the left margin; its caption is block 6. Equations S₁ P = S₂ P, y₁ = a cos ωt, y₂ = a cos ωt, y = y₁ + y₂ = 2 a cos ωt and I = 4 I₀ deferred as needs_special. Page ends mid-sentence ('The two sources are said to')."
+}

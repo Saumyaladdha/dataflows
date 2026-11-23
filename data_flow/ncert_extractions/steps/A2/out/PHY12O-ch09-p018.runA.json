@@ -1,0 +1,126 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [200, 297, 859, 1350],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.18  (a) The position of object, and the image formed by a double convex lens, (b) Refraction at the first spherical surface and (c) Refraction at the second spherical surface.",
+      "bold_terms": ["FIGURE 9.18"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "For a thin lens, BI₁ = DI₁. Adding Eqs. (9.17) and (9.18), we get",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [907, 383, 1496, 470],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Suppose the object is at infinity, i.e., OB → ∞ and DI = f, Eq. (9.19) gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [907, 567, 1496, 653],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The point where image of an object placed at infinity is formed is called the focus F, of the lens and the distance f gives its focal length. A lens has two foci, F and F′, on either side of it (Fig. 9.19). By the sign convention,\nBC₁ = + R₁,\nDC₂ = –R₂\nSo Eq. (9.20) can be written as",
+      "bold_terms": [],
+      "italic_terms": ["focus", "focal length"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [907, 1042, 1496, 1123],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Equation (9.21) is known as the lens maker’s formula. It is useful to design lenses of desired focal length using surfaces of suitable radii of curvature. Note that the formula is true for a concave lens also. In that case R₁is negative, R₂ positive and therefore, f is negative.",
+      "bold_terms": [],
+      "italic_terms": ["lens maker’s formula"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "From Eqs. (9.19) and (9.20), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [907, 1442, 1496, 1512],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Again, in the thin lens approximation, B and D are both close to the optical centre of the lens. Applying the sign convention,\nBO = – u, DI = +v, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 1642, 1496, 1723],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Equation (9.23) is the familiar thin lens formula. Though we derived it for a real image formed by a convex lens, the formula is valid for both convex as well as concave lenses and for both real and virtual images.",
+      "bold_terms": [],
+      "italic_terms": ["thin lens formula"]
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "It is worth mentioning that the two foci, F and F′, of a double convex or concave lens are equidistant from the optical centre. The focus on the side of the (original) source of light is called the first focal point, whereas the other is called the second focal point.",
+      "bold_terms": [],
+      "italic_terms": ["first focal point", "second focal point"]
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "To find the image of an object by a lens, we can, in principle, take any two rays emanating from a point on an object; trace their paths using",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "326",
+    "2022-23"
+  ],
+  "note": "Two-column top half: left column (Figure 9.18 and its caption) is listed first, then the right-column prose. Equations 9.19-9.23 deferred as needs_special. The inline sign-convention lines BC₁ = + R₁, / DC₂ = –R₂ are kept inside block n=7 on their own lines. 'R₁is negative' keeps the printed missing space. previous_page_last_block was null although page is 18; page opens with a complete sentence, so no continuation flagged. Reprint stamp on this page is 2022-23."
+}

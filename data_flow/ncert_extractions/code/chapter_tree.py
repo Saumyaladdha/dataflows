@@ -208,6 +208,13 @@ def to_body_md(body, marks):
     # start of italics; escaped, it prints the star the book prints.
     def lit(i, s):
         return "\\" + s if i == 0 and s.startswith("*") else s
+    # A MARK INSIDE INLINE MATHS IS THE FORMULA'S OWN: PHY12L ch07 p016's `$\phi = \tan^{-1}
+    # \frac{X_C - X_L}{R}$` took the layer's italic X and R as marks, and its Markdown read
+    # `\frac{*X*_C - *X*_L}{*R*}` -- broken LaTeX. KaTeX sets its own italics.
+    if marks and "$" in (body or ""):
+        spans_ = [(m_.start(), m_.end()) for m_ in re.finditer(r"\$[^$]+\$", body)]
+        marks = [m for m in marks
+                 if not any(m["from"] < e_ and m["to"] > s_ for s_, e_ in spans_)]
     if not marks:
         return lit(0, body)
     # Markdown has no colour: marks the JSON keeps apart only by `color` (a red `B` inside black

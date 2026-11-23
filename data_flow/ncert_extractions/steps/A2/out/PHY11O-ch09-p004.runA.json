@@ -1,0 +1,120 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "is known as hydraulic stress and in magnitude is equal to the hydraulic pressure (applied force per unit area).",
+      "continues_from_previous": true,
+      "bold_terms": ["hydraulic stress"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The strain produced by a hydraulic pressure is called volume strain and is defined as the ratio of change in volume (∆V) to the original volume (V).",
+      "bold_terms": ["volume strain"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 484, 868, 557],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Since the strain is a ratio of change in dimension to the original dimension, it has no units or dimensional formula.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "9.4 HOOKE’S LAW"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Stress and strain take different forms in the situations depicted in the Fig. (9.2). For small deformations the stress and strain are proportional to each other. This is known as Hooke’s law.\nThus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 948, 868, 1015],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where k is the proportionality constant and is known as modulus of elasticity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Hooke’s law is an empirical law and is found to be valid for most materials. However, there are some materials which do not exhibit this linear relationship.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "9.5 STRESS-STRAIN CURVE"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The relation between the stress and the strain for a given material under tensile stress can be found experimentally. In a standard test of tensile properties, a test cylinder or a wire is stretched by an applied force. The fractional change in length (the strain) and the applied force needed to cause the strain are recorded. The applied force is gradually increased in steps and the change in length is noted. A graph is plotted between the stress (which is equal in magnitude to the applied force per unit area) and the strain produced. A typical graph for a metal is shown in Fig. 9.3. Analogous graphs for compression and shear stress may also be obtained. The stress-strain curves vary from material to material. These curves help us to understand how a given material deforms with increasing loads. From the graph, we can see that in the region between O to A, the curve is linear. In this region, Hooke’s law is obeyed. The body regains its original dimensions when the applied force is removed. In this region, the solid behaves as an elastic body.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [985, 356, 1452, 840],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 9.3 A typical stress-strain curve for a metal."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "In the region from A to B, stress and strain are not proportional. Nevertheless, the body still returns to its original dimension when the load is removed. The point B in the curve is known as yield point (also known as elastic limit) and the corresponding stress is known as yield strength (σy) of the material.",
+      "bold_terms": ["yield point", "elastic limit", "yield strength"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "If the load is increased further, the stress developed exceeds the yield strength and strain increases rapidly even for a small change in the stress. The portion of the curve between B and D shows this. When the load is removed, say at some point C between B and D, the body does not regain its original dimension. In this case, even when the stress is zero, the strain is not zero. The material is said to have a permanent set. The deformation is said to be plastic deformation. The point D on the graph is the ultimate tensile strength (σᵤ) of the material. Beyond this point, additional strain is produced even by a reduced applied force and fracture occurs at point E. If the ultimate strength and fracture points D and E are close, the material is said to be brittle. If they are far apart, the material is said to be ductile.",
+      "bold_terms": ["permanent set", "plastic deformation", "ultimate tensile strength", "brittle", "ductile"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "As stated earlier, the stress-strain behaviour varies from material to material. For example, rubber can be pulled to several times its original length and still returns to its original shape. Fig. 9.4 shows stress-strain curve for the elastic tissue of aorta, present in the heart. Note that although elastic region is very large, the material",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "238",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 4; the page visibly opens mid-sentence ('is known as hydraulic stress...'), so first block is marked as continuing. The left column's last paragraph ('...Hooke’s law is obeyed.') continues at the top of the right column ('The body regains...') and is kept as one block. σy: the page prints y as a subscript of σ, but Unicode has no subscript y, so it is written as plain 'σy'; σᵤ uses the real subscript u. Equations 9.5 and 9.6 (stress ∝ strain / stress = k × strain) deferred as equation blocks."
+}

@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 300, 1170, 448],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "It is of course possible to compute the force on ‘a’ due to ‘b’. From considerations similar to above we can find the force Fab, on a segment of length L of ‘a’ due to the current in ‘b’. It is equal in magnitude to Fba, and directed towards ‘b’. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 608, 1170, 652],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Note that this is consistent with Newton’s third Law. Thus, at least for parallel conductors and steady currents, we have shown that the Biot-Savart law and the Lorentz force yield results in accordance with Newton’s third Law*.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We have seen from above that currents flowing in the same direction attract each other. One can show that oppositely directed currents repel each other. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Parallel currents attract, and antiparallel currents repel.",
+      "bold_terms": [],
+      "italic_terms": ["Parallel currents attract, and antiparallel currents repel."]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "This rule is the opposite of what we find in electrostatics. Like (same sign) charges repel each other, but like (parallel) currents attract each other.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Let fba represent the magnitude of the force Fba per unit length. Then, from Eq. (4.23),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1140, 1170, 1220],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The above expression is used to define the ampere (A), which is one of the seven SI base units.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The ampere is the value of that steady current which, when maintained in each of the two very long, straight, parallel conductors of negligible cross-section, and placed one metre apart in vacuum, would produce on each of these conductors a force equal to 2 × 10⁻⁷ newtons per metre of length.",
+      "bold_terms": [],
+      "italic_terms": ["ampere"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "This definition of the ampere was adopted in 1946. It is a theoretical definition. In practice, one must eliminate the effect of the earth’s magnetic field and substitute very long wires by multiturn coils of appropriate geometries. An instrument called the current balance is used to measure this mechanical force.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The SI unit of charge, namely, the coulomb, can now be defined in terms of the ampere.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "When a steady current of 1A is set up in a conductor, the quantity of charge that flows through its cross-section in 1s is one coulomb (1C).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "* It turns out that when we have time-dependent currents and/or charges in motion, Newton’s third law may not hold for forces between charges and/or conductors. An essential consequence of the Newton’s third law in mechanics is conservation of momentum of an isolated system. This, however, holds even for the case of time-dependent situations with electromagnetic fields, provided the momentum carried by fields is also taken into account.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "155",
+    "2022-23"
+  ],
+  "note": "Page opens with Eq. (4.23) (F_ba = I_b L B_a = mu0 Ia Ib L / 2 pi d), which carries on the derivation from the previous page; previous_page_last_block was null so no continuation is claimed. Letter subscripts with no Unicode subscript form (F_ab, F_ba, f_ba) are kept as printed in the text layer (Fab, Fba, fba); the F's are bold vector notation and f is an italic scalar, so neither is listed as a term. Block 15 is the page footnote attached to the asterisk after 'Newton’s third Law*'. The text layer's '10–7' is the printed superscript 10⁻⁷."
+}

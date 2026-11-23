@@ -1,0 +1,134 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "where we have used the fact that a path difference of 2.5λ corresponds to a phase difference of 5π. The two displacements are now out of phase and the two displacements will cancel out to give zero intensity. This is referred to as destructive interference.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["destructive interference"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "To summarise: If we have two coherent sources S₁ and S₂ vibrating in phase, then for an arbitrary point P whenever the path difference,",
+      "bold_terms": [],
+      "italic_terms": ["To summarise:"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 505, 1450, 555],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "we will have constructive interference and the resultant intensity will be 4I₀; the sign ~ between S₁P and S₂ P represents the difference between S₁P and S₂ P. On the other hand, if the point P is such that the path difference,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 712, 1450, 792],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "we will have destructive interference and the resultant intensity will be zero. Now, for any other arbitrary point G (Fig. 10.10) let the phase difference between the two displacements be φ. Thus, if the displacement produced by S₁ is given by",
+      "bold_terms": [],
+      "italic_terms": ["destructive interference"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 945, 700, 988],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "then, the displacement produced by S₂ would be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1025, 760, 1068],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "and the resultant displacement will be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1112, 1110, 1310],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The amplitude of the resultant displacement is 2a cos (φ/2) and therefore the intensity at that point will be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1392, 1450, 1435],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "If φ = 0, ± 2 π, ± 4 π,… which corresponds to the condition given by Eq. (10.9) we will have constructive interference leading to maximum intensity. On the other hand, if φ = ± π, ± 3π, ± 5π … [which corresponds to the condition given by Eq. (10.10)] we will have destructive interference leading to zero intensity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Now if the two sources are coherent (i.e., if the two needles are going up and down regularly) then the phase difference φ at any point will not change with time and we will have a stable interference pattern; i.e., the positions of maxima and minima will not change with time. However, if the two needles do not maintain a constant phase difference, then the interference pattern will also change with time and, if the phase difference changes very rapidly with time, the positions of maxima and minima will also vary rapidly with time and we will see a “time-averaged” intensity distribution. When this happens, we will observe an average intensity that will be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1950, 1450, 1995],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "at all points.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "264",
+    "Ripple Tank experiments on wave interference",
+    "http://phet.colorado.edu/en/simulation/legacy/wave-interference",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although this is page 10; the page opens with 'where we have used the fact...', which continues the previous page's derivation, so first_block_continues_from_previous is true. Greek letters (λ, π, φ, ω) read from the image; the text layer flattens them to l, p, f, w. Displayed equations (10.9), (10.10), y1, y2, the y = y1 + y2 derivation with its cos A + cos B identity bracket, (10.11) and (10.12) deferred as needs_special. The vertical margin PhET link (title + URL) and the PHYSICS logo are publisher furniture and were removed; the reprint stamp on this page reads 'Reprint 2026-27'. bbox values are in original image pixels (1575x2130)."
+}

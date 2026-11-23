@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 320, 519, 403],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The magnitude of the total field is obtained by summing over all the elements — in other words by integrating from x = – l to x = + l. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 497, 641, 580],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "This integration can be done by trigonometric substitutions. This exercise, however, is not necessary for our purpose. Note that the range of x is from  – l to + l. Consider the far axial field of the solenoid, i.e., r >> a and r >> l. Then the denominator is approximated by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 740, 486, 785],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [160, 812, 1171, 1006],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Note that the magnitude of the magnetic moment of the solenoid is, m = n (2l) I (πa²) — (total number of turns × current × cross-sectional area). Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1133, 1171, 1204],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "This is also the far axial magnetic field of a bar magnet which one may obtain experimentally. Thus, a bar magnet and a solenoid produce similar magnetic fields. The magnetic moment of a bar magnet is thus equal to the magnetic moment of an equivalent solenoid that produces the same magnetic field.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Some textbooks assign a magnetic charge (also called pole strength) +qₘto the north pole and –qₘ to the south pole of a bar magnet of length 2l, and magnetic moment qₘ(2l). The field strength due to qₘ at a distance r from it is given by µ₀qₘ/4πr². The magnetic field due to the bar magnet is then obtained, both for the axial and the equatorial case, in a manner analogous to that of an electric dipole (Chapter 1). The method is simple and appealing. However, magnetic monopoles do not exist, and we have avoided this approach for that reason.",
+      "bold_terms": [],
+      "italic_terms": ["magnetic charge", "pole strength", "magnetic monopoles do not exist", "we have avoided this approach for that reason"]
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "5.2.3  The dipole in a uniform magnetic field"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The pattern of iron filings, i.e., the magnetic field lines gives us an approximate idea of the magnetic field B. We may at times be required to determine the magnitude of B accurately. This is done by placing a small compass needle of known magnetic moment m and moment of inertia I and allowing it to oscillate in the magnetic field. This arrangement is shown in Fig. 5.4(b).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The torque on the needle is [see Eq. (4.29)],",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 2017, 1171, 2061],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "177",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 5; the page opens with the dB equation that likely continues the derivation from page 4, but with no previous-block data the continuation flag is set false. Block 6 groups 'and B = ... ∫dx' with its continuation line '= ... (5.1)'. In block 12 the moment of inertia is printed in a script I glyph; the text layer gives plain 'I', which is copied. Bold B and m in blocks 12 are vector notation and are not listed as bold terms."
+}

@@ -1,8 +1,8 @@
 {
   "item_id": "PHY12-CH03",
   "step": "A4",
-  "status": "flagged",
+  "status": "pass",
   "prompt_version": "v1",
-  "check_message": "match_rate=1.00; script-merged (full match)",
-  "match_rate": 1.0
+  "run": "tree",
+  "check_message": "note: 19 subtopics is outside the usual 4-15 range (soft check only)"
 }

@@ -1,0 +1,143 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The work done by the force is defined to be the product of component of the force in the direction of the displacement and the magnitude of this displacement. Thus",
+      "continues_from_previous": false,
+      "bold_terms": ["The work done by the force is defined to be the product of component of the force in the direction of the displacement and the magnitude of this displacement"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [202, 358, 840, 400],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We see that if there is no displacement, there is no work done even if the force is large. Thus, when you push hard against a rigid brick wall, the force you exert on the wall does no work. Yet your muscles are alternatively contracting and relaxing and internal energy is being used up and you do get tired. Thus, the meaning of work in physics is different from its usage in everyday language.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "No work is done if :\n(i) the displacement is zero as seen in the example above. A weightlifter holding a 150 kg mass steadily on his shoulder for 30 s does no work on the load during this time.\n(ii) the force is zero. A block moving on a smooth horizontal table is not acted upon by a horizontal force (since there is no friction), but may undergo a large displacement.\n(iii) the force and displacement are mutually perpendicular. This is so since, for θ = π/2 rad (= 90°), cos (π/2) = 0. For the block moving on a smooth horizontal table, the gravitational force mg does no work since it acts at right angles to the displacement. If we assume that the moon’s orbits around the earth is perfectly circular then the earth’s gravitational force does no work. The moon’s instantaneous displacement is tangential while the earth’s force is radially inwards and θ = π/2.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Work can be both positive and negative. If θ is between 0° and 90°, cos θ in Eq. (6.4) is positive. If θ is between 90° and 180°, cos θ is negative. In many examples the frictional force opposes displacement and θ = 180°. Then the work done by friction is negative (cos 180° = –1).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "From Eq. (6.4) it is clear that work and energy have the same dimensions, [ML²T⁻²]. The SI unit of these is joule (J), named after the famous British physicist James Prescott Joule (1811-1869). Since work and energy are so widely used as physical concepts, alternative units abound and some of these are listed in Table 6.1.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Table 6.1 Alternative Units of Work/Energy in J"
+    },
+    {
+      "n": 8,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [968, 278, 1453, 438],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 6.3 A cyclist comes to a skidding stop in 10 m. During this process, the force on the cycle due to the road is 200 N and is directly opposed to the motion. (a) How much work does the road do on the cycle ?\n(b) How much work does the cycle do on the road ?",
+      "bold_terms": ["Example 6.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Answer Work done on the cycle by the road is the work done by the stopping (frictional) force on the cycle due to the road.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "(a) The stopping force and the displacement make an angle of 180° (π rad) with each other. Thus, work done by the road,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [935, 1022, 1235, 1147],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "It is this negative work that brings the cycle to a halt in accordance with WE theorem.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "(b) From Newton’s Third Law an equal and opposite force acts on the road due to the cycle. Its magnitude is 200 N. However, the road undergoes no displacement. Thus, work done by cycle on the road is zero.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The lesson of Example 6.3 is that though the force on a body A exerted by the body B is always equal and opposite to that on B by A (Newton’s Third Law); the work done on A by B is not necessarily equal and opposite to the work done on B by A.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "heading",
+      "text": "6.4 KINETIC ENERGY"
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "As noted earlier, if an object of mass m has velocity v, its kinetic energy K is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [985, 1783, 1528, 1862],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "Kinetic energy is a scalar quantity. The kinetic energy of an object is a measure of the work an",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "117",
+    "2022-23"
+  ],
+  "note": "Two-column page; left column read first. previous_page_last_block was null although this is page 4; the page opens with a fresh bold definition sentence, so no continuation is claimed. Table 6.1 title kept as its own caption block; table body, Eq. (6.4), the Wr working lines and Eq. (6.5) deferred to the special transcriber. Text layer degree signs ('180o', '90o') written as real °, and [ML2T–2] written as [ML²T⁻²] per the image."
+}

@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "and molecules, governed by the interaction of each atom or molecule with its neighbours. In contrast, light emitted from rarefied gases heated in a flame, or excited electrically in a glow tube such as the familiar neon sign or mercury vapour light has only certain discrete wavelengths. The spectrum appears as a series of bright lines. In such gases, the average spacing between atoms is large. Hence, the radiation emitted can be considered due to individual atoms rather than because of interactions between atoms or molecules.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["In contrast"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In the early nineteenth century it was also established that each element is associated with a characteristic spectrum of radiation, for example, hydrogen always gives a set of lines with fixed relative position between the lines. This fact suggested an intimate relationship between the internal structure of an atom and the spectrum of radiation emitted by it. In 1885, Johann Jakob Balmer (1825 – 1898) obtained a simple empirical formula which gave the wavelengths of a group of lines emitted by atomic hydrogen. Since hydrogen is simplest of the elements known, we shall consider its spectrum in detail in this chapter.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Ernst Rutherford (1871–1937), a former research student of J. J. Thomson, was engaged in experiments on α-particles emitted by some radioactive elements. In 1906, he proposed a classic experiment of scattering of these α-particles by atoms to investigate the atomic structure. This experiment was later performed around 1911 by Hans Geiger (1882–1945) and Ernst Marsden (1889–1970, who was 20 year-old student and had not yet earned his bachelor’s degree). The details are discussed in Section 12.2. The explanation of the results led to the birth of Rutherford’s planetary model of atom (also called the nuclear model of the atom). According to this the entire positive charge and most of the mass of the atom is concentrated in a small volume called the nucleus with electrons revolving around the nucleus just as planets revolve around the sun.",
+      "bold_terms": [],
+      "italic_terms": ["nuclear model of the atom"]
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [995, 335, 1320, 712],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Ernst Rutherford (1871 – 1937) New Zealand born, British physicist who did pioneering work on radioactive radiation. He discovered alpha-rays and beta-rays. Along with Federick Soddy, he created the modern theory of radioactivity. He studied the ‘emanation’ of thorium and discovered a new noble gas, an isotope of radon, now known as thoron. By scattering alpha-rays from the metal foils, he discovered the atomic nucleus and proposed the planetary model of the atom. He also estimated the approximate size of the nucleus.",
+      "bold_terms": ["Ernst Rutherford (1871 – 1937)"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Rutherford’s nuclear model was a major step towards how we see the atom today. However, it could not explain why atoms emit light of only discrete wavelengths. How could an atom as simple as hydrogen, consisting of a single electron and a single proton, emit a complex spectrum of specific wavelengths? In the classical picture of an atom, the electron revolves round the nucleus much like the way a planet revolves round the sun. However, we shall see that there are some serious difficulties in accepting such a model.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "needs_special": true,
+      "bbox": [120, 1845, 1060, 1955],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "At the suggestion of Ernst Rutherford, in 1911, H. Geiger and E. Marsden performed some experiments. In one of their experiments, as shown in",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Atoms",
+    "291",
+    "Reprint 2026-27",
+    "ERNST RUTHERFORD (1871 – 1937)"
+  ],
+  "note": "Retry fix for A2_TEXT_MISMATCH on block n=7: the section heading is printed in small caps, and the text layer splits every small-caps word into overlapping fragments ('ALPHA / LPHA / LPHA-PAR / ARTICLE / TICLE S / SCA / CATTERING ...'), so no faithful transcription can match it. Per the brief's rule for layer-scrambled regions it is deferred as needs_special (kind heading, bbox around both lines) instead of being rewritten to fit the layer. The page prints it as: '12.2 ALPHA-PARTICLE SCATTERING AND RUTHERFORD’S NUCLEAR MODEL OF ATOM'. Block n=4 is the portrait photograph of Ernst Rutherford in the biography sidebar; the vertical sidebar label 'ERNST RUTHERFORD (1871 – 1937)' is removed as furniture. 'Federick Soddy' is kept as printed."
+}

@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "We now derive the mirror equation or the relation between the object distance (u), image distance (v) and the focal length ( f ).", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "From Fig. 9.5, the two right-angled triangles A′B′F and MPF are similar. (For paraxial rays, MP can be considered to be a straight line perpendicular to CP.) Therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [170, 468, 1129, 639], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "Since ∠ APB = ∠ A′PB′, the right angled triangles A′B′P and ABP are also similar. Therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [170, 735, 1129, 810], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "Comparing Eqs. (9.4) and (9.5), we get", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [170, 857, 1129, 937], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "Equation (9.6) is a relation involving magnitude of distances. We now apply the sign convention. We note that light travels from the object to the mirror MPN. Hence this is taken as the positive direction. To reach the object AB, image A′B′ as well as the focus F from the pole P, we have to travel opposite to the direction of incident light. Hence, all the three will have negative signs. Thus,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "B′ P = –v, FP = –f, BP = –u", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "Using these in Eq. (9.6), we get", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [122, 1219, 1129, 1480], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "Dividing it by v, we get", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [170, 1528, 1129, 1608], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "This relation is known as the mirror equation.", "bold_terms": [], "italic_terms": ["mirror equation"]},
+    {"n": 15, "kind": "paragraph", "text": "The size of the image relative to the size of the object is another important quantity to consider. We define linear magnification (m) as the ratio of the height of the image (h′) to the height of the object (h):", "bold_terms": [], "italic_terms": ["magnification"]},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [170, 1757, 1129, 1832], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "h and h′ will be taken positive or negative in accordance with the accepted sign convention. In triangles A′B′P and ABP, we have,", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [170, 1901, 352, 1981], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "With the sign convention, this becomes", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "225",
+    "Reprint 2026-27"
+  ],
+  "note": "Text layer A¢/h¢ corrected to prime ′ and Ð to ∠ from the image. Displayed fractions (9.4)-(9.8) and the unnumbered derivation steps deferred as equations. Page ends mid-sentence before an equation on the next page."
+}

@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [360, 242, 627, 567],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Albert Einstein (1879-1955)\nAlbert Einstein, born in Ulm, Germany in 1879, is universally regarded as one of the greatest physicists of all time. His astonishing scientific career began with the publication of three path-breaking papers in 1905.  In the first paper, he introduced the notion of light quanta (now called photons) and used it to explain the features of photoelectric effect that the classical wave theory of radiation could not account for.  In the second paper, he developed a theory of Brownian motion that was confirmed experimentally a few years later and provided a convincing evidence of the atomic picture of matter. The third paper gave birth to the special theory of relativity that made Einstein a legend in his own life time.  In the next decade, he explored the consequences of his new theory which included, among other things, the mass-energy equivalence enshrined in his famous equation E = mc².  He also created the general version of relativity (The General Theory of Relativity), which is the modern theory of gravitation. Some of Einstein’s most significant later contributions are: the notion of stimulated emission introduced in an alternative derivation of Planck’s blackbody radiation law, static model of the universe which started modern cosmology, quantum statistics of a gas of massive bosons, and a critical analysis of the foundations of quantum mechanics. The year 2005 was declared as International Year of  Physics, in recognition of  Einstein’s monumental contribution to physics, in year 1905, describing revolutionary scientific ideas that have since influenced all of modern physics.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "1.4.1 Gravitational Force"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The gravitational force is the force of mutual attraction between any two objects by virtue of their masses. It is a universal force. Every object experiences this force due to every other object in the universe. All objects on the earth, for example, experience the force of gravity due to the earth. In particular, gravity governs the motion of the moon and artificial satellites around the earth, motion of the earth and planets around the sun, and, of course, the motion of bodies falling to the earth.  It plays a key role in the large-scale phenomena of the universe, such as formation and evolution of stars, galaxies and galactic clusters.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "1.4.2 Electromagnetic Force"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Electromagnetic force is the force between charged particles.  In the simpler case when charges are at rest, the force is given by Coulomb’s law : attractive for unlike charges and repulsive for like charges. Charges in motion produce magnetic effects and a magnetic field gives rise to a force on a moving charge. Electric and magnetic effects are, in general, inseparable – hence the name electromagnetic force. Like the gravitational force, electromagnetic force acts over large distances and does not need any intervening medium. It is enormously strong compared to gravity. The electric force between two protons, for example, is 10³⁶ times the gravitational force between them, for any fixed distance.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Matter, as we know, consists of elementary charged constituents like electrons and protons. Since the electromagnetic force is so much stronger than the gravitational force, it dominates all phenomena at atomic and molecular scales.  (The other two forces, as we shall see, operate only at nuclear scales.)  Thus it is mainly the electromagnetic force that governs the structure of atoms and molecules, the dynamics of  chemical reactions and the mechanical, thermal and other properties of materials.  It underlies the macroscopic forces like  ‘tension’, ‘friction’, ‘normal force’, ‘spring force’, etc.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Gravity is always attractive, while electromagnetic force can be attractive or repulsive.  Another way of putting it is that mass comes only in one variety (there is no negative mass), but charge comes in two varieties : positive and negative charge. This is what makes all the difference.  Matter is mostly electrically neutral (net charge is zero). Thus, electric force is largely zero and gravitational force dominates terrestrial phenomena. Electric force manifests itself in atmosphere where the atoms are ionised and that leads to lightning.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "8",
+    "2022-23"
+  ],
+  "note": "Einstein biography box at top of page; its portrait photograph is deferred as a figure (n=1). Box title 'Albert Einstein (1879-1955)' is kept as the first line of the box block. Text layer flattens 10³⁶ and mc²; image superscripts restored."
+}

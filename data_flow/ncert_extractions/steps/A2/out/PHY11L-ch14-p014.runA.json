@@ -1,0 +1,131 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Clearly, the distance between any two successive nodes is λ/2. In the same way, the positions of antinodes (where the amplitude is the largest) are given by the largest value of sin kx :",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 420, 392, 457],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "which implies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 497, 662, 534],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "With k = 2π/λ, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [236, 620, 840, 684],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Again the distance between any two consecutive antinodes is λ/2. Eq. (14.38) can be applied to the case of a stretched string of length L fixed at both ends. Taking one end to be at x = 0, the boundary conditions are that x = 0 and x = L are positions of nodes. The x = 0 condition is already satisfied. The x = L node condition requires that the length L is related to λ by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 1085, 678, 1147],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Thus, the possible wavelengths of stationary waves are constrained by the relation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 1280, 672, 1368],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "with corresponding frequencies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 1459, 678, 1533],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "We have thus obtained the natural frequencies - the normal modes of oscillation of the system. The lowest possible natural frequency of a system is called its fundamental mode or the first harmonic. For the stretched string fixed at either end it is given by v = v/2L, corresponding to n = 1 of Eq. (14.42). Here v is the speed of wave determined by the properties of the medium. The n = 2 frequency is called the second harmonic; n = 3 is the third harmonic and so on. We can label the various harmonics by the symbol νₙ ( n = 1, 2, ...).",
+      "bold_terms": ["fundamental mode", "first harmonic"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Fig. 14.13 shows the first six harmonics of a stretched string fixed at either end. A string need not vibrate in one of these modes only. Generally, the vibration of a string will be a superposition of different modes; some modes may be more strongly excited and some less. Musical instruments like sitar or violin are based on this principle. Where the string is plucked or bowed, determines which modes are more prominent than others.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [698, 803, 1524, 1881],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure_caption",
+      "text": "Fig. 14.13 The first six harmonics of vibrations of a stretched string fixed at both ends."
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Let us next consider normal modes of oscillation of an air column with one end closed",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WAVES",
+    "291",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block was null although this is page 14; the page opens with a full sentence starting a new indented paragraph ('Clearly, ...'), so first_block_continues_from_previous is false. Two-column page; block 13 runs from the foot of the left column ('Here v is the') to the top of the right column ('speed of wave ...'). Fig. 14.13 and its caption (blocks 15-16) sit at the foot of the right column below the last prose line; they are placed before the final paragraph so that the mid-sentence paragraph ending 'with one end closed' is the page's last block. Inline fractions λ/2 and v/2L are written with a slash; in block 13 the frequency symbol and the wave speed both appear as 'v' in the text layer and are copied as 'v' (the page prints the harmonic symbol with subscript n, written νₙ as in the text layer). Equations |sin kx| = 1, kx = (n + ½) π and Eqs. (14.39)-(14.42) deferred to A2S."
+}

@@ -1,0 +1,61 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "TWO DIFFERENT PHENOMENA, SAME MATHEMATICAL TREATMENT"
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "You may like to compare the treatment of a forced damped oscillator discussed in Section 14.10 of Class XI physics textbook, with that of an LCR circuit when an ac voltage is applied in it. We have already remarked that Eq. [14.37(b)] of Class XI Textbook is exactly similar to Eq. (7.28) here, although they use different symbols and parameters. Let us therefore list the equivalence between different quantities in the two situations:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["LCR"]
+    },
+    {
+      "n": 3,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [315, 620, 1447, 1229],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "You must note that since x corresponds to q, the amplitude A (maximum displacement) will correspond to the maximum charge stored, qₘ. Equation [14.39 (a)] of Class XI gives the amplitude of oscillations in terms of other parameters, which we reproduce here for convenience:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [326, 1419, 750, 1517],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Replace each parameter in the above equation by the corresponding electrical quantity, and see what happens. Eliminate L, C, ω, and ω₀, using XL= ωL, XC = 1/ωC, and ω₀² = 1/LC. When you use Eqs. (7.33) and (7.34), you will see that there is a perfect match.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "You will come across numerous such situations in physics where diverse physical phenomena are represented by the same mathematical equation. If you have dealt with one of them, and you come across another situation, you may simply replace the corresponding quantities and interpret the result in the new context. We suggest that you may try to find more such parallel situations from different areas of physics. One must, of course, be aware of the differences too.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "258",
+    "2022-23"
+  ],
+  "note": "Whole page is one boxed feature 'Two different phenomena, same mathematical treatment'; its prose is split into box blocks around the deferred equivalence table (n=3, includes both differential equations and the italic column headings 'Forced oscillations' / 'Driven LCR circuit') and the amplitude equation (n=5). In n=6 the page prints X with subscripts L and C (reactances); Unicode has no capital subscript L/C, so they are written 'XL' and 'XC' as in the text layer. previous_page_last_block is null although page is 26; page opens with the box heading, so no continuation."
+}

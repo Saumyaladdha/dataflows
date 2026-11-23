@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [367, 205, 800, 243],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Using the familiar trignometric identity\nSin (A+B) + Sin (A–B) = 2 sin A cosB we get,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [329, 324, 934, 362],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Note the important difference in the wave pattern described by Eq. (14.37) from that described by Eq. (14.2) or Eq. (14.4). The terms kx and ωt appear separately, not in the combination kx - ωt. The amplitude of this wave is 2a sin kx. Thus, in this wave pattern, the amplitude varies from point-to-point, but each element of the string oscillates with the same angular frequency ω or time period. There is no phase difference between oscillations of different elements of the wave. The string as a whole vibrates in phase with differing amplitudes at different points. The wave pattern is neither moving to the right nor to the left. Hence, they are called standing or stationary waves. The amplitude is fixed at a given location but, as remarked earlier, it is different at different locations. The points at which the amplitude is zero (i.e., where there is no motion at all) are nodes; the points at which the amplitude is the largest are called antinodes. Fig. 14.12 shows a stationary wave pattern resulting from superposition of two travelling waves in opposite directions.",
+      "bold_terms": ["nodes", "antinodes"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The most significant feature of stationary waves is that the boundary conditions constrain the possible wavelengths or frequencies of vibration of the system. The system cannot oscillate with any arbitrary frequency (contrast this with a harmonic travelling wave), but is characterised by a set of natural frequencies or normal modes of oscillation. Let us determine these normal modes for a stretched string fixed at both ends.",
+      "bold_terms": ["normal modes"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "First, from Eq. (14.37), the positions of nodes (where the amplitude is zero) are given by\nsin kx = 0 .\nwhich implies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1053, 842, 1399, 880],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Since, k = 2π/λ , we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1048, 940, 1620, 1021],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [432, 1026, 1469, 1836],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "Fig. 14.12 Stationary waves arising from superposition of two harmonic waves travelling in opposite directions.\nNote that the positions of zero displacement (nodes) remain fixed at all times."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "290",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block was null although this is page 13; the page opens with the second line of a display derivation ('= a [sin (kx – ωt) + sin (kx + ωt)]'), so it clearly continues the previous page's equation and first_block_continues_from_previous is set true. Inline math symbols (kx, ωt, 2a, k, λ) are italic notation and are not listed in italic_terms. 'trignometric' and 'cosB' kept as printed."
+}

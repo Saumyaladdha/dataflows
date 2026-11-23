@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "in MeV, is released if all the atoms in 1 kg of pure ²³⁹₉₄Pu undergo fission?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "13.18 A 1000 MW fission reactor consumes half of its fuel in 5.00 y. How much ²³⁵₉₂U did it contain initially? Assume that the reactor operates 80% of the time, that all the energy generated arises from the fission of ²³⁵₉₂U and that this nuclide is consumed only by the fission process.",
+      "bold_terms": ["13.18"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "13.19 How long can an electric lamp of 100W be kept glowing by fusion of 2.0 kg of deuterium? Take the fusion reaction as",
+      "bold_terms": ["13.19"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [590, 608, 965, 660],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "13.20 Calculate the height of the potential barrier for a head on collision of two deuterons. (Hint: The height of the potential barrier is given by the Coulomb repulsion between the two deuterons when they just touch each other. Assume that they can be taken as hard spheres of radius 2.0 fm.)",
+      "bold_terms": ["13.20"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "13.21 From the relation R = R₀A¹/³, where R₀ is a constant and A is the mass number of a nucleus, show that the nuclear matter density is nearly constant (i.e. independent of A).",
+      "bold_terms": ["13.21"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "13.22 For the β⁺ (positron) emission from a nucleus, there is another competing process known as electron capture (electron from an inner orbit, say, the K–shell, is captured by the nucleus and a neutrino is emitted).",
+      "bold_terms": ["13.22"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [592, 1068, 850, 1118],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Show that if β⁺ emission is energetically allowed, electron capture is necessarily allowed but not vice–versa.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES"
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "13.23 In a periodic table the average atomic mass of magnesium is given as 24.312 u. The average value is based on their relative natural abundance on earth. The three isotopes and their masses are ²⁴₁₂Mg (23.98504u), ²⁵₁₂Mg (24.98584u) and ²⁶₁₂Mg (25.98259u). The natural abundance of ²⁴₁₂Mg is 78.99% by mass. Calculate the abundances of other two isotopes.",
+      "bold_terms": ["13.23"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "question",
+      "text": "13.24 The neutron separation energy is defined as the energy required to remove a neutron from the nucleus. Obtain the neutron separation energies of the nuclei ⁴¹₂₀Ca and ²⁷₁₃Al from the following data:\nm(⁴⁰₂₀Ca) = 39.962591 u\nm(⁴¹₂₀Ca) = 40.962278 u\nm(²⁶₁₃Al) = 25.986895 u\nm(²⁷₁₃Al) = 26.981541 u",
+      "bold_terms": ["13.24"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "question",
+      "text": "13.25 A source contains two phosphorous radio nuclides ³²₁₅P (T₁/₂ = 14.3d) and ³³₁₅P (T₁/₂ = 25.3d). Initially, 10% of the decays come from ³³₁₅P. How long one must wait until 90% do so?",
+      "bold_terms": ["13.25"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "question",
+      "text": "13.26 Under certain circumstances, a nucleus can decay by emitting a particle more massive than an α-particle. Consider the following decay processes:",
+      "bold_terms": ["13.26"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [592, 2025, 850, 2078],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "464",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 27; the page visibly opens mid-question (the tail of exercise 13.17), so first_block_continues_from_previous is true. Exercise 13.26 lists decay processes and only the first is on this page, so the last block continues on the next page. Display equations (13.19 fusion reaction, 13.22 electron-capture reaction, 13.26 first decay) deferred to A2S. The diagonal '© NCERT not to be republished' watermark is not transcribed."
+}

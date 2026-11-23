@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "14.7 The motion of a particle executing simple harmonic motion is described by the displacement function,\nx(t) = A cos (ωt + φ ).\nIf the initial (t = 0) position of the particle is 1 cm and its initial velocity is ω cm/s, what are its amplitude and initial phase angle ? The angular frequency of the particle is π s⁻¹. If instead of the cosine function, we choose the sine function to describe the SHM : x = B sin (ωt + α), what are the amplitude and initial phase of the particle with the above initial conditions.",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "14.8 A spring balance has a scale that reads from 0 to 50 kg. The length of the scale is 20 cm. A body suspended from this balance, when displaced and released, oscillates with a period of 0.6 s. What is the weight of the body ?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "14.9 A spring having with a spring constant 1200 N m⁻¹ is mounted on a horizontal table as shown in Fig. 14.24. A mass of 3 kg is attached to the free end of the spring. The mass is then pulled sideways to a distance of 2.0 cm and released."
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [688, 719, 1141, 927],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 14.24"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Determine (i) the frequency of oscillations, (ii) maximum acceleration of the mass, and (iii) the maximum speed of the mass.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "14.10 In Exercise 14.9, let us take the position of mass when the spring is unstreched as x = 0, and the direction from left to right as the positive direction of x-axis. Give x as a function of time t for the oscillating mass if at the moment we start the stopwatch (t = 0), the mass is\n(a) at the mean position,\n(b) at the maximum stretched position, and\n(c) at the maximum compressed position.\nIn what way do these functions for SHM differ from each other, in frequency, in amplitude or the initial phase?"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "14.11 Figures 14.25 correspond to two circular motions. The radius of the circle, the period of revolution, the initial position, and the sense of revolution (i.e. clockwise or anti-clockwise) are indicated on each figure."
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [588, 1454, 1177, 1804],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 14.25"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Obtain the corresponding simple harmonic motions of the x-projection of the radius vector of the revolving particle P, in each case.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "question",
+      "text": "14.12 Plot the corresponding reference circle for each of the following simple harmonic motions. Indicate the initial (t =0) position of the particle, the radius of the circle,",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "364",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercises page. Blocks 6 and 11 are the remainders of questions 14.9 and 14.11 printed after their figures (Fig. 14.24, Fig. 14.25); kept as separate blocks to preserve reading order. Question 14.12 continues on the next page. Text-layer 's–1' and 'm–1' written as the printed superscripts s⁻¹ and m⁻¹."
+}

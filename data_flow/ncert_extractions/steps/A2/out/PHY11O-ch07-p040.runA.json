@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [752, 218, 1166, 654],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig.7.40"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "7.23 A man stands on a rotating platform, with his arms stretched horizontally holding a 5 kg weight in each hand. The angular speed of the platform is 30 revolutions per minute. The man then brings his arms close to his body with the distance of each weight from the axis changing from 90cm to 20cm. The moment of inertia of the man together with the platform may be taken to be constant and equal to 7.6 kg m².\n(a) What is his new angular speed? (Neglect friction.)\n(b) Is kinetic energy conserved in the process? If not, from where does the change come about?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "7.24 A bullet of mass 10 g and speed 500 m/s is fired into a door and gets embedded exactly at the centre of the door. The door is 1.0 m wide and weighs 12 kg. It is hinged at one end and rotates about a vertical axis practically without friction. Find the angular speed of the door just after the bullet embeds into it.\n(Hint: The moment of inertia of the door about the vertical axis at one end is ML²/3.)"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "7.25 Two discs of moments of inertia I₁ and I₂ about their respective axes (normal to the disc and passing through the centre), and rotating with angular speeds ω₁ and ω₂ are brought into contact face to face with their axes of rotation coincident. (a) What is the angular speed of the two-disc system? (b) Show that the kinetic energy of the combined system is less than the sum of the initial kinetic energies of the two discs. How do you account for this loss in energy? Take ω₁ ≠ ω₂."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "7.26 (a) Prove the theorem of perpendicular axes.\n(Hint : Square of the distance of a point (x, y) in the x–y plane from an axis through the origin and perpendicular to the plane is x²+y²).\n(b) Prove the theorem of parallel axes.\n(Hint : If the centre of mass of a system of n particles is chosen to be the origin ∑ mᵢrᵢ = 0 )."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "7.27 Prove the result that the velocity v of translation of a rolling body (like a ring, disc, cylinder or sphere) at the bottom of an inclined plane of a height h is given by"
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [485, 1695, 709, 1777],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "using dynamical consideration (i.e. by consideration of forces and torques). Note k is the radius of gyration of the body about its symmetry axis, and R is the radius of the body. The body starts from rest at the top of the plane.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "7.28 A disc rotating about its axis with angular speed ωₒ is placed lightly (without any translational push) on a perfectly frictionless table. The radius of the disc is R. What",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "180",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Fig.7.40 at the top of the page belongs to an exercise on the previous page (likely 7.22); previous_page_last_block was null so continuation was not flagged. Block 9 is the continuation of exercise 7.27 after its displayed equation (block 8, v² = 2gh/(1+k²/R²)). In 7.26 the inline sum ∑ mᵢrᵢ = 0 prints r in bold (vector); the text layer scrambles it. 7.28 prints ω with subscript o (written ωₒ). 7.28 runs on to the next page."
+}

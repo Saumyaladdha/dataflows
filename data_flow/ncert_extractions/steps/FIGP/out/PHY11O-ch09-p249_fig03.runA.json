@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "title": "A rod of length 1.05 m hung from a ceiling by two wires A and B, with a load hung from the rod",
+    "width": 600,
+    "height": 460,
+    "draw": [
+      {"kind": "block", "centre": [286, 423.5], "w": 548, "h": 43, "hatch": true},
+      {"kind": "line", "from": [62, 413], "to": [62, 122.5]},
+      {"kind": "dot", "centre": [62, 413], "r": 4},
+      {"kind": "line", "from": [512, 413], "to": [512, 122.5]},
+      {"kind": "dot", "centre": [512, 413], "r": 4},
+      {"kind": "line", "from": [62, 140], "to": [497, 140]},
+      {"kind": "line", "from": [62, 105], "to": [497, 105]},
+      {"kind": "curve", "points": [[497, 140], [509, 135], [514, 122.5], [509, 110], [497, 105]]},
+      {"kind": "ellipse", "centre": [61, 122.5], "rx": 18, "ry": 17.5},
+      {"kind": "dot", "centre": [135, 122], "r": 4},
+      {"kind": "line", "from": [135, 122], "to": [135, 18]},
+      {"kind": "polygon", "points": [[130, 18], [140, 18], [147, 5], [124, 5]], "fill": "wash"},
+      {"kind": "label", "text": "A", "at": [45, 265], "style": "serif"},
+      {"kind": "label", "text": "B", "at": [541, 265], "style": "serif"},
+      {"kind": "label", "text": "1.05m", "at": [280, 160], "style": "serif"}
+    ],
+    "angles_claimed": []
+  },
+  "excluded_text": [
+    {"text": "produce (a) equal stresses and (b) equal strains in both steel and aluminium wires.", "why": "body text of the chapter line printed just above the figure, inside the cut box; not part of the drawing"}
+  ],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Wires A and B hang from a hatched ceiling to the two ends of a horizontal rod (1.05m); a load hangs from a point on the rod near A. The printed_text is the stem sentence above the figure, excluded."
+}

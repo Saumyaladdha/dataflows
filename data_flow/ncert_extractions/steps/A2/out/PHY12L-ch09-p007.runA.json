@@ -1,0 +1,137 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution\nThe ray diagram for the formation of the image of the phone is shown in Fig. 9.7. The image of the part which is on the plane perpendicular to principal axis will be on the same plane. It will be of the same size, i.e., B′C = BC. You can yourself realise why the image is distorted.",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 9.3 An object is placed at (i) 10 cm, (ii) 5 cm in front of a concave mirror of radius of curvature 15 cm. Find the position, nature, and magnification of the image in each case.\nSolution\nThe focal length f = –15/2 cm = –7.5 cm\n(i) The object distance u = –10 cm. Then Eq. (9.7) gives",
+      "bold_terms": ["Example 9.3", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [202, 750, 405, 820],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [202, 841, 570, 911],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "The image is 30 cm from the mirror on the same side as the object.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 958, 767, 1028],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "The image is magnified, real and inverted.\n(ii) The object distance u = –5 cm. Then from Eq. (9.7),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [208, 1113, 378, 1182],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [208, 1198, 500, 1270],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "This image is formed at 15 cm behind the mirror. It is a virtual image.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [208, 1326, 655, 1395],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "The image is magnified, virtual and erect.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "Example 9.4 Suppose while sitting in a parked car, you notice a jogger approaching towards you in the side view mirror of R = 2 m. If the jogger is running at a speed of 5 m s⁻¹, how fast the image of the jogger appear to move when the jogger is (a) 39 m, (b) 29 m, (c) 19 m, and (d) 9 m away.\nSolution\nFrom the mirror equation, Eq. (9.7), we get",
+      "bold_terms": ["Example 9.4", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [160, 1736, 277, 1805],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "For convex mirror, since R = 2 m, f = 1 m. Then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [160, 1858, 612, 1928],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "Since the jogger moves at a constant speed of 5 m s⁻¹, after 1 s the position of the image v (for u = –39 + 5 = –34) is (34/35 )m.",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "227",
+    "EXAMPLE 9.2",
+    "EXAMPLE 9.3",
+    "EXAMPLE 9.4",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although page is 7; the page opens with the Solution of Example 9.2 inside its box, so it continues the Example 9.2 box from the previous page. Example 9.4 box runs on to the next page (its solution is unfinished). Displayed equations (including the inline-led lines 'Also, magnification m = ...', 'Magnification m = ...' and 'for u = –39 m, v = ...') are deferred as equation blocks. Text-layer 'B¢C' restored to B′C and 's–1' to s⁻¹ from the image. Vertical 'EXAMPLE 9.x' side tabs removed as furniture."
+}

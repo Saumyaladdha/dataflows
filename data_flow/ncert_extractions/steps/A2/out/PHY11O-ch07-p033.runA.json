@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "If the moment of inertia I does not change with time,", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [205, 300, 447, 365], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "and we get from Eq. (7.45c),", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [251, 409, 837, 441], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "We have already derived this equation using the work - kinetic energy route.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "heading", "text": "7.13.1 Conservation of angular momentum"},
+    {"n": 7, "kind": "paragraph", "text": "We are now in a position to revisit the principle of conservation of angular momentum in the context of rotation about a fixed axis. From Eq. (7.45c), if the external torque is zero,", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [251, 728, 837, 763], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "For symmetric bodies, from Eq. (7.44d), Lz may be replaced by L .(L and Lz are respectively the magnitudes of L and Lz.)", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "This then is the required form, for fixed axis rotation, of Eq. (7.29a), which expresses the general law of conservation of angular momentum of a system of particles. Eq. (7.46) applies to many situations that we come across in daily life. You may do this experiment with your friend. Sit on a swivel chair (a chair with a seat, free to rotate about a pivot) with your arms folded and feet not resting on, i.e., away from, the ground. Ask your friend to rotate the chair rapidly. While the chair is rotating with considerable angular speed stretch your arms horizontally. What happens? Your angular speed is reduced. If you bring back your arms closer to your body, the angular speed increases again. This is a situation where the principle of conservation of angular momentum is applicable. If friction in the rotational mechanism is neglected, there is no external torque about the axis of rotation of the chair and hence Iω is constant. Stretching the arms increases I about the axis of rotation, resulting in decreasing the angular speed ω. Bringing the arms closer to the body has the opposite effect.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "A circus acrobat and a diver take advantage of this principle. Also, skaters and classical, Indian or western, dancers performing a pirouette (a spinning about a tip–top) on the toes of one foot display ‘mastery’ over this principle. Can you explain?", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "figure", "needs_special": true, "bbox": [278, 1275, 703, 1799], "text": ""},
+    {"n": 13, "kind": "figure_caption", "text": "Fig 7.36 (a) A demonstration of conservation of angular momentum. A girl sits on a swivel chair and stretches her arms/ brings her arms closer to the body."},
+    {"n": 14, "kind": "figure", "needs_special": true, "bbox": [986, 1237, 1406, 1858], "text": ""},
+    {"n": 15, "kind": "figure_caption", "text": "Fig 7.36 (b) An acrobat employing the principle of conservation of angular momentum in her performance."},
+    {"n": 16, "kind": "heading", "text": "7.14 ROLLING MOTION"},
+    {"n": 17, "kind": "paragraph", "text": "One of the most common motions observed in daily life is the rolling motion. All wheels used in transportation have rolling motion. For specificness we shall begin with the case of a disc, but the result will apply to any rolling body rolling on a level surface. We shall assume that the disc rolls without slipping. This means that at any instant of time the bottom of the disc", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "173",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 33; the page opens with a full sentence ('If the moment of inertia I does not change with time,'), so no continuation from previous was flagged. Figures 7.36(a)/(b) and their captions sit full-width at the page bottom below both columns; they are placed before the 7.14 section so that the paragraph that runs onto the next page ('...the bottom of the disc') stays the last block. 'Lz' is printed with a subscript z, for which no Unicode subscript character exists, so it is written as 'Lz' as in the text layer. Bold L / Lz are vector notation and are not listed in bold_terms; italic I, ω, α are scalar symbols and not listed in italic_terms. Three display equations (d/dt(Iω)=I dω/dt=Iα; τ = Iα (7.43); Lz = Iω = constant (7.46)) deferred to the special transcriber. Image coordinates are in the original 1825x2182 pixel space."
+}

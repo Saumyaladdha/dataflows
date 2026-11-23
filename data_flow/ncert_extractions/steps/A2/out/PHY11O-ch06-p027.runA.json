@@ -1,0 +1,127 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "APPENDIX 6.1 : POWER CONSUMPTION IN WALKING",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The table below lists the approximate power expended by an adult human of mass 60 kg.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "Table 6.4 Approximate power consumption"
+    },
+    {
+      "n": 4,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [428, 378, 819, 543],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Mechanical work must not be confused with the everyday usage of the term work.  A woman standing with a very heavy load on her head may get very tired.  But no mechanical work is involved. That is not to say that mechanical work cannot be estimated in ordinary human activity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Consider a person walking with constant speed v₀. The mechanical work he does may be estimated simply with the help of the work-energy theorem. Assume :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "(a) The major work done in walking is due to the acceleration and deceleration of the legs with each stride (See Fig. 6.20).\n(b) Neglect air resistance.\n(c) Neglect the small work done in lifting the legs against gravity.\n(d) Neglect the swinging of hands etc. as is common in walking.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "As we can see in Fig. 6.20, in each stride the leg is brought from rest to a speed, approximately equal to the speed of walking, and then brought to rest again.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [653, 898, 1209, 1155],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 6.20 An illustration of a single stride in walking. While the first leg is maximally off the round, the second leg is on the ground and vice-versa"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The work done by one leg in each stride is mₗ v₀² by the work-energy theorem. Here mₗ is the mass of the leg. Note mₗ v₀²/2 energy is expended by one set of leg muscles to bring the foot from rest to speed v₀ while an additional mₗ v₀²/2 is expended by a complementary set of leg muscles to bring the foot to rest from speed v₀. Hence work done by both legs in one stride is (study Fig. 6.20 carefully)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [702, 1435, 1623, 1476],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Assuming mass of the leg mₗ= 10 kg and slow running with a speed of 10 km in a hour which translates to approximately 3 m s⁻¹, we obtain",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [702, 1548, 926, 1582],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "If we take a stride to be 2 m long, the person covers 1.5 strides per second at his speed of  3 m s⁻¹.  Thus the power expended",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [648, 1661, 948, 1756],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "We must bear in mind that this is a lower estimate since several avenues of power loss (e.g. swinging of hands, air resistance etc.) have been ignored.  The interesting point is that we did not worry about the forces involved. The forces, mainly friction and those exerted on the leg by the muscles of the rest of the body, are hard to estimate. Static friction does no work and we bypassed the impossible task of estimating the work done by the muscles by taking recourse to the work-energy theorem. We can also see the advantage of a wheel. The wheel permits smooth locomotion without the continual starting and stopping in mammalian locomotion.",
+      "bold_terms": [],
+      "italic_terms": [],
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "140",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Chapter appendix page (Appendix 6.1). Block 11 copies the page as printed: the first inline expression reads 'mₗ v₀²' with no '/2' (later sentences print mₗ v₀²/2); the caption prints 'off the round' — both kept as printed. Block 3 is the Table 6.4 caption; deferred: Table 6.4, Fig. 6.20 artwork, Eq. 6.34, 'Ws = 180 J / stride', and the P = 180 J/stride × 1.5 stride/second = 270 W calculation."
+}

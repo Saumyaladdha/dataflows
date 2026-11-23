@@ -1,0 +1,138 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [210, 304, 923, 818],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.5 Quantities involved in the calculation of potential due to a dipole."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "the field falls off, at large distance, not as 1/r² (typical of field due to a single charge) but as 1/r³. We, now, determine the electric potential due to a dipole and contrast it with the potential due to a single charge.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "As before, we take the origin at the centre of the dipole. Now we know that the electric field obeys the superposition principle. Since potential is related to the work done by the field, electrostatic potential also follows the superposition principle. Thus, the potential due to the dipole is the sum of potentials due to the charges q and –q",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1000, 818, 1536, 912],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where r₁ and r₂ are the distances of the point P from q and –q, respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Now, by geometry,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1033, 1536, 1149],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "We take r much greater than a (r >> a) and retain terms only upto the first order in a/r",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [597, 1243, 1536, 1442],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Similarly,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [597, 1492, 1536, 1580],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Using the Binomial theorem and retaining terms upto the first order in a/r ; we obtain,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1669, 1536, 1762],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1781, 1536, 1879],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Using Eqs. (2.9) and (2.13) and p = 2qa, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1917, 1536, 2017],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Now, p cos θ = p.r̂",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "56",
+    "2022-23"
+  ],
+  "note": "Two-column top: left column (Figure 2.5 and its caption) read before right column prose. Page opens mid-sentence ('the field falls off...') though previous_page_last_block is null. Page ends 'Now, p cos θ = p.r̂' with no terminal punctuation, so treated as continuing on the next page. Bold p and r̂ in the last line are vector notation, not bold terms. Text layer scrambles '(r >> a)'; transcribed from image."
+}

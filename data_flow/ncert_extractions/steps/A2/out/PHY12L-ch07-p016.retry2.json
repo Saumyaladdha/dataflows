@@ -1,0 +1,130 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    756,
+    297,
+    1296,
+    740
+   ],
+   "text": "",
+   "continues_from_previous": true
+  },
+  {
+   "n": 2,
+   "kind": "figure_caption",
+   "text": "FIGURE 7.15"
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "how this can be achieved. Let us resolve I into two components. Iₚ along the applied voltage V and Iq perpendicular to the applied voltage. Iq as you have learnt in Section 7.7, is called the wattless component since corresponding to this component of current, there is no power loss. Iₚ is known as the power component because it is in phase with the voltage and corresponds to power loss in the circuit.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "paragraph",
+   "text": "It’s clear from this analysis that if we want to improve power factor, we must completely neutralize the lagging wattless current Iq by an equal leading wattless current I′q. This can be done by connecting a capacitor of appropriate value in parallel so that Iq and I′q cancel each other and P is effectively Iₚ V.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "Example 7.8 A sinusoidal voltage of peak value 283 V and frequency 50 Hz is applied to a series LCR circuit in which R = 3 Ω, L = 25.48 mH, and C = 796 μF. Find (a) the impedance of the circuit; (b) the phase difference between the voltage across the source and the current; (c) the power dissipated in the circuit; and (d) the power factor.",
+   "bold_terms": [
+    "Example 7.8"
+   ],
+   "italic_terms": [
+    "LCR"
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "Solution\n(a) To find the impedance of the circuit, we first calculate XL and XC.",
+   "bold_terms": [
+    "Solution"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    734,
+    1501,
+    1285,
+    1566
+   ],
+   "text": ""
+  },
+  {
+   "n": 8,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    616,
+    1568,
+    1037,
+    1717
+   ],
+   "text": ""
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "Therefore,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    616,
+    1760,
+    1080,
+    1840
+   ],
+   "text": ""
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "(b) Phase difference, $\\displaystyle \\phi = \\tan^{-1}\\frac{X_C - X_L}{R}$",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    621,
+    1943,
+    916,
+    2014
+   ],
+   "text": "",
+   "continues_on_next": true
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "Physics",
+  "192",
+  "EXAMPLE 7.7",
+  "EXAMPLE 7.8",
+  "Reprint 2026-27"
+ ],
+ "note": "Page continues the Example 7.7 box from the previous page (previous_page_last_block was null though page is 16): Figure 7.15 and the prose 'how this can be achieved...' finish Example 7.7. Example 7.8 solution continues onto the next page with parts (c) and (d). Subscripts p are written as Unicode ₚ; subscripts q, L and C have no Unicode subscript letter, so Iq, I′q, XL, XC are written with the subscript letter inline as in the text layer. Text layer I¢q restored to I′q, W restored to Ω, mF restored to μF. Bold single-letter vectors I, V, Iₚ, Iq excluded from bold_terms. Equations for XL, XC, Z and the phase difference deferred as needs_special. The 'EXAMPLE 7.7' / 'EXAMPLE 7.8' side tabs removed as furniture. | retry2: (b)'s first row inline in block 11; block 12's box is its second row only."
+}

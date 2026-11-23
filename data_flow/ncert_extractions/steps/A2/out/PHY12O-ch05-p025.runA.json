@@ -1,0 +1,61 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "MAPPING INDIA’S MAGNETIC FIELD\nBecause of its practical application in prospecting, communication, and navigation, the magnetic field of the earth is mapped by most nations with an accuracy comparable to geographical mapping. In India over a dozen observatories exist, extending from Trivandrum (now Thrivuvananthapuram) in the south to Gulmarg in the north. These observatories work under the aegis of the Indian Institute of Geomagnetism (IIG), in Colaba, Mumbai. The IIG grew out of the Colaba and Alibag observatories and was formally established in 1971. The IIG monitors (via its nation-wide observatories), the geomagnetic fields and fluctuations on land, and under the ocean and in space. Its services are used by the Oil and Natural Gas Corporation Ltd. (ONGC), the National Institute of Oceanography (NIO) and the Indian Space Research Organisation (ISRO). It is a part of the world-wide network which ceaselessly updates the geomagnetic data. Now India has a permanent station called Gangotri.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 3,
+      "kind": "list",
+      "text": "1. The science of magnetism is old. It has been known since ancient times that magnetic materials tend to point in the north-south direction; like magnetic poles repel and unlike ones attract; and cutting a bar magnet in two leads to two smaller magnets. Magnetic poles cannot be isolated.\n2. When a bar magnet of dipole moment m is placed in a uniform magnetic field B,\n(a) the force on it is zero,\n(b) the torque on it is m × B,\n(c) its potential energy is –m·B, where we choose the zero of energy at the orientation when m is perpendicular to B.\n3. Consider a bar magnet of size l and magnetic moment m, at a distance r from its mid-point, where r >>l, the magnetic field B due to this bar is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [258, 1510, 645, 1682],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "4. Gauss’s law for magnetism states that the net magnetic flux through any closed surface is zero",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [258, 1758, 578, 1858],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "5. The earth’s magnetic field resembles that of a (hypothetical) magnetic dipole located at the centre of the earth. The pole near the geographic north pole of the earth is called the north magnetic pole. Similarly, the pole near the geographic south pole is called the south magnetic pole. This dipole is aligned making a small angle with the rotation axis of the earth. The magnitude of the field on the earth’s surface ≈ 4 × 10⁻⁵ T.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "197",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 25; the page opens with a fresh box (MAPPING INDIA’S MAGNETIC FIELD), so no continuation. Summary is split into list blocks around the two deferred display equations (item 3's B along axis/equator, item 4's Gauss's law sum). Item 2(c) prints a centred dot in –m·B (text layer has '.'). Bold single-letter vectors (m, B) and italic scalars (l, r) are notation, not recorded as terms. Summary items 5 may continue on the next page; the page ends at a sentence end so marked not continuing."
+}

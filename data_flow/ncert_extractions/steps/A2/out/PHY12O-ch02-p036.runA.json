@@ -1,0 +1,81 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "7. A cavity inside a conductor is shielded from outside electrical influences. It is worth noting that electrostatic shielding does not work the other way round; that is, if you put charges inside the cavity, the exterior of the conductor is not shielded from the fields by the inside charges.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "2.1 Two charges 5 × 10⁻⁸ C and –3 × 10⁻⁸ C are located 16 cm apart. At what point(s) on the line joining the two charges is the electric potential zero? Take the potential at infinity to be zero.",
+      "bold_terms": ["2.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "2.2 A regular hexagon of side 10 cm has a charge 5 µC at each of its vertices. Calculate the potential at the centre of the hexagon.",
+      "bold_terms": ["2.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "2.3 Two charges 2 µC and –2 µC are placed at points A and B 6 cm apart.\n(a) Identify an equipotential surface of the system.\n(b) What is the direction of the electric field at every point on this surface?",
+      "bold_terms": ["2.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "2.4 A spherical conductor of radius 12 cm has a charge of 1.6 × 10⁻⁷C distributed uniformly on its surface. What is the electric field\n(a) inside the sphere\n(b) just outside the sphere\n(c) at a point 18 cm from the centre of the sphere?",
+      "bold_terms": ["2.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "2.5 A parallel plate capacitor with air between the plates has a capacitance of 8 pF (1pF = 10⁻¹² F). What will be the capacitance if the distance between the plates is reduced by half, and the space between them is filled with a substance of dielectric constant 6?",
+      "bold_terms": ["2.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "2.6 Three capacitors each of capacitance 9 pF are connected in series.\n(a) What is the total capacitance of the combination?\n(b) What is the potential difference across each capacitor if the combination is connected to a 120 V supply?",
+      "bold_terms": ["2.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "2.7 Three capacitors of capacitances 2 pF, 3 pF and 4 pF are connected in parallel.\n(a) What is the total capacitance of the combination?\n(b) Determine the charge on each capacitor if the combination is connected to a 100 V supply.",
+      "bold_terms": ["2.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "2.8 In a parallel plate capacitor with air between the plates, each plate has an area of 6 × 10⁻³ m² and the distance between the plates is 3 mm. Calculate the capacitance of the capacitor. If this capacitor is connected to a 100 V supply, what is the charge on each plate of the capacitor?",
+      "bold_terms": ["2.8"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "86",
+    "2022-23"
+  ],
+  "note": "Block 1 is the last item (7.) of the chapter's Points to Ponder box, continued from the previous page; previous_page_last_block was null, so the continuation is judged from the box starting at item 7. Exercises 2.1-2.8 are one question block each; the exercise list continues on the next page but question 2.8 ends complete here. Superscript exponents and m² restored from the image (text layer flattens them to 10–8, m2)."
+}

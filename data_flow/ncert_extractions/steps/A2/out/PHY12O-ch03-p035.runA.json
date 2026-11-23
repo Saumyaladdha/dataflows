@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "due to random collisions averages to zero and does not contribute to vd (Chapter 11, Textbook of Class XI). vd , thus is only due to applied electric field on the electron.\n5. The relation j = ρ v should be applied to each type of charge carriers separately. In a conducting wire, the total current and charge density arises from both positive and negative charges:\nj = ρ₊ v₊ + ρ₋ v₋\nρ = ρ₊ + ρ₋\nNow in a neutral wire carrying electric current,\nρ₊ = – ρ₋\nFurther, v₊ ~ 0 which gives\nρ = 0\nj = ρ₋ v\nThus, the relation j = ρ v does not apply to the total current charge density.\n6. Kirchhoff’s junction rule is based on conservation of charge and the outgoing currents add up and are equal to incoming current at a junction. Bending or reorienting the wire does not change the validity of Kirchhoff’s junction rule.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "3.1 The storage battery of a car has an emf of 12 V. If the internal resistance of the battery is 0.4 Ω, what is the maximum current that can be drawn from the battery?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "3.2 A battery of emf 10 V and internal resistance 3 Ω is connected to a resistor. If the current in the circuit is 0.5 A, what is the resistance of the resistor? What is the terminal voltage of the battery when the circuit is closed?"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "3.3\n(a) Three resistors 1 Ω, 2 Ω, and 3 Ω are combined in series. What is the total resistance of the combination?\n(b) If the combination is connected to a battery of emf 12 V and negligible internal resistance, obtain the potential drop across each resistor."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "3.4\n(a) Three resistors 2 Ω, 4 Ω and 5 Ω are combined in parallel. What is the total resistance of the combination?\n(b) If the combination is connected to a battery of emf 20 V and negligible internal resistance, determine the current through each resistor, and the total current drawn from the battery."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "3.5 At room temperature (27.0 °C) the resistance of a heating element is 100 Ω. What is the temperature of the element if the resistance is found to be 117 Ω, given that the temperature coefficient of the material of the resistor is 1.70 × 10⁻⁴ °C⁻¹."
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "3.6 A negligibly small current is passed through a wire of length 15 m and uniform cross-section 6.0 × 10⁻⁷ m², and its resistance is measured to be 5.0 Ω. What is the resistivity of the material at the temperature of the experiment?"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "3.7 A silver wire has a resistance of 2.1 Ω at 27.5 °C, and a resistance of 2.7 Ω at 100 °C. Determine the temperature coefficient of resistivity of silver."
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "3.8 A heating element using nichrome connected to a 230 V supply draws an initial current of 3.2 A which settles after a few seconds to",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "127",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the Points to Ponder box (tail of point 4, then points 5 and 6), so the box continues from the previous page even though previous_page_last_block is null. The page prints v with an italic subscript d (drift velocity); Unicode has no subscript d, so it is written as the text layer has it, 'vd'. Vector symbols j and v are bold (notation, not vocabulary) and are not listed in bold_terms. Exercise 3.8 runs on to the next page. The text layer stores the box after the exercises; blocks follow the page's visual reading order."
+}

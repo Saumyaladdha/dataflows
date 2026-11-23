@@ -1,0 +1,26 @@
+{
+  "kind": "table",
+  "header": [
+    "Physical Quantity",
+    "Symbol",
+    "Dimensions",
+    "Unit",
+    "Remark"
+  ],
+  "rows": [
+    ["Electric current", "I", "[A]", "A", "SI base unit"],
+    ["Charge", "Q, q", "[T A]", "C", ""],
+    ["Voltage, Electric potential difference", "V", "[M L² T⁻³ A⁻¹]", "V", "Work/charge"],
+    ["Electromotive force", "ε", "[M L² T⁻³ A⁻¹]", "V", "Work/charge"],
+    ["Resistance", "R", "[M L² T⁻³ A⁻²]", "Ω", "R = V/I"],
+    ["Resistivity", "ρ", "[M L³ T⁻³ A⁻²]", "Ω m", "R = ρl/A"],
+    ["Electrical conductivity", "σ", "[M⁻¹ L⁻³ T³ A²]", "S", "σ = 1/ρ"],
+    ["Electric field", "E", "[M L T⁻³ A⁻¹]", "V m⁻¹", "Electric force/charge"],
+    ["Drift speed", "v_d", "[L T⁻¹]", "m s⁻¹", "v_d = e E τ/m"],
+    ["Relaxation time", "τ", "[T]", "s", ""],
+    ["Current density", "j", "[L⁻² A]", "A m⁻²", "current/area"],
+    ["Mobility", "μ", "[M L³ T⁻⁴ A⁻¹]", "m² V⁻¹ s⁻¹", "v_d /E"]
+  ],
+  "repeated_header": false,
+  "note": "Superscripts written as Unicode characters; subscript d written as _d. 'E' (Electric field) and 'j' (Current density) symbols are printed bold (vectors). Remark for Electric field is printed as a stacked fraction (Electric force over charge); Remark for Drift speed is printed as v_d = (e E τ)/m stacked fraction. Charge and Relaxation time have an empty Remark cell. Running header 'Physics' and the 'POINTS TO PONDER' box below the table lie outside target_box_in_crop and are excluded."
+}

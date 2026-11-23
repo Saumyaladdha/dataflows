@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "3.17 Figure 3.21 shows the x-t plot of one-dimensional motion of a particle. Is it correct to say from the graph that the particle moves in a straight line for t < 0 and on a parabolic path for t >0 ? If not, suggest a suitable physical context for this graph.",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1232, 213, 1635, 583],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 3.21"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "3.18 A police van moving on a highway with a speed of 30 km h⁻¹ fires a bullet at a thief’s car speeding away in the same direction with a speed of 192 km h⁻¹. If the muzzle speed of the bullet is 150 m s⁻¹, with what speed does the bullet hit the thief’s car ? (Note: Obtain that speed which is relevant for damaging the thief’s car)."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "3.19 Suggest a suitable physical situation for each of the following graphs (Fig 3.22):"
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [392, 714, 1526, 1019],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 3.22"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "3.20 Figure 3.23 gives the x-t plot of a particle executing one-dimensional simple harmonic motion. (You will learn about this motion in more detail in Chapter14). Give the signs of position, velocity and acceleration variables of the particle at t = 0.3 s, 1.2 s, – 1.2 s."
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [676, 1243, 1264, 1526],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 3.23"
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "3.21 Figure 3.24 gives the x-t plot of a particle in one-dimensional motion. Three different equal intervals of time are shown. In which interval is the average speed greatest, and in which is it the least ?  Give the sign of average velocity for each interval."
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1155, 1559, 1472, 1864],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 3.24"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "58",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercises page (3.17-3.21), one question block each. previous_page_last_block is null although page is 20; page opens with a fresh exercise number so no continuation. Unit exponents written as real superscripts (h⁻¹, s⁻¹) where the text layer flattens them to h–1, s–1."
+}

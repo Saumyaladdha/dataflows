@@ -1,0 +1,39 @@
+{
+  "spec": {
+    "title": "A beam of length l and depth d supported at the ends, sagging by delta under a central load W",
+    "width": 540,
+    "height": 301,
+    "draw": [
+      {"kind": "line", "from": [41, 293], "to": [41, 255]},
+      {"kind": "line", "from": [468, 293], "to": [468, 255]},
+      {"kind": "line", "from": [232, 275], "to": [41, 275], "arrow": "end"},
+      {"kind": "line", "from": [270, 275], "to": [468, 275], "arrow": "end"},
+      {"kind": "label", "text": "ℓ", "italic": true, "at": [255, 278]},
+      {"kind": "line", "from": [10, 255], "to": [499, 255], "dashed": true},
+      {"kind": "line", "from": [10, 199], "to": [499, 199], "dashed": true},
+      {"kind": "line", "from": [10, 255], "to": [10, 199], "dashed": true},
+      {"kind": "line", "from": [499, 255], "to": [499, 199], "dashed": true},
+      {"kind": "curve", "points": [[42, 255], [60, 241], [100, 221], [150, 205], [200, 196.5], [255, 193], [300, 194.5], [350, 202], [400, 216.5], [450, 240], [467, 255]]},
+      {"kind": "curve", "points": [[11, 213], [20, 204], [42, 186], [60, 176], [100, 160], [150, 147], [200, 139.5], [255, 137], [300, 138], [350, 145], [400, 157], [450, 176], [466, 185], [480, 194], [497, 204]]},
+      {"kind": "line", "from": [42, 255], "to": [11, 213]},
+      {"kind": "line", "from": [467, 255], "to": [497, 204]},
+      {"kind": "dot", "centre": [255, 228], "r": 3},
+      {"kind": "line", "from": [255, 201], "to": [255, 221], "arrow": "end"},
+      {"kind": "dot", "centre": [255, 162.5], "r": 3},
+      {"kind": "line", "from": [255, 189], "to": [255, 170], "arrow": "end"},
+      {"kind": "label", "text": "δ", "italic": true, "at": [271, 213]},
+      {"kind": "label", "text": "d", "at": [520, 226]},
+      {"kind": "line", "from": [254, 136], "to": [254, 76]},
+      {"kind": "block", "centre": [254.5, 46], "w": 81, "h": 60},
+      {"kind": "label", "text": "W", "style": "serif", "at": [325, 39]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [
+    {"text": "less load than that with a distributed shape at the ends [Fig. 9.10(b)]. The precise design of a bridge or a building has to take into account the conditions under which it will function, the cost and long period, reliability of usable material, etc.", "why": "body text of the right-hand column that falls inside the cut box, not part of the figure"}
+  ],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "The cut box (bbox_frac) is too wide: besides Fig. 9.8 (left ~45% of the box) it holds right-column body prose and the tops of the two solids of Fig. 9.10 in its lower-right corner; neither is drawn. printed_text is only that body prose, so it is all in excluded_text; the labels l, delta, d, W are outlined art with no text layer. The check fits the spec onto the whole box's ink, so the Fig. 9.10 ink stretches the fit and the beam scores 37% on-print (needs 50%) although the coordinates were measured from the cut image; adding a mark at the far corner made it pass, which shows the box, not the drawing, is at fault. The box should be cut to x 0.10-0.42 of the page width (Fig. 9.8 only) and the figure re-run. The load block is printed with a light blue fill, drawn here as an outlined block."
+}

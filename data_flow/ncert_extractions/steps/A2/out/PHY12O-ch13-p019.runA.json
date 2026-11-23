@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "In the first reaction, two protons combine to form a deuteron and a positron with a release of 0.42 MeV energy. In reaction [13.29(b)], two deuterons combine to form the light isotope of helium. In reaction (13.29c), two deuterons combine to form a triton and a proton. For fusion to take place, the two nuclei must come close enough so that attractive short-range nuclear force is able to affect them. However, since they are both positively charged particles, they experience coulomb repulsion. They, therefore, must have enough energy to overcome this coulomb barrier. The height of the barrier depends on the charges and radii of the two interacting nuclei. It can be shown, for example, that the barrier height for two protons is ~ 400 keV, and is higher for nuclei with higher charges. We can estimate the temperature at which two protons in a proton gas would (averagely) have enough energy to overcome the coulomb barrier:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "(3/2)k T = K ≃ 400 keV, which gives T ~ 3 × 10⁹ K.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "When fusion is achieved by raising the temperature of the system so that particles have enough kinetic energy to overcome the coulomb repulsive behaviour, it is called thermonuclear fusion.",
+      "bold_terms": [],
+      "italic_terms": ["thermonuclear fusion"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Thermonuclear fusion is the source of energy output in the interior of stars. The interior of the sun has a temperature of 1.5×10⁷ K, which is considerably less than the estimated temperature required for fusion of particles of average energy. Clearly, fusion in the sun involves protons whose energies are much above the average energy.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The fusion reaction in the sun is a multi-step process in which the hydrogen is burned into helium. Thus, the fuel in the sun is the hydrogen in its core. The proton-proton (p, p) cycle by which this occurs is represented by the following sets of reactions:",
+      "bold_terms": [],
+      "italic_terms": ["proton-proton", "cycle"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 1225, 1505, 1540],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "For the fourth reaction to occur, the first three reactions must occur twice, in which case two light helium nuclei unite to form ordinary helium nucleus. If we consider the combination 2(i) + 2(ii) + 2(iii) +(iv), the net effect is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1705, 1505, 1850],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Thus, four hydrogen atoms combine to form an ⁴₂He atom with a release of 26.7 MeV of energy.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Helium is not the only element that can be synthesized in the interior of a star. As the hydrogen in the core gets depleted and becomes  helium, the core starts to cool. The star begins to collapse under its own gravity",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "456",
+    "2022-23"
+  ],
+  "note": "Text layer drops the approximately-equal sign in block 2 ('K  400 keV'); image prints 'K ≃ 400 keV', restored. Block 9's inline nuclide is printed as stacked mass number 4 over atomic number 2 before He, written as ⁴₂He. Equation sets (13.30) and (13.31) deferred to A2S. Reprint stamp on this page is 2022-23."
+}

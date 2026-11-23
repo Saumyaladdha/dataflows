@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "humans can perceive (∼10⁻¹⁰ W m⁻²). Take the area of the pupil to be about 0.4 cm², and the average frequency of white light to be about 6 × 10¹⁴ Hz.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "11.26 Ultraviolet light of wavelength 2271 Å from a 100 W mercury source irradiates a photo-cell made of molybdenum metal. If the stopping potential is –1.3 V, estimate the work function of the metal. How would the photo-cell respond to a high intensity (∼10⁵ W m⁻²) red light of wavelength 6328 Å produced by a He-Ne laser?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "11.27 Monochromatic radiation of wavelength 640.2 nm (1nm = 10⁻⁹ m) from a neon lamp irradiates photosensitive material made of caesium on tungsten. The stopping voltage is measured to be 0.54 V. The source is replaced by an iron source and its 427.2 nm line irradiates the same photo-cell. Predict the new stopping voltage.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "11.28 A mercury lamp is a convenient source for studying frequency dependence of photoelectric emission, since it gives a number of spectral lines ranging from the UV to the red end of the visible spectrum. In our experiment with rubidium photo-cell, the following lines from a mercury source were used:\nλ₁ = 3650 Å, λ₂= 4047 Å, λ₃= 4358 Å, λ₄= 5461 Å, λ₅= 6907 Å,\nThe stopping voltages, respectively, were measured to be:\nV₀₁ = 1.28 V, V₀₂ = 0.95 V, V₀₃ = 0.74 V, V₀₄ = 0.16 V, V₀₅ = 0 V\nDetermine the value of Planck’s constant h, the threshold frequency and work function for the material.\n[Note: You will notice that to get h from the data, you will need to know e (which you can take to be 1.6 × 10⁻¹⁹ C). Experiments of this kind on Na, Li, K, etc. were performed by Millikan, who, using his own value of e (from the oil-drop experiment) confirmed Einstein’s photoelectric equation and at the same time gave an independent estimate of the value of h.]",
+      "bold_terms": [],
+      "italic_terms": ["Note:"]
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "11.29 The work function for the following metals is given:\nNa: 2.75 eV; K: 2.30 eV; Mo: 4.17 eV; Ni: 5.15 eV. Which of these metals will not give photoelectric emission for a radiation of wavelength 3300 Å from a He-Cd laser placed 1 m away from the photocell? What happens if the laser is brought nearer and placed 50 cm away?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "11.30 Light of intensity 10⁻⁵ W m⁻² falls on a sodium photo-cell of surface area 2 cm². Assuming that the top 5 layers of sodium absorb the incident energy, estimate time required for photoelectric emission in the wave-picture of radiation. The work function for the metal is given to be about 2 eV. What is the implication of your answer?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "11.31 Crystal diffraction experiments can be performed using X-rays, or electrons accelerated through appropriate voltage. Which probe has greater energy? (For quantitative comparison, take the wavelength of the probe equal to 1 Å, which is of the order of inter-atomic spacing in the lattice) (mₑ=9.11 × 10⁻³¹ kg).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "11.32 (a) Obtain the de Broglie wavelength of a neutron of kinetic energy 150 eV. As you have seen in Exercise 11.31, an electron beam of this energy is suitable for crystal diffraction experiments. Would a neutron beam of the same energy be equally suitable? Explain.\n(mₙ = 1.675 × 10⁻²⁷ kg)",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "410",
+    "2022-23"
+  ],
+  "note": "Exercises page. previous_page_last_block is null, but the page plainly opens mid-question (the tail of exercise 11.25, starting lowercase 'humans can perceive'), so block 1 is marked as continuing from the previous page. Exercise 11.32 shows part (a) only; its later part(s) are expected on the next page, so the last block is marked as continuing. Subscripts (λ₁, V₀₁, mₑ, mₙ) and exponents restored from the image; text layer flattens them."
+}

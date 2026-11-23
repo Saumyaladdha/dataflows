@@ -682,12 +682,15 @@ class A2Plugin:
             return
         book_id, chapter_num, page_num = parsed
         blocks_path = rc.pp("ncert", "blocks", f"{book_id}.jsonl")
-        for b in data["blocks"]:
-            record = dict(b)
-            record["book_id"] = book_id
-            record["chapter_num"] = chapter_num
-            record["page"] = f"{page_num:03d}"
-            lib_io.append_jsonl(blocks_path, record)
+        # Under the lock `chapter_steps.sync_blocks` rewrites this file with, or a page
+        # appended between its read and its write is lost.
+        with lib_io.file_lock(blocks_path):
+            for b in data["blocks"]:
+                record = dict(b)
+                record["book_id"] = book_id
+                record["chapter_num"] = chapter_num
+                record["page"] = f"{page_num:03d}"
+                lib_io.append_jsonl(blocks_path, record)
         if data.get("blocks"):
             last_block_path = rc.pp("steps", self.step, "status", f"{item_id}.last_block.json")
             last = data["blocks"][-1]
@@ -785,6 +788,119 @@ class A2Plugin:
 # ===========================================================================
 # A2S - Transcribe special blocks
 # ===========================================================================
+
+_EQNO_LINE = re.compile(r"^\s*[(\[]\s*\d+\.\d+\s*(?:\([a-z]\)|[a-z])?\s*[)\]]\s*$")
+_PROSE_WORD = re.compile(r"[A-Za-z]{4,}")
+_MATH_NAMES = {"sin", "cos", "tan", "cot", "sec", "cosec", "log", "exp", "lim", "max", "min",
+               "sinh", "cosh", "tanh", "rms", "and"}
+
+
+def snap_equation_bbox(pdf_path, page_num, bbox_px, dpi=None, others_px=()):
+    """An equation's box, in crop pixels, grown to the rows the PDF prints it on -- or None.
+
+    A2's equation box is read off a page image and is an estimate. PHY11L-ch07-p008-b21's box
+    held only the first row of `W12 = ∫ GMm/r² dr` / `= -G M_E m (1/r2 - 1/r1)  (7.24)`; A2S
+    transcribed exactly that row, the second row and the number were never read, and the text
+    layer's copy of them (`(7.24)`, `2 1`) printed loose under the formula. A text-layer page
+    carries every glyph of the equation, so its extent is MEASURED here:
+
+      * seed: the page's lines lying in A2's box that are not prose (prose: two words of four
+        letters with no `=`) -- none, and the box is A2's, unchanged (None is returned);
+      * grow: a formula line in the same column touching the box above or below (a gap under
+        one line's depth) joins it; a prose line stops the growth;
+      * number: an equation number printed on the box's rows, out at the column's edge;
+      * never into ANOTHER block: `others_px` are the page's other A2 boxes, and a line centred
+        in one of them is that block's -- a derivation A2 split into one block per row
+        (PHY11L-ch02-p005-b12..b15) is not one equation.
+
+    Sideways text (a margin tab) is never part of an equation."""
+    dpi = dpi or lib_pdf.DEFAULT_DPI
+    try:
+        import pymupdf
+        doc = pymupdf.open(pdf_path)
+        page = doc[int(page_num) - 1]
+        blocks = page.get_text("dict")["blocks"]
+    except Exception:                                                     # noqa: BLE001
+        return None
+    k = 72.0 / dpi
+    a = [v * k for v in bbox_px]
+    others = [[v * k for v in o] for o in others_px or () if o and len(o) == 4]
+
+    def foreign(b):
+        cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+        return any(o[0] <= cx <= o[2] and o[1] <= cy <= o[3] for o in others)
+    lines = []
+    for b in blocks:
+        for ln in b.get("lines", []):
+            if abs((ln.get("dir") or (1, 0))[1]) > 0.1:
+                continue
+            t = "".join(s["text"] for s in ln["spans"]).strip()
+            if t:
+                lines.append((list(ln["bbox"]), t))
+    if not lines:
+        return None
+
+    def prose(t):
+        if re.fullmatch(r"\s*\d+(\.\d+)+\s*", t):         # a heading's bare section number
+            return True
+        return len(_PROSE_WORD.findall(t)) >= 2 and "=" not in t and not _EQNO_LINE.match(t)
+
+    # A FORMULA ROW has no word in it: `G M m`, `=∫`, `= -G M_E m (1/r2 - 1/r1)`. Growth takes
+    # only these -- `as shown in Fig. 8.2 (c).` (one long word) and `lifting a particle from
+    # r = r1 to r = r2 ... along` (an `=`) are prose a box must not reach into.
+    # (a bare section number is a heading's, never a formula's: PHY11L-ch08-p008-b17's `u = σε/2`
+    # took the `8.6` of `8.6 APPLICATIONS OF ELASTIC ...` under it, and its box the heading)
+    def formula(t):
+        if re.fullmatch(r"\s*\d+(\.\d+)+\s*", t):
+            return False
+        return not [w for w in re.findall(r"\b[A-Za-z]{3,}\b", t) if w.lower() not in _MATH_NAMES]
+
+    def near(b, m):
+        return a[1] - m <= (b[1] + b[3]) / 2 <= a[3] + m
+
+    def xo(b, r):
+        return min(b[2], r[2]) - max(b[0], r[0])
+    # seeds: a formula row within 8pt of A2's box, or a worded equation line (`Thus, shearing
+    # strain = tan θ ≈ θ`, PHY11L-ch08-p002-b14, 2.5pt above A2's box) within 4pt of it
+    seeds = [b for b, t in lines if not prose(t) and not _EQNO_LINE.match(t)
+             and (near(b, 8) if formula(t) else near(b, 4))
+             and xo(b, a) > 0.5 * (b[2] - b[0]) and not foreign(b)]
+    if not seeds:
+        return None
+    box = [min(b[0] for b in seeds), min(b[1] for b in seeds),
+           max(b[2] for b in seeds), max(b[3] for b in seeds)]
+    col = [a[0] - 40, 0.0, a[2] + 40, 0.0]
+    grew = True
+    while grew:
+        grew = False
+        for b, t in lines:
+            if b[1] >= box[1] - 0.5 and b[3] <= box[3] + 0.5:
+                continue                                        # already inside
+            if xo(b, col) < 0.6 * (b[2] - b[0]) or _EQNO_LINE.match(t):
+                continue
+            gap = max(b[1] - box[3], box[1] - b[3])
+            if gap > 0.9 * max(b[3] - b[1], 8.0):
+                continue
+            if not formula(t) or foreign(b):
+                continue
+            # (a prose line between the box and this one ends the formula)
+            lo, hi = (box[3], b[1]) if b[1] >= box[3] else (b[3], box[1])
+            if any(prose(t2) and b2[1] >= lo - 1 and b2[3] <= hi + 1 and xo(b2, col) > 0
+                   for b2, t2 in lines):
+                continue
+            box = [min(box[0], b[0]), min(box[1], b[1]), max(box[2], b[2]), max(box[3], b[3])]
+            grew = True
+    for b, t in lines:
+        h = max(b[3] - b[1], 1e-6)
+        if (_EQNO_LINE.match(t) and b[0] >= box[0] and not foreign(b)
+                and min(b[3], box[3]) - max(b[1], box[1]) >= 0.5 * h and b[0] - box[2] < 260):
+            box = [box[0], min(box[1], b[1]), max(box[2], b[2]), max(box[3], b[3])]
+    # The ROWS are measured; the width keeps A2's too: PHY11L-ch08-p002-b8's `Longitudinal
+    # strain = ΔL/L` sets its words as a line of their own, which reads as prose, and the
+    # measured box alone began at the `=`.
+    box = [min(box[0], a[0]), box[1], max(box[2], a[2]), box[3]]
+    return [round(v / k) for v in box]
+
 
 class A2SPlugin:
     step = "A2S"
@@ -896,6 +1012,15 @@ class A2SPlugin:
                 page_num = None
             if book_id and chapter_num is not None and page_num and bbox:
                 abspath = A2Plugin._chapter_pdf_abspath(book_id, chapter_num)
+                # AN EQUATION'S BOX IS MEASURED where the page has a text layer: A2's estimate held
+                # one row of a two-row display (PHY11L-ch07-p008-b21) and A2S read only that row.
+                # The crop and `target_box_in_crop` below both follow the measured box.
+                if abspath and (rec.get("kind") or "").strip().lower() == "equation":
+                    others = [sib.get("bbox") for sib in self._blocks_on_page(
+                        book_id, chapter_num, rec.get("page")) if sib.get("n") != rec.get("n")]
+                    snapped = snap_equation_bbox(abspath, page_num, bbox, others_px=others)
+                    if snapped:
+                        bbox = snapped
                 if abspath:
                     work_dir = rc.pp("steps", self.step, "work")
                     rc.ensure_dir(work_dir)

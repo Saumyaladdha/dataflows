@@ -1,0 +1,42 @@
+{
+  "kind": "table",
+  "header": [
+    "Quantity",
+    "Symbol",
+    "Dimensions",
+    "Unit",
+    "Remark"
+  ],
+  "rows": [
+    [
+      "Co-efficienty of volume expansion",
+      "$\\alpha_v$",
+      "$[\\mathrm{K}^{-1}]$",
+      "$\\mathrm{K}^{-1}$",
+      "$\\alpha_v = 3\\, \\alpha_1$"
+    ],
+    [
+      "Heat supplied to a system",
+      "$\\Delta Q$",
+      "$[\\mathrm{ML}^2\\,\\mathrm{T}^{-2}]$",
+      "J",
+      "$Q$ is not a state variable"
+    ],
+    [
+      "Specific heat capacity",
+      "$s$",
+      "$[\\mathrm{L}^2\\,\\mathrm{T}^{-2}\\,\\mathrm{K}^{-1}]$",
+      "$\\mathrm{J\\,kg}^{-1}\\,\\mathrm{K}^{-1}$",
+      ""
+    ],
+    [
+      "Thermal Conductivity",
+      "$K$",
+      "$[\\mathrm{MLT}^{-3}\\,\\mathrm{K}^{-1}]$",
+      "$\\mathrm{J\\,s}^{-1}\\,\\mathrm{K}^{-1}$",
+      "$H = -KA\\,\\frac{\\mathrm{d}t}{\\mathrm{d}x}$"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Copied as printed, including the misspelling 'Co-efficienty' and the subscript '1' in 'alpha_v = 3 alpha_1' (likely meant to be l, linear expansion). The Remark cell for Specific heat capacity is printed empty. The blue box above the table (sign conventions for Q and W) and the '2022-23' footer lie outside target_box_in_crop and were excluded."
+}

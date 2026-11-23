@@ -1,0 +1,14 @@
+{
+  "kind": "table",
+  "header": ["Physical Quantity", "Symbol", "Dimensions", "Units", "Remarks"],
+  "rows": [
+    ["Work", "$W$", "$[\\mathrm{ML}^{2}\\mathrm{T}^{-2}]$", "J", "$\\mathrm{W} = \\mathbf{F.d}$"],
+    ["Kinetic energy", "$K$", "$[\\mathrm{ML}^{2}\\mathrm{T}^{-2}]$", "J", "$K = \\frac{1}{2} m v^{2}$"],
+    ["Potential energy", "$V(x)$", "$[\\mathrm{ML}^{2}\\mathrm{T}^{-2}]$", "J", "$F(x) = -\\frac{\\mathrm{d}V(x)}{\\mathrm{d}x}$"],
+    ["Mechanical energy", "$E$", "$[\\mathrm{ML}^{2}\\mathrm{T}^{-2}]$", "J", "$E = K + V$"],
+    ["Spring constant", "$k$", "$[\\mathrm{MT}^{-2}]$", "$\\mathrm{N\\ m}^{-1}$", "$F = - kx$ $V(x) = \\frac{1}{2} kx^{2}$"],
+    ["Power", "$P$", "$[\\mathrm{ML}^{2}\\mathrm{T}^{-3}]$", "W", "$\\mathrm{P} = \\mathbf{F.v}$ $\\mathrm{P} = \\frac{\\mathrm{d}W}{\\mathrm{d}t}$"]
+  ],
+  "repeated_header": false,
+  "note": "Table has no printed caption or number in the crop. Math cells written in inline LaTeX. Spring constant and Power rows each print two relations stacked in the Remarks cell; they are kept in one cell separated by a space. Running header 'WORK, ENERGY AND POWER 133' and the 'POINTS TO PONDER' box below lie outside target_box_in_crop and were excluded."
+}

@@ -1,0 +1,6 @@
+{
+ "kind": "equation",
+ "latex": "\\begin{aligned} \\varepsilon &= \\frac{-\\mathrm{d}\\Phi_{B}}{\\mathrm{d}t} = -\\frac{\\mathrm{d}}{\\mathrm{d}t}(Blx) \\\\[2pt] &= -Bl\\frac{\\mathrm{d}x}{\\mathrm{d}t} = Blv \\end{aligned}",
+ "number": "(6.5)",
+ "note": "retry2: the two rows as printed (runA split them after the second fraction)."
+}

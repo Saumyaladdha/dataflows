@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "6.4 The potential energy function for a particle executing linear simple harmonic motion is given by V(x) = kx²/2, where k is the force constant of the oscillator. For k = 0.5 N m⁻¹, the graph of V(x) versus x is shown in Fig. 6.12. Show that a particle of total energy 1 J moving under this potential must ‘turn back’ when it reaches x = ± 2 m.",
+      "continues_from_previous": false,
+      "bold_terms": ["6.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [866, 212, 1390, 440],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 6.12"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "6.5 Answer the following :\n(a) The casing of a rocket in flight burns up due to friction. At whose expense is the heat energy required for burning obtained? The rocket or the atmosphere?\n(b) Comets move around the sun in highly elliptical orbits. The gravitational force on the comet due to the sun is not normal to the comet’s velocity in general. Yet the work done by the gravitational force over every complete orbit of the comet is zero. Why ?\n(c) An artificial satellite orbiting the earth in very thin atmosphere loses its energy gradually due to dissipation against atmospheric resistance, however small. Why then does its speed increase progressively as it comes closer and closer to the earth ?\n(d) In Fig. 6.13(i) the man walks 2 m carrying a mass of 15 kg on his hands. In Fig. 6.13(ii), he walks the same distance pulling the rope behind him. The rope goes over a pulley, and a mass of 15 kg hangs at its other end. In which case is the work done greater ?",
+      "bold_terms": ["6.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [828, 561, 1417, 875],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 6.13"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "6.6 Underline the correct alternative :\n(a) When a conservative force does positive work on a body, the potential energy of the body increases/decreases/remains unaltered.\n(b) Work done by a body against friction always results in a loss of its kinetic/potential energy.\n(c) The rate of change of total momentum of a many-particle system is proportional to the external force/sum of the internal forces on the system.\n(d) In an inelastic collision of two bodies, the quantities which do not change after the collision are the total kinetic energy/total linear momentum/total energy of the system of two bodies.",
+      "bold_terms": ["6.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "6.7 State if each of the following statements is true or false. Give reasons for your answer.\n(a) In an elastic collision of two bodies, the momentum and energy of each body is conserved.\n(b) Total energy of a system is always conserved, no matter what internal and external forces on the body are present.\n(c) Work done in the motion of a body over a closed loop is zero for every force in nature.\n(d) In an inelastic collision, the final kinetic energy is always less than the initial kinetic energy of the system.",
+      "bold_terms": ["6.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "6.8 Answer carefully, with reasons :\n(a) In an elastic collision of two billiard balls, is the total kinetic energy conserved during the short time of collision of the balls (i.e. when they are in contact) ?\n(b) Is the total linear momentum conserved during the short time of an elastic collision of two balls ?",
+      "bold_terms": ["6.8"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "135",
+    "2022-23"
+  ],
+  "note": "Exercises page. Each exercise question is its own block with sub-parts on separate lines. Fig. 6.12 (V(x) parabola) and Fig. 6.13 (man carrying / pulling 15 kg mass) deferred as figures; their in-art labels (V(x), x, 15 kg, (i), (ii)) are left to the figure step. The page ends at the end of 6.8(b), a complete sentence. last_block_continues_on_next is set true because 6.8 is a lettered list cut at the page foot, so its later parts are probably on the next page. Set it to false if the next page starts a new question."
+}

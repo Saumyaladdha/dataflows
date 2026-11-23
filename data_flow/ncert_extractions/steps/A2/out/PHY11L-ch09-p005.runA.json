@@ -1,0 +1,115 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "In the experiment it is found that the mercury column in the barometer has a height of about 76 cm at sea level equivalent to one atmosphere (1 atm). This can also be obtained using the value of ρ in Eq. (9.8). A common way of stating pressure is in terms of cm or mm of mercury (Hg). A pressure equivalent of 1 mm is called a torr (after Torricelli).",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "1 torr = 133 Pa.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The mm of Hg and torr are used in medicine and physiology. In meteorology, a common unit is the bar and millibar.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "1 bar = 10⁵ Pa",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "An open tube manometer is a useful instrument for measuring pressure differences. It consists of a U-tube containing a suitable liquid i.e., a low density liquid (such as oil) for measuring small pressure differences and a high density liquid (such as mercury) for large pressure differences. One end of the tube is open to the atmosphere and the other end is connected to the system whose pressure we want to measure [see Fig. 9.5 (b)]. The pressure P at A is equal to pressure at point B. What we normally measure is the gauge pressure, which is P − Pₐ, given by Eq. (9.8) and is proportional to manometer height h.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [302, 1139, 864, 1895],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig 9.5 (a) The mercury barometer."
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1177, 205, 1490, 632],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "(b) The open tube manometer\nFig 9.5 Two pressure measuring devices."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Pressure is same at the same level on both sides of the U-tube containing a fluid. For liquids, the density varies very little over wide ranges in pressure and temperature and we can treat it safely as a constant for our present purposes. Gases on the other hand, exhibits large variations of densities with changes in pressure and temperature. Unlike gases, liquids are, therefore, largely treated as incompressible.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 9.3 The density of the atmosphere at sea level is 1.29 kg/m³. Assume that it does not change with altitude. Then how high would the atmosphere extend?",
+      "bold_terms": ["Example 9.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Answer We use Eq. (9.7)",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [983, 1253, 1620, 1339],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "In reality the density of air decreases with height. So does the value of g. The atmospheric cover extends with decreasing pressure over 100 km. We should also note that the sea level atmospheric pressure is not always 760 mm of Hg. A drop in the Hg level by 10 mm or more is a sign of an approaching storm.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Example 9.4 At a depth of 1000 m in an ocean (a) what is the absolute pressure? (b) What is the gauge pressure? (c) Find the force acting on the window of area 20 cm × 20 cm of a submarine at this depth, the interior of which is maintained at sea-level atmospheric pressure. (The density of sea water is 1.03 × 10³ kg m⁻³, g = 10 m s⁻².)",
+      "continues_on_next": false,
+      "bold_terms": ["Example 9.4"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "184",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "Two-column page; left column read first. The ρgh = ... / ∴ h = 7989 m ≈ 8 km worked lines of Example 9.3's answer are deferred as one equation block. Example 9.4's question box ends complete on this page; its answer begins on the next page."
+}

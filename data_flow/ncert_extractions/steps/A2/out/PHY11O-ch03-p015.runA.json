@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [225, 215, 655, 290],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Relative velocity of B with respect to A = vB – vA= – 40 m s⁻¹ , i.e. the train B appears to A to move with a speed of 40 m s⁻¹ from north to south.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Relative velocity of ground with respect to B = 0 – vB = 25 m s⁻¹.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "In (c), let the velocity of the monkey with respect to ground be vM. Relative velocity of the monkey with respect to A,\nvMA = vM – vA = –18 km h⁻¹ =–5 ms⁻¹. Therefore,\nvM = (15 – 5) m s⁻¹ = 10 m s⁻¹.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "1. An object is said to be in motion if its position changes with time. The position of the object can be specified with reference to a conveniently chosen origin. For motion in a straight line, position to the right of the origin is taken as positive and to the left as negative.\n2. Path length is defined as the total length of the path traversed by an object.\n3. Displacement is the change in position : ∆x = x₂ – x₁. Path length is greater or equal to the magnitude of the displacement between the same points.\n4. An object is said to be in uniform motion in a straight line if its displacement is equal in equal intervals of time. Otherwise, the motion is said to be non-uniform.\n5. Average velocity is the displacement divided by the time interval in which the displacement occurs :",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["motion", "Path length", "Displacement", "uniform motion", "non-uniform", "Average velocity"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [600, 920, 720, 1010],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "On an x-t graph, the average velocity over a time interval is the slope of the line connecting the initial and final positions corresponding to that interval.\n6. Average Speed is the ratio of total path length traversed and the corresponding time interval.\nThe average speed of an object is greater or equal to the magnitude of the average velocity over a given time interval.\n7. Instantaneous velocity or simply velocity is defined as the limit of the average velocity as the time interval ∆t becomes infinitesimally small :",
+      "continues_from_previous": true,
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["Average Speed", "Instantaneous velocity"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [530, 1310, 870, 1400],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "The velocity at a particular instant is equal to the slope of the tangent drawn on position-time graph at that instant.\n8. Average acceleration is the change in velocity divided by the time interval during which the change occurs :",
+      "continues_from_previous": true,
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["Average acceleration"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [530, 1585, 645, 1675],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "9. Instantaneous acceleration is defined as the limit of the average acceleration as the time interval ∆t goes to zero :",
+      "continues_from_previous": true,
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["Instantaneous acceleration"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [530, 1755, 875, 1845],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "The acceleration of an object at a particular time is the slope of the velocity-time graph at that instant of time. For uniform motion, acceleration is zero and the x-t graph is a straight line inclined to the time axis and the v-t graph is a straight line",
+      "continues_from_previous": true,
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MOTION IN A STRAIGHT LINE",
+    "53",
+    "2022-23"
+  ],
+  "note": "Page opens mid worked-example solution (the vA/vB lines continue the previous page's example), so first block is marked as continuing even though previous_page_last_block is null. Subscripts on capital letters (vA, vB, vM, vMA) are written inline as plain letters because Unicode has no subscript capitals; superscript -1 exponents written as ⁻¹. The SUMMARY box is split into box segments around its four display equations, which are deferred as needs_special; the box continues onto the next page mid-sentence (item 9). The blue end-of-example triangle marker is decoration and omitted."
+}

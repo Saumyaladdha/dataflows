@@ -1,0 +1,19 @@
+{"spec": {"title": "Position-time graphs of two objects A and B on common x and t axes", "width": 406, "height": 342, "draw": [
+{"kind": "line", "from": [34.4, 39.5], "to": [393.2, 39.5]},
+{"kind": "line", "from": [384.0, 32.7], "to": [394.9, 39.5]},
+{"kind": "line", "from": [394.9, 39.5], "to": [384.0, 46.3]},
+{"kind": "line", "from": [34.9, 39.3], "to": [34.9, 333.1]},
+{"kind": "line", "from": [28.2, 323.9], "to": [34.9, 334.8]},
+{"kind": "line", "from": [34.9, 334.8], "to": [41.7, 323.9]},
+{"kind": "line", "from": [35.3, 283.8], "to": [50.1, 283.8]},
+{"kind": "line", "from": [35.6, 228.5], "to": [50.4, 228.5]},
+{"kind": "line", "from": [36.1, 41.0], "to": [351.1, 230.9]},
+{"kind": "line", "from": [166.3, 38.6], "to": [265.7, 283.3]},
+{"kind": "label", "text": "x", "italic": true, "at": [21, 315]},
+{"kind": "label", "text": "t", "italic": true, "at": [366, 17]},
+{"kind": "label", "text": "0", "style": "serif", "at": [34.7, 20]},
+{"kind": "label", "text": "Q", "style": "serif", "at": [18.1, 279]},
+{"kind": "label", "text": "P", "style": "serif", "at": [21.3, 225.3]},
+{"kind": "label", "text": "A", "style": "serif", "at": [146.2, 127.3]},
+{"kind": "label", "text": "B", "style": "serif", "at": [215, 106.9]}
+], "angles_claimed": []}, "out_of_scope": false, "unreadable": [], "excluded_text": [], "note": "Line A is printed in blue in the book; drawn in black ink since the figure is not about colour. printed_text was empty: the labels x, t, 0, P, Q, A, B are outlined glyphs in the PDF, read from the image. Coordinates are taken from the PDF vector strokes. Retry: the axis arrowheads are now drawn as their two printed strokes each (as the PDF draws them) instead of arrow:end, so the checker can match them; the axis lines themselves are zero-width/zero-height strokes in the PDF (x=286.98 and y=373.10 on page 12) that the checker does not count as printed, but they are printed and are kept."}

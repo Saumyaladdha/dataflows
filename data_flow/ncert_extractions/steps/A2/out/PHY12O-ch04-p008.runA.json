@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 4.3 What is the radius of the path of an electron (mass 9 × 10⁻³¹ kg and charge 1.6 × 10⁻¹⁹ C) moving at a speed of 3 ×10⁷ m/s in a magnetic field of 6 × 10⁻⁴ T perpendicular to it? What is its frequency? Calculate its energy in keV. ( 1 eV = 1.6 × 10⁻¹⁹ J).",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 4.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Solution Using Eq. (4.5) we find",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 506, 1135, 668],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "HELICAL MOTION OF CHARGED PARTICLES AND AURORA BOREALIS"
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "In polar regions like Alaska and Northern Canada, a splendid display of colours is seen in the sky. The appearance of dancing green pink lights is fascinating, and equally puzzling. An explanation of this natural phenomenon is now found in physics, in terms of what we have studied here.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Consider a charged particle of mass m and charge q, entering a region of magnetic field B with an initial velocity v. Let this velocity have a component vₚ parallel to the magnetic field and a component vₙ normal to it. There is no force on a charged particle in the direction of the field. Hence the particle continues to travel with the velocity vₚ parallel to the field. The normal component vₙ of the particle results in a Lorentz force (vₙ × B) which is perpendicular to both vₙ and B. As seen in Section 4.3.1 the particle thus has a tendency to perform a circular motion in a plane perpendicular to the magnetic field. When this is coupled with the velocity parallel to the field, the resulting trajectory will be a helix along the magnetic field line, as shown in Figure (a) here. Even if the field line bends, the helically moving particle is trapped and guided to move around the field line. Since the Lorentz force is normal to the velocity of each point, the field does no work on the particle and the magnitude of velocity remains the same.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [434, 1347, 1265, 1772],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "During a solar flare, a large number of electrons and protons are ejected from the sun. Some of them get trapped in the earth’s magnetic field and move in helical paths along the field lines. The field lines come closer to each other near the magnetic poles; see figure (b). Hence the density of charges increases near the poles. These particles collide with atoms and molecules of the atmosphere. Excited oxygen atoms emit green light and excited nitrogen atoms emits pink light. This phenomenon is called Aurora Borealis in physics.",
+      "bold_terms": [],
+      "italic_terms": ["Aurora Borealis"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Moving Charges and Magnetism",
+    "139",
+    "EXAMPLE 4.3",
+    "2022-23"
+  ],
+  "note": "Example 4.3 solution working (r, ν, E lines) deferred as one equation block. Figure (a) helix and (b) earth field lines deferred as one figure block. bbox in original 1700x2205 pixels."
+}

@@ -1,0 +1,87 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "that the acceleration is nonuniform over the period 0 s to 10 s. It is zero between 10 s and 18 s and is constant with value –12 m s⁻² between 18 s and 20 s. When the acceleration is uniform, obviously, it equals the average acceleration over that period.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Since velocity is a quantity having both magnitude and direction, a change in velocity may involve either or both of these factors. Acceleration, therefore, may result from a change in speed (magnitude), a change in direction or changes in both. Like velocity, acceleration can also be positive, negative or zero. Position-time graphs for motion with positive, negative and zero acceleration are shown in Figs. 3.9 (a), (b) and (c), respectively. Note that the graph curves upward for positive acceleration; downward for negative acceleration and it is a straight line for zero acceleration. As an exercise, identify in Fig. 3.3, the regions of the curve that correspond to these three cases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Although acceleration can vary with time, our study in this chapter will be restricted to motion with constant acceleration. In this case, the average acceleration equals the constant value of acceleration during the interval. If the velocity of an object is vₒ at t = 0 and v at time t, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [387, 1199, 938, 1272],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [300, 1313, 916, 1559],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 3.9 Position-time graph for motion with (a) positive acceleration; (b) negative acceleration, and (c) zero acceleration."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Let us see how velocity-time graph looks like for some simple cases. Fig. 3.10 shows velocity-time graph for motion with constant acceleration for the following cases :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "list",
+      "text": "(a) An object is moving in a positive direction with a positive acceleration, for example the motion of the car in Fig. 3.3 between t = 0 s and t = 10 s.\n(b) An object is moving in positive direction with a negative acceleration, for example, motion of the car in Fig 3.3 between t = 18 s and 20 s.\n(c) An object is moving in negative direction with a negative acceleration, for example the motion of a car moving from O in Fig. 3.1 in negative x-direction with increasing speed.\n(d) An object is moving in positive direction till time t₁, and then turns back with the same negative acceleration, for example the motion of a car from point O to point Q in Fig. 3.1 till time t₁ with decreasing speed and turning back and moving with the same negative acceleration.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "An interesting feature of a velocity-time graph for any moving object is that the area under the curve represents the displacement over a given time interval. A general proof of this",
+      "continues_on_next": true,
+      "bold_terms": ["the area under the curve represents the displacement over a given time interval"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1003, 932, 1603, 1586],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "Fig. 3.10 Velocity–time graph for motions with constant acceleration. (a) Motion in positive direction with positive acceleration, (b) Motion in positive direction with negative acceleration, (c) Motion in negative direction with negative acceleration, (d) Motion of an object with negative acceleration that changes direction at time t₁. Between times 0 to t₁, its moves in positive x - direction and between t₁ and t₂ it moves in the opposite direction."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "46",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Two-column page. Page opens mid-sentence ('that the acceleration is nonuniform...') although previous_page_last_block is null; the page ends mid-sentence in block 9 ('A general proof of this'), which runs on to the next page. The reprint stamp printed on this page is '2022-23' (not 2024-25). In block 3 the page prints v with a subscript letter o ('vₒ'), while equation (3.6) uses subscript zero; transcribed as printed. The (a)-(d) list starts at the foot of the left column and continues at the top of the right column; kept as one list block. Equation (3.6) and Figs. 3.9 and 3.10 deferred to the special transcriber; bboxes are in original image pixels (1825x2182)."
+}

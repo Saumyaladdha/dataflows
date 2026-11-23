@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [245, 218, 839, 256], "text": ""},
+    {"n": 2, "kind": "paragraph", "text": "Eq. (7.43) is similar to Newton’s second law for linear motion expressed symbolically as", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [249, 322, 354, 354], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "Just as force produces acceleration, torque produces angular acceleration in a body. The angular acceleration is directly proportional to the applied torque and is inversely proportional to the moment of inertia of the body. In this respect, Eq.(7.43) can be called Newton’s second law for rotational motion about a fixed axis.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "box", "text": "Example 7.15 A cord of negligible mass is wound round the rim of a fly wheel of mass 20 kg and radius 20 cm. A steady pull of 25 N is applied on the cord as shown in Fig. 7.35. The flywheel is mounted on a horizontal axle with frictionless bearings.\n(a) Compute the angular acceleration of the wheel.\n(b) Find the work done by the pull, when 2m of the cord is unwound.\n(c) Find also the kinetic energy of the wheel at this point. Assume that the wheel starts from rest.\n(d) Compare answers to parts (b) and (c).", "bold_terms": ["Example 7.15"], "italic_terms": []},
+    {"n": 6, "kind": "heading", "text": "Answer"},
+    {"n": 7, "kind": "figure", "needs_special": true, "bbox": [365, 1221, 698, 1711], "text": ""},
+    {"n": 8, "kind": "figure_caption", "text": "Fig. 7.35"},
+    {"n": 9, "kind": "paragraph", "text": "(a) We use I α = τ\nthe torque τ = F R\n= 25 × 0.20 Nm (as R = 0.20m)\n= 5.0 Nm", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "I = Moment of inertia of flywheel about its axis", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [932, 262, 1308, 427], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "α = angular acceleration\n= 5.0 N m/0.4 kg m² = 12.5 s⁻²", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "(b) Work done by the pull unwinding 2m of the cord\n= 25 N × 2m = 50 J", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "(c) Let ω be the final angular velocity. The kinetic energy gained =", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [937, 643, 1363, 714], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "since the wheel starts from rest. Now,", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [937, 763, 1243, 801], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "The angular displacement θ = length of unwound string / radius of wheel\n= 2m/0.2 m = 10 rad", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [937, 921, 1395, 965], "text": ""},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [937, 981, 1384, 1046], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "(d) The answers are the same, i.e. the kinetic energy gained by the wheel = work done by the force. There is no loss of energy due to friction.", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "heading", "text": "7.13 ANGULAR MOMENTUM IN CASE OF ROTATION ABOUT A FIXED AXIS"},
+    {"n": 23, "kind": "paragraph", "text": "We have studied in section 7.7, the angular momentum of a system of particles. We already know from there that the time rate of total angular momentum of a system of particles about a point is equal to the total external torque on the system taken about the same point. When the total external torque is zero, the total angular momentum of the system is conserved.", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "paragraph", "text": "We now wish to study the angular momentum in the special case of rotation about a fixed axis. The general expression for the total angular momentum of the system of n particles is", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [937, 1668, 1521, 1739], "text": ""},
+    {"n": 26, "kind": "paragraph", "text": "We first consider the angular momentum of a typical particle of the rotating rigid body. We then sum up the contributions of individual particles to get L of the whole body.", "bold_terms": [], "italic_terms": []},
+    {"n": 27, "kind": "paragraph", "text": "For a typical particle l = r × p. As seen in the last section r = OP = OC + CP [Fig. 7.17(b)]. With", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "171",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, so continuation of the opening equation (7.43) from page 30 could not be judged; it is a complete numbered equation and is marked false. Fractional/stacked expressions in the Answer (MR²/2 = 20.0×(0.2)²/2 = 0.4 kg m², ½Iω², ω² = ω₀² + 2αθ, ω² = 250 (rad/s)², ∴ K.E. gained = ½×0.4×250 = 50 J) and equations (7.43), F = ma, (7.25b) are deferred to A2S. The K.E. gained line is missing from the text layer. Bold vector symbols (L, r, p, OP, OC, CP) and italic scalars are not recorded as terms."
+}

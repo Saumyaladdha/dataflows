@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "In practice, the ball does come to a stop after moving a finite distance on the horizontal plane, because of the opposing force of friction which can never be totally eliminated. However, if there were no friction, the ball would continue to move with a constant velocity on the horizontal plane.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Galileo thus, arrived at a new insight on motion that had eluded Aristotle and those who followed him. The state of rest and the state of uniform linear motion (motion with constant velocity) are equivalent. In both cases, there is no net force acting on the body. It is incorrect to assume that a net force is needed to keep a body in uniform motion. To maintain a body in uniform motion, we need to apply an external force to ecounter the frictional force, so that the two forces sum up to zero net external force.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "To summarise, if the net external force is zero, a body at rest continues to remain at rest and a body in motion continues to move with a uniform velocity. This property of the body is called inertia. Inertia means ‘resistance to change’. A body does not change its state of rest or uniform motion, unless an external force compels it to change that state.",
+      "bold_terms": ["‘resistance to change’"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "5.4 NEWTON’S FIRST LAW OF MOTION"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Galileo’s simple, but revolutionary ideas dethroned Aristotelian mechanics. A new mechanics had to be developed. This task was accomplished almost single-handedly by Isaac Newton, one of the greatest scientists of all times.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Newton built on Galileo’s ideas and laid the foundation of mechanics in terms of three laws of motion that go by his name. Galileo’s law of inertia was his starting point which he formulated as the first law of motion:",
+      "bold_terms": ["first law of motion"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Every body continues to be in its state of rest or of uniform motion in a straight line unless compelled by some external force to act otherwise.",
+      "bold_terms": ["Every body continues to be in its state of rest or of uniform motion in a straight line unless compelled by some external force to act otherwise."],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The state of rest or uniform linear motion both imply zero acceleration. The first law of motion can, therefore, be simply expressed as:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "If the net external force on a body is zero, its acceleration is zero. Acceleration can be non zero only if there is a net external force on the body.",
+      "bold_terms": ["If the net external force on a body is zero, its acceleration is zero. Acceleration can be non zero only if there is a net external force on the body."],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Two kinds of situations are encountered in the application of this law in practice. In some examples, we know that the net external force on the object is zero. In that case we can conclude that the acceleration of the object is zero. For example, a spaceship out in interstellar space, far from all other objects and with all its rockets turned off, has no net external force acting on it. Its acceleration, according to the first law, must be zero. If it is in motion, it must continue to move with a uniform velocity.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Ideas on Motion in Ancient Indian Science\nAncient Indian thinkers had arrived at an elaborate system of ideas on motion. Force, the cause of motion, was thought to be of different kinds : force due to continuous pressure (nodan), as the force of wind on a sailing vessel; impact (abhighat), as when a potter’s rod strikes the wheel; persistent tendency (sanskara) to move in a straight line(vega) or restoration of shape in an elastic body; transmitted force by a string, rod, etc. The notion of (vega) in the Vaisesika theory of motion perhaps comes closest to the concept of inertia. Vega, the tendency to move in a straight line, was thought to be opposed by contact with objects including atmosphere, a parallel to the ideas of friction and air resistance. It was correctly summarised that the different kinds of motion (translational, rotational and vibrational) of an extended body arise from only the translational motion of its constituent particles. A falling leaf in the wind may have downward motion as a whole (patan) and also rotational and vibrational motion (bhraman, spandan), but each particle of the leaf at an instant only has a definite (small) displacement. There was considerable focus in Indian thought on measurement of motion and units of length and time. It was known that the position of a particle in space can be indicated by distance measured along three axes. Bhaskara (1150 A.D.) had introduced the concept of ‘instantaneous motion’ (tatkaliki gati), which anticipated the modern notion of instantaneous velocity using Differential Calculus. The difference between a wave and a current (of water) was clearly understood; a current is a motion of particles of water under gravity and fluidity while a wave results from the transmission of vibrations of water particles.",
+      "bold_terms": [],
+      "italic_terms": ["tatkaliki gati"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "LAWS OF MOTION",
+    "91",
+    "2022-23"
+  ],
+  "note": "Two-column page with a full-width box ('Ideas on Motion in Ancient Indian Science') set across the middle. Block 2 runs from the left column above the box to the left column below it ('...there is' / 'no net force...'), and block 5 runs from the bottom of the left column to the top of the right column; each is kept as one paragraph. The box is placed last as its own block. 'ecounter' is a misprint on the page, kept as printed. Previous page last block was not provided; page opens with an indented new paragraph."
+}

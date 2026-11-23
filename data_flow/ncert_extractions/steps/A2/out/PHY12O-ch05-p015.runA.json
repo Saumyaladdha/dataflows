@@ -1,0 +1,105 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "0°41′ E at Delhi and 0°58′ W at Mumbai. Thus, at both these places a magnetic needle shows the true north quite accurately.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "There is one more quantity of interest. If a magnetic needle is perfectly balanced about a horizontal axis so that it can swing in a plane of the magnetic meridian, the needle would make an angle with the horizontal (Fig. 5.10). This is known as the angle of dip (also known as inclination). Thus, dip is the angle that the total magnetic field BE of the earth makes with the surface of the earth. Figure 5.11 shows the magnetic meridian plane at a point P on the surface of the earth. The plane is a section through the earth. The total magnetic field at P can be resolved into a horizontal component HE and a vertical component ZE. The angle that BE makes with HE is the angle of dip, I.",
+      "bold_terms": [],
+      "italic_terms": ["angle of dip", "inclination"]
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [232, 862, 641, 1298],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.10 The circle is a section through the earth containing the magnetic meridian. The angle between BE and the horizontal component HE is the angle of dip.",
+      "bold_terms": ["FIGURE 5.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [762, 685, 1149, 1304],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.11 The earth’s magnetic field, BE, its horizontal and vertical components, HE and ZE. Also shown are the declination, D and the inclination or angle of dip, I.",
+      "bold_terms": ["FIGURE 5.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In most of the northern hemisphere, the north pole of the dip needle tilts downwards. Likewise in most of the southern hemisphere, the south pole of the dip needle tilts downwards.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "To describe the magnetic field of the earth at a point on its surface, we need to specify three quantities, viz., the declination D, the angle of dip or the inclination I and the horizontal component of the earth’s field HE. These are known as the element of the earth’s magnetic field.",
+      "bold_terms": [],
+      "italic_terms": ["element of the earth’s magnetic field"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Representing the verticle component by ZE, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1845, 1171, 1886],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1888, 1171, 1930],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "which gives,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 1975, 1171, 2068],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "187",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 15; the page plainly opens mid-sentence with the declination values (\"0°41′ E at Delhi ...\"), so the first block is flagged as continuing from the previous page. The page prints a subscript capital E on B, H and Z (B_E, H_E, Z_E); Unicode has no subscript capital E, so these are kept as the text layer's BE/HE/ZE. Equations 5.10(a), 5.10(b) and 5.10(c) are deferred. The running header \"Magnetism and Matter\" is printed over two lines and is listed as its two printed lines."
+}

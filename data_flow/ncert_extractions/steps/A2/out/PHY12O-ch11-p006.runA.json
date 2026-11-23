@@ -1,0 +1,79 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "polarity is reversed, the electrons are repelled and only the sufficiently energetic electrons are able to reach the collector A. The photocurrent is found to decrease rapidly until it drops to zero at a certain sharply defined, critical value of the negative potential V₀ on the plate A. For a particular frequency of incident radiation, the minimum negative (retarding) potential V₀ given to the plate A for which the photocurrent stops or becomes zero is called the cut-off or stopping potential.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["the minimum negative (retarding) potential V₀ given to the plate A for which the photocurrent stops or becomes zero is called the cut-off or stopping potential"]
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [818, 305, 1510, 850],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 11.3 Variation of photocurrent with collector plate potential for different intensity of incident radiation."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The interpretation of the observation in terms of photoelectrons is straightforward. All the photoelectrons emitted from the metal do not have the same energy. Photoelectric current is zero when the stopping potential is sufficient to repel even the most energetic photoelectrons, with the maximum kinetic energy (Kₘₐₓ), so that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1008, 1183, 1057],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "We can now repeat this experiment with incident radiation of the same frequency but of higher intensity I₂ and I₃ (I₃ > I₂ > I₁). We note that the saturation currents are now found to be at higher values. This shows that more electrons are being emitted per second, proportional to the intensity of incident radiation. But the stopping potential remains the same as that for the incident radiation of intensity I₁, as shown graphically in Fig. 11.3. Thus, for a given frequency of the incident radiation, the stopping potential is independent of its intensity. In other words, the maximum kinetic energy of photoelectrons depends on the light source and the emitter plate material, but is independent of intensity of incident radiation.",
+      "bold_terms": [],
+      "italic_terms": ["for a given frequency of the incident radiation, the stopping potential is independent of its intensity"]
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "11.4.3 Effect of frequency of incident radiation on stopping potential"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We now study the relation between the frequency ν of the incident radiation and the stopping potential V₀. We suitably adjust the same intensity of light radiation at various frequencies and study the variation of photocurrent with collector plate potential. The resulting variation is shown in Fig. 11.4. We obtain different values of stopping potential but the same value of the saturation current for incident radiation of different frequencies. The energy of the emitted electrons depends on the frequency of the incident radiations. The stopping potential is more negative for higher frequencies of incident radiation. Note from",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [834, 1542, 1499, 1902],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 11.4 Variation of photoelectric current with collector plate potential for different frequencies of incident radiation."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "391",
+    "Dual Nature of Radiation",
+    "and Matter",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 6; the page visibly opens mid-sentence ('polarity is reversed, ...'), so first_block_continues_from_previous is true. Watermark 'not to be republished / © NCERT' ignored. Equation (11.1) Kmax = e V0 and Figures 11.3/11.4 deferred to the special transcriber."
+}

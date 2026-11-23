@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [661, 241, 1187, 566],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 10.24"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "10.19 What is the pressure inside the drop of mercury of radius 3.00 mm at room temperature ? Surface tension of mercury at that temperature (20 °C) is 4.65 × 10⁻¹ N m⁻¹. The atmospheric pressure is 1.01 × 10⁵ Pa. Also give the excess pressure inside the drop."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "10.20 What is the excess pressure inside a bubble of soap solution of radius 5.00 mm, given that the surface tension of soap solution at the temperature (20 °C) is 2.50 × 10⁻² N m⁻¹ ? If an air bubble of the same dimension were formed at depth of 40.0 cm inside a container containing the soap solution (of relative density 1.20), what would be the pressure inside the bubble ? (1 atmospheric pressure is 1.01 × 10⁵ Pa)."
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "Additional Exercises"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "10.21 A tank with a square base of area 1.0 m² is divided by a vertical partition in the middle. The bottom of the partition has a small-hinged door of area 20 cm². The tank is filled with water in one compartment, and an acid (of relative density 1.7) in the other, both to a height of 4.0 m. compute the force necessary to keep the door close."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "10.22 A manometer reads the pressure of a gas in an enclosure as shown in Fig. 10.25 (a) When a pump removes some of the gas, the manometer reads as in Fig. 10.25 (b) The liquid used in the manometers is mercury and the atmospheric pressure is 76 cm of mercury.\n(a) Give the absolute and gauge pressure of the gas in the enclosure for cases (a) and (b), in units of cm of mercury.\n(b) How would the levels change in case (b) if 13.6 cm of water (immiscible with mercury) are poured into the right limb of the manometer ? (Ignore the small change in the volume of the gas)."
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [644, 1378, 1165, 1781],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "Fig. 10.25"
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "10.23 Two vessels have the same base area but different shapes. The first vessel takes twice the volume of water that the second vessel requires to fill upto a particular common height. Is the force exerted by the water on the base of the vessel the same in the two cases ? If so, why do the vessels filled with water to that same height give different readings on a weighing scale ?"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "274",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercises page. Fig. 10.24 at top belongs to exercise 10.18 on the previous page; it is deferred as a figure with its caption as its own block. previous_page_last_block was null although this is page 25, so the first-block continuation was judged from the image: the page opens with a figure, not mid-sentence."
+}

@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [205, 290, 400, 345], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "where nl is the total number of turns. Thus, the self-inductance is,", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [205, 400, 1175, 545], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "If we fill the inside of the solenoid with a material of relative permeability µᵣ (for example soft iron, which has a high value of relative permeability), then,", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [205, 670, 1175, 725], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "The self-inductance of the coil depends on its geometry and on the permeability of the medium.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "The self-induced emf is also called the back emf as it opposes any change in the current in a circuit. Physically, the self-inductance plays the role of inertia. It is the electromagnetic analogue of mass in mechanics. So, work needs to be done against the back emf (ε) in establishing the current. This work done is stored as magnetic potential energy. For the current I at an instant in a circuit, the rate of work done is", "bold_terms": [], "italic_terms": ["back emf", "self-inductance plays the role of inertia"]},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [205, 1045, 380, 1130], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "If we ignore the resistive losses and consider only inductive effect, then using Eq. (6.16),", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [205, 1220, 410, 1305], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "Total amount of work done in establishing the current I is", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [205, 1355, 495, 1450], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "Thus, the energy required to build up the current I is,", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [205, 1510, 1175, 1600], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "This expression reminds us of mv²/2 for the (mechanical) kinetic energy of a particle of mass m, and shows that L is analogous to m (i.e., L is electrical inertia and opposes growth and decay of current in the circuit).", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "paragraph", "text": "Consider the general case of currents flowing simultaneously in two nearby coils. The flux linked with one coil will be the sum of two fluxes which exist independently. Equation (6.9) would be modified into", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [205, 1820, 525, 1885], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "where M₁₁ represents inductance due to the same coil.", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "paragraph", "text": "Therefore, using Faraday’s law,", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [205, 1960, 545, 2060], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "223",
+    "2022-23"
+  ],
+  "note": "Page opens mid-derivation with the equation line '= µ0n²AlI' (continuation of the solenoid self-inductance derivation from the previous page), so first block is marked as continuing although previous_page_last_block was null. All displayed equations deferred to A2S. Inline symbols nl, ε, I, L, m are italic scalar symbols and are not listed as italic_terms."
+}

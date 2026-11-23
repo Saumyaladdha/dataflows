@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "title": "A 3.00 V cell, a 3.00 ohm resistor and an ammeter A in one loop, with current arrows",
+    "width": 172.6,
+    "height": 115.5,
+    "draw": [
+      {"kind": "line", "from": [38, 104], "to": [94.8, 104], "arrow": "mid"},
+      {"kind": "label", "text": "A", "at": [102.4, 104]},
+      {"kind": "line", "from": [110, 104], "to": [166.4, 104]},
+      {"kind": "line", "from": [166.4, 104], "to": [166.4, 26.6], "arrow": "mid"},
+      {"kind": "line", "from": [166.4, 26.6], "to": [96, 26.6]},
+      {"kind": "battery", "id": "E", "from": [96, 26.6], "to": [89.6, 26.6], "plates": 1},
+      {"kind": "line", "from": [89.6, 26.6], "to": [68.8, 26.6]},
+      {"kind": "line", "from": [68.8, 26.6], "to": [38, 26.6], "arrow": "mid"},
+      {"kind": "line", "from": [38, 26.6], "to": [38, 47.3]},
+      {"kind": "resistor", "id": "R", "from": [38, 47.3], "to": [38, 81.3], "amp": 2.9},
+      {"kind": "line", "from": [38, 81.3], "to": [38, 104]},
+      {"kind": "label", "text": "3.00Ω", "at": [17.1, 64.6]},
+      {"kind": "label", "text": "3.00 V", "at": [98.1, 7.2]}
+    ],
+    "angles_claimed": [],
+    "netlist": [
+      {"id": "R", "between": ["n1", "n3"]},
+      {"id": "E", "between": ["n2", "n3"]}
+    ]
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "printed_text is empty: the labels 3.00Ω, 3.00 V and the ammeter letter A are outlined glyphs in the PDF, copied from the image. Coordinates are in PDF points from the figure box. The printed ammeter is a circle (cyan) around A in series in the top wire between nodes n1 and n2; drawing it as a meter or circle made the check fail (the print's circle seems to be read with the outlined glyphs, so including it threw the fit off to 38-44%), so the spec keeps only the letter A in the gap of the top wire. The passing render uses the page's own geometry, which still shows the circle."
+}

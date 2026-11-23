@@ -1,0 +1,87 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Fig. 10.15 indicates that the intensity has a central maximum at θ = 0 and other secondary maxima at θ ≈ (n+1/2) λ/a, and has minima (zero intensity) at θ ≈ nλ/a, n = ±1, ±2, ±3, .... It is easy to see why it has minima at these values of angle. Consider first the angle θ where the path difference aθ is λ. Then,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [820, 306, 1465, 678],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.15 The geometry of path differences for diffraction by a single slit."
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 639, 792, 678],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Now, divide the slit into two equal halves LM and MN each of size a/2. For every point M₁ in LM, there is a point M₂ in MN such that M₁M₂ = a/2. The path difference between M₁ and M₂ at P = M₂P – M₁P = θ a/2 = λ/2 for the angle chosen. This means that the contributions from M₁ and M₂ are 180° out of phase and cancel in the direction θ = λ/a. Contributions from the two halves of the slit LM and MN, therefore, cancel each other. Equation (10.22) gives the angle at which the intensity falls to zero. One can similarly show that the intensity is zero for θ = nλ/a, with n being any integer (except zero!). Notice that the angular size of the central maximum increases when the slit width a decreases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "It is also easy to see why there are maxima at θ = (n + 1/2) λ/a and why they go on becoming weaker and weaker with increasing n. Consider an angle θ = 3λ/2a which is midway between two of the dark fringes. Divide the slit into three equal parts. If we take the first two thirds of the slit, the path difference between the two ends would be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 1388, 984, 1465],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The first two-thirds of the slit can therefore be divided into two halves which have a λ/2 path difference. The contributions of these two halves cancel in the same manner as described earlier. Only the remaining one-third of the slit contributes to the intensity at a point between the two minima. Clearly, this will be much weaker than the central maximum (where the entire slit contributes in phase). One can similarly show that there are maxima at (n + 1/2) λ/a with n = 2, 3, etc. These become weaker with increasing n, since only one-fifth, one-seventh, etc., of the slit contributes in these cases. The photograph and intensity pattern corresponding to it is shown in Fig. 10.16.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1011, 1410, 1497, 1880],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.16 Intensity distribution and photograph of fringes due to diffraction at single slit."
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "There has been prolonged discussion about difference between intereference and diffraction among scientists since the discovery of these phenomena. In this context, it is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "369",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 19; the page opens with a fresh sentence (\"Fig. 10.15 indicates...\") so no continuation is flagged. Equations (10.22) and (10.23) deferred because the text layer scrambles them. 'intereference' is the book's own misprint, kept as printed."
+}

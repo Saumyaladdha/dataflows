@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "where φ  is the equilibrium deflection and k the torsion constant of the spring.\n11. An electron moving around the central nucleus has a magnetic moment µₗ given by:",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [625, 465, 765, 545],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "where l is the magnitude of the angular momentum of the circulating electron about the central nucleus. The smallest value of µₗ is called the Bohr magneton µB and it is  µB = 9.27×10⁻²⁴ J/T\n12. A moving coil galvanometer can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [230, 830, 1540, 1182],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "POINTS TO PONDER"
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "1. Electrostatic field lines originate at a positive charge and terminate at a negative charge or fade at infinity. Magnetic field lines always form closed loops.\n2. The discussion in this Chapter holds only for steady currents which do not vary with time.\nWhen currents vary with time Newton’s third law is valid only if momentum carried by the electromagnetic field is taken into account.\n3. Recall the expression for the Lorentz force,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [605, 1590, 830, 1640],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "This velocity dependent force has occupied the attention of some of the greatest scientific thinkers. If one switches to a frame with instantaneous velocity v, the magnetic part of the force vanishes. The motion of the charged particle is then explained by arguing that there exists an appropriate electric field in the new frame. We shall not discuss the details of this mechanism. However, we stress that the resolution of this paradox implies that electricity and magnetism are linked phenomena (electromagnetism) and that the Lorentz force expression does not imply a universal preferred frame of reference in nature.\n4. Ampere’s Circuital law is not independent of the Biot-Savart law. It can be derived from the Biot-Savart law. Its relationship to the Biot-Savart law is similar to the relationship between Gauss’s law and Coulomb’s law.",
+      "bold_terms": [],
+      "italic_terms": ["electromagnetism", "does not"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "168",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-box (tail of SUMMARY item 10, 'where φ is the equilibrium deflection...'), so the first block is marked as continuing. The Bohr magneton subscript B has no Unicode subscript form and is written plain as 'µB'. POINTS TO PONDER ends after item 4 at the page foot; it is assumed to continue on the next page. Bold 'v' in item 3 is vector notation and is not listed in bold_terms."
+}

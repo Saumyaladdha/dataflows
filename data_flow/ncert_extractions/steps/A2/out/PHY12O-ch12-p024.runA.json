@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "12.14 Classically, an electron can be in any orbit around the nucleus of an atom. Then what determines the typical atomic size? Why is an atom not, say, thousand times bigger than its typical size? The question had greatly puzzled Bohr before he arrived at his famous model of the atom that you have learnt in the text. To simulate what he might well have done before his discovery, let us play as follows with the basic constants of nature and see if we can get a quantity with the dimensions of length that is roughly equal to the known size of an atom (~ 10⁻¹⁰m).\n(a) Construct a quantity with the dimensions of length from the fundamental constants e, mₑ, and c. Determine its numerical value.\n(b) You will find that the length obtained in (a) is many orders of magnitude smaller than the atomic dimensions. Further, it involves c. But energies of atoms are mostly in non-relativistic domain where c is not expected to play any role. This is what may have suggested Bohr to discard c and look for ‘something else’ to get the right atomic size. Now, the Planck’s constant h had already made its appearance elsewhere. Bohr’s great insight lay in recognising that h, mₑ, and e will yield the right atomic size. Construct a quantity with the dimension of length from h, me, and e and confirm that its numerical value has indeed the correct order of magnitude.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "12.15 The total energy of an electron in the first excited state of the hydrogen atom is about –3.4 eV.\n(a) What is the kinetic energy of the electron in this state?\n(b) What is the potential energy of the electron in this state?\n(c) Which of the answers above would change if the choice of the zero of potential energy is changed?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "12.16 If Bohr’s quantisation postulate (angular momentum = nh/2π) is a basic law of nature, it should be equally valid for the case of planetary motion also. Why then do we never speak of quantisation of orbits of planets around the sun?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "12.17 Obtain the first Bohr’s radius and the ground state energy of a muonic hydrogen atom [i.e., an atom in which a negatively charged muon (µ⁻) of mass about 207mₑ orbits around a proton].",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": ["muonic hydrogen atom"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Atoms",
+    "437",
+    "2022-23"
+  ],
+  "note": "Exercises page (12.14-12.17), one question block each with sub-parts on their own lines. Subscript e restored as mₑ where the image prints it subscripted; in 12.14(b) the second-to-last 'me' (\"from h, me, and e\") is printed without a subscript and is kept as printed. Superscripts restored from image: 10⁻¹⁰m, µ⁻."
+}

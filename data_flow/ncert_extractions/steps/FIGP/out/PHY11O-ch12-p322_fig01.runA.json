@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "title": "P-V diagram: D (2.0, 600) to E (5.0, 300) to F (2.0, 300) and back to D",
+    "width": 485,
+    "height": 525,
+    "draw": [
+      {"kind": "line", "from": [105, 147], "to": [105, 515], "arrow": "end"},
+      {"kind": "line", "from": [105, 147], "to": [458, 147], "arrow": "end"},
+      {"kind": "line", "from": [105, 487], "to": [243, 487]},
+      {"kind": "line", "from": [243, 487], "to": [450, 317], "arrow": "mid"},
+      {"kind": "line", "from": [450, 317], "to": [243, 317], "arrow": "mid"},
+      {"kind": "line", "from": [243, 317], "to": [243, 487], "arrow": "mid"},
+      {"kind": "line", "from": [105, 317], "to": [243, 317], "dashed": true},
+      {"kind": "line", "from": [243, 147], "to": [243, 317], "dashed": true},
+      {"kind": "line", "from": [450, 147], "to": [450, 317], "dashed": true},
+      {"kind": "line", "from": [370, 120], "to": [440, 120], "arrow": "end"},
+      {"kind": "line", "from": [22, 425], "to": [22, 495], "arrow": "end"},
+      {"kind": "label", "text": "D", "at": [264, 485]},
+      {"kind": "label", "text": "E", "at": [464, 300]},
+      {"kind": "label", "text": "F", "at": [258, 300]},
+      {"kind": "label", "text": "600", "at": [65, 487]},
+      {"kind": "label", "text": "300", "at": [65, 317]},
+      {"kind": "label", "text": "0", "at": [97, 125]},
+      {"kind": "label", "text": "2.0", "at": [243, 125]},
+      {"kind": "label", "text": "5.0", "at": [450, 125]},
+      {"kind": "label", "text": "Volume,", "at": [256, 120]},
+      {"kind": "label", "text": "V", "italic": true, "at": [302, 120]},
+      {"kind": "label", "text": "(m", "sup": "3", "at": [330, 120]},
+      {"kind": "label", "text": ")", "at": [360, 120]},
+      {"kind": "label", "text": "Pressure,", "at": [22, 270]},
+      {"kind": "label", "text": "P", "italic": true, "at": [22, 320]},
+      {"kind": "label", "text": "(N/m", "sup": "2", "at": [22, 370]},
+      {"kind": "label", "text": ")", "at": [22, 405]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty: the figure's words are outlined glyphs in the PDF, so labels were copied from the image. D (2.0 m3, 600 N/m2), E (5.0 m3, 300 N/m2), F (2.0 m3, 300 N/m2) placed on a common scale (69 units per m3, 170 units per 300 N/m2, origin at (105,147)). Arrows mid-segment on D->E, E->F and F->D as printed; guides to the axes are dotted. The y-axis title 'Pressure, P (N/m2)' is printed rotated 90 degrees reading upward; the spec has no rotation so its runs are stacked bottom-to-top at the left edge."
+}

@@ -1,0 +1,37 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [250, 212, 779, 528], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig. 6.3 (a) The shaded rectangle represents the work done by the varying force F(x), over the small displacement ∆x, ∆W = F(x) ∆x. (b) adding the areas of all the rectangles we find that for ∆x → 0, the area under the curve is exactly equal to the work done by F(x)."},
+    {"n": 3, "kind": "box", "text": "Example 6.5 A woman pushes a trunk on a railway platform which has a rough surface. She applies a force of 100 N over a distance of 10 m. Thereafter, she gets progressively tired and her applied force reduces linearly with distance to 50 N. The total distance through which the trunk has been moved is 20 m. Plot the force applied by the woman and the frictional force, which is 50 N versus displacement. Calculate the work done by the two forces over 20 m.", "bold_terms": ["Example 6.5"], "italic_terms": []},
+    {"n": 4, "kind": "paragraph", "text": "Answer", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 5, "kind": "figure", "needs_special": true, "bbox": [305, 1122, 811, 1378], "text": ""},
+    {"n": 6, "kind": "figure_caption", "text": "Fig. 6.4 Plot of the force F applied by the woman and the opposing frictional force f versus displacement."},
+    {"n": 7, "kind": "paragraph", "text": "The plot of the applied force is shown in Fig. 6.4. At x = 20 m, F = 50 N (≠ 0). We are given that the frictional force f is |f|= 50 N. It opposes motion and acts in a direction opposite to F. It is therefore, shown on the negative side of the force axis.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "The work done by the woman is", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [234, 1742, 815, 1955], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "The work done by the frictional force is", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [920, 256, 1356, 354], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "The area on the negative side of the force axis has a negative sign.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "heading", "text": "6.6 THE WORK-ENERGY THEOREM FOR A VARIABLE FORCE"},
+    {"n": 14, "kind": "paragraph", "text": "We are now familiar with the concepts of work and kinetic energy to prove the work-energy theorem for a variable force. We confine ourselves to one dimension. The time rate of change of kinetic energy is", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [964, 697, 1481, 991], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "Thus", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [986, 1015, 1130, 1060], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "Integrating from the initial position (xᵢ) to final position ( x_f ), we have", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [969, 1149, 1166, 1240], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "where, Kᵢ and K_f are the initial and final kinetic energies corresponding to xᵢ and x_f.", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [888, 1340, 1525, 1432], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "From Eq. (6.7), it follows that", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [969, 1485, 1525, 1527], "text": ""},
+    {"n": 24, "kind": "paragraph", "text": "Thus, the WE theorem is proved for a variable force.", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "paragraph", "text": "While the WE theorem is useful in a variety of problems, it does not, in general, incorporate the complete dynamical information of Newton’s second law. It is an integral form of Newton’s second law. Newton’s second law is a relation between acceleration and force at any instant of time. Work-energy theorem involves an integral over an interval of time. In this sense, the temporal (time) information contained in the statement of Newton’s second law is ‘integrated over’ and is", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "119",
+    "2022-23"
+  ],
+  "note": "Page opens with panel (b) of Fig. 6.3, whose panel (a) is presumably on the previous page; previous_page_last_block was null, so the first block is not marked as continuing. The W_F and W_f working lines (subscript capital F / subscript f have no Unicode subscript form) are deferred as equations. In prose, subscript f is written as _f (no Unicode subscript f exists); subscript i as ᵢ. The 'or' before Eq. (6.8a) is inside that equation's bbox."
+}

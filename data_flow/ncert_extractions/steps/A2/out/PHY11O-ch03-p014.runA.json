@@ -1,0 +1,91 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [327, 218, 905, 621],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 3.16 Position-time graphs of two objects with equal velocities."
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [303, 703, 937, 752],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Now we consider some special cases :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "(a) If vB = vA, vB – vA = 0. Then, from Eq. (3.13), xB (t) – xA (t) = xB (0) – xA (0). Therefore, the two objects stay at a constant distance (xB (0) – xA (0)) apart, and their position–time graphs are straight lines parallel to each other as shown in Fig. 3.16. The relative velocity vAB or vBA is zero in this case.\n(b) If vA > vB, vB – vA is negative. One graph is steeper than the other and they meet at a common point. For example, suppose vA = 20 m s⁻¹ and xA (0) = 10 m; and vB = 10 m s⁻¹, xB (0) = 40 m; then the time at which they meet is t = 3 s (Fig. 3.17). At this instant they are both at a position xA (t) = xB (t) = 70 m. Thus, object A overtakes object B at this time. In this case, vBA = 10 m s⁻¹ – 20 m s⁻¹ = – 10 m s⁻¹=– vAB.\n(c) Suppose vA and vB are of opposite signs. For example, if in the above example object A is moving with 20 m s⁻¹ starting at xA(0) = 10 m and object B is moving with – 10 m s⁻¹ starting at xB (0) = 40 m, the two objects meet at t = 1 s (Fig. 3.18). The velocity of B relative to A, vBA = [–10 – (20)] m s⁻¹ = –30 m s⁻¹ = – vAB. In this case, the magnitude of vBA or vAB ( = 30 m s⁻¹) is greater than the magnitude of velocity of A or that of B. If the objects under consideration are two trains, then for a person sitting on either of the two, the other train seems to go very fast.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Note that Eq. (3.14) are valid even if vA and vB represent instantaneous velocities.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [986, 218, 1624, 698],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 3.17 Position-time graphs of two objects with unequal velocities, showing the time of meeting."
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1014, 818, 1591, 1264],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 3.18 Position-time graphs of two objects with velocities in opposite directions, showing the time of meeting."
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 3.9 Two parallel rail tracks run north-south. Train A moves north with a speed of 54 km h⁻¹, and train B moves south with a speed of 90 km h⁻¹. What is the\n(a) velocity of B with respect to A ?,\n(b) velocity of ground with respect to B ?, and\n(c) velocity of a monkey running on the roof of the train A against its motion (with a velocity of 18 km h⁻¹ with respect to the train A) as observed by a man standing on the ground ?",
+      "bold_terms": ["Example 3.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Answer Choose the positive direction of x-axis to be from south to north. Then,",
+      "continues_on_next": true,
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "52",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 14; page opens with Fig. 3.16 graph, so no continuation is assumed. Block 3 (This shows: vBA = – vAB (3.14c)) deferred as an equation line. Velocity symbols v with letter subscripts A/B/AB/BA are written as in the text layer (vB, vAB); unit exponents written as real superscripts (m s⁻¹, km h⁻¹). Text-layer fragment 't(s)' is a figure axis label, covered by the deferred figures. Single-letter italic symbols (A, B, t, x) not recorded as italic terms."
+}

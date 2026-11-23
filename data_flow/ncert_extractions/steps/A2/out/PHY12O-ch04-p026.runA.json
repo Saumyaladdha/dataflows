@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "This is larger than the value 2×10⁻⁷ Nm⁻¹ quoted in the definition of the ampere. Hence it is important to eliminate the effect of the earth’s magnetic field and other stray fields while standardising the ampere.\nThe direction of the force is downwards. This direction may be obtained by the directional property of cross product of vectors.\n(b) When the current is flowing from south to north,\nθ = 0°\nf = 0\nHence there is no force on the conductor.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "4.10 TORQUE ON CURRENT LOOP, MAGNETIC DIPOLE"
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "4.10.1 Torque on a rectangular current loop in a uniform magnetic field"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "We now show that a rectangular loop carrying a steady current I and placed in a uniform magnetic field experiences a torque. It does not experience a net force. This behaviour is analogous to that of electric dipole in a uniform electric field (Section 1.12).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We first consider the simple case when the rectangular loop is placed such that the uniform magnetic field B is in the plane of the loop. This is illustrated in Fig. 4.21(a).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The field exerts no force on the two arms AD and BC of the loop. It is perpendicular to the arm AB of the loop and exerts a force F₁ on it which is directed into the plane of the loop. Its magnitude is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1334, 364, 1378],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Similarly, it exerts a force F₂ on the arm CD and F₂ is directed out of the plane of the paper.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1461, 419, 1505],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Thus, the net force on the loop is zero. There is a torque on the loop due to the pair of forces F₁ and F₂. Figure 4.21(b) shows a view of the loop from the AD end. It shows that the torque on the loop tends to rotate it anticlockwise. This torque is (in magnitude),",
+      "bold_terms": [],
+      "italic_terms": ["net force", "is zero"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1698, 932, 1913],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where A = ab is the area of the rectangle.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "We next consider the case when the plane of the loop, is not along the magnetic field, but makes an angle with it. We take the angle between the field and the normal to",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [970, 959, 1488, 1764],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.21 (a) A rectangular current-carrying coil in uniform magnetic field. The magnetic moment m points downwards. The torque τ is along the axis and tends to rotate the coil anticlockwise. (b) The couple acting on the coil.",
+      "bold_terms": ["FIGURE 4.21"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "EXAMPLE 4.10",
+    "157",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-way through the Example 4.10 box (no example heading on this page), so block 1 is marked as continuing from the previous page. The text layer's 'θ = 0o' is printed as a degree sign and written '0°'. The page ends mid-sentence ('...the normal to')."
+}

@@ -1,0 +1,59 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Television broadcast, microwave links and satellite communication are some examples of communication systems that use space wave mode of propagation. Figure 15.6 summarises the various modes of wave propagation discussed so far.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [538, 515, 1515, 1117],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.6 Various propagation modes for em waves."
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 15.1 A transmitting antenna at the top of a tower has a height 32 m and the height of the receiving antenna is 50 m. What is the maximum distance between them for satisfactory communication in LOS mode? Given radius of earth 6.4 × 10⁶ m.\nSolution",
+      "bold_terms": ["Example 15.1", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [544, 1392, 1123, 1591],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "15.7 MODULATION AND ITS NECESSITY"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "As already mentioned, the purpose of a communication system is to transmit information or message signals. Message signals are also called baseband signals, which essentially designate the band of frequencies representing the original signal, as delivered by the source of information. No signal, in general, is a single frequency sinusoid, but it spreads over a range of frequencies called the signal bandwidth. Suppose we wish to transmit an electronic signal in the audio frequency (AF) range (baseband signal frequency less than 20 kHz) over a long distance directly. Let us find what factors prevent us from doing so and how we overcome these factors,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["baseband signals", "bandwidth"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "522",
+    "EXAMPLE 15.1"
+  ],
+  "note": "No '2024-25' reprint stamp is printed on this page or present in its text layer, so none is listed. 'EXAMPLE 15.1' is the vertical side tab of the example box (furniture). The worked solution (three lines with radicals and powers of ten, ending = 45.5 km) is deferred as one equation block because the text layer scrambles it. previous_page_last_block was null; the page opens with a new indented paragraph, so no continuation is claimed."
+}

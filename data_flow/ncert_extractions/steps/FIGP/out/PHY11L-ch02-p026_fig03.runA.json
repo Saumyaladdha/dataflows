@@ -1,0 +1,19 @@
+{"spec": {"title": "Position-time graph x(t) with three thin strips 1, 2, 3 under the curve", "width": 320, "height": 317, "draw": [
+{"kind": "polygon", "points": [[92, 145], [108, 145], [108, 237], [92, 227]], "fill": "#d0d0d0"},
+{"kind": "polygon", "points": [[150, 145], [165, 145], [165, 273], [150, 265]], "fill": "#d0d0d0"},
+{"kind": "polygon", "points": [[208, 145], [223, 145], [223, 36], [208, 77]], "fill": "#d0d0d0"},
+{"kind": "line", "from": [92, 145], "to": [92, 227], "dashed": true},
+{"kind": "line", "from": [108, 145], "to": [108, 237], "dashed": true},
+{"kind": "line", "from": [150, 145], "to": [150, 265], "dashed": true},
+{"kind": "line", "from": [165, 145], "to": [165, 273], "dashed": true},
+{"kind": "line", "from": [208, 145], "to": [208, 77], "dashed": true},
+{"kind": "line", "from": [223, 145], "to": [223, 36], "dashed": true},
+{"kind": "line", "from": [42, 12], "to": [42, 305], "arrow": "end"},
+{"kind": "line", "from": [42, 145], "to": [310, 145], "arrow": "end"},
+{"kind": "curve", "points": [[42, 197], [70, 211], [92, 227], [108, 237], [130, 251], [150, 265], [162, 274], [172, 257], [180, 197], [186, 145], [196, 110], [208, 77], [222, 37], [230, 19], [240, 26], [250, 42], [272, 77]]},
+{"kind": "label", "text": "x", "italic": true, "at": [18, 277]},
+{"kind": "label", "text": "t", "italic": true, "at": [300, 122]},
+{"kind": "label", "text": "1", "style": "serif", "at": [100, 120]},
+{"kind": "label", "text": "2", "style": "serif", "at": [157, 120]},
+{"kind": "label", "text": "3", "style": "serif", "at": [215, 162]}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": "x-t graph with three shaded strips (1, 2 on the rising part above the t axis, 3 below the axis); printed curve is blue, drawn in default ink; strips drawn as grey-filled polygons with dashed edges."}

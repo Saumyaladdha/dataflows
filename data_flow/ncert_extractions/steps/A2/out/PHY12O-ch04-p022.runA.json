@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 317, 1166, 391],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We shall now compare the two results: for a toroid and solenoid. We re-express Eq. (4.21) to make the comparison easier with the solenoid result given in Eq. (4.20). Let r be the average radius of the toroid and n be the number of turns per unit length. Then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 548, 864, 627],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "and thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 669, 1166, 713],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "i.e., the result for the solenoid!",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In an ideal toroid the coils are circular. In reality the turns of the toroidal coil form a helix and there is always a small magnetic field external to the toroid.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "MAGNETIC CONFINEMENT\nWe have seen in Section 4.3 (see also the box on helical motion of charged particles earlier in this chapter) that orbits of charged particles are helical. If the magnetic field is non-uniform, but does not change much during one circular orbit, then the radius of the helix will decrease as it enters stronger magnetic field  and the radius will increase when it enters weaker  magnetic fields. We consider two solenoids at a distance from each other, enclosed in an evacuated container (see figure below where we have not shown the container). Charged particles moving in the region between the two solenoids will start with a small radius. The radius  will increase as field decreases and the radius will decrease again as field due to the second solenoid takes over.  The solenoids act as a mirror or reflector. [See the direction of F as the particle approaches coil 2 in the figure. It has a horizontal component against the forward motion.] This makes the particles turn back when they approach the solenoid. Such an arrangement will act like magnetic bottle or magnetic container. The particles will never touch the sides of the container. Such magnetic bottles are of great use in confining the high energy plasma in fusion experiments. The plasma will destroy any other form of material container because of its high temperature. Another useful container is a toroid. Toroids are expected to play a key role in the tokamak, an equipment for plasma confinement in fusion power reactors. There is an international collaboration called the International Thermonuclear Experimental Reactor (ITER), being set up in France, for achieving controlled fusion, of which India is a collaborating nation. For details of ITER collaboration and the project, you may visit http://www.iter.org.",
+      "bold_terms": [],
+      "italic_terms": ["magnetic bottle", "tokamak", "International Thermonuclear Experimental Reactor"]
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [418, 1612, 1221, 1975],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "153",
+    "2022-23"
+  ],
+  "note": "Page opens with display equation (4.21); previous_page_last_block was null so continuation could not be judged and is set false. The 'N = 2πr n = (average) perimeter of the toroid × number of turns per unit length' line is deferred as an equation. The Magnetic Confinement box (block 8) carries its title as its first line; its bold F is vector notation and is not a bold term. The box's diagram (Coil 1, Coil 2, v, B, F labels) has no printed caption and is deferred as block 9. Bbox values are in original 1700x2205 image pixels."
+}

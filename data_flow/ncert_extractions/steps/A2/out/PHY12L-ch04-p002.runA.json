@@ -1,0 +1,79 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "James Maxwell who then realised that light was electromagnetic waves. Radio waves were discovered by Hertz, and produced by J.C.Bose and G. Marconi by the end of the 19ᵗʰ century. A remarkable scientific and technological progress took place in the 20ᵗʰ century. This was due to our increased understanding of electromagnetism and the invention of devices for production, amplification, transmission and detection of electromagnetic waves.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [659, 540, 1404, 783],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.1 The magnetic field due to a straight long current-carrying wire. The wire is perpendicular to the plane of the paper. A ring of compass needles surrounds the wire. The orientation of the needles is shown when (a) the current emerges out of the plane of the paper, (b) the current moves into the plane of the paper. (c) The arrangement of iron filings around the wire. The darkened ends of the needle represent north poles. The effect of the earth’s magnetic field is neglected."
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Hans Christian Oersted (1777–1851) Danish physicist and chemist, professor at Copenhagen. He observed that a compass needle suffers a deflection when placed near a wire carrying an electric current. This discovery gave the first empirical evidence of a connection between electric and magnetic phenomena.",
+      "bold_terms": ["Hans Christian Oersted (1777–1851)"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In this chapter, we will see how magnetic field exerts forces on moving charged particles, like electrons, protons, and current-carrying wires. We shall also learn how currents produce magnetic fields. We shall see how particles can be accelerated to very high energies in a cyclotron. We shall study how currents and voltages are detected by a galvanometer.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "In this and subsequent Chapter on magnetism, we adopt the following convention: A current or a field (electric or magnetic) emerging out of the plane of the paper is depicted by a dot (⊙). A current or a field going into the plane of the paper is depicted by a cross (⊗)*. Figures. 4.1(a) and 4.1(b) correspond to these two situations, respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "* A dot appears like the tip of an arrow pointed at you, a cross is like the feathered tail of an arrow moving away from you.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "4.2 MAGNETIC FORCE"
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "4.2.1 Sources and fields"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Before we introduce the concept of a magnetic field B, we shall recapitulate what we have learnt in Chapter 1 about the electric field E. We have seen that the interaction between two charges can be considered in two stages. The charge Q, the source of the field, produces an electric field E, where",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "108",
+    "Reprint 2026-27",
+    "HANS CHRISTIAN OERSTED  (1777–1851)"
+  ],
+  "note": "previous_page_last_block is null although this is page 2; the page plainly opens mid-sentence ('James Maxwell who then realised...'), so first block is marked as continuing from page 1. The vertical sidebar label 'HANS CHRISTIAN OERSTED (1777–1851)' beside the biography box is treated as decorative furniture and listed as removed; the box's own bold name line is kept in block 4. The page-bottom footnote for the '*' after the cross symbol is placed as block 7, directly after the paragraph that references it, so that the page's last block remains the §4.2.1 paragraph that ends mid-sentence ('field E, where') and continues onto the next page (an equation follows). Text layer garbles the dot and cross symbols as '(¤)' and '()*'; image shows (⊙) and (⊗)*. Superscript 'th' in 19ᵗʰ/20ᵗʰ written as printed. Bold B and E are vector notation and are excluded from bold_terms; the Oersted portrait is part of the biography box and not separately deferred."
+}

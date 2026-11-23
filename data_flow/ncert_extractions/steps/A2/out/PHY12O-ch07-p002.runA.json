@@ -1,0 +1,135 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "NICOLA TESLA (1856 – 1943)\nNicola Tesla (1856 – 1943) Serbian-American scientist, inventor and genius. He conceived the idea of the rotating magnetic field, which is the basis of practically all alternating current machinery, and which helped usher in the age of electric power. He also invented among other things the induction motor, the polyphase system of ac power, and the high frequency induction coil (the Tesla coil) used in radio and television sets and other electronic equipment. The SI unit of magnetic field is named in his honour.",
+      "continues_from_previous": false,
+      "bold_terms": ["Nicola Tesla (1856 – 1943)"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [212, 1485, 609, 1784],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.2 In a pure resistor, the voltage and current are in phase. The minima, zero and maxima occur at the same respective times."
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "7.2 AC VOLTAGE APPLIED TO A RESISTOR"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Figure 7.1 shows a resistor connected to a source ε of ac voltage. The symbol for an ac source in a circuit diagram is ∿. We consider a source which produces sinusoidally varying potential difference across its terminals. Let this potential difference, also called ac voltage, be given by",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [816, 574, 1536, 611],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where vₘ is the amplitude of the oscillating potential difference and ω is its angular frequency.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [870, 729, 1436, 1006],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.1 AC voltage applied to a resistor."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "To find the value of current through the resistor, we apply Kirchhoff’s loop rule ∑ε(t) = 0 (refer to Section 3.13), to the circuit shown in Fig. 7.1 to get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [816, 1245, 1023, 1284],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [767, 1305, 1006, 1376],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Since R is a constant, we can write this equation as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [816, 1425, 1536, 1463],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "where the current amplitude iₘ is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [696, 1517, 1536, 1590],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Equation (7.3) is Ohm’s law, which for resistors, works equally well for both ac and dc voltages. The voltage across a pure resistor and the current through it, given by Eqs. (7.1) and (7.2) are plotted as a function of time in Fig. 7.2. Note, in particular that both v and i reach zero, minimum and maximum values at the same time. Clearly, the voltage and current are in phase with each other.",
+      "bold_terms": [],
+      "italic_terms": ["the voltage", "current are in phase with each other"]
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "We see that, like the applied voltage, the current varies sinusoidally and has corresponding positive and negative values during each cycle. Thus, the sum of the instantaneous current values over one complete cycle is zero, and the average current is zero. The fact that the average current is zero, however, does",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "234",
+    "2022-23"
+  ],
+  "note": "Two-column page: left column (Tesla biography box, Fig. 7.2 and its caption) listed first, then the right column. The Tesla box includes its vertical side title 'NICOLA TESLA (1856 – 1943)'. The ac-source circuit symbol printed inline after 'diagram is' (a circle enclosing a sine wave; absent from the text layer) is written as '∿'. The diagonal '© NCERT not to be republished' watermark was ignored. Inline equations vm sin ωt = iR and i = (vm/R) sin ωt, plus Eqs. (7.1)-(7.3), are deferred as equation blocks."
+}

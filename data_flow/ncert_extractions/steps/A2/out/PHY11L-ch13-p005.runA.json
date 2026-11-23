@@ -1,0 +1,102 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "ω and φ which characterize a given SHM have standard names, as summarised in Fig. 13.6. Let us understand these quantities.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [217, 206, 840, 705],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 13.4 The location of the particle in SHM at the discrete values t = 0, T/4, T/2, 3T/4, T, 5T/4. The time after which motion repeats itself is T. T will remain fixed, no matter what location you choose as the initial (t = 0) location. The speed is maximum for zero displacement (at x = 0) and zero at the extremes of motion."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The amplitutde A of SHM is the magnitude of maximum displacement of the particle. [Note, A can be taken to be positive without any loss of generality]. As the cosine function of time varies from +1 to –1, the displacement varies between the extremes A and – A. Two simple harmonic motions may have same ω and φ but different amplitudes A and B, as shown in Fig. 13.7 (a).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [228, 1203, 824, 1501],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 13.5 Displacement as a continuous function of time for simple harmonic motion."
+    },
+    {
+      "n": 7,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [204, 1664, 837, 1851],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 13.6 The meaning of standard symbols in Eq. (13.4)"
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [938, 564, 1480, 824],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 13.7 (a) A plot of displacement as a function of time as obtained from Eq. (14.4) with φ = 0. The curves 1 and 2 are for two different amplitudes A and B."
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "While the amplitude A is fixed for a given SHM, the state of motion (position and velocity) of the particle at any time t is determined by the argument (ωt + φ) in the cosine function. This time-dependent quantity, (ωt + φ) is called the phase of the motion. The value of plase at t = 0 is φ and is called the phase constant (or phase angle). If the amplitude is known, φ can be determined from the displacement at t = 0. Two simple harmonic motions may have the same A and ω but different phase angle φ, as shown in Fig. 13.7 (b).",
+      "bold_terms": [],
+      "italic_terms": ["phase", "phase constant", "phase angle"]
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [949, 1485, 1491, 1756],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 13.7 (b) A plot obtained from Eq. (13.4). The curves 3 and 4 are for φ = 0 and -π/4 respectively. The amplitude A is same for both the plots."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Finally, the quantity ω can be seen to be related to the period of motion T. Taking, for simplicity, φ = 0 in Eq. (13.4), we have",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "263",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null (page 5 of the chapter), but the page's prose plainly opens mid-sentence ('ω and φ which characterize...'), so the first text block is flagged as continuing. That paragraph sits below Fig. 13.4 in the left column; it is placed as block 1 (and the 'Finally ... we have' paragraph, which ends mid-sentence before the next page's equation, as the last block) so the continuation flags attach to prose, not to a floating figure. Paragraphs split across the column break ('...positive without' / 'any loss of generality]...' and '...determined by the' / 'argument (ωt + φ)...') are each kept as one block. Fig. 13.6 (symbol table in a box) deferred as a table. Printed typos kept as printed: 'amplitutde', 'plase', and 'Eq. (14.4)' in the Fig. 13.7 (a) caption."
+}

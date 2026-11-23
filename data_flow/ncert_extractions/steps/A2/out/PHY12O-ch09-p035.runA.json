@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "m = mₑ × m₀ where mₑ = 1 + (D/fₑ), is the magnification due to the eyepiece and mₒ is the magnification produced by the objective. Approximately,",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["Approximately"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 440, 435, 515],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "where fₒ and fₑ are the focal lengths of the objective and eyepiece, respectively, and L is the distance between their focal points.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "9. Magnifying power m of a telescope is the ratio of the angle β subtended at the eye by the image to the angle α subtended at the eye by the object.",
+      "bold_terms": [],
+      "italic_terms": ["Magnifying power m of a telescope"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 695, 425, 770],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "where f₀ and fₑ are the focal lengths of the objective and eyepiece, respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "POINTS TO PONDER"
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "1. The laws of reflection and refraction are true for all surfaces and pairs of media at the point of the incidence.\n2. The real image of an object placed between f and 2f from a convex lens can be seen on a screen placed at the image location. If the screen is removed, is the image still there?  This question puzzles many, because it is difficult to reconcile ourselves with an image suspended in air without a screen. But the image does exist. Rays from a given point on the object are converging to an image point in space and diverging away. The screen simply diffuses these rays, some of which reach our eye and we see the image. This can be seen by the images formed in air during a laser show.\n3. Image formation needs regular reflection/refraction. In principle, all rays from a given point should reach the same image point. This is why you do not see your image by an irregular reflecting object, say the page of a book.\n4. Thick lenses give coloured images due to dispersion. The variety in colour of objects we see around us is due to the constituent colours of the light incident on them. A monochromatic light may produce an entirely different perception about the colours on an object as seen in white light.\n5. For a simple microscope, the angular size of the object equals the angular size of the image. Yet it offers magnification because we can keep the small object much closer to the eye than 25 cm and hence have it subtend a large angle. The image is at 25 cm which we can see. Without the microscope, you would need to keep the small object at 25 cm which would subtend a very small angle.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "343",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but this is page 35 and the page opens mid-way through item 8 of the chapter SUMMARY box (\"m = me × m0 where ...\"), so the first block is marked as continuing from the previous page. Symbols are kept as printed: the first line prints m with subscript 0 (m₀) while the next line prints m with subscript o (mₒ); item 9's closing line prints f₀ while the earlier line prints fₒ. The Points to Ponder box ends at the bottom of this page on a complete sentence after item 5; whether more items follow on the next page cannot be seen from this page. Two displayed equations deferred to A2S. The diagonal 'not to be republished' watermark is ignored."
+}

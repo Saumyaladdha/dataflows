@@ -1,0 +1,20 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [349, 224, 1572, 1957],
+      "text": "",
+      "continues_from_previous": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "204",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page is entirely one table (list of Indian satellites, rows 37-67, columns: no., satellite, launch date, launch vehicle with raised b/c footnote markers, application), deferred whole to the special transcriber. A2 check fails on this page for a check-side reason: every text-layer word except the 'PHYSICS' header lies inside the deferred table box, so after the deferred-word and furniture discounts the recall denominator is empty and recall is reported as 0/max(1,0) = 0.0%. Transcribing the cells in layer order was tried and fails the worst-sentence limb (the layer interleaves columns and the b/c markers are superscripts the layer flattens). previous_page_last_block is null, but the table clearly starts mid-table at row 37, so it is marked as continuing from the previous page. The b/c footnotes are not explained on this page, so the table (or its footnotes) is taken to continue on the next page."
+}

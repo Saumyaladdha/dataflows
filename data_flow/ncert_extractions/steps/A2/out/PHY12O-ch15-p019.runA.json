@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [220, 325, 1180, 530],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.14"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "The carrier wave is given by c(t) = 2 sin(8πt) volts.\n(i) Sketch the amplitude modulated waveform\n(ii) What is the modulation index?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "15.7 For an amplitude modulated wave, the maximum amplitude is found to be 10V while the minimum amplitude is found to be 2V. Determine the modulation index, μ.\nWhat would be the value of μ if the minimum amplitude is zero volt?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "15.8 Due to economic reasons, only the upper sideband of an AM wave is transmitted, but at the receiving station, there is a facility for generating the carrier. Show that if a device is available which can multiply two signals, then it is possible to recover the modulating signal at the receiver station.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Communication System",
+    "531"
+  ],
+  "note": "Page continues exercise 15.6 from the previous page (its figure 15.14 and the closing lines with sub-parts (i)-(ii)), although previous_page_last_block is null; continuation flags set from the page itself. Inline expression c(t) = 2 sin(8πt) read from the image (text layer garbles it). No '2024-25' reprint stamp is printed on this page or present in its text layer, so none is listed."
+}

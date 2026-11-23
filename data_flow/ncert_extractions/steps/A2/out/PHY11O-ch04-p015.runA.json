@@ -1,0 +1,145 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Answer We choose the origin of the x-,and y-axis at the edge of the cliff and t = 0 s at the instant the stone is thrown. Choose the positive direction of x-axis to be along the initial velocity and the positive direction of y-axis to be the vertically upward direction. The x-, and y-components of the motion can be treated independently. The equations of motion are :",
+      "continues_from_previous": false,
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [278, 493, 698, 569],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [202, 561, 807, 634],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The stone hits the ground when y(t) = – 490 m.\n– 490 m = –(1/2)(9.8) t².\nThis gives t =10 s.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [202, 736, 763, 809],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "so that when the stone hits the ground :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [278, 837, 698, 910],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Therefore, the speed of the stone is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [234, 948, 687, 1008],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Example 4.9 A cricket ball is thrown at a speed of 28 m s⁻¹ in a direction 30° above the horizontal. Calculate (a) the maximum height, (b) the time taken by the ball to return to the same level, and (c) the distance from the thrower to the point where the ball returns to the same level.",
+      "bold_terms": ["Example 4.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Answer (a) The maximum height is given by",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [278, 1395, 752, 1581],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "(b) The time taken to return to the same level is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [278, 1622, 839, 1687],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "(c) The distance from the thrower to the point where the ball returns to the same level is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [202, 1771, 763, 1864],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "Neglecting air resistance - what does the assumption really mean?\nWhile treating the topic of projectile motion, we have stated that we assume that the air resistance has no effect on the motion of the projectile. You must understand what the statement really means. Friction, force due to viscosity, air resistance are all dissipative forces. In the presence of any of such forces opposing motion, any object will lose some part of its initial energy and consequently, momentum too. Thus, a projectile that traverses a parabolic path would certainly show deviation from its idealised trajectory in the presence of air resistance. It will not hit the ground with the same speed with which it was projected from it. In the absence of air resistance, the x-component of the velocity remains constant and it is only the y-component that undergoes a continuous change. However, in the presence of air resistance, both of these would get affected. That would mean that the range would be less than the one given by Eq. (4.43). Maximum height attained would also be less than that predicted by Eq. (4.42). Can you then, anticipate the change in the time of flight?\nIn order to avoid air resistance, we will have to perform the experiment in vacuum or under low pressure, which is not easy. When we use a phrase like ‘neglect air resistance’, we imply that the change in parameters such as range, height etc. is much smaller than their values without air resistance. The calculation without air resistance is much simpler than that with air resistance.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "heading",
+      "text": "4.11 UNIFORM CIRCULAR MOTION"
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "When an object follows a circular path at a constant speed, the motion of the object is called uniform circular motion. The word “uniform” refers to the speed, which is uniform (constant) throughout the motion. Suppose an object is moving with uniform speed v in a circle of radius R as shown in Fig. 4.19. Since the velocity of the object is changing continuously in direction, the object undergoes acceleration. Let us find the magnitude and the direction of this acceleration.",
+      "continues_on_next": false,
+      "bold_terms": ["uniform circular motion"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "79",
+    "2022-23"
+  ],
+  "note": "Page opens with the Answer to Example 4.8 (question on previous page); the Answer starts a fresh sentence, so first_block_continues_from_previous is false, and previous_page_last_block was null. Math lines with subscripted symbols (x(t)/y(t) equations; 'Here, xo = yo = 0, ...' line; velocity components vx/vy lines; vox/voy values; the speed square-root; hm, Tf and R expressions) are deferred as needs_special equations because they use subscripts (o, ox, oy, y, f, m) that cannot be written faithfully as Unicode, and contain a radical. bbox values are in original image pixels (1825x2178). Box n=17 includes its bold title as its first line. Stamp on this page reads 2022-23."
+}

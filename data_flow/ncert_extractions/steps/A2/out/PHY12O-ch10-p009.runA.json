@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "You have already encountered Doppler effect for sound waves in Chapter 15 of Class XI textbook. For velocities small compared to the speed of light, we can use the same formulae which we use for sound waves. The fractional change in frequency ∆ν/ν is given by –vradial/c, where vradial is the component of the source velocity along the line joining the observer to the source relative to the observer; vradial is considered positive when the source moves away from the observer. Thus, the Doppler shift can be expressed as:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 612, 1180, 695],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The formula given above is valid only when the speed of the source is small compared to that of light. A more accurate formula for the Doppler effect which is valid even when the speeds are close to that of light, requires the use of Einstein’s special theory of relativity. The Doppler effect for light is very important in astronomy. It is the basis for the measurements of the radial velocities of distant galaxies.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 10.1 What speed should a galaxy move with respect to us so that the sodium line at 589.0 nm is observed at 589.6 nm?",
+      "bold_terms": ["Example 10.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Solution Since νλ = c,",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [550, 1080, 685, 1150],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "(for small changes in ν and λ). For\n∆λ = 589.6 – 589.0 = + 0.6 nm\nwe get [using Eq. (10.9)]",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [275, 1255, 530, 1330],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [222, 1342, 770, 1422],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "= 306 km/s\nTherefore, the galaxy is moving away from us.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 10.2\n(a) When monochromatic light is incident on a surface separating two media, the reflected and refracted light both have the same frequency as the incident frequency. Explain why?\n(b) When light travels from a rarer to a denser medium, the speed decreases. Does the reduction in speed imply a reduction in the energy carried by the light wave?\n(c) In the wave picture of light, intensity of light is determined by the square of the amplitude of the wave. What determines the intensity of light in the photon picture of light.",
+      "bold_terms": ["Example 10.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Solution\n(a) Reflection and refraction arise through interaction of incident light with the atomic constituents of matter. Atoms may be viewed as",
+      "continues_on_next": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "359",
+    "EXAMPLE 10.1",
+    "EXAMPLE 10.2",
+    "2022-23"
+  ],
+  "note": "Example 10.1 box is split into several box blocks so its display equations (Eq. 10.9 and the three solution equations) can be deferred as needs_special equation blocks; the inline fraction ∆ν/ν = –∆λ/λ after 'Since νλ = c,' is deferred as block 6. 'vradial' in prose is printed as italic v with subscript 'radial' (no Unicode subscript form exists for the word); kept as in the text layer. The reprint stamp on this page reads 2022-23, not 2024-25. Example 10.2 solution continues on the next page."
+}

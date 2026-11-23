@@ -1,0 +1,42 @@
+{
+  "spec": {
+    "title": "v-t graph for uniform acceleration: area under the line split into rectangle OACD and triangle ABC",
+    "width": 460,
+    "height": 420,
+    "draw": [
+      {"kind": "polygon", "points": [[38, 32], [272, 32], [272, 212], [38, 212]], "fill": "#d1d3d4"},
+      {"kind": "polygon", "points": [[38, 212], [272, 335], [272, 212]], "fill": "#00aeef"},
+      {"kind": "line", "from": [38, 32], "to": [38, 410]},
+      {"kind": "line", "from": [38, 32], "to": [455, 32]},
+      {"kind": "line", "from": [38, 212], "to": [272, 335], "width": 2},
+      {"kind": "line", "from": [38, 335], "to": [272, 335], "dashed": true},
+      {"kind": "line", "from": [38, 212], "to": [272, 212], "dashed": true},
+      {"kind": "line", "from": [272, 335], "to": [272, 32], "dashed": true},
+      {"kind": "line", "from": [318, 335], "to": [348, 335]},
+      {"kind": "line", "from": [318, 212], "to": [355, 212]},
+      {"kind": "line", "from": [335, 305], "to": [335, 335], "arrow": "end"},
+      {"kind": "line", "from": [335, 250], "to": [335, 212], "arrow": "end"},
+      {"kind": "line", "from": [20, 370], "to": [20, 405], "arrow": "end"},
+      {"kind": "line", "from": [290, 11], "to": [325, 11], "arrow": "end"},
+      {"kind": "label", "text": "v", "italic": true, "at": [20, 345]},
+      {"kind": "label", "text": "B", "at": [296, 335]},
+      {"kind": "label", "text": "A", "at": [18, 212]},
+      {"kind": "label", "text": "v", "sub": "0", "italic": true, "at": [20, 185]},
+      {"kind": "label", "text": "C", "at": [298, 212]},
+      {"kind": "label", "text": "D", "at": [300, 40]},
+      {"kind": "label", "text": "O", "at": [18, 10]},
+      {"kind": "label", "text": "t", "italic": true, "at": [275, 11]},
+      {"kind": "label", "text": "(", "at": [302, 270]},
+      {"kind": "label", "text": "v", "italic": true, "at": [316, 270]},
+      {"kind": "label", "text": "-", "at": [333, 270]},
+      {"kind": "label", "text": "v", "sub": "0", "italic": true, "at": [350, 270]},
+      {"kind": "label", "text": ")", "at": [378, 270]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Coordinates taken from the printed figure (image 460x420, y flipped). Grey rectangle OACD and blue triangle ABC are drawn as filled polygons because the shading marks the two areas the caption refers to. printed_text is empty, so the labels may be outlined art in the PDF."
+}

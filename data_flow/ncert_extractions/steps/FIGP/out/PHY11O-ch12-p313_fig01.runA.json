@@ -1,0 +1,17 @@
+{"spec": {"title": "Heat engine: heat Q1 from a hot reservoir T1, heat Q2 to a cold reservoir T2, work W out", "width": 690, "height": 200, "draw": [
+{"kind": "block", "centre": [118.5, 72.5], "w": 147, "h": 115},
+{"kind": "block", "centre": [565, 72.5], "w": 146, "h": 115},
+{"kind": "ellipse", "centre": [340, 72], "rx": 78, "ry": 48},
+{"kind": "line", "from": [192, 72], "to": [262, 72], "arrow": "end"},
+{"kind": "line", "from": [408, 72], "to": [492, 72], "arrow": "end"},
+{"kind": "line", "from": [340, 120], "to": [340, 185], "arrow": "end"},
+{"kind": "label", "text": "Hot", "at": [116, 105], "style": "serif"},
+{"kind": "label", "text": "Reservoir", "at": [120, 75], "style": "serif"},
+{"kind": "label", "text": "T", "sub": "1", "at": [118, 45], "style": "serif"},
+{"kind": "label", "text": "Q", "sub": "1", "at": [232, 98], "style": "serif"},
+{"kind": "label", "text": "Q", "sub": "2", "at": [447, 98], "style": "serif"},
+{"kind": "label", "text": "W", "at": [362, 180], "style": "serif"},
+{"kind": "label", "text": "Cold", "at": [558, 105], "style": "serif"},
+{"kind": "label", "text": "Reservoir", "at": [565, 75], "style": "serif"},
+{"kind": "label", "text": "T", "sub": "2", "at": [563, 45], "style": "serif"}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": "Reservoir boxes are printed with a light blue fill and the engine ellipse with a grey fill; drawn as outlines."}

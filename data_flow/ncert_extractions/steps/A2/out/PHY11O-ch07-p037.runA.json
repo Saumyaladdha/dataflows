@@ -1,0 +1,41 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "15. Rotation about a fixed axis is directly analogous to linear motion in respect of kinematics and dynamics.\n16. For a rigid body rotating about a fixed axis (say, z-axis) of rotation, Lz = Iω, where I is the moment of inertia about z-axis. In general, the angular momentum L for such a body is not along the axis of rotation. Only if the body is symmetric about the axis of rotation, L is along the axis of rotation. In that case, |L| = Lz = Iω. The angular acceleration of a rigid body rotating about a fixed axis is given by Iα = τ. If the external torque τ acting on the body is zero, the component of angular momentum about the fixed axis (say, z-axis), Lz (=Iω) of such a rotating body is constant.\n17. For rolling motion without slipping vcm = Rω, where vcm is the velocity of translation (i.e. of the centre of mass), R is the radius and m is the mass of the body. The kinetic energy of such a rolling body is the sum of kinetic energies of translation and rotation:",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [360, 632, 627, 703],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [528, 760, 1186, 1026],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "POINTS TO PONDER\n1. To determine the motion of the centre of mass of a system no knowledge of internal forces of the system is required. For this purpose we need to know only the external forces on the body.\n2. Separating the motion of a system of particles as the motion of the centre of mass, (i.e., the translational motion of the system) and motion about (i.e. relative to) the centre of mass of the system is a useful technique in dynamics of a system of particles. One example of this technique is separating the kinetic energy of a system of particles K as the kinetic energy of the system about its centre of mass K′ and the kinetic energy of the centre of mass MV²/2,\nK = K′ + MV²/2\n3. Newton’s Second Law for finite sized bodies (or systems of particles) is based in  Newton’s Second Law and also Newton’s Third Law for particles.\n4. To establish that the time rate of change of the total angular momentum of a system of particles is the total external torque in the system, we need not only Newton’s second law for particles, but also Newton’s third law with the provision that the forces between any two particles act along the line joining the particles.\n5. The vanishing of the total external force and the vanishing of the total external torque are independent conditions. We can have one without the other. In a couple, total external force is zero, but total torque is non-zero.\n6. The total torque on a  system is independent of the origin if the total external force is zero.\n7. The centre of gravity of a body coincides with its centre of mass only if the gravitational field does not vary from one part of the body to the other.\n8. The angular momentum L and the angular velocity ω are not necessarily parallel vectors. However, for the simpler situations discussed in this chapter when rotation is about a fixed axis which is an axis of symmetry of the rigid body, the relation L = Iω holds good, where I is the moment of the inertia of the body about the rotation axis.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "177",
+    "2022-23"
+  ],
+  "note": "Page opens mid-SUMMARY box at item 15 (box began on an earlier page), so block 1 continues from previous even though previous_page_last_block is null. Block 1 omits the SUMMARY heading, which is on an earlier page. The display equation K = ½mv²cm + ½Iω² and the quantity/symbols/dimensions/units table are deferred as needs_special. The text layer scrambles the inline |L| = Lz = Iω, so it was read from the image. Bold L and ω are vector notation and are left out of bold_terms."
+}

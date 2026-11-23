@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [214, 319, 363, 402], "text": "", "continues_from_previous": false},
+    {"n": 2, "kind": "paragraph", "text": "Note that the area of the loop A = πR². Thus,", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [214, 451, 352, 528], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "As earlier, we define the magnetic moment m to have a magnitude IA,\nm = I A. Hence,", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [214, 605, 1166, 770], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "The expression of Eq. [4.31(a)] is very similar to an expression obtained earlier for the electric field of a dipole. The similarity may be seen if we substitute,", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [214, 885, 627, 1029], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "We then obtain,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [214, 1072, 396, 1161], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "which is precisely the field for an electric dipole at a point on its axis.\nconsidered in Chapter 1, Section 1.10 [Eq. (1.20)].", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "It can be shown that the above analogy can be carried further. We had found in Chapter 1 that the electric field on the perpendicular bisector of the dipole is given by [See Eq.(1.21)],", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [214, 1353, 374, 1425], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "where x is the distance from the dipole. If we replace p → m and μ₀ → 1/ε₀ in the above expression, we obtain the result for B for a point in the plane of the loop at a distance x from the centre. For x >>R,", "bold_terms": [], "italic_terms": ["in the plane of the loop"]},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [214, 1573, 1166, 1650], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "The results given by Eqs. [4.31(a)] and [4.31(b)] become exact for a point magnetic dipole.", "bold_terms": [], "italic_terms": ["point"]},
+    {"n": 16, "kind": "paragraph", "text": "The results obtained above can be shown to apply to any planar loop: a planar current loop is equivalent to a magnetic dipole of dipole moment m = I A, which is the analogue of electric dipole moment p. Note, however, a fundamental difference: an electric dipole is built up of two elementary units — the charges (or electric monopoles). In magnetism, a magnetic dipole (or a current loop) is the most elementary element. The equivalent of electric charges, i.e., magnetic monopoles, are not known to exist.", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "paragraph", "text": "We have shown that a current loop (i) produces a magnetic field (see Fig. 4.12) and behaves like a magnetic dipole at large distances, and", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "161",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 30; the page opens with a displayed equation (B = μ0IR²/2x³), which likely continues the derivation from the previous page, but continuation could not be judged from the input, so first_block_continues_from_previous is false. Bold single letters (m, A, p, B, E) are vector notation and are excluded from bold_terms. The substitution list (μ0 → 1/ε0, m → pe (electrostatic dipole), B → E (electrostatic field)) is deferred whole as an equation block. bbox values are in original 1700x2205 image pixels."
+}

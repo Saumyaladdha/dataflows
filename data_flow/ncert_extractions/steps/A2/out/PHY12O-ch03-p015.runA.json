@@ -1,0 +1,115 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "may be hundreds of miles away, via transmission cables. One obviously wants to minimise the power loss in the transmission cables connecting the power stations to homes and factories. We shall  see now how this can be achieved. Consider a device R, to which a power P is to be delivered via transmission cables having a resistance Rc to be dissipated by it finally. If V is the voltage across R and I the current through it, then",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 515, 1166, 549],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The connecting wires from the power station to the device has a finite resistance Rc. The power dissipated in the connecting wires, which is wasted is Pc  with",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 660, 1166, 785],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "from Eq. (3.32). Thus, to drive a device of power P, the power wasted in the connecting wires is inversely proportional to V². The  transmission cables from power stations are hundreds of miles long and their resistance Rc is considerable. To reduce Pc, these wires carry current at enormous values of V and this is the reason for the high voltage danger signs on transmission lines — a common sight as we move away from populated areas. Using electricity at such voltages is not safe and hence at the other end, a device called a transformer lowers the voltage to a value suitable for use.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "3.10 COMBINATION OF RESISTORS – SERIES AND PARALLEL"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The current through a single resistor R across which there is a potential difference V is given by Ohm’s law I = V/R. Resistors are sometimes joined together and there are simple rules for calculation of equivalent resistance of such combination.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [330, 1350, 980, 1428],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.13 A series combination of two resistors R₁ and R₂."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Two resistors are said to be in series if only one of their end points is joined (Fig. 3.13). If a third resistor is joined with the series combination of the two (Fig. 3.14), then all three are said to be in series. Clearly, we can extend this definition to series combination of any number of resistors.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["series"]
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [247, 1636, 1100, 1697],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.14 A series combination of three resistors R₁, R₂, R₃."
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Two or more resistors are said to be in parallel if one end of all the resistors is joined together and similarly the other ends joined together (Fig. 3.15).",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["parallel"]
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [434, 1845, 913, 2010],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.15 Two resistors R₁ and R₂ connected in parallel."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "107",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but the page opens mid-sentence in lowercase ('may be hundreds of miles away'), so the first block is marked as continuing from the previous page. Subscript c in Rc and Pc is printed as a subscript on the page but has no Unicode subscript character, so it is kept as plain 'Rc'/'Pc' as in the text layer. Equations (3.34) and (3.35) and Figs 3.13-3.15 deferred to the special transcriber."
+}

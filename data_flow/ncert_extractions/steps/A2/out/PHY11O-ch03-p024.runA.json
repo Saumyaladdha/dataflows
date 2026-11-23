@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 225, 1340, 1020],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In terms of derivatives, instantaneous velocity and acceleration are defined as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [600, 1120, 915, 1255],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "Integral Calculus"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "You are familiar with the notion of area.  The formulae for areas of simple geometrical figures are also known to you.  For example, the area of a rectangle is length times breadth and that of a triangle is half of the product of base and height.  But how to deal with the problem of determination of area of an irregular figure?  The mathematical notion of integral is necessary in connection with such problems.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Let us take a concrete example.  Suppose a variable force f (x) acts on a particle in its motion along x - axis from x = a to x = b.  The problem is to determine the work done (W) by the force on the particle during the motion.  This problem is discussed in detail in Chapter 6.",
+      "bold_terms": [],
+      "italic_terms": ["to"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Figure 3.31 shows the variation of  F(x)  with x.  If the force were constant, work  would  be  simply the area F (b-a) as shown in Fig. 3.31(i).  But in the general case, force is varying .",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [600, 1640, 1320, 1935],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "Fig. 3.31"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "62",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 24, so continuation of the opening derivative-formula list (block 1) from page 23 could not be judged; it may well continue a formula list begun on the previous page. Block 1 groups all the standard derivative formulas (d(au)/dx through d(e^u)/du) as one equation region for A2S. Block 6: 'to' in 'x = a to x = b' is printed italic in the image."
+}

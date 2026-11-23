@@ -1,0 +1,119 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "process is, in principle, infinitely slow, hence the name quasi-static (meaning nearly static). The system changes its variables (P, T, V ) so slowly that it remains in thermal and mechanical equilibrium with its surroundings throughout. In a quasi-static process, at every stage, the difference in the pressure of the system and the external pressure is infinitesimally small. The same is true of the temperature difference between the system and its surroundings (Fig.12.7). To take a gas from the state (P, T ) to another state (P ′, T ′ ) via a quasi-static process, we change the external pressure by a very small amount, allow the system to equalise its pressure with that of the surroundings and continue the process infinitely slowly until the system achieves the pressure P ′. Similarly, to change the temperature, we introduce an infinitesimal temperature difference between the system and the surrounding reservoirs and by choosing reservoirs of progressively different temperatures T to T ′, the system achieves the temperature T ′.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [144, 1039, 744, 1478],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 12.7 In a quasi-static process, the temperature of the surrounding reservoir and the external pressure differ only infinitesimally from the temperature and pressure of the system."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "A quasi-static process is obviously a hypothetical construct. In practice, processes that are sufficiently slow and do not involve accelerated motion of the piston, large temperature gradient, etc., are reasonably approximation to an ideal quasi-static process. We shall from now on deal with quasi-static processes only, except when stated otherwise.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "A process in which the temperature of the system is kept fixed throughout is called an isothermal process. The expansion of a gas in a metallic cylinder placed in a large reservoir of fixed temperature is an example of an isothermal process. (Heat transferred from the reservoir to the system does not materially affect the temperature of the reservoir, because of its very large heat capacity.) In isobaric processes the pressure is constant while in isochoric processes the volume is constant. Finally, if the system is insulated from the surroundings and no heat flows between the system and the surroundings, the process is adiabatic. The definitions of these special processes are summarised in Table. 12.2",
+      "bold_terms": ["isothermal process", "isobaric processes", "isochoric processes", "adiabatic"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Table 12.2 Some special thermodynamic processes"
+    },
+    {
+      "n": 7,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [822, 861, 1433, 1161],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We now consider these processes in some detail :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "12.8.2 Isothermal process"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "For an isothermal process (T fixed), the ideal gas equation gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 1344, 1189, 1383],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "i.e., pressure of a given mass of gas varies inversely as its volume. This is nothing but Boyle’s Law.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Suppose an ideal gas goes isothermally (at temperature T ) from its initial state (P₁, V₁) to the final state (P₂, V₂). At any intermediate stage with pressure P and volume change from V to V + ∆V (∆V small)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [911, 1633, 1089, 1672],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Taking (∆V → 0) and summing the quantity ∆W over the entire process,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [878, 1772, 1450, 1989],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "THERMODYNAMICS",
+    "311",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 9; page visibly opens mid-sentence ('process is, in principle, infinitely slow...'), so first block marked as continuing. Reprint stamp on this page is '2022-23' (not 2024-25). Page ends with displayed equation (12.12); judged complete at page end. Table 12.2 title emitted as a caption block before the deferred table."
+}

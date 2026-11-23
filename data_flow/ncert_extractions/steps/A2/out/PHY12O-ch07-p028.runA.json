@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [228, 283, 1512, 745],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.20 Two arrangements for winding of primary and secondary coil in a transformer: (a) two coils on top of each other, (b) two coils on separate limbs of the core."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "When an alternating voltage is applied to the primary, the resulting current produces an alternating magnetic flux which links the secondary and induces an emf in it. The value of this emf depends on the number of turns in the secondary. We consider an ideal transformer in which the primary has negligible resistance and all the flux in the core links both primary and secondary windings. Let φ be the flux in each turn in the core at time t due to current in the primary when a voltage vₚ is applied to it.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Then the induced emf or voltage εₛ, in the secondary with Nₛ turns is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 1215, 1540, 1298],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The alternating flux φ also induces an emf, called back emf in the primary. This is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 1384, 1540, 1462],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "But εₚ = vₚ. If this were not so, the primary current would be infinite since the primary has zero resistance (as assumed). If the secondary is an open circuit or the current taken from it is small, then to a good approximation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [622, 1604, 728, 1648],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where vₛ is the voltage across the secondary. Therefore, Eqs. (7.45) and (7.46) can be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 1720, 1540, 1810],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 1823, 1540, 1912],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "From Eqs. [7.45 (a)] and [7.46 (a)], we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 1955, 1540, 2048],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "260",
+    "2022-23"
+  ],
+  "note": "Page opens with Figure 7.20 (transformer winding arrangements, deferred) and its caption; the prose starts a new paragraph. Display equations 7.45, 7.46, εₛ = vₛ, 7.45(a), 7.46(a) and 7.47 deferred to the special transcriber. Subscripts p/s on v, ε, N written as real Unicode subscripts (ₚ, ₛ) where the text layer flattens them. Reprint stamp on this page reads 2022-23."
+}

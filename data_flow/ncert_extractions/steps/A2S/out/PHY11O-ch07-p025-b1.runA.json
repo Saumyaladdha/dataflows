@@ -1,0 +1,23 @@
+{
+  "kind": "table",
+  "caption": "Table 7.1 Moments of inertia of some regular shaped bodies about specific axes",
+  "header": [
+    "Z",
+    "Body",
+    "Axis",
+    "Figure",
+    "I"
+  ],
+  "rows": [
+    ["(1)", "Thin circular ring, radius R", "Perpendicular to plane, at centre", "", "M R²"],
+    ["(2)", "Thin circular ring, radius R", "Diameter", "", "M R²/2"],
+    ["(3)", "Thin rod, length L", "Perpendicular to rod, at mid point", "", "M L²/12"],
+    ["(4)", "Circular disc, radius R", "Perpendicular to disc at centre", "", "M R²/2"],
+    ["(5)", "Circular disc, radius R", "Diameter", "", "M R²/4"],
+    ["(6)", "Hollow cylinder, radius R", "Axis of cylinder", "", "M R²"],
+    ["(7)", "Solid cylinder, radius R", "Axis of cylinder", "", "M R²/2"],
+    ["(8)", "Solid sphere, radius R", "Diameter", "", "2 M R²/5"]
+  ],
+  "repeated_header": false,
+  "note": "The 'Figure' column holds drawings only, so its cells are left empty; the row (3) drawing carries the axis labels z, x, y. First header cell is printed as 'Z' (kept as printed). Caption line 'Table 7.1 ...' sits at the top of the target box and is given in caption. Running header and the 'Theorem of perpendicular axes' text below the table are outside the target box and excluded."
+}

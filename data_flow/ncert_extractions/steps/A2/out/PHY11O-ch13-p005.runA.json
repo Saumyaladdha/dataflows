@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [140, 230, 740, 760],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 13.3 Experimental T-V curves (solid lines) for CO₂ at three pressures compared with Charles’ law (dotted lines). T is in units of 300 K and V in units of 0.13 litres."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We next consider some examples which give us information about the volume occupied by the molecules and the volume of a single molecule.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 13.1 The density of water is 1000 kg m⁻³. The density of water vapour at 100 °C and 1 atm pressure is 0.6 kg m⁻³. The volume of a molecule multiplied by the total number gives ,what is called, molecular volume. Estimate the ratio (or fraction) of the molecular volume to the total volume occupied by the water vapour under the above conditions of temperature and pressure.",
+      "bold_terms": ["Example 13.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Answer For a given mass of water molecules, the density is less if volume is large. So the volume of the vapour is 1000/0.6 = 1/(6 ×10⁻⁴) times larger. If densities of bulk water and water molecules are same, then the fraction of molecular volume to the total volume in liquid state is 1. As volume in vapour state has increased, the fractional volume is less by the same amount, i.e. 6×10⁻⁴.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 13.2 Estimate the volume of a water molecule using the data in Example 13.1.",
+      "bold_terms": ["Example 13.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Answer In the liquid (or solid) phase, the molecules of water are quite closely packed. The density of water molecule may therefore, be regarded as roughly equal to the density of bulk water = 1000 kg m⁻³. To estimate the volume of a water molecule, we need to know the mass of a single water molecule. We know that 1 mole of water has a mass approximately equal to\n(2 + 16)g = 18 g = 0.018 kg.\nSince 1 mole contains about 6 × 10²³ molecules (Avogadro’s number), the mass of a molecule of water is (0.018)/(6 × 10²³) kg = 3 × 10⁻²⁶ kg. Therefore, a rough estimate of the volume of a water molecule is as follows :\nVolume of a water molecule\n= (3 × 10⁻²⁶ kg)/ (1000 kg m⁻³)\n= 3 × 10⁻²⁹ m³\n= (4/3) π (Radius)³\nHence, Radius ≈ 2 ×10⁻¹⁰ m = 2 Å",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 13.3 What is the average distance between atoms (interatomic distance) in water? Use the data given in Examples 13.1 and 13.2.",
+      "bold_terms": ["Example 13.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Answer : A given mass of water in vapour state has 1.67×10³ times the volume of the same mass of water in liquid state (Ex. 13.1). This is also the increase in the amount of volume available for each molecule of water. When volume increases by 10³ times the radius increases by V¹/³ or 10 times, i.e., 10 × 2 Å = 20 Å. So the average distance is 2 × 20 = 40 Å.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Example 13.4 A vessel contains two non-reactive gases : neon (monatomic) and oxygen (diatomic). The ratio of their partial pressures is 3:2. Estimate the ratio of (i) number of molecules and (ii) mass density of neon and oxygen in the vessel. Atomic mass of Ne = 20.2 u, molecular mass of O₂ = 32.0 u.",
+      "bold_terms": ["Example 13.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Answer Partial pressure of a gas in a mixture is the pressure it would have for the same volume and temperature if it alone occupied the vessel. (The total pressure of a mixture of non-reactive gases is the sum of partial pressures due to its constituent gases.) Each gas (assumed ideal) obeys the gas law. Since V and T are common to the two gases, we have P₁V = µ₁ RT and P₂V = µ₂ RT, i.e. (P₁/P₂) = (µ₁ / µ₂). Here 1 and 2 refer to neon and oxygen respectively. Since (P₁/P₂) = (3/2) (given), (µ₁/ µ₂) = 3/2.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "KINETIC THEORY",
+    "327",
+    "2022-23",
+    "◁"
+  ],
+  "note": "Fig. 13.3 T-V graph deferred as figure (bbox in original 1706x2219 pixels). '◁' lines in the text layer are the printed end-of-example triangle markers (decorative). Example 13.4's Answer has no end marker on this page, so the worked answer likely continues on the next page, but the page's last sentence is complete, hence last_block_continues_on_next=false. Text layer µ (micro sign) kept for the printed Greek mu; superscript minus restored from the image where the layer shows '–3', '-4', '–26' etc."
+}

@@ -1,0 +1,119 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "We can rearrange the above terms to obtain",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [168, 285, 787, 402],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "This is Bernoulli’s equation. Since 1 and 2 refer to any two locations along the pipeline, we may write the expression in general as",
+      "bold_terms": ["Bernoulli’s equation"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [168, 519, 787, 598],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [156, 642, 787, 1078],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 10.9 The flow of an ideal fluid in a pipe of varying cross section. The fluid in a section of length v₁∆t moves to the section of length v₂∆t in time ∆t."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In words, the Bernoulli’s relation may be stated as follows: As we move along a streamline the sum of the pressure (P), the kinetic energy per unit volume (ρv²/2) and the potential energy per unit volume (ρgh) remains a constant.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Note that in applying the energy conservation principle, there is an assumption that no energy is lost due to friction. But in fact, when fluids flow, some energy does get lost due to internal friction. This arises due to the fact that in a fluid flow, the different layers of the fluid flow with different velocities. These layers exert frictional forces on each other resulting in a loss of energy. This property of the fluid is called viscosity and is discussed in more detail in a later section. The lost kinetic energy of the fluid gets converted into heat energy. Thus, Bernoulli’s equation ideally applies to fluids with zero viscosity or non-viscous fluids. Another restriction on application of Bernoulli theorem is that the fluids must be incompressible, as the elastic energy of the fluid is also not taken into consideration. In practice, it has a large number of useful applications and can help explain a wide variety of phenomena for low viscosity incompressible fluids.  Bernoulli’s equation also does not hold for non-steady or turbulent flows, because in that situation velocity and pressure are constantly fluctuating in time.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "When a fluid is at rest i.e., its velocity is zero everywhere, Bernoulli’s equation becomes",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [860, 692, 1139, 776],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "which is same as Eq. (10.6).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "10.4.1 Speed of Efflux: Torricelli’s Law"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The word efflux means fluid outflow. Torricelli discovered that the speed of efflux from an open tank is given by a formula identical to that of a freely falling body. Consider a tank containing a liquid of density ρ with a small hole in its side at a height y₁ from the bottom (see Fig. 10.10). The air above the liquid, whose surface is at height y₂, is at pressure P. From the equation of continuity [Eq. (10.10)] we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1123, 1190, 1285, 1329],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [983, 1352, 1424, 1776],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure_caption",
+      "text": "Fig. 10.10 Torricelli’s law. The speed of efflux, v₁, from the side of the container is given by the application of Bernoulli’s equation. If the container is open at the top to the atmosphere then v₁ = √(2gh)."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "259",
+    "2022-23"
+  ],
+  "note": "Two-column page. Equations (10.12), (10.13), the P1/P2 rest-case pair and the continuity pair are deferred as needs_special. Inline fraction for kinetic energy per unit volume written as (ρv²/2). previous_page_last_block was null; page opens with a complete sentence so no continuation flagged."
+}

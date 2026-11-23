@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [515, 283, 1410, 718],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.26  Schematic diagram of a reflecting telescope (Cassegrain)."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "the telescope tube. One must have an eyepiece and the observer right there, obstructing some light (depending on the size of the observer cage). This is what is done in the very large 200 inch (~5.08 m) diameters, Mt. Palomar telescope, California. The viewer sits near the focal point of the mirror, in a small cage. Another solution to the problem is to deflect the light being focussed by another mirror. One such arrangement using a convex secondary mirror to focus the incident light, which now passes through a hole in the objective primary mirror, is shown in Fig. 9.26. This is known as a Cassegrain telescope, after its inventor. It has the advantages of a large focal length in a short telescope. The largest telescope in India is in Kavalur, Tamil Nadu. It is a 2.34 m diameter reflecting telescope (Cassegrain). It was ground, polished, set up, and is being used by the Indian Institute of Astrophysics, Bangalore. The largest reflecting telescopes in the world are the pair of Keck telescopes in Hawaii, USA, with a reflector of 10 metre in diameter.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["Cassegrain"]
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "1. Reflection is governed by the equation ∠i = ∠r′ and refraction by the Snell’s law, sini/sinr = n, where the incident ray, reflected ray, refracted ray and normal lie in the same plane. Angles of incidence, reflection and refraction are i, r′ and r, respectively.\n2. The critical angle of incidence ic for a ray incident from a denser to rarer medium, is that angle for which the angle of refraction is 90°. For i > ic, total internal reflection occurs. Multiple internal reflections in diamond (ic ≅ 24.4°), totally reflecting prisms and mirage, are some examples of total internal reflection. Optical fibres consist of glass fibres coated with a thin layer of material of lower refractive index. Light incident at an angle at one end comes out at the other, after multiple internal reflections, even if the fibre is bent.",
+      "bold_terms": [],
+      "italic_terms": ["critical angle of incidence", "lower"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "246",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although this is page 26; the body paragraph visibly starts mid-sentence ('the telescope tube.'), so it is marked as continuing from the previous page. The SUMMARY box ends at the foot of the page after point 2 and appears to continue on the next page. In 'ic' the c is printed as a subscript (i subscript c); Unicode has no subscript c, so it is written inline as 'ic'. The text layer's 'Ði = Ðr¢' and '@' are corrupted; the image prints '∠i = ∠r′' and '≅'."
+}

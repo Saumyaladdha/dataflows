@@ -1,0 +1,78 @@
+{
+  "chapter": "PHY11-CH08",
+  "subtopics": [
+    {
+      "n": 1,
+      "name": "Elasticity and plasticity of solids",
+      "from_heading": "8.1",
+      "passages": ["PHY11L-CH08-P01", "PHY11L-CH08-P02", "PHY11L-CH08-P03", "PHY11L-CH08-P04"]
+    },
+    {
+      "n": 2,
+      "name": "Stress and strain: tensile, shearing and hydraulic",
+      "from_heading": "8.2",
+      "passages": ["PHY11L-CH08-P05", "PHY11L-CH08-P06", "PHY11L-CH08-P07", "PHY11L-CH08-P08", "PHY11L-CH08-P09", "PHY11L-CH08-P11", "PHY11L-CH08-P12", "PHY11L-CH08-P13", "PHY11L-CH08-P14", "PHY11L-CH08-P55", "PHY11L-CH08-P56", "PHY11L-CH08-P65"]
+    },
+    {
+      "n": 3,
+      "name": "Hooke's law",
+      "from_heading": "8.3",
+      "passages": ["PHY11L-CH08-P15", "PHY11L-CH08-P16"]
+    },
+    {
+      "n": 4,
+      "name": "Stress-strain curve: proportional limit, yield point, ultimate strength and fracture",
+      "from_heading": "8.4",
+      "passages": ["PHY11L-CH08-P10", "PHY11L-CH08-P17", "PHY11L-CH08-P18", "PHY11L-CH08-P19", "PHY11L-CH08-P59"]
+    },
+    {
+      "n": 5,
+      "name": "Stress-strain behaviour of elastomers (rubber, aorta)",
+      "from_heading": "8.4",
+      "passages": ["PHY11L-CH08-P20", "PHY11L-CH08-P21"]
+    },
+    {
+      "n": 6,
+      "name": "Elastic moduli and their types at a glance",
+      "from_heading": "8.4",
+      "passages": ["PHY11L-CH08-P22", "PHY11L-CH08-P42", "PHY11L-CH08-P43"]
+    },
+    {
+      "n": 7,
+      "name": "Young's modulus",
+      "from_heading": "8.5.1",
+      "passages": ["PHY11L-CH08-P23", "PHY11L-CH08-P24", "PHY11L-CH08-P25", "PHY11L-CH08-P26", "PHY11L-CH08-P27", "PHY11L-CH08-P28", "PHY11L-CH08-P29", "PHY11L-CH08-P30", "PHY11L-CH08-P57", "PHY11L-CH08-P58", "PHY11L-CH08-P60", "PHY11L-CH08-P61", "PHY11L-CH08-P63", "PHY11L-CH08-P64", "PHY11L-CH08-P66", "PHY11L-CH08-P67"]
+    },
+    {
+      "n": 8,
+      "name": "Shear modulus (modulus of rigidity)",
+      "from_heading": "8.5.2",
+      "passages": ["PHY11L-CH08-P31", "PHY11L-CH08-P32", "PHY11L-CH08-P33", "PHY11L-CH08-P34", "PHY11L-CH08-P35", "PHY11L-CH08-P36", "PHY11L-CH08-P62"]
+    },
+    {
+      "n": 9,
+      "name": "Bulk modulus and compressibility",
+      "from_heading": "8.5.2",
+      "passages": ["PHY11L-CH08-P38", "PHY11L-CH08-P39", "PHY11L-CH08-P40", "PHY11L-CH08-P41", "PHY11L-CH08-P44", "PHY11L-CH08-P68", "PHY11L-CH08-P69", "PHY11L-CH08-P70", "PHY11L-CH08-P71", "PHY11L-CH08-P72"]
+    },
+    {
+      "n": 10,
+      "name": "Poisson's ratio",
+      "from_heading": "8.5.4",
+      "passages": ["PHY11L-CH08-P45"]
+    },
+    {
+      "n": 11,
+      "name": "Elastic potential energy in a stretched wire",
+      "from_heading": "8.5.4",
+      "passages": ["PHY11L-CH08-P46", "PHY11L-CH08-P47"]
+    },
+    {
+      "n": 12,
+      "name": "Applications of elastic behaviour of materials (cranes, beams, pillars, mountain height)",
+      "from_heading": "8.6",
+      "passages": ["PHY11L-CH08-P37", "PHY11L-CH08-P48", "PHY11L-CH08-P49", "PHY11L-CH08-P50", "PHY11L-CH08-P51", "PHY11L-CH08-P52", "PHY11L-CH08-P53", "PHY11L-CH08-P54"]
+    }
+  ],
+  "note": "Headings list lacks 8.5 (Elastic moduli), 8.5.3 (Bulk Modulus) and 8.5.5 (Elastic potential energy); bulk-modulus passages P38-P44 are given from_heading 8.5.2 and elastic PE passages P46-P47 from_heading 8.5.4 as the nearest preceding headings in the input. P37 (Fig. 8.6 beam loaded at centre) sits in the shear-modulus run but illustrates 8.6 applications, so it is placed there. P41 (bulk modulus table) carries the shear-modulus G values duplicated from P35. P32/P34 cite 'Eq. (9.4)' and 'Table 9.2' (old numbering). Summary P55 and Points to Ponder P56 are chapter-wide; placed under subtopic 2."
+}

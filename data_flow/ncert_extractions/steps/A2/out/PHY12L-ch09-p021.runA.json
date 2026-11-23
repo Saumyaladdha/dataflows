@@ -1,0 +1,43 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [245, 288, 1006, 1502],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.23 A simple microscope; (a) the magnifying lens is located such that the image is at the near point, (b) the angle subtanded by the object, is the same as that at the near point, and (c) the object near the focal point of the lens; the image is far off but closer than infinity.",
+      "bold_terms": ["FIGURE 9.23"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "than the focal length of the lens, the image is virtual and closer than infinity. Although the closest comfortable distance for viewing the image is when it is at the near point (distance D ≅ 25 cm), it causes some strain on the eye. Therefore, the image formed at infinity is often considered most suitable for viewing by the relaxed eye. We show both cases, the first in Fig. 9.23(a), and the second in Fig. 9.23(b) and (c).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The linear magnification m, for the image formed at the near point D, by a simple microscope can be obtained by using the relation",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "241",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null, but the page's first prose block opens mid-sentence ('than the focal length of the lens, ...'), so it is marked as continuing from the previous page. The text layer renders the approximately-equal sign in 'D ≅ 25 cm' as '@'; the image prints ≅, which is what is written. Caption spelling 'subtanded' is copied as printed. Last block ends 'using the relation' and continues onto the next page (the equation). Figure 9.23 (a), (b), (c) deferred as one figure block; bbox in original image pixels."
+}

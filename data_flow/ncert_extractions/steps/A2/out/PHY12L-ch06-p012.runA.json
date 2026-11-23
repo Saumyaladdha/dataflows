@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 6.7\nA wheel with 10 metallic spokes each 0.5 m long is rotated with a speed of 120 rev/min in a plane normal to the horizontal component of earth’s magnetic field HE at a place. If HE = 0.4 G at the place, what is the induced emf between the axle and the rim of the wheel? Note that 1 G = 10⁻⁴ T.\nSolution\nInduced emf = (1/2) ω B R²\n= (1/2) × 4π × 0.4 × 10⁻⁴ × (0.5)²\n= 6.28 × 10⁻⁵ V\nThe number of spokes is immaterial because the emf’s across the spokes are in parallel.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 6.7", "Solution"],
+      "italic_terms": ["in parallel"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "6.7 INDUCTANCE"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "An electric current can be induced in a coil by flux change produced by another coil in its vicinity or flux change produced by the same coil. These two situations are described separately in the next two sub-sections. However, in both the cases, the flux through a coil is proportional to the current. That is, ΦB α I.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Further, if the geometry of the coil does not vary with time then,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 1115, 370, 1200],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "For a closely wound coil of N turns, the same magnetic flux is linked with all the turns. When the flux ΦB through the coil changes, each turn contributes to the induced emf. Therefore, a term called flux linkage is used which is equal to NΦB for a closely wound coil and in such a case",
+      "bold_terms": [],
+      "italic_terms": ["flux linkage"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1350, 335, 1395],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The constant of proportionality, in this relation, is called inductance. We shall see that inductance depends only on the geometry of the coil and intrinsic material properties. This aspect is akin to capacitance which for a parallel plate capacitor depends on the plate area and plate separation (geometry) and the dielectric constant K of the intervening medium (intrinsic material property).",
+      "bold_terms": [],
+      "italic_terms": ["inductance"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Inductance is a scalar quantity. It has the dimensions of [M L² T⁻² A⁻²] given by the dimensions of flux divided by the dimensions of current. The SI unit of inductance is henry and is denoted by H. It is named in honour of Joseph Henry who discovered electromagnetic induction in USA, independently of Faraday in England.",
+      "bold_terms": [],
+      "italic_terms": ["henry"]
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "6.7.1 Mutual inductance"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Consider Fig. 6.12 which shows two long co-axial solenoids each of length l. We denote the radius of the inner solenoid S₁ by r₁ and the number of turns per unit length by n₁. The corresponding quantities for the outer solenoid S₂ are r₂ and n₂, respectively. Let N₁ and N₂ be the total number of turns of coils S₁ and S₂, respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic",
+    "Induction",
+    "165",
+    "EXAMPLE 6.7",
+    "Reprint 2026-27"
+  ],
+  "note": "Subscripts E (in H_E) and B (in Φ_B) are printed as subscript capitals, which have no Unicode subscript form; written as HE and ΦB as in the text layer. Two displayed relations (dΦB/dt ∝ dI/dt and NΦB ∝ I) deferred as equations. previous_page_last_block was null; the page opens cleanly with Example 6.7."
+}

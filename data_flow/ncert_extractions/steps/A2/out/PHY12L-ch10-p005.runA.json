@@ -1,0 +1,140 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "In order to determine the shape of the refracted wavefront, we draw a sphere of radius v₂τ from the point A in the second medium (the speed of the wave in the second medium is v₂). Let CE represent a tangent plane drawn from the point C on to the sphere. Then, AE = v₂ τ and CE would represent the refracted wavefront.  If we now consider the triangles ABC and AEC, we readily obtain",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 580, 916, 662],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "and",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 713, 916, 796],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where i and r are the angles of incidence and refraction, respectively. Thus we obtain",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 878, 916, 966],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "From the above equation, we get the important result that if r < i (i.e., if the ray bends toward the normal), the speed of the light wave in the second medium (v₂) will be less then the speed of the light wave in the first medium (v₁). This prediction is opposite to the prediction from the corpuscular model of light and as later experiments showed, the prediction of the wave theory is correct. Now, if c represents the speed of light in vacuum, then,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1267, 916, 1349],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "and",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1405, 916, 1488],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "are known as the refractive indices of medium 1 and medium 2, respectively. In terms of the refractive indices, Eq. (10.3) can be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1603, 1129, 1648],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "This is the Snell’s law of refraction. Further, if λ₁ and λ₂ denote the wavelengths of light in medium 1 and medium 2, respectively and if the distance BC is equal to λ₁ then the distance AE will be equal to λ₂ (because if the crest from B has reached C in time τ, then the crest from A should have also reached E in time τ); thus,",
+      "bold_terms": [],
+      "italic_terms": ["Snell’s law of refraction"]
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1837, 426, 1924],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "or",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1980, 1129, 2058],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1028, 349, 1294, 742],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "box",
+      "text": "Christiaan Huygens (1629 – 1695) Dutch physicist, astronomer, mathematician and the founder of the wave theory of light. His book, Treatise on light, makes fascinating reading even today. He brilliantly explained the double refraction shown by the mineral calcite in this work in addition to reflection and refraction. He was the first to analyse circular and simple harmonic motion and designed and built improved clocks and telescopes. He discovered the true geometry of Saturn’s rings.",
+      "bold_terms": ["Christiaan Huygens (1629 – 1695)"],
+      "italic_terms": ["Treatise on light"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "259",
+    "Reprint 2026-27",
+    "CHRISTIAAN HUYGENS (1629 – 1695)"
+  ],
+  "note": "Equations (10.1)-(10.7) deferred as needs_special; (10.7) split around the printed 'or'. Block 17 is the Huygens portrait inside the biography side box (block 18). The text layer repeats 'Christiaan Huygens' and '(1629 – 1695)' five times (layering artifact); the page prints it once. The text layer writes tau as 't' and lambda as 'l'; the image prints τ and λ₁/λ₂, transcribed from the image. 'less then' is the book's own spelling, kept. The vertical side banner 'CHRISTIAAN HUYGENS (1629 – 1695)' is listed as removed furniture."
+}

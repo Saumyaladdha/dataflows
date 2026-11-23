@@ -1,0 +1,37 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "energy V(x) is defined if the force F(x) can be written as", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [359, 292, 534, 365], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "This implies that", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [278, 419, 643, 512], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "The work done by a conservative force such as gravity depends on the initial and final positions only. In the previous chapter we have worked on examples dealing with inclined planes. If an object of mass m is released from rest, from the top of a smooth (frictionless) inclined plane of height h, its speed at the bottom is √2gh irrespective of the angle of inclination. Thus, at the bottom of the inclined plane it acquires a kinetic energy, mgh. If the work done or the kinetic energy did depend on other factors such as the velocity or the particular path taken by the object, the force would be called non-conservative.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "The dimensions of potential energy are [ML²T⁻²] and the unit is joule (J), the same as kinetic energy or work. To reiterate, the change in potential energy, for a conservative force, ∆V is equal to the negative of the work done by the force", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [267, 1225, 839, 1258], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "In the example of the falling ball considered in this section we saw how potential energy was converted to kinetic energy. This hints at an important principle of conservation in mechanics, which we now proceed to examine.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "heading", "text": "6.8 THE CONSERVATION OF MECHANICAL ENERGY"},
+    {"n": 10, "kind": "paragraph", "text": "For simplicity we demonstrate this important principle for one-dimensional motion. Suppose that a body undergoes displacement ∆x under the action of a conservative force F. Then from the WE theorem we have,", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [278, 1704, 457, 1737], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "If the force is conservative, the potential energy function V(x) can be defined such that", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [278, 1808, 490, 1840], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "The above equations imply that", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [278, 1868, 839, 1944], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "which means that K + V, the sum of the kinetic and potential energies of the body is a constant. Over the whole path, xi to xf, this means that", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [964, 321, 1525, 354], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "The quantity K +V(x), is called the total mechanical energy of the system. Individually the kinetic energy K and the potential energy V(x) may vary from point to point, but the sum is a constant. The aptness of the term ‘conservative force’ is now clear.", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "paragraph", "text": "Let us consider some of the definitions of a conservative force.", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "list", "text": "A force F(x) is conservative if it can be derived from a scalar quantity V(x) by the relation given by Eq. (6.9). The three-dimensional generalisation requires the use of a vector derivative, which is outside the scope of this book.\nThe work done by the conservative force depends only on the end points. This can be seen from the relation,\nW = Kf – Ki = V (xi) – V(xf)\nwhich depends on the end points.\nA third definition states that the work done by this force in a closed path is zero. This is once again apparent from Eq. (6.11) since xi = xf.", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "paragraph", "text": "Thus, the principle of conservation of total mechanical energy can be stated as", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "paragraph", "text": "The total mechanical energy of a system is conserved if the forces, doing work on it, are conservative.", "bold_terms": ["The total mechanical energy of a system is conserved if the forces, doing work on it, are conservative"], "italic_terms": []},
+    {"n": 23, "kind": "paragraph", "text": "The above discussion can be made more concrete by considering the example of the gravitational force once again and that of the spring force in the next section. Fig. 6.5 depicts a ball of mass m being dropped from a cliff of height H.", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "figure", "needs_special": true, "bbox": [937, 1552, 1437, 1830], "text": ""},
+    {"n": 25, "kind": "figure_caption", "text": "Fig. 6.5 The conversion of potential energy to kinetic energy for a ball of mass m dropped from a height H."}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "121",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but the page opens mid-sentence ('energy V(x) is defined...'), so first block is marked as continuing. Subscripts i and f on x, K and V (xi, xf, Ki, Kf) are printed as subscripts in the image but kept as plain letters because Unicode has no subscript f; the radical in 'is √2gh' is restored from the image (text layer scrambles it as 'gh 2'). Displayed equations deferred to A2S."
+}

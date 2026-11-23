@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "title": "A block sheared by a tangential force F: original faces solid, displaced faces dashed, on a fixed base",
+    "width": 650,
+    "height": 350,
+    "draw": [
+      {"kind": "line", "from": [182, 298], "to": [182, 43]},
+      {"kind": "line", "from": [473, 298], "to": [473, 43]},
+      {"kind": "line", "from": [182, 298], "to": [473, 298]},
+      {"kind": "line", "from": [135, 338], "to": [428, 338]},
+      {"kind": "line", "from": [135, 338], "to": [135, 82]},
+      {"kind": "line", "from": [135, 338], "to": [182, 298]},
+      {"kind": "line", "from": [428, 338], "to": [473, 298]},
+      {"kind": "line", "from": [180, 338], "to": [225, 298], "dashed": true},
+      {"kind": "line", "from": [428, 338], "to": [473, 338], "dashed": true},
+      {"kind": "line", "from": [473, 338], "to": [518, 298], "dashed": true},
+      {"kind": "line", "from": [473, 298], "to": [518, 298], "dashed": true},
+      {"kind": "line", "from": [225, 298], "to": [182, 43], "dashed": true},
+      {"kind": "line", "from": [518, 298], "to": [473, 43], "dashed": true},
+      {"kind": "line", "from": [135, 82], "to": [428, 82], "dashed": true},
+      {"kind": "line", "from": [12, 82], "to": [135, 82]},
+      {"kind": "line", "from": [428, 82], "to": [585, 82]},
+      {"kind": "line", "from": [55, 43], "to": [625, 43]},
+      {"kind": "line", "from": [12, 82], "to": [55, 43]},
+      {"kind": "line", "from": [585, 82], "to": [625, 43]},
+      {"kind": "line", "from": [12, 82], "to": [12, 45]},
+      {"kind": "line", "from": [12, 45], "to": [55, 8]},
+      {"kind": "line", "from": [135, 82], "to": [182, 43]},
+      {"kind": "line", "from": [428, 82], "to": [473, 43]},
+      {"kind": "block", "centre": [340, 25.5], "w": 570, "h": 35, "hatch": true},
+      {"kind": "angle", "vertex": [182, 43], "r": 117, "from_deg": 80.4, "to_deg": 90},
+      {"kind": "angle", "vertex": [473, 43], "r": 117, "from_deg": 80.0, "to_deg": 90},
+      {"kind": "line", "from": [105, 315], "to": [158, 315], "arrow": "end"},
+      {"kind": "label", "text": "F", "at": [83, 315]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [
+    {"text": "aaaaaaaaaaaaaaaaaaaaa", "why": "glyph-run fill pattern of the hatched base slab in the PDF text layer, not a printed word"},
+    {"text": "aaaaaaaaaaaaaaaaaaaaa", "why": "second row of the same glyph-run fill pattern of the hatched base slab"}
+  ],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text holds only 'a' glyph runs, which are the textured fill of the base slab, so they are excluded. The '50 cm' height label beside the left edge is printed in the image but the check reports the print does not have it as text (outlined art in the PDF), so it is dropped as a label. The two small shear-angle arcs carry no printed value, so no angle is claimed; their spans follow the drawn dashed edges (about 9.6 and 10 degrees from vertical)."
+}

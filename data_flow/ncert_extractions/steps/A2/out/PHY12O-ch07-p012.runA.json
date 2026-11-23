@@ -1,0 +1,122 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [631, 315, 946, 392],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "The peak current is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [631, 457, 1044, 500],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "This current oscillates between +1.47A and –1.47 A, and is ahead of the voltage by π/2.\nIf the frequency is doubled, the capacitive reactance is halved and consequently, the current is doubled.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 7.5 A light bulb and an open coil inductor are connected to an ac source through a key as shown in Fig. 7.11.",
+      "bold_terms": ["Example 7.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [870, 772, 1175, 1022],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.11"
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "The switch is closed and after sometime, an iron rod is inserted into the interior of the inductor. The glow of the light bulb (a) increases; (b) decreases; (c) is unchanged, as the iron rod is inserted. Give your answer with reasons.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Solution As the iron rod is inserted, the magnetic field inside the coil magnetizes the iron increasing the magnetic field inside it. Hence, the inductance of the coil increases. Consequently, the inductive reactance of the coil increases. As a result, a larger fraction of the applied ac voltage appears across the inductor, leaving less voltage across the bulb. Therefore, the glow of the light bulb decreases.",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "7.6 AC VOLTAGE APPLIED TO A SERIES LCR CIRCUIT"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Figure 7.12 shows a series LCR circuit connected to an ac source ε. As usual, we take the voltage of the source to be v = vₘ sin ωt.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [212, 1610, 816, 1925],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.12 A series LCR circuit connected to an ac source.",
+      "italic_terms": ["LCR"]
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "If q is the charge on the capacitor and i the current, at time t, we have, from Kirchhoff’s loop rule:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [886, 1713, 1534, 1789],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "We want to determine the instantaneous current i and its phase relationship to the applied alternating voltage v. We shall solve this problem by two methods. First, we use the technique of phasors and in the second method, we solve Eq. (7.20) analytically to obtain the time–dependence of i.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "244",
+    "2022-23",
+    "EXAMPLE 7.4",
+    "EXAMPLE 7.5"
+  ],
+  "note": "Page opens mid-Example 7.4 (its question and first lines are on the previous page), so the first block continues from the previous page although previous_page_last_block is null. The vertical 'EXAMPLE 7.4' / 'EXAMPLE 7.5' side tabs are margin furniture and are listed as removed. Equations (I = V/X_C ..., i_m = √2 I ..., Eq. 7.20) and Figures 7.11 and 7.12 are deferred to the special transcriber. Two-column lower half: left-column Figure 7.12 and caption placed before the right-column text."
+}

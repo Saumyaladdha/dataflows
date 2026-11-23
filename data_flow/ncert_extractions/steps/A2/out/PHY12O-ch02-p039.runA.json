@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "2.23 An electrical technician requires a capacitance of 2 µF in a circuit across a potential difference of 1 kV. A large number of 1 µF capacitors are available to him each of which can withstand a potential difference of not more than 400 V. Suggest a possible arrangement that requires the minimum number of capacitors.",
+      "continues_from_previous": false,
+      "bold_terms": ["2.23"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "2.24 What is the area of the plates of a 2 F parallel plate capacitor, given that the separation between the plates is 0.5 cm? [You will realise from your answer why ordinary capacitors are in the range of µF or less. However, electrolytic capacitors do have a much larger capacitance (0.1 F) because of very minute separation between the conductors.]",
+      "bold_terms": ["2.24"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "2.25 Obtain the equivalent capacitance of the network in Fig. 2.33. For a 300 V supply, determine the charge and voltage across each capacitor.",
+      "bold_terms": ["2.25"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [475, 840, 1040, 1385],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.33"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "2.26 The plates of a parallel plate capacitor have an area of 90 cm² each and are separated by 2.5 mm. The capacitor is charged by connecting it to a 400 V supply.\n(a) How much electrostatic energy is stored by the capacitor?\n(b) View this energy as stored in the electrostatic field between the plates, and obtain the energy per unit volume u. Hence arrive at a relation between u and the magnitude of electric field E between the plates.",
+      "bold_terms": ["2.26"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "2.27 A 4 µF capacitor  is charged by a 200 V supply. It is then disconnected from the supply, and is connected to another uncharged 2 µF capacitor. How much electrostatic energy of the first capacitor is lost in the form of heat and electromagnetic radiation?",
+      "bold_terms": ["2.27"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "2.28 Show that the force on each plate of a parallel plate capacitor has a magnitude equal to (½) QE, where Q is the charge on the capacitor, and E is the magnitude of electric field between the plates. Explain the origin of the factor ½.",
+      "continues_on_next": false,
+      "bold_terms": ["2.28"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electrostatic Potential",
+    "and Capacitance",
+    "89",
+    "2022-23"
+  ],
+  "note": "Exercises page: one question block per exercise (2.23-2.28), sub-parts (a)/(b) of 2.26 kept inside its block. Fig. 2.33 circuit (C1-C4 capacitor labels, 100 pF/200 pF values, 300 V source) deferred as figure; its labels are not in the text layer. Italic u, E, Q are scalar symbols and are not listed as italic_terms. 'cm2' in text layer restored as cm² from the image."
+}

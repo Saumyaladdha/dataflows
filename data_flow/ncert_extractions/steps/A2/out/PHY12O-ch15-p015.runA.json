@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "to be amplified. A block diagram of a typical receiver is shown in Fig. 15.12",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [193, 445, 1468, 650],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.12 Block diagram of a receiver."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Detection is the process of recovering the modulating signal from the modulated carrier wave. We just saw that the modulated carrier wave contains the frequencies ω_c and ω_c ± ω_m. In order to obtain the original message signal m(t) of angular frequency ω_m, a simple method is shown in the form of a block diagram in Fig. 15.13.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [228, 1012, 1147, 1316],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.13 Block diagram of a detector for AM signal. The quantity on y-axis can be current or voltage."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The modulated signal of the form given in (a) of fig. 15.13 is passed through a rectifier to produce the output shown in (b). This envelope of signal (b) is the message signal.  In order to retrieve m(t), the signal is passed through an envelope detector (which may consist of a simple RC circuit).",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "In the present chapter we have discussed some basic concepts of communication and communication systems. We have also discussed one specific type of analog modulation namely Amplitude Modulation (AM). Other forms of modulation and digital communication systems play an important role in modern communication. These and other exciting developments are taking place everyday.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "So far we have restricted our discussion to some basic communication systems. Before we conclude this chapter, it is worth taking a glance at some of the communication systems (see the box) that in recent times have brought major changes in the way we exchange information even in our day-to-day life:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Communication System",
+    "527"
+  ],
+  "note": "Page starts mid-sentence ('to be amplified.') continuing from the previous page, though previous_page_last_block was null. Text layer garbles omega as control characters; read from image: omega with subscripts c and m, written as ω_c and ω_m because Unicode has no subscript c. Page ends with a colon introducing the box on the next page, so last block marked as continuing. No '2024-25' reprint stamp is printed on this page or present in the text layer. Bbox coordinates are in original-resolution pixels (1654x2339)."
+}

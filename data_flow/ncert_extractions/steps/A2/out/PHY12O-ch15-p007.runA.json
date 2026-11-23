@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [200, 330, 1505, 1072],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "15.6  PROPAGATION OF ELECTROMAGNETIC WAVES"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In communication using radio waves, an antenna at the transmitter radiates the Electromagnetic waves (em waves), which travel through the space and reach the receiving antenna at the other end. As the em wave travels away from the transmitter, the strength of the wave keeps on decreasing. Several factors influence the propagation of em waves and the path they follow. At this point, it is also important to understand the composition of the earth’s atmosphere as it plays a vital role in the propagation of em waves. A brief discussion on some useful layers of the atmosphere is given in Table 15.3.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "15.6.1  Ground wave"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "To radiate signals with high efficiency, the antennas should have a size comparable to the wavelength λ of the signal (at least ~ λ/4). At longer wavelengths (i.e., at lower frequencies), the antennas have large physical size and they are located on or very near to the ground. In standard AM broadcast, ground based vertical towers are generally used as transmitting antennas. For such antennas, ground has a strong influence on the propagation of the signal. The mode of propagation is called surface wave propagation and the wave glides over the surface of the earth. A wave induces current in the ground over which it passes and it is attenuated as a result of absorption of energy by the earth. The attenuation of surface waves increases very rapidly with increase in frequency. The maximum range of coverage depends on the transmitted power and frequency (less than a few MHz).",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Communication System",
+    "519"
+  ],
+  "note": "Block n=1 is Table 15.2 (Some important wireless communication frequency bands) including its title bar, deferred whole to the special transcriber; bbox in original 1654x2339 image pixels. The text layer garbles the wavelength symbol in block n=5 as control characters; the image prints λ, which is what is written. No '2024-25' reprint stamp is printed on this page. previous_page_last_block was null although this is page 7; the page opens with a self-contained table, so no continuation is claimed."
+}

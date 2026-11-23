@@ -1,0 +1,94 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "is not merely of theoretical or academic interest but also of practical utility. Imagine a world where there is no electricity – no electric lights, no trains, no telephones and no personal computers. The pioneering experiments of Faraday and Henry have led directly to the development of modern day generators and transformers. Today’s civilisation owes its progress to a great extent to the discovery of electromagnetic induction.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "6.2 THE EXPERIMENTS OF FARADAY AND HENRY"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The discovery and understanding of electromagnetic induction are based on a long series of experiments carried out by Faraday and Henry. We shall now describe some of these experiments.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "Experiment 6.1"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Figure 6.1 shows a coil C₁* connected to a galvanometer G. When the North-pole of a bar magnet is pushed towards the coil, the pointer in the galvanometer deflects, indicating the presence of electric current in the coil. The deflection lasts as long as the bar magnet is in motion. The galvanometer does not show any deflection when the magnet is held stationary. When the magnet is pulled away from the coil, the galvanometer shows deflection in the opposite direction, which indicates reversal of the current’s direction. Moreover, when the South-pole of the bar magnet is moved towards or away from the coil, the deflections in the galvanometer are opposite to that observed with the North-pole for similar movements. Further, the deflection (and hence current) is found to be larger when the magnet is pushed towards or pulled away from the coil faster. Instead, when the bar magnet is held fixed and the coil C₁ is moved towards or away from the magnet, the same effects are observed. It shows that it is the relative motion between the magnet and the coil that is responsible for generation (induction) of electric current in the coil.",
+      "bold_terms": [],
+      "italic_terms": [
+        "it is the relative motion between the magnet and the coil that is responsible for generation (induction) of electric current in the coil"
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "* Wherever the term ‘coil’ or ‘loop’ is used, it is assumed that they are made up of conducting material and are prepared using wires which are coated with insulating material.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Josheph Henry [1797 – 1878] American experimental physicist, professor at Princeton University and first director of the Smithsonian Institution. He made important improvements in electro-magnets by winding coils of insulated wire around iron pole pieces and invented an electromagnetic motor and a new, efficient telegraph. He discoverd self-induction and investigated how currents in one circuit induce currents in another.",
+      "bold_terms": [
+        "Josheph Henry [1797 – 1878]"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        934,
+        1301,
+        1485,
+        1717
+      ],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.1 When the bar magnet is pushed towards the coil, the pointer in the galvanometer G deflects."
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "Experiment 6.2"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "In Fig. 6.2 the bar magnet is replaced by a second coil C₂ connected to a battery. The steady current in the coil C₂ produces a steady magnetic field. As coil C₂ is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electromagnetic",
+    "Induction",
+    "155",
+    "Reprint 2026-27",
+    "JOSEPH HENRY (1797 – 1878)"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('is not merely of theoretical...'), so first block is marked as continuing. The page-bottom footnote (block 6) is placed directly after the paragraph containing its 'C₁*' reference, and the Henry sidebar box, Figure 6.1 and its caption are placed before 'Experiment 6.2', so the paragraph that runs onto the next page ('As coil C₂ is') is the last block. The vertical sidebar tab 'JOSEPH HENRY (1797 – 1878)' is treated as box decoration and removed. Misprints 'Josheph' and 'discoverd' kept as printed."
+}

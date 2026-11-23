@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [378, 210, 940, 297], "text": "", "continues_from_previous": false},
+    {"n": 2, "kind": "paragraph", "text": "Thus, the acceleration of an object moving with speed v in a circle of radius R has a magnitude v²/R and is always directed towards the centre. This is why this acceleration is called centripetal acceleration (a term proposed by Newton). A thorough analysis of centripetal acceleration was first published in 1673 by the Dutch scientist Christiaan Huygens (1629-1695) but it was probably known to Newton also some years earlier. “Centripetal” comes from a Greek term which means ‘centre-seeking’. Since v and R are constant, the magnitude of the centripetal acceleration is also constant. However, the direction changes — pointing always towards the centre. Therefore, a centripetal acceleration is not a constant vector.", "bold_terms": ["directed towards the centre", "centripetal acceleration"], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "We have another way of describing the velocity and the acceleration of an object in uniform circular motion. As the object moves from P to P′ in time ∆t (= t′ – t), the line CP (Fig. 3.18) turns through an angle ∆θ as shown in the figure. ∆θ is called angular distance. We define the angular speed ω (Greek letter omega) as the time rate of change of angular displacement :", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [378, 1123, 940, 1199], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Now, if the distance travelled by the object during the time ∆t is ∆s, i.e. PP′ is ∆s, then :", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [400, 1280, 950, 1366], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "but ∆s = R ∆θ. Therefore :", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [378, 1415, 940, 1528], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "We can express centripetal acceleration ac in terms of angular speed :", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [988, 210, 1620, 373], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "The time taken by an object to make one revolution is known as its time period T and the number of revolution made in one second is called its frequency ν (=1/T). However, during this time the distance moved by the object is s = 2πR.", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "paragraph", "text": "Therefore, v = 2πR/T =2πRν (3.47)", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "In terms of frequency ν, we have", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [1080, 653, 1620, 767], "text": ""},
+    {"n": 15, "kind": "box", "text": "Example 3.9 An insect trapped in a circular groove of radius 12 cm moves along the groove steadily and completes 7 revolutions in 100 s. (a) What is the angular speed, and the linear speed of the motion? (b) Is the acceleration vector a constant vector ? What is its magnitude ?", "bold_terms": ["Example 3.9"], "italic_terms": []},
+    {"n": 16, "kind": "paragraph", "text": "Answer This is an example of uniform circular motion. Here R = 12 cm. The angular speed ω is given by", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [1080, 1156, 1566, 1193], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "The linear speed v is :", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [1080, 1237, 1598, 1274], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "The direction of velocity v is along the tangent to the circle at every point. The acceleration is directed towards the centre of the circle. Since this direction changes continuously, acceleration here is not a constant vector. However, the magnitude of acceleration is constant:", "bold_terms": [], "italic_terms": ["not"]},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [1080, 1523, 1598, 1609], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "42",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "Two-column page, left column read first. previous_page_last_block was null although this is page 16, so continuation of the opening equation (3.43) could not be judged against the previous page; set false. Block 9 writes 'ac' as in the text layer because Unicode has no subscript c (page prints a with subscript c). Worked-example computation lines (omega, v, a) deferred as equations since they carry superscript units (s⁻¹, s⁻²) and the omega line image appears to lack the × that the text layer has. Bold vector v in block 20 excluded from bold_terms per vector-notation rule. The ⊳/◀ example markers were omitted as decoration."
+}

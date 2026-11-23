@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "weigh half way down to the centre of the earth if it weighed 250 N on the surface ?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "8.17 A rocket is fired vertically with a speed of 5 km s⁻¹ from the earth’s surface. How far from the earth does the rocket go before returning to the earth ?  Mass  of the earth = 6.0 × 10²⁴ kg; mean radius of the earth = 6.4 × 10⁶ m; G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+      "bold_terms": ["8.17"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "8.18 The escape speed of a projectile on the earth’s surface is 11.2 km s⁻¹. A body is projected out with thrice this speed. What is the speed of the body far away from the earth? Ignore the presence of the sun and other planets.",
+      "bold_terms": ["8.18"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "8.19 A satellite orbits the earth at a height of 400 km above the surface. How much energy must be expended to rocket the satellite out of the earth’s gravitational influence? Mass of the satellite = 200 kg; mass of the earth = 6.0×10²⁴ kg;  radius  of the earth = 6.4 × 10⁶ m; G = 6.67 × 10⁻¹¹ N m² kg⁻².",
+      "bold_terms": ["8.19"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "8.20 Two stars each of one solar mass (= 2×10³⁰ kg) are approaching each other for a head on collision. When they are a distance 10⁹ km, their speeds are negligible. What is the speed with which they collide ? The radius of each star is 10⁴ km. Assume the stars to remain undistorted until they collide. (Use the known value of G).",
+      "bold_terms": ["8.20"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "8.21 Two heavy spheres each of mass 100 kg and radius 0.10 m are placed 1.0 m apart on a horizontal table. What is the gravitational force and potential at the mid point of the line joining the centres of the spheres ? Is  an object placed at that point in equilibrium? If so, is the equilibrium stable or unstable ?",
+      "bold_terms": ["8.21"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "Additional Exercises"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "8.22 As you have learnt in the text, a geostationary satellite orbits the earth at a height of nearly 36,000 km from the surface of the earth. What is the potential due to earth’s gravity at the site of this satellite ? (Take the potential energy at infinity to be zero). Mass of the earth = 6.0×10²⁴ kg, radius = 6400 km.",
+      "bold_terms": ["8.22"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "8.23 A star 2.5 times the mass of the sun and collapsed to a size of 12 km rotates with a speed of 1.2 rev. per second. (Extremely compact stars of this kind are known as neutron stars. Certain stellar objects called pulsars belong to this category). Will an object placed on its equator remain stuck to its surface due to gravity ? (mass of the sun = 2×10³⁰ kg).",
+      "bold_terms": ["8.23"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "8.24 A spaceship is stationed on Mars. How much energy must be expended on the spaceship to launch it out of the solar system ? Mass of the space ship = 1000 kg; mass of the sun = 2×10³⁰ kg; mass of mars = 6.4×10²³ kg; radius of mars = 3395 km; radius of the orbit of mars = 2.28 ×10⁸ km; G = 6.67×10⁻¹¹ N m² kg⁻².",
+      "bold_terms": ["8.24"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "8.25 A rocket is fired ‘vertically’ from the surface of mars with a speed of 2 km s⁻¹. If 20% of its initial energy is lost due to martian atmospheric resistance, how far will the rocket go from the surface of mars before returning to it ? Mass of mars = 6.4×10²³ kg; radius of mars = 3395 km; G = 6.67×10⁻¹¹  N m² kg⁻².",
+      "bold_terms": ["8.25"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "202",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercises page. Block 1 is the tail of exercise 8.16 from the previous page (previous_page_last_block was null, but the page clearly opens mid-question). Superscripts, minus signs and units read from the image. Bold question numbers recorded in bold_terms; italic scalar G excluded per the carve-out."
+}

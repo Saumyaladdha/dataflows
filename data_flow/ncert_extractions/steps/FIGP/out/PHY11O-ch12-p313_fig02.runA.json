@@ -1,0 +1,17 @@
+{"spec": {"title": "Refrigerator or heat pump: work W in, heat Q2 taken from the cold reservoir T2, heat Q1 given to the hot reservoir T1", "width": 640, "height": 210, "draw": [
+{"kind": "block", "centre": [87, 92.5], "w": 130, "h": 95},
+{"kind": "block", "centre": [536, 92.5], "w": 128, "h": 95},
+{"kind": "ellipse", "centre": [316, 82], "rx": 77, "ry": 48},
+{"kind": "line", "from": [318, 188], "to": [318, 102], "arrow": "end"},
+{"kind": "line", "from": [239, 82], "to": [152, 82], "arrow": "end"},
+{"kind": "line", "from": [472, 82], "to": [393, 82], "arrow": "end"},
+{"kind": "label", "text": "Hot", "at": [100, 112], "style": "serif"},
+{"kind": "label", "text": "Reservoir", "at": [100, 84], "style": "serif"},
+{"kind": "label", "text": "T", "sub": "1", "at": [98, 55], "style": "serif"},
+{"kind": "label", "text": "Q", "sub": "1", "at": [208, 108], "style": "serif"},
+{"kind": "label", "text": "W", "at": [342, 188], "style": "serif"},
+{"kind": "label", "text": "Q", "sub": "2", "at": [430, 108], "style": "serif"},
+{"kind": "label", "text": "Cold", "at": [535, 112], "style": "serif"},
+{"kind": "label", "text": "Reservoir", "at": [535, 84], "style": "serif"},
+{"kind": "label", "text": "T", "sub": "2", "at": [535, 53], "style": "serif"}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": "Box and ellipse fills (light blue, grey) are a decorative tint and are not drawn."}

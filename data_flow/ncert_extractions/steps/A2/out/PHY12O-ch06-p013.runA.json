@@ -1,0 +1,110 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Thus, mechanical energy which was needed to move the arm PQ is converted into electrical energy (the induced emf) and then to thermal energy.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "There is an interesting relationship between the charge flow through the circuit and the change in the magnetic flux. From Faraday’s law, we have learnt that the magnitude of the induced emf is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 490, 720, 567],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "However,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 610, 774, 687],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 741, 730, 812],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 6.8 Refer to Fig. 6.12(a). The arm PQ of the rectangular conductor is moved from x = 0, outwards. The uniform magnetic field is perpendicular to the plane and extends from x = 0 to x = b and is zero for x > b. Only the arm PQ possesses substantial resistance r. Consider the situation when the arm PQ is pulled outwards from x = 0 to x = 2b, and is then moved back to x = 0 with constant speed v. Obtain expressions for the flux, the induced emf, the force necessary to pull the arm and the power dissipated as Joule heat. Sketch the variation of these quantities with distance.",
+      "bold_terms": ["Example 6.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [687, 1161, 1352, 1657],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.12"
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Solution Let us first consider the forward motion from x = 0 to x = 2b\nThe flux ΦB linked with the circuit SPQR is",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [567, 1777, 916, 1859],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "The induced emf is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [567, 1897, 850, 2039],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "216",
+    "EXAMPLE 6.8",
+    "2022-23"
+  ],
+  "note": "The Example 6.8 box (question, Figure 6.12(a), start of the solution) continues onto the next page; the solution's equations run on. 'EXAMPLE 6.8' removed is the vertical side-tab label of the box, not the bold in-text 'Example 6.8' lead-in kept in block 8. The figure bbox includes its '(a)' sub-label. ΦB is printed as Φ with subscript B (no Unicode subscript capital B exists), kept as in the text layer."
+}

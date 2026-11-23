@@ -1,0 +1,114 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    282,
+    312,
+    549,
+    657
+   ],
+   "text": ""
+  },
+  {
+   "n": 2,
+   "kind": "box",
+   "text": "Thomas Young (1773 – 1829) English physicist, physician and Egyptologist. Young worked on a wide variety of scientific problems, ranging from the structure of the eye and the mechanism of vision to the decipherment of the Rosetta stone. He revived the wave theory of light and recognised that interference phenomena provide proof of the wave properties of light.",
+   "continues_from_previous": false,
+   "bold_terms": [
+    "Thomas Young",
+    "(1773 – 1829)"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "We will have constructive interference resulting in a bright region when $\\displaystyle \\frac{xd}{D} = n\\lambda$. That is,",
+   "continues_from_previous": false,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    740,
+    405,
+    1449,
+    474
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "On the other hand, we will have destructive interference resulting in a dark region when $\\displaystyle \\frac{xd}{D} = \\left(n+\\frac{1}{2}\\right)\\lambda$\nthat is",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    714,
+    623,
+    1449,
+    698
+   ],
+   "text": ""
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "text": "Thus dark and bright bands appear on the screen, as shown in Fig. 10.13. Such bands are called fringes. Equations (10.13) and (10.14) show that dark and bright fringes are equally spaced.",
+   "bold_terms": [],
+   "italic_terms": [
+    "fringes"
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    660,
+    884,
+    1225,
+    1534
+   ],
+   "text": ""
+  },
+  {
+   "n": 9,
+   "kind": "figure_caption",
+   "text": "FIGURE 10.13 Computer generated fringe pattern produced by two point source S₁ and S₂ on the screen GG′ (Fig. 10.12); d = 0.025 mm, D = 5 cm and λ = 5 × 10⁻⁵ cm.) (Adopted from OPTICS by A. Ghatak, Tata McGraw Hill Publishing Co. Ltd., New Delhi, 2000.)"
+  },
+  {
+   "n": 10,
+   "kind": "heading",
+   "text": "10.6 DIFFRACTION"
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "If we look clearly at the shadow cast by an opaque object, close to the region of geometrical shadow, there are alternate dark and bright regions just like in interference. This happens due to the phenomenon of diffraction. Diffraction is a general characteristic exhibited by all types of waves, be it sound waves, light waves, water waves or matter waves. Since the wavelength of light is much smaller than the dimensions of most obstacles; we do not encounter diffraction effects of light in everyday",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "Physics",
+  "266",
+  "Reprint 2026-27",
+  "THOMAS YOUNG (1773 – 1829)"
+ ],
+ "note": "Thomas Young biography box (left column) read first; its portrait is block 1 and the vertical side label 'THOMAS YOUNG (1773 – 1829)' is treated as box decoration and listed as removed. Equations 10.13 and 10.14 deferred to A2S; inline fractions xd/D and 1/2 written linearly. The text layer renders λ as 'l', GG′ as 'GG¢' and 10⁻⁵ as '10–5'; the image values are used. | retry2: xd/D and 1/2 set as stacked inline maths, as printed."
+}

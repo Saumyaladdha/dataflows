@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "(iii) Induction furnace: Induction furnace can be used to produce high temperatures and can be utilised to prepare alloys, by melting the constituent metals. A high frequency alternating current is passed through a coil which surrounds the metals to be melted. The eddy currents generated in the metals produce high temperatures sufficient to melt it.\n(iv) Electric power meters: The shiny metal disc in the electric power meter (analogue type) rotates due to the eddy currents. Electric currents are induced in the disc by magnetic fields produced by sinusoidally varying currents in a coil.\nYou can observe the rotating shiny disc in the power meter of your house.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["Induction furnace", "Electric power meters"]
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "ELECTROMAGNETIC DAMPING\nTake two hollow thin cylindrical pipes of equal internal diameters made of aluminium and PVC, respectively. Fix them vertically with clamps on retort stands. Take a small cylinderical magnet having diameter slightly smaller than the inner diameter of the pipes and drop it through each pipe in such a way that the magnet does not touch the sides of the pipes during its fall. You will observe that the magnet dropped through the PVC pipe takes the same time to come out of the pipe as it would take when dropped through the same height without the pipe. Note the time it takes to come out of the pipe in each case. You will  see that the magnet takes much longer time in the case of aluminium pipe. Why is it so? It is due to the eddy currents that are generated in the aluminium pipe which oppose the change in magnetic flux, i.e., the motion of the magnet. The retarding force due to the eddy currents inhibits the motion of the magnet. Such phenomena are referred to as electromagnetic damping. Note that eddy currents are not generated in PVC pipe as its material is an insulator whereas aluminium is a conductor.",
+      "bold_terms": [],
+      "italic_terms": ["electromagnetic damping"]
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "6.9 INDUCTANCE"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "An electric current can be induced in a coil by flux change produced by another coil in its vicinity or flux change produced by the same coil. These two situations are described separately in the next two sub-sections. However, in both the cases, the flux through a coil is proportional to the current. That is,  ΦB α I.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Further, if the geometry of the coil does not vary with time then,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 1690, 370, 1782],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "For a closely wound coil of N turns, the same magnetic flux is linked with all the turns. When the flux ΦB through the coil changes, each turn contributes to the induced emf. Therefore, a term called flux linkage is used which is equal to NΦB for a closely wound coil and in such a case",
+      "bold_terms": [],
+      "italic_terms": ["flux linkage"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 1920, 340, 1975],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The constant of proportionality, in this relation, is called inductance. We shall see that inductance depends only on the geometry of the coil",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["inductance"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "219",
+    "2022-23"
+  ],
+  "note": "Block 1 continues the numbered list of eddy-current applications ((i), (ii) on the previous page) but starts a new item, not mid-sentence; previous_page_last_block was null. In blocks 4 and 7 the page prints Φ with a subscript B (Φ_B); no Unicode subscript capital B exists, so written ΦB as in the text layer. Box title printed in small caps 'ELECTROMAGNETIC DAMPING'. Misprint 'cylinderical' and the double space in 'You will  see' kept as printed/in the text layer. Display equations dΦB/dt ∝ dI/dt and NΦB ∝ I deferred to A2S. The 'Electromagnetic Induction' header is printed on two lines."
+}

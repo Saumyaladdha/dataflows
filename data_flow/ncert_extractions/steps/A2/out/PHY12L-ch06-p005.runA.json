@@ -1,0 +1,102 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [362, 308, 637, 680],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Michael Faraday [1791–1867] Faraday made numerous contributions to science, viz., the discovery of electromagnetic induction, the laws of electrolysis, benzene, and the fact that the plane of polarisation is rotated in an electric field. He is also credited with the invention of the electric motor, the electric generator and the transformer. He is widely regarded as the greatest experimental scientist of the nineteenth century.",
+      "continues_from_previous": false,
+      "bold_terms": ["Michael Faraday [1791–1867]"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The magnitude of the induced emf in a circuit is equal to the time rate of change of magnetic flux through the circuit.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["The magnitude of the induced", "in a circuit is equal to the time rate of change of magnetic flux through the circuit."]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Mathematically, the induced emf is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [799, 448, 1534, 529],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The negative sign indicates the direction of ε and hence the direction of current in a closed loop. This will be discussed in detail in the next section.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In the case of a closely wound coil of N turns, change of flux associated with each turn, is the same. Therefore, the expression for the total induced emf is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [799, 778, 1534, 853],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The induced emf can be increased by increasing the number of turns N of a closed coil.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "From Eqs. (6.1) and (6.2), we see that the flux can be varied by changing any one or more of the terms B, A and θ. In Experiments 6.1 and 6.2 in Section 6.2, the flux is changed by varying B. The flux can also be altered by changing the shape of a coil (that is, by shrinking it or stretching it) in a magnetic field, or rotating a coil in a magnetic field such that the angle θ between B and A changes. In these cases too, an emf is induced in the respective coils.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 6.1 Consider Experiment 6.2. (a) What would you do to obtain a large deflection of the galvanometer? (b) How would you demonstrate the presence of an induced current in the absence of a galvanometer?\nSolution\n(a) To obtain a large deflection, one or more of the following steps can be taken: (i) Use a rod made of soft iron inside the coil C₂, (ii) Connect the coil to a powerful battery, and (iii) Move the arrangement rapidly towards the test coil C₁.\n(b) Replace the galvanometer by a small bulb, the kind one finds in a small torch light. The relative motion between the two coils will cause the bulb to glow and thus demonstrate the presence of an induced current.\nIn experimental physics one must learn to innovate. Michael Faraday who is ranked as one of the best experimentalists ever, was legendary for his innovative skills.",
+      "bold_terms": ["Example 6.1", "Solution"],
+      "italic_terms": ["In experimental physics one must learn to innovate. Michael Faraday who is ranked as one of the best experimentalists ever, was legendary for his innovative skills."]
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Example 6.2 A square loop of side 10 cm and resistance 0.5 Ω is placed vertically in the east-west plane. A uniform magnetic field of 0.10 T is set up across the plane in the north-east direction. The magnetic field is decreased to zero in 0.70 s at a steady rate. Determine the magnitudes of induced emf and current during this time-interval.",
+      "continues_on_next": true,
+      "bold_terms": ["Example 6.2"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "158",
+    "MICHAEL FARADAY (1791–1867)",
+    "EXAMPLE 6.1",
+    "EXAMPLE 6.2",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although page is 5; the page opens with a fresh italic statement of Faraday's law, so first block treated as not continuing. Block 1 is the portrait of Michael Faraday in the margin sidebar. Example 6.2 box ends after the question; its solution continues on the next page, so last block marked as continuing. Text layer shows 'e' for ε, 'q' for θ and 'W' for Ω; image symbols written instead. The page's reprint stamp reads 'Reprint 2026-27' (not 2024-25)."
+}

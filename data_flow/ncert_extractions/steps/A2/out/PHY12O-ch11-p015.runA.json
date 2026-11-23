@@ -1,0 +1,131 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "LOUIS VICTOR DE BROGLIE (1892 – 1987)"
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Louis Victor de Broglie (1892 – 1987) French physicist who put forth revolutionary idea of wave nature of matter. This idea was developed by Erwin Schródinger into a full-fledged theory of quantum mechanics commonly known as wave mechanics. In 1929, he was awarded the Nobel Prize in Physics for his discovery of the wave nature of electrons.",
+      "bold_terms": ["Louis Victor de Broglie (1892 – 1987)"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "This wavelength is so small that it is beyond any measurement. This is the reason why macroscopic objects in our daily life do not show wave-like properties. On the other hand, in the sub-atomic domain, the wave character of particles is significant and measurable.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Consider an electron (mass m, charge e) accelerated from rest through a potential V. The kinetic energy K of the electron equals the work done (eV ) on it by the electric field:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 627, 1504, 665],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 687, 1504, 763],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 790, 1504, 839],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The de Broglie wavelength λ of the electron is then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 888, 1504, 976],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Substituting the numerical values of h, m, e, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 1068, 1504, 1150],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where V is the magnitude of accelerating potential in volts. For a 120 V accelerating potential, Eq. (11.11) gives λ = 0.112 nm. This wavelength is of the same order as the spacing between the atomic planes in crystals. This suggests that matter waves associated with an electron could be verified by crystal diffraction experiments analogous to X-ray diffraction. We describe the experimental verification of the de Broglie hypothesis in the next section. In 1929, de Broglie was awarded the Nobel Prize in Physics for his discovery of the wave nature of electrons.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The matter–wave picture elegantly incorporated the Heisenberg’s uncertainty principle. According to the principle, it is not possible to measure both the position and momentum of an electron (or any other particle) at the same time exactly. There is always some uncertainty (∆ x) in the specification of position and some uncertainty (∆p) in the specification of momentum. The product of ∆x and ∆p is of the order of ħ* (with ħ = h/2π), i.e.,",
+      "bold_terms": [],
+      "italic_terms": ["uncertainty principle", "both", "at the same time"]
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "* A more rigorous treatment gives ∆x ∆p ≥ ħ/2.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [501, 1722, 1504, 1766],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Equation (11.12) allows the possibility that ∆x is zero; but then ∆p must be infinite in order that the product is non-zero. Similarly, if ∆p is zero, ∆x must be infinite. Ordinarily, both ∆x and ∆p are non-zero such that their product is of the order of ħ.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Now, if an electron has a definite momentum p, (i.e.∆p = 0), by the de Broglie relation, it has a definite wavelength λ. A wave of definite (single)",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "400",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 15; the page opens with an indented new paragraph, so no continuation is assumed. Blocks 1-2 are the de Broglie biography sidebar (vertical banner title + box text); its portrait photo is decorative and omitted. Block 14 is the page footnote, placed after the paragraph carrying its asterisk marker. The text layer drops ħ (h-bar) everywhere; restored from the image. Equations 11.8-11.12 and the 'Now, K = ...' line deferred as needs_special."
+}

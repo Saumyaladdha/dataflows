@@ -1,0 +1,60 @@
+{
+  "spec": {
+    "title": "Superposition of two harmonic waves of equal amplitude: (a) phase difference 0, (b) phase difference pi",
+    "width": 600,
+    "height": 600,
+    "draw": [
+      {"kind": "line", "from": [50, 305], "to": [50, 565]},
+      {"kind": "line", "from": [50, 435], "to": [262, 435]},
+      {"kind": "curve", "points": [[50, 395.2], [60, 402.6], [70, 418.7], [80, 439.2], [90, 458.5], [100, 471.6], [110, 474.8], [120, 467.4], [130, 451.3], [140, 430.8], [150, 411.5], [160, 398.4], [170, 395.2], [180, 402.6], [190, 418.7], [200, 439.2], [210, 458.5], [220, 471.6], [230, 474.8], [240, 467.4], [250, 451.3], [258, 435]]},
+      {"kind": "curve", "dashed": true, "points": [[50, 395.2], [60, 402.6], [70, 418.7], [80, 439.2], [90, 458.5], [100, 471.6], [110, 474.8], [120, 467.4], [130, 451.3], [140, 430.8], [150, 411.5], [160, 398.4], [170, 395.2], [180, 402.6], [190, 418.7], [200, 439.2], [210, 458.5], [220, 471.6], [230, 474.8], [240, 467.4], [250, 451.3], [258, 435]]},
+      {"kind": "line", "from": [150, 465], "to": [182, 465], "arrow": "end"},
+
+      {"kind": "line", "from": [345, 300], "to": [345, 560]},
+      {"kind": "line", "from": [345, 430], "to": [562, 430]},
+      {"kind": "curve", "points": [[345, 328], [355, 380], [365, 440], [375, 490], [385, 508], [397, 490], [412, 430], [428, 372], [443, 353], [458, 372], [480, 430], [495, 490], [510, 507], [523, 490], [537, 430]]},
+      {"kind": "curve", "points": [[345, 382], [355, 420], [365, 470], [375, 500], [385, 508]]},
+      {"kind": "line", "from": [430, 463], "to": [466, 463], "arrow": "end"},
+
+      {"kind": "line", "from": [50, 10], "to": [50, 255]},
+      {"kind": "line", "from": [50, 105], "to": [262, 105]},
+      {"kind": "curve", "points": [[50, 144.5], [60, 136.1], [70, 119.3], [80, 98.7], [90, 79.8], [100, 67.6], [110, 65.5], [120, 73.9], [130, 90.7], [140, 111.3], [150, 130.2], [160, 142.4], [170, 144.5], [180, 136.1], [190, 119.3], [200, 98.7], [210, 79.8], [220, 67.6], [230, 65.5], [240, 73.9], [250, 90.7], [257, 105]]},
+      {"kind": "curve", "dashed": true, "points": [[50, 65.5], [60, 73.9], [70, 90.7], [80, 111.3], [90, 130.2], [100, 142.4], [110, 144.5], [120, 136.1], [130, 119.3], [140, 98.7], [150, 79.8], [160, 67.6], [170, 65.5], [180, 73.9], [190, 90.7], [200, 111.3], [210, 130.2], [220, 142.4], [230, 144.5], [240, 136.1], [250, 119.3], [257, 105]]},
+      {"kind": "line", "from": [145, 167], "to": [180, 167], "arrow": "end"},
+
+      {"kind": "line", "from": [305, 10], "to": [305, 240]},
+      {"kind": "line", "from": [305, 105], "to": [528, 105]},
+
+      {"kind": "label", "text": "y", "italic": true, "at": [55, 582]},
+      {"kind": "label", "text": "a", "at": [30, 470]},
+      {"kind": "label", "text": "o", "at": [30, 435]},
+      {"kind": "label", "text": "-a", "at": [25, 403]},
+      {"kind": "label", "text": "x", "italic": true, "at": [275, 435]},
+      {"kind": "label", "text": "ϕ = 0", "at": [155, 363]},
+
+      {"kind": "label", "text": "y", "italic": true, "at": [348, 580]},
+      {"kind": "label", "text": "2a", "at": [318, 530]},
+      {"kind": "label", "text": "a", "at": [325, 480]},
+      {"kind": "label", "text": "0", "at": [325, 430]},
+      {"kind": "label", "text": "-a", "at": [322, 378]},
+      {"kind": "label", "text": "-2a", "at": [318, 328]},
+      {"kind": "label", "text": "x", "italic": true, "at": [568, 432]},
+      {"kind": "label", "text": "(a)", "style": "serif", "at": [277, 282]},
+
+      {"kind": "label", "text": "y", "italic": true, "at": [50, 258]},
+      {"kind": "label", "text": "a", "at": [30, 137]},
+      {"kind": "label", "text": "o", "at": [30, 105]},
+      {"kind": "label", "text": "-a", "at": [25, 70]},
+      {"kind": "label", "text": "x", "italic": true, "at": [277, 107]},
+      {"kind": "label", "text": "ϕ = π rad", "at": [150, 33]},
+
+      {"kind": "label", "text": "y", "italic": true, "at": [308, 252]},
+      {"kind": "label", "text": "x", "italic": true, "at": [545, 105]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Panel (a) left: the two component waves coincide (solid and dashed drawn on the same sine). Panel (a) right: printed resultant crests sit below the 2a tick and a second curve starts at -a; drawn as printed. Panel (b) right: the zero resultant lies on the x-axis line. The printed (b) letter is absent from the cut image. Colour (blue/black) not reproduced; dashed vs solid distinguishes the waves."
+}

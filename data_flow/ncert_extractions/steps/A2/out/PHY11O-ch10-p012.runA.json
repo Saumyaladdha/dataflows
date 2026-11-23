@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 10.7 Blood velocity: The flow of blood in a large artery of an anesthetised dog is diverted through a Venturi meter. The wider part of the meter has a cross-sectional area equal to that of the artery. A = 8 mm². The narrower part has an area a = 4 mm². The pressure drop in the artery is 24 Pa. What is the speed of the blood in the artery?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 10.7", "Blood velocity:"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Answer We take the density of blood from Table 10.1 to be 1.06 × 10³ kg m⁻³. The ratio of the areas is (A/a) = 2. Using Eq. (10.17) we obtain",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [145, 760, 693, 843],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "10.4.3 Blood Flow and Heart Attack"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Bernoulli’s principle helps in explaining blood flow in artery. The artery may get constricted due to the accumulation of plaque on its inner walls. In order to drive the blood through this constriction a greater demand is placed on the activity of the heart. The speed of the flow of the blood in this region is raised which lowers the pressure inside and the artery may collapse due to the external pressure. The heart exerts further pressure to open this artery and forces the blood through. As the blood rushes through the opening, the internal pressure once again drops due to same reasons leading to a repeat collapse. This may result in heart attack.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "10.4.4 Dynamic Lift"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Dynamic lift is the force that acts on a body, such as airplane wing, a hydrofoil or a spinning ball, by virtue of its motion through a fluid. In many games such as cricket, tennis, baseball, or golf, we notice that a spinning ball deviates from its parabolic trajectory as it moves through air. This deviation can be partly explained on the basis of Bernoulli’s principle.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "list",
+      "text": "(i) Ball moving without spin: Fig. 10.13(a) shows the streamlines around a non-spinning ball moving relative to a fluid. From the symmetry of streamlines it is clear that the velocity of fluid (air) above and below the ball at corresponding points is the same resulting in zero pressure difference. The air therefore, exerts no upward or downward force on the ball.\n(ii) Ball moving with spin: A ball which is spinning drags air along with it. If the surface is rough more air will be dragged. Fig 10.13(b) shows the streamlines of air for a ball which is moving and spinning at the same time. The ball is moving forward and relative to it the air is moving backwards. Therefore, the velocity of air above the ball relative to the ball is larger and below it is smaller (see Section 10.3). The stream lines, thus, get crowded above and rarified below.",
+      "bold_terms": ["Ball moving without spin", "Ball moving with spin"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "This difference in the velocities of air results in the pressure difference between the lower and upper faces and there is a net upward force on the ball. This dynamic lift due to spining is called Magnus effect.",
+      "bold_terms": ["Magnus effect"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [145, 1530, 1441, 1877],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "Fig 10.13 (a) Fluid streaming past a static sphere. (b) Streamlines for a fluid around a sphere spinning clockwise. (c) Air flowing past an aerofoil."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "261",
+    "2022-23"
+  ],
+  "note": "Inline ratio (A/a) in block 2 is printed as a stacked fraction in parentheses; written inline as (A/a). Display equation for v₁ (square root) deferred as block 3. Example-box end markers (triangle glyphs) omitted. Misprint 'spining' kept as printed."
+}

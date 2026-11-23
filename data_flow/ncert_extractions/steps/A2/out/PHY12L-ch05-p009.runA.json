@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution\n(a) Wrong. Magnetic field lines can never emanate from a point, as shown in figure. Over any closed surface, the net flux of B must always be zero, i.e., pictorially as many field lines should seem to enter the surface as the number of lines leaving it. The field lines shown, in fact, represent electric field of a long positively charged wire. The correct magnetic field lines are circling the straight conductor, as described in Chapter 4.\n(b) Wrong. Magnetic field lines (like electric field lines) can never cross each other, because otherwise the direction of field at the point of intersection is ambiguous. There is further error in the figure. Magnetostatic field lines can never form closed loops around empty space. A closed loop of static magnetic field line must enclose a region across which a current is passing. By contrast, electrostatic field lines can never form closed loops, neither in empty space, nor when the loop encloses charges.\n(c) Right. Magnetic lines are completely confined within a toroid. Nothing wrong here in field lines forming closed loops, since each loop encloses a region across which a current passes. Note, for clarity of figure, only a few field lines within the toroid have been shown. Actually, the entire region enclosed by the windings contains magnetic field.\n(d) Wrong. Field lines due to a solenoid at its ends and outside cannot be so completely straight and confined; such a thing violates Ampere’s law. The lines should curve out at both ends, and meet eventually to form closed loops.\n(e) Right. These are field lines outside and inside a bar magnet. Note carefully the direction of field lines inside. Not all field lines emanate out of a north pole (or converge into a south pole). Around both the N-pole, and the S-pole, the net flux of the field is zero.\n(f) Wrong. These field lines cannot possibly represent a magnetic field. Look at the upper region. All the field lines seem to emanate out of the shaded plate. The net flux through a surface surrounding the shaded plate is not zero. This is impossible for a magnetic field. The given field lines, in fact, show the electrostatic field lines around a positively charged upper plate and a negatively charged lower plate. The difference between Fig. [5.6(e) and (f)] should be carefully grasped.\n(g) Wrong. Magnetic field lines between two pole pieces cannot be precisely straight at the ends. Some fringing of lines is inevitable. Otherwise, Ampere’s law is violated. This is also true for electric field lines.",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": ["Wrong", "Right"]
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 5.4\n(a) Magnetic field lines show the direction (at every point) along which a small magnetised needle aligns (at the point). Do the magnetic field lines also represent the lines of force on a moving charged particle at every point?\n(b) If magnetic monopoles existed, how would the Gauss’s law of magnetism be modified?\n(c) Does a bar magnet exert a torque on itself due to its own field? Does one element of a current-carrying wire exert a force on another element of the same wire?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 5.4"],
+      "italic_terms": ["lines of force", "same wire"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "144",
+    "EXAMPLE 5.4",
+    "EXAMPLE 5.3",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with the Solution of Example 5.3 inside the Example 5.3 box whose question (with Fig. 5.6) is on the previous page, so the first block is marked as continuing mid-box; previous_page_last_block was null, so this is judged from the page itself. 'EXAMPLE 5.3' / 'EXAMPLE 5.4' are the vertical sidebar labels of the example boxes. Bold B in (a) is vector notation and not listed in bold_terms. Example 5.4 ends with its questions on this page; its solution presumably follows on the next page as a separate part."
+}

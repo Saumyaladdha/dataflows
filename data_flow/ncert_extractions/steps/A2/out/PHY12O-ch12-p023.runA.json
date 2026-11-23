@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "12.3 What is the shortest wavelength present in the Paschen series of spectral lines?",
+      "continues_from_previous": false,
+      "bold_terms": ["12.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "12.4 A difference of 2.3 eV separates two energy levels in an atom. What is the frequency of radiation emitted when the atom make a transition from the upper level to the lower level?",
+      "bold_terms": ["12.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "12.5 The ground state energy of hydrogen atom is –13.6 eV. What are the kinetic and potential energies of the electron in this state?",
+      "bold_terms": ["12.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "12.6 A hydrogen atom initially in the ground level absorbs a photon, which excites it to the n = 4 level. Determine the wavelength and frequency of photon.",
+      "bold_terms": ["12.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "12.7 (a) Using the Bohr’s model calculate the speed of the electron in a hydrogen atom in the n = 1, 2, and 3 levels. (b) Calculate the orbital period in each of these levels.",
+      "bold_terms": ["12.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "12.8 The radius of the innermost electron orbit of a hydrogen atom is 5.3×10⁻¹¹ m. What are the radii of the n = 2 and n =3 orbits?",
+      "bold_terms": ["12.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "12.9 A 12.5 eV electron beam is used to bombard gaseous hydrogen at room temperature. What series of wavelengths will be emitted?",
+      "bold_terms": ["12.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "12.10 In accordance with the Bohr’s model, find the quantum number that characterises the earth’s revolution around the sun in an orbit of radius 1.5 × 10¹¹ m with orbital speed 3 × 10⁴ m/s. (Mass of earth = 6.0 × 10²⁴ kg.)",
+      "bold_terms": ["12.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES"
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "12.11 Answer the following questions, which help you understand the difference between Thomson’s model and Rutherford’s model better.\n(a) Is the average angle of deflection of α-particles by a thin gold foil predicted by Thomson’s model much less, about the same, or much greater than that predicted by Rutherford’s model?\n(b) Is the probability of backward scattering (i.e., scattering of α-particles at angles greater than 90°) predicted by Thomson’s model much less, about the same, or much greater than that predicted by Rutherford’s model?\n(c) Keeping other factors fixed, it is found experimentally that for small thickness t, the number of α-particles scattered at moderate angles is proportional to t. What clue does this linear dependence on t provide?\n(d) In which model is it completely wrong to ignore multiple scattering for the calculation of average angle of scattering of α-particles by a thin foil?",
+      "bold_terms": ["12.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "12.12 The gravitational attraction between electron and proton in a hydrogen atom is weaker than the coulomb attraction by a factor of about 10⁻⁴⁰. An alternative way of looking at this fact is to estimate the radius of the first Bohr orbit of a hydrogen atom if the electron and proton were bound by gravitational attraction. You will find the answer interesting.",
+      "bold_terms": ["12.12"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "question",
+      "text": "12.13 Obtain an expression for the frequency of radiation emitted when a hydrogen atom de-excites from level n to level (n–1). For large n, show that this frequency equals the classical frequency of revolution of the electron in the orbit.",
+      "continues_on_next": false,
+      "bold_terms": ["12.13"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "436",
+    "2022-23"
+  ],
+  "note": "Exercises page: one question block per exercise (12.3-12.13), 12.11 sub-parts (a)-(d) on their own lines. Page opens cleanly at question 12.3 (previous_page_last_block is null). Italic single-letter symbols (n, t, α) not listed in italic_terms per the scalar-symbol carve-out. Superscript exponents and the minus sign written as printed (10⁻¹¹, 10¹¹, 10⁴, 10²⁴, 10⁻⁴⁰); degree sign restored in 90°. Diagonal 'NCERT not to be republished' watermark ignored."
+}

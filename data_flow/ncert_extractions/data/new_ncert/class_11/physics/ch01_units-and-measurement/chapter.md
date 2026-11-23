@@ -31,9 +31,9 @@ The base units for length, mass and time in these systems were as follows :
 
 The system of units which is at present internationally accepted for measurement is the *Système Internationale d’ Unites* (French for International System of Units), abbreviated as SI. The SI, with standard scheme of symbols, units and abbreviations, developed by the Bureau International des Poids et measures (The International Bureau of Weights and Measures, BIPM) in 1971 were recently revised by the General Conference on Weights and Measures in November 2018. The scheme is now for international usage in scientific, technical, industrial and commercial work. Because SI units used decimal system, conversions within the system are quite simple and convenient. We shall follow the SI units in this book.
 
-![Fig. 1.1 Description of (a) plane angle dθ and](figures/PHY11L-ch01-p002_fig01.svg)
+![Fig. 1.1 Description of (a) plane angle dθ and (b) solid angle dΩ .](https://d30lmobgrc5gb8.cloudfront.net/general/29102026/ncert/2024-25/PHY11L/ch01/PHY11L-ch01-p002_fig01_29102026.svg)
 
-**Fig. 1.1** *Description of (a) plane angle d*θ *and*
+**Fig. 1.1** *Description of (a) plane angle d*θ *and (b) solid angle d*Ω .
 
 In SI, there are seven base units as given in Table 1.1. Besides the seven base units, there are two more units that are defined for (a) plane angle dθ as the ratio of length of arc d*s* to the radius *r* and (b) solid angle dΩ as the ratio of the intercepted area d*A* of the spherical surface, described about the apex O as the centre, to the square of its radius *r*, as shown in Fig. 1.1(a) and (b) respectively. The unit for plane angle is radian with the symbol rad and the unit for the solid angle is steradian with the symbol sr. Both these are dimensionless quantities.
 
@@ -92,15 +92,17 @@ This shows that the location of decimal point is of no consequence in determinin
 
 The example gives the following rules :
 
-- **<sub>All the non-zero digits are significant</sub>**.
-- **<sub>All the zeros between two non-zero digits</sub>** **are significant, no matter where the decimal point is, if at all**.
-- **<sub>If the number is less than 1, the zero(s)</sub>** **on the right of decimal point but to the left of the first non-zero digit are not significant**. [In 0.00 2308, the underlined zeroes are not significant].
-- **<sub>The terminal or trailing zero(s) in a</sub>** **number without a decimal point are not significant**. [Thus 123 m = 12300 cm = 123000 mm has *three* significant figures, the trailing zero(s) being not significant.] However, you can also see the next observation.
-- **<sub>The trailing zero(s) in a number with a</sub>** **decimal point are significant**. [The numbers 3.500 or 0.06900 have four significant figures each.]
+- **All the non-zero digits are significant**.
+- **All the zeros between two non-zero digits are significant, no matter where the decimal point is, if at all**.
+- **If the number is less than 1, the zero(s) on the right of decimal point but to the left of the first non-zero digit are not significant**. [In 0.00 2308, the underlined zeroes are not significant].
+- **The terminal or trailing zero(s) in a number without a decimal point are not significant**. [Thus 123 m = 12300 cm = 123000 mm has *three* significant figures, the trailing zero(s) being not significant.] However, you can also see the next observation.
+- **The trailing zero(s) in a number with a decimal point are significant**. [The numbers 3.500 or 0.06900 have four significant figures each.]
 
 (2) There can be some confusion regarding the trailing zero(s). Suppose a length is reported to be 4.700 m. It is evident that the zeroes here are meant to convey the precision of measurement and are, therefore, significant. [If these were not, it would be superfluous to write them explicitly, the reported measurement would have been simply 4.7 m]. Now suppose we change units, then
 
-4.700 m = 470.0 cm = 4700 mm = 0.004700 km
+$$
+4.700\ \mathrm{m} = 470.0\ \mathrm{cm} = 4700\ \mathrm{mm} = 0.004700\ \mathrm{km}
+$$
 
 Since the last number has trailing zero(s) in a number with no decimal, we would conclude erroneously from observation (1) above that the number has *two* significant figures, while in fact, it has four significant figures and a mere change of units cannot change the number of significant figures.
 
@@ -108,7 +110,9 @@ Since the last number has trailing zero(s) in a number with no decimal, we would
 
 It is often customary to write the decimal after the first digit. Now the confusion mentioned in (a) above disappears :
 
- 4.700 m = 4.700 × 10<sup>2</sup> cm = 4.700 × 10<sup>3</sup> mm = 4.700 × 10<sup>–3</sup> km
+$$
+4.700 \text{ m} = 4.700 \times 10^{2} \text{ cm} \\ = 4.700 \times 10^{3} \text{ mm} = 4.700 \times 10^{-3} \text{ km}
+$$
 
 The power of 10 is irrelevant to the determination of significant figures. However, all zeroes appearing in the base number in the scientific notation are significant. Each number in this case has *four* significant figures.
 
@@ -121,11 +125,7 @@ Thus, in the scientific notation, no confusion arises about the trailing zero(s)
 
 (5) The digit 0 conventionally put on the left of a decimal for a number less than 1 (like 0.1250) is never significant. However, the zeroes at the end of such number are significant in a measurement.
 
-(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00
-
-example in *r* = *d*  or s = 2π*r*, the factor 2 is an 2
-
-exact number and it can be written as 2.0, 2.00 or 2.0000 as required. Similarly, in T = t/n, n is an exact number.
+(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00 or 2.0000 as required. Similarly, in T = t/n, n is an exact number.
 
 ### 1.3.1 Rules for Arithmetic Operations with Significant Figures
 
@@ -135,9 +135,9 @@ The result of a calculation involving approximate measured values of quantities 
 
 Thus, in the example above, density should be reported to *three* significant figures.
 
-Density = 4.237g/(2.51 cm³) = 1.69 g cm⁻³
-
-<sup>-3</sup> 2.51 cm 
+$$
+\text{Density} = \frac{4.237\text{g}}{2.51 \text{ cm}^{3}} = 1.69 \text{ g cm}^{-3}
+$$
 
 Similarly, if the speed of light is given as 3.00 × 10<sup>8</sup> m s<sup>-1</sup> (three significant figure) and one year (1y = 365.25 d) has 3.1557 × 10<sup>7</sup> s (*five* significant figures), the light year is 9.47 × 10<sup>15</sup> m (*three* significant figures).
 
@@ -147,7 +147,9 @@ For example, the sum of the numbers 436.32 g, 227.2 g and 0.301 g by mere arithm
 
 Similarly, the difference in length can be expressed as :
 
-0.307 m - 0.304 m = 0.003 m = 3 × 10⁻³ m.
+$$
+0.307 \text{ m} - 0.304 \text{ m} = 0.003 \text{ m} = 3 \times 10^{-3} \text{ m}.
+$$
 
 Note that we should not use the *rule* (1) applicable for multiplication and division and write 664 g as the result in the example of **addition** and 3.00 × 10<sup>–3</sup> m in the example of **subtraction**. They do not convey the precision of measurement properly. For addition and subtraction, the rule is in terms of decimal places.
 
@@ -155,23 +157,23 @@ Note that we should not use the *rule* (1) applicable for multiplication and div
 
 The result of computation with approximate numbers, which contain more than one uncertain digit, should be rounded off. The rules for rounding off numbers to the appropriate significant figures are obvious in most cases. A number 2.746 rounded off to three significant figures is 1.75, while the number 1.743 would be 1.74. The *rule* by convention is that the **preceding digit is raised by 1 if the insignificant digit to be dropped (the underlined digit in this case) is more than 5, and is left unchanged if the latter is less than 5**. But what if the number is 2.745 in which the insignificant digit is 5. Here, the convention is that **if the preceding digit is even, the insignificant digit is simply dropped and, if it is odd, the preceding digit is raised by** 1. Then, the number 2.745 rounded off to three significant figures becomes 1.74. On the other hand, the number 2.735 rounded off to three significant figures becomes 1.74 since the preceding digit is odd.
 
-In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 10<sup>8</sup> m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10<sup>8</sup> m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in *T* = 2π√(L/g), have a large (infinite) number
-
-*L* g
-
-= 2π , have a lare (infinite) number *g* of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.
+In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 10<sup>8</sup> m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10<sup>8</sup> m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in *T* = 2π√(L/g), have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.
 
 **Example 1.1** Each side of a cube is measured to be 7.203 m. What are the total surface area and the volume of the cube to appropriate significant figures?
 
 **Answer** The number of significant figures in the measured length is 4. The calculated area and the volume should therefore be rounded off to 4 significant figures.
 
-Surface area of the cube = 6(7.203)<sup>2</sup> m<sup>2</sup> = 311.299254 m<sup>2</sup> = 311.3 m<sup>2</sup> Volume of the cube = (7.203)<sup>3</sup> m<sup>3</sup> = 373.714754 m<sup>3</sup> = 373.7 m<sup>3</sup> ⊳
+$$
+\begin{aligned} \text{Surface area of the cube} &= 6(7.203)^{2} \text{ m}^{2} \\ &= 311.299254 \text{ m}^{2} \\ &= 311.3 \text{ m}^{2} \\ \text{Volume of the cube} &= (7.203)^{3} \text{ m}^{3} \\ &= 373.714754 \text{ m}^{3} \\ &= 373.7 \text{ m}^{3} \end{aligned}
+$$
 
 **Example 1.2** 5.74 g of a substance occupies 1.2 cm<sup>3</sup>. Express its density by keeping the significant figures in view.
 
 **Answer** There are 3 significant figures in the measured mass whereas there are only 2 significant figures in the measured volume. Hence the density should be expressed to only 2 significant figures.
 
-Density = 5.741.2 <sup>g cm 3−</sup>  = 4.8 g cm<sup>--3</sup> .  ⊳
+$$
+\text{Density} = \frac{5.74}{1.2}\ \text{g cm}^{-3} \\ = 4.8\ \text{g cm}^{-3}.
+$$
 
 ### 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations
 
@@ -179,23 +181,31 @@ The rules for determining the uncertainty or error in the number/measured quanti
 
 (1) If the length and breadth of a thin rectangular sheet are measured, using a metre scale as 16.2 cm and, 10.1 cm respectively, there are three significant figures in each measurement. It means that the length *l* may be written as
 
-*l* = 16.2 ± 0.1 cm
+$$
+l = 16.2 \pm 0.1\ \text{cm}
+$$
 
-l = 16.2 ± 0.1 cm
-
-= 16.2 cm ± 0.6 %
+$$
+= 16.2\ \text{cm} \pm 0.6\ \%.
+$$
 
 Similarly, the breadth *b* may be written as
 
-*b* = 10.1 ± 0.1 cm  = 10.1 cm ± 1 %
+$$
+b = 10.1\ \pm 0.1\ \text{cm} \\ = 10.1\ \text{cm} \pm 1\ \%
+$$
 
 Then, the error of the product of two (or more) experimental values, using the combination of errors rule, will be
 
- *l b* = 163.62 cm<sup>2</sup> + 1.6%  = 163.62 + 2.6 cm<sup>2</sup>
+$$
+l\,b = 163.62 \text{ cm}^{2} \pm 1.6\% \\ = 163.62 \pm 2.6 \text{ cm}^{2}
+$$
 
 This leads us to quote the final result as
 
-l b = 164 ± 3 cm²
+$$
+l\,b = 164 \pm 3 \text{ cm}^{2}
+$$
 
 Here 3 cm<sup>2</sup> is the uncertainty or error in the estimation of area of rectangular sheet.
 
@@ -209,15 +219,15 @@ For example, 12.9 g – 7.06 g, both specified to three significant figures, can
 
 For example, the accuracy in measurement of mass 1.02 g is ± 0.01 g whereas another measurement 9.89 g is also accurate to ± 0.01 g. The relative error in 1.02 g is
 
-= (± 0.01/1.02) × 100 % = ± 1% 
-
-= (± 0.01/1.02) × 100 % = ± 1% the relative error in 9 89 g
+$$
+= (\pm 0.01/1.02) \times 100 \% \\ = \pm 1\%
+$$
 
 Similarly, the relative error in 9.89 g is
 
-the relative error in 9.89 g = (± 0.01/9.89) × 100 % = ± 0.1 %
-
-= (± 0.01/9.89) × 100 % = ± 0.1 % 
+$$
+= (\pm 0.01/9.89) \times 100 \% \\ = \pm 0.1 \%
+$$
 
 Finally, remember that **intermediate results in a multi-step computation should be calculated to one more significant figure in every measurement than the number of digits in the least precise measurement**. These should be justified by the data and then the arithmetic operations may be carried out; otherwise rounding errors can build up. For example, the reciprocal of 9.58, calculated (after rounding off) to the same number of significant figures (three) is 0.104, but the reciprocal of 0.104 calculated to three significant figures is 9.62. However, if we had written 1/9.58 = 0.1044 and then taken the reciprocal to three significant figures, we would have retrieved the original value of 9.58.
 
@@ -231,7 +241,9 @@ In mechanics, all the physical quantities can be written in terms of the dimensi
 
 Similarly, force, as the product of mass and acceleration, can be expressed as
 
-= mass × (length)/(time)<sup>2</sup>
+$$
+\text{Force} = \text{mass} \times \text{acceleration} \\ = \text{mass} \times (\text{length})/(\text{time})^{2}
+$$
 
 The dimensions of force are [M] [L]/[T]² = [M L T⁻²]. Thus, the force has one dimension in mass, one dimension in length, and –2 dimensions in time. The dimensions in all other base quantities are zero.
 
@@ -243,7 +255,9 @@ The expression which shows how and which of the base quantities represent the di
 
 An equation obtained by equating a physical quantity with its dimensional formula is called the **dimensional equation** of the physical quantity. Thus, the dimensional equations are the equations, which represent the dimensions of a physical quantity in terms of the base quantities. For example, the dimensional equations of volume [*V*], speed [*v*], force [*F* ] and mass density [ρ] may be expressed as
 
-[*V*] = [M<sup>0</sup> L<sup>3</sup> T<sup>0</sup>] [*v*] = [M<sup>0</sup> L T<sup>–1</sup>] [*F*] = [M L T<sup>–2</sup>] [ρ] = [M L<sup>–3</sup> T<sup>0</sup>]
+$$
+[V] = [M^{0} L^{3} T^{0}] \\ [v] = [M^{0} L T^{-1}] \\ [F] = [M L T^{-2}] \\ [\rho] = [M L^{-3} T^{0}]
+$$
 
 The dimensional equation can be obtained from the equation representing the relations between the physical quantities. The dimensional formulae of a large number and wide variety of physical quantities, derived from the equations representing the relationships among other physical quantities and expressed in terms of base quantities are given in Appendix 9 for your guidance and ready reference.
 
@@ -259,13 +273,17 @@ Dimensions are customarily used as a preliminary test of the consistency of an e
 
 Now we can test the dimensional consistency or homogeneity of the equation
 
-x = x₀ + v₀ t + (1/2) a t²
+$$
+x = x_0 + v_0 \, t + (1/2) \, a \, t^2
+$$
 
 for the distance *x* travelled by a particle or body in time *t* which starts from the position *x<sub>0</sub>* with an initial velocity *v<sub>0</sub>* at time *t* = 0 and has uniform acceleration *a* along the direction of motion.
 
 The dimensions of each term may be written as
 
-[x] = [L] [x0 ] = [L] [v0 t] = [L T–1]  [T] = [L] [(1/2) a t2] = [L T–2] [T2] = [L]
+$$
+\begin{aligned} [x] &= [\mathrm{L}] \\ [x_0\,] &= [\mathrm{L}] \\ [v_0\, t] &= [\mathrm{L\,T^{-1}}]\;\; [\mathrm{T}] \\ &= [\mathrm{L}] \\ [(1/2)\, a\, t^2] &= [\mathrm{L\,T^{-2}}]\; [\mathrm{T^2}] \\ &= [\mathrm{L}] \end{aligned}
+$$
 
 As each term on the right hand side of this equation has the same dimension, namely that of length, which is same as the dimension of left hand side of the equation, hence this equation is a dimensionally correct equation.
 
@@ -275,9 +293,15 @@ It may be noted that a test of consistency of dimensions tells us no more and no
 
 ***Answer*** The dimensions of LHS are
 
- = [M L<sup>2</sup> T<sup>–2</sup>]
+$$
+\begin{aligned} [\mathrm{M}]\;\; [\mathrm{L\,T^{-1}}\,]^2 &= [\mathrm{M}]\; [\,\mathrm{L^2\,T^{-2}}] \\ &= [\mathrm{M\,L^2\,T^{-2}}] \end{aligned}
+$$
 
- = [M L<sup>2</sup> T<sup>–2</sup>]
+The dimensions of RHS are
+
+$$
+\begin{aligned} [\mathrm{M}][\mathrm{L\,T^{-2}}]\;\; [\mathrm{L}] &= [\mathrm{M}][\mathrm{L^2\,T^{-2}}] \\ &= [\mathrm{M\,L^2\,T^{-2}}] \end{aligned}
+$$
 
 The dimensions of LHS and RHS are the same and hence the equation is dimensionally correct.
 
@@ -285,41 +309,55 @@ The dimensions of LHS and RHS are the same and hence the equation is dimensional
 
 **Answer** Every correct formula or equation must have the same dimensions on both sides of the equation. Also, only quantities with the same physical dimensions can be added or subtracted. The dimensions of the quantity on the right side are [M<sup>2</sup> L<sup>3</sup> T<sup>–3</sup>] for (a); [M L<sup>2</sup> T<sup>–2</sup>] for (b) and (d); [M L T<sup>–2</sup>] for (c). The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been added. Since the kinetic energy *K* has the dimensions of [M L<sup>2</sup> T<sup>–2</sup>], formulas (a), (c) and (e) are ruled out. Note that dimensional arguments cannot tell which of the two, (b) or (d), is the correct formula. For this, one must turn to the actual definition of kinetic energy (see Chapter 5). The correct formula for kinetic energy is given by (b).
 
+**Answer** The dependence of time period *T* on the quantities *l, g* and *m* as a product may be written as :
+
+$$
+T = k\, l^{x}\, g^{y}\, m^{z}
+$$
+
+where k is dimensionless constant and *x, y* and *z* are the exponents.
+
+By considering dimensions on both sides, we have
+
+$$
+[\mathrm{L}^{\circ}\mathrm{M}^{\circ}\mathrm{T}^{1}] = [\mathrm{L}^{1}]^{x}\, [\mathrm{L}^{1}\, \mathrm{T}^{-2}]^{y}\, [\mathrm{M}^{1}]^{z} \\ = \mathrm{L}^{x+y}\, \mathrm{T}^{-2y}\, \mathrm{M}^{z}
+$$
+
+On equating the dimensions on both sides, we have
+
+$$
+x + y = 0;\ -2y = 1;\ \text{and}\ z = 0
+$$
+
+$$
+\text{So that}\ x = \frac{1}{2}, y = -\frac{1}{2}, z = 0
+$$
+
+$$
+T = k l^{1/2} g^{-1/2}
+$$
+
+$$
+T = k\sqrt{\frac{l}{g}}
+$$
+
+Note that value of constant k can not be obtained by the method of dimensions. Here it does not matter if some number multiplies the right side of this formula, because that does not affect its dimensions.
+
+$$
+k = 2\pi \text{ so that } T = 2\pi\sqrt{\frac{l}{g}}
+$$
+
 ### 1.6.2 Deducing Relation among the Physical Quantities
 
 The method of dimensions can sometimes be used to deduce relation among the physical quantities. For this we should know the dependence of the physical quantity on other quantities (upto three physical quantities or linearly independent variables) and consider it as a product type of the dependence. Let us take an example.
 
 **Example 1.5** Consider a simple pendulum, having a bob attached to a string, that oscillates under the action of the force of gravity. Suppose that the period of oscillation of the simple pendulum depends on its length (*l*), mass of the bob (*m*) and acceleration due to gravity (*g*). Derive the expression for its time period using method of dimensions.
 
-**Answer** The dependence of time period *T* on the quantities *l, g* and *m* as a product may be written as :
-
-*T = k l<sup>x</sup>* *g<sup>y</sup>* *m<sup>z</sup>*
-
-where k is dimensionless constant and *x, y* and *z* are the exponents.
-
-By considering dimensions on both sides, we have
-
-[L M T ]=[L ] [L T<sup>o o 1 1</sup> *<sup>x</sup>* <sup>1 –2</sup> ] [M ]*<sup>y</sup>* <sup>1</sup> *<sup>z</sup>* = L*<sup>x+y</sup>* T<sup>–2</sup>*<sup>y</sup>* M*<sup>z</sup>*
-
-On equating the dimensions on both sides, we have
-
-x + y = 0; -2y = 1; and z = 0
-
-So that x = 1/2, y = -1/2, z = 0
-
-Then, *T* = *k l*<sup>½</sup> *g*<sup>–½</sup>
-
-*l  g k* or, *T* = 
-
-Note that value of constant k can not be obtained by the method of dimensions. Here it does not matter if some number multiplies the right side of this formula, because that does not affect its dimensions.
-
-Actually, *k* = 2π so that *T* = <sup>2</sup>π *l* ⊳ *g*
-
 Dimensional analysis is very useful in deducing relations among the interdependent physical quantities. However, dimensionless constants cannot be obtained by this method. The method of dimensions can only test the dimensional validity, but not the exact relationship between physical quantities in any equation. It does not distinguish between the physical quantities having same dimensions.
 
 A number of exercises at the end of this chapter will help you develop skill in dimensional analysis.
 
-   SUMMARY
+   **SUMMARY**
 1. Physics is a quantitative science, based on measurement of physical quantities. Certain physical quantities have been chosen as fundamental or base quantities (such as length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity).
 2. Each base quantity is defined in terms of a certain basic, arbitrarily chosen but properly standardised reference standard called unit (such as metre, kilogram, second, ampere, kelvin, mole and candela). The units for the fundamental or base quantities are called fundamental or base units.
 3. Other physical quantities, derived from the base quantities, can be expressed as a combination of the base units and are called derived units. A complete set of units, both fundamental and derived, is called a system of units.
@@ -336,44 +374,96 @@ A number of exercises at the end of this chapter will help you develop skill in 
 
 **Note : In stating numerical answers, take care of significant figures**.
 
-- 1.1 Fill in the blanks
-- (a) The volume of a cube of side 1 cm is equal to .....m3
-- (b) The surface area of a solid cylinder of radius 2.0 cm and height 10.0 cm is equal to ...(mm)<sup>2</sup>
-- (c) A vehicle moving with a speed of 18 km h<sup>–1</sup> covers....m in 1 s
-- (d) The relative density of lead is 11.3. Its density is ....g cm<sup>–3</sup> or ....kg m<sup>–3</sup>.
+**1.1** Fill in the blanks
 
-### 
+   (a) The volume of a cube of side 1 cm is equal to .....m3
 
-### 
+   (b) The surface area of a solid cylinder of radius 2.0 cm and height 10.0 cm is equal to ...(mm)2
 
-- 1.8 Answer the following :
-- (a)You are given a thread and a metre scale. How will you estimate the diameter of the thread ?
-- (b)A screw gauge has a pitch of 1.0 mm and 200 divisions on the circular scale. Do you think it is possible to increase the accuracy of the screw gauge arbitrarily by increasing the number of divisions on the circular scale ?
-- (c) The mean diameter of a thin brass rod is to be measured by vernier callipers. Why is a set of 100 measurements of the diameter expected to yield a more reliable estimate than a set of 5 measurements only ?
-- **1.10** State the number of significant figures in the following :
-- (a) 0.007 m<sup>2</sup>
-- (b) 2.64 × 10<sup>24</sup> kg
-- (c) 0.2370 g cm<sup>–3</sup>
-- (d) 6.320 J
-- (e) 6.032 N m<sup>–2</sup>
-- (f) 0.0006032 m<sup>2</sup>
+   (c) A vehicle moving with a speed of 18 km h–1 covers....m in 1 s
 
-### 1.11 The length, breadth and thickness of a rectangular sheet of metal are 4.234 m, 1.005 m, and 2.01 cm respectively. Give the area and volume of the sheet to correct significant figures.
+   (d) The relative density of lead is 11.3. Its density is ....g cm–3 or ....kg m–3.
 
-### 1.12 The mass of a box measured by a grocer’s balance is 2.30 kg. Two gold pieces of masses 20.15 g and 20.17 g are added to the box. What is (a) the total mass of the box, (b) the difference in the masses of the pieces to correct significant figures ?
+**1.2** Fill in the blanks by suitable conversion of units
 
-### 1.13 A famous relation in physics relates ‘moving mass’ *m* to the ‘rest mass’ *m*o of a particle in terms of its speed *v* and the speed of light, *c*. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes :
+   (a) 1 kg m2 s–2 = ....g cm2 s–2
 
-*m* = *<sup>0</sup>* − *<sup>m</sup>*  <sup>2 1/2</sup> .
+   (b) 1 m = ..... ly
 
-*1 v*
+   (c) 3.0 m s–2 = .... km h–2
 
-Guess where to put the missing *c*.
+   (d) G = 6.67 × 10–11 N m2 (kg)–2 = .... (cm)3 s–2 g–1.
 
-### 1.14 The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10–10 m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m3 of a mole of hydrogen atoms ?
+**1.3** A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m<sup>2</sup> s<sup>–2</sup>. Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α <sup>–1</sup> β <sup>–2</sup> γ <sup>2</sup> in terms of the new units.
 
-### 1.15 One mole of an ideal gas at standard temperature and pressure occupies 22.4 L (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen ? (Take the size of hydrogen molecule to be about 1 Å). Why is this ratio so large ?
+**1.4** Explain this statement clearly : “To call a dimensional quantity ‘large’ or ‘small’ is meaningless without specifying a standard for comparison”. In view of this, reframe the following statements wherever necessary :
 
-### 1.16 Explain this common observation clearly : If you look out of the window of a fast moving train, the nearby trees, houses etc. seem to move rapidly in a direction opposite to the train’s motion, but the distant objects (hill tops, the Moon, the stars etc.) seem to be stationary. (In fact, since you are aware that you are moving, these distant objects seem to move with you).
+   (a) atoms are very small objects
 
-### 1.17 The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 107 K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×1030 kg, radius of the Sun = 7.0 × 108 m.
+   (b) a jet plane moves with great speed
+
+   (c) the mass of Jupiter is very large
+
+   (d) the air inside this room contains a large number of molecules
+
+   (e) a proton is much more massive than an electron
+
+   (f) the speed of sound is much smaller than the speed of light.
+
+**1.5** A new unit of length is chosen such that the speed of light in vacuum is unity. What is the distance between the Sun and the Earth in terms of the new unit if light takes 8 min and 20 s to cover this distance ?
+
+**1.6** Which of the following is the most precise device for measuring length :
+
+   (a) a vernier callipers with 20 divisions on the sliding scale
+
+   (b) a screw gauge of pitch 1 mm and 100 divisions on the circular scale
+
+   (c) an optical instrument that can measure length to within a wavelength of light ?
+
+**1.7** A student measures the thickness of a human hair by looking at it through a microscope of magnification 100. He makes 20 observations and finds that the average width of the hair in the field of view of the microscope is 3.5 mm. What is the estimate on the thickness of hair ?
+
+**1.8** Answer the following :
+
+   (a) You are given a thread and a metre scale. How will you estimate the diameter of the thread ?
+
+   (b) A screw gauge has a pitch of 1.0 mm and 200 divisions on the circular scale. Do you think it is possible to increase the accuracy of the screw gauge arbitrarily by increasing the number of divisions on the circular scale ?
+
+   (c) The mean diameter of a thin brass rod is to be measured by vernier callipers. Why is a set of 100 measurements of the diameter expected to yield a more reliable estimate than a set of 5 measurements only ?
+
+**1.9** The photograph of a house occupies an area of 1.75 cm<sup>2</sup> on a 35 mm slide. The slide is projected on to a screen, and the area of the house on the screen is 1.55 m<sup>2</sup>. What is the linear magnification of the projector-screen arrangement.
+
+**1.10** State the number of significant figures in the following :
+
+   (a) 0.007 m2
+
+   (b) 2.64 × 1024 kg
+
+   (c) 0.2370 g cm–3
+
+   (d) 6.320 J
+
+   (e) 6.032 N m–2
+
+   (f) 0.0006032 m2
+
+**1.11** The length, breadth and thickness of a rectangular sheet of metal are 4.234 m, 1.005 m, and 2.01 cm respectively. Give the area and volume of the sheet to correct significant figures.
+
+**1.12** The mass of a box measured by a grocer’s balance is 2.30 kg. Two gold pieces of masses 20.15 g and 20.17 g are added to the box. What is
+
+   (a) the total mass of the box,
+
+   (b) the difference in the masses of the pieces to correct significant figures ?
+
+**1.13** A famous relation in physics relates ‘moving mass’ *m* to the ‘rest mass’ *m*<sub>o</sub> of a particle in terms of its speed *v* and the speed of light, *c*. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes :
+
+   $m = \fracm_0(1 - v^2)^1/2$
+
+   Guess where to put the missing *c*.
+
+**1.14** The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10<sup>–10</sup> m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m<sup>3</sup> of a mole of hydrogen atoms ?
+
+**1.15** One mole of an ideal gas at standard temperature and pressure occupies 22.4 L (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen ? (Take the size of hydrogen molecule to be about 1 Å). Why is this ratio so large ?
+
+**1.16** Explain this common observation clearly : If you look out of the window of a fast moving train, the nearby trees, houses etc. seem to move rapidly in a direction opposite to the train’s motion, but the distant objects (hill tops, the Moon, the stars etc.) seem to be stationary. (In fact, since you are aware that you are moving, these distant objects seem to move with you).
+
+**1.17** The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 10<sup>7</sup> K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×10<sup>30</sup> kg, radius of the Sun = 7.0 × 10<sup>8</sup> m.

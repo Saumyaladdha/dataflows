@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "wavelength extends all over space. By Born’s probability interpretation this means that the electron is not localised in any finite region of space. That is, its position uncertainty is infinite (∆x → ∞), which is consistent with the uncertainty principle.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In general, the matter wave associated with the electron is not extended all over space. It is a wave packet extending over some finite region of space. In that case ∆x is not infinite but has some finite value depending on the extension of the wave packet. Also, you must appreciate that a wave packet of finite extension does not have a single wavelength. It is built up of wavelengths spread around some central wavelength.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "By de Broglie’s relation, then, the momentum of the electron will also have a spread – an uncertainty ∆p. This is as expected from the uncertainty principle. It can be shown that the wave packet description together with de Broglie relation and Born’s probability interpretation reproduce the Heisenberg’s uncertainty principle exactly.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "In Chapter 12, the de Broglie relation will be seen to justify Bohr’s postulate on quantisation of angular momentum of electron in an atom.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Figure 11.6 shows a schematic diagram of (a) a localised wave packet, and (b) an extended wave with fixed wavelength.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [854, 305, 1492, 979],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 11.6 (a) The wave packet description of an electron. The wave packet corresponds to a spread of wavelength around some central wavelength (and hence by de Broglie relation, a spread in momentum). Consequently, it is associated with an uncertainty in position (∆x) and an uncertainty in momentum (∆p). (b) The matter wave corresponding to a definite momentum of an electron extends all over space. In this case, ∆p = 0 and ∆x →∞.",
+      "bold_terms": ["FIGURE 11.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 11.4 What is the de Broglie wavelength associated with (a) an electron moving with a speed of 5.4×10⁶ m/s, and (b) a ball of mass 150 g travelling at 30.0 m/s?\nSolution\n(a) For the electron:\nMass m = 9.11×10⁻³¹ kg, speed v = 5.4×10⁶ m/s. Then, momentum\np = m v = 9.11×10⁻³¹ (kg) × 5.4 × 10⁶ (m/s)\np = 4.92 × 10⁻²⁴ kg m/s\nde Broglie wavelength, λ = h/p",
+      "bold_terms": ["Example 11.4", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [294, 1751, 577, 1838],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "λ = 0.135 nm\n(b) For the ball:\nMass m′ = 0.150 kg, speed v ′ = 30.0 m/s.\nThen momentum p′ = m′ v′ = 0.150 (kg) × 30.0 (m/s)\np′= 4.50 kg m/s\nde Broglie wavelength λ′ = h/p′.",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Dual Nature of Radiation",
+    "and Matter",
+    "EXAMPLE 11.4",
+    "401",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 16; the page visibly opens mid-sentence ('wavelength extends all over space.'), so first block is marked as continuing. Example 11.4 box is split around the deferred fraction equation (λ = 6.63×10⁻³⁴ J s / 4.92×10⁻²⁴ kg m/s); the box's solution (b) runs on to the next page. Text-layer ’ primes restored to ′ per the image."
+}

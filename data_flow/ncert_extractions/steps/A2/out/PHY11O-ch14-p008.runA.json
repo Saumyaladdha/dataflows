@@ -1,0 +1,155 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "(b) In this case at t = 0, OP makes an angle of 90° = π/2 with the x-axis. After a time t, it covers an angle of (2π/T)t in the clockwise sense and makes an angle of (π/2 − (2π/T)t) with the x-axis. The projection of OP on the x-axis at time t is given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [327, 572, 627, 733],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "For T = 30 s,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [327, 782, 577, 855],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Writing this as x (t) = B cos (π/15 t − π/2), and comparing with Eq. (14.4). We find that this represents a SHM of amplitude B, period 30 s, and an initial phase of −π/2.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "14.5 VELOCITY AND ACCELERATION IN SIMPLE HARMONIC MOTION"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The speed of a particle v in uniform circular motion is its angular speed ω times the radius of the circle A.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [300, 1315, 871, 1349],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The direction of velocity v at a time t is along the tangent to the circle at the point where the particle is located at that instant. From the geometry of Fig. 14.11, it is clear that the velocity of the projection particle P′ at time t is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [300, 1545, 871, 1582],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [455, 1582, 738, 1848],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "Fig. 14.11 The velocity, v (t), of the particle P′ is the projection of the velocity v of the reference particle, P."
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "where the negative sign shows that v (t) has a direction opposite to the positive direction of x-axis. Eq. (14.9) gives the instantaneous velocity of a particle executing SHM, where displacement is given by Eq. (14.4). We can, of course, obtain this equation without using geometrical argument, directly by differentiating (Eq. 14.4) with respect of t:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [988, 527, 1554, 600],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The method of reference circle can be similarly used for obtaining instantaneous acceleration of a particle undergoing SHM. We know that the centripetal acceleration of a particle P in uniform circular motion has a magnitude v²/A or ω²A, and it is directed towards the centre i.e., the direction is along PO. The instantaneous acceleration of the projection particle P′ is then (See Fig. 14.12)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [982, 894, 1554, 977],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1027, 1010, 1482, 1449],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "figure_caption",
+      "text": "Fig. 14.12 The acceleration, a(t), of the particle P′ is the projection of the acceleration a of the reference particle P."
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "Eq. (14.11) gives the acceleration of a particle in SHM. The same equation can again be obtained directly by differentiating velocity v(t) given by Eq. (14.9) with respect to time:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [988, 1743, 1554, 1820],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "We note from Eq. (14.11) the important property that acceleration of a particle in SHM is proportional to displacement. For x(t) > 0, a(t) < 0 and for  x(t) < 0, a(t) > 0. Thus, whatever",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "348",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although page is 8; the page opens with part (b) of a worked example begun on the previous page, so first block is marked as continuing. Inline fractions in blocks 1 and 5 are written linearly (π/2, (2π/T)t). The end-of-example marker (◁) is omitted. Vector v and a in prose/captions are bold vector notation, not recorded as bold terms."
+}

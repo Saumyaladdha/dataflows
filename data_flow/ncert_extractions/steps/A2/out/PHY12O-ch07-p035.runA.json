@@ -1,0 +1,59 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES"
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "7.12 An LC circuit contains a  20 mH inductor and a 50 µF capacitor with an initial charge of 10 mC. The resistance of the circuit is negligible. Let the instant the circuit is closed be t = 0.\n(a) What is the total energy stored initially? Is it conserved during LC oscillations?\n(b) What is the natural frequency of  the circuit?\n(c) At what time is the energy stored\n(i) completely electrical (i.e., stored in the capacitor)? (ii) completely magnetic (i.e., stored in the inductor)?\n(d) At what times is the total energy shared equally between the inductor and the capacitor?\n(e) If a resistor is inserted in the circuit, how much energy is eventually dissipated as heat?",
+      "italic_terms": ["LC"]
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "7.13 A coil of inductance 0.50 H and resistance 100 Ω is connected to a 240 V, 50 Hz ac supply.\n(a) What is the maximum current in the coil?\n(b) What is the time lag between the voltage maximum and the current maximum?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "7.14 Obtain the answers (a) to (b) in Exercise 7.13  if the circuit is connected to a high frequency supply (240 V, 10 kHz). Hence, explain the statement that at very high frequency, an inductor in a circuit nearly amounts to an open circuit. How does an inductor behave in a dc circuit after the steady state?"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "7.15 A 100 µF capacitor in series with a 40 Ω resistance is connected to a 110 V, 60 Hz supply.\n(a) What is the maximum current in the circuit?\n(b) What is the time lag between the current maximum and the voltage maximum?"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "7.16 Obtain the answers to (a) and (b) in Exercise 7.15 if the circuit is connected to a 110 V, 12 kHz supply? Hence, explain the statement that a capacitor is a conductor at very high frequencies. Compare this behaviour with that of a capacitor in a dc circuit after the steady state."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "7.17 Keeping the source frequency equal to the resonating frequency of the series LCR circuit, if the three elements, L, C and R are arranged in parallel, show that the total current in the parallel LCR circuit is minimum at this frequency. Obtain the current rms value in each branch of the circuit for the elements and source specified in Exercise 7.11 for this frequency.",
+      "italic_terms": ["LCR"]
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "7.18 A circuit containing a 80 mH inductor and a 60 µF capacitor in series is connected to a 230 V, 50 Hz supply. The resistance of the circuit is negligible.\n(a) Obtain the current amplitude and rms values.\n(b) Obtain the rms values of potential drops across each element.\n(c) What is the average power transferred to the inductor?\n(d) What is the average power transferred to the capacitor?\n(e) What is the total average power absorbed by the circuit? [‘Average’ implies ‘averaged over one cycle’.]"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "7.19 Suppose the circuit in Exercise 7.18 has a resistance of 15 Ω. Obtain the average power transferred to each element of the circuit, and the total power absorbed."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Alternating Current",
+    "267",
+    "2022-23"
+  ],
+  "note": "Exercise page (Additional Exercises 7.12-7.19); one question block per exercise with sub-parts on their own lines. Diagonal 'not to be republished' watermark ignored. Italic single-letter symbols (t, L, C, R) excluded from italic_terms per brief."
+}

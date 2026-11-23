@@ -1,0 +1,127 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [360, 218, 905, 610],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 8.7 The mass m is in a mine located at a depth d below the surface of the Earth of mass ME and radius RE. We treat the Earth to be spherically symmetric."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Again consider the earth to be made up of concentric shells as before and a point mass m situated at a distance r from the centre. The point P lies outside the sphere of radius r. For the shells of radius greater than r, the point P lies inside. Hence according to result stated in the last section, they exert no gravitational force on mass m kept at P. The shells with radius ≤ r make up a sphere of radius r for which the point P lies on the surface. This smaller sphere therefore exerts a force on a mass m at P as if its mass Mᵣ is concentrated at the centre. Thus the force on the mass m at P has a magnitude",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [370, 1237, 938, 1308],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We assume that the entire earth is of uniform density and hence its mass is ME = (4π/3) RE³ ρ where ME is the mass of the earth RE is its radius and ρ is the density. On the other hand the mass of the sphere Mᵣ of radius r is (4π/3) ρ r³ and hence",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [370, 1613, 938, 1788],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "If the mass m is situated on the surface of earth, then r = RE and the gravitational force on it is, from Eq. (8.10)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [370, 1886, 938, 1973],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The acceleration experienced by the mass m, which is usually denoted by the symbol g is related to F by Newton’s 2ⁿᵈ law by relation F = mg. Thus",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1046, 365, 1624, 447],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Acceleration g is readily measurable. RE is a known quantity. The measurement of G by Cavendish’s experiment (or otherwise), combined with knowledge of g and RE enables one to estimate ME from Eq. (8.12). This is the reason why there is a popular statement regarding Cavendish : “Cavendish weighed the earth”.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "8.6 ACCELERATION DUE TO GRAVITY BELOW AND ABOVE THE SURFACE OF EARTH"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Consider a point mass m at a height h above the surface of the earth as shown in Fig. 8.8(a). The radius of the earth is denoted by RE. Since this point is outside the earth, its distance from the centre of the earth is (RE + h). If F(h) denoted the magnitude of the force on the point mass m, we get from Eq. (8.5) :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1144, 1052, 1613, 1520],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "Fig. 8.8 (a) g at a height h above the surface of the earth."
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1057, 1777, 1624, 1853],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "The acceleration experienced by the point mass is F(h)/m ≡ g(h) and we get",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "190",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Two-column page. Block 13's sentence runs round the Fig. 8.8(a) artwork in the right column ('...outside the earth,' / 'its distance from the centre...'); it is kept as one paragraph and the figure follows it. The inline expressions in block 5 (ME = 4π/3 RE³ ρ and 4π/3 ρ r³) are printed as stacked fractions; they are written linearly with parentheses. Subscript E (ME, RE) has no Unicode subscript form and is written as in the text layer. Page ends mid-sentence before the next equation."
+}

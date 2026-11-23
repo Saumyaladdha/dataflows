@@ -1,0 +1,87 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "this hurts. The conclusion is clear: force not only depends on the change in momentum, but also on how fast the change is brought about.  The same change in momentum brought about in a shorter time needs a greater applied force. In short, the greater the rate of change of momentum, the greater is the force.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [458, 490, 861, 921],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 5.3 Force not only depends on the change in momentum but also on how fast the change is brought about. A seasoned cricketer draws in his hands during a catch, allowing greater time for the ball to stop and hence requires a smaller force."
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "• Observations confirm that the product of mass and velocity (i.e. momentum) is basic to the effect of force on motion.  Suppose a fixed force is applied for a certain interval of time on two bodies of different masses, initially at rest,  the lighter body picks up a greater speed than the heavier body.  However, at the end of the time interval, observations show that each body acquires the same momentum.  Thus the same force for the same time causes the same change in momentum for different bodies.  This is a crucial clue to the second law of motion.\n• In the preceding observations, the vector character of momentum has not been evident. In the examples so far, momentum and change in momentum both have the same direction. But this is not always the case.  Suppose a stone is rotated with uniform speed in a horizontal plane by means of a string, the magnitude of momentum is fixed, but its direction changes (Fig. 5.4). A force is needed to cause this change in momentum vector. This force is provided by our hand through the string.  Experience suggests that our hand needs to exert a greater force if the stone is rotated at greater speed or in a circle of smaller radius, or both. This corresponds to greater acceleration or equivalently a greater rate of change in momentum vector. This suggests that the greater the rate of change in momentum vector the greater is the force applied.",
+      "bold_terms": ["Thus the same force for the same time causes the same change in momentum for different bodies"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1068, 589, 1521, 994],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 5.4 Force is necessary  for changing the direction of momentum, even if its magnitude is constant. We can feel this while rotating a stone in a horizontal circle with uniform speed by means of a string."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "These qualitative observations lead to the second law of motion expressed by Newton as follows :",
+      "bold_terms": ["second law of motion"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction in which the force acts.",
+      "bold_terms": ["The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction in which the force acts"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Thus, if under the action of a force F for time interval ∆t, the velocity of a body of mass m changes from v to v + ∆v i.e. its initial momentum p = m v changes by ∆p = m∆v . According to the Second Law,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1112, 1640, 1439, 1711],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "where k  is a constant of proportionality.  Taking the limit ∆t → 0,  the term ∆p/∆t becomes the derivative or differential co-efficient of p with respect to t, denoted by dp/dt.  Thus",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "94",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but page 6 opens mid-sentence ('this hurts.') so first block is marked as continuing from the previous page. Page ends 'Thus' leading into an equation on the next page. Inline fractions in block 11 (delta-p over delta-t, dp over dt) are written linearly with '/', and the scrambled inline 'Δp = mΔv' in block 9 is read from the image. Vector symbols (F, v, p) are bold and scalars (m, t, k) italic per physics convention; not recorded as terms. The two bullet items form one list block; the second bullet runs from the bottom of the left column to the top of the right column. Image shows 'hurts.The' with no space; text layer spacing copied."
+}

@@ -1,0 +1,23 @@
+{"spec": {"title": "Block on a liquid film on a table, pulled by a string over a pulley to a hanging 0.01 kg mass", "width": 470, "height": 345, "draw": [
+{"kind": "line", "from": [25, 279], "to": [290, 279]},
+{"kind": "curve", "points": [[290, 279], [312, 275], [325, 264], [330, 245]]},
+{"kind": "line", "from": [330, 245], "to": [330, 152]},
+{"kind": "curve", "points": [[330, 152], [327, 142], [318, 137], [308, 131], [305, 120]]},
+{"kind": "line", "from": [305, 120], "to": [305, 10]},
+{"kind": "polygon", "points": [[105, 325], [187, 325], [187, 288], [105, 288]]},
+{"kind": "polygon", "points": [[103, 288], [187, 288], [187, 284], [103, 284]], "fill": "wash"},
+{"kind": "block", "centre": [263.5, 303.5], "w": 153, "h": 7, "hatch": true},
+{"kind": "curve", "points": [[340, 307], [352, 303.78], [360.78, 295], [364, 283]]},
+{"kind": "curve", "points": [[340, 300], [348.5, 297.72], [354.72, 291.5], [357, 283]]},
+{"kind": "block", "centre": [360.5, 181.5], "w": 7, "h": 203, "hatch": true},
+{"kind": "circle", "centre": [340, 283], "r": 15},
+{"kind": "circle", "centre": [340, 283], "r": 6},
+{"kind": "dot", "centre": [340, 283], "r": 3},
+{"kind": "line", "from": [330, 275], "to": [285, 252]},
+{"kind": "line", "from": [335, 267], "to": [292, 245]},
+{"kind": "circle", "centre": [360.5, 54], "r": 26},
+{"kind": "line", "from": [62, 310], "to": [103, 287], "arrow": "end"},
+{"kind": "label", "text": "Film", "at": [38, 325]},
+{"kind": "label", "text": "0.01 kg", "at": [425, 77]}
+], "angles_claimed": [], "netlist": []},
+"out_of_scope": false, "unreadable": [], "note": "Blue fills of the block and the hanging mass are drawn as outlines (line-art ink only)."}

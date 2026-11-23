@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "title": "Line of sight between a transmitting tower of height hT and a receiving tower of height hR over the curved earth",
+    "width": 935,
+    "height": 150,
+    "draw": [
+      {"kind": "curve", "points": [[40, 2], [85, 22], [200, 54], [330, 76], [470, 82], [610, 76], [740, 54], [865, 22], [890, 4]]},
+      {"kind": "line", "from": [30, 82], "to": [905, 82], "dashed": true},
+      {"kind": "line", "from": [62, 82], "to": [62, 14]},
+      {"kind": "line", "from": [66, 82], "to": [86, 22]},
+      {"kind": "line", "from": [866, 82], "to": [866, 18]},
+      {"kind": "line", "from": [862, 82], "to": [845, 22]},
+      {"kind": "line", "from": [37, 78], "to": [49, 10], "arrow": "both"},
+      {"kind": "line", "from": [898, 78], "to": [886, 10], "arrow": "both"},
+      {"kind": "line", "from": [63, 122], "to": [63, 138]},
+      {"kind": "line", "from": [863, 122], "to": [863, 138]},
+      {"kind": "line", "from": [63, 130], "to": [440, 130], "arrow": "start"},
+      {"kind": "line", "from": [485, 130], "to": [863, 130], "arrow": "end"},
+      {"kind": "line", "from": [63, 100], "to": [63, 114]},
+      {"kind": "line", "from": [455, 100], "to": [455, 114]},
+      {"kind": "line", "from": [63, 108], "to": [240, 108], "arrow": "start"},
+      {"kind": "line", "from": [290, 108], "to": [455, 108], "arrow": "end"},
+      {"kind": "label", "text": "d", "sub": "M", "italic": true, "at": [462, 128]},
+      {"kind": "label", "text": "d", "sub": "T", "italic": true, "at": [264, 106]},
+      {"kind": "label", "text": "h", "sub": "T", "italic": true, "at": [20, 46]},
+      {"kind": "label", "text": "h", "sub": "R", "italic": true, "at": [910, 42]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Earth's textured (stippled) surface is drawn as its outline arc only; the lattice towers are drawn as their two outer legs without cross-bracing. Printed lines are blue; drawn in black since the figure is not about colour."
+}

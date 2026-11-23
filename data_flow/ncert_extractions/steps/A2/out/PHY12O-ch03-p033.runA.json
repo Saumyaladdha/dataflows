@@ -1,0 +1,153 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "8. Using E = V/l, I = nevd A, and Ohm’s law, one obtains",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 360, 445, 425],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The proportionality between the force eE on the electrons in a metal due to the external field E and the drift velocity vd (not acceleration) can be understood, if we assume that the electrons suffer collisions with ions in the metal, which deflect them randomly. If such collisions occur on an average at a time interval τ,",
+      "bold_terms": [],
+      "italic_terms": ["force eE"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 588, 465, 628],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where a is the acceleration of the electron. This gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 666, 385, 738],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "9. In the temperature range in which resistivity increases linearly with temperature, the temperature coefficient of resistivity α is defined as the fractional increase in resistivity per unit increase in temperature.",
+      "bold_terms": [],
+      "italic_terms": ["temperature coefficient of resistivity"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "10. Ohm’s law is obeyed by many substances, but it is not a fundamental law of nature. It fails if\n(a) V depends on I non-linearly.\n(b) the relation between V and I depends on the sign of V for the same absolute value of V.\n(c) The relation between V and I is non-unique.\nAn example of (a) is when ρ increases with I (even if temperature is kept fixed). A rectifier combines features (a) and (b). GaAs shows the feature (c).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "11. When a source of emf ε is connected to an external resistance R, the voltage Vₑₓₜ across R is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 1195, 500, 1265],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "where r is the internal resistance of the source.",
+      "bold_terms": [],
+      "italic_terms": ["internal resistance"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "12. (a) Total resistance R of n resistors connected in series is  given by",
+      "bold_terms": [],
+      "italic_terms": ["series"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [312, 1338, 585, 1382],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "(b) Total resistance R of n resistors connected in parallel is given by",
+      "bold_terms": [],
+      "italic_terms": ["parallel"]
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [318, 1403, 608, 1485],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "13. Kirchhoff’s Rules –\n(a) Junction Rule: At any junction of circuit elements, the sum of currents entering the junction must equal the sum of currents leaving it.\n(b) Loop Rule: The algebraic sum of changes in potential around any closed loop must be zero.",
+      "bold_terms": [],
+      "italic_terms": ["Kirchhoff’s Rules", "Junction Rule", "Loop Rule"]
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "14. The Wheatstone bridge is an arrangement of four resistances – R₁, R₂, R₃, R₄ as shown in the text. The null-point condition is given by",
+      "bold_terms": [],
+      "italic_terms": ["Wheatstone bridge"]
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [262, 1756, 390, 1838],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "using which the value of one resistance can be determined, knowing the other three resistances.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "15. The potentiometer is a device to compare potential differences. Since the method involves a condition of no current flow, the device can be used to measure potential difference; internal resistance of a cell and compare emf’s of two sources.",
+      "bold_terms": [],
+      "italic_terms": ["potentiometer", "no"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "125",
+    "2022-23"
+  ],
+  "note": "Page is the middle of the chapter's Summary box (points 8-15; points 1-7 are on the previous page, previous_page_last_block was null). Each point starts a new numbered item, so first_block_continues_from_previous is false; the box itself carries over from the previous page. Page ends with point 15 complete; the summary may continue on the next page. Displayed equations (8: eE/m = ρ ne²/m vd; vd = aτ = eEτ/m; ρ = m/ne²τ; 11: Vext = IR = εR/(R+r); 12: series sum and parallel reciprocal sum; 14: R₁/R₂ = R₃/R₄) deferred as needs_special. The subscript d in 'vd' (drift velocity) is printed as a subscript in the image but has no Unicode subscript form, so it is kept as the text layer's 'vd'. The running header 'Current Electricity' is split over two lines ('Current' / 'Electricity') in the text layer."
+}

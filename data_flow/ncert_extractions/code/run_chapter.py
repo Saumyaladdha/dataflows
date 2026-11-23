@@ -200,6 +200,13 @@ def main():
             look = [r for r in rows if r[1] > 12 or r[2] > 6]
             print(f"  compare   {len(rows)} pages -> {os.path.relpath(out_dir, ROOT)}; "
                   f"look at: {', '.join(f'p{p:02d}' for p, _d, _c in look) or 'none flagged'}")
+            # TEXT DRAWN OVER TEXT, counted on the printed render (`overlaps.json` has every pair;
+            # `code/test_render_overlap.py` fails a chapter whose count rises past its baseline)
+            hit = sorted((p, c) for p, _d, c in rows if c)
+            total = sum(c for _p, c in hit)
+            print(f"  overlap   {total} line pair(s) drawn over each other"
+                  + (f" on {', '.join(f'p{p:02d}({c})' for p, c in hit)}" if hit else "")
+                  + f" -> {os.path.relpath(os.path.join(out_dir, 'overlaps.json'), ROOT)}")
         except SystemExit as e:
             print(f"  compare   skipped ({e})")
         except Exception as e:                                # noqa: BLE001

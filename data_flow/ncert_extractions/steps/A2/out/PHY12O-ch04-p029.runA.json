@@ -1,0 +1,63 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Integrating from θ = 0 to θ = π/2,",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [600, 350, 1110, 672],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Example 4.12\n(a) A current-carrying circular loop lies on a smooth horizontal plane. Can a uniform magnetic field be set up in such a manner that the loop turns around itself (i.e., turns about the vertical axis).\n(b) A current-carrying circular loop is located in a uniform external magnetic field. If the loop is free to turn, what is its orientation of stable equilibrium? Show that in this orientation, the flux of the total field (external field + field produced by the loop) is maximum.\n(c) A loop of irregular shape carrying current is located in an external magnetic field. If the wire is flexible, why does it change to a circular shape?\nSolution\n(a) No, because that would require τ to be in the vertical direction. But τ = I A × B, and since A of the horizontal loop is in the vertical direction, τ would be in the plane of the loop for any B.\n(b) Orientation of stable equilibrium is one where the area vector A of the loop is in the direction of external magnetic field. In this orientation, the magnetic field produced by the loop is in the same direction as external field, both normal to the plane of the loop, thus giving rise to maximum flux of the total field.\n(c) It assumes circular shape with its plane normal to the field to maximise flux, since for a given perimeter, a circle encloses greater area than any other shape.",
+      "bold_terms": ["Example 4.12", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "4.10.2 Circular current loop as a magnetic dipole"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In this section, we shall consider the elementary magnetic element: the current loop. We shall show that the magnetic field (at large distances) due to current in a circular current loop is very similar in behaviour to the electric field of an electric dipole. In Section 4.6, we have evaluated the magnetic field on the axis of a circular loop, of a radius R, carrying a steady current I. The magnitude of this field is [(Eq. (4.15)],",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1845, 840, 1950],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "and its direction is along the axis and given by the right-hand thumb rule (Fig. 4.12). Here, x is the distance along the axis from the centre of the loop. For x >> R, we may drop the R² term in the denominator. Thus,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "160",
+    "EXAMPLE 4.12",
+    "EXAMPLE 4.11",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null, but the page visibly opens mid-way through the Example 4.11 box (its closing integration steps), so first_block_continues_from_previous is set true from the image. The text layer places 'Integrating from θ = 0 to θ = π/2,' at its end; it is placed first here per the true reading order. Bold vector symbols (τ, A, B) are excluded from bold_terms per the vector-notation rule."
+}

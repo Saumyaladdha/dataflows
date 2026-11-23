@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(c) Determine the tension in the string.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "14.12 (i) For the wave on a string described in Exercise 15.11, do all the points on the string oscillate with the same (a) frequency, (b) phase, (c) amplitude? Explain your answers. (ii) What is the amplitude of a point 0.375 m away from one end?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "14.13 Given below are some functions of x and t to represent the displacement (transverse or longitudinal) of an elastic wave. State which of these represent (i) a travelling wave, (ii) a stationary wave or (iii) none at all:",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [400, 455, 960, 665],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "14.14 A wire stretched between two rigid supports vibrates in its fundamental mode with a frequency of 45 Hz. The mass of the wire is 3.5 × 10⁻² kg and its linear mass density is 4.0 × 10⁻² kg m⁻¹. What is (a) the speed of a transverse wave on the string, and (b) the tension in the string?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "14.15 A metre-long tube open at one end, with a movable piston at the other end, shows resonance with a fixed frequency source  (a tuning fork of frequency 340 Hz) when the tube length is 25.5 cm or 79.3 cm. Estimate the speed of sound in air at the temperature of the experiment. The edge effects may be neglected.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "14.16 A steel rod 100 cm long is clamped at its middle. The fundamental frequency of longitudinal vibrations of the rod are given to be 2.53 kHz. What is the speed of sound in steel?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "14.17 A pipe 20 cm long is closed at one end. Which harmonic mode of the pipe is resonantly excited by a 430 Hz source ? Will the same source be in resonance with the pipe if both ends are open? (speed of sound in air is 340 m s⁻¹).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "14.18 Two sitar strings A and B playing the note ‘Ga’ are slightly out of tune and produce beats of frequency 6 Hz. The tension in the string A is slightly reduced and the beat  frequency is found to reduce to 3 Hz. If the original frequency of A is 324 Hz, what is the frequency of B?",
+      "bold_terms": [],
+      "italic_terms": ["Ga"]
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "14.19 Explain why (or how):\n(a) in a sound wave, a displacement node is a pressure antinode and vice versa,\n(b) bats can ascertain distances, directions, nature, and sizes of the obstacles without any “eyes”,\n(c) a violin note and sitar note may have the same frequency, yet we can distinguish between the two notes,\n(d) solids can support both longitudinal and transverse waves, but only longitudinal waves can propagate in gases, and\n(e) the shape of a pulse gets distorted during propagation in a dispersive medium.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WAVES",
+    "299",
+    "2024-25"
+  ],
+  "note": "Exercises page. Block 1 '(c) Determine the tension in the string.' is the last sub-part of exercise 14.11 begun on the previous page, so it is flagged as continuing even though previous_page_last_block was null in the input. Exercise 14.13's four option equations (a)-(d) are deferred as one equation block (n=4) because option (b) contains a radical (y = 2√(x − vt)) that the text layer scrambles ('y x vt = − 2'). Exercise 14.12 refers to 'Exercise 15.11' as printed (book misprint for 14.11), kept unchanged. Question numbers are printed bold blue; not recorded as bold_terms."
+}

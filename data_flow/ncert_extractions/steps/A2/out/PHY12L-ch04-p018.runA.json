@@ -1,0 +1,93 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The ampere is the value of that steady current which, when maintained in each of the two very long, straight, parallel conductors of negligible cross-section, and placed one metre apart in vacuum, would produce on each of these conductors a force equal to 2 × 10⁻⁷ newtons per metre of length.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": [
+        "ampere"
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "This definition of the ampere was adopted in 1946. It is a theoretical definition. In practice, one must eliminate the effect of the earth’s magnetic field and substitute very long wires by multiturn coils of appropriate geometries. An instrument called the current balance is used to measure this mechanical force.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The SI unit of charge, namely, the coulomb, can now be defined in terms of the ampere.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "When a steady current of 1A is set up in a conductor, the quantity of charge that flows through its cross-section in 1s is one coulomb (1C).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 4.9 The horizontal component of the earth’s magnetic field at a certain place is 3.0 ×10⁻⁵ T and the direction of the field is from the geographic south to the geographic north. A very long straight conductor is carrying a steady current of 1A. What is the force per unit length on it when it is placed on a horizontal table and the direction of the current is (a) east to west; (b) south to north?\nSolution F = Il × B\nF = IlB sinθ\nThe force per unit length is\nf = F/l = I B sinθ\n(a) When the current is flowing from east to west,\nθ = 90°\nHence,\nf = I B\n= 1 × 3 × 10⁻⁵ = 3 × 10⁻⁵ N m⁻¹\nThis is larger than the value 2×10⁻⁷ Nm⁻¹ quoted in the definition of the ampere. Hence it is important to eliminate the effect of the earth’s magnetic field and other stray fields while standardising the ampere.\nThe direction of the force is downwards. This direction may be obtained by the directional property of cross product of vectors.\n(b) When the current is flowing from south to north,",
+      "continues_on_next": true,
+      "bold_terms": [
+        "Example 4.9",
+        "Solution"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        600,
+        1545,
+        760,
+        1600
+      ],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "f = 0\nHence there is no force on the conductor.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "4.9 TORQUE ON CURRENT LOOP, MAGNETIC DIPOLE"
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "4.9.1 Torque on a rectangular current loop in a uniform magnetic field"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We now show that a rectangular loop carrying a steady current I and placed in a uniform magnetic field experiences a torque. It does not experience a net force. This behaviour is analogous to that of electric dipole in a uniform electric field (Section 1.11).",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "124",
+    "EXAMPLE 4.9",
+    "Reprint 2026-27"
+  ],
+  "note": "Vertical side tab 'EXAMPLE 4.9' beside the example box treated as furniture. The line 'θ = 0°' in part (b) is deferred as an equation block: the image prints a degree sign, but the text layer has '0o', which the check's degree fold ('0°' -> '00') cannot match. The example box is split around it. Bold vector symbols F and B in the Solution line are left out of bold_terms."
+}

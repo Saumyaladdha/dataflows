@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "7.1 A 100 Ω resistor is connected to a 220 V, 50 Hz ac supply.\n(a) What is the rms value of current in the circuit?\n(b) What is the net power consumed over a full cycle?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "7.2 (a) The peak voltage of an ac supply is 300 V. What is the rms voltage?\n(b) The rms value of current in an ac circuit is 10 A. What is the peak current?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "7.3 A 44 mH inductor is connected to 220 V, 50 Hz ac supply. Determine the rms value of the current in the circuit."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "7.4 A 60 μF capacitor is connected to a 110 V, 60 Hz ac supply. Determine the rms value of the current in the circuit."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "7.5 In Exercises 7.3 and 7.4, what is the net power absorbed by each circuit over a complete cycle. Explain your answer."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "7.6 A charged 30 μF capacitor is connected to a 27 mH inductor. What is the angular frequency of free oscillations of the circuit?"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "7.7 A series LCR circuit with R = 20 Ω, L = 1.5 H and C = 35 μF is connected to a variable-frequency 200 V ac supply. When the frequency of the supply equals the natural frequency of the circuit, what is the average power transferred to the circuit in one complete cycle?"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "7.8 Figure 7.17 shows a series LCR circuit connected to a variable frequency 230 V source. L = 5.0 H, C = 80μF, R = 40 Ω.\n(a) Determine the source frequency which drives the circuit in resonance.\n(b) Obtain the impedance of the circuit and the amplitude of current at the resonating frequency.\n(c) Determine the rms potential drops across the three elements of the circuit. Show that the potential drop across the LC combination is zero at the resonating frequency."
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [810, 1074, 1231, 1340],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.17"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "200",
+    "Reprint 2026-27"
+  ],
+  "note": "Exercises page; one question block per exercise. Figure 7.17 (series LCR circuit) is printed between the stem of 7.8 and its sub-parts (a)-(c); the sub-parts are kept inside the 7.8 question block and the figure is deferred after it. Text layer renders Ω as 'W' and μ as 'm' (Symbol-font loss); Ω and μ written from the image. The reprint stamp on this page reads 'Reprint 2026-27', not 2024-25."
+}

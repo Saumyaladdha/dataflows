@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "(c) Must every magnetic configuration have a north pole and a south pole? What about the field due to a toroid?\n(d) Two identical looking iron bars A and B are given, one of which is definitely known to be magnetised. (We do not know which one.) How would one ascertain whether or not both are magnetised? If only one is magnetised, how does one ascertain which one?  [Use nothing else but the bars A and B.]\nSolution\n(a) In either case, one gets two magnets, each with a north and south pole.\n(b) No force if the field is uniform. The iron nail experiences a non-uniform field due to the bar magnet. There is induced magnetic moment in the nail, therefore, it experiences both force and torque. The net force is attractive because the induced south pole (say) in the nail is closer to the north pole of magnet than induced north pole.\n(c) Not necessarily. True only if the source of the field has a net non-zero magnetic moment. This is not so for a toroid or even for a straight infinite conductor.\n(d) Try to bring different ends of the bars closer. A repulsive force in some situation establishes that both are magnetised. If it is always attractive, then one of them is not magnetised. In a bar magnet the intensity of the magnetic field is the strongest at the two ends (poles) and weakest at the central region. This fact may be used to  determine whether A or B is the magnet. In this case, to see which one of the two bars is a magnet, pick up one, (say, A) and lower one of its ends; first on one of the ends of the other (say, B), and then on the middle of B. If you notice that in the middle of B, A experiences no force, then B is magnetised. If you do not notice any change from the end to the middle of B, then A is magnetised.",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "5.2.4  The electrostatic analog"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Comparison of Eqs. (5.1), (5.2) and (5.3) with the corresponding equations for electric dipole (Chapter 1), suggests that magnetic field at large distances due to a bar magnet of magnetic moment m can be obtained from the equation for electric field due to an electric dipole of dipole moment p, by making the following replacements:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1652, 977, 1728],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In particular, we can write down the equatorial field (B_E) of a bar magnet at a distance r, for r >> l, where l is the size of the magnet:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1825, 1534, 1901],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Likewise, the axial field (B_A) of a bar magnet for r >> l is:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1960, 1534, 2041],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "140",
+    "EXAMPLE 5.1",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-way through the Example 5.1 box (parts (c),(d) of the question and the full solution); previous_page_last_block was null but the box clearly continues from the previous page. The vertical 'EXAMPLE 5.1' side label is listed as removed furniture. Bold B with subscript E / A (no Unicode subscript capital exists) is written as B_E and B_A; text layer flattens these to BE / BA. Bold vector symbols m, p and italic scalars r, l are deliberately not in bold_terms/italic_terms. Three display equations (replacement rule, Eq. 5.4, Eq. 5.5) deferred to A2S."
+}

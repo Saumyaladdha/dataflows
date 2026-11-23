@@ -1,0 +1,136 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "unlike the conservative force, Wnc depends on the particular path i to f.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "6.10 VARIOUS FORMS OF ENERGY : THE LAW OF CONSERVATION OF ENERGY"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In the previous section we have discussed mechanical energy. We have seen that it can be classified into two distinct categories : one based on motion, namely kinetic energy; the other on configuration (position), namely potential energy. Energy comes in many a forms which transform into one another in ways which may not often be clear to us.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "6.10.1 Heat"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We have seen that the frictional force is not a conservative force. However, work is associated with the force of friction, Example 6.5. A block of mass m sliding on a rough horizontal surface with speed v₀ comes to a halt over a distance x₀. The work done by the force of kinetic friction f over x₀ is –f x₀. By the work-energy theorem m v₀²/2 = f x₀. If we confine our scope to mechanics, we would say that the kinetic energy of the block is ‘lost’ due to the frictional force. On examination of the block and the table we would detect a slight increase in their temperatures. The work done by friction is not ‘lost’, but is transferred as heat energy. This raises the internal energy of the block and the table. In winter, in order to feel warm, we generate heat by vigorously rubbing our palms together. We shall see later that the internal energy is associated with the ceaseless, often random, motion of molecules. A quantitative idea of the transfer of heat energy is obtained by noting that 1 kg of water releases about 42000 J of energy when it cools by10 °C.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "6.10.2 Chemical Energy"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "One of the greatest technical achievements of humankind occurred when we discovered how to ignite and control fire. We learnt to rub two flint stones together (mechanical energy), got them to heat up and to ignite a heap of dry leaves (chemical energy), which then provided sustained warmth. A matchstick ignites into a bright flame when struck against a specially prepared chemical surface. The lighted matchstick, when applied to a firecracker, results in a spectacular display of sound and light.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Chemical energy arises from the fact that the molecules participating in the chemical reaction have different binding energies. A stable chemical compound has less energy than the separated parts. A chemical reaction is basically a rearrangement of atoms. If the total energy of the reactants is more than the products of the reaction, heat is released and the reaction is said to be an exothermic reaction. If the reverse is true, heat is absorbed and the reaction is endothermic. Coal consists of carbon and a kilogram of it when burnt releases about 3 × 10⁷ J of energy.",
+      "bold_terms": ["exothermic", "endothermic"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Chemical energy is associated with the forces that give rise to the stability of substances. These forces bind atoms into molecules, molecules into polymeric chains, etc. The chemical energy arising from the combustion of coal, cooking gas, wood and petroleum is indispensable to our daily existence.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "6.10.3 Electrical Energy"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The flow of electrical current causes bulbs to glow, fans to rotate and bells to ring. There are laws governing the attraction and repulsion of charges and currents, which we shall learn later. Energy is associated with an electric current. An urban Indian household consumes about 200 J of energy per second on an average.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "6.10.4 The Equivalence of Mass and Energy"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Till the end of the nineteenth century, physicists believed that in every physical and chemical process, the mass of an isolated system is conserved. Matter might change its phase, e.g. glacial ice could melt into a gushing stream, but matter is neither created nor destroyed; Albert Einstein (1879-1955) however, showed that mass and energy are equivalent and are related by the relation",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [986, 1536, 1623, 1580],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "where c, the speed of light in vacuum is approximately 3 ×10⁸ m s⁻¹. Thus, a staggering amount of energy is associated with a mere kilogram of matter",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [986, 1708, 1623, 1750],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "This is equivalent to the annual electrical output of a large (3000 MW) power generating station.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "heading",
+      "text": "6.10.5 Nuclear Energy"
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "The most destructive weapons made by man, the fission and fusion bombs are manifestations of",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "126",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence in lower case ('unlike the conservative force, ...', the end of an example closed by the page's end-of-example marker), so first block is marked as continuing. 'Wnc' is W with subscript nc in the image; Unicode has no subscript c, so it is kept as the text layer gives it. The inline relation in block 5 (m v₀²/2 = f x₀) is scrambled in the text layer and was read from the image. Display equations E = m c² (6.20) and E = 1× (3 ×10⁸)² J = 9 ×10¹⁶ J deferred as equation blocks."
+}

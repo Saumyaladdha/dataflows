@@ -1,0 +1,111 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "4.4 MOTION IN COMBINED ELECTRIC AND MAGNETIC FIELDS"
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "4.4.1 Velocity selector"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "You know that a charge q moving with velocity v in presence of both electric and magnetic fields experiences a force given by Eq. (4.3), that is,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [655, 550, 1018, 592],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [214, 583, 583, 915],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.7"
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Cyclotron\nInteractive demonstration:\nhttp://www.phy.ntnu.edu.tw/ntnujava/index.php?topic=33.0",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We shall consider the simple case in which electric and magnetic fields are perpendicular to each other and also perpendicular to the velocity of the particle, as shown in Fig. 4.7. We have,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [660, 702, 1350, 805],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [610, 812, 992, 860],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Thus, electric and magnetic forces are in opposite directions as shown in the figure. Suppose, we adjust the value of E and B such that magnitudes of the two forces are equal. Then, total force on the charge is zero and the charge will move in the fields undeflected. This happens when,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1040, 1532, 1118],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "This condition can be used to select charged particles of a particular velocity out of a beam containing charges moving with different speeds (irrespective of their charge and mass). The crossed E and B fields, therefore, serve as a velocity selector. Only particles with speed E/B pass undeflected through the region of crossed fields. This method was employed by J. J. Thomson in 1897 to measure the charge to mass ratio (e/m) of an electron. The principle is also employed in Mass Spectrometer – a device that separates charged particles, usually ions, according to their charge to mass ratio.",
+      "bold_terms": [],
+      "italic_terms": ["velocity selector"]
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "4.4.2 Cyclotron"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The cyclotron is a machine to accelerate charged particles or ions to high energies. It was invented by E.O. Lawrence and M.S. Livingston in 1934 to investigate nuclear structure. The cyclotron uses both electric and magnetic fields in combination to increase the energy of charged particles. As the fields are perpendicular to each other they are called crossed fields. Cyclotron uses the fact that the frequency of revolution of the charged particle in a magnetic field is independent of its energy. The particles move most of the time inside two semicircular disc-like metal containers, D₁ and D₂, which are called dees as they look like the letter D. Figure 4.8 shows a schematic view of the cyclotron.  Inside the metal boxes the particle is shielded and is not acted on by the electric field. The magnetic field, however, acts on the particle and makes it go round in a circular path inside a dee. Every time the particle moves from one dee to another it is acted upon by the electric field. The sign of the electric field is changed alternately in tune with the circular motion of the particle. This ensures that the particle is always accelerated by the electric field. Each time the acceleration increases the energy of the particle. As energy",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["crossed fields", "dees"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "140",
+    "2022-23"
+  ],
+  "note": "Page opens section 4.4. Equations (F = q(E + v×B) = F_E + F_B; the E, B, v / F_E, F_B lines; 'Therefore, F = q(E – vB) ĵ.'; and Eq. 4.7) deferred as needs_special. Block 7 is the rotated margin note (PHYSICS e-resource link) printed vertically in the left margin; kept as a box rather than dropped. Last block (paragraph n=15) ends mid-sentence 'As energy' and continues on the next page. Bold single-letter vectors (v, E, B) and italic scalar symbols excluded from term lists."
+}

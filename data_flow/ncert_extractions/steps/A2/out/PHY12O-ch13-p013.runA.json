@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 13.6 We are given the following atomic masses:\n²³⁸₉₂U = 238.05079 u ⁴₂He = 4.00260 u\n²³⁴₉₀Th = 234.04363 u ¹₁H= 1.00783 u\n²³⁷₉₁Pa = 237.05121 u\nHere the symbol Pa is for the element protactinium (Z = 91).\n(a) Calculate the energy released during the alpha decay of ²³⁸₉₂U.\n(b) Show that ²³⁸₉₂U can not spontaneously emit a proton.\nSolution\n(a) The alpha decay of ²³⁸₉₂U is given by Eq. (13.20). The energy released in this process is given by",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 13.6", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 705, 870, 748],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Substituting the atomic masses as given in the data, we find\nQ = (238.05079 – 234.04363 – 4.00260)u× c²\n= (0.00456 u) c²\n= (0.00456 u) (931.5 MeV/u)\n= 4.25 MeV.\n(b) If ²³⁸₉₂U spontaneously emits a proton, the decay process would be\n²³⁸₉₂U → ²³⁷₉₁Pa + ¹₁H\nThe Q for this process to happen is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 1022, 860, 1065],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "= (238.05079 – 237.05121 – 1.00783) u × c²\n= (– 0.00825 u) c²\n= – (0.00825 u)(931.5 MeV/u)\n= – 7.68 MeV\nThus, the Q of the process is negative and therefore it cannot proceed spontaneously. We will have to supply an energy of 7.68 MeV to a ²³⁸₉₂U nucleus to make it emit a proton.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "13.6.3 Beta decay"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In beta decay, a nucleus spontaneously emits an electron (β⁻ decay) or a positron (β⁺ decay). A common example of β⁻ decay is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 1470, 1500, 1535],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "and that of β⁺ decay is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 1612, 1500, 1675],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The decays are governed by the Eqs. (13.14) and (13.15), so that one can never predict which nucleus will undergo decay, but one can characterize the decay by a half-life T₁/₂ . For example, T₁/₂ for the decays above is respectively 14.3 d and 2.6y. The emission of electron in β⁻ decay is accompanied by the emission of an antineutrino (ν̄); in β⁺ decay, instead, a neutrino (ν) is generated. Neutrinos are neutral particles with very small (possiblly, even zero) mass compared to electrons. They have only weak interaction with other particles. They are, therefore, very difficult to detect, since they can penetrate large quantity of matter (even earth) without any interaction.",
+      "bold_terms": [],
+      "italic_terms": ["which"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "450",
+    "EXAMPLE 13.6",
+    "2022-23"
+  ],
+  "note": "Example 13.6 box split around the two displayed lines with letter-subscripted masses (Q = (m_U - m_Th - m_He) c^2 and = (m_U - m_Pa - m_H) c^2), deferred as equation blocks. 'EXAMPLE 13.6' is the vertical margin tab of the example box. 'possiblly' is a misprint on the page, kept."
+}

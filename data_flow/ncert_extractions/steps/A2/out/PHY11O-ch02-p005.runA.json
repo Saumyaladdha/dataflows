@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Answer Sun’s angular diameter α", "continues_from_previous": false, "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [470, 250, 780, 380], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "Sun’s diameter", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [470, 410, 910, 565], "text": ""},
+    {"n": 5, "kind": "heading", "text": "2.3.2 Estimation of Very Small Distances: Size of a Molecule"},
+    {"n": 6, "kind": "paragraph", "text": "To measure a very small size, like that of a molecule (10⁻⁸ m to 10⁻¹⁰ m), we have to adopt special methods. We cannot use a screw gauge or similar instruments. Even a microscope has certain limitations. An optical microscope uses visible light to ‘look’ at the system under investigation. As light has wave like features, the resolution to which an optical microscope can be used is the wavelength of light (A detailed explanation can be found in the Class XII Physics textbook). For visible light the range of wavelengths is from about 4000 Å to 7000 Å (1 angstrom = 1 Å = 10⁻¹⁰ m). Hence an optical microscope cannot resolve particles with sizes smaller than this. Instead of visible light, we can use an electron beam. Electron beams can be focussed by properly designed electric and magnetic fields. The resolution of such an electron microscope is limited finally by the fact that electrons can also behave as waves ! (You will learn more about this in class XII). The wavelength of an electron can be as small as a fraction of an angstrom. Such electron microscopes with a resolution of 0.6 Å have been built. They can almost resolve atoms and molecules in a material. In recent times, tunnelling microscopy has been developed in which again the limit of resolution is better than an angstrom. It is possible to estimate the sizes of molecules.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "A simple method for estimating the molecular size of oleic acid is given below. Oleic acid is a soapy liquid with large molecular size of the order of 10⁻⁹ m.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "The idea is to first form mono-molecular layer of oleic acid on water surface.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "We dissolve 1 cm³ of oleic acid in alcohol to make a solution of 20 cm³. Then we take 1 cm³ of this solution and dilute it to 20 cm³, using alcohol. So, the concentration of the solution is equal to", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [1125, 285, 1258, 358], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "cm³ of oleic acid/cm³ of solution. Next we lightly sprinkle some lycopodium powder on the surface of water in a large trough and we put one drop of this solution in the water. The oleic acid drop spreads into a thin, large and roughly circular film of molecular thickness on water surface. Then, we quickly measure the diameter of the thin film to get its area A. Suppose we have dropped n drops in the water. Initially, we determine the approximate volume of each drop (V cm³).", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "paragraph", "text": "Volume of n drops of solution", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [1215, 750, 1340, 800], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "Amount of oleic acid in this solution", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [1225, 855, 1490, 948], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "This solution of oleic acid spreads very fast on the surface of water and forms a very thin layer of thickness t. If this spreads to form a film of area A cm², then the thickness of the film", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [1110, 1125, 1630, 1305], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "If we assume that the film has mono-molecular thickness, then this becomes the size or diameter of a molecule of oleic acid. The value of this thickness comes out to be of the order of 10⁻⁹ m.", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "box", "text": "Example 2.5 If the size of a nucleus (in the range of 10⁻¹⁵ to 10⁻¹⁴ m) is scaled up to the tip of a sharp pin, what roughly is the size of an atom ? Assume tip of the pin to be in the range 10⁻⁵m to 10⁻⁴m.", "bold_terms": ["Example 2.5"], "italic_terms": []},
+    {"n": 20, "kind": "paragraph", "text": "Answer The size of a nucleus is in the range of 10⁻¹⁵ m and 10⁻¹⁴ m. The tip of a sharp pin is taken to be in the range of 10⁻⁵ m and 10⁻⁴ m. Thus we are scaling up by a factor of 10¹⁰. An atom roughly of size 10⁻¹⁰ m will be scaled up to a size of 1 m. Thus a nucleus in an atom is as small in size as the tip of a sharp pin placed at the centre of a sphere of radius about a metre long.", "continues_on_next": false, "bold_terms": ["Answer"], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "20",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens with the Answer to the previous page's example (Sun's diameter), starting a new block rather than mid-sentence. Reprint stamp on this page reads 2022-23 (not 2024-25). Inline fraction (1/(20×20)) in the concentration sentence deferred as equation n=10, splitting that sentence across blocks 9 and 11. Text layer's '10–8', '10-10', 'cm3', 'cm2', '1010' restored to real superscripts from the image."
+}

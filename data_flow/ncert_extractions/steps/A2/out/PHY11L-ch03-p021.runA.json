@@ -1,0 +1,93 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(c) |a−b| ≤ |a| + |b|\n(d) |a−b| ≥ ||a| − |b||\nWhen does the equality sign above apply?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "3.7 Given a + b + c + d = 0, which of the following statements are correct :\n(a) a, b, c, and d must each be a null vector,\n(b) The magnitude of (a + c) equals the magnitude of ( b + d),\n(c) The magnitude of a can never be greater than the sum of the magnitudes of b, c, and d,\n(d) b + c must lie in the plane of a and d if a and d are not collinear, and in the line of a and d, if they are collinear ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "3.8 Three girls skating on a circular ice ground of radius 200 m start from a point P on the edge of the ground and reach a point Q diametrically opposite to P following different paths as shown in Fig. 3.19. What is the magnitude of the displacement vector for each ? For which girl is this equal to the actual length of path skate ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1080, 367, 1436, 760],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 3.19"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "3.9 A cyclist starts from the centre O of a circular park of radius 1 km, reaches the edge P of the park, then cycles along the circumference, and returns to the centre along QO as shown in Fig. 3.20. If the round trip takes 10 min, what is the (a) net displacement, (b) average velocity, and (c) average speed of the cyclist ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [665, 1035, 1060, 1430],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 3.20"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "3.10 On an open ground, a motorist follows a track that turns to his left by an angle of 60° after every 500 m. Starting from a given turn, specify the displacement of the motorist at the third, sixth and eighth turn. Compare the magnitude of the displacement with the total path length covered by the motorist in each case.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "3.11 A passenger arriving in a new town wishes to go from the station to a hotel located 10 km away on a straight road from the station. A dishonest cabman takes him along a circuitous path 23 km long and reaches the hotel in 28 min. What is (a) the average speed of the taxi, (b) the magnitude of average velocity ? Are the two equal ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "3.12 The ceiling of a long hall is 25 m high. What is the maximum horizontal distance that a ball thrown with a speed of 40 m s⁻¹ can go without hitting the ceiling of the hall ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "question",
+      "text": "3.13 A cricketer can throw a ball to a maximum horizontal distance of 100 m. How much high above the ground can the cricketer throw the same ball ?",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "47",
+    "2024-25"
+  ],
+  "note": "Exercises page. Page opens with options (c)-(d) and the closing line of exercise 3.6, continued from the previous page (previous_page_last_block was null, but the page visibly starts mid-question). The text layer prints the 3.6 inequalities as < and >; the image shows underlined ≤ and ≥, written as such. 3.10 angle written 60° (layer: 600); 3.12 speed written 40 m s⁻¹ (layer: s-1). Bold vector symbols (a, b, c, d, 0) and italic scalar letters (P, O) are notation and are not listed as bold/italic terms."
+}

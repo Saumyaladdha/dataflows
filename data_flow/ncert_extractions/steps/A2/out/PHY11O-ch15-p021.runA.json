@@ -1,0 +1,90 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the observer counts n crests and the observer records the period of the wave as equal to T given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [200, 317, 774, 445],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The frequency v observed by the observer is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [233, 534, 774, 618],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Consider a passenger sitting in a train moving on a straight track. Suppose she hears a whistle sounded by the driver of the train. What frequency will she measure or hear? Here both the observer and the source are moving with the same velocity, so there will be no shift in frequency and the passenger will note the natural frequency. But an observer outside who is stationary with respect to the track will note a higher frequency if the train is approaching him and a lower frequency when it recedes from him.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Note that we have defined the direction from the observer to the source as the positive direction. Therefore, if the observer is moving towards the source, v₀ has a positive (numerical) value whereas if O is moving away from S, v₀ has a negative value. On the other hand, if S is moving away from O, vₛ has a positive value whereas if it is moving towards O, vₛ has a negative value. The sound emitted by the source travels in all directions. It is that part of sound coming towards the observer which the observer receives and detects. Therefore, the relative velocity of sound with respect to the observer is v + v₀ in all cases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Example 15.7 A rocket is moving at a speed of 200 m s⁻¹ towards a stationary target. While moving, it emits a wave of frequency 1000 Hz. Some of the sound reaching the target gets reflected back to the rocket as an echo. Calculate (1) the frequency of the sound as detected by the target and (2) the frequency of the echo as detected by the rocket.",
+      "bold_terms": ["Example 15.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Answer (1) The observer is at rest and the source is moving with a speed of 200 m s⁻¹. Since this is comparable with the velocity of sound, 330 m s⁻¹, we must use Eq. (15.50) and not the approximate Eq. (15.51). Since the source is approaching a stationary target, vₒ = 0, and vₛ must be replaced by –vₛ. Thus, we have",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [885, 840, 1395, 1035],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "(2) The target is now the source (because it is the source of echo) and the rocket’s detector is now the detector or observer (because it detects echo). Thus, vₛ = 0 and vₒ has a positive value. The frequency of the sound emitted by the source (the target) is v, the frequency intercepted by the target and not vₒ. Therefore, the frequency as registered by the rocket is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [885, 1310, 1385, 1510],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WAVES",
+    "387",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 21; the page visibly opens mid-sentence ('the observer counts n crests...'), so first block is marked as continuing. Display equations (15.54), (15.55), the Example 15.7 working v = v0(1 - vs/v)^-1 / v = 1000 Hz x [...]^-1 ~ 2540 Hz, and v' = v((v+v0)/v) = 2540 Hz x (...) ~ 4080 Hz are deferred as equation blocks. The end-of-example triangle marker (text layer '◁') is decorative and omitted. Reprint stamp on this page reads 2022-23."
+}

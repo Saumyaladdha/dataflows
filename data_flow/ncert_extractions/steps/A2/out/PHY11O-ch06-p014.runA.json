@@ -1,0 +1,95 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the above equivalence of mass and energy [Eq. (6.20)]. On the other hand the explanation of the life-nourishing energy output of the sun is also based on the above equation. In this case effectively four light hydrogen nuclei fuse to form a helium nucleus whose mass is less than the sum of the masses of the reactants. This mass difference, called the mass defect ∆m is the source of energy (∆m)c². In fission, a heavy nucleus like uranium ²³⁵₉₂U, is split by a neutron into lighter nuclei. Once again the final mass is less than the initial mass and the mass difference translates into energy, which can be tapped to provide electrical energy as in nuclear power plants (controlled nuclear fission) or can be employed in making nuclear weapons (uncontrolled nuclear fission). Strictly, the energy ∆E released in a chemical reaction can also be related to the mass defect ∆m = ∆E/c². However, for a chemical reaction, this mass defect is much smaller than for a nuclear reaction. Table 6.3 lists the total energies for a variety of events and phenomena.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Table 6.3 Approximate energy associated with various phenomena"
+    },
+    {
+      "n": 3,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [419, 275, 1302, 1069],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 6.10 Examine Tables 6.1-6.3 and express (a) The energy required to break one bond in DNA in eV; (b) The kinetic energy of an air molecule (10⁻²¹ J) in eV; (c) The daily intake of a human adult in kilocalories.",
+      "bold_terms": ["Example 6.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Answer (a) Energy required to break one bond of DNA is",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [969, 1476, 1323, 1552],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Note 0.1 eV = 100 meV (100 millielectron volt).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(b) The kinetic energy of an air molecule is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [969, 1688, 1356, 1764],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "This is the same as 6.2 meV.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "(c) The average human consumption in a day is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1013, 1868, 1394, 1955],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "127",
+    "2022-23"
+  ],
+  "note": "Table 6.3 (with its caption) is a full-width float printed at the top of the page; the left-column paragraph continuing from the previous page is placed first so the cross-page join stays with block 1. The text layer prints the box's air-molecule energy as '10—21 J'; the image shows 10⁻²¹ J, written as printed. Uranium nuclide written as ²³⁵₉₂U per the image (layer splits it into 'U 235 92'). Table caption given kind figure_caption. Three displayed fractions in the Answer deferred as equations. Bboxes are in original image pixels (1825x2178)."
+}

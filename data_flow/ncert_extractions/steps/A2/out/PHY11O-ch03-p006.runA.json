@@ -1,0 +1,53 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "calculation. Let us take ∆t = 2 s centred at t = 4 s. Then, by the definition of the average velocity, the slope of line P₁P₂ ( Fig. 3.6) gives the value of average velocity over the interval 3 s to 5 s. Now, we decrease the value of ∆t from 2 s to 1 s. Then line P₁P₂ becomes Q₁Q₂ and its slope gives the value of the average velocity over the interval 3.5 s to 4.5 s. In the limit ∆t → 0, the line P₁P₂ becomes tangent to the position-time curve at the point P and the velocity at t = 4 s is given by the slope of the tangent at that point. It is difficult to show this process graphically. But if we use numerical method to obtain the value of the velocity, the meaning of the limiting process becomes clear. For the graph shown in Fig. 3.6, x = 0.08 t³. Table 3.1 gives the value of ∆x/∆t calculated for ∆t equal to 2.0 s, 1.0 s, 0.5 s, 0.1 s and 0.01 s centred at t = 4.0 s. The second and third columns give the value of t₁= (t − ∆t/2) and t₂ = (t + ∆t/2) and the fourth and the fifth columns give the corresponding values of x, i.e. x (t₁) = 0.08 t₁³ and x (t₂) = 0.08 t₂³. The sixth column lists the difference ∆x = x (t₂) – x (t₁) and the last column gives the ratio of ∆x and ∆t, i.e. the average velocity corresponding to the value of ∆t listed in the first column.",
+      "continues_from_previous": true,
+      "bold_terms": ["It is difficult to show this process graphically. But if we use numerical method to obtain the value of the velocity, the meaning of the limiting process becomes clear"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We see from Table 3.1 that as we decrease the value of ∆t from 2.0 s to 0.010 s, the value of the average velocity approaches the limiting value 3.84 m s⁻¹ which is the value of velocity at t = 4.0 s, i.e. the value of dx/dt at t = 4.0 s. In this manner, we can calculate velocity at each instant for motion of the car shown in Fig. 3.3. For this case, the variation of velocity with time is found to be as shown in Fig. 3.7.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [986, 365, 1624, 818],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 3.7 Velocity–time graph corresponding to motion shown in Fig. 3.3."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The graphical method for the determination of the instantaneous velocity is always not a convenient method. For this, we must carefully plot the position–time graph and calculate the value of average velocity as ∆t becomes smaller and smaller. It is easier to calculate the value of velocity at different instants if we have data of positions at different instants or exact expression for the position as a function of time. Then, we calculate ∆x/∆t from the data for decreasing the value of ∆t and find the limiting value as we have done in Table 3.1 or use differential calculus for the given expression and calculate dx/dt at different instants as done in the following example.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [447, 1477, 1460, 1900],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "44",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 6; the page plainly opens mid-sentence ('calculation. Let us take...'), so the first block is marked as continuing. Inline fractions (t − ∆t/2), (t + ∆t/2) and dx/dt are written in linear form. Table 3.1 block bbox includes its title 'Table 3.1 Limiting value of ∆x/∆t at t = 4 s'."
+}

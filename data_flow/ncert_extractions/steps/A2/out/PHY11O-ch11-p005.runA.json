@@ -1,0 +1,108 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "like pyrex glass and invar (a special iron-nickel alloy) having particularly low values of αV. From this Table we find that the value of αᵥ for alcohol (ethanol) is more than mercury and expands more than mercury for the same rise in temperature.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Table 11.2 Values of coefficient of volume expansion for some substances"
+    },
+    {
+      "n": 3,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [283, 548, 815, 1000],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Water exhibits an anomalous behaviour; it contracts on heating between 0 °C and 4 °C. The volume of a given amount of water decreases as it is cooled from room temperature, until its temperature reaches 4 °C, [Fig. 11.7(a)]. Below 4 °C, the volume increases, and therefore, the density decreases [Fig. 11.7(b)].",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "This means that water has the maximum density at 4 °C. This property has an important environmental effect: bodies of water, such as lakes and ponds, freeze at the top first. As a lake cools toward 4 °C, water near the surface loses energy to the atmosphere, becomes denser, and sinks; the warmer, less dense water near the bottom rises. However, once the colder water on top reaches temperature below 4 °C, it becomes less dense and remains at the surface, where it freezes. If water did not have this property, lakes and ponds would freeze from the bottom up, which would destroy much of their animal and plant life.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Gases, at ordinary temperature, expand more than solids and liquids. For liquids, the coefficient of volume expansion is relatively independent of the temperature. However, for gases it is dependent on temperature. For an ideal gas, the coefficient of volume expansion at constant pressure can be found from the ideal gas equation:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 868, 1080, 908],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "At constant pressure",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 935, 1120, 975],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [945, 980, 1070, 1058],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 1068, 1550, 1145],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "At 0 °C, αᵥ = 3.7 × 10⁻³ K⁻¹, which is much larger than that for solids and liquids. Equation (11.6) shows the temperature dependence of αᵥ; it decreases with increasing temperature. For a gas at room temperature and constant pressure, αᵥ is about 3300 × 10⁻⁶ K⁻¹, as",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [300, 1380, 1470, 1905],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig. 11.7 Thermal expansion of water."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "282",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but the page plainly opens mid-sentence ('like pyrex glass and invar ...'), so first block is marked as a continuation. Page ends mid-sentence ('... K⁻¹, as'). The first alpha in block 1 prints with a capital subscript V (no Unicode subscript capital V exists, so written 'αV'); the other alphas print a lowercase subscript v, written 'αᵥ'. Table 11.2, the equations of (11.6) and Fig. 11.7 are deferred to A2S."
+}

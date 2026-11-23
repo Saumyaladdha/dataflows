@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "7. A changing current in a coil (coil 2) can induce an emf in a nearby coil (coil 1). This relation is given by,",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [625, 375, 815, 455],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "The quantity M₁₂ is called mutual inductance of coil 1 with respect to coil 2. One can similarly define M₂₁. There exists a general equality,\nM₁₂ = M₂₁",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "8. When a current in a coil changes, it induces a back emf in the same coil. The self-induced emf is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [625, 630, 765, 710],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "L is the self-inductance of the coil. It is a measure of the inertia of the coil against the change of current through it.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "9. The self-inductance of a long solenoid, the core of which consists of a magnetic material of relative permeability µᵣ, is given by\nL = µᵣ µ₀ n² Al\nwhere A is the area of cross-section of the solenoid, l its length and n the number of turns per unit length.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "10. In an ac generator, mechanical energy is converted to electrical energy by virtue of electromagnetic induction. If coil of N turn and area A is rotated at ν revolutions per second in a uniform magnetic field B, then the motional emf produced is\nε = NBA (2πν) sin (2πνt)\nwhere we have assumed that at time t = 0 s, the coil is perpendicular to the field.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [210, 1215, 1540, 1540],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "POINTS TO PONDER"
+    },
+    {
+      "n": 11,
+      "kind": "list",
+      "text": "1. Electricity and magnetism are intimately related. In the early part of the nineteenth century, the experiments of Oersted, Ampere and others established that moving charges (currents) produce a magnetic field. Somewhat later, around 1830, the experiments of Faraday and Henry demonstrated that a moving magnet can induce electric current.\n2. In a closed circuit, electric currents are induced so as to oppose the changing magnetic flux. It is as per the law of conservation of energy. However, in case of an open circuit, an emf is induced across its ends. How is it related to the flux change?\n3. The motional emf discussed in Section 6.5 can be argued independently from Faraday’s law using the Lorentz force on moving charges. However,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "228",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the chapter SUMMARY box (items 7-10; items 1-6 are on the previous page), so the first block continues from the previous page even though previous_page_last_block is null. The two display equations in items 7 and 8 and the Quantity/Symbol/Units/Dimensions/Equations table are deferred to A2S (text layer scrambles them). POINTS TO PONDER item 3 runs onto the next page mid-sentence. Reprint stamp on this page is 2022-23."
+}

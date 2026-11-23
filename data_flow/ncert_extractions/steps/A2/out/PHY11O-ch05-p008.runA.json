@@ -1,0 +1,150 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The retarding force, by the second law of motion, is\n= 0.04 kg × 6750 m s⁻² = 270 N",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The actual resistive force, and therefore, retardation of the bullet may not be uniform. The answer therefore, only indicates the average resistive force.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Example 5.3 The motion of a particle of mass m is described by y = ut + ½gt². Find the force acting on the particle.",
+      "bold_terms": ["Example 5.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Answer We know",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [458, 708, 632, 779],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Now,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [458, 828, 649, 905],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [332, 921, 654, 992],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Then the force is given by Eq. (5.5)\nF = ma = mg",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Thus the given equation describes the motion of a particle under acceleration due to gravity and y is the position coordinate in the direction of g.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "Impulse"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "We sometimes encounter examples where a large force acts for a very short duration producing a finite change in momentum of the body. For example, when a ball hits a wall and bounces back, the force on the ball by the wall acts for a very short time when the two are in contact, yet the force is large enough to reverse the momentum of the ball. Often, in these situations, the force and the time duration are difficult to ascertain separately. However, the product of force and time, which is the change in momentum of the body remains a measurable quantity. This product is called impulse:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [332, 1713, 927, 1782],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "A large force acting for a short time to produce a finite change in momentum is called an impulsive force. In the history of science, impulsive forces were put in a conceptually different category from ordinary forces. Newtonian mechanics has no such distinction. Impulsive force is like any other force – except that it is large and acts for a short time.",
+      "bold_terms": [],
+      "italic_terms": ["impulsive force"]
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Example 5.4 A batsman hits back a ball straight in the direction of the bowler without changing its initial speed of 12 m s⁻¹.\nIf the mass of the ball is 0.15 kg, determine the impulse imparted to the ball. (Assume linear motion of the ball)",
+      "bold_terms": ["Example 5.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Answer Change in momentum\n= 0.15 × 12–(–0.15×12)\n= 3.6 N s,\nImpulse = 3.6 N s,\nin the direction from the batsman to the bowler.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "This is an example where the force on the ball by the batsman and the time of contact of the ball and the bat are difficult to know, but the impulse is readily calculated.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "heading",
+      "text": "5.6 NEWTON’S THIRD LAW OF MOTION"
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "The second law relates the external force on a body to its acceleration. What is the origin of the external force on the body ? What agency provides the external force ? The simple answer in Newtonian mechanics is that the external force on a body always arises due to some other body. Consider a pair of bodies A and B. B gives rise to an external force on A. A natural question is: Does A in turn give rise to an external force on B ? In some examples, the answer seems clear. If you press a coiled spring, the spring is compressed by the force of your hand. The compressed spring in turn exerts a force on your hand and you can feel it. But what if the bodies are not in contact ? The earth pulls a stone downwards due to gravity. Does the stone exert a force on the earth ? The answer is not obvious since we hardly see the effect of the stone on the earth. The answer according to Newton is: Yes, the stone does exert an equal and opposite force on the earth. We do not notice it since the earth is very massive and the effect of a small force on its motion is negligible.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Thus, according to Newtonian mechanics, force never occurs singly in nature. Force is the mutual interaction between two bodies. Forces",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "96",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 8; the page opens with a complete sentence that continues the previous page's worked-example answer (retarding force of the bullet), so first_block_continues_from_previous is false. Four displayed equations (y = ut + ½gt²; v = dy/dt = u + gt; acceleration a = dv/dt = g; Impulse = Force × time duration = Change in momentum (5.7)) are deferred as needs_special. The reprint stamp on this page is 2022-23."
+}

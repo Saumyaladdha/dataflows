@@ -1,0 +1,53 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [550, 297, 1507, 902],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.28"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "4.25 A circular coil of 20 turns and radius 10 cm is placed in a uniform magnetic field of 0.10 T normal to the plane of the coil. If the current in the coil is 5.0 A, what is the\n(a) total torque on the coil,\n(b) total force on the coil,\n(c) average force on each electron in the coil due to the magnetic field?\n(The coil is made of copper wire of cross-sectional area 10⁻⁵ m², and the free electron density in copper is given to be about 10²⁹ m⁻³.)",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "4.26 A solenoid 60 cm long and of radius 4.0 cm has 3 layers of windings of 300 turns each. A 2.0 cm long wire of mass 2.5 g lies inside the solenoid (near its centre) normal to its axis; both the wire and the axis of the solenoid are in the horizontal plane. The wire is connected through two leads parallel to the axis of the solenoid to an external battery which supplies a current of 6.0 A in the wire. What value of current (with appropriate sense of circulation) in the windings of the solenoid can support the weight of the wire?  g = 9.8 m s⁻².",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "4.27 A galvanometer coil has a resistance of 12 Ω and the metre shows full scale deflection for a current of 3 mA. How will you convert the metre into a voltmeter of range 0 to 18 V?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "4.28 A galvanometer coil has a resistance of 15 Ω and the metre shows full scale deflection for a current of 4 mA. How will you convert the metre into an ammeter of range 0 to 6 A?",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "172",
+    "2022-23"
+  ],
+  "note": "Figure 4.28 (six coil/axis panels (a)-(f)) belongs to an exercise on the previous page; deferred as a figure. Exercise numbers 4.25-4.28 are printed bold as question numbers, not vocabulary, so not listed in bold_terms. Image prints superscript minus signs (10⁻⁵ m², m⁻³, m s⁻²) where the text layer shows en dashes; transcribed from the image."
+}

@@ -1,0 +1,95 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "Additional Exercises",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "4.26 A vector has magnitude and direction.  Does it have a location in space ?  Can it vary with time ?  Will two equal vectors a and b at different locations in space necessarily have identical physical effects ?  Give examples in support of your answer.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "4.27 A vector has both magnitude and direction. Does it mean that anything that has magnitude and direction is necessarily a vector ? The rotation of a body can be specified by the direction of the axis of rotation, and the angle of rotation about the axis.  Does that make any rotation a vector ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "4.28 Can you associate vectors with (a) the length of a wire bent into a loop, (b) a plane area, (c) a sphere ? Explain.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "4.29 A bullet fired at an angle of 30° with the horizontal hits the ground 3.0 km away. By adjusting its angle of projection, can one hope to hit a target 5.0 km away ? Assume the muzzle speed to be fixed, and neglect air resistance.",
+      "bold_terms": [],
+      "italic_terms": ["muzzle"]
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "4.30 A fighter plane flying horizontally at an altitude of 1.5 km with speed 720 km/h passes directly overhead an anti-aircraft gun. At what angle from the vertical should the gun be fired for the shell with muzzle speed 600 m s⁻¹ to hit the plane ? At what minimum altitude should the pilot fly the plane to avoid being hit ? (Take g = 10 m s⁻² ).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "4.31 A cyclist is riding with a speed of 27 km/h. As he approaches a circular turn on the road of radius  80 m, he applies brakes and reduces his speed at the constant rate of 0.50 m/s every second. What is  the magnitude and direction of the net acceleration of the cyclist on the circular turn ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "4.32 (a) Show that for a projectile the angle between the velocity and the x-axis as a function of time is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [795, 970, 1085, 1070],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "(b) Shows that the projection angle  θ₀ for a projectile launched from the origin is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [805, 1140, 1035, 1230],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where the symbols have their usual meaning.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "88",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercise 4.32 contains two display equations; they are deferred as equation blocks (n=9, n=11), so 4.32's part (b) and its closing line follow as paragraph blocks n=10 and n=12 belonging to question 4.32. The bold a and b in 4.26 are vector notation and are not listed as bold terms. 'Shows' in 4.32(b) is printed as is."
+}

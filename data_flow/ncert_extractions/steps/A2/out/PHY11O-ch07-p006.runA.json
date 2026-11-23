@@ -1,0 +1,147 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "small, we can treat the body as a continuous distribution of mass. We subdivide the body into n small elements of mass;  ∆m₁, ∆m₂... ∆mₙ; the iᵗʰ element  ∆mᵢ is taken to be located about the point  (xᵢ, yᵢ, zᵢ). The coordinates of the centre of mass are then approximately given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [305, 430, 905, 518],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "As we make n bigger and bigger and each ∆mᵢ smaller and smaller, these expressions become exact. In that case, we denote the sums over i by integrals. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [360, 670, 741, 921],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Here M is the total mass of the body. The coordinates of the centre of mass now are",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [305, 1008, 937, 1074],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The vector expression equivalent to these three scalar expressions is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [354, 1161, 937, 1226],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "If we choose, the centre of mass as the origin of our coordinate system,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [338, 1308, 937, 1482],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Often we have to calculate the centre of mass of homogeneous bodies of regular shapes like rings, discs, spheres, rods etc. (By a homogeneous body we mean a body with uniformly distributed mass.) By using symmetry consideration, we can easily show that the centres of mass of these bodies lie at their geometric centres.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [305, 1777, 937, 1918],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 7.8 Determining the CM of a thin rod."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Let us consider a thin rod, whose width and breath (in case the cross section of the rod is rectangular) or radius (in case the cross section of the rod is cylindrical) is much smaller than its length. Taking the origin to be at the geometric centre of the rod and x-axis to be along the length of the rod, we can say that on account of reflection symmetry, for every element dm of the rod at x, there is an element of the same mass dm located at –x (Fig. 7.8).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The net contribution of every such pair to the integral and hence the integral ∫x dm itself is zero.  From Eq. (7.6), the point for which the integral  itself is zero, is the centre of mass. Thus, the centre of mass of a homogenous thin rod coincides with its geometric centre. This can be understood on the basis of reflection symmetry.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "The same symmetry argument will apply to homogeneous rings, discs, spheres, or even thick rods of circular or rectangular cross section. For all such bodies you will realise that for every element dm at a point (x, y, z) one can always take an element of the same mass at the point (–x, –y, –z). (In other words, the origin is a point of reflection symmetry for these bodies.) As a result, the integrals in Eq. (7.5 a) all are zero. This means that for all the above bodies, their centre of mass coincides with their geometric centre.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "Example 7.1 Find the centre of mass of three particles at the vertices of an equilateral triangle. The masses of the particles are 100g, 150g, and 200g respectively. Each side of the equilateral triangle is 0.5m long.",
+      "bold_terms": ["Example 7.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "heading",
+      "text": "Answer"
+    },
+    {
+      "n": 19,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1063, 1526, 1581, 1913],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "figure_caption",
+      "text": "Fig. 7.9"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "146",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 6; the page plainly opens mid-sentence ('small, we can treat the body...'), so the first block is marked as continuing. In block 15 the page itself prints 'the integral  itself is zero' with the integral expression missing (a misprint in the book); kept as printed. The Example 7.1 Answer text continues on the next page after Fig. 7.9."
+}

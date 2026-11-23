@@ -1,0 +1,21 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "AM Wave",
+    "RECTIFIER",
+    "ENVELOPE DETECTOR",
+    "m(t)",
+    "OUTPUT",
+    "(a)",
+    "time",
+    "AM input wave",
+    "(b)",
+    "time",
+    "Rectified wave",
+    "(c)",
+    "time",
+    "Output (without RF component)"
+  ],
+  "note": "The caption 'FIGURE 15.13 Block diagram of a detector for AM signal. The quantity on y-axis can be current or voltage.' is printed below target_box_in_crop, so it is excluded from caption here; the body paragraphs above and below the figure are also outside the box and excluded. Labels follow the block-diagram flow (AM Wave -> RECTIFIER -> ENVELOPE DETECTOR -> m(t) -> OUTPUT), then the three waveform panels (a), (b), (c) left to right, each with its axis label 'time' and its panel title. The flat list cannot show that arrows (a), (b), (c) tap the signal at the input, after the rectifier and after the envelope detector respectively, nor that each 'time' is the horizontal-axis label of its panel."
+}

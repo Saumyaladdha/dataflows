@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "title": "A harmonic wave travelling along a stretched string towards a fixed wall, with x and y axes",
+    "width": 540,
+    "height": 320,
+    "draw": [
+      {"kind": "block", "centre": [373, 164], "w": 20, "h": 283, "hatch": true},
+      {"kind": "block", "centre": [189, 12], "w": 348, "h": 20, "hatch": true},
+      {"kind": "curve", "points": [[72, 146.8], [80, 144], [92.5, 150.7], [105, 167], [117.5, 183.3], [130, 190], [142.5, 183.3], [155, 167], [167.5, 150.7], [180, 144], [192.5, 150.7], [205, 167], [217.5, 183.3], [230, 190], [242.5, 183.3], [255, 167]], "width": 3},
+      {"kind": "line", "from": [90, 167], "to": [255, 167], "width": 0.6},
+      {"kind": "line", "from": [255, 167], "to": [363, 167], "dashed": true, "width": 3},
+      {"kind": "line", "from": [210, 127], "to": [298, 127], "arrow": "end", "width": 2},
+      {"kind": "label", "text": "Harmonic", "at": [148, 127], "size": 14},
+      {"kind": "label", "text": "wave", "at": [148, 100], "size": 14},
+      {"kind": "line", "from": [408, 210], "to": [408, 125]},
+      {"kind": "line", "from": [408, 125], "to": [495, 125]},
+      {"kind": "label", "text": "y", "italic": true, "at": [408, 228]},
+      {"kind": "label", "text": "x", "italic": true, "at": [512, 125]}
+    ],
+    "angles_claimed": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "The small hand/clamp holding the left end of the string (pictorial art) is not drawn. The wave is drawn as a sinusoid with wavelength 100 and amplitude 23 units matching the print (two crests); the string beyond the wave is the dashed line up to the wall."
+}

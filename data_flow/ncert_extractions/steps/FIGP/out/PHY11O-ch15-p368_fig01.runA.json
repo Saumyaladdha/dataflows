@@ -1,0 +1,25 @@
+{
+  "spec": {
+    "title": "Three springs joined end to end, fixed to a wall at the right, end A pulled to the left",
+    "width": 610,
+    "height": 95,
+    "draw": [
+      {"kind": "line", "from": [60, 77], "to": [18, 77], "arrow": "end"},
+      {"kind": "line", "from": [20, 53], "to": [92, 53]},
+      {"kind": "spring", "from": [92, 53], "to": [205, 53], "coils": 6},
+      {"kind": "line", "from": [205, 53], "to": [255, 53]},
+      {"kind": "spring", "from": [255, 53], "to": [365, 53], "coils": 6},
+      {"kind": "line", "from": [365, 53], "to": [415, 53]},
+      {"kind": "spring", "from": [415, 53], "to": [525, 53], "coils": 6},
+      {"kind": "line", "from": [525, 53], "to": [586, 53]},
+      {"kind": "line", "from": [586, 67], "to": [586, 10]},
+      {"kind": "block", "centre": [591, 38.5], "w": 10, "h": 57, "hatch": true},
+      {"kind": "label", "text": "A", "at": [22, 17]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Caption not drawn. printed_text is empty; the end label A is drawn from the image."
+}

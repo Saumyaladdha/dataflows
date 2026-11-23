@@ -1,0 +1,63 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [395, 200, 1235, 495],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "The measured molar specific heats of these gases are markedly different from those for monatomic gases.  Typically, molar specific heat of a monatomic gas is 2.92 cal/mol K.  Explain this difference.  What can you infer from the somewhat larger (than the rest) value for  chlorine ?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "10.16 A child running a temperature of 101°F is given an antipyrin (i.e. a medicine that lowers fever) which causes an increase in the rate of evaporation of sweat from his body. If the fever is brought down to 98 °F in 20 minutes, what is the average rate of extra evaporation caused, by the drug. Assume the evaporation mechanism to be the only way by which heat is lost.  The mass of the child is 30 kg.  The specific heat of human body is approximately the same as that of water, and latent heat of evaporation of water at that temperature is about 580 cal g⁻¹.",
+      "bold_terms": ["10.16"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "10.17 A ‘thermacole’ icebox is a cheap and an efficient method for storing small quantities of cooked food in summer in particular. A cubical icebox of side 30 cm has a thickness of 5.0 cm. If 4.0 kg of ice is put in the box, estimate the amount of ice remaining after 6 h. The outside temperature is 45 °C, and co-efficient of thermal conductivity of thermacole is 0.01 J s⁻¹ m⁻¹ K⁻¹. [Heat of fusion of water = 335 × 10³ J kg⁻¹]",
+      "bold_terms": ["10.17"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "10.18 A brass boiler has a base area of 0.15 m² and thickness 1.0 cm.  It boils water at the rate of 6.0 kg/min when placed on a gas stove.  Estimate the temperature of the part of the flame in contact with the boiler.  Thermal conductivity of brass = 109 J s⁻¹ m⁻¹ K⁻¹ ;  Heat of vaporisation of water =  2256 × 10³ J kg⁻¹.",
+      "bold_terms": ["10.18"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "10.19 Explain why :\n(a) a body with large reflectivity is a poor emitter\n(b) a brass tumbler feels much colder than a wooden tray on a chilly day\n(c) an optical pyrometer (for measuring high temperatures) calibrated for an ideal black body radiation gives too low a value for the temperature of a red hot iron piece in the open, but gives a correct value for the temperature when the same piece is  in the furnace\n(d) the earth without its atmosphere would be inhospitably cold\n(e) heating systems based on circulation of  steam are more efficient in warming a building than those based on circulation of hot water",
+      "bold_terms": ["10.19"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "10.20 A body cools from 80 °C to 50 °C in 5 minutes. Calculate the time it takes to cool from 60 °C to 30 °C. The temperature of the surroundings is 20 °C.",
+      "bold_terms": ["10.20"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "225",
+    "2024-25"
+  ],
+  "note": "Page opens mid-exercise: the gas/molar specific heat table and the following sentence are the tail of exercise 10.15, whose number and opening are on the previous page, so first block continues from previous even though previous_page_last_block is null. Table deferred whole to A2S (header prints 'cal mo1⁻¹ K⁻¹' with digit 1 in 'mo1' as printed). Exponents restored from image (g⁻¹, s⁻¹ m⁻¹ K⁻¹, 10³, m²) where the text layer flattens them to '–1', '103', 'm2'. Question numbers are bold blue in print and listed as bold_terms."
+}

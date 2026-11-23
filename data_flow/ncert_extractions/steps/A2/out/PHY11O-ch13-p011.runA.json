@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Molecules of a monatomic gas like argon have only translational degrees of freedom. But what about a diatomic gas such as O₂ or N₂? A molecule of O₂ has three translational degrees of freedom. But in addition it can also rotate about its centre of mass. Figure 13.6 shows the two independent axes of rotation 1 and 2, normal to the axis joining the two oxygen atoms about which the molecule can rotate*. The molecule thus has two rotational degrees of freedom, each of which contributes a term to the total energy consisting of translational energy εₜ and rotational energy εᵣ.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [141, 688, 777, 749],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [141, 782, 777, 1143],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 13.6 The two independent axes of rotation of a diatomic molecule"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where ω₁ and ω₂ are the angular speeds about the axes 1 and 2 and I₁, I₂ are the corresponding moments of inertia. Note that each rotational degree of freedom contributes a term to the energy that contains square of a rotational variable of motion.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "We have assumed above that the O₂ molecule is a ‘rigid rotator’, i.e., the molecule does not vibrate. This assumption, though found to be true (at moderate temperatures) for O₂, is not always valid. Molecules, like CO, even at moderate temperatures have a mode of vibration, i.e., its atoms oscillate along the interatomic axis like a one-dimensional oscillator, and contribute a vibrational energy term εᵥ to the total energy:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [167, 1793, 477, 1876],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [855, 244, 1460, 280],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where k is the force constant of the oscillator and y the vibrational co-ordinate.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Once again the vibrational energy terms in Eq. (13.26) contain squared terms of vibrational variables of motion y and dy/dt .",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "At this point, notice an important feature in Eq.(13.26). While each translational and rotational degree of freedom has contributed only one ‘squared term’ in Eq.(13.26), one vibrational mode contributes two ‘squared terms’ : kinetic and potential energies.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Each quadratic term occurring in the expression for energy is a mode of absorption of energy by the molecule. We have seen that in thermal equilibrium at absolute temperature T, for each translational mode of motion, the average energy is ½ kBT. The most elegant principle of classical statistical mechanics (first proved by Maxwell) states that this is so for each mode of energy: translational, rotational and vibrational. That is, in equilibrium, the total energy is equally distributed in all possible energy modes, with each mode having an average energy equal to ½ kBT. This is known as the law of equipartition of energy. Accordingly, each translational and rotational degree of freedom of a molecule contributes ½ kBT to the energy, while each vibrational frequency contributes 2 × ½ kBT = kBT , since a vibrational mode has both kinetic and potential energy modes.",
+      "bold_terms": ["law of equipartition of energy"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The proof of the law of equipartition of energy is beyond the scope of this book. Here, we shall apply the law to predict the specific heats of gases theoretically. Later, we shall also discuss briefly, the application to specific heat of solids.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "13.6 SPECIFIC HEAT CAPACITY"
+    },
+    {
+      "n": 15,
+      "kind": "heading",
+      "text": "13.6.1 Monatomic Gases"
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "The molecule of a monatomic gas has only three translational degrees of freedom. Thus, the average energy of a molecule at temperature T is (3/2)kBT . The total internal energy of a mole of such a gas is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "* Rotation along the line joining the atoms has very small moment of inertia and does not come into play for quantum mechanical reasons. See end of section 13.6.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": ["Rotation along the line joining the atoms has very small moment of inertia and does not come into play for quantum mechanical reasons. See end of section 13.6."]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "KINETIC THEORY",
+    "333",
+    "2022-23"
+  ],
+  "note": "Two-column page. Block 17 is the page-bottom footnote (italic) attached to the asterisk in block 1; it is complete. The running text (block 16, end of right column) ends mid-sentence 'of such a gas is' and continues on the next page, hence last_block_continues_on_next true. Equations 13.25, the epsilon_v expression, and 13.26 (top of right column) deferred as needs_special along with Fig. 13.6. The Boltzmann constant prints as k with subscript B (k_B); Unicode has no subscript capital B, so it is written kBT as in the text layer. bbox values are in original image pixels (1706x2219)."
+}

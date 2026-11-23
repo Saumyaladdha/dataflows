@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [214, 297, 1166, 336], "text": ""},
+    {"n": 2, "kind": "paragraph", "text": "But, ε = I (r + R) and V = IR. This gives", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [214, 385, 1166, 424], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "From Eq. [3.94(a)] and [3.94(b)] we have", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [214, 473, 1166, 616], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "Using Eq. (3.95) we can find the internal resistance of a given cell.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "The potentiometer has the advantage that it draws no current from the voltage source being measured. As such it is unaffected by the internal resistance of the source.", "bold_terms": [], "italic_terms": ["no current"]},
+    {"n": 8, "kind": "box", "text": "Example 3.10 A resistance of R Ω draws current from a potentiometer. The potentiometer has a total resistance R₀ Ω (Fig. 3.29). A voltage V is supplied to the potentiometer. Derive an expression for the voltage across R when the sliding contact is in the middle of the potentiometer.", "bold_terms": ["Example 3.10"], "italic_terms": []},
+    {"n": 9, "kind": "figure", "needs_special": true, "bbox": [374, 996, 968, 1331], "text": ""},
+    {"n": 10, "kind": "figure_caption", "text": "FIGURE 3.29"},
+    {"n": 11, "kind": "box", "text": "Solution While the slide is in the middle of the potentiometer only half of its resistance (R₀/2) will be between the points A and B. Hence, the total resistance between A and B, say, R₁, will be given by the following expression:", "bold_terms": ["Solution"], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [264, 1535, 462, 1683], "text": ""},
+    {"n": 13, "kind": "box", "text": "The total resistance between A and C will be sum of resistance between A and B and B and C, i.e., R₁ + R₀/2\n∴ The current flowing through the potentiometer will be", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [264, 1793, 578, 1876], "text": ""},
+    {"n": 15, "kind": "box", "text": "The voltage V₁ taken from the potentiometer will be the product of current I and resistance R₁,", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [264, 1958, 600, 2035], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "123",
+    "EXAMPLE 3.10",
+    "2022-23"
+  ],
+  "note": "Page opens with the derivation 'So, we have ε/V = l₁/l₂ [3.94(a)]', deferred whole as an equation block; previous_page_last_block was null so continuation could not be judged from it. Example 3.10 box (with Fig. 3.29 and its solution equations) appears to continue on the next page after the V₁ expression. Vertical 'EXAMPLE 3.10' side tab removed as furniture. Bboxes are in original 1700x2205 image pixels."
+}

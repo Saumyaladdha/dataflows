@@ -1,1 +1,1 @@
-{"passages": [[1, 2], [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13], [14, 15], [16, 17], [18]], "note": "Block 18 is the chapter SUMMARY list, not part of section 1.6.2; kept as its own passage. Equation blocks 8 and 13 have garbled text extraction."}
+{"passages": [[1, 2], [3], [4, 5], [6]], "note": "Block 3 (Example 1.5) holds only the problem statement; its worked solution is not in this section (likely an upstream sectioning gap or a separate box). Block 6 is the chapter-end SUMMARY, not part of 1.6.2, so it is kept as its own passage."}

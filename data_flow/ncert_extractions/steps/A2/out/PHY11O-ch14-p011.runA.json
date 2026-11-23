@@ -1,0 +1,130 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "It follows from Eqs. (14.15) and (14.17) that the total energy, E, of the system is,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [133, 316, 766, 605],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Using the familiar trigonometric identity, the value of the expression in the brackets is unity. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [133, 777, 766, 866],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The total mechanical energy of a harmonic oscillator is thus independent of time as expected for motion under any conservative force. The time and displacement dependence of the potential and kinetic energies of a linear simple harmonic oscillator are shown in Fig. 14.16.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [178, 1132, 766, 1793],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 14.16 Kinetic energy, potential energy and total energy as a function of time [shown in (a)] and displacement [shown in (b)] of a particle in SHM. The kinetic energy and potential energy both repeat after a period T/2. The total energy remains constant at all t or x."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Observe that both kinetic energy and potential energy in SHM are seen to be always positive in Fig. 14.16. Kinetic energy can, of course, be never negative, since it is proportional to the square of speed. Potential energy is positive by choice of the undermined constant in potential energy. Both kinetic energy and potential energy peak twice during each period of SHM. For x = 0, the energy is kinetic; at the extremes x = ±A, it is all potential energy. In the course of motion between these limits, kinetic energy increases at the expense of potential energy or vice-versa.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 14.7 A block whose mass is 1 kg is fastened to a spring. The spring has a spring constant of 50 N m⁻¹. The block is pulled to a distance x = 10 cm from its equilibrium position at x = 0 on a frictionless surface from rest at t = 0. Calculate the kinetic, potential and total energies of the block when it is 5 cm away from the mean position.",
+      "bold_terms": ["Example 14.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Answer The block executes SHM, its angular frequency, as given by Eq. (14.14b), is",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [877, 1199, 1121, 1499],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Its displacement at any time t is then given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [882, 1582, 1160, 1632],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Therefore, when the particle is 5 cm away from the mean position, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [882, 1737, 1177, 1776],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Or cos (7.07t) = 0.5 and hence",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [816, 1881, 1188, 1970],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "351",
+    "2022-23"
+  ],
+  "note": "Two-column page; left column read first. Displayed equations (energy derivation, Eq. 14.18, omega = sqrt(k/m) with radicals, x(t), 0.05 = ..., and sin(7.07t) = sqrt3/2 = 0.866) deferred as needs_special. The text layer's 'u' before 'Example 14.7' is the triangle marker glyph, omitted. 'undermined' copied as printed. The worked Answer to Example 14.7 continues on the next page after the final equation, which itself ends complete."
+}

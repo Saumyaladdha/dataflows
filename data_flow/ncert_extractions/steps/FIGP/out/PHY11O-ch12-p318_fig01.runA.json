@@ -1,0 +1,33 @@
+{
+  "spec": {
+    "title": "An irreversible engine I coupled to a reversible refrigerator R between reservoirs T1 and T2",
+    "width": 620,
+    "height": 380,
+    "draw": [
+      {"kind": "line", "from": [10, 303], "to": [190, 303]},
+      {"kind": "line", "from": [190, 303], "to": [190, 88]},
+      {"kind": "line", "from": [190, 88], "to": [10, 88]},
+      {"kind": "line", "from": [610, 303], "to": [430, 303]},
+      {"kind": "line", "from": [430, 303], "to": [430, 88]},
+      {"kind": "line", "from": [430, 88], "to": [610, 88]},
+      {"kind": "ellipse", "centre": [308, 255], "rx": 62, "ry": 47},
+      {"kind": "ellipse", "centre": [308, 133], "rx": 62, "ry": 47},
+      {"kind": "line", "from": [308, 207], "to": [308, 180], "dashed": true},
+      {"kind": "line", "from": [308, 302], "to": [308, 362], "arrow": "end"},
+      {"kind": "line", "from": [165, 255], "to": [246, 255], "arrow": "end"},
+      {"kind": "line", "from": [345, 255], "to": [425, 255], "arrow": "end"},
+      {"kind": "line", "from": [272, 128], "to": [195, 128], "arrow": "end"},
+      {"kind": "line", "from": [455, 128], "to": [372, 128], "arrow": "end"},
+      {"kind": "line", "from": [308, 35], "to": [308, 108], "arrow": "end"},
+      {"kind": "label", "text": "I", "at": [308, 253], "style": "serif"},
+      {"kind": "label", "text": "R", "at": [308, 132], "style": "serif"},
+      {"kind": "label", "text": "W", "at": [308, 17], "style": "serif"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "The labels T1, T2, Q1 (twice), W', Q1-W' and Q1-W are not in the PDF text layer (printed_text has only I, R, W), so they are outlined art and are not drawn as labels. The light-blue reservoir fills and grey ellipse fills are tint only and not reproduced."
+}

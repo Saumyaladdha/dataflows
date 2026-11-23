@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "It is defined by", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [576, 332, 1539, 468], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "In terms of I, the average power, denoted by P is", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [576, 520, 1539, 593], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Similarly, we define the rms voltage or effective voltage by", "bold_terms": [], "italic_terms": ["rms voltage", "effective voltage"]},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [576, 653, 1539, 729], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "From Eq. (7.3), we have", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [533, 774, 1539, 959], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "Equation (7.9) gives the relation between ac current and ac voltage and is similar to that in the dc case. This shows the advantage of introducing the concept of rms values. In terms of rms values, the equation for power [Eq. (7.7)] and relation between current and voltage in ac circuits are essentially the same as those for the dc case.", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "It is customary to measure and specify rms values for ac quantities. For example, the household line voltage of 220 V is an rms value with a peak voltage of", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [576, 1256, 1110, 1300], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "In fact, the I or rms current is the equivalent dc current that would produce the same average power loss as the alternating current. Equation (7.7) can also be written as", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [576, 1405, 1028, 1447], "text": ""},
+    {"n": 14, "kind": "box", "text": "Example 7.1 A light  bulb is rated at 100W for a 220 V supply. Find (a) the resistance of the bulb; (b) the peak voltage of the source; and (c) the rms current through the bulb.", "bold_terms": ["Example 7.1"], "italic_terms": []},
+    {"n": 15, "kind": "box", "text": "Solution\n(a) We are given P = 100 W and V = 220 V. The resistance of the bulb is", "bold_terms": ["Solution"], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [615, 1710, 946, 1784], "text": ""},
+    {"n": 17, "kind": "box", "text": "(b) The peak voltage of the source is", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [615, 1849, 838, 1890], "text": ""},
+    {"n": 19, "kind": "box", "text": "(c) Since, P = I V", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [615, 1942, 930, 2014], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "236",
+    "EXAMPLE 7.1",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null; page opens with a new sentence ('It is defined by'), so not flagged as a continuation. Displayed equations (7.6)-(7.9), the peak-voltage line, P = V²/R = IV, and the three solution equations of Example 7.1 are deferred as needs_special. The vertical 'EXAMPLE 7.1' side tab of the example box is removed as furniture; the bold 'Example 7.1' lead-in inside the box is kept. The diagonal '© NCERT not to be republished' watermark is not transcribed. The example appears to end on this page."
+}

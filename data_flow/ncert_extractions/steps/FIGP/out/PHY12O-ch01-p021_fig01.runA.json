@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "title": "Electron and proton between oppositely charged plates in a uniform field",
+    "width": 611,
+    "height": 230,
+    "draw": [
+      {"kind": "line", "from": [12, 199], "to": [280, 199]},
+      {"kind": "line", "from": [12, 70], "to": [278, 70]},
+      {"kind": "line", "from": [29, 70], "to": [29, 199], "arrow": "end"},
+      {"kind": "line", "from": [96, 70], "to": [96, 199], "arrow": "end"},
+      {"kind": "line", "from": [166, 70], "to": [166, 199], "arrow": "end"},
+      {"kind": "line", "from": [229, 70], "to": [229, 199], "arrow": "end"},
+      {"kind": "dot", "centre": [129, 151], "r": 6},
+      {"kind": "line", "from": [129, 145], "to": [129, 118], "arrow": "end"},
+      {"kind": "label", "text": "−", "at": [27, 216]},
+      {"kind": "label", "text": "−", "at": [142, 216]},
+      {"kind": "label", "text": "−", "at": [261, 216]},
+      {"kind": "label", "text": "+", "at": [20, 52]},
+      {"kind": "label", "text": "+", "at": [140, 52]},
+      {"kind": "label", "text": "+", "at": [264, 52]},
+      {"kind": "label", "text": "−e", "at": [135, 183]},
+      {"kind": "label", "text": "(a)", "at": [147, 15]},
+
+      {"kind": "line", "from": [330, 199], "to": [598, 199]},
+      {"kind": "line", "from": [325, 70], "to": [592, 70]},
+      {"kind": "line", "from": [371, 199], "to": [371, 70], "arrow": "end"},
+      {"kind": "line", "from": [441, 199], "to": [441, 70], "arrow": "end"},
+      {"kind": "line", "from": [510, 199], "to": [510, 70], "arrow": "end"},
+      {"kind": "line", "from": [575, 199], "to": [575, 70], "arrow": "end"},
+      {"kind": "dot", "centre": [473, 155], "r": 6},
+      {"kind": "line", "from": [473, 149], "to": [473, 122], "arrow": "end"},
+      {"kind": "label", "text": "+", "at": [349, 213]},
+      {"kind": "label", "text": "+", "at": [476, 213]},
+      {"kind": "label", "text": "+", "at": [593, 213]},
+      {"kind": "label", "text": "−", "at": [351, 50]},
+      {"kind": "label", "text": "−", "at": [465, 50]},
+      {"kind": "label", "text": "−", "at": [584, 50]},
+      {"kind": "label", "text": "+e", "at": [484, 183]}    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [
+    {"text": "FIGURE 1.13", "why": "caption printed below the figure, not part of the drawing"}
+  ],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Two panels: (a) field lines pointing up from + plate (bottom) to - plate (top) with an electron (-e) accelerated downward; (b) field lines pointing down from + plate (top) to - plate (bottom) with a proton (+e) accelerated downward. Field lines are printed in cyan in the book; drawn in default ink. The panel letter (b) is printed under panel (b) but the check reports the print has no such text label (outlined art in the PDF), so it is dropped as a label."
+}

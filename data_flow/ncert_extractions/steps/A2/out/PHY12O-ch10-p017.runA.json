@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "(In each operation, take all parameters, other than the one specified, to remain unchanged.)\nSolution\n(a) Angular separation of the fringes remains constant (= λ/d). The actual separation of the fringes increases in proportion to the distance of the screen from the plane of the two slits.\n(b) The separation of the fringes (and also angular separation) decreases. See, however, the condition mentioned in (d) below.\n(c) The separation of the fringes (and also angular separation) decreases. See, however, the condition mentioned in (d) below.\n(d) Let s be the size of the source and S its distance from the plane of the two slits. For interference fringes to be seen, the condition s/S < λ/d should be satisfied; otherwise, interference patterns produced by different parts of the source overlap and no fringes are seen. Thus, as S decreases (i.e., the source slit is brought closer), the interference pattern gets less and less sharp, and when the source is brought too close for this condition to be valid, the fringes disappear. Till this happens, the fringe separation remains fixed.\n(e) Same as in (d). As the source slit width increases, fringe pattern gets less and less sharp. When the source slit is so wide that the condition s/S ≤ λ/d is not satisfied, the interference pattern disappears.",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "needs_special": true,
+      "bbox": [218, 1219, 1145, 1521],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Thus, the fringe closest on either side of the central white fringe is red and the farthest will appear blue. After a few fringes, no clear fringe pattern is seen.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "10.6 DIFFRACTION"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "If we look clearly at the shadow cast by an opaque object, close to the region of geometrical shadow, there are alternate dark and bright regions just like in interference. This happens due to the phenomenon of diffraction. Diffraction is a general characteristic exhibited by all types of waves, be it sound waves, light waves, water waves or matter waves. Since the wavelength of light is much smaller than the dimensions of most obstacles; we do not encounter diffraction effects of light in everyday observations. However, the finite resolution of our eye or of optical",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "EXAMPLE 10.4",
+    "367",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the Example 10.4 box (its question statement began on the previous page), so first block continues from previous although previous_page_last_block was null. Item (f) of the solution is deferred as needs_special because it carries subscripted symbols (S₂P, S₁P, λ with letter subscripts b and r) that have no faithful plain-Unicode form for subscript b; bbox covers item (f) through 'blue.'. Blocks 1-3 are all parts of the same Example 10.4 box. Text layer item label '(f )' is printed '(f)'."
+}

@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [326, 288, 761, 582],
+      "text": "",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [984, 288, 1414, 582],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "0-1 Current i through the coil entering at A\nincrease from zero to a maximum value. Flux\nlines are set up i.e., the core gets magnetised.\nWith the polarity shown voltage and current\nare both positive. So their product p is positive.\nENERGY IS ABSORBED FROM THE\nSOURCE.",
+      "bold_terms": ["0-1"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "1-2 Current in the coil is still positive but is\ndecreasing. The core gets demagnetised and\nthe net flux becomes zero at the end of a half\ncycle. The voltage v is negative (since di/dt is\nnegative). The product of voltage and current\nis negative, and ENERGY IS BEING\nRETURNED TO SOURCE.",
+      "bold_terms": ["1-2"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [560, 925, 1191, 1300],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "One complete cycle of voltage/current. Note that the current lags the voltage.",
+      "bold_terms": [],
+      "italic_terms": ["One complete cycle of voltage/current. Note that the current lags the voltage."]
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [332, 1425, 761, 1719],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [990, 1425, 1414, 1719],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "2-3 Current i becomes negative i.e., it enters\nat B and comes out of A. Since the direction\nof current has changed, the polarity of the\nmagnet changes. The current and voltage are\nboth negative. So their product p is positive.\nENERGY IS ABSORBED.",
+      "bold_terms": ["2-3"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "3-4 Current i decreases and reaches its zero\nvalue at 4 when core is demagnetised and flux\nis zero. The voltage is positive but the current\nis negative. The power is, therefore, negative.\nENERGY ABSORBED DURING THE CYCLE\n2-3 IS RETURNED TO THE SOURCE.",
+      "bold_terms": ["3-4"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.7 Magnetisation and demagnetisation of an inductor.",
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "240",
+    "2022-23"
+  ],
+  "note": "Whole page is Figure 7.7: four coil/flux diagrams and the voltage-current-power graph are deferred as figure blocks; the four stage descriptions (0-1, 1-2, 2-3, 3-4) are printed prose panels within the figure and are transcribed as paragraphs. The italic v, i, p, di/dt symbols are single-letter scalars and are not listed in italic_terms. previous_page_last_block was null although page is 8."
+}

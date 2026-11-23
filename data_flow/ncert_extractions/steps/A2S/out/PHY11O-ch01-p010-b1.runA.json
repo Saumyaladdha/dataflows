@@ -1,0 +1,38 @@
+{
+  "kind": "table",
+  "caption": "Table 1.3 Fundamental forces of nature",
+  "header": [
+    "Name",
+    "Relative strength",
+    "Range",
+    "Operates among"
+  ],
+  "rows": [
+    [
+      "Gravitational force",
+      "$10^{-39}$",
+      "Infinite",
+      "All objects in the universe"
+    ],
+    [
+      "Weak nuclear force",
+      "$10^{-13}$",
+      "Very short, Sub-nuclear size (~$10^{-16}$m)",
+      "Some elementary particles, particularly electron and neutrino"
+    ],
+    [
+      "Electromagnetic force",
+      "$10^{-2}$",
+      "Infinite",
+      "Charged particles"
+    ],
+    [
+      "Strong nuclear force",
+      "1",
+      "Short, nuclear size (~$10^{-15}$m)",
+      "Nucleons, heavier elementary particles"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Printed powers of ten (superscript exponents) are written as inline LaTeX, e.g. $10^{-39}$. Cell text that wraps across lines in the narrow columns is joined with a single space. Table title 'Table 1.3 Fundamental forces of nature' is inside the target box and given in caption. Running header '10 PHYSICS' and the body text below the table are outside the target box and excluded."
+}

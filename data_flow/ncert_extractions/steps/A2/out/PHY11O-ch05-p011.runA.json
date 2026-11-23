@@ -1,0 +1,172 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The total momentum of an isolated system of interacting particles is conserved.",
+      "continues_from_previous": false,
+      "bold_terms": ["The total momentum of an isolated system of interacting particles is conserved."],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "An important example of the application of the law of conservation of momentum is the collision of two bodies. Consider two bodies A and B, with initial momenta pA and pB. The bodies collide, get apart, with final momenta p′A and p′B respectively. By the Second Law",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [229, 534, 534, 632],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "(where we have taken a common interval of time for both forces i.e. the time for which the two bodies are in contact.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [204, 763, 670, 801],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [200, 812, 839, 921],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "which shows that the total final momentum of the isolated system equals its initial momentum. Notice that this is true whether the collision is elastic or inelastic. In elastic collisions, there is a second condition that the total initial kinetic energy of the system equals the total final kinetic energy (See Chapter 6).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "5.8 EQUILIBRIUM OF A PARTICLE"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Equilibrium of a particle in mechanics refers to the situation when the net external force on the particle is zero.* According to the first law, this means that, the particle is either at rest or in uniform motion.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "If two forces F₁ and F₂, act on a particle, equilibrium requires",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [229, 1537, 839, 1581],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "i.e. the two forces on the particle must be equal and opposite. Equilibrium under three concurrent forces F₁, F₂ and F₃ requires that the vector sum of the three forces is zero.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [229, 1744, 839, 1788],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [921, 218, 1488, 480],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "Fig. 5.7 Equilibrium under concurrent forces.",
+      "bold_terms": ["Fig. 5.7"],
+      "italic_terms": ["Equilibrium under concurrent forces."]
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "In other words, the resultant of any two forces say F₁ and F₂, obtained by the parallelogram law of forces must be equal and opposite to the third force, F₃. As seen in Fig. 5.7, the three forces in equilibrium can be represented by the sides of a triangle with the vector arrows taken in the same sense. The result can be generalised to any number of forces. A particle is in equilibrium under the action of forces F₁, F₂,... Fₙ if they can be represented by the sides of a closed n-sided polygon with arrows directed in the same sense.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Equation (5.11) implies that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [916, 976, 1515, 1095],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "where F1x, F1y and F1z are the components of F₁ along x, y and z directions respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "box",
+      "text": "Example 5.6 See Fig. 5.8. A mass of 6 kg is suspended by a rope of length 2 m from the ceiling. A force of 50 N in the horizontal direction is applied at the mid-point P of the rope, as shown. What is the angle the rope makes with the vertical in equilibrium ? (Take g = 10 m s⁻²). Neglect the mass of the rope.",
+      "bold_terms": ["Example 5.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 21,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [888, 1499, 1488, 1793],
+      "text": ""
+    },
+    {
+      "n": 22,
+      "kind": "figure_caption",
+      "text": "Fig. 5.8",
+      "bold_terms": ["Fig. 5.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "* Equilibrium of a body requires not only translational equilibrium (zero net external force) but also rotational equilibrium (zero net external torque), as we shall see in Chapter 7.",
+      "bold_terms": [],
+      "italic_terms": ["Equilibrium of a body requires not only translational equilibrium (zero net external force) but also rotational equilibrium (zero net external torque), as we shall see in Chapter 7."]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "LAWS OF MOTION",
+    "99",
+    "2022-23"
+  ],
+  "note": "Two-column page; left column read first, then right column; the full-width footnote (block 23) is placed last. The reprint stamp on this page is '2022-23' (not 2024-25). Momentum/force subscripts that are capital letters (pA, pB, p′A, p′B, FAB, FBA) and the component subscripts in block 19 (F1x, F1y, F1z; the page prints 1x/1y/1z as subscripts) have no Unicode subscript characters for every letter, so they are written inline as the text layer has them; single-digit and n subscripts on F are written as real subscripts (F₁, F₂, F₃, Fₙ). Bold vector symbols (F, p) are not recorded in bold_terms per the vector-notation carve-out. The line 'Since F_AB = −F_BA by the third law,' (block 5) is deferred as needs_special because the text layer scrambles its inline subscripted expression beyond a faithful match. Equations (5.9)-(5.12) and the two momentum-change equations are deferred as needs_special. Example 5.6 ends on this page as a question; its solution presumably follows on the next page as a separate block, so last_block_continues_on_next is false. previous_page_last_block was null; the page opens with a complete bold statement, so no continuation is assumed."
+}

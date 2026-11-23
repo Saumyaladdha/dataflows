@@ -1,0 +1,10 @@
+{
+  "item_id": "PHY12L-ch14-p330_fig01",
+  "step": "FIGP",
+  "status": "pass",
+  "prompt_version": "v1",
+  "run": "runA",
+  "check_message": "out of scope: The figure is a pictorial lattice schematic: blue-filled atom cores, freeform dotted bond orbitals and scattered blue electron dots, whose meaning rests on the core charges (+4, +5, +) and the annotations ('Unbonded free electron donated by pentavalent (+5 valency) atom', 'Donor core', 'Electron').; None of those labels is in the PDF text layer (printed_text holds only the running header 'Physics'), so they are outlined art and cannot be drawn as labels; a redraw without them would miss what the figure is about.; The crop is incomplete: it includes the page running header at the top and cuts panel (b) off at the bottom (the lower row of its box and atoms is missing).",
+  "layout": null,
+  "svg": null
+}

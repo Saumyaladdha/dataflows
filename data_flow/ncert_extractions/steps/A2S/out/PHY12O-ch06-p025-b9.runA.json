@@ -1,0 +1,42 @@
+{
+  "kind": "table",
+  "header": [
+    "Quantity",
+    "Symbol",
+    "Units",
+    "Dimensions",
+    "Equations"
+  ],
+  "rows": [
+    [
+      "Magnetic Flux",
+      "$\\Phi_{B}$",
+      "Wb (weber)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-1}}]$",
+      "$\\Phi_{B} = \\mathbf{B} \\square \\mathbf{A}$"
+    ],
+    [
+      "EMF",
+      "$\\varepsilon$",
+      "V (volt)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-3}\\,A^{-1}}]$",
+      "$\\varepsilon = -\\mathrm{d}(N\\Phi_{B})/\\mathrm{d}t$"
+    ],
+    [
+      "Mutual Inductance",
+      "$M$",
+      "H (henry)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-2}}]$",
+      "$\\varepsilon_{1} = -M_{12}\\left(\\mathrm{d}I_{2}/\\mathrm{d}t\\right)$"
+    ],
+    [
+      "Self Inductance",
+      "$L$",
+      "H (henry)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-2}}]$",
+      "$\\varepsilon = -L\\left(\\mathrm{d}I/\\mathrm{d}t\\right)$"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "In the Magnetic Flux row the operator between bold B and bold A is printed as a missing-glyph box (rendered here as \\square), not a legible symbol; it is most likely a dot product but is kept as printed. Excluded from the crop as outside target_box_in_crop: the end of point 10 of the summary above (ac generator emf) and the POINTS TO PONDER box below."
+}

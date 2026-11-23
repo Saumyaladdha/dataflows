@@ -1,0 +1,83 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 285, 1540, 335],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The relation ω = ck is the standard one for waves (see for example, Section 15.4 of class XI Physics textbook). This relation is often written in terms of frequency, ν (=ω/2π) and wavelength, λ (=2π/k) as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 445, 1540, 565],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "It is also seen from Maxwell’s equations that the magnitude of the electric and the magnetic fields in an electromagnetic wave are related as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 638, 1540, 680],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "We here make remarks on some features of electromagnetic waves. They are self-sustaining oscillations of electric and magnetic fields in free space, or vacuum. They differ from all the other waves we have studied so far, in respect that no material medium is involved in the vibrations of the electric and magnetic fields. Sound waves in air are longitudinal waves of compression and rarefaction. Transverse elastic (sound) waves can also propagate in a solid, which is rigid and that resists shear. Scientists in the nineteenth century were so much used to this mechanical picture that they thought that there must be some medium pervading all space and all matter, which responds to electric and magnetic fields just as any elastic medium does. They called this medium ether. They were so convinced of the reality of this medium, that there is even a novel called The Poison Belt by Sir Arthur Conan Doyle (the creator of the famous detective Sherlock Holmes) where the solar system is supposed to pass through a poisonous region of ether! We now accept that no such physical medium is needed. The famous experiment of Michelson and Morley in 1887 demolished conclusively the hypothesis of ether. Electric and magnetic fields, oscillating in space and time, can sustain each other in vacuum.",
+      "bold_terms": [],
+      "italic_terms": ["no material medium", "ether", "The Poison Belt", "Sir Arthur Conan Doyle", "Sherlock Holmes"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "But what if a material medium is actually there? We know that light, an electromagnetic wave, does propagate through glass, for example. We have seen earlier that the total electric and magnetic fields inside a medium are described in terms of a permittivity ε and a magnetic permeability µ (these describe the factors  by which the total fields differ from the external fields). These replace ε₀ and µ₀ in the description to electric and magnetic fields in Maxwell’s equations with the result that in a material medium of permittivity ε and magnetic permeability µ, the velocity of light becomes,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 1690, 1540, 1770],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Thus, the velocity of light depends on electric and magnetic properties of the medium. We shall see in the next chapter that the refractive index of one medium with respect to the other is equal to the ratio of velocities of light in the two media.",
+      "bold_terms": [],
+      "italic_terms": ["refractive index"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The velocity of electromagnetic waves in free space or vacuum is an important fundamental constant. It has been shown by experiments on electromagnetic waves of different wavelengths that this velocity is the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "276",
+    "2022-23"
+  ],
+  "note": "Page opens with display equation [8.9(a)] (deferred); previous_page_last_block was null so continuation from the previous page could not be judged and is set false. Equations [8.9(a)], [8.9(b)], (8.10) and (8.11) deferred to A2S (8.9(a) and 8.11 contain radicals). Page ends mid-sentence."
+}

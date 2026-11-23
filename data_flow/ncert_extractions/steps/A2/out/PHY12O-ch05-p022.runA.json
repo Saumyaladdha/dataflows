@@ -1,0 +1,56 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "ferromagnetic substance of samples. This motion of suspension can be observed. Figure 5.12(b) shows the situation when the domains have aligned and amalgamated to form a single ‘giant’ domain.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Thus, in a ferromagnetic material the field lines are highly concentrated. In non-uniform magnetic field, the sample tends to move towards the region of high field. We may wonder as to what happens when the external field is removed. In some ferromagnetic materials the magnetisation persists. Such materials are called hard magnetic materials or hard ferromagnets. Alnico, an alloy of iron, aluminium, nickel, cobalt and copper, is one such material. The naturally occurring lodestone is another. Such materials form permanent magnets to be used among other things as a compass needle. On the other hand, there is a class of ferromagnetic materials in which the magnetisation disappears on removal of the external field. Soft iron is one such material. Appropriately enough, such materials are called soft ferromagnetic materials. There are a number of elements, which are ferromagnetic: iron, cobalt, nickel, gadolinium, etc. The relative magnetic permeability is >1000!",
+      "bold_terms": [],
+      "italic_terms": ["hard", "hard ferromagnets", "soft ferromagnetic materials"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The ferromagnetic property depends on temperature. At high enough temperature, a ferromagnet becomes a paramagnet. The domain structure disintegrates with temperature. This disappearance of magnetisation with temperature is gradual. It is a phase transition reminding us of the melting of a solid crystal. The temperature of transition from ferromagnetic to paramagnetism is called the Curie temperature Tc. Table 5.4 lists the Curie temperature of certain ferromagnets. The susceptibility above the Curie temperature, i.e., in the paramagnetic phase is described by,",
+      "bold_terms": [],
+      "italic_terms": ["Curie temperature"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [585, 1243, 1535, 1326],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [533, 1372, 1535, 1790],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 5.11 A domain in ferromagnetic iron is in the form of a cube of side length 1µm. Estimate the number of iron atoms in the domain and the maximum possible dipole moment and magnetisation of the domain. The atomic mass of iron is 55 g/mole and its density is 7.9 g/cm³. Assume that each iron atom has a dipole moment of 9.27×10⁻²⁴ A m².",
+      "bold_terms": ["Example 5.11"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "194",
+    "EXAMPLE 5.11",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 22; the page visibly opens mid-sentence ('ferromagnetic substance of samples.'), so the first block is marked as continuing. 'Tc' in block 3 prints as T with an italic subscript c; Unicode has no subscript c, so it is written as in the text layer. The rotated 'EXAMPLE 5.11' side tab is furniture; the Example 5.11 box ends with the complete question, its solution presumably follows on the next page. Equation (5.21) and Table 5.4 (with its title) are deferred."
+}

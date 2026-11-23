@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "move straight unhindered; their paths keep getting incessantly deflected.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [261, 1099, 877, 1637],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 13.7 The volume swept by a molecule in time ∆t in which any molecule will collide with it."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Suppose the molecules of a gas are spheres of diameter d. Focus on a single molecule with the average speed <v>. It will suffer collision with any molecule that comes within a distance d between the centres. In time ∆t, it sweeps a volume πd² <v> ∆t wherein any other molecule will collide with it (see Fig. 13.7). If n is the number of molecules per unit volume, the molecule suffers nπd² <v> ∆t collisions in time ∆t. Thus the rate of collisions is nπd² <v> or the time between two successive collisions is on the average,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 1215, 1560, 1257],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The average distance between two successive collisions, called the mean free path l, is :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 1315, 1560, 1357],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "In this derivation, we imagined the other molecules to be at rest. But actually all molecules are moving and the collision rate is determined by the average relative velocity of the molecules. Thus we need to replace <v> by <vᵣ> in Eq. (13.38). A more exact treatment gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 1568, 1560, 1630],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Let us estimate l and τ for air molecules with average speeds <v> = ( 485m/s). At STP",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 1707, 1560, 1875],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Taking, d = 2 × 10⁻¹⁰ m,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 1885, 1560, 1958],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Seeing is Believing\nCan one see atoms rushing about. Almost but not quite. One can see pollen grains of a flower being pushed around by molecules of water. The size of the grain is ~ 10⁻⁵ m. In 1827, a Scottish botanist Robert Brown, while examining, under a microscope, pollen grains of a flower suspended in water noticed that they continuously moved about in a zigzag, random fashion.\nKinetic theory provides a simple explanation of the phenomenon. Any object suspended in water is continuously bombarded from all sides by the water molecules. Since the motion of molecules is random, the number of molecules hitting the object in any direction is about the same as the number hitting in the opposite direction. The small difference between these molecular hits is negligible compared to the total number of hits for an object of ordinary size, and we do not notice any movement of the object.\nWhen the object is sufficiently small but still visible under a microscope, the difference in molecular hits from different directions is not altogether negligible, i.e. the impulses and the torques given to the suspended object through continuous bombardment by the molecules of the medium (water or some other fluid) do not exactly sum to zero. There is a net impulse and torque in this or that direction. The suspended object thus, moves about in a zigzag manner and tumbles about randomly. This motion called now ‘Brownian motion’ is a visible proof of molecular activity. In the last 50 years or so molecules have been seen by scanning tunneling and other special microscopes.\nIn 1987 Ahmed Zewail, an Egyptian scientist working in USA was able to observe not only the molecules but also their detailed interactions. He did this by illuminating them with flashes of laser light for very short durations, of the order of tens of femtoseconds and photographing them. ( 1 femto-second = 10⁻¹⁵ s ). One could study even the formation and breaking of chemical bonds. That is really seeing !",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "336",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "The full-width 'Seeing is Believing' box is printed at the top of the page, above the two-column text; it is placed last here so the main text flow (which starts mid-sentence, continuing from the previous page) stays first and contiguous. Equations 13.38-13.41 and the n = ... STP calculation are deferred as equation blocks; figure labels (t, d, d, v) in the text layer belong to Fig. 13.7. 'femto-second' kept with its line-break hyphen as printed. <vr> in the text layer is printed as v with subscript r, written <vᵣ>."
+}

@@ -1,0 +1,26 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [300, 256, 873, 328], "text": ""},
+    {"n": 2, "kind": "paragraph", "text": "This is the equation of an oscillator of mass m on which a periodic force of (angular) frequency ωd is applied. The oscillator, initially, oscillates with its natural frequency ω. When we apply the external periodic force, the oscillations with the natural frequency die out, and then the body oscillates with the (angular) frequency of the external periodic force. Its displacement, after the natural oscillations die out, is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [300, 673, 873, 712], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "where t is the time measured from the moment when we apply the periodic force.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "The amplitude A is a function of the forced frequency ωd and the natural frequency ω. Analysis shows that it is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [267, 923, 873, 1029], "text": ""},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [234, 1051, 873, 1123], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "where m is the mass of the particle and v₀ and x₀ are the velocity and the displacement of the particle at time t = 0, which is the moment when we apply the periodic force. Equation (14.39) shows that the amplitude of the forced oscillator depends on the (angular) frequency of the driving force. We can see a different behaviour of the oscillator when ωd is far from ω and when it is close to ω. We consider these two cases.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "(a) Small Damping, Driving Frequency far from Natural Frequency : In this case, ωd b will be much smaller than m(ω² –ωd²), and we can neglect that term. Then Eq. (14.39) reduces to", "bold_terms": ["Small Damping, Driving Frequency far from Natural Frequency"], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [267, 1579, 873, 1679], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "Fig. 14.21 shows the dependence of the displacement amplitude of an oscillator on the angular frequency of the driving force for different amounts of damping present in the system. It may be noted that in all cases the amplitude is the greatest when ωd /ω = 1. The curves in this figure show that smaller the damping, the taller and narrower is the resonance peak.", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "figure", "needs_special": true, "bbox": [951, 239, 1557, 756], "text": ""},
+    {"n": 13, "kind": "figure_caption", "text": "Fig. 14.21 The displacement amplitude of a forced oscillator as a function of the angular frequency of the driving force. The amplitude is the greatest at ωd /ω =1, the resonance condition. The three curves correspond to different extents of damping present in the system. The curves 1 and 3 correspond to minimum and maximum damping in the system."},
+    {"n": 14, "kind": "paragraph", "text": "If we go on changing the driving frequency, the amplitude tends to infinity when it equals the natural frequency. But this is the ideal case of zero damping, a case which never arises in a real system as the damping is never perfectly zero. You must have experienced in a swing that when the timing of your push exactly matches with the time period of the swing, your swing gets the maximum amplitude. This amplitude is large, but not infinity, because there is always some damping in your swing. This will become clear in the (b).", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "(b) Driving Frequency Close to Natural Frequency : If ωd is very close to ω , m (ω² –ωd²) would be much less than ωd b, for any reasonable value of b, then Eq. (14.39) reduces to", "bold_terms": ["Driving Frequency Close to Natural Frequency"], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [951, 1612, 1557, 1685], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "This makes it clear that the maximum possible amplitude for a given driving frequency is governed by the driving frequency and the damping, and is never infinity. The phenomenon of increase in amplitude when the driving force is close to the natural frequency of the oscillator is called resonance.", "bold_terms": ["resonance"], "italic_terms": []},
+    {"n": 18, "kind": "paragraph", "text": "In our daily life, we encounter phenomena which involve resonance.  Your experience with", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": ["358", "PHYSICS", "2022-23"],
+  "note": "Page opens with displayed equation (14.37b); previous_page_last_block was null so continuation could not be judged against it. Figure 14.21 axis/curve labels (b=50g/s, b=70g/s, b=140g/s) are inside the deferred figure. Subscript d on omega has no Unicode subscript form and is written ωd as in the text layer."
+}

@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [207, 212, 839, 850], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig. 7.18 τ = r × F, τ is perpendicular to the plane containing r and F, and its direction is given by the right handed screw rule."},
+    {"n": 3, "kind": "paragraph", "text": "If a force acts on a single particle at a point P whose position with respect to the origin O is given by the position vector r (Fig. 7.18), the moment of the force acting on the particle with respect to the origin O is defined as the vector product", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [251, 1194, 839, 1226], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "The moment of force (or torque) is a vector quantity. The symbol τ stands for the Greek letter tau. The magnitude of τ is", "bold_terms": [], "italic_terms": ["tau"]},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [251, 1328, 839, 1363], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "where r is the magnitude of the position vector r, i.e. the length OP, F is the magnitude of force F and θ is the angle between r and F as shown.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "Moment of force has dimensions M L² T⁻². Its dimensions are the same as those of work or energy. It is, however, a very different physical quantity than work. Moment of a force is a vector, while work is a scalar. The SI unit of moment of force is newton metre (N m). The magnitude of the moment of force may be written", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [251, 1766, 839, 1864], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "where r⊥ = r sinθ is the perpendicular distance of the line of action of F from the origin and F⊥(= F sin θ) is the component of F in the direction perpendicular to r. Note that τ = 0 if r = 0, F = 0 or θ = 0° or 180°. Thus, the moment of a force vanishes if either the magnitude of the force is zero, or if the line of action of the force passes through the origin.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "One may note that since r×F is a vector product, properties of a vector product of two vectors apply to it. If the direction of F is reversed, the direction of the moment of force is reversed. If directions of both r and F are reversed, the direction of the moment of force remains the same.", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "heading", "text": "7.7.2 Angular momentum of a particle"},
+    {"n": 13, "kind": "paragraph", "text": "Just as the moment of a force is the rotational analogue of force in linear motion, the quantity angular momentum is the rotational analogue of linear momentum. We shall first define angular momentum for the special case of a single particle and look at its usefulness in the context of single particle motion. We shall then extend the definition of angular momentum to systems of particles including rigid bodies.", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "Like moment of a force, angular momentum is also a vector product. It could also be referred to as moment of (linear) momentum. From this term one could guess how angular momentum is defined.", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "Consider a particle of mass m and linear momentum p at a position r relative to the origin O. The angular momentum l of the particle with respect to the origin O is defined to be", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [888, 1352, 1521, 1387], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "The magnitude of the angular momentum vector is", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [888, 1461, 1521, 1499], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "where p is the magnitude of p and θ is the angle between r and p. We may write", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [888, 1575, 1521, 1619], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "where r⊥ (= r sinθ) is the perpendicular distance of the directional line of p from the origin and p⊥(= p sin θ) is the component of p in a direction perpendicular to r. We expect the angular momentum to be zero (l = 0), if the linear momentum vanishes (p = 0), if the particle is at the origin (r = 0), or if the directional line of p passes through the origin θ = 0° or 180°.", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "155",
+    "2022-23"
+  ],
+  "note": "Two-column page. Block 10 is one sentence that starts at the foot of the left column and continues at the top of the right column. The book prints a superscript zero for degrees (0⁰, 180⁰); written as ° per brief rule 5. The inline expressions F⊥(= F sin θ) and p⊥(= p sin θ) are scrambled in the text layer and were read from the image."
+}

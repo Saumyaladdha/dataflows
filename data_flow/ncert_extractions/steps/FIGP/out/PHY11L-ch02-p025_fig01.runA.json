@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "title": "Four impossible or possible motion graphs: (a) x-t figure-eight loop, (b) v-t circle, (c) speed-t wave going negative, (d) total path length-t falling",
+    "width": 562, "height": 627,
+    "draw": [
+      {"kind": "line", "from": [12, 503.5], "to": [235, 503.5], "arrow": "end"},
+      {"kind": "line", "from": [120, 395], "to": [120, 617], "arrow": "end"},
+      {"kind": "curve", "points": [[120, 503.5], [145, 517], [172, 534], [183, 547], [185, 559], [176, 570], [163, 572], [150, 565], [140, 552], [132, 532], [126, 517], [120, 503.5], [113, 487], [104, 462], [93, 447], [78, 437], [62, 439], [55, 452], [60, 467], [75, 480], [95, 492], [120, 503.5]]},
+      {"kind": "line", "from": [161, 527], "to": [172.5, 534], "arrow": "end"},
+      {"kind": "line", "from": [142, 563], "to": [138.75, 552], "arrow": "end"},
+      {"kind": "line", "from": [108, 469], "to": [103.75, 458.25], "arrow": "end"},
+      {"kind": "line", "from": [70, 478], "to": [81, 484.5], "arrow": "end"},
+      {"kind": "label", "text": "x", "italic": true, "at": [100, 592]},
+      {"kind": "label", "text": "t", "italic": true, "at": [210, 484]},
+      {"kind": "label", "text": "(a)", "at": [122, 362]},
+
+      {"kind": "line", "from": [315, 503], "to": [537, 503], "arrow": "end"},
+      {"kind": "line", "from": [424, 393], "to": [424, 615], "arrow": "end"},
+      {"kind": "circle", "centre": [425.5, 503], "r": 47.5},
+      {"kind": "line", "from": [451, 544.7], "to": [459.1, 536.6], "arrow": "end"},
+      {"kind": "label", "text": "v", "italic": true, "at": [403, 590]},
+      {"kind": "label", "text": "t", "italic": true, "at": [512, 484]},
+      {"kind": "label", "text": "(b)", "at": [422, 362]},
+
+      {"kind": "line", "from": [25, 163.5], "to": [284, 163.5], "arrow": "end"},
+      {"kind": "line", "from": [129, 55], "to": [129, 277], "arrow": "end"},
+      {"kind": "curve", "points": [[22, 207.6], [35, 211.1], [48, 201.8], [61, 182.2], [74, 157.4], [87, 134.3], [100, 118.9], [113, 115.4], [126, 124.7], [139, 144.3], [152, 169.1], [165, 192.2], [178, 207.6], [191, 211.1], [204, 201.8], [217, 182.2], [230, 157.4], [244, 132.7]]},
+      {"kind": "label", "text": "Speed", "at": [125, 294]},
+      {"kind": "label", "text": "t", "italic": true, "at": [263, 142]},
+      {"kind": "label", "text": "(c)", "at": [135, 23]},
+
+      {"kind": "line", "from": [327.5, 72.5], "to": [551, 72.5], "arrow": "end"},
+      {"kind": "line", "from": [327.5, 72.5], "to": [327.5, 269], "arrow": "end"},
+      {"kind": "line", "from": [328, 72.5], "to": [396, 163]},
+      {"kind": "line", "from": [396, 163], "to": [461, 73]},
+      {"kind": "line", "from": [461, 73], "to": [535, 160]},
+      {"kind": "label", "text": "Total path", "at": [373, 282]},
+      {"kind": "label", "text": "length", "at": [370, 255]},
+      {"kind": "label", "text": "t", "italic": true, "at": [525, 54]},
+      {"kind": "label", "text": "(d)", "at": [424, 23]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty; labels x, t, v, Speed, Total path, length and panel letters (a)-(d) are read from the image. Curve in (c) is a cosine fit to the print (period 156, amplitude 48.25); arrows in (a) and (b) are short arrowed segments laid tangent on the curve."
+}

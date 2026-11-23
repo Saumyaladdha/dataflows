@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "One kmol of any isotope contains Avogadro’s number of atoms, and so 1g of ²³⁸₉₂U contains",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 414, 703, 523],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "The decay rate R is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 558, 731, 769],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 13.5 Tritium has a half-life of 12.5 y undergoing beta decay. What fraction of a sample of pure tritium will remain undecayed after 25 y.\nSolution\nBy definition of half-life, half of the initial sample will remain undecayed after 12.5 y. In the next 12.5 y, one-half of these nuclei would have decayed. Hence, one fourth of the sample of the initial pure tritium will remain undecayed.",
+      "bold_terms": ["Example 13.5", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "13.6.2 Alpha decay"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "A well-known example of alpha decay is the decay of uranium ²³⁸₉₂U to thorium ²³⁴₉₀Th with the emission of a helium nucleus ⁴₂He",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 1291, 1177, 1341],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "In α-decay, the mass number of the product nucleus (daughter nucleus) is four less than that of the decaying nucleus (parent nucleus), while the atomic number decreases by two. In general, α-decay of a parent nucleus",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1453, 862, 1504],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 1504, 1177, 1548],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "From Einstein’s mass-energy equivalance relation [Eq. (13.6)] and energy conservation, it is clear that this spontaneous decay is possible only when the total mass of the decay products is less than the mass of the initial nucleus. This difference in mass appears as kinetic energy of the products. By referring to a table of nuclear masses, one can check that the total mass of ²³⁴₉₀Th and ⁴₂He is indeed less than that of ²³⁸₉₂U.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The disintegration energy or the Q-value of a nuclear reaction is the difference between the initial mass energy and the total mass energy of the decay products. For α-decay",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 1891, 1177, 1946],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Q is also the net kinetic energy gained in the process or, if the initial nucleus X is at rest, the kinetic energy of the products. Clearly, Q> 0 for exothermic processes such as α-decay.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Nuclei",
+    "449",
+    "EXAMPLE 13.4",
+    "EXAMPLE 13.5",
+    "2022-23"
+  ],
+  "note": "Page opens mid-box: the first block is the continuation of the Example 13.4 solution (side tab EXAMPLE 13.4), so first_block_continues_from_previous is true even though previous_page_last_block is null. The reprint stamp printed on this page is 2022-23, not 2024-25. The inline line 'A Z X results in a daughter nucleus A-4 Z-2 Y' (nuclide symbols with letter super/subscripts that have no faithful Unicode form) is deferred as equation block n=10 together with its words; the paragraph n=9 ends at 'of a parent nucleus'. Numerical working of Example 13.4 (fractions) deferred as equation blocks n=2 and n=4. 'equivalance' is the book's own spelling, kept."
+}

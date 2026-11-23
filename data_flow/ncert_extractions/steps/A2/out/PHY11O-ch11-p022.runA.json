@@ -1,0 +1,53 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [203, 233, 1384, 752],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "POINTS TO PONDER\n1. The relation connecting Kelvin temperature (T) and the Celsius temperature tc\nT = tc + 273.15\nand the assignment T = 273.16 K for the triple point of water are exact relations (by choice). With this choice, the Celsius temperature of the melting point of water and boiling point of water (both at 1 atm pressure) are very close to, but not exactly equal to 0 °C and 100 °C respectively. In the original Celsius scale, these latter fixed points were exactly at 0 °C and 100 °C (by choice), but now the triple point of water is the preferred choice for the fixed point, because it has a unique temperature.\n2. A liquid in equilibrium with vapour has the same pressure and temperature throughout the system; the two phases in equilibrium differ in their molar volume (i.e. density). This is true for a system with any number of phases in equilibrium.\n3. Heat transfer always involves temperature difference between two systems or two parts of the same system. Any energy transfer that does not involve temperature difference in some way is not heat.\n4. Convection involves flow of matter within a fluid due to unequal temperatures of its parts. A hot bar placed under a running tap loses heat by conduction between the surface of the bar and water and not by convection within water.",
+      "bold_terms": [],
+      "italic_terms": ["within a fluid"]
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "11.1 The triple points of neon and carbon dioxide are 24.57 K and 216.55 K respectively. Express these temperatures on the Celsius and Fahrenheit scales."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "11.2 Two absolute scales A and B have triple points of water defined to be 200 A and 350 B. What is the relation between TA and TB ?"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "11.3 The electrical resistance in ohms of a certain thermometer varies with temperature according to the approximate law :\nR = Rₒ [1 + α (T – Tₒ)]\nThe resistance is 101.6 Ω at the triple-point of water 273.16 K, and 165.5 Ω at the normal melting point of lead (600.5 K). What is the temperature when the resistance is 123.4 Ω ?"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "11.4 Answer the following :\n(a) The triple-point of water is a standard fixed point in modern thermometry.",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "299",
+    "2022-23"
+  ],
+  "note": "Block 1 is the continuation of the chapter summary table (header row repeated: Quantity/Symbol/Dimensions/Unit/Remark), absent from the text layer; deferred whole. previous_page_last_block was null, so the continuation is judged from the repeated table header. Subscripts c (t_c), A and B (T_A, T_B) have no Unicode subscript character and are written as plain tc, TA, TB; subscript o in R_o and T_o written as ₒ. Exercise 11.4 continues on the next page. Reprint stamp on this page reads 2022-23."
+}

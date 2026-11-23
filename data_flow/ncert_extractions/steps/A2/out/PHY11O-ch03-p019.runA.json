@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "3.11 Read each statement below carefully and state with reasons and examples, if it is true or false ;\nA particle in one-dimensional motion\n(a) with zero speed at an instant may have non-zero acceleration at that instant\n(b) with zero speed may have non-zero velocity,\n(c) with constant speed must have zero acceleration,\n(d) with positive value of acceleration must be speeding up.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["must"]
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "3.12 A ball is dropped from a height of 90 m on a floor. At each collision with the floor, the ball loses one tenth of its speed. Plot the speed-time graph of its motion between t = 0 to 12 s.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "3.13 Explain clearly, with examples, the distinction between :\n(a) magnitude of displacement (sometimes called distance) over an interval of time, and the total length of path covered by a particle over the same interval;\n(b) magnitude of average velocity over an interval of time, and the average speed over the same interval. [Average speed of a particle over an interval of time is defined as the total path length divided by the time interval]. Show in both (a) and (b) that the second quantity is either greater than or equal to the first. When is the equality sign true ? [For simplicity, consider one-dimensional motion only].",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "3.14 A man walks on a straight road from his home to a market 2.5 km away with a speed of 5 km h⁻¹. Finding the market closed, he instantly turns and walks back home with a speed of 7.5 km h⁻¹. What is the\n(a) magnitude of average velocity, and\n(b) average speed of the man over the interval of time (i) 0 to 30 min, (ii) 0 to 50 min, (iii) 0 to 40 min ? [Note: You will appreciate from this exercise why it is better to define average speed as total path length divided by time, and not as magnitude of average velocity. You would not like to tell the tired man on his return home that his average speed was zero !]",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "3.15 In Exercises 3.13 and 3.14, we have carefully distinguished between average speed and magnitude of average velocity. No such distinction is necessary when we consider instantaneous speed and magnitude of velocity. The instantaneous speed is always equal to the magnitude of instantaneous velocity. Why ?",
+      "bold_terms": [],
+      "italic_terms": ["average"]
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "3.16 Look at the graphs (a) to (d) (Fig. 3.20) carefully and state, with reasons, which of these cannot possibly represent one-dimensional motion of a particle.",
+      "bold_terms": [],
+      "italic_terms": ["cannot"]
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [594, 1281, 1139, 1902],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 3.20"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MOTION IN A STRAIGHT LINE",
+    "57",
+    "2022-23"
+  ],
+  "note": "Exercise page: one question block per exercise 3.11-3.16. Fig. 3.20 (four graphs (a)-(d)) deferred to A2S; bbox in original image pixels. Text layer writes 'h–1'; image prints superscript h⁻¹, transcribed as printed. Reprint stamp on this page is 2022-23."
+}

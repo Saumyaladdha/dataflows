@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "If the system is a gas in a cylinder with a movable piston, the gas in moving the piston does work. Since force is pressure times area, and area times displacement is volume, work done by the system against a constant pressure P is", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [225, 390, 400, 432], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "where ∆V is the change in volume of the gas. Thus, for this case, Eq. (11.1) gives", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [225, 536, 842, 578], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "As an application of Eq. (11.3), consider the change in internal energy for 1 g of water when we go from its liquid to vapour phase. The measured latent heat of water is 2256 J/g. i.e., for 1 g of water ∆Q = 2256 J. At atmospheric pressure, 1 g of water has a volume 1 cm³ in liquid phase and 1671 cm³ in vapour phase.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "Therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [200, 888, 842, 940], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "Equation (11.3) then gives", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [225, 990, 660, 1037], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "We see that most of the heat goes to increase the internal energy of water in transition from the liquid to the vapour phase.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "heading", "text": "11.6 SPECIFIC HEAT CAPACITY"},
+    {"n": 12, "kind": "paragraph", "text": "Suppose an amount of heat ∆Q supplied to a substance changes its temperature from T to T + ∆T. We define heat capacity of a substance (see Chapter 10) to be", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [295, 1348, 842, 1422], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "We expect ∆Q and, therefore, heat capacity S to be proportional to the mass of the substance. Further, it could also depend on the temperature, i.e., a different amount of heat may be needed for a unit rise in temperature at different temperatures. To define a constant characteristic of the substance and independent of its amount, we divide S by the mass of the substance m in kg :", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [225, 1726, 842, 1822], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "s is known as the specific heat capacity of the substance. It depends on the nature of the substance and its temperature. The unit of specific heat capacity is J kg⁻¹ K⁻¹.", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "paragraph", "text": "If the amount of substance is specified in terms of moles µ (instead of mass m in kg ), we can define heat capacity per mole of the substance by", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [912, 348, 1525, 432], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "C is known as molar specific heat capacity of the substance. Like s, C is independent of the amount of substance. C depends on the nature of the substance, its temperature and the conditions under which heat is supplied. The unit of C is J mol⁻¹ K⁻¹. As we shall see later (in connection with specific heat capacity of gases), additional conditions may be needed to define C or s. The idea in defining C is that simple predictions can be made in regard to molar specific heat capacities.", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "paragraph", "text": "Table 11.1 lists measured specific and molar heat capacities of solids at atmospheric pressure and ordinary room temperature.", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "paragraph", "text": "We will see in Chapter 12 that predictions of specific heats of gases generally agree with experiment. We can use the same law of equipartition of energy that we use there to predict molar specific heat capacities of solids (See Section 12.5 and 12.6). Consider a solid of N atoms, each vibrating about its mean position. An oscillator in one dimension has average energy of 2 × ½ kBT = kBT. In three dimensions, the average energy is 3 kBT. For a mole of a solid, the total energy is", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [912, 1272, 1482, 1320], "text": ""},
+    {"n": 23, "kind": "paragraph", "text": "Now, at constant pressure, ∆Q = ∆U + P ∆V ≅ ∆U, since for a solid ∆V is negligible. Therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "equation", "needs_special": true, "bbox": [885, 1392, 1525, 1476], "text": ""},
+    {"n": 25, "kind": "figure_caption", "text": "Table 11.1 Specific and molar heat capacities of some solids at room temperature and atmospheric pressure"},
+    {"n": 26, "kind": "table", "needs_special": true, "bbox": [884, 1608, 1524, 1860], "text": ""},
+    {"n": 27, "kind": "paragraph", "text": "As Table 11.1 shows, the experimentally measured values which generally agrees with", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMODYNAMICS",
+    "231",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 6; the page opens with a fresh sentence so first_block_continues_from_previous is false. k_B (Boltzmann constant with subscript B) has no Unicode subscript capital B, so it is written kBT as in the text layer; the image prints B as a subscript. Text layer 'J mo1–1 K–1' is a layer typo; the image prints 'J mol⁻¹ K⁻¹', transcribed from the image. Table 11.1 caption given as figure_caption block; the table itself deferred to A2S. Watermark text ignored."
+}

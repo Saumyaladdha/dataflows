@@ -1,0 +1,63 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "7.20 A series LCR circuit with L = 0.12 H, C = 480 nF, R = 23 Ω is connected to a 230 V variable frequency supply.\n(a) What is the source frequency for which current amplitude is maximum. Obtain this maximum value.\n(b) What is the source frequency for which average power absorbed by the circuit is maximum. Obtain the value of this maximum power.\n(c) For which frequencies of the source is the power transferred to the circuit half the power at resonant frequency? What is the current amplitude at these frequencies?\n(d) What is the Q-factor of the given circuit?",
+      "continues_from_previous": false,
+      "bold_terms": ["7.20"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "7.21 Obtain the resonant frequency and Q-factor of a series LCR circuit with L = 3.0 H, C = 27 µF, and R = 7.4 Ω. It is desired to improve the sharpness of the resonance of the circuit by reducing its ‘full width at half maximum’ by a factor of 2. Suggest a suitable way.",
+      "bold_terms": ["7.21"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "7.22 Answer the following questions:\n(a) In any ac circuit, is the applied instantaneous voltage equal to the algebraic sum of the instantaneous voltages across the series elements of the circuit? Is the same true for rms voltage?\n(b) A capacitor is used in the primary circuit of an induction coil.\n(c) An applied voltage signal consists of a superposition of a dc voltage and an ac voltage of high frequency. The circuit consists of an inductor and a capacitor in series. Show that the dc signal will appear across C and the ac signal across L.\n(d) A choke coil in series with a lamp is connected to a dc line. The lamp is seen to shine brightly. Insertion of an iron core in the choke causes no change in the lamp’s brightness. Predict the corresponding observations if the connection is to an ac line.\n(e) Why is choke coil needed in the use of fluorescent tubes with ac mains? Why can we not use an ordinary resistor instead of the choke coil?",
+      "bold_terms": ["7.22"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "7.23 A power transmission line feeds input power at 2300 V to a step-down transformer with its primary windings having 4000 turns. What should be the number of turns in the secondary in order to get output power at 230 V?",
+      "bold_terms": ["7.23"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "7.24 At a hydroelectric power plant, the water pressure head is at a height of 300 m and the water flow available is 100 m³s⁻¹. If the turbine generator efficiency is 60%, estimate the electric power available from the plant (g = 9.8 ms⁻²).",
+      "bold_terms": ["7.24"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "7.25 A small town with a demand of 800 kW of electric power at 220 V is situated 15 km away from an electric plant generating power at 440 V. The resistance of the two wire line carrying power is 0.5 Ω per km. The town gets power from the line through a 4000-220 V step-down transformer at a sub-station in the town.\n(a) Estimate the line power loss in the form of heat.\n(b) How much power must the plant supply, assuming there is negligible power loss due to leakage?\n(c) Characterise the step up transformer at the plant.",
+      "bold_terms": ["7.25"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "7.26 Do the same exercise as above with the replacement of the earlier transformer by a 40,000-220 V step-down transformer (Neglect, as before, leakage losses though this may not be a good assumption any longer because of the very high voltage transmission involved). Hence, explain why high voltage transmission is preferred?",
+      "continues_on_next": false,
+      "bold_terms": ["7.26"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "268",
+    "2022-23"
+  ],
+  "note": "Exercises page (7.20-7.26), one question block each with sub-parts kept inside. Superscripts in 7.24 restored from the image (m³s⁻¹, ms⁻²); text layer flattened them to m3s–1 and ms–2. previous_page_last_block is null although page is 36; page opens with a fresh exercise number, so no continuation. Diagonal 'NCERT not to be republished' watermark ignored."
+}

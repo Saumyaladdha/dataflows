@@ -1,0 +1,120 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution The angle θ made by the area vector of the coil with the magnetic field is 45°. From Eq. (6.1), the initial magnetic flux is",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 390, 440, 525],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Final flux, Φₘᵢₙ = 0\nThe change in flux is brought about in 0.70 s. From Eq. (6.3), the magnitude of the induced emf is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 650, 720, 745],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "And the magnitude of the current is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 795, 500, 880],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Note that the earth’s magnetic field also produces a flux through the loop. But it is a steady field (which does not change within the time span of the experiment) and hence does not induce any emf.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 6.3\nA circular coil of radius 10 cm, 500 turns and resistance 2 Ω is placed with its plane perpendicular to the horizontal component of the earth’s magnetic field. It is rotated about its vertical diameter through 180° in 0.25 s. Estimate the magnitudes of the emf and current induced in the coil. Horizontal component of the earth’s magnetic field at the place is 3.0 × 10⁻⁵ T.",
+      "bold_terms": ["Example 6.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Solution\nInitial flux through the coil,",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1365, 770, 1500],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Final flux after the rotation,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1545, 770, 1635],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "Therefore, estimated value of the induced emf is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1690, 570, 1920],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Note that the magnitudes of ε and I are the estimated values. Their instantaneous values are different and depend upon the speed of rotation at the particular instant.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "209",
+    "EXAMPLE 6.2",
+    "EXAMPLE 6.3",
+    "2022-23"
+  ],
+  "note": "Page opens mid-box: the Solution of Example 6.2 (the example statement is on the previous page), so first block continues from previous although previous_page_last_block is null. Display equations deferred: block 2 (Φ = BA cos θ = 0.1 × 10⁻²/√2 Wb), 4 (ε = |ΔΦB|/Δt = ... = 1.0 mV), 6 (I = ε/R = 10⁻³ V/0.5Ω = 2 mA), 10 (ΦB (initial) derivation), 12 (ΦB (final) derivation), 14 (ε = N ΔΦ/Δt = 500 × (6π × 10⁻⁷)/0.25 = 3.8 × 10⁻³ V; I = ε/R = 1.9 × 10⁻³ A). Running header 'Electromagnetic Induction' is printed on two lines. Vertical side tabs 'EXAMPLE 6.2' / 'EXAMPLE 6.3' are margin furniture."
+}

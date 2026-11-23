@@ -1,0 +1,21 @@
+{
+  "kind": "table",
+  "header": [
+    "",
+    "Linear Motion",
+    "Rotational Motion about a Fixed Axis"
+  ],
+  "rows": [
+    ["1", "Displacement x", "Angular displacement θ"],
+    ["2", "Velocity v = dx/dt", "Angular velocity ω = dθ/dt"],
+    ["3", "Acceleration a = dv/dt", "Angular acceleration α = dω/dt"],
+    ["4", "Mass M", "Moment of inertia I"],
+    ["5", "Force F = Ma", "Torque τ = I α"],
+    ["6", "Work dW = F ds", "Work W = τ dθ"],
+    ["7", "Kinetic energy K = Mv²/2", "Kinetic energy K = Iω²/2"],
+    ["8", "Power P = F v", "Power P = τω"],
+    ["9", "Linear momentum p = Mv", "Angular momentum L = Iω"]
+  ],
+  "repeated_header": false,
+  "note": "Caption printed above the table: \"Table 6.2 Comparison of Translational and Rotational Motion\". The first header cell (row-number column) is blank as printed. Row 6 rotational cell is printed \"Work W = τ dθ\" (no d on W, unlike the linear side \"dW\"); kept as printed. Running header and the body text below the table are outside target_box_in_crop and were excluded."
+}

@@ -1,0 +1,77 @@
+{
+  "kind": "table",
+  "header": [
+    "Physical quantity",
+    "Symbol",
+    "Dimensions",
+    "Unit",
+    "Remarks"
+  ],
+  "rows": [
+    [
+      "rms voltage",
+      "$V$",
+      "$[\\mathrm{M\\,L^{2}T^{-3}A^{-1}}]$",
+      "V",
+      "$V = \\frac{v_m}{\\sqrt{2}}$, $v_m$ is the amplitude of the ac voltage."
+    ],
+    [
+      "rms current",
+      "$I$",
+      "[A]",
+      "A",
+      "$I = \\frac{i_m}{\\sqrt{2}}$, $i_m$ is the amplitude of the ac current."
+    ],
+    [
+      "Reactance:",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Inductive",
+      "$X_{\\mathrm{L}}$",
+      "$[\\mathrm{M\\,L^{2}T^{-3}A^{-2}}]$",
+      "",
+      "$X_{\\mathrm{L}} = \\omega L$"
+    ],
+    [
+      "Capacitive",
+      "$X_{\\mathrm{C}}$",
+      "$[\\mathrm{M\\,L^{2}T^{-3}A^{-2}}]$",
+      "",
+      "$X_{\\mathrm{C}} = 1/\\omega C$"
+    ],
+    [
+      "Impedance",
+      "$Z$",
+      "$[\\mathrm{M\\,L^{2}T^{-3}A^{-2}}]$",
+      "",
+      "Depends on elements present in the circuit."
+    ],
+    [
+      "Resonant frequency",
+      "$\\omega_{\\mathrm{r}}$ or $\\omega_{0}$",
+      "$[\\mathrm{T^{-1}}]$",
+      "Hz",
+      "$\\omega_{0} = \\frac{1}{\\sqrt{LC}}$ for a series $RLC$ circuit"
+    ],
+    [
+      "Quality factor",
+      "$Q$",
+      "Dimensionless",
+      "",
+      "$Q = \\frac{\\omega_0 L}{R} = \\frac{1}{\\omega_0 C R}$ for a series $RLC$ circuit."
+    ],
+    [
+      "Power factor",
+      "",
+      "Dimensionless",
+      "",
+      "$= \\cos\\phi$, $\\phi$ is the phase difference between voltage applied and current in the circuit."
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Cells left empty are blank as printed: the Unit column for Reactance (Inductive, Capacitive), Impedance, Quality factor and Power factor is empty, and the Symbol cell for Power factor is empty (its Remarks start with '= cosϕ' with no symbol before '='). 'Reactance:' is printed as a group heading row above Inductive and Capacitive. The running header 'Physics' above the table and the 'POINTS TO PONDER' heading below it lie outside target_box_in_crop and are excluded. Math in cells is given as inline LaTeX."
+}

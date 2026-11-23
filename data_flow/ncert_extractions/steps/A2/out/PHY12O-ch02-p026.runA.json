@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "and the potential difference V₀ is", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [577, 338, 710, 376], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "The capacitance C₀ in this case is", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [577, 420, 1532, 503], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Consider next a dielectric inserted between the plates fully occupying the intervening region. The dielectric is polarised by the field and, as explained in Section 2.10, the effect is equivalent to two charged sheets (at the surfaces of the dielectric normal to the field) with surface charge densities σₚ and –σₚ. The electric field in the dielectric then corresponds to the case when the net surface charge density on the plates is ±(σ – σₚ). That is,", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [577, 774, 1532, 855], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "so that the potential difference across the plates is", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [577, 909, 1532, 990], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "For linear dielectrics, we expect σₚ to be proportional to E₀, i.e., to σ. Thus, (σ – σₚ) is proportional to σ and we can write", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [577, 1082, 1532, 1157], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "where K is a constant characteristic of the dielectric. Clearly, K > 1. We then have", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [577, 1241, 1532, 1328], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "The capacitance C, with dielectric between the plates, is then", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [577, 1379, 1532, 1460], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "The product ε₀K is called the permittivity of the medium and is denoted by ε", "bold_terms": [], "italic_terms": ["permittivity"]},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [577, 1533, 1532, 1573], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "For vacuum K = 1 and ε = ε₀; ε₀ is called the permittivity of the vacuum. The dimensionless ratio", "bold_terms": [], "italic_terms": ["permittivity of the vacuum"]},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [577, 1654, 1532, 1735], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "is called the dielectric constant of the substance. As remarked before, from Eq. (2.49), it is clear that K is greater than 1. From Eqs. (2.46) and (2. 51)", "bold_terms": [], "italic_terms": ["dielectric constant"]},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [577, 1857, 1532, 1944], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "Thus, the dielectric constant of a substance is the factor (>1) by which the capacitance increases from its vacuum value, when the dielectric is inserted fully between the plates of a capacitor. Though we arrived at", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "76",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence with lowercase 'and the potential difference V₀ is', so first block is marked as continuing. Display equations (V₀ = E₀d, 2.46-2.54) deferred to A2S. '(2. 51)' copied as printed."
+}

@@ -1,0 +1,104 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Example 12.2 In a Geiger-Marsden experiment, what is the distance of closest approach to the nucleus of a 7.7 MeV α-particle before it comes momentarily to rest and reverses its direction?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 12.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Solution The key idea here is that throughout the scattering process, the total mechanical energy of the system consisting of an α-particle and a gold nucleus is conserved. The system’s initial mechanical energy is Eᵢ, before the particle and nucleus interact, and it is equal to its mechanical energy E_f when the α-particle momentarily stops. The initial energy Eᵢ is just the kinetic energy K of the incoming α- particle. The final energy E_f is just the electric potential energy U of the system. The potential energy U can be calculated from Eq. (12.1).",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Let d be the centre-to-centre distance between the α-particle and the gold nucleus when the α-particle is at its stopping point. Then we can write the conservation of energy Eᵢ = E_f as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 848, 562, 922],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Thus the distance of closest approach d is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 973, 366, 1052],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The maximum kinetic energy found in α-particles of natural origin is 7.7 MeV or 1.2 × 10⁻¹² J. Since 1/4πε₀ = 9.0 × 10⁹ N m²/C². Therefore with e = 1.6 × 10⁻¹⁹ C, we have,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 1169, 758, 1280],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The atomic number of foil material gold is Z = 79, so that\nd (Au) = 3.0 × 10⁻¹⁴ m = 30 fm. (1 fm (i.e. fermi) = 10⁻¹⁵ m.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The radius of gold nucleus is, therefore, less than 3.0 × 10⁻¹⁴ m. This is not in very good agreement with the observed result as the actual radius of gold nucleus is 6 fm. The cause of discrepancy is that the distance of closest approach is considerably larger than the sum of the radii of the gold nucleus and the α-particle. Thus, the α-particle reverses its motion without ever actually touching the gold nucleus.",
+      "bold_terms": [],
+      "italic_terms": ["touching"]
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "12.2.2 Electron orbits"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The Rutherford nuclear model of the atom which involves classical concepts, pictures the atom as an electrically neutral sphere consisting of a very small, massive and positively charged nucleus at the centre surrounded by the revolving electrons in their respective dynamically stable orbits. The electrostatic force of attraction, Fₑ between the revolving electrons and the nucleus provides the requisite centripetal force (F_c) to keep them in their orbits. Thus, for a dynamically stable orbit in a hydrogen atom",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [223, 1941, 1182, 2069],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Atoms",
+    "EXAMPLE 12.2",
+    "419",
+    "2022-23"
+  ],
+  "note": "Blocks 1-10 sit inside the shaded Example 12.2 box; its side tab 'EXAMPLE 12.2' is listed as removed furniture. Equations (K = ..., d = 2Ze²/4πε₀K, the numerical d = ... = 3.84 × 10⁻¹⁶ Z m, and Fₑ = F_c with Eq. 12.2) deferred to A2S. The text layer drops α, πε₀ and superscripts; these were read from the image. Unicode has no subscript f or c, so E_f and F_c are written with an underscore (Eᵢ and Fₑ use real subscript characters). Reprint stamp on this page is 2022-23. 'Atoms' header is image text not present in the text layer. previous_page_last_block is null; the page opens with a fresh Example 12.2 so no continuation."
+}

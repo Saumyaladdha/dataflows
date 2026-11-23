@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "the total field (external field + field produced by the loop) is\nmaximum.\n(c) A loop of irregular shape carrying current is located in an external\nmagnetic field. If the wire is flexible, why does it change to a\ncircular shape?\nSolution\n(a) No, because that would require τ to be in the vertical direction.\nBut τ = I A × B, and since A of the horizontal loop is in the vertical\ndirection, τ would be in the plane of the loop for any B.\n(b) Orientation of stable equilibrium is one where the area vector A\nof the loop is in the direction of external magnetic field. In this\norientation, the magnetic field produced by the loop is in the same\ndirection as external field, both normal to the plane of the loop,\nthus giving rise to maximum flux of the total field.\n(c) It assumes circular shape with its plane normal to the field to\nmaximise flux, since for a given perimeter, a circle encloses greater\narea than any other shape.",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "4.9.2 Circular current loop as a magnetic dipole"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In this section, we shall consider the elementary magnetic element: the current loop. We shall show that the magnetic field (at large distances) due to current in a circular current loop is very similar in behaviour to the electric field of an electric dipole. In Section 4.5, we have evaluated the magnetic field on the axis of a circular loop, of a radius R, carrying a steady current I. The magnitude of this field is [(Eq. (4.11)],",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1210, 832, 1307],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "and its direction is along the axis and given by the right-hand thumb rule (Fig. 4.10). Here, x is the distance along the axis from the centre of the loop. For x >> R, we may drop the R² term in the denominator. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1442, 745, 1528],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Note that the area of the loop A = πR². Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1582, 718, 1663],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "As earlier, we define the magnetic moment m to have a magnitude IA, m = I A. Hence,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1739, 1534, 1906],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The expression of Eq. [4.25(a)] is very similar to an expression obtained earlier for the electric field of a dipole. The similarity may be seen if we substitute,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 2020, 745, 2068],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "128",
+    "EXAMPLE 4.11",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although page is 22; the page visibly opens mid-way through Example 4.11 (part (b) question continues), so first block is marked as continuing. 'EXAMPLE 4.11' is the vertical margin tab label of the example box, removed as furniture. Page ends with the substitution mu0 -> 1/epsilon0 after 'substitute,', so the list of substitutions likely continues on the next page. Equations (4.11 restated, B approximations, Eq. [4.25(a)]) deferred to special transcriber."
+}

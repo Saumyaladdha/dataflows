@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "moved towards the coil C₁, the galvanometer shows a deflection. This indicates that electric current is induced in coil C₁. When C₂ is moved away, the galvanometer shows a deflection again, but this time in the opposite direction. The deflection lasts as long as coil C₂ is in motion. When the coil C₂ is held fixed and C₁ is moved, the same effects are observed. Again, it is the relative motion between the coils that induces the electric current.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["it is the relative motion between the coils that induces the electric current"]
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [218, 289, 665, 757],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.2 Current is induced in coil C₁ due to motion of the current carrying coil C₂."
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "Experiment 6.3"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The above two experiments involved relative motion between a magnet and a coil and between two coils, respectively. Through another experiment, Faraday showed that this relative motion is not an absolute requirement. Figure 6.3 shows two coils C₁ and C₂ held stationary. Coil C₁ is connected to galvanometer G while the second coil C₂ is connected to a battery through a tapping key K.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [654, 905, 1455, 1444],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.3 Experimental set-up for Experiment 6.3."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "It is observed that the galvanometer shows a momentary deflection when the tapping key K is pressed. The pointer in the galvanometer returns to zero immediately. If the key is held pressed continuously, there is no deflection in the galvanometer. When the key is released, a momentory deflection is observed again, but in the opposite direction. It is also observed that the deflection increases dramatically when an iron rod is inserted into the coils along their axis.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "6.3 MAGNETIC FLUX"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Faraday’s great insight lay in discovering a simple mathematical relation to explain the series of experiments he carried out on electromagnetic induction. However, before we state and appreciate his laws, we must get familiar with the notion of magnetic flux, ΦB. Magnetic flux is defined in the same way as electric flux is defined in Chapter 1. Magnetic flux through",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "206",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but page 3 opens mid-sentence ('moved towards the coil C₁...'), continuing Experiment 6.2 from page 2, so first block is marked as continuing. In block 10 the flux symbol is printed as italic Φ with subscript capital B; Unicode has no subscript B, so it is written ΦB. 'momentory' is the book's own misprint, kept as printed."
+}

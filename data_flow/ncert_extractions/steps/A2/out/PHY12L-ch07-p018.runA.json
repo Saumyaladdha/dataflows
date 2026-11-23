@@ -1,0 +1,93 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "7.8 TRANSFORMERS"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "For many purposes, it is necessary to change (or transform) an alternating voltage from one to another of greater or smaller value. This is done with a device called transformer using the principle of mutual induction.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["transformer"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "A transformer consists of two sets of coils, insulated from each other. They are wound on a soft-iron core, either one on top of the other as in Fig. 7.16(a) or on separate limbs of the core as in Fig. 7.16(b). One of the coils called the primary coil has Nₚ turns. The other coil is called the secondary coil; it has Nₛ turns. Often the primary coil is the input coil and the secondary coil is the output coil of the transformer.",
+      "bold_terms": [],
+      "italic_terms": ["primary coil", "secondary coil"]
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [243, 718, 1501, 1177],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.16 Two arrangements for winding of primary and secondary coil in a transformer: (a) two coils on top of each other, (b) two coils on separate limbs of the core."
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "When an alternating voltage is applied to the primary, the resulting current produces an alternating magnetic flux which links the secondary and induces an emf in it. The value of this emf depends on the number of turns in the secondary. We consider an ideal transformer in which the primary has negligible resistance and all the flux in the core links both primary and secondary windings. Let φ be the flux in each turn in the core at time t due to current in the primary when a voltage vₚ is applied to it.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Then the induced emf or voltage εₛ, in the secondary with Nₛ turns is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1612, 1534, 1692],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The alternating flux φ also induces an emf, called back emf in the primary. This is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1780, 1534, 1860],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "But εₚ = vₚ. If this were not so, the primary current would be infinite since the primary has zero resistance (as assumed). If the secondary is an open circuit or the current taken from it is small, then to a good approximation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [620, 1998, 730, 2050],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "194",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with section heading 7.8 TRANSFORMERS, so it does not continue from the previous page. The page ends on the unnumbered inline equation εs = vs with no closing punctuation, so the sentence is taken to continue on the next page. Text layer renders φ as 'f', ε as 'e' and drops subscripts (Np, Ns, vp, es, ep); transcribed from the image with real φ, ε and subscripts. The reprint stamp on this page is 'Reprint 2026-27' (no '2024-25' stamp printed)."
+}

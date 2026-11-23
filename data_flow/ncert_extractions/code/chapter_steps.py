@@ -122,6 +122,11 @@ def sync_blocks(cid):
     A2L read their work from this file, so the chapter's records are replaced wholesale."""
     book, _s, _k, _e, num = parse_cid(cid)
     path = rc.pp("ncert", "blocks", f"{book}.jsonl")
+    with lib_io.file_lock(path):
+        return _sync_blocks_locked(cid, book, num, path)
+
+
+def _sync_blocks_locked(cid, book, num, path):
     keep = [r for r in (lib_io.read_jsonl(path) if os.path.exists(path) else [])
             if r.get("chapter_num") != num]
     n = 0
@@ -143,10 +148,9 @@ def sync_blocks(cid):
         last = data["blocks"][-1]
         sp._write_json(rc.pp("steps", "A2", "status", f"{item}.last_block.json"),
                        {"kind": last.get("kind"), "text_tail": (last.get("text") or "")[-100:]})
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as fh:
-        for r in keep:
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+    # Whole file swapped in at once: another chapter's A2S list may be reading it right now.
+    lib_io.atomic_write_text(path, "".join(json.dumps(r, ensure_ascii=False) + "\n"
+                                           for r in keep))
     sp.A2SPlugin._page_blocks_cache = None
     return n
 

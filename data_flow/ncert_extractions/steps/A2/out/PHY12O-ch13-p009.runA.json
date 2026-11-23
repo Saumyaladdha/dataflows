@@ -1,0 +1,114 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "(iii) The nuclear force between neutron-neutron, proton-neutron and proton-proton is approximately the same. The nuclear force does not depend on the electric charge.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Unlike Coulomb’s law or the Newton’s law of gravitation there is no simple mathematical form of the nuclear force.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "13.6 RADIOACTIVITY"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "A. H. Becquerel discovered radioactivity in 1896 purely by accident. While studying the fluorescence and phosphorescence of compounds irradiated with visible light, Becquerel observed an interesting phenomenon. After illuminating some pieces of uranium-potassium sulphate with visible light, he wrapped them in black paper and separated the package from a photographic plate by a piece of silver. When, after several hours of exposure, the photographic plate was developed, it showed blackening due to something that must have been emitted by the compound and was able to penetrate both black paper and the silver.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Experiments performed subsequently showed that radioactivity was a nuclear phenomenon in which an unstable nucleus undergoes a decay. This is referred to as radioactive decay. Three types of radioactive decay occur in nature :",
+      "bold_terms": [],
+      "italic_terms": ["radioactive decay"]
+    },
+    {
+      "n": 6,
+      "kind": "list",
+      "text": "(i) α-decay in which a helium nucleus ⁴₂He is emitted;\n(ii) β-decay in which electrons or positrons (particles with the same mass as electrons, but with a charge exactly opposite to that of electron) are emitted;\n(iii) γ-decay in which high energy (hundreds of keV or more) photons are emitted.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Each of these decay will be considered in subsequent sub-sections.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "13.6.1 Law of radioactive decay"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "In any radioactive sample, which undergoes α, β or γ-decay, it is found that the number of nuclei undergoing the decay per unit time is proportional to the total number of nuclei in the sample. If N is the number of nuclei in the sample and ∆N undergo decay in time ∆t then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [548, 1545, 672, 1628],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [494, 1628, 1500, 1670],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where λ is called the radioactive decay constant or disintegration constant.",
+      "bold_terms": [],
+      "italic_terms": ["decay constant", "disintegration constant"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The change in the number of nuclei in the sample* is dN = – ∆N in time ∆t. Thus the rate of change of N is (in the limit ∆t → 0)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [548, 1800, 695, 1882],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "* ∆N is the number of nuclei that decay, and hence is always positive. dN is the change in N, which may have either sign. Here it is negative, because out of original N nuclei, ∆N have decayed, leaving (N–∆N) nuclei.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "446",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens with item (iii) of a numbered list of nuclear-force properties whose items (i)-(ii) are on the previous page, so the first block is marked as continuing. Block 15 is the page footnote (marked * in block 13). The reprint stamp on this page reads 2022-23, not 2024-25. Equations 10, 11 (eq. 13.10) and 14 deferred to A2S."
+}

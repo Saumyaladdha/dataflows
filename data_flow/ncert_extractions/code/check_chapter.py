@@ -86,6 +86,9 @@ def check(doc, chapter_dir):
             mine |= _norm_words(n.get("body") or n.get("title") or n.get("caption") or "")
             for it in n.get("items") or []:
                 mine |= _norm_words(it.get("body"))
+            # a question's (a), (b) ... -- PHY11O ch01's 1.6(b) and 1.11(a)-(j) live only here
+            for pt in n.get("parts") or []:
+                mine |= _norm_words(pt.get("body"))
             g = n.get("table_grid")
             if g:
                 mine |= _norm_words(" ".join(c for r in g["cells"] for c in r))
@@ -280,22 +283,50 @@ def check(doc, chapter_dir):
     # (a) every referenced image must actually be on disk
     if os.path.exists(html):
         missing = sorted({src for src in re.findall(r'<img[^>]+src="([^"]+)"', h)
-                          if not src.startswith("http")
+                          if not src.startswith(("http", "data:"))
                           and not os.path.exists(os.path.join(chapter_dir, src))})
         if missing:
             fail("MISSING_IMAGE",
                  f"{len(missing)} referenced image(s) are not in the chapter folder e.g. "
                  f"{missing[0]} -- the page cannot display its artwork")
+        # ...and every one a CDN link (the owner's rule, 2026-10-29): not `data:` bytes in the
+        # page, not a local `figures/` path that only resolves beside this folder.
+        import render_exact
+        ext = render_exact.non_cdn_images(h)
+        if ext:
+            fail("NOT_CDN_IMAGE",
+                 f"{len(ext)} image(s) are not CDN links e.g. {ext[0][:90]} -- run "
+                 f"`code/cdn_publish.py` for this chapter")
+        # The same for scripts, stylesheets and fonts: KaTeX came from jsDelivr (BIO11O ch09).
+        ext = render_exact.external_assets(h)
+        if ext:
+            fail("EXTERNAL_ASSET",
+                 f"{len(ext)} script/style/font file(s) load from outside the page e.g. "
+                 f"{ext[0][:90]} -- offline the page cannot typeset or style with them")
+
+    # (a2) a match-the-following question must be a TABLE, not text set in two columns
+    # (BIO11O ch03 Q11: the Markdown had the table, the HTML a grid of <div>s).
+    if os.path.exists(html):
+        matching = [n for n in nodes if n["kind"] == "question"
+                    and any(sp.get("columns") for sp in n.get("parts") or [])]
+        tables = len(re.findall(r'<table class="qsub qmatch"', h))
+        if tables < len(matching):
+            fail("MATCH_NOT_TABLE",
+                 f"{len(matching)} match-the-following question(s) but {tables} matching "
+                 f"table(s) in the render e.g. question {matching[0].get('number')}")
 
     # (b) a caption must not be welded onto the prose that follows it
     for n in nodes:
         b = (n.get("body") or "")
-        if n["kind"] in ("para", "box") and re.match(r"^\s*(?:Figure|Fig\.|Table)\s*\d", b):
-            m = re.match(r"^\s*(?:Figure|Fig\.|Table)\s*[\d.]+\s*(.{0,400})", b, re.S)
+        if n["kind"] in ("para", "box") and re.match(r"^\s*(?:Figure|FIGURE|Fig\.|Table)\s*\d", b):
+            m = re.match(r"^\s*(?:Figure|FIGURE|Fig\.|Table)\s*[\d.]+\s*(.{0,400})", b, re.S)
             # A paragraph may open by MENTIONING a figure: `Figure 1.2a shows the two parts of a
             # typical stamen ...` (BIO12L ch01 p005) is the book's own sentence, not a caption.
-            mentions = re.match(r"^[a-z]?\s*(?:shows|depicts|indicates|illustrates|gives|"
-                                r"represents|is|are)\b", m.group(1) if m else "")
+            # (PHY11O ch10 p009: `Figure 10.8 displays streamlines for some typical flows.`)
+            mentions = re.match(r"^(?:[a-z]|\(\s*[a-z]\s*\))?\s*(?:shows|depicts|indicates|illustrates|gives|"
+                                r"represents|describes|summari[sz]es|lists|compares|plots|simply|"
+                                r"displays|presents|explains|demonstrates|contains|"
+                                r"is|are)\b", m.group(1) if m else "")
             if m and len(m.group(1)) > 160 and not mentions:
                 fail("CAPTION_IN_PROSE",
                      f"a caption and the paragraph after it are one node: "

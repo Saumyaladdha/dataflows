@@ -1,0 +1,85 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "LIGHT SOURCES AND PHOTOMETRY\nIt is known that a body above absolute zero temperature emits electromagnetic radiation. The wavelength region in which the body emits the radiation depends on its absolute temperature. Radiation emitted by a hot body, for example, a tungsten filament lamp having temperature 2850 K are partly invisible and mostly in infrared (or heat) region. As the temperature of the body increases radiation emitted by it is in visible region. The sun with temperature of about 5500 K emits radiation whose energy versus wavelength graph peaks approximately at 550 nm corresponding to green light and is almost in the middle of the visible region. The energy versus wavelength distribution graph for a given body peaks at some wavelength, which is inversely proportional to the absolute temperature of that body.\nThe measurement of light as perceived by human eye is called photometry. Photometry is measurement of a physiological phenomenon, being the stimulus of light as received by the human eye, transmitted by the optic nerves and analysed by the brain. The main physical quantities in photometry are (i) the luminous intensity of the source, (ii) the luminous flux or flow of light from the source, and (iii) illuminance of the surface. The SI unit of luminous intensity (I ) is candela (cd). The candela is the luminous intensity, in a given direction, of a source that emits monochromatic radiation of frequency 540 × 10¹² Hz and that has a radiant intensity in that direction of 1/683 watt per steradian. If a light source emits one candela of luminous intensity into a solid angle of one steradian, the total luminous flux emitted into that solid angle is one lumen (lm). A standard 100 watt incadescent light bulb emits approximately 1700 lumens.\nIn photometry, the only parameter, which can be measured directly is illuminance. It is defined as luminous flux incident per unit area on a surface (lm/m² or lux). Most light meters measure this quantity. The illuminance E, produced by a source of luminous intensity I, is given by E = I/r², where r is the normal distance of the surface from the source. A quantity named luminance (L), is used to characterise the brightness of emitting or reflecting flat surfaces. Its unit is cd/m² (sometimes called ‘nit’ in industry). A good LCD computer monitor has a brightness of about 250 nits.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["photometry", "luminous intensity", "luminous flux", "illuminance", "lumen", "lux", "luminance"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Now, for ∆NOC, i is the exterior angle. Therefore, i = ∠NOM + ∠NCM",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 1550, 1500, 1640],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Similarly,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 1690, 800, 1745],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1755, 1500, 1850],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Now, by Snell’s law",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 1900, 790, 1960],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "or for small angles",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 2005, 680, 2055],
+      "text": "",
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "324",
+    "2022-23"
+  ],
+  "note": "Page opens with a boxed side-feature 'LIGHT SOURCES AND PHOTOMETRY' (block 1, title kept as its first line), followed by the main-text derivation of refraction at a spherical surface, which carries on from the previous page's derivation but starts a new sentence ('Now, for ∆NOC'). previous_page_last_block was null. Equations (9.13), r = ∠NCM – ∠NIM, (9.14), Snell's law and its small-angle form are deferred to A2S. 'incadescent' is the book's own misprint, kept as printed. Single-letter italic symbols (I, E, r, L) are excluded from italic_terms per the scalar-symbol rule."
+}

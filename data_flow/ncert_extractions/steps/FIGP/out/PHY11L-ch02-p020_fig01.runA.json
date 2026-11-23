@@ -1,0 +1,12 @@
+{"spec": {"title": "Free fall: (b) velocity against time, a straight line from 0 to -49 m/s at 5 s; (c) position against time, a parabola from 0 to -78.4 m at 4 s", "width": 600, "height": 830, "draw": [
+{"kind": "line", "from": [108, 786], "to": [420, 786]},
+{"kind": "line", "from": [108, 786], "to": [108, 490]},
+{"kind": "line", "from": [108, 786], "to": [420, 496]},
+{"kind": "line", "from": [370, 809], "to": [408, 809], "arrow": "end"},
+{"kind": "label", "text": "(b)", "at": [273, 430]},
+{"kind": "line", "from": [108, 335], "to": [475, 335]},
+{"kind": "line", "from": [108, 335], "to": [108, 51]},
+{"kind": "curve", "points": [[108, 335], [153.9, 331.1], [199.8, 319.5], [245.6, 300.2], [291.5, 273.1], [337.4, 238.3], [383.3, 195.8], [429.1, 145.6], [475, 87.6]]},
+{"kind": "line", "from": [425, 362], "to": [465, 362], "arrow": "end"},
+{"kind": "label", "text": "(c)", "at": [300, 30]}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "excluded_text": [], "note": "Panel (a) is not in this cut; only panels (b) and (c) are drawn. The axis names t(s), v (m/s), y (m) and all tick numbers (0..5, 0..-50, 0..4, 0..-90) are outlined art in the PDF, not text: the check reported them as labels the print does not have, so they are dropped as labels (the page's own geometry carries them). Graph (b) is v = -9.8t (reaches -49 m/s at t = 5 s); graph (c) is y = -4.9t^2 (reaches -78.4 m at t = 4 s), scaled to the printed axes."}

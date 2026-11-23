@@ -1,0 +1,107 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "verified experimentally at ordinary temperatures.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 13.8 A cylinder of fixed capacity 44.8 litres contains helium gas at standard temperature and pressure. What is the amount of heat needed to raise the temperature of the gas in the cylinder by 15.0 °C ? (R = 8.31 J mo1⁻¹ K⁻¹).",
+      "bold_terms": ["Example 13.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Answer Using the gas law PV = µRT, you can easily show that 1 mol of any (ideal) gas at standard temperature (273 K) and pressure (1 atm = 1.01 × 10⁵ Pa) occupies a volume of 22.4 litres. This universal volume is called molar volume. Thus the cylinder in this example contains 2 mol of helium. Further, since helium is monatomic, its predicted (and observed) molar specific heat at constant volume, Cᵥ = (3/2) R, and molar specific heat at constant pressure, Cₚ = (3/2) R + R = (5/2) R. Since the volume of the cylinder is fixed, the heat required is determined by Cᵥ. Therefore,\nHeat required = no. of moles × molar specific heat × rise in temperature\n= 2 × 1.5 R × 15.0 = 45 R\n= 45 × 8.31 = 374 J.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "13.6.4 Specific Heat Capacity of Solids"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We can use the law of equipartition of energy to determine specific heats of solids. Consider a solid of N atoms, each vibrating about its mean position. An oscillation in one dimension has average energy of 2 × ½ kBT = kBT . In three dimensions, the average energy is 3 kBT. For a mole of solid, N = NA, and the total energy is\nU = 3 kBT × NA = 3 RT\nNow at constant pressure ∆Q = ∆U + P∆V = ∆U, since for a solid ∆V is negligible. Hence,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1526, 777, 1600],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [140, 1598, 776, 1972],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "As Table 13.3 shows the prediction generally agrees with experimental values at ordinary temperature (Carbon is an exception).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "13.6.5 Specific Heat Capacity of Water"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We treat water like a solid. For each atom average energy is 3kBT. Water molecule has three atoms, two hydrogen and one oxygen. So it has\nU = 3 × 3 kBT × NA = 9 RT\nand C = ∆Q/ ∆T =∆ U / ∆T = 9R .",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "This is the value observed and the agreement is very good. In the calorie, gram, degree units, water is defined to have unit specific heat. As 1 calorie = 4.179 joules and one mole of water is 18 grams, the heat capacity per mole is ~ 75 J mol⁻¹ K⁻¹ ~ 9R. However with more complex molecules like alcohol or acetone the arguments, based on degrees of freedom, become more complicated.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Lastly, we should note an important aspect of the predictions of specific heats, based on the classical law of equipartition of energy. The predicted specific heats are independent of temperature. As we go to low temperatures, however, there is a marked departure from this prediction. Specific heats of all substances approach zero as T →0. This is related to the fact that degrees of freedom get frozen and ineffective at low temperatures. According to classical physics, degrees of freedom must remain unchanged at all times. The behaviour of specific heats at low temperatures shows the inadequacy of classical physics and can be explained only by invoking quantum considerations, as was first shown by Einstein. Quantum mechanics requires a minimum, non-zero amount of energy before a degree of freedom comes into play. This is also the reason why vibrational degrees of freedom come into play only in some cases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "13.7 MEAN FREE PATH"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Molecules in a gas have rather large speeds of the order of the speed of sound. Yet a gas leaking from a cylinder in a kitchen takes considerable time to diffuse to the other corners of the room. The top of a cloud of smoke holds together for hours. This happens because molecules in a gas have a finite though small size, so they are bound to undergo collisions. As a result, they cannot",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "KINETIC THEORY",
+    "335",
+    "2022-23",
+    "◁"
+  ],
+  "note": "previous_page_last_block is null but the page opens mid-sentence ('verified experimentally at ordinary temperatures.'), so the first block is marked as continuing. Block 7 (table) covers the Table 13.3 caption ('Table 13.3 Specific Heat Capacity of some solids at room temperature and atmospheric pressure') plus the table itself. Block 6 is displayed eq. (13.37) C = ∆Q/∆T = ∆U/∆T = 3R. The example's '(R = 8.31 J mo1⁻¹ K⁻¹)' misprint 'mo1' is kept as printed. Text layer 'T à0' is read from the image as 'T →0'. kB / NA subscripts (B, A) kept inline as in the text layer since no Unicode subscript capital exists; Cv/Cp written with real subscripts. '◁' is the example end-marker glyph."
+}

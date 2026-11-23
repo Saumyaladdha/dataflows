@@ -1,0 +1,114 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "field vanish (become zero) if  velocity and magnetic field are parallel or anti-parallel. The force acts in a (sideways) direction perpendicular to both the velocity and the magnetic field. Its direction  is given by the screw rule or right hand rule  for vector (or cross) product as illustrated in Fig. 4.2.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [211, 362, 837, 643],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.2 The direction of the magnetic force acting on a charged particle. (a) The force on a positively charged particle with velocity v and making an angle θ with the magnetic field B is given by the right-hand rule. (b) A moving charged particle q is deflected in an opposite sense to –q in the presence of magnetic field."
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "(iii) The magnetic force is zero if  charge is not moving (as then |v|= 0).  Only a moving charge feels the magnetic force.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The expression for the magnetic force helps us to define the unit of the magnetic field, if one takes q, F and v, all to be unity in the force equation F = q [ v × B] =q v B sin θ n̂ ,  where θ is the angle between v and B [see  Fig. 4.2 (a)]. The magnitude of magnetic field B is 1 SI unit, when the force acting on a unit charge (1 C), moving perpendicular to B with a speed 1m/s, is one newton.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Dimensionally, we have [B] = [F/qv] and the unit of B are Newton second / (coulomb metre).  This unit is called tesla (T) named after Nikola Tesla (1856 – 1943). Tesla is a rather large unit. A smaller  unit (non-SI) called gauss (=10⁻⁴ tesla) is also often used. The earth’s magnetic field is about 3.6 × 10⁻⁵ T.",
+      "bold_terms": [],
+      "italic_terms": ["tesla", "gauss"]
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "4.2.3  Magnetic force on a current-carrying conductor"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We can extend the analysis for force due to magnetic field on a single moving charge to a straight rod carrying current. Consider a rod of a uniform cross-sectional area A and length l. We shall assume one kind of mobile carriers as in a conductor (here electrons). Let the number density of these mobile charge carriers in it be n. Then the total number of mobile charge carriers in it is nlA. For a steady current I in this conducting rod, we may assume that each mobile carrier has an average drift velocity vd (see Chapter 3). In the presence of an external magnetic field B, the force on these carriers is:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1469, 853, 1507],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where q is the value of the charge on  a carrier.  Now nq vd is the current density j and |(nq vd)|A is the current I (see Chapter 3 for the discussion of current and current density). Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1604, 1534, 1674],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where l is a vector of magnitude l, the length of the rod, and with a direction identical to the current I. Note that the current I is not a vector. In the last step leading to Eq. (4.4), we have transferred the vector sign from  j to l.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Equation (4.4) holds for a straight rod. In this equation, B is the external magnetic field. It is not the field produced by the current-carrying rod. If the wire has an arbitrary shape we can calculate the Lorentz force on it by considering it as a collection of linear strips dlⱼ and summing",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1933, 788, 2000],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "This summation can be converted to an integral in most cases.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "110",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-sentence (continuation of item (ii) of the list of force properties from the previous page); previous_page_last_block was null so this is judged from the text alone. Drift velocity is printed as bold v with italic subscript d; Unicode has no subscript d, so it is written 'vd' as in the text layer. Three display equations (F = (nlA)q vd × B; Eq. 4.4; the summation F = Σj Idlj × B) deferred to A2S. Bold single-letter vectors (F, v, B, j, l, n̂) and italic scalar symbols excluded from bold/italic terms per brief."
+}

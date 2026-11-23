@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Now, consider a different surface, which has the same boundary. This is a pot like surface [Fig. 8.1(b)] which nowhere touches the current, but has its bottom between the capacitor plates; its mouth is the circular loop mentioned above. Another such surface is shaped like a tiffin box (without the lid) [Fig. 8.1(c)]. On applying Ampere’s circuital law to such surfaces with the same perimeter, we find that the left hand side of Eq. (8.1) has not changed but the right hand side is zero and not µ₀i, since no current passes through the surface of Fig. 8.1(b) and (c). So we have a contradiction; calculated one way, there is a magnetic field at a point P; calculated another way, the magnetic field at P is zero.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["same", "zero", "not", "no", "contradiction"]
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1194, 289, 1482, 1264],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 8.1 A parallel plate capacitor C, as part of a circuit through which a time dependent current i (t) flows,  (a) a loop of radius r, to determine magnetic field at a point P on the loop; (b) a pot-shaped surface passing through the interior between the capacitor plates with the loop shown in (a) as its rim; (c) a tiffin-shaped surface with the circular loop as its rim and a flat circular bottom S between the capacitor plates. The arrows show uniform electric field between the capacitor plates."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Since the contradiction arises from our use of Ampere’s circuital law, this law must be missing something. The missing term must be such that one gets the same magnetic field at point P,  no matter what surface is used.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We can actually guess the missing term by looking carefully at Fig. 8.1(c). Is there anything passing through the surface S between the plates of the capacitor? Yes, of course, the electric field! If the plates of the capacitor have an area A, and a total charge Q, the magnitude of the electric field E between the plates is (Q/A)/ε₀ (see Eq. 2.41). The field is perpendicular to the surface S of Fig. 8.1(c). It has the same magnitude over the area A of the capacitor plates, and vanishes outside it. So what is the electric flux ΦE through the surface S ? Using Gauss’s law, it is",
+      "bold_terms": [],
+      "italic_terms": ["between", "electric"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [213, 1085, 1166, 1164],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Now if the charge Q on the capacitor plates changes with time, there is a current i = (dQ/dt), so that using Eq. (8.3), we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [213, 1264, 534, 1346],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "This implies that for consistency,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [213, 1417, 1166, 1485],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "This is the missing term in Ampere’s circuital law. If we generalise this law by adding to the total current carried by conductors through the surface, another term which is ε₀ times the rate of change of electric flux through the same surface, the total has the same value of current i for all surfaces. If this is done, there is no contradiction in the value of B obtained anywhere using the generalised Ampere’s law. B at the point P is non-zero no matter which surface is used for calculating it. B at a point P outside the plates [Fig. 8.1(a)] is the same as at a point M just inside, as it should be. The current carried by conductors due to flow of charges is called conduction current. The current, given by Eq. (8.4), is a new term, and is due to changing electric field (or electric displacement, an old term still used sometimes). It is, therefore, called displacement current or Maxwell’s displacement current. Figure 8.2 shows the electric and magnetic fields inside the parallel plate capacitor discussed above.",
+      "bold_terms": [],
+      "italic_terms": ["total", "conduction current", "displacement", "displacement current"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The generalisation made by Maxwell then is the following. The source of a magnetic field is not just the conduction electric current due to flowing",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["just"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electromagnetic Waves",
+    "271",
+    "2022-23"
+  ],
+  "note": "Figure 8.1 (a)-(c) and its caption sit in the right side column; placed after block 1, which first references it. previous_page_last_block is null although page is 3; page opens with an indented new paragraph, so no continuation. The three displayed equations (8.3), unnumbered dΦE/dt, and (8.4) are deferred to A2S."
+}

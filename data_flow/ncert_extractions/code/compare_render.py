@@ -56,9 +56,17 @@ def browser():
 def print_html(html_path, pdf_out):
     """chapter-exact.html -> PDF, one page per `.sheet` (fonts and CDN images loaded)."""
     url = "file:///" + os.path.abspath(html_path).replace("\\", "/")
-    subprocess.run([browser(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-                    "--virtual-time-budget=30000", f"--print-to-pdf={pdf_out}", url],
-                   capture_output=True, timeout=300)
+    # Every installed browser in turn: an Edge that stops printing headless (2026-10-30: it
+    # wrote nothing even for a one-line page) must not stop the page check while Chrome works.
+    for b in [x for x in _BROWSERS if os.path.exists(x)] or [browser()]:
+        try:
+            subprocess.run([b, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
+                            "--virtual-time-budget=30000", f"--print-to-pdf={pdf_out}", url],
+                           capture_output=True, timeout=300)
+        except (OSError, subprocess.TimeoutExpired):
+            continue
+        if os.path.exists(pdf_out):
+            break
     if not os.path.exists(pdf_out):
         raise SystemExit(f"headless print produced nothing for {html_path}")
 
@@ -82,17 +90,53 @@ def page_diff(a_pix, b_pix):
     return float(np.abs(a - b).mean())
 
 
-def collisions(page):
-    lines = [l["bbox"] for blk in page.get_text("dict")["blocks"] for l in blk.get("lines", [])
-             if "".join(s["text"] for s in l["spans"]).strip()]
-    n = 0
+def collision_pairs(page):
+    """Every pair of rendered text lines drawn over each other, as (line, line) dicts."""
+    # A typeset formula's own pieces are not text over text: KaTeX sets a script or a row's
+    # parts as separate runs the text layer reads as lines (PHY11O ch05 p010's `(p_y)_initial`
+    # against its row), placed by KaTeX itself. Two lines BOTH in KaTeX's faces are skipped; a
+    # formula over prose still counts.
+    def _tex(l):
+        return all((s.get("font") or "").startswith("KaTeX") for s in l["spans"]
+                   if (s.get("text") or "").strip())
+    raw = [l for blk in page.get_text("dict")["blocks"] for l in blk.get("lines", [])
+           if "".join(s["text"] for s in l["spans"]).strip()]
+
+    # A big bracket's box is not its ink: KaTeX sets `\left( ... \right)` in its Size faces,
+    # whose glyph boxes stand far above and below the bracket drawn (PHY11L ch11 p006's
+    # `(1/m)` boxed 36pt tall and "collided" with the clear line above). A line is measured by
+    # its other spans when it has any.
+    def _box(l):
+        keep = [s["bbox"] for s in l["spans"] if (s.get("text") or "").strip()
+                and not (s.get("font") or "").startswith("KaTeX_Size")]
+        if not keep:
+            return l["bbox"]
+        return [min(b[0] for b in keep), min(b[1] for b in keep),
+                max(b[2] for b in keep), max(b[3] for b in keep)]
+    lines = [_box(l) for l in raw]
+    tex = [_tex(l) for l in raw]
+    out = []
     for i in range(len(lines)):
         for j in range(i + 1, len(lines)):
+            if tex[i] and tex[j]:
+                continue
             a, b = lines[i], lines[j]
+            # Overprinted, not merely touching: a line carrying a subscript or a superscript
+            # has a box 3-5pt taller than its pitch, so consecutive lines of PHY11L ch12 p006's
+            # justified prose "collided" while printing cleanly. Half the shorter line's height
+            # is text drawn over text.
             if (min(a[2], b[2]) - max(a[0], b[0]) > 20
-                    and min(a[3], b[3]) - max(a[1], b[1]) > 3):
-                n += 1
-    return n
+                    and min(a[3], b[3]) - max(a[1], b[1])
+                    > max(3, 0.5 * min(a[3] - a[1], b[3] - b[1]))):
+                out.append(tuple(
+                    {"text": "".join(s["text"] for s in raw[k]["spans"]).strip()[:80],
+                     "bbox": [round(v, 1) for v in raw[k]["bbox"]],
+                     "size": round(raw[k]["spans"][0]["size"], 1)} for k in (i, j)))
+    return out
+
+
+def collisions(page):
+    return len(collision_pairs(page))
 
 
 def side_by_side(a_pix, b_pix, out_path):
@@ -123,7 +167,7 @@ def compare(cid, pages=None, dpi=60, out_dir=None):
     tmp = os.path.join(tempfile.mkdtemp(prefix="cmp_"), "render.pdf")
     print_html(os.path.join(cdir, "chapter-exact.html"), tmp)
     book, render = fitz.open(pdf), fitz.open(tmp)
-    rows = []
+    rows, overlaps = [], {}
     n = min(len(book), len(render))
     for i in range(n):
         if pages and (i + 1) not in pages:
@@ -131,7 +175,10 @@ def compare(cid, pages=None, dpi=60, out_dir=None):
         a = book[i].get_pixmap(dpi=dpi)
         b = render[i].get_pixmap(dpi=dpi)
         side_by_side(a, b, os.path.join(out_dir, f"p{i + 1:02d}.png"))
-        rows.append((i + 1, round(page_diff(a, b), 1), collisions(render[i])))
+        pairs = collision_pairs(render[i])
+        if pairs:
+            overlaps[i + 1] = pairs
+        rows.append((i + 1, round(page_diff(a, b), 1), len(pairs)))
     # A contact sheet of every pair, small, for a one-look review.
     thumbs = sorted(glob.glob(os.path.join(out_dir, "p[0-9][0-9].png")))
     if thumbs:
@@ -148,6 +195,14 @@ def compare(cid, pages=None, dpi=60, out_dir=None):
         sheet.save(os.path.join(out_dir, "contact.png"))
     if len(book) != len(render):
         print(f"  compare   WARNING book has {len(book)} pages, render {len(render)} sheets")
+    # THE OVERLAP REPORT: every pair of lines the render draws over each other, by page -- the
+    # test `test_render_overlap.py` holds each chapter to its recorded count.
+    if not pages:
+        with open(os.path.join(out_dir, "overlaps.json"), "w", encoding="utf-8") as fh:
+            json.dump({"chapter_id": cid, "pages": len(render), "book_pages": len(book),
+                       "total": sum(len(v) for v in overlaps.values()),
+                       "by_page": {f"p{k:02d}": v for k, v in sorted(overlaps.items())}},
+                      fh, ensure_ascii=False, indent=1)
     return sorted(rows, key=lambda r: (-r[1], -r[2])), out_dir
 
 

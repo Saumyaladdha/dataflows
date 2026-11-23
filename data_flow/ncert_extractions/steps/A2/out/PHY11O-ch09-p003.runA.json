@@ -1,0 +1,83 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Robert Hooke\n(1635 – 1703 A.D.)\nRobert Hooke was born on July 18, 1635 in Freshwater, Isle of Wight. He was one of the most brilliant and versatile seventeenth century English scientists. He attended Oxford University but never graduated. Yet he was an extremely talented inventor, instrument-maker and building designer. He assisted Robert Boyle in the construction of Boylean air pump. In 1662, he was appointed as Curator of Experiments to the newly founded Royal Society. In 1665, he became Professor of Geometry in Gresham College where he carried out his astronomical observations. He built a Gregorian reflecting telescope; discovered the fifth star in the trapezium and an asterism in the constellation Orion; suggested that Jupiter rotates on its axis; plotted detailed sketches of Mars which were later used in the 19ᵗʰ century to determine the planet’s rate of rotation; stated the inverse square law to describe planetary motion, which Newton modified later etc. He was elected Fellow of Royal Society and also served as the Society’s Secretary from 1667 to 1682. In his series of observations presented in Micrographia, he suggested wave theory of light and first used the word ‘cell’ in a biological context as a result of his studies of cork.\nRobert Hooke is best known to physicists for his discovery of law of elasticity: Ut tensio, sic vis (This is a Latin expression and it means as the distortion, so the force). This law laid the basis for studies of stress and strain and for understanding the elastic materials.",
+      "continues_from_previous": false,
+      "bold_terms": ["Ut tensio, sic vis"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "As a result of applied tangential force, there is a relative displacement ∆x between opposite faces of the cylinder as shown in the Fig. 9.2(b). The strain so produced is known as shearing strain and it is defined as the ratio of relative displacement of the faces ∆x to the length of the cylinder L.",
+      "continues_from_previous": false,
+      "bold_terms": ["shearing strain"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [161, 1160, 768, 1240],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "where θ is the angular displacement of the cylinder from the vertical (original position of the cylinder). Usually θ is very small, tan θ is nearly equal to angle θ, (if θ = 10°, for example, there is only 1% difference between θ and tan θ).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "It can also be visualised, when a book is pressed with the hand and pushed horizontally, as shown in Fig. 9.2 (c).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [846, 1004, 1453, 1044],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In Fig. 9.2 (d), a solid sphere placed in the fluid under high pressure is compressed uniformly on all sides. The force applied by the fluid acts in perpendicular direction at each point of the surface and the body is said to be under hydraulic compression. This leads to decrease in its volume without any change of its geometrical shape.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The body develops internal restoring forces that are equal and opposite to the forces applied by the fluid (the body restores its original shape and size when taken out from the fluid). The internal restoring force per unit area in this case",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [167, 1483, 1453, 1856],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 9.2 (a) A cylindrical body under tensile stress elongates by ∆L (b) Shearing stress on a cylinder deforming it by an angle θ (c) A body subjected to shearing stress (d) A solid body under a stress normal to the surface at every point (hydraulic stress). The volumetric strain is ∆V/V, but there is no change in shape."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF SOLIDS",
+    "237",
+    "2022-23"
+  ],
+  "note": "Robert Hooke biography box at top of page; its portrait is decorative and omitted. Equations (9.3) and (9.4) deferred as equation blocks. Box line-break hyphen 'astronomi-/cal' joined as 'astronomical'."
+}

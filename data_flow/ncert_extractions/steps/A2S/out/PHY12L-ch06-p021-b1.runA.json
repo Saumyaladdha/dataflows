@@ -1,0 +1,42 @@
+{
+  "kind": "table",
+  "header": [
+    "Quantity",
+    "Symbol",
+    "Units",
+    "Dimensions",
+    "Equations"
+  ],
+  "rows": [
+    [
+      "Magnetic Flux",
+      "$\\Phi_B$",
+      "Wb (weber)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-1}}]$",
+      "$\\Phi_B = \\mathbf{B} \\cdot \\mathbf{A}$"
+    ],
+    [
+      "EMF",
+      "$\\varepsilon$",
+      "V (volt)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-3}\\,A^{-1}}]$",
+      "$\\varepsilon = -\\mathrm{d}(N\\Phi_B)/\\mathrm{d}t$"
+    ],
+    [
+      "Mutual Inductance",
+      "$M$",
+      "H (henry)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-2}}]$",
+      "$\\varepsilon_1 = -M_{12}\\left(\\mathrm{d}I_2/\\mathrm{d}t\\right)$"
+    ],
+    [
+      "Self Inductance",
+      "$L$",
+      "H (henry)",
+      "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-2}}]$",
+      "$\\varepsilon = -L\\left(\\mathrm{d}I/\\mathrm{d}t\\right)$"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "text_layer null; transcribed from the crop image. Math cells written as inline LaTeX. Excluded content outside target_box_in_crop: the running header 'Physics' above the table and the 'POINTS TO PONDER' heading below it."
+}

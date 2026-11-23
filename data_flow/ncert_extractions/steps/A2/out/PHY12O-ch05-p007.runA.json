@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 5.2 A short bar magnet placed with its axis at 30° with an external field of 800 G experiences a torque of 0.016 Nm. (a) What is the magnetic moment of the magnet? (b) What is the work done in moving it from its most stable to most unstable position? (c) The bar magnet is replaced by a solenoid of cross-sectional area 2 × 10⁻⁴ m² and 1000 turns, but of the same magnetic moment. Determine the current flowing through the solenoid.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 5.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Solution\n(a) From Eq. (5.3), τ = m B sin θ, θ = 30°, hence sinθ =1/2.\nThus, 0.016 = m × (800 × 10⁻⁴ T) × (1/2)\nm = 160 × 2/800 = 0.40 A m²\n(b) From Eq. (5.6), the most stable position is θ = 0° and the most unstable position is θ = 180°. Work done is given by",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [259, 800, 872, 885],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "(c) From Eq. (4.30), mₛ = NIA. From part (a), mₛ = 0.40 A m²\n0.40 = 1000 × I × 2 × 10⁻⁴\nI = 0.40 × 10⁴/(1000 × 2) = 2A",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 5.3\n(a) What happens if a bar magnet is cut into two pieces: (i) transverse to its length, (ii) along its length?\n(b) A magnetised needle in a uniform magnetic field experiences a torque but no net force. An iron nail near a bar magnet, however, experiences a force of attraction in addition to a torque. Why?\n(c) Must every magnetic configuration have a north pole and a south pole? What about the field due to a toroid?\n(d) Two identical looking iron bars A and B are given, one of which is definitely known to be magnetised. (We do not know which one.) How would one ascertain whether or not both are magnetised? If only one is magnetised, how does one ascertain which one? [Use nothing else but the bars A and B.]",
+      "bold_terms": ["Example 5.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Solution\n(a) In either case, one gets two magnets, each with a north and south pole.\n(b) No force if the field is uniform. The iron nail experiences a non-uniform field due to the bar magnet. There is induced magnetic moment in the nail, therefore, it experiences both force and torque. The net force is attractive because the induced south pole (say) in the nail is closer to the north pole of magnet than induced north pole.\n(c) Not necessarily. True only if the source of the field has a net non-zero magnetic moment. This is not so for a toroid or even for a straight infinite conductor.\n(d) Try to bring different ends of the bars closer. A repulsive force in some situation establishes that both are magnetised. If it is always attractive, then one of them is not magnetised. In a bar magnet the intensity of the magnetic field is the strongest at the two ends (poles) and weakest at the central region. This fact may be used to determine whether A or B is the magnet. In this case, to see which",
+      "continues_on_next": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Magnetism and Matter",
+    "179",
+    "EXAMPLE 5.2",
+    "EXAMPLE 5.3",
+    "2022-23"
+  ],
+  "note": "Page opens with Example 5.2 (no continuation from previous page). The two-line work-done equation (W = Um(θ = 180°) − Um(θ = 0°) = 2 m B = 2 × 0.40 × 800 × 10⁻⁴ = 0.064 J) is deferred as needs_special because the text layer scrambles its subscripts. Example 5.3's solution (d) continues on the next page. 'EXAMPLE 5.2'/'EXAMPLE 5.3' are the vertical side-tab labels."
+}

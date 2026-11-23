@@ -1,0 +1,42 @@
+{
+  "kind": "table",
+  "header": [
+    "",
+    "Electrostatics",
+    "Magnetism"
+  ],
+  "rows": [
+    [
+      "",
+      "$1/\\varepsilon_0$",
+      "$\\mu_0$"
+    ],
+    [
+      "Dipole moment",
+      "$\\mathbf{p}$",
+      "$\\mathbf{m}$"
+    ],
+    [
+      "Equatorial Field for a short dipole",
+      "$-\\mathbf{p}/4\\pi\\varepsilon_0 r^3$",
+      "$-\\mu_0\\,\\mathbf{m}\\,/\\,4\\pi\\,r^3$"
+    ],
+    [
+      "Axial Field for a short dipole",
+      "$2\\mathbf{p}/4\\pi\\varepsilon_0 r^3$",
+      "$\\mu_0\\,2\\mathbf{m}\\,/\\,4\\pi\\,r^3$"
+    ],
+    [
+      "External Field: torque",
+      "$\\mathbf{p} \\times \\mathbf{E}$",
+      "$\\mathbf{m} \\times \\mathbf{B}$"
+    ],
+    [
+      "External Field: Energy",
+      "$-\\mathbf{p}\\cdot\\mathbf{E}$",
+      "$-\\mathbf{m}\\cdot\\mathbf{B}$"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Table title printed above the header row: \"TABLE 5.1 THE DIPOLE ANALOGY\" (schema has no caption field, so recorded here). Header's first cell and the first data row's first cell are blank as printed. Math cells given in LaTeX; bold vectors as \\mathbf. Excluded from transcription (outside target box): the running-text paragraph above the table and the Example 5.2 box below it."
+}

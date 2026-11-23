@@ -1,0 +1,38 @@
+{
+  "spec": {
+    "title": "A plane of area A in a uniform magnetic field B, area vector A at angle theta to B",
+    "width": 357,
+    "height": 391,
+    "draw": [
+      {"kind": "line", "from": [12, 255.5], "to": [272, 377.7], "arrow": "end"},
+      {"kind": "line", "from": [12, 224], "to": [272, 346.2], "arrow": "end"},
+      {"kind": "line", "from": [12, 192.5], "to": [132.6, 249.18]},
+      {"kind": "line", "from": [151, 257.83], "to": [272, 314.7], "arrow": "end"},
+      {"kind": "line", "from": [12, 162.5], "to": [114.5, 210.68]},
+      {"kind": "line", "from": [151, 227.83], "to": [272, 284.7], "arrow": "end"},
+      {"kind": "line", "from": [12, 132.5], "to": [114.5, 180.68]},
+      {"kind": "line", "from": [151, 197.83], "to": [272, 254.7], "arrow": "end"},
+      {"kind": "line", "from": [12, 102], "to": [114.5, 150.18]},
+      {"kind": "line", "from": [151, 167.33], "to": [272, 224.2], "arrow": "end"},
+      {"kind": "line", "from": [12, 72], "to": [114.5, 120.18]},
+      {"kind": "line", "from": [151, 137.33], "to": [272, 194.2], "arrow": "end"},
+      {"kind": "line", "from": [12, 42], "to": [114.5, 90.18]},
+      {"kind": "line", "from": [142.3, 103.25], "to": [272, 164.2], "arrow": "end"},
+      {"kind": "line", "from": [12, 12], "to": [272, 134.2], "arrow": "end"},
+      {"kind": "polygon", "points": [[114.5, 223], [188.5, 330], [188.5, 170], [114.5, 63]]},
+      {"kind": "line", "from": [151, 197.83], "to": [315, 186.36], "arrow": "end"},
+      {"kind": "angle", "vertex": [151, 197.83], "r": 28, "from_deg": -4, "to_deg": 25.17},
+      {"kind": "label", "text": "θ", "italic": true, "at": [199, 208]},
+      {"kind": "label", "text": "B", "at": [288, 260]},
+      {"kind": "label", "text": "A", "at": [336, 187]}
+    ],
+    "angles_claimed": [
+      {"degrees": 29.2, "vertex": [151, 197.83], "ray_to": [315, 186.36], "measured_from": [272, 254.7]}
+    ],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "printed_text is empty; labels B, A and theta are read from the image. Field lines are printed in blue but drawn in default ink since the figure is not about colour. Field lines are hidden behind the plane from its left/top edge to the line where they pierce it (x=151), as printed. Theta has no printed value; drawn as about 29 degrees (field at 25.17 deg, area vector at -4 deg) measured from the print. All coordinates were taken from the PDF's own vector paths in the bbox (9 field-line paths, split where they pass behind the plane, with filled arrowheads; the plane outline; the area vector; the theta arc), so the drawing coincides with the print. The checker nevertheless reports only ~31% of the spec on the print: in diagnostic runs every variant without the 9 parallel field lines passed and field lines alone scored ~33% at any offset, so the checker does not see the printed field lines (probably filtered out as hatching). The field lines are what the figure is about and are kept; this needs a checker-side fix or a manual pass, not a spec change."
+}

@@ -1,0 +1,138 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution\n(i) Power = +2 dioptre.\n(ii) Here, we have f = +12 cm, R₁ = +10 cm, R₂ = –15 cm.\nRefractive index of air is taken as unity.\nWe use the lens formula of Eq. (9.22). The sign convention has to be applied for f, R₁ and R₂.\nSubstituting the values, we have",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [208, 532, 495, 607],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "This gives n = 1.5.\n(iii) For a glass lens in air, n₂ = 1.5, n₁ = 1, f = +20 cm. Hence, the lens formula gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [208, 713, 437, 788],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "For the same glass lens in water, n₂ = 1.5, n₁ = 1.33. Therefore,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [208, 836, 1081, 911],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Combining these two equations, we find f = + 78.2 cm.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "9.5.4 Combination of thin lenses in contact"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Consider two lenses A and B of focal length f₁ and f₂ placed in contact with each other. Let the object be placed at a point O beyond the focus of the first lens A (Fig. 9.19). The first lens produces an image at I₁. Since image I₁ is real, it serves as a virtual object for the second lens B, producing the final image at I. It must, however, be borne in mind that formation of image by the first lens is presumed only to facilitate determination of the position of the final image. In fact, the direction of rays emerging from the first lens gets modified in accordance with the angle at which they strike the second lens. Since the lenses are thin, we assume the optical centres of the lenses to be coincident. Let this central point be denoted by P.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [868, 1113, 1448, 1331],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.19 Image formation by a combination of two thin lenses in contact."
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "For the image formed by the first lens A, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1603, 1129, 1683],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "For the image formed by the second lens B, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1731, 1129, 1811],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Adding Eqs. (9.27) and (9.28), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1858, 1129, 1944],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "If the two lens-system is regarded as equivalent to a single lens of focal length f, we have",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "237",
+    "EXAMPLE 9.7",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with the Solution part of the Example 9.7 box, which began on the previous page; previous_page_last_block was null, so first_block_continues_from_previous=true is judged from the box layout. The Example 9.7 box is split around its three displayed equations (deferred as needs_special). Page ends mid-sentence before the combined-focal-length equation."
+}

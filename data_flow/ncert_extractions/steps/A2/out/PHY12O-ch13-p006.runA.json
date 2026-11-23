@@ -1,0 +1,85 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the nuclear mass M is found to be always less than this. For example, let us consider ¹⁶₈O ; a nucleus which has 8 neutrons and 8 protons. We have",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Mass of 8 neutrons = 8 × 1.00866 u\nMass of 8 protons = 8 × 1.00727 u\nMass of 8 electrons = 8 × 0.00055 u",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Therefore the expected mass of ¹⁶₈O nucleus\n= 8 × 2.01593 u = 16.12744 u.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The atomic mass of ¹⁶₈O found from mass spectroscopy experiments is seen to be 15.99493 u. Substracting the mass of 8 electrons (8 × 0.00055 u) from this, we get the experimental mass of ¹⁶₈O nucleus to be 15.99053 u.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Thus, we find that the mass of the ¹⁶₈O nucleus is less than the total mass of its constituents by 0.13691u. The difference in mass of a nucleus and its constituents, ∆M, is called the mass defect, and is given by",
+      "bold_terms": [],
+      "italic_terms": ["mass defect"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [220, 885, 1180, 935],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "What is the meaning of the mass defect? It is here that Einstein’s equivalence of mass and energy plays a role. Since the mass of the oxygen nucleus is less that the sum of the masses of its constituents (8 protons and 8 neutrons, in the unbound state), the equivalent energy of the oxygen nucleus is less than that of the sum of the equivalent energies of its constituents. If one wants to break the oxygen nucleus into 8 protons and 8 neutrons, this extra energy ∆M c², has to supplied. This energy required Eb is related to the mass defect by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [220, 1245, 1180, 1292],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 13.3 Find the energy equivalent of one atomic mass unit, first in Joules and then in MeV. Using this, express the mass defect of ¹⁶₈O in MeV/c².\nSolution\n1u = 1.6605 × 10⁻²⁷ kg\nTo convert it into energy units, we multiply it by c² and find that\nenergy equivalent = 1.6605 × 10⁻²⁷ × (2.9979 × 10⁸)² kg m²/s²\n= 1.4924 × 10⁻¹⁰ J\n= (1.4924×10⁻¹⁰)/(1.602×10⁻¹⁹) eV\n= 0.9315 × 10⁹ eV\n= 931.5 MeV\nor, 1u = 931.5 MeV/c²\nFor ¹⁶₈O, ∆M = 0.13691 u = 0.13691×931.5 MeV/c²\n= 127.5 MeV/c²\nThe energy needed to separate ¹⁶₈O into its constituents is thus 127.5 MeV/c².",
+      "bold_terms": ["Example 13.3", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "If a certain number of neutrons and protons are brought together to form a nucleus of a certain charge and mass, an energy Eb will be released",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Nuclei",
+    "443",
+    "EXAMPLE 13.3",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 6; the page plainly opens mid-sentence ('the nuclear mass M is found ...'), so first_block_continues_from_previous is true. 'Eb' is E with a subscript b as printed; Unicode has no subscript b, so it is written 'Eb'. The fraction in Example 13.3 is written inline as (1.4924×10⁻¹⁰)/(1.602×10⁻¹⁹) eV. The vertical side tab 'EXAMPLE 13.3' is furniture. The reprint stamp on this page reads 2022-23."
+}

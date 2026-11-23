@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 7.11 Show that in the free oscillations of an LC circuit, the sum of energies stored in the capacitor and the inductor is constant in time.\nSolution Let q₀ be the initial charge on a capacitor. Let the charged capacitor be connected to an inductor of inductance L. As you have studied in Section 7.8, this LC circuit will sustain an oscillation  with frquency",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 7.11", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 571, 451, 647],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "At an instant t, charge q on the capacitor and the current i are given by:\nq (t) = q₀ cos ω t\ni (t)  =  – q₀ ω sin ω t\nEnergy stored in the capacitor at time t is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 859, 653, 933],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Energy stored in the inductor at time t is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 995, 609, 1245],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Sum of energies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1305, 609, 1481],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "This sum is constant in time as qₒ and C, both are time-independent. Note that it is equal to the initial energy of the capacitor. Why it is so? Think!",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "7.9 TRANSFORMERS"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "For many purposes, it is necessary to change (or transform) an alternating voltage from one to another of greater or smaller value. This is done with a device called transformer using the principle of mutual induction.",
+      "bold_terms": [],
+      "italic_terms": ["transformer"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "A transformer consists of two sets of coils, insulated from each other. They are wound on a soft-iron core, either one on top of the other as in Fig. 7.20(a) or on separate limbs of the core as in Fig. 7.20(b). One of the coils called the primary coil has Nₚ turns. The other coil is called the secondary coil; it has Nₛ turns. Often the primary coil is the input coil and the secondary coil is the output coil of the transformer.",
+      "bold_terms": [],
+      "italic_terms": ["primary coil", "secondary coil"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Alternating Current",
+    "EXAMPLE 7.11",
+    "259",
+    "2022-23"
+  ],
+  "note": "Example 7.11 box split into box text blocks around its four displayed equations (deferred as needs_special). 'EXAMPLE 7.11' removed is the vertical side tab beside the box, not the bold 'Example 7.11' lead-in kept in block 1. 'frquency' is the page's own misprint, kept. The final remark prints q with subscript o (qₒ), as on the page."
+}

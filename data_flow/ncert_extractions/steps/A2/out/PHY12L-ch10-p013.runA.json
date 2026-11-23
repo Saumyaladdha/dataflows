@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "observations. However, the finite resolution of our eye or of optical instruments such as telescopes or microscopes is limited due to the phenomenon of diffraction. Indeed the colours that you see when a CD is viewed is due to diffraction effects. We will now discuss the phenomenon of diffraction.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "10.6.1 The single slit"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In the discussion of Young’s experiment, we stated that a single narrow slit acts as a new source from which light spreads out. Even before Young, early experimenters – including Newton – had noticed that light spreads out from narrow holes and slits. It seems to turn around corners and enter regions where we would expect a shadow. These effects, known as diffraction, can only be properly understood using wave ideas. After all, you are hardly surprised to hear sound waves from someone talking around a corner!",
+      "bold_terms": [],
+      "italic_terms": ["diffraction"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "When the double slit in Young’s experiment is replaced by a single narrow slit (illuminated by a monochromatic source), a broad pattern with a central bright region is seen. On both sides, there are alternate dark and bright regions, the intensity becoming weaker away from the centre (Fig. 10.15). To understand this, go to Fig. 10.14, which shows a parallel beam of light falling normally on a single slit LN of width a. The diffracted light goes on to meet a screen. The midpoint of the slit is M.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [763, 806, 1378, 1177],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.14 The geometry of path differences for diffraction by a single slit."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "A straight line through M perpendicular to the slit plane meets the screen at C. We want the intensity at any point P on the screen. As before, straight lines joining P to the different points L,M,N, etc., can be treated as parallel, making an angle θ with the normal MC.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The basic idea is to divide the slit into much smaller parts, and add their contributions at P with the proper phase differences. We are treating different parts of the wavefront at the slit as secondary sources. Because the incoming wavefront is parallel to the plane of the slit, these sources are in phase.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "It is observed that the intensity has a central maximum at θ = 0 and other secondary maxima at θ ≈ (n+1/2) λ/a, which go on becoming weaker and weaker with increasing n. The minima (zero intensity) are at θ ≈ nλ/a, n = ±1, ±2, ±3, ....",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The photograph and intensity pattern corresponding to it is shown in Fig. 10.15.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [954, 1330, 1442, 1802],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.15 Intensity distribution and photograph of fringes due to diffraction at single slit."
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "There has been prolonged discussion about difference between intereference and diffraction among",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "267",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although this is page 13; the page visibly opens mid-sentence with 'observations.', so first_block_continues_from_previous is set true. Text layer renders θ as 'q', λ as 'l' and ≈ as 'l'; the image symbols θ, λ, ≈ were written. Figures 10.14 and 10.15 (right column) deferred; captions placed after the paragraphs that sit beside them. 'intereference' is a misprint on the page, kept as printed."
+}

@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "international usage in scientific, technical, industrial and commercial work. Because SI units used decimal system, conversions within the system are quite simple and convenient. We shall follow the SI units in this book.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In SI, there are seven base units as given in Table 2.1. Besides the seven base units, there are two more units that are defined for (a) plane angle dθ as the ratio of length of arc ds to the radius r and (b) solid angle dΩ as the ratio of the intercepted area dA of the spherical surface, described about the apex O as the centre, to the square of its radius r, as shown in Fig. 2.1(a) and (b) respectively. The unit for plane angle is radian with the symbol rad and the unit for the solid angle is steradian with the symbol sr. Both these are dimensionless quantities.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1075, 212, 1423, 646],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 2.1 Description of (a) plane angle dθ and (b) solid angle dΩ."
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "Table 2.1 SI Base Quantities and Units*"
+    },
+    {
+      "n": 6,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [204, 758, 1521, 1871],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "* The values mentioned here need not be remembered or asked in a test. They are given here only to indicate the extent of accuracy to which they are measured. With progress in technology, the measuring techniques get improved leading to measurements with greater precision. The definitions of base units are revised to keep up with this progress.",
+      "bold_terms": [],
+      "italic_terms": ["The values mentioned here need not be remembered or asked in a test. They are given here only to indicate the extent of accuracy to which they are measured. With progress in technology, the measuring techniques get improved leading to measurements with greater precision. The definitions of base units are revised to keep up with this progress."]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "UNITS AND MEASUREMENT",
+    "17",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but page 2 visibly opens mid-sentence ('international usage in scientific...'), so the first block is marked as continuing from page 1. Table 2.1 (with its superscript exponents such as 10⁻³⁴, 10⁻¹⁹, 10²³) and Fig. 2.1 are deferred to the special transcriber. Block 7 is the table's asterisk footnote, printed entirely in italics. The reprint stamp on this page reads 2022-23."
+}

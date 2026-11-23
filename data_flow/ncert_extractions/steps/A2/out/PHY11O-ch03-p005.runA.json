@@ -1,0 +1,131 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "is equal to the average speed.  This is not always the case, as you will see in the following example.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 3.1 A car is moving along a straight line, say OP in Fig. 3.1.  It moves from O to P in 18 s and returns from P to Q in 6.0 s.  What are the average velocity and average speed of the car in going (a) from O to P ? and (b) from O to P and back to Q ?",
+      "bold_terms": ["Example 3.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Answer (a)",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [207, 632, 763, 1041],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Thus, in this case the average speed is equal to the magnitude of the average velocity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(b) In this case,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [207, 1164, 812, 1510],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Thus, in this case the average speed is not equal to the magnitude of the average velocity. This happens because the motion here involves change in direction so that the path length is greater than the magnitude of displacement. This shows that speed is, in general, greater than the magnitude of the velocity.",
+      "bold_terms": ["speed is, in general, greater than the magnitude of the velocity"],
+      "italic_terms": ["not"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "If the car in Example 3.1 moves from O to P and comes back to O in the same time interval, average speed is 20 m/s but the average velocity is zero !",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "3.4  INSTANTANEOUS VELOCITY AND SPEED"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The average velocity tells us how fast an object has been moving over a given time interval but does not tell us how fast it moves at different instants of time during that interval.  For this, we define instantaneous velocity or simply velocity v at an instant t.",
+      "bold_terms": ["instantaneous velocity"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The velocity at an instant is defined as the limit of the average velocity as the time interval ∆t becomes infinitesimally small. In other words,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [915, 583, 1521, 768],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "where the symbol $\\lim_{\\Delta t \\to 0}$ stands for the operation of taking limit as ∆t→0 of the quantity on its right. In the language of calculus, the quantity on the right hand side of Eq. (3.3a) is the differential coefficient of x with respect to t and is denoted by $\\frac{dx}{dt}$ (see Appendix 3.1).  It is the rate of change of position with respect to time, at that instant.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "We can use Eq. (3.3a) for obtaining the value of velocity at an instant either graphically or numerically. Suppose that we want to obtain graphically the value of velocity at time t = 4 s (point P) for the motion of the car represented in Fig. 3.3. The figure has been redrawn in Fig. 3.6 choosing different scales to facilitate the",
+      "continues_on_next": true,
+      "bold_terms": ["graphically", "numerically"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [948, 1368, 1461, 1810],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "figure_caption",
+      "text": "Fig. 3.6 Determining velocity from position-time graph.  Velocity at t = 4 s is the slope of the tangent to the graph at that instant.",
+      "bold_terms": ["Fig. 3.6"],
+      "italic_terms": ["Determining velocity from position-time graph.  Velocity at t = 4 s is the slope of the tangent to the graph at that instant."]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MOTION IN A STRAIGHT LINE",
+    "43",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('is equal to the average speed.'), so first block is marked as continuing. The page's prose ends mid-sentence in the right column ('...to facilitate the'), before Fig. 3.6 and its caption, so block 15 continues on the next page and last_block_continues_on_next is true. Inline lim and dx/dt in block 14 are written as LaTeX since they are stacked expressions; display equations (Answer (a), (b), Eq. 3.3a/3.3b) deferred."
+}

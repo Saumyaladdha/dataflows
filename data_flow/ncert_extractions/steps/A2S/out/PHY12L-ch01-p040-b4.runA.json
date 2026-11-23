@@ -1,0 +1,22 @@
+{
+  "kind": "table",
+  "header": [
+    "Physical quantity",
+    "Symbol",
+    "Dimensions",
+    "Unit",
+    "Remarks"
+  ],
+  "rows": [
+    ["Vector area element", "ΔS", "[L²]", "m²", "ΔS = ΔS n̂"],
+    ["Electric field", "E", "[MLT⁻³A⁻¹]", "V m⁻¹", ""],
+    ["Electric flux", "ϕ", "[ML³ T⁻³A⁻¹]", "V m", "Δϕ = E·ΔS"],
+    ["Dipole moment", "p", "[LTA]", "C m", "Vector directed from negative to positive charge"],
+    ["Charge density:", "", "", "", ""],
+    ["linear", "λ", "[L⁻¹ TA]", "C m⁻¹", "Charge/length"],
+    ["surface", "σ", "[L⁻² TA]", "C m⁻²", "Charge/area"],
+    ["volume", "ρ", "[L⁻³ TA]", "C m⁻³", "Charge/volume"]
+  ],
+  "repeated_header": false,
+  "note": "Superscripts written as Unicode superscript characters. Bold vector symbols (S in ΔS, E, p, n̂) lose their bold face in plain text. 'Charge density:' is a group heading row with the empty cells left blank; Electric field has no printed remark. Excluded content outside target_box_in_crop: the preceding blue box text about the field outside the shell and the 'POINTS TO PONDER' heading below."
+}

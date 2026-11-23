@@ -1,0 +1,162 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Answer Here h = 1000 m and ρ = 1.03 × 10³ kg m⁻³.",
+      "continues_from_previous": false,
+      "bold_terms": [
+        "Answer"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "(a) From Eq. (10.6), absolute pressure",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        205,
+        308,
+        775,
+        472
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "(b) Gauge pressure is P − Pₐ = ρgh = Pg",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        205,
+        505,
+        765,
+        610
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(c) The pressure outside the submarine is P = Pₐ + ρgh and the pressure inside it is Pₐ. Hence, the net pressure acting on the window is gauge pressure, Pg = ρgh. Since the area of the window is A = 0.04 m², the force acting on it is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        210,
+        800,
+        765,
+        858
+      ],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "10.2.4 Hydraulic Machines"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Let us now consider what happens when we change the pressure on a fluid contained in a vessel. Consider a horizontal cylinder with a piston and three vertical tubes at different points [Fig. 10.6 (a)]. The pressure in the horizontal cylinder is indicated by the height of liquid column in the vertical tubes. It is necessarily the same in all. If we push the piston, the fluid level rises in all the tubes, again reaching the same level in each one of them.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Archemedes’ Principle\nFluid appears to provide partial support to the objects placed in it. When a body is wholly or partially immersed in a fluid at rest, the fluid exerts pressure on the surface of the body in contact with the fluid. The pressure is greater on lower surfaces of the body than on the upper surfaces as pressure in a fluid increases with depth. The resultant of all the forces is an upward force called buoyant force. Suppose that a cylindrical body is immersed in the fluid. The upward force on the bottom of the body is more than the downward force on its top. The fluid exerts a resultant upward force or buoyant force on the body equal to (P₂– P₁) × A (Fig. 10.3). We have seen in equation 10.4 that (P₂-P₁)A = ρghA. Now, hA is the volume of the solid and ρhA is the weight of an equivaliant volume of the fluid. (P₂-P₁)A = mg. Thus, the upward force exerted is equal to the weight of the displaced fluid.\nThe result holds true irrespective of the shape of the object and here cylindrical object is considered only for convenience. This is Archimedes’ principle. For totally immersed objects the volume of the fluid displaced by the object is equal to its own volume. If the density of the immersed object is more than that of the fluid, the object will sink as the weight of the body is more than the upward thrust. If the density of the object is less than that of the fluid, it floats in the fluid partially submerged. To calculate the volume submerged, suppose the total volume of the object is Vₛ and a part Vₚ of it is submerged in the fluid. Then, the upward force which is the weight of the displaced fluid is ρfgVₚ, which must equal the weight of the body;",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        505,
+        1852,
+        1240,
+        1895
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "The apparent weight of the floating body is zero.\nThis principle can be summarised as; ‘the loss of weight of a body submerged (partially or fully) in a fluid is equal to the weight of the fluid displaced’.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        834,
+        235,
+        1470,
+        450
+      ],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig 10.6 (a) Whenever external pressure is applied on any part of a fluid in a vessel, it is equally transmitted in all directions."
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "This indicates that when the pressure on the cylinder was increased, it was distributed uniformly throughout. We can say whenever external pressure is applied on any part of a fluid contained in a vessel, it is transmitted undiminished and equally in all directions. This is another form of the Pascal’s law and it has many applications in daily life.",
+      "continues_from_previous": false,
+      "bold_terms": [
+        "whenever external pressure is applied on any part of a fluid contained in a vessel, it is transmitted undiminished and equally in all directions. This is another form of the Pascal’s law and it has many applications in daily life."
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "A number of devices, such as hydraulic lift and hydraulic brakes, are based on the Pascal’s law. In these devices, fluids are used for transmitting pressure. In a hydraulic lift, as shown in Fig. 10.6 (b), two pistons are separated by the space filled with a liquid. A piston of small cross-section A₁ is used to exert a force F₁ directly on the liquid. The pressure P = F₁/A₁ is transmitted throughout the liquid to the larger cylinder attached with a larger piston of area A₂, which results in an upward force of P × A₂. Therefore, the piston is capable of supporting a large force (large weight of, say a car, or a truck,",
+      "continues_from_previous": false,
+      "continues_on_next": true,
+      "bold_terms": [
+        "hydraulic lift",
+        "hydraulic brakes"
+      ],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "255",
+    "2022-23"
+  ],
+  "note": "Page opens with the Answer of a worked example begun on the previous page (previous_page_last_block was null, so the Answer is treated as a fresh block). The end-of-example triangle marker was omitted. The full-width 'Archemedes’ Principle' box printed at the foot of the page is placed after the left-column prose so that the right column's paragraph, which runs onto the next page mid-sentence ('...say a car, or a truck,'), is the last block. Subscripts g and f (Pg, ρf) have no Unicode subscript character and are written as plain letters; the image prints them as subscripts. Inline stacked fraction F₁ over A₁ written as F₁/A₁. Book misspellings 'Archemedes’' and 'equivaliant' kept as printed. Equation runs in the Answer (a), (b), (c) deferred to A2S. The inline expression in the box (rho_s g V_s = rho_f g V_p or rho_s/rho_f = V_p/V_s) is deferred to A2S as its own equation block, splitting the box into blocks n=10 and n=12, because its subscripted letter symbols cannot match the flattened text layer."
+}

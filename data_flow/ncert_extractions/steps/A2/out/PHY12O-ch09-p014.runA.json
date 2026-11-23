@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [184, 292, 877, 888],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.15 Prisms designed to bend rays by 90° and 180° or to invert image without changing its size make use of total internal reflection.",
+      "bold_terms": ["FIGURE 9.15"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "(ii) Diamond: Diamonds are known for their spectacular brilliance.  Their brilliance is mainly due to the total internal reflection of light inside them. The critical angle for diamond-air interface (≅ 24.4°) is very small, therefore once light enters a diamond, it is very likely to undergo total internal reflection inside it. Diamonds found in nature rarely exhibit the brilliance for which they are known. It is the technical skill of a diamond cutter which makes diamonds to sparkle so brilliantly.  By cutting the diamond suitably, multiple total internal reflections can be made to occur.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["Diamond"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "(iii)Prism: Prisms designed to bend light by 90° or by 180° make use of total internal reflection [Fig. 9.15(a) and (b)]. Such a prism is also used to invert images without changing their size [Fig. 9.15(c)].",
+      "bold_terms": [],
+      "italic_terms": ["Prism"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In the first two cases, the critical angle ic for the material of the prism must be less than 45°. We see from Table 9.1 that this is true for both crown glass and dense flint glass.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(iv) Optical fibres: Nowadays optical fibres are extensively used for transmitting audio and video signals through long distances. Optical fibres too make use of the phenomenon of total internal reflection. Optical fibres are fabricated with high quality composite glass/quartz fibres. Each fibre consists of a core and cladding. The refractive index of the material of the core is higher than that of the cladding.",
+      "bold_terms": [],
+      "italic_terms": ["Optical fibres"]
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [184, 1402, 839, 1625],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.16 Light undergoes successive total internal reflections as it moves through an optical fibre.",
+      "bold_terms": ["FIGURE 9.16"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "When a signal in the form of light is directed at one end of the fibre at a suitable angle, it undergoes repeated total internal reflections along the length of the fibre and finally comes out at the other end (Fig. 9.16). Since light undergoes total internal reflection at each stage, there is no appreciable loss in the intensity of the light signal. Optical fibres are fabricated such that light reflected at one side of inner surface strikes the other at an angle larger than the critical angle. Even if the fibre is bent, light can easily travel along its length. Thus, an optical fibre can be used to act as an optical pipe.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "A bundle of optical fibres can be put to several uses. Optical fibres are extensively used for transmitting and receiving electrical signals which are converted to light by suitable transducers. Obviously, optical fibres can also be used for transmission of optical signals. For example, these are used as a ‘light pipe’ to facilitate visual examination of internal organs like esophagus, stomach and intestines. You might have seen a commonly",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "322",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 14; the page opens with list item (ii) of a list begun on the previous page, so no mid-sentence continuation is flagged. Block n=5 writes the critical angle symbol as 'ic' because the page prints italic i with subscript c and Unicode has no subscript c. Figure-internal labels (45°, 90°, A, B, A′, B′, Low n, High n) are left to the figure transcriber. Watermark '© NCERT not to be republished' ignored."
+}

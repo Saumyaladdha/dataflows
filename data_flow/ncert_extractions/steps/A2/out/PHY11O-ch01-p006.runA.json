@@ -1,0 +1,55 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [394, 217, 1534, 1262],
+      "text": "",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "of physical laws? We shall now discuss the nature of fundamental forces and the laws that govern the diverse phenomena of the physical world.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "1.4  FUNDAMENTAL FORCES IN NATURE*"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "* Sections 1.4 and 1.5 contain several ideas that you may not grasp fully in your first reading. However, we advise you to read them carefully to develop a feel for some basic aspects of  physics. These are some of the areas which continue to occupy the physicists today.",
+      "bold_terms": [],
+      "italic_terms": ["Sections 1.4 and 1.5 contain several ideas that you may not grasp fully in your first reading. However, we advise you to read them carefully to develop a feel for some basic aspects of  physics. These are some of the areas which continue to occupy the physicists today."]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We all have an intuitive notion of force. In our experience, force is needed to push, carry or throw objects, deform or break them.  We also experience the impact of forces on us, like when a moving object hits us or we are in a merry-go-round. Going from this intuitive notion to the proper scientific concept of force is not a trivial matter. Early thinkers like Aristotle had wrong ideas about it.  The correct notion of force was arrived at by Isaac Newton in his famous laws of motion. He also gave an explicit form for the force for gravitational attraction between two bodies. We shall learn these matters in subsequent chapters.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "In the macroscopic world, besides the gravitational force, we encounter several kinds of forces: muscular force, contact forces between bodies, friction (which is also a contact force parallel to the surfaces in contact), the forces exerted by compressed or elongated springs and taut strings and ropes (tension), the force of buoyancy and viscous force when solids are in",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "6",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Block 1 is the table of physicists (Name / Major contribution/discovery / Country of Origin) printed at the top of the page with its own header row; deferred whole to A2S. Its caption is not on this page, so it may belong to a table begun on the previous page. Block 2 (\"of physical laws? ...\") clearly continues a sentence from the previous page (previous_page_last_block was null in the input, so judged from the page itself); it is not the first block in reading order because the table sits above it, hence first_block_continues_from_previous=false with continues_from_previous=true on block 2. Block 4 is the italic footnote to the asterisked heading 1.4, printed at the page foot; it is placed directly after the heading it annotates so that the mid-sentence prose paragraph (block 6) remains the page's last block for the continuation join. The reprint stamp on this page reads 2022-23 (not 2024-25)."
+}

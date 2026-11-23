@@ -1,0 +1,15 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "Notes"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Reprint 2025-26"
+  ],
+  "note": "Blank 'Notes' page at the end of the chapter file (back matter, not chapter content): the only printed text is the 'Notes' heading and the 'Reprint 2025-26' stamp, plus the '© NCERT not to be republished' watermark. The previous attempt returned zero blocks and failed the schema, so the printed 'Notes' heading is kept as the single heading block; downstream should treat this page as back matter and drop it."
+}

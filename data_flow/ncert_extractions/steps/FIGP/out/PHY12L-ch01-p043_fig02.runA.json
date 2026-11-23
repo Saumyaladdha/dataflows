@@ -1,0 +1,24 @@
+{
+  "spec": {
+    "title": "A square sheet of side 10 cm with a point charge 5 cm above its centre",
+    "width": 550,
+    "height": 470,
+    "draw": [
+      {"kind": "polygon", "points": [[12, 39], [385, 39], [503, 381], [132, 381]]},
+      {"kind": "line", "from": [263, 212], "to": [263, 451], "width": 2},
+      {"kind": "dot", "centre": [263, 451], "r": 7},
+      {"kind": "label", "text": "5 cm", "at": [302, 426]},
+      {"kind": "line", "from": [140, 18], "to": [12, 18], "arrow": "end"},
+      {"kind": "line", "from": [245, 18], "to": [385, 18], "arrow": "end"},
+      {"kind": "label", "text": "10 cm", "at": [198, 18]},
+      {"kind": "line", "from": [462, 160.5], "to": [418, 37], "arrow": "end"},
+      {"kind": "line", "from": [501, 270], "to": [540, 380], "arrow": "end"},
+      {"kind": "label", "text": "10 cm", "at": [482, 212]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "The sheet is printed as a square in perspective (a parallelogram) with a blue gradient wash; the wash is decorative and is drawn as an outline. The right-hand 10 cm label is printed rotated along the slanted dimension arrow; it is placed at the arrow's midpoint gap."
+}

@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "1. Electronic communication refers to the faithful transfer of information or message (available in the form of electrical voltage and current) from one point to another point.\n2. Transmitter, transmission channel and receiver are three basic units of a communication system.\n3. Two important forms of communication system are: Analog and Digital. The information to be transmitted is generally in continuous waveform for the former while for the latter it has only discrete or quantised levels.\n4. Every message signal occupies a range of frequencies. The bandwidth of a message signal refers to the band of frequencies, which are necessary for satisfactory transmission of the information contained in the signal. Similarly, any practical communication system permits transmission of a range of frequencies only, which is referred to as the bandwidth of the system.\n5. Low frequencies cannot be transmitted to long distances. Therefore, they are superimposed on a high frequency carrier signal by a process known as modulation.\n6. In modulation, some characteristic of the carrier signal like amplitude, frequency or phase varies in accordance with the modulating or message signal. Correspondingly, they are called Amplitude Modulated (AM), Frequency Modulated (FM) or Phase Modulated (PM) waves.\n7. Pulse modulation could be classified as: Pulse Amplitude Modulation (PAM), Pulse Duration Modulation (PDM) or Pulse Width Modulation (PWM) and Pulse Position Modulation (PPM).\n8. For transmission over long distances, signals are radiated into space using devices called antennas. The radiated signals propagate as electromagnetic waves and the mode of propagation is influenced by the presence of the earth and its atmosphere. Near the surface of the earth, electromagnetic waves propagate as surface waves. Surface wave propagation is useful up to a few MHz frequencies.\n9. Long distance communication between two points on the earth is achieved through reflection of electromagnetic waves by ionosphere. Such waves are called sky waves. Sky wave propagation takes place up to frequency of about 30 MHz. Above this frequency, electromagnetic waves essentially propagate as space waves. Space waves are used for line-of-sight communication and satellite communication.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [240, 1615, 1145, 1800],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "12. Amplitude modulated waves can be produced by application of the message signal and the carrier wave to a non-linear device, followed by a band pass filter.\n13. AM detection, which is the process of recovering the modulating signal from an AM waveform, is carried out using a rectifier and an envelope detector.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Communication System",
+    "529"
+  ],
+  "note": "Whole page is the chapter-end SUMMARY box (items 1-13). Summary items 10 and 11 are deferred together as one needs_special region (block n=3): item 10 contains the radical sqrt(2Rh_T) and subscript-T symbols h_T, d_T that the text layer scrambles, and item 11 contains (omega_c - omega_m), omega_c and (omega_c + omega_m) whose minus sign is not visibly printed in the image and is mangled in the text layer. No 2024-25 reprint stamp is printed on this page or present in its text layer. Item 13 ends a complete sentence at the bottom of the box; the summary may continue on the next page as a separate item."
+}

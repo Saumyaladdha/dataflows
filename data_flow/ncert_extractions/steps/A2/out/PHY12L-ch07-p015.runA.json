@@ -1,0 +1,92 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 289, 1172, 427],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The average power over a cycle is given by the average of the two terms in R.H.S. of Eq. (7.29). It is only the second term which is time-dependent. Its average is zero (the positive half of the cosine cancels the negative half). Therefore,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 599, 1172, 745],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "This can also be written as,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 810, 1172, 853],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "So, the average power dissipated depends not only on the voltage and current but also on the cosine of the phase angle φ between them. The quantity cosφ is called the power factor. Let us discuss the following cases:",
+      "bold_terms": [],
+      "italic_terms": ["power factor"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Case (i) Resistive circuit: If the circuit contains only pure R, it is called resistive. In that case φ = 0, cos φ = 1. There is maximum power dissipation.",
+      "bold_terms": ["Case (i)"],
+      "italic_terms": ["Resistive circuit", "resistive"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Case (ii) Purely inductive or capacitive circuit: If the circuit contains only an inductor or capacitor, we know that the phase difference between voltage and current is π/2. Therefore, cos φ = 0, and no power is dissipated even though a current is flowing in the circuit. This current is sometimes referred to as wattless current.",
+      "bold_terms": ["Case (ii)"],
+      "italic_terms": ["Purely inductive or capacitive circuit", "wattless current"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Case (iii) LCR series circuit: In an LCR series circuit, power dissipated is given by Eq. (7.30) where φ = tan⁻¹ (Xc – XL )/ R. So,  φ may be non-zero  in a RL or RC or RCL circuit. Even in such cases, power is dissipated only in the resistor.",
+      "bold_terms": ["Case (iii)"],
+      "italic_terms": ["LCR series circuit"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Case (iv) Power dissipated at resonance in LCR circuit: At resonance Xc – XL= 0, and φ = 0. Therefore, cosφ = 1 and P = I²Z = I² R. That is, maximum power is dissipated in a circuit (through R) at resonance.",
+      "bold_terms": ["Case (iv)"],
+      "italic_terms": ["Power dissipated at resonance in LCR circuit"]
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 7.7 (a) For circuits used for transporting electric power, a low power factor implies large power loss in transmission. Explain.\n(b) Power factor can often be improved by the use of a capacitor of appropriate capacitance in the circuit. Explain.\nSolution (a) We know that P = I V cosφ where cosφ is the power factor. To supply a given power at a given voltage, if cosφ is small, we have to increase current accordingly. But this will lead to large power loss (I²R) in transmission.\n(b)Suppose in a circuit, current I lags the voltage by an angle φ. Then power factor cosφ =R/Z.\nWe can improve the power factor (tending to 1) by making Z tend to R. Let us understand, with the help of a phasor diagram (Fig. 7.15)",
+      "continues_on_next": true,
+      "bold_terms": ["Example 7.7", "Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Alternating Current",
+    "191",
+    "EXAMPLE 7.7",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block was null although this is page 15, so continuation of the opening equation (7.29) from page 14 could not be judged; set false. Equations (7.29), 7.30(a), 7.30(b) deferred to A2S. X_c and X_L are printed with subscript c and L, which have no standard Unicode subscript form; written as Xc / XL as in the text layer. Example 7.7 box continues on the next page (ends at 'phasor diagram (Fig. 7.15)'). The page uses the italic symbol phi; text layer's φ was kept."
+}

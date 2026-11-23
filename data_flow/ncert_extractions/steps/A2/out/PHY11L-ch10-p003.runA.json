@@ -1,0 +1,127 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [304, 206, 945, 494],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 10.2 Pressure versus temperature of a low density gas kept at constant volume."
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1005, 206, 1619, 500],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 10.3 A plot of pressure versus temperature and extrapolation of lines for low density gases indicates the same absolute zero temperature."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "relationship. Notice that since PV = constant and V/T = constant for a given quantity of gas, then PV/T should also be a constant. This relationship is known as ideal gas law. It can be written in a more general form that applies not just to a given quantity of a single gas but to any quantity of any low-density gas and is known as ideal-gas equation:",
+      "continues_from_previous": true,
+      "bold_terms": ["ideal-gas equation"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [348, 943, 937, 1052],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where, µ is the number of moles in the sample of gas and R is called universal gas constant:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [337, 1117, 608, 1150],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "In Eq. 10.2, we have learnt that the pressure and volume are directly proportional to temperature : PV ∝ T. This relationship allows a gas to be used to measure temperature in a constant volume gas thermometer. Holding the volume of a gas constant, it gives P ∝T. Thus, with a constant-volume gas thermometer, temperature is read in terms of pressure. A plot of pressure versus temperature gives a straight line in this case, as shown in Fig. 10.2.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "However, measurements on real gases deviate from the values predicted by the ideal gas law at low temperature. But the relationship is linear over a large temperature range, and it looks as though the pressure might reach zero with decreasing temperature if the gas continued to be a gas. The absolute minimum temperature for an ideal gas, therefore, inferred by extrapolating the straight line to the axis, as in Fig. 10.3.  This temperature is found to be – 273.15 °C and is designated as absolute zero. Absolute zero is the foundation of the Kelvin temperature scale or absolute scale temperature",
+      "continues_on_next": true,
+      "bold_terms": ["absolute zero"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "named after the British scientist Lord Kelvin. On this scale, – 273.15 °C is taken as the zero point, that is 0 K (Fig. 10.4).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [994, 837, 1619, 1304],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 10.4 Comparision of the Kelvin, Celsius and Fahrenheit temperature scales."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The size of unit in Kelvin and Celsius temperature scales is the same.  So, temperature on these scales are related by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1032, 1505, 1621, 1543],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "heading",
+      "text": "10.5  THERMAL EXPANSION"
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "You may have observed that sometimes sealed bottles with metallic lids are so tightly screwed that one has to put the lid in hot water for some time to open it. This would allow the metallic lid to expand, thereby loosening it to unscrew easily. In case of liquids, you may have observed that mercury in a thermometer rises, when the thermometer is put in slightly warm water. If we take out the thermometer from the warm",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "204",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "Two-column page. The left column's last paragraph ('...absolute scale temperature') continues at the top of the right column ('named after the British scientist Lord Kelvin...'), so the two halves are blocks n=10 and n=11, linked by continues_on_next/continues_from_previous. Page opens mid-sentence ('relationship.') although previous_page_last_block is null. Displayed equations (PV/T = µR / or PV = µRT (10.2); R = 8.31 J mol⁻¹ K⁻¹; T = t_C + 273.15 (10.3)) deferred as needs_special. 'Comparision' in Fig. 10.4 caption is the book's own spelling."
+}

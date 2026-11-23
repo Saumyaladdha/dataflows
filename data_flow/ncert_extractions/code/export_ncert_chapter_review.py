@@ -52,7 +52,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import runner_core as rc  # noqa: E402
 import lib.pdf as lib_pdf  # noqa: E402
 
-_RUN_PRIORITY = {"adjudicated": 0, "retry2": 1, "retry1": 2, "runB": 3, "runA": 4}
+_RUN_PRIORITY = {"adjudicated": 0, "retry3": 1, "retry2": 2, "retry1": 3, "runB": 4, "runA": 5}
 
 # Same constants and growth rule as A2SPlugin.list_items (scripts/step_plugins.py) -- a figure's
 # caption sits in the white space below its artwork, not inside the recorded bbox, so the crop

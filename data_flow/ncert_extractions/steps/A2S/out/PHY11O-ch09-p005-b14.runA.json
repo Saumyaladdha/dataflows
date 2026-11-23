@@ -1,0 +1,23 @@
+{
+  "kind": "table",
+  "header": [
+    "Substance",
+    "Density $\\rho$ (kg m$^{-3}$)",
+    "Young’s modulus Y (10$^{9}$N m$^{-2}$)",
+    "Ultimate strength, $\\sigma_u$ (10$^{6}$ N m$^{-2}$)",
+    "Yield strength $\\sigma_y$ (10$^{6}$ N m$^{-2}$)"
+  ],
+  "rows": [
+    ["Aluminium", "2710", "70", "110", "95"],
+    ["Copper", "8890", "110", "400", "200"],
+    ["Iron (wrought)", "7800-7900", "190", "330", "170"],
+    ["Steel", "7860", "200", "400", "250"],
+    ["Glass$^{\\#}$", "2190", "65", "50", "—"],
+    ["Concrete", "2320", "30", "40", "—"],
+    ["Wood$^{\\#}$", "525", "13", "50", "—"],
+    ["Bone$^{\\#}$", "1900", "9.4", "170", "—"],
+    ["Polystyrene", "1050", "3", "48", "—"]
+  ],
+  "repeated_header": false,
+  "note": "Only the table grid inside target_box_in_crop is transcribed. Excluded as outside the box: the title line 'Table 9.1 Young’s moduli and yield strenghs of some material' above it (printed with the misspelling 'strenghs'), the footnote '# Substance tested under compression' below it, and the two prose columns above. Superscript # after Glass, Wood and Bone and the math in the header are written as inline LaTeX."
+}

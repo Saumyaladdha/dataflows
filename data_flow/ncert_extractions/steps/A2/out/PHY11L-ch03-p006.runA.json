@@ -1,0 +1,158 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "respectively. Using this method one can resolve a given vector into two component vectors along a set of two vectors – all the three lie in the same plane. It is convenient to resolve a general vector along the axes of a rectangular coordinate system using vectors of unit magnitude. These are called unit vectors that we discuss now. A unit vector is a vector of unit magnitude and points in a particular direction. It has no dimension and unit. It is used to specify a direction only. Unit vectors along the x-, y- and z-axes of a rectangular coordinate system are denoted by î, ĵ and k̂, respectively, as shown in Fig. 3.9(a).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Since these are unit vectors, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [437, 740, 934, 788],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "These unit vectors are perpendicular to each other. In this text, they are printed in bold face with a cap (^) to distinguish them from other vectors. Since we are dealing with motion in two dimensions in this chapter, we require use of only two unit vectors. If we multiply a unit vector, say n̂ by a scalar, the result is a vector λ = λn̂. In general, a vector A can be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [432, 1110, 934, 1150],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where n̂ is a unit vector along A.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "We can now resolve a vector A in terms of component vectors that lie along unit vectors î and ĵ. Consider a vector A that lies in x-y plane as shown in Fig. 3.9(b). We draw lines from the head of A perpendicular to the coordinate axes as in Fig. 3.9(b), and get vectors A₁ and A₂ such that A₁ + A₂ = A. Since A₁ is parallel to î and A₂ is parallel to ĵ, we have :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1096, 265, 1620, 308],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where Aₓ and Aᵧ are real numbers.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [983, 367, 1620, 416],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "This is represented in Fig. 3.9(c). The quantities Aₓ and Aᵧ are called x-, and y- components of the vector A. Note that Aₓ is itself not a vector, but Aₓ î is a vector, and so is Aᵧ ĵ. Using simple trigonometry, we can express Aₓ and Aᵧ in terms of the magnitude of A and the angle θ it makes with the x-axis :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1096, 702, 1620, 772],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "As is clear from Eq. (3.13), a component of a vector can be positive, negative or zero depending on the value of θ.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Now, we have two ways to specify a vector A in a plane. It can be specified by :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "list",
+      "text": "(i) its magnitude A and the direction θ it makes with the x-axis; or\n(ii) its components Aₓ and Aᵧ",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "If A and θ are given, Aₓ and Aᵧ can be obtained using Eq. (3.13). If Aₓ and Aᵧ are given, A and θ can be obtained as follows :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1096, 1177, 1620, 1258],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [983, 1274, 1620, 1339],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [983, 1361, 1620, 1442],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [324, 1490, 1469, 1874],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "figure_caption",
+      "text": "Fig. 3.9 (a) Unit vectors î , ĵ and k̂ lie along the x-, y-, and z-axes. (b) A vector A is resolved into its components Aₓ and Aᵧ along x-, and y- axes. (c) A₁ and A₂ expressed in terms of î and ĵ."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "32",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence with lowercase 'respectively.', so the first block is marked as continuing from the previous page. Equations (3.9)-(3.15) and the unnumbered Ax²+Ay² line are deferred as needs_special; their bboxes include the printed lead-in words 'Thus,', 'Or,' and 'And'. Unit-vector hats are written as î, ĵ, k̂, n̂ (the text layer garbles them as 'ɵi' etc.). Subscript y is written with U+1D67 (ᵧ) because Unicode has no Latin subscript y. Bold single-letter vectors (A, A₁, A₂, î, ĵ, k̂, n̂, λ) and italic scalar symbols are left out of bold_terms/italic_terms per the vector/scalar rule. Bboxes are in original image pixels (1825x2164)."
+}

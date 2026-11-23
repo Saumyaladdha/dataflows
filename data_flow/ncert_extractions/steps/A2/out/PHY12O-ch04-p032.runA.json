@@ -1,0 +1,92 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "charge (–e), if we had taken a particle with charge (+q), the angular momentum and magnetic moment would be in the same direction. The ratio",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 425, 1169, 507],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "is called the gyromagnetic ratio and is a constant. Its value is 8.8 × 10¹⁰ C /kg for an electron, which has been verified by experiments.",
+      "bold_terms": [],
+      "italic_terms": ["gyromagnetic ratio"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The fact that even at an atomic level there is a magnetic moment, confirms Ampere’s bold hypothesis of atomic magnetic moments. This according to Ampere, would help one to explain the magnetic properties of materials. Can one assign a value to this atomic dipole moment?  The answer is Yes. One can do so within the Bohr model. Bohr hypothesised that the angular momentum assumes a discrete set of values, namely,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 810, 1169, 888],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where n is a natural number, n = 1, 2, 3, .... and h is a constant named after Max Planck (Planck’s constant) with a value h = 6.626 × 10⁻³⁴ J s. This condition of discreteness is called the Bohr quantisation condition. We shall discuss it in detail in Chapter 12. Our aim here is merely to use it to calculate the elementary dipole moment. Take the value n = 1, we have from Eq. (4.34) that,",
+      "bold_terms": [],
+      "italic_terms": ["Bohr quantisation condition"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 1130, 1169, 1362],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where the subscript ‘min’ stands for minimum. This value is called the Bohr magneton.",
+      "bold_terms": [],
+      "italic_terms": ["Bohr magneton"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Any charge in uniform circular motion would have an associated magnetic moment given by an expression similar to Eq. (4.34). This dipole moment is labelled as the orbital magnetic moment. Hence, the subscript ‘l’ in µₗ. Besides the orbital moment, the electron has an intrinsic magnetic moment, which has the same numerical value as given in Eq. (4.37). It is called the spin magnetic moment. But we hasten to add that it is not as though the electron is spinning. The electron is an elementary particle and it does not have an axis to spin around like a top or our earth. Nevertheless, it does possess this intrinsic magnetic moment. The microscopic roots of magnetism in iron and other materials can be traced back to this intrinsic spin magnetic moment.",
+      "bold_terms": [],
+      "italic_terms": ["orbital magnetic moment", "intrinsic", "spin magnetic moment"]
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "4.11 THE MOVING COIL GALVANOMETER"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Currents and voltages in circuits have been discussed extensively in Chapters 3. But how do we measure them? How do we claim that current in a circuit is 1.5 A or the voltage drop across a resistor is 1.2 V? Figure 4.24 exhibits a very useful instrument for this purpose: the moving",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["moving"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "163",
+    "2022-23",
+    "Conversion of galvanometer into ammeter and voltmeter:",
+    "www.citycollegiate.com/galvanometer_XIIa.htm"
+  ],
+  "note": "Equations (4.35), (4.36) and (4.37) deferred to A2S. The margin weblink note ('Conversion of galvanometer into ammeter and voltmeter: www.citycollegiate.com/galvanometer_XIIa.htm') and the PHYSICS logo are treated as margin furniture. previous_page_last_block was null, but the page visibly starts mid-sentence ('charge (–e), if we had taken...'), so it is marked as a continuation."
+}

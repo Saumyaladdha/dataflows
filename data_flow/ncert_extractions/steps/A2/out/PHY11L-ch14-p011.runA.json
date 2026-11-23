@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [383, 200, 567, 416], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "then the wave function describing the disturbance in the medium is", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [362, 529, 940, 675], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "The principle of superposition is basic to the phenomenon of interference.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "For simplicity, consider two harmonic travelling waves on a stretched string, both with the same ω (angular frequency) and k (wave number), and, therefore, the same wavelength λ. Their wave speed will be identical. Let us further assume that their amplitudes are equal and they are both travelling in the positive direction of x-axis. The waves only differ in their initial phase. According to Eq. (14.2), the two waves are described by the functions:", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [324, 1118, 940, 1166], "text": ""},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [302, 1177, 940, 1226], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "The net displacement is then, by the principle of superposition, given by", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [324, 1318, 940, 1393], "text": ""},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [324, 1399, 940, 1544], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "where we have used the familiar trignometric identity for sin A + sin B. We then have", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [324, 1631, 940, 1723], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "Eq. (14.31) is also a harmonic travelling wave in the positive direction of x-axis, with the same frequency and wavelength. However, its initial phase angle is φ/2. The significant thing is that its amplitude is a function of the phase difference φ between the constituent two waves:", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "figure", "needs_special": true, "bbox": [1015, 205, 1598, 853], "text": ""},
+    {"n": 15, "kind": "figure_caption", "text": "Fig. 14.10 The resultant of two harmonic waves of equal amplitude and wavelength according to the principle of superposition. The amplitude of the resultant wave depends on the phase difference φ, which is zero for (a) and π for (b)"},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [988, 1123, 1620, 1166], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "For φ = 0, when the waves are in phase,", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [988, 1199, 1620, 1264], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "i.e., the resultant wave has amplitude 2a, the largest possible value for A. For φ = π, the waves are completely, out of phase and the resultant wave has zero displacement everywhere at all times", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [988, 1447, 1620, 1482], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "Eq. (14.33) refers to the so-called constructive interference of the two waves where the amplitudes add up in the resultant wave. Eq. (14.34) is the case of destructive intereference where the amplitudes subtract out in the resultant wave. Fig. 14.10 shows these two cases of interference of waves arising from the principle of superposition.", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "heading", "text": "14.6 REFLECTION OF WAVES"},
+    {"n": 23, "kind": "paragraph", "text": "So far we considered waves propagating in an unbounded medium. What happens if a pulse or a wave meets a boundary? If the boundary is rigid, the pulse or wave gets reflected. The", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "288",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block was null although this is page 11; the page opens mid-sentence with the list of wave functions y1 = f1(x–vt) ... yn = fn(x–vt) followed by 'then the wave function ...', so first block is judged a continuation. Block 13's sentence runs from the bottom of the left column to the top of the right column below Fig. 14.10; it is kept whole and the figure (n=14) and its caption (n=15) are placed after it. Block 7 (Eq. 14.28) includes the leading word 'and' printed on the equation line. Bboxes are in original image pixels (1825x2164). 'trignometric' and 'intereference' are the book's own spellings, kept as printed."
+}

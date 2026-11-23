@@ -1,0 +1,170 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Answer Let the particle with velocity v  be at point P  at some instant t. We want to calculate the angular momentum of the particle about an arbitrary point O.",
+      "continues_from_previous": false,
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [376, 371, 906, 715],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig 7.19"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The angular momentum is l = r × mv. Its magnitude is mvr sinθ, where θ is the angle between r and v as shown in Fig. 7.19. Although the particle changes position with time, the line of direction of v remains the same and hence OM = r sin θ. is a constant.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Further, the direction of l is perpendicular to the plane of r and v. It is into the page of the figure.This direction does not change with time.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Thus, l remains the same in magnitude and direction and is therefore conserved. Is there any external torque on the particle?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "7.8 EQUILIBRIUM OF A RIGID BODY"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We are now going to concentrate on the motion of rigid bodies rather than on the motion of general systems of particles.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "We shall recapitulate what effect the external forces have on a rigid body. (Henceforth we shall omit the adjective ‘external’ because unless stated otherwise, we shall deal with only external forces and torques.) The forces change the translational state of the motion of the rigid body, i.e. they change its total linear momentum in accordance with Eq. (7.17). But this is not the only effect the forces have. The total torque on the body may not vanish. Such a torque changes the rotational state of motion of the rigid body, i.e. it changes the total angular momentum of the body in accordance with Eq. (7.28 b).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "A rigid body is said to be in mechanical equilibrium, if both its linear momentum and angular momentum are not changing with time, or equivalently, the body has neither linear acceleration nor angular acceleration. This means",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "(1) the total force, i.e. the vector sum of the forces, on the rigid body is zero;",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1053, 365, 1626, 442],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "If the total force on the body is zero, then the total linear momentum of the body does not change with time. Eq. (7.30a) gives the condition for the translational equilibrium of the body.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "(2) The total torque, i.e. the vector sum of the torques on the rigid body is zero,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1053, 698, 1626, 775],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "If the total torque on the rigid body is zero, the total angular momentum of the body does not change with time. Eq. (7.30 b) gives the condition for the rotational equilibrium of the body.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "One may raise a question, whether the rotational equilibrium condition [Eq. 7.30(b)] remains valid, if the origin with respect to which the torques are taken is shifted. One can show that if the translational equilibrium condition [Eq. 7.30(a)] holds for a rigid body, then such a shift of origin does not matter, i.e. the rotational equilibrium condition is independent of the location of the origin about which the torques are taken. Example 7.7 gives a proof of this result in a special case of a couple, i.e. two forces acting on a rigid body in translational equilibrium. The generalisation of this result to n forces is left as an exercise.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Eq. (7.30a) and Eq. (7.30b), both, are vector equations. They are equivalent to three scalar equations each. Eq. (7.30a) corresponds to",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1036, 1571, 1626, 1648],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [982, 1653, 1626, 1691],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "Similarly, Eq. (7.30b) is equivalent to three scalar equations",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1036, 1806, 1626, 1882],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [982, 1887, 1626, 1964],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "158",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens with the 'Answer' of a worked example begun on the previous page (previous_page_last_block was null); it starts a new sentence, so not flagged as a mid-sentence continuation. The example's end marker (◀) after block 6 is decorative and omitted. Blocks 20 and 23 are the two inline-prose sentences 'where Fix, Fiy and Fiz are respectively the x, y and z components of the forces Fi.' and 'where τix, τiy and τiz are respectively the x, y and z components of the torque τi .' (text-layer spelling); they are deferred as needs_special because the subscripts y and z have no Unicode subscript form, and writing the flattened 'Fix' would misstate the notation. The page prints 'OM = r sin θ. is a constant.' and 'figure.This' as-is."
+}

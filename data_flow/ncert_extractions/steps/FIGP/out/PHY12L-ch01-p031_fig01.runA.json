@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "title": "A cube of side a in a uniform field along x, with outward normals n_L and n_R on its left and right faces",
+    "width": 624,
+    "height": 413,
+    "draw": [
+      {"kind": "line", "from": [135, 133], "to": [135, 391], "arrow": "end"},
+      {"kind": "line", "from": [135, 133], "to": [595, 133], "arrow": "end"},
+      {"kind": "line", "from": [135, 133], "to": [12, 13], "arrow": "end"},
+      {"kind": "line", "from": [238, 223], "to": [392, 223]},
+      {"kind": "line", "from": [238, 66], "to": [392, 66]},
+      {"kind": "line", "from": [238, 223], "to": [238, 66]},
+      {"kind": "line", "from": [392, 223], "to": [392, 66]},
+      {"kind": "line", "from": [317, 288], "to": [470, 288]},
+      {"kind": "line", "from": [470, 288], "to": [470, 133]},
+      {"kind": "line", "from": [317, 288], "to": [317, 133]},
+      {"kind": "line", "from": [238, 223], "to": [317, 288]},
+      {"kind": "line", "from": [392, 223], "to": [470, 288]},
+      {"kind": "line", "from": [238, 66], "to": [317, 133]},
+      {"kind": "line", "from": [392, 66], "to": [470, 133]},
+      {"kind": "line", "from": [238, 181], "to": [160, 181], "arrow": "end"},
+      {"kind": "line", "from": [440, 181], "to": [518, 181], "arrow": "end"},
+      {"kind": "label", "text": "y", "italic": true, "at": [125, 395]},
+      {"kind": "label", "text": "x", "italic": true, "at": [605, 133]},
+      {"kind": "label", "text": "z", "italic": true, "at": [40, 18]},
+      {"kind": "label", "text": "a", "italic": true, "at": [487, 211]},
+      {"kind": "label", "text": "a", "italic": true, "at": [222, 121]},
+      {"kind": "label", "text": "a", "italic": true, "at": [450, 93]},
+      {"kind": "label", "text": "a", "italic": true, "at": [320, 51]},
+      {"kind": "label", "text": "n̂", "sub": "L", "at": [152, 171]},
+      {"kind": "label", "text": "n̂", "sub": "R", "at": [540, 171]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Cube drawn as line art from the printed image; the blue gradient shading on the left and right faces is not reproduced. The normal labels are printed bold (n-hat with subscript L / R); no bold option exists, so they are drawn upright."
+}

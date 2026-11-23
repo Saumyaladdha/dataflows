@@ -1,0 +1,61 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "14.7  APPLICATION OF JUNCTION DIODE AS A RECTIFIER"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "From the V-I characteristic of a junction diode we see that it allows current to pass only when it is forward biased. So if an alternating voltage is applied across a diode the current flows only in that part of the cycle when the diode is forward biased. This property is used to rectify alternating voltages and the circuit used for this purpose is called a rectifier.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["to rectify", "rectifier"]
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [133, 522, 724, 1172],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 14.18 (a) Half-wave rectifier circuit, (b) Input ac voltage and output voltage waveforms from the rectifier circuit."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "If an alternating voltage is applied across a diode in series with a load, a pulsating voltage will appear across the load only during the half cycles of the ac input during which the diode is forward biased. Such rectifier circuit, as shown in Fig. 14.18, is called a half-wave rectifier. The secondary of a transformer supplies the desired ac voltage across terminals A and B. When the voltage at A is positive, the diode is forward biased and it conducts. When A is negative, the diode is reverse-biased and it does not conduct. The reverse saturation current of a diode is negligible and can be considered equal to zero for practical purposes. (The reverse breakdown voltage of the diode must be sufficiently higher than the peak ac voltage at the secondary of the transformer to protect the diode from reverse breakdown.)",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["half-wave rectifier"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Therefore, in the positive half-cycle of ac there is a current through the load resistor R_L and we get an output voltage, as shown in Fig. 14.18(b), whereas there is no current in the negative half-cycle. In the next positive half-cycle, again we get the output voltage. Thus, the output voltage, though still varying, is restricted to only one direction and is said to be rectified. Since the rectified output of this circuit is only for half of the input ac wave it is called as half-wave rectifier.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["half-cycle", "only one direction", "rectified", "half-wave rectifier"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The circuit using two diodes, shown in Fig. 14.19(a), gives output rectified voltage corresponding to both the positive as well as negative half of the ac cycle. Hence, it is known as full-wave rectifier. Here the p-side of the two diodes are connected to the ends of the secondary of the transformer. The n-side of the diodes are connected together and the output is taken between this common point of diodes and the midpoint of the secondary of the transformer. So for a full-wave rectifier the secondary of the transformer is provided with a centre tapping and so it is called centre-tap transformer. As can be seen from Fig.14.19(c) the voltage rectified by each diode is only half the total secondary voltage. Each diode rectifies only for half the cycle, but the two do so for alternate cycles. Thus, the output between their common terminals and the centre-tap of the transformer becomes a full-wave rectifier output. (Note that there is another circuit of full wave rectifier which does not need a centre-tap transformer but needs four diodes.) Suppose the input voltage to A",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["full-wave rectifier", "centre-tap transformer"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "338",
+    "Reprint 2025-26"
+  ],
+  "note": "Running header 'Physics', page number '338' and the 'Reprint 2025-26' stamp (this page prints 2025-26, not 2024-25) removed. Figure 14.18 (circuit (a) and waveforms (b)) deferred as one figure block; its caption is a separate figure_caption block. R_L written with an underscore for the printed subscript L (text layer flattens it to 'RL'). The italic 'V-I' in block 2 is a pair of scalar symbols and is not listed in italic_terms. Page ends mid-sentence ('Suppose the input voltage to A')."
+}

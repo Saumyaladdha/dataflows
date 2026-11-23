@@ -1,0 +1,19 @@
+{
+  "kind": "table",
+  "caption": "Table 10.3 Surface tension of some liquids at the temperatures indicated with the heats of the vaporisation",
+  "header": [
+    "Liquid",
+    "Temp (°C)",
+    "Surface Tension (N/m)",
+    "Heat of vaporisation (kJ/mol)"
+  ],
+  "rows": [
+    ["Helium", "–270", "0.000239", "0.115"],
+    ["Oxygen", "–183", "0.0132", "7.1"],
+    ["Ethanol", "20", "0.0227", "40.6"],
+    ["Water", "20", "0.0727", "44.16"],
+    ["Mercury", "20", "0.4355", "63.2"]
+  ],
+  "repeated_header": false,
+  "note": "Caption 'Table 10.3 ...' is inside the target box and is given in 'caption'. Header cells that wrap over two or three printed lines are joined with single spaces. Minus signs on -270 and -183 are printed as a dash glyph, copied as an en dash. Prose above and below the table and the left column text lie outside the target box and are excluded."
+}

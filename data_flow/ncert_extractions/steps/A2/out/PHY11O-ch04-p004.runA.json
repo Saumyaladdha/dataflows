@@ -1,0 +1,123 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "arranged head to tail, this graphical method is called the head-to-tail method. The two vectors and their resultant form three sides of a triangle, so this method is also known as triangle method of vector addition. If we find the resultant of B + A as in Fig. 4.4(c), the same vector R is obtained. Thus, vector addition is commutative:",
+      "continues_from_previous": true,
+      "bold_terms": ["head-to-tail method", "triangle method of vector addition", "commutative"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [440, 455, 940, 495],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The addition of vectors also obeys the associative law as illustrated in Fig. 4.4(d). The result of adding vectors A and B first and then adding vector C is the same as the result of adding B and C first and then adding vector A :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [440, 675, 940, 715],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "What is the result of adding two equal and opposite vectors ? Consider  two  vectors A and –A shown in Fig. 4.3(b). Their sum is A + (–A). Since the magnitudes of the two vectors are the same, but the directions are opposite, the resultant vector has zero magnitude and is represented by 0 called a null vector or a zero vector :",
+      "bold_terms": ["null vector", "zero vector"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [440, 995, 940, 1035],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Since the magnitude of a null vector is zero, its direction cannot be specified.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The null vector also results when we multiply a vector A by the number zero. The main properties of 0 are :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [440, 1225, 940, 1335],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "What is the physical meaning of a zero vector? Consider the position and displacement vectors in a plane as shown in Fig. 4.1(a). Now suppose that an object which is at P at time t, moves to P′ and then comes back to P. Then, what is its displacement? Since the initial and final positions coincide, the displacement is a “null vector”.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Subtraction of vectors can be defined in terms of addition of vectors. We define the difference of two vectors A and B as the sum of two vectors A and –B :",
+      "bold_terms": ["Subtraction of vectors"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1100, 630, 1630, 672],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "It is shown in Fig 4.5. The vector –B is added to vector A to get R₂ = (A – B). The vector R₁ = A + B is also shown in the same figure for comparison.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "We can also use the parallelogram method to find the sum of two vectors. Suppose we have two vectors A and B. To add these vectors, we bring their tails to a common origin O as shown in Fig. 4.6(a). Then we draw a line from the head of A parallel to B and another line from the head of B parallel to A to complete a parallelogram OQSP.  Now we join the point of the intersection of these two lines to the origin O. The resultant vector R is directed from the common origin O along  the diagonal (OS) of the parallelogram [Fig. 4.6(b)]. In Fig.4.6(c), the triangle law is used to obtain the resultant of A and B and we see that the two methods yield the same result. Thus, the two methods are equivalent.",
+      "bold_terms": ["parallelogram method"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [410, 1375, 1525, 1885],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure_caption",
+      "text": "Fig. 4.5 (a) Two vectors A and B, – B is also shown. (b) Subtracting vector B from vector A – the result is R₂. For comparison, addition of vectors A and B, i.e. R₁ is also shown."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "68",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 4; the page visibly opens mid-sentence ('arranged head to tail, ...'), so first block is marked as continuing. Bold single-letter vectors (A, B, R, 0, C) excluded from bold_terms per vector-notation rule; italic scalar t excluded from italic_terms. Equations (4.1)-(4.5) deferred to special transcriber; Fig. 4.5 artwork deferred, caption kept as its own block."
+}

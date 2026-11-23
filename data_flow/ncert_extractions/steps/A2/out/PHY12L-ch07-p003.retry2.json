@@ -1,0 +1,175 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "not mean that the average power consumed is zero and that there is no dissipation of electrical energy. As you know, Joule heating is given by i²R and depends on i² (which is always positive whether i is positive or negative) and not on i. Thus, there is Joule heating and dissipation of electrical energy when an ac current passes through a resistor.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "The instantaneous power dissipated in the resistor is",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    210,
+    572,
+    929,
+    616
+   ],
+   "text": ""
+  },
+  {
+   "n": 4,
+   "kind": "paragraph",
+   "text": "The average value of p over a cycle is*",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    210,
+    664,
+    929,
+    713
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "where the bar over a letter (here, p) denotes its average value and <......> denotes taking average of the quantity inside the bracket. Since, i²ₘ and R are constants,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    210,
+    832,
+    929,
+    877
+   ],
+   "text": ""
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "Using the trigonometric identity, sin² ωt = 1/2 (1– cos 2ωt), we have < sin² ωt > = (1/2) (1– < cos 2ωt >) and since < cos2ωt > = 0**, we have,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    210,
+    999,
+    443,
+    1075
+   ],
+   "text": ""
+  },
+  {
+   "n": 10,
+   "kind": "paragraph",
+   "text": "Thus,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    210,
+    1118,
+    929,
+    1204
+   ],
+   "text": ""
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "To express ac power in the same form as dc power (P = I²R), a special value of current is defined and used. It is called, root mean square (rms) or effective current (Fig. 7.3) and is denoted by Iᵣₘₛ or I.",
+   "bold_terms": [],
+   "italic_terms": [
+    "root mean square",
+    "effective current"
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    356,
+    1382,
+    778,
+    1717
+   ],
+   "text": ""
+  },
+  {
+   "n": 14,
+   "kind": "figure_caption",
+   "text": "FIGURE 7.3 The rms current I is related to the peak current iₘ by I = iₘ / √2 = 0.707 iₘ."
+  },
+  {
+   "n": 15,
+   "kind": "heading",
+   "text": "GEORGE WESTINGHOUSE (1846 – 1914)"
+  },
+  {
+   "n": 16,
+   "kind": "box",
+   "text": "George Westinghouse (1846 – 1914) A leading proponent of the use of alternating current over direct current. Thus, he came into conflict with Thomas Alva Edison, an advocate of direct current. Westinghouse was convinced that the technology of alternating current was the key to the electrical future. He founded the famous Company named after him and enlisted the services of Nicola Tesla and other inventors in the development of alternating current motors and apparatus for the transmission of high tension current, pioneering in large scale lighting.",
+   "bold_terms": [
+    "George Westinghouse (1846 – 1914)"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 17,
+   "kind": "paragraph",
+   "text": "* The average value of a function F (t) over a period T is given by $\\displaystyle \\langle F(t) \\rangle = \\frac{1}{T} \\int\\limits_{0}^{T} F(t)\\,\\mathrm{d}t$",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 19,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    162,
+    1955,
+    999,
+    2030
+   ],
+   "text": ""
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "Alternating Current",
+  "179",
+  "Reprint 2026-27"
+ ],
+ "note": "Page starts mid-sentence ('not mean that ...') although previous_page_last_block is null. Blocks 17-19 are the page's footnotes (* and **); the ** footnote is a pure equation and is deferred whole. Block 15 is the vertical side label of the Westinghouse biography box. The text layer writes w for ω in block 8; ω is transcribed from the image. Bboxes are in original 1700x2160 image pixels. | retry2: the * footnote's formula joined to its line as inline math, not a display block of its own."
+}

@@ -1,0 +1,58 @@
+{
+  "chapter": "PHY11-CH13",
+  "subtopics": [
+    {
+      "n": 1,
+      "name": "Periodic and oscillatory motion",
+      "from_heading": "13.1",
+      "passages": [
+        "PHY11L-CH13-P01"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "Period and frequency",
+      "from_heading": "13.2.1",
+      "passages": []
+    },
+    {
+      "n": 3,
+      "name": "Displacement in periodic motion",
+      "from_heading": "13.2.2",
+      "passages": []
+    },
+    {
+      "n": 4,
+      "name": "Simple harmonic motion: amplitude, phase and angular frequency",
+      "from_heading": "13.3",
+      "passages": []
+    },
+    {
+      "n": 5,
+      "name": "Simple harmonic motion and uniform circular motion",
+      "from_heading": "13.4",
+      "passages": []
+    },
+    {
+      "n": 6,
+      "name": "Velocity and acceleration in simple harmonic motion",
+      "from_heading": "13.5",
+      "passages": []
+    },
+    {
+      "n": 7,
+      "name": "Force law for simple harmonic motion",
+      "from_heading": "13.6",
+      "passages": [
+        "PHY11L-CH13-P02"
+      ]
+    },
+    {
+      "n": 8,
+      "name": "The simple pendulum",
+      "from_heading": "13.8",
+      "passages": []
+    }
+  ],
+  "note": "Input looks broken: only 2 passages for the whole chapter (P01 = chapter title, P02 = a 'section' that starts with Exercise 13.18 on the mercury U-tube), so the body text of 13.1-13.8 is not in any passage. The headings list also mixes in exercise questions (13.1-13.18) as headings, and heading 13.2 and 13.7 are missing. Subtopics are drawn from the real book headings; passage lists for 13.2.1-13.5 and 13.8 are empty because no passage covers them. Passage segmentation for this chapter should be rerun before A4."
+}

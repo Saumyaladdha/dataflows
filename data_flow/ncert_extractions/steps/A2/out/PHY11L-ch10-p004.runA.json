@@ -1,0 +1,113 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "water the level of mercury falls again. Similarly, in case of gases, a balloon partially inflated in a cool room may expand to full size when placed in warm water. On the other hand, a fully inflated balloon when immersed in cold water would start shrinking due to contraction of the air inside.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "It is our common experience that most substances expand on heating and contract on cooling. A change in the temperature of a body causes change in its dimensions. The increase in the dimensions of a body due to the increase in its temperature is called thermal expansion. The expansion in length is called linear expansion. The expansion in area is called area expansion. The expansion in volume is called volume expansion (Fig. 10.5).",
+      "bold_terms": ["linear expansion", "area expansion", "volume expansion"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [201, 842, 842, 1190],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 10.5 Thermal Expansion."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "If the substance is in the form of a long rod, then for small change in temperature, ∆T, the fractional change in length, ∆l/l, is directly proportional to ∆T.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [250, 1445, 842, 1526],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where α₁ is known as the coefficient of linear expansion (or linear expansivity) and is characteristic of the material of the rod. In Table 10.1, typical average values of the coefficient of linear expansion for some material in the temperature range 0 °C to 100 °C are given. From this Table, compare the value of α₁ for glass and copper. We find that copper expands about five times more than glass for the same rise in temperature. Normally, metals expand more and have relatively high values of α₁.",
+      "bold_terms": ["coefficient of linear expansion"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Table 10.1 Values of coefficient of linear expansion for some material"
+    },
+    {
+      "n": 9,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [918, 299, 1450, 654],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Similarly, we consider the fractional change in volume, ∆V/V, of a substance for temperature change ∆T and define the coefficient of volume expansion (or volume expansivity), αV as",
+      "bold_terms": ["coefficient of volume expansion (or volume expansivity)"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [929, 891, 1521, 972],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Here αV is also a characteristic of the substance but is not strictly a constant. It depends in general on temperature (Fig 10.6). It is seen that αV becomes constant only at a high temperature.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [956, 1244, 1428, 1624],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig. 10.6 Coefficient of volume expansion of copper as a function of temperature."
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Table 10.2 gives the values of coefficient of volume expansion of some common substances in the temperature range 0–100 °C. You can see that thermal expansion of these substances (solids and liquids) is rather small, with material,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "205",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null but the page plainly opens mid-sentence ('water the level of mercury falls again'), so the first block is flagged as a continuation. The linear-expansion coefficient's subscript prints as a 1-like glyph and is written α₁ throughout (text layer gives both 'α1' and 'αl'). αV is written with a plain V because Unicode has no subscript capital V. The image renders '100 C' with the degree sign faint/missing; the text layer has '100 °C' and that is kept. The Table 10.1 title is given as a caption block; Fig. 10.5's sub-labels and in-figure formulas are left to the figure transcriber."
+}

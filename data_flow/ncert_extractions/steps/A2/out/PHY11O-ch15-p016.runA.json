@@ -1,0 +1,150 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Normal modes of a circular membrane rigidly clamped to the circumference as in a tabla are determined by the boundary condition that no point on the circumference of the membrane vibrates. Estimation of the frequencies of normal modes of this system is more complex. This problem involves wave propagation in two dimensions. However, the underlying physics is the same.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 15.5  A pipe, 30.0 cm long, is open at both ends. Which harmonic mode of the pipe resonates a 1.1 kHz source?  Will resonance with the same source be observed if one end of the pipe is closed ? Take the speed of sound in air as 330 m s⁻¹.",
+      "bold_terms": ["Example 15.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Answer  The first harmonic frequency is given by",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [362, 941, 740, 1008],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where L is the length of the pipe. The frequency of its nth harmonic is:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [301, 1113, 813, 1175],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "First few modes of an open pipe are shown in Fig. 15.15.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [284, 1369, 790, 1965],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [980, 239, 1464, 835],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 15.14 Normal modes of an air column open at one end and closed at the other end. Only the odd harmonics are seen to be possible."
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "For L = 30.0 cm, v = 330 m s⁻¹,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [985, 1052, 1431, 1130],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Clearly, a source of frequency 1.1 kHz will resonate at v₂, i.e. the second harmonic.",
+      "bold_terms": ["second harmonic"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Now if one end of the pipe is closed (Fig. 15.15), it follows from Eq. (14.50) that the fundamental frequency is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [985, 1314, 1492, 1380],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "and only the odd numbered harmonics are present :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [985, 1481, 1397, 1559],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "For L = 30 cm and v = 330 m s⁻¹, the fundamental frequency of the pipe closed at one end is 275 Hz and the source frequency corresponds to its fourth harmonic. Since this harmonic is not a possible mode, no resonance will be observed with the source, the moment one end is closed.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "heading",
+      "text": "15.7   BEATS"
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "‘Beats’ is an interesting phenomenon arising from interference of waves. When two harmonic sound waves of close (but not equal) frequencies",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "382",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Fig. 15.14 is split across the page: panels (a)-(c) at the bottom of the left column (block 8) and panels (d)-(f) at the top of the right column (block 9); its caption is block 10. Displayed equations (v1, vn open pipe, vn = 550 n s^-1, v1 closed pipe, v3/v5) deferred as needs_special. Example 15.5's start/end marker glyphs omitted. previous_page_last_block was null although page is 16; the page opens with a fresh paragraph."
+}

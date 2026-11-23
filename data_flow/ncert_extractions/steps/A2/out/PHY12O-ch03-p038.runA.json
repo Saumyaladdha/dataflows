@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [528, 297, 1524, 616],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.31"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "3.21 Determine the current drawn from a 12V supply with internal resistance 0.5Ω by the infinite network shown in Fig. 3.32. Each resistor has 1Ω resistance.",
+      "bold_terms": ["3.21"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [720, 797, 1337, 1106],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.32"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "3.22 Figure 3.33 shows a potentiometer with a cell of 2.0 V and internal resistance 0.40 Ω maintaining a potential drop across the resistor wire AB. A standard cell which maintains a constant emf of 1.02 V (for very moderate currents upto a few mA) gives a balance point at 67.3 cm length of the wire. To ensure very low currents drawn from the standard cell, a very high resistance of 600 kΩ is put in series with it, which is shorted close to the balance point. The standard cell is then replaced by a cell of unknown emf ε and the balance point found similarly, turns out to be at 82.3 cm length of the wire.",
+      "bold_terms": ["3.22"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [775, 1490, 1276, 1914],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.33"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "(a) What is the value ε?\n(b) What purpose does the high resistance of 600 kΩ have?",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "130",
+    "2022-23"
+  ],
+  "note": "Exercises page. Figure 3.31 at the top belongs to the previous page's exercise (3.20), which is not on this page. Block n=9 holds exercise 3.22's sub-parts (a) and (b), printed below Figure 3.33; they belong to question 3.22 (block n=6) but are separated from it by the figure in reading order. Questions are printed in the text layer without a numeral-text separator on the same line; the printed numbers 3.21/3.22 are bold."
+}

@@ -1,0 +1,144 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "immediately gives us the relations I₁ = I₃ and I₂ = I₄. Next, we apply Kirchhoff’s loop rule to closed loops ADBA and CBDC. The first loop gives",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 407, 1073, 451],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "and the second loop gives, upon using I₃ = I₁, I₄ = I₂",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 511, 1073, 550],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "From Eq. (3.81), we obtain,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 600, 325, 677],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "whereas from Eq. (3.82), we obtain,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 717, 325, 794],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Hence, we obtain the condition",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 836, 1073, 915],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "This last equation relating the four resistors is called the balance condition for the galvanometer to give zero or null deflection.",
+      "bold_terms": [],
+      "italic_terms": ["balance condition"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The Wheatstone bridge and its balance condition provide a practical method for determination of an unknown resistance. Let us suppose we have an unknown resistance, which we insert in the fourth arm; R₄ is thus not known. Keeping known resistances R₁ and R₂ in the first and second arm of the bridge, we go on varying R₃ till the galvanometer shows a null deflection. The bridge then is balanced, and from the balance condition the value of the unknown resistance R₄ is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1230, 1166, 1307],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "A practical device using this principle is called the meter bridge. It will be discussed in the next section.",
+      "bold_terms": [],
+      "italic_terms": ["meter bridge"]
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1100, 299, 1502, 814],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.25"
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "Example 3.8 The four arms of a Wheatstone bridge (Fig. 3.26) have the following resistances:\nAB = 100Ω, BC = 10Ω, CD = 5Ω, and DA = 60Ω.",
+      "bold_terms": ["Example 3.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [435, 1518, 913, 1991],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.26",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "EXAMPLE 3.8",
+    "119",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence (continues the previous page's Wheatstone bridge discussion). Fig. 3.25 sits in the right margin beside the derivation; it is placed after the prose here. Example 3.8 box continues on the next page (only the problem statement and Fig. 3.26 are on this page), so last_block_continues_on_next is true. Equations (3.81), (3.82), the two ratio equations, 3.83(a) and 3.83(b) are deferred as needs_special. The vertical 'EXAMPLE 3.8' side tab is removed as furniture. The ohm signs in the box are copied as the text layer's U+2126 OHM SIGN. Bboxes are in original 1700x2205 image pixels."
+}

@@ -1,0 +1,61 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "2.29 A spherical capacitor consists of two concentric spherical conductors, held in position by suitable insulating supports (Fig. 2.34). Show that the capacitance of a spherical capacitor is given by",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [628, 410, 798, 490],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [742, 510, 1362, 985],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.34"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where r₁ and r₂ are the radii of outer and inner spheres, respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "2.30 A spherical capacitor has an inner sphere of radius 12 cm and an outer sphere of radius 13 cm. The outer sphere is earthed and the inner sphere is given a charge of 2.5 µC. The space between the concentric spheres is filled with a liquid of dielectric constant 32.\n(a) Determine the capacitance of the capacitor.\n(b) What is the potential of the inner sphere?\n(c) Compare the capacitance of this capacitor with that of an isolated sphere of radius 12 cm. Explain why the latter is much smaller.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "2.31 Answer carefully:\n(a) Two large conducting spheres carrying charges Q₁ and Q₂ are brought close to each other. Is the magnitude of electrostatic force between them exactly given by Q₁ Q₂/4πε₀r², where r is the distance between their centres?\n(b) If Coulomb’s law involved 1/r³ dependence (instead of 1/r²), would Gauss’s law be still true ?\n(c) A small test charge is released at rest at a point in an electrostatic field configuration. Will it travel along the field line passing through that point?\n(d) What is the work done by the field of a nucleus in a complete circular orbit of the electron? What if the orbit is elliptical?",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "90",
+    "2022-23"
+  ],
+  "note": "Exercises page. Question numbers 2.29-2.31 print bold but are numbering, not vocabulary, so not listed in bold_terms. Equation C = 4πε₀r₁r₂/(r₁ – r₂) deferred as needs_special. Bboxes are in original 1700x2209 image pixels. 'NCERT not to be republished' watermark ignored."
+}

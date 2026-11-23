@@ -1,0 +1,185 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 14.2 A wave travelling along a string is described by,\ny(x, t) = 0.005 sin (80.0 x – 3.0 t),\nin which the numerical constants are in SI units (0.005 m, 80.0 rad m⁻¹, and 3.0 rad s⁻¹). Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave. Also, calculate the displacement y of the wave at a distance x = 30.0 cm and time t = 20 s ?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 14.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Answer On comparing this displacement equation with Eq. (14.2),",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [367, 702, 691, 740],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "we find\n(a) the amplitude of the wave is 0.005 m = 5 mm.\n(b) the angular wave number k and angular frequency ω are",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [367, 880, 745, 918],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "We, then, relate the wavelength λ to k through Eq. (14.6),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [432, 994, 626, 1172],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(c) Now, we relate T to ω by the relation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [432, 1226, 605, 1420],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "and frequency, ν = 1/T = 0.48 Hz",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The displacement y at x = 30.0 cm and time t = 20 s is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [367, 1555, 896, 1706],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "14.4 THE SPEED OF A TRAVELLING WAVE"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "To determine the speed of propagation of a travelling wave, we can fix our attention on any particular point on the wave (characterised by some value of the phase) and see how that point moves in time. It is convenient to look at the motion of the crest of the wave. Fig. 14.8 gives the shape of the wave at two instants of time, which differ by a small time internal ∆t. The entire wave pattern is seen to shift to the right (positive direction of x-axis) by a distance ∆x. In particular, the crest shown by a dot (•) moves a distance ∆x in time ∆t. The speed of the wave is then ∆x/∆t. We can put the dot (•) on a point with any other phase. It will move with the same speed v (otherwise the wave pattern will not remain fixed). The motion of a fixed phase point on the wave is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1015, 383, 1593, 648],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure_caption",
+      "text": "Fig. 14.8 Progression of a harmonic wave from time t to t + ∆t. where ∆t is a small interval. The wave pattern as a whole shifts to the right. The crest of the wave (or a point with any fixed phase) moves right by the distance ∆x in time ∆t."
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1015, 1075, 1620, 1112],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Thus, as time t changes, the position x of the fixed phase point must change so that the phase remains constant. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1015, 1242, 1361, 1280],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [988, 1294, 1204, 1331],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "Taking ∆x, ∆t vanishingly small, this gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1015, 1420, 1620, 1490],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "Relating ω to T and k to λ, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 24,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1015, 1544, 1620, 1615],
+      "text": ""
+    },
+    {
+      "n": 25,
+      "kind": "paragraph",
+      "text": "Eq. (14.12), a general relation for all progressive waves, shows that in the time required for one full oscillation by any constituent of the medium, the wave pattern travels a distance equal to the wavelength of the wave. It should be noted that the speed of a mechanical wave is determined by the inertial (linear mass density for strings, mass density in general) and elastic properties (Young’s modulus for linear media/ shear modulus, bulk modulus) of the medium. The medium determines",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "284",
+    "2024-25"
+  ],
+  "note": "Block 14 is one paragraph that runs from the foot of the left column to the top of the right column and resumes below Fig. 14.8; the figure (n=15) and its caption (n=16) are listed after it to avoid splitting a sentence. 'small time internal' is the book's own misprint, kept. Block 20 ('or k ∆x – ω ∆t =0') is deferred as an equation. The final displacement line prints '97⁰' with a raised zero (likely meaning degrees); it is inside deferred equation n=12. The 'example ends' triangle marker is omitted as decoration."
+}

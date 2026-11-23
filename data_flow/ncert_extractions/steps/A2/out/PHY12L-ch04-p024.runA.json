@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "where the symbols have their usual meaning. Since the field is radial by design, we have taken sin θ = 1 in the above expression for the torque. The magnetic torque NIAB tends to rotate the coil. A spring Sₚ provides a counter torque kφ that balances the magnetic torque NIAB; resulting in a steady angular deflection φ. In equilibrium",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [837, 540, 999, 572],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "where k is the torsional constant of the spring; i.e. the restoring torque per unit twist. The deflection φ is indicated on the scale by a pointer attached to the spring. We have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [837, 724, 1534, 810],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The quantity in brackets is a constant for a given galvanometer.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The galvanometer can be used in a number of ways. It can be used as a detector to check if a current is flowing in the circuit. We have come across this usage in the Wheatstone’s bridge arrangement. In this usage the neutral position of the pointer (when no current is flowing through the galvanometer) is in the middle of the scale and not at the left end as shown in Fig.4.20. Depending on the direction of the current, the pointer’s deflection is either to the right or the left.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [216, 275, 761, 934],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.20 The moving coil galvanometer. Its elements are described in the text. Depending on the requirement, this device can be used as a current detector or for measuring the value of the current (ammeter) or voltage (voltmeter).",
+      "bold_terms": ["FIGURE 4.20"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The galvanometer cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called shunt resistance, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,",
+      "bold_terms": [],
+      "italic_terms": ["shunt resistance"]
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1528, 1134, 1571],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "If rₛ has small value, in relation to the resistance of the rest of the circuit Rc, the effect of introducing the measuring instrument is also small and negligible. This arrangement is schematically shown in Fig. 4.21. The scale of this ammeter is calibrated and then graduated to read off the current value with ease. We define the current sensitivity of the galvanometer as the deflection per unit current. From Eq. (4.26) this current sensitivity is,",
+      "bold_terms": [],
+      "italic_terms": ["current sensitivity of the galvanometer as the deflection per unit current"]
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [578, 1836, 1534, 1917],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "A convenient way for the manufacturer  to increase the sensitivity is to increase the number of turns N. We choose galvanometers having sensitivities of value, required by our experiment.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [216, 1339, 508, 1669],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.21 Conversion of a galvanometer (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.",
+      "bold_terms": ["FIGURE 4.21"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "130",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence in lowercase ('where the symbols have their usual meaning') after the previous page's torque expression, so the first block is marked as a continuation. In block 11 'Rc' is printed as R with subscript c; Unicode has no subscript c, so it is kept as in the text layer. Inline display equations (kφ = NI AB, Eq. 4.26, the shunt-resistance relation, Eq. 4.27) are deferred as equation blocks."
+}

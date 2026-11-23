@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The magnitude of this force is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 354, 1504, 431],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "where r is the distance between the α-particle and the nucleus. The force is directed along the line joining the α-particle and the nucleus. The magnitude and direction of the force on an α-particle continuously changes as it approaches the nucleus and recedes away from it.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "12.2.1 Alpha-particle trajectory"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The trajectory traced by an α-particle depends on the impact parameter, b of collision. The impact parameter is the perpendicular distance of the initial velocity vector of the α-particle from the centre of the nucleus (Fig. 12.4). A given beam of α-particles has a distribution of impact parameters b, so that the beam is scattered in various directions with different probabilities (Fig. 12.4). (In a beam, all particles have nearly same kinetic energy.) It is seen that an α-particle close to the nucleus (small impact parameter) suffers large scattering. In case of head-on collision, the impact parameter is minimum and the α-particle rebounds back (θ ≅ π). For a large impact parameter, the α-particle goes nearly undeviated and has a small deflection (θ ≅ 0).",
+      "bold_terms": [],
+      "italic_terms": ["impact parameter"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [180, 806, 883, 1188],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 12.4 Trajectory of α-particles in the coulomb field of a target nucleus. The impact parameter, b and scattering angle θ are also depicted."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The fact that only a small fraction of the number of incident particles rebound back indicates that the number of α-particles undergoing head on collision is small. This, in turn, implies that the mass and positive charge of the atom is concentrated in a small volume. Rutherford scattering therefore, is a powerful way to determine an upper limit to the size of the nucleus.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 12.1 In the Rutherford’s nuclear model of the atom, the nucleus (radius about 10⁻¹⁵ m) is analogous to the sun about which the electron move in orbit (radius ≈ 10⁻¹⁰ m) like the earth orbits around the sun. If the dimensions of the solar system had the same proportions as those of the atom, would the earth be closer to or farther away from the sun than actually it is? The radius of earth’s orbit is about 1.5 × 10¹¹ m. The radius of sun is taken as 7 × 10⁸ m.\nSolution The ratio of the radius of electron’s orbit to the radius of nucleus is (10⁻¹⁰ m)/(10⁻¹⁵ m) = 10⁵, that is, the radius of the electron’s orbit is 10⁵ times larger than the radius of nucleus. If the radius of the earth’s orbit around the sun were 10⁵ times larger than the radius of the sun, the radius of the earth’s orbit would be 10⁵ × 7 × 10⁸ m = 7 × 10¹³ m. This is more than 100 times greater than the actual orbital radius of earth. Thus, the earth would be much farther away from the sun.\nIt implies that an atom contains a much greater fraction of empty space than our solar system does.",
+      "bold_terms": ["Example 12.1", "Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "418",
+    "EXAMPLE 12.1",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 5; page opens with a complete sentence so no continuation is flagged. 'EXAMPLE 12.1' removed is the vertical margin tab beside the example box, not the bold lead-in inside the box. Equation (12.1) and Fig. 12.4 deferred to the special transcriber."
+}

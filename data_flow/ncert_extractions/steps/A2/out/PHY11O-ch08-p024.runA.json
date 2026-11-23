@@ -1,0 +1,41 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [335, 223, 1557, 1432],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "India has so far also launched 239 foreign satellites of 28 countries from Satish Dhawan Space Center, Sriharikota, Andhra Pradesh: May 26, 1999 (02); Oct. 22, 2001 (02); Jan. 10, 2007 (02); Apr. 23, 2007 (01); Jan. 21, 2008 (01); Apr. 28,2008 (08); Sep. 23,2009 (06); July 12, 2010 (03); Jan. 12,2011 (01); Apr. 20, 2011 (01) Sep. 09, 2012 (02); Feb. 25, 2013 (06); June 30, 2014 (05); July 10, 2015 (05); Sep. 28, 2015 (06); Dec. 16, 2015 (06); June 22, 2016 (17); Sep. 26, 2016 (05); Feb. 15, 2017 (101) and thus setting a world record; June 23, 2017 (29). Jan 12, 2018 (28); Sep. 16, 2018 (02).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Details can be seen at www.isro.gov.in.",
+      "bold_terms": [],
+      "italic_terms": ["www.isro.gov.in"]
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "aLaunched from Kapustin Yar Missile and Space Complex, Soviet Union (now Russia)\nb Launched from Satish Dhawan Space Centre, Sriharikota, Andhra Pradesh\nc Launched from Centre Spatial Guyanais, Kourou, French Guiana\nd Launched from Air Force Eastern Test Range, Florida\ne Launched from Baikonur Cosmodrome, Kazakhstan",
+      "bold_terms": [],
+      "italic_terms": ["aLaunched from", "Launched from"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "206",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens mid-table (Indian satellite launch list, rows 96-113 plus the closing 'GSLV MkIII-MI Successfully Launches Chandrayaan-2 spacecraft on July 22, 2019' row), continuing the table from the previous page; previous_page_last_block was null in the input, so the continuation is judged from the image (no header row, numbering starts at 96). Table deferred whole to A2S. Block 4 is the table's footnote key; the single-letter footnote markers b, c, d, e are also printed italic but are not listed as italic terms. Reprint stamp on this page is 2022-23."
+}

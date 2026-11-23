@@ -1,0 +1,105 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 3.3 An electric toaster uses nichrome for its heating element. When a negligibly small current passes through it, its resistance at room temperature (27.0 °C) is found to be 75.3 Ω. When the toaster is connected to a 230 V supply, the current settles, after a few seconds, to a steady value of 2.68 A. What is the steady temperature of the nichrome element? The temperature coefficient of resistance of nichrome averaged over the temperature range involved, is 1.70 × 10⁻⁴ °C⁻¹.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 3.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Solution When the current through the element is very small, heating effects can be ignored and the temperature T₁ of the element is the same as room temperature. When the toaster is connected to the supply, its initial current will be slightly higher than its steady value of 2.68 A. But due to heating effect of the current, the temperature will rise. This will cause an increase in resistance and a slight decrease in current. In a few seconds, a steady state will be reached when temperature will rise no further, and both the resistance of the element and the current drawn will achieve steady values. The resistance R₂ at the steady temperature T₂ is",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [237, 930, 517, 996],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Using the relation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [259, 1047, 572, 1089],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "with α = 1.70 × 10⁻⁴ °C⁻¹, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [237, 1139, 726, 1210],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "that is,  T₂ = (820 + 27.0) °C = 847 °C\nThus, the steady temperature of the heating element (when heating effect due to the current equals heat loss to the surroundings) is 847 °C.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 3.4 The resistance of the platinum wire of a platinum resistance thermometer at the ice point is 5 Ω and at steam point is 5.23 Ω. When the thermometer is inserted in a hot bath, the resistance of the platinum wire is 5.795 Ω. Calculate the temperature of the bath.",
+      "bold_terms": ["Example 3.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1578, 880, 1617],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1622, 781, 1870],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "3.9 ELECTRICAL ENERGY, POWER"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Consider a conductor with end points A and B, in which a current I is flowing from A to B. The electric potential at A and B are denoted by V(A)",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "105",
+    "EXAMPLE 3.3",
+    "EXAMPLE 3.4",
+    "2022-23"
+  ],
+  "note": "Display equations (R₂ = 230 V/2.68 A = 85.8 Ω; R₂ = R₁ [1 + α (T₂ – T₁)]; the T₂ – T₁ fraction = 820 °C; Example 3.4's 'Now, t = ...' working to 345.65 °C) deferred as needs_special. Example 3.4's 'Solution R₀ = 5 Ω, R₁₀₀ = 5.23 Ω and Rₜ = 5.795 Ω' line (bold 'Solution' lead-in) is also deferred as needs_special (n=10): its letter subscripts cannot match the flattened text layer, and flattening them would misstate the symbols. 'EXAMPLE 3.3' / 'EXAMPLE 3.4' are the vertical side-tab labels of the example boxes. Bounding boxes are in original 1700x2205 image pixels."
+}

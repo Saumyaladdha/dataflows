@@ -1,0 +1,113 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [178, 234, 701, 707],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 9.4 Stress-strain curve for the elastic tissue of Aorta, the large tube (vessel) carrying blood from the heart.",
+      "bold_terms": ["Fig. 9.4"],
+      "italic_terms": ["Stress-strain curve for the elastic tissue of Aorta, the large tube (vessel) carrying blood from the heart."]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "does not obey Hooke’s law over most of the region. Secondly, there is no well defined plastic region. Substances like tissue of aorta, rubber etc. which can be stretched to cause large strains are called elastomers.",
+      "continues_from_previous": true,
+      "bold_terms": ["elastomers"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "9.6 ELASTIC MODULI"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The proportional region within the elastic limit of the stress-strain curve (region OA in Fig. 9.3) is of great importance for structural and manufacturing engineering designs. The ratio of stress and strain, called modulus of elasticity, is found to be a characteristic of the material.",
+      "bold_terms": ["modulus of elasticity"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "9.6.1 Young’s Modulus"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Experimental observation show that for a given material, the magnitude of the strain produced is same whether the stress is tensile or compressive. The ratio of tensile (or compressive) stress (σ) to the longitudinal strain (ε) is defined as Young’s modulus and is denoted by the symbol Y.",
+      "bold_terms": ["Young’s modulus"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [862, 501, 1452, 573],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "From Eqs. (9.1) and (9.2), we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [862, 648, 1452, 715],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Since strain is a dimensionless quantity, the unit of Young’s modulus is the same as that of stress i.e., N m⁻² or Pascal (Pa). Table 9.1 gives the values of Young’s moduli and yield strengths of some material.",
+      "bold_terms": [],
+      "italic_terms": ["i.e."]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "From the data given in Table 9.1, it is noticed that for metals Young’s moduli are large. Therefore, these materials require a large force to produce small change in length. To increase the length of a thin steel wire of 0.1 cm² cross-sectional area by 0.1%, a force of 2000 N is required. The force required to produce the same strain in aluminium, brass and copper wires having the same cross-sectional area are 690 N, 900 N and 1100 N respectively. It means that steel is more elastic than copper, brass and aluminium. It is for this reason that steel is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "Table 9.1 Young’s moduli and yield strenghs of some material"
+    },
+    {
+      "n": 14,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [167, 1347, 1413, 1909],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "# Substance tested under compression",
+      "bold_terms": [],
+      "italic_terms": ["Substance tested under compression"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF SOLIDS",
+    "239",
+    "2022-23"
+  ],
+  "note": "Two-column page with a full-width Table 9.1 at the bottom. The page's text starts mid-sentence ('does not obey Hooke’s law...', block n=3, placed after Fig. 9.4 and its caption which sit above it at the top of the left column) and the running prose ends mid-sentence ('It is for this reason that steel is', block n=12, end of right column); the full-width Table 9.1, its title (n=13) and its '# Substance tested under compression' footnote (n=15) follow after both columns in reading order, so the continuation flags refer to blocks n=3 and n=12. 'yield strenghs' in the table title is the book's own misprint, kept as printed. Equations 9.7 and 9.8 and Table 9.1 deferred to the special transcriber."
+}

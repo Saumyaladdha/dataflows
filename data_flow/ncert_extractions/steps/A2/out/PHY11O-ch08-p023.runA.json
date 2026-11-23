@@ -1,0 +1,20 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [248, 222, 1474, 1944],
+      "text": "",
+      "continues_from_previous": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "GRAVITATION",
+    "205",
+    "2022-23"
+  ],
+  "note": "Whole page is one table: a continuation of the list of Indian satellites (rows 68-95: S. No., satellite, launch date, launch vehicle with b/c footnote superscripts, application). The only other text is the running header GRAVITATION, page number 205 and the 2022-23 stamp. The table is deferred whole to A2S. The A2 check cannot pass a page like this: every text-layer word lies inside the deferred bbox, so the deferred-word discount empties the wanted set and recall is computed as 0/max(1,0) = 0.0%. Transcribing the cells inline was tried; it still scored 0.0% recall and also failed worst-unit (70%) because restored superscripts (Satelliteᵇ) do not match the layer's flattened Satelliteb. previous_page_last_block is null, but the page opens at row 68 with no table heading, so it continues from the previous page. The b/c footnote markers have no footnote text here and the table has no closing rule, so it is judged to continue on the next page."
+}

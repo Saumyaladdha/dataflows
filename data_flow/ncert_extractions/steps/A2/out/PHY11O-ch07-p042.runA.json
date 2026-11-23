@@ -1,0 +1,62 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "velocities taken relative to the centre of mass. Remember rᵢ′ = rᵢ – R ; rest of the notation is the standard notation used in the chapter. Note L′ and MR × V can be said to be angular momenta, respectively, about and of the centre of mass of the system of particles.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "(d) Show",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [616, 382, 818, 452],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Further, show that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [543, 501, 660, 569],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where τ′ₑₓₜ is the sum of all external torques acting on the system about the centre of mass.\n(Hint : Use the definition of centre of mass and third law of motion. Assume the internal forces between any two particles act along the line joining the particles.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Pluto - A Dwarf Planet\nThe International Astronomical Union (IAU) at the IAU 2006 General Assembly held on August 24, 2006, in Prague in Czech Republic, adopted a new definition of planets in our Solar System. According to the new definition, Pluto is no longer a planet. This means that the Solar System consists of eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. According to the IAU usage, the ‘planet’ and ‘other bodies’ in our Solar System, except satellites, are to be defined into three distinct categories of celestial objects in the following way:\n1. A ‘planet’ is a celestial body that (a) is in orbit around the Sun, (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape, and (c) has cleared the neighbourhood around its orbit.\n2. A ‘dwarf planet’ is a celestial body that (a) is in orbit around the Sun, (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape, (c) has not cleared the neighbourhood around its orbit, and (d) is not a satellite.\n3. All ‘other objects’, except satellites, orbiting the Sun, shall be referred to collectively as ‘Small Solar-System Bodies’.\nUnlike other eight planets in the Solar System, Pluto’s orbital path overlaps with ‘other objects’ and the planet Neptune. The ‘other objects’ currently include most of the Solar System asteroids, most of the Trans-Neptunian Objects (TNOs), comets, and other small bodies.\nPluto is a ‘dwarf planet’ by the above definition and is recognised as the prototype of a new category of Trans-Neptunian Objects.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "182",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence inside an exercise question (continuation of part (c) of the centre-of-mass angular momentum exercise), so first_block_continues_from_previous is set true. Parts (c)-continuation and (d) are kept as separate blocks because (d) contains two display equations deferred to A2S. The page ends with the 'Pluto - A Dwarf Planet' box, which is closed on this page."
+}

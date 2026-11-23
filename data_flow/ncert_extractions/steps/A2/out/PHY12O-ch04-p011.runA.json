@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the resulting nuclear reactions. It is also used to implant ions into solids and modify their properties or even synthesise new materials. It is used in hospitals to produce radioactive substances which can be used in diagnosis and treatment.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 4.4 A cyclotron’s oscillator frequency is 10 MHz. What should be the operating magnetic field for accelerating protons?  If the radius of its ‘dees’ is 60 cm, what is the  kinetic energy (in MeV) of the proton beam produced by the accelerator.\n(e =1.60 × 10⁻¹⁹ C, mₚ = 1.67 × 10⁻²⁷ kg,  1 MeV = 1.6 × 10⁻¹³ J).",
+      "bold_terms": ["Example 4.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Solution The oscillator frequency should be same as proton’s cyclotron frequency.\nUsing Eqs. (4.5) and [4.6(a)] we have",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 770, 1400, 806],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Final velocity of protons is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 850, 1230, 890],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 892, 1445, 932],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "ACCELERATORS IN INDIA"
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "India has been an early entrant in the area of accelerator-based research. The vision of Dr. Meghnath Saha created a 37\" Cyclotron in the Saha Institute of Nuclear Physics in Kolkata in 1953. This was soon followed by a series of  Cockroft-Walton  type of accelerators established in Tata Institute of Fundamental Research (TIFR), Mumbai, Aligarh Muslim University (AMU), Aligarh, Bose Institute, Kolkata and Andhra University, Waltair.\nThe sixties saw the commissioning of a number of Van de Graaff accelerators: a 5.5 MV terminal machine in Bhabha Atomic Research Centre (BARC), Mumbai (1963); a 2 MV terminal machine in Indian Institute of Technology (IIT), Kanpur; a 400 kV terminal machine in Banaras Hindu University (BHU), Varanasi; and Punjabi University, Patiala. One 66 cm Cyclotron donated by the Rochester University of USA was commissioned in Panjab University, Chandigarh. A small  electron accelerator was also established in University of Pune, Pune.\nIn a major initiative taken in the seventies  and eighties, a Variable Energy Cyclotron was built indigenously in Variable Energy Cyclotron Centre (VECC), Kolkata; 2 MV Tandem Van de Graaff accelerator was developed and built in BARC and a 14 MV Tandem Pelletron accelerator  was installed in TIFR.\nThis was soon followed by a 15 MV Tandem Pelletron established by University Grants Commission (UGC), as an inter-university facility in Inter-University Accelerator Centre (IUAC), New Delhi; a 3 MV Tandem Pelletron in Institute of Physics, Bhubaneswar; and two 1.7 MV Tandetrons in Atomic Minerals Directorate for Exploration and Research, Hyderabad and Indira Gandhi Centre for Atomic Research, Kalpakkam. Both TIFR and IUAC  are augmenting their facilities with the addition of superconducting LINAC modules to accelerate the ions to higher energies.\nBesides these ion accelerators, the Department of Atomic Energy (DAE) has developed many electron accelerators. A 2 GeV Synchrotron Radiation Source is being built in Raja Ramanna Centre for Advanced Technologies, Indore.\nThe Department of Atomic Energy is considering Accelerator Driven Systems (ADS) for power production and fissile material breeding as future options.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "142",
+    "EXAMPLE 4.4",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence in lowercase ('the resulting nuclear reactions.'), so block 1 is marked as continuing from the previous page. The three solution equation lines (B = ..., v = ..., E = ...) are deferred as equation blocks. The vertical 'EXAMPLE 4.4' side tab is listed as furniture; the 'ACCELERATORS IN INDIA' box title is kept as a heading and its six paragraphs as one box block. Reprint stamp on this page is 2022-23."
+}

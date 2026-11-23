@@ -1,0 +1,123 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The amount of heat lost by the aluminium sphere =",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [355, 262, 790, 308],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Mass of water (m₂) = 0.25 kg\nMass of calorimeter (m₃) = 0.14 kg\nInitial temperature of water and calorimeter=20 °C\nFinal temperature of the mixture = 23 °C\nChange in temperature (∆T₂) = 23 °C – 20 °C = 3 °C\nSpecific heat capacity of water",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [240, 505, 865, 590],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Specific heat capacity of copper calorimeter\n= 0.386 × 10³ J kg⁻¹ K⁻¹\nThe amount of heat gained by water and calorimeter =",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [228, 705, 866, 866],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In the steady state heat lost by the aluminium sphere = heat gained by water + heat gained by calorimeter.\nSo,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [238, 977, 866, 1143],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "11.8 CHANGE OF STATE"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Matter normally exists in three states: solid, liquid and gas. A transition from one of these states to another is called a change of state. Two common changes of states are solid to liquid and liquid to gas (and, vice versa). These changes can occur when the exchange of heat takes place between the substance and its surroundings. To study the change of state on heating or cooling, let us perform the following activity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Take some cubes of ice in a beaker. Note the temperature of ice. Start heating it slowly on a constant heat source. Note the temperature after every minute. Continuously stir the mixture of water and ice. Draw a graph between temperature and time (Fig. 11.9). You will observe no change in the temperature as long as there is ice in the beaker. In the above process, the temperature of the system does not change even though heat is being continuously supplied. The heat supplied is being utilised in changing the state from solid (ice) to liquid (water).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [910, 250, 1532, 672],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 11.9 A plot of temperature versus time showing the changes in the state of ice on heating (not to scale)."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The change of state from solid to liquid is called melting and from liquid to solid is called fusion. It is observed that the temperature remains constant until the entire amount of the solid substance melts. That is, both the solid and the liquid states of the substance coexist in thermal equilibrium during the change of states from solid to liquid. The temperature at which the solid and the liquid states of the substance is in thermal equilibrium with each other is called its melting point. It is characteristic of the substance. It also depends on pressure. The melting point of a substance at standard atomspheric pressure is called its normal melting point. Let us do the following activity to understand the process of melting of ice.",
+      "bold_terms": [
+        "melting",
+        "fusion",
+        "both the solid and the liquid states of the substance coexist in thermal equilibrium during the change of states from solid to liquid",
+        "melting point",
+        "normal melting point"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Take a slab of ice. Take a metallic wire and fix two blocks, say 5 kg each, at its ends. Put the wire over the slab as shown in Fig. 11.10. You will observe that the wire passes through the ice slab. This happens due to the fact that just below the wire, ice melts at lower temperature due to increase in pressure. When the wire has passed, water above the wire freezes again. Thus, the wire passes through the slab and the slab does not split. This phenomenon of refreezing is called regelation. Skating is possible on snow due to the formation of water under the skates. Water is formed due to the increase of pressure and it acts as a lubricant.",
+      "bold_terms": [
+        "regelation"
+      ],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "286",
+    "PHYSICS",
+    "2022-23",
+    "◁"
+  ],
+  "note": "Page opens mid-way through a worked example's solution that began on the previous page (previous_page_last_block was null, so continuation is judged from the page itself: no example heading, solution already in progress). Inline expressions whose symbols carry letter subscripts with no Unicode form (s_Al, s_w, s_cu) and whose text-layer form is scrambled were deferred as equation blocks (n=2,4,6,8) rather than flattened. The end-of-example triangle marker '◁' was removed as furniture. 'atomspheric' is the book's own misprint, kept as printed."
+}

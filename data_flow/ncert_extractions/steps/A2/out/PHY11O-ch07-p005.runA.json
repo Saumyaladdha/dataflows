@@ -1,0 +1,41 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "particles. The centre of mass of the system is that point C which is at a distance X from O, where X is given by", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [250, 327, 840, 403], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "In Eq. (7.1), X can be regarded as the mass-weighted mean of x₁ and x₂. If the two particles have the same mass m₁ = m₂ = m, then", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [250, 523, 589, 600], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Thus, for two particles of equal mass the centre of mass lies exactly midway between them.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "If we have n particles of masses m₁, m₂, ...mₙ respectively, along a straight line taken as the x- axis, then by definition the position of the centre of the mass of the system of particles is given by.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [202, 888, 839, 1019], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "where x₁, x₂,...xₙ are the distances of the particles from the origin; X is also measured from the same origin. The symbol ∑ (the Greek letter sigma) denotes summation, in this case over n particles. The sum", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [250, 1226, 393, 1265], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "is the total mass of the system.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "Suppose that we have three particles, not lying in a straight line. We may define x– and y– axes in the plane in which the particles lie and represent the positions of the three particles by coordinates (x₁,y₁), (x₂,y₂) and (x₃,y₃) respectively. Let the masses of the three particles be m₁, m₂ and m₃ respectively. The centre of mass C of the system of the three particles is defined and located by the coordinates (X, Y) given by", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [250, 1624, 839, 1700], "text": ""},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [250, 1722, 839, 1799], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "For the particles of equal mass m = m₁ = m₂ = m₃,", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [250, 1891, 703, 1962], "text": ""},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [932, 223, 1373, 305], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "Thus, for three particles of equal mass, the centre of mass coincides with the centroid of the triangle formed by the particles.", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "paragraph", "text": "Results of Eqs. (7.3a) and (7.3b) are generalised easily to a system of n particles, not necessarily lying in a plane, but distributed in space. The centre of mass of such a system is at (X, Y, Z ), where", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [937, 589, 1526, 670], "text": ""},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [937, 687, 1526, 768], "text": ""},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [932, 779, 1526, 867], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "Here M = ∑mᵢ is the total mass of the system. The index i runs from 1 to n; mᵢ is the mass of the iᵗʰ particle and the position of the iᵗʰ particle is given by (xᵢ, yᵢ, zᵢ).", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "paragraph", "text": "Eqs. (7.4a), (7.4b) and (7.4c) can be combined into one equation using the notation of position vectors. Let rᵢ be the position vector of the iᵗʰ particle and R be the position vector of the centre of mass:", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "equation", "needs_special": true, "bbox": [943, 1226, 1183, 1270], "text": ""},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [883, 1281, 1183, 1324], "text": ""},
+    {"n": 26, "kind": "equation", "needs_special": true, "bbox": [883, 1346, 1526, 1422], "text": ""},
+    {"n": 27, "kind": "paragraph", "text": "The sum on the right hand side is a vector sum.", "bold_terms": [], "italic_terms": []},
+    {"n": 28, "kind": "paragraph", "text": "Note the economy of expressions we achieve by use of vectors. If the origin of the frame of reference (the coordinate system) is chosen to be the centre of mass then ∑mᵢrᵢ = 0 for the given system of particles.", "bold_terms": [], "italic_terms": []},
+    {"n": 29, "kind": "paragraph", "text": "A rigid body, such as a metre stick or a flywheel, is a system of closely packed particles; Eqs. (7.4a), (7.4b), (7.4c) and (7.4d) are therefore, applicable to a rigid body. The number of particles (atoms or molecules) in such a body is so large that it is impossible to carry out the summations over individual particles in these equations. Since the spacing of the particles is", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "145",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 5; the page plainly opens mid-sentence ('particles. The centre of mass ...'), so first_block_continues_from_previous is set true from the page content. Display equations (7.1)-(7.4d), the equal-mass forms, and the display sum ∑mᵢ = M are deferred as needs_special. Inline ∑mᵢ and ∑mᵢrᵢ = 0 (r bold vector) are transcribed in prose; the text layer drops the ∑ glyph."
+}

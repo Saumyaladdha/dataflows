@@ -1,0 +1,171 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "problems without explicitly outlining and justifying the procedure. We now realise that in earlier studies we assumed, without saying so, that rotational motion and/or internal motion of the particles were either absent or negligible. We no longer need to do this. We have not only found the justification of the procedure we followed earlier; but we also have found how to describe and separate the translational motion of (1) a rigid body which may be rotating as well, or (2) a system of particles with all kinds of internal motion.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [212, 648, 840, 965],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 7.12 The centre of mass of the fragments of the projectile continues along the same parabolic path which it would have followed if there were no explosion."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Figure 7.12 is a good illustration of Eq. (7.11). A projectile, following the usual parabolic trajectory, explodes into fragments midway in air. The forces leading to the explosion are internal forces. They contribute nothing to the motion of the centre of mass. The total external force, namely, the force of gravity acting on the body, is the same before and after the explosion. The centre of mass under the influence of the external force continues, therefore, along the same parabolic trajectory as it would have followed if there were no explosion.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "7.4 LINEAR MOMENTUM OF A SYSTEM OF PARTICLES"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Let us recall that the linear momentum of a particle is defined as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [250, 1755, 840, 1795],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Let us also recall that Newton’s second law written in symbolic form for a single particle is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [250, 1875, 840, 1952],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where F is the force on the particle. Let us consider a system of n particles with masses m₁, m₂,...mₙ respectively and velocities v₁, v₂,.......vₙ respectively. The particles may be interacting and have external forces acting on them. The linear momentum of the first particle is m₁v₁, of the second particle is m₂v₂ and so on.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "For the system of n particles, the linear momentum of the system is defined to be the vector sum of all individual particles of the system,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 643, 1521, 731],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Comparing this with Eq. (7.8)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 768, 1521, 807],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Thus, the total momentum of a system of particles is equal to the product of the total mass of the system and the velocity of its centre of mass. Differentiating Eq. (7.15) with respect to time,",
+      "bold_terms": ["the total momentum of a system of particles is equal to the product of the total mass of the system and the velocity of its centre of mass"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 986, 1521, 1063],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Comparing Eq.(7.16) and Eq. (7.11),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 1112, 1521, 1188],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "This is the statement of Newton’s second law of motion extended to a system of particles.",
+      "bold_terms": ["Newton’s second law of motion extended to a system of particles"],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Suppose now, that the sum of external forces acting on a system of particles is zero. Then from Eq.(7.17)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 21,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 1368, 1521, 1444],
+      "text": ""
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "Thus, when the total external force acting on a system of particles is zero, the total linear momentum of the system is constant. This is the law of conservation of the total linear momentum of a system of particles. Because of Eq. (7.15), this also means that when the total external force on the system is zero the velocity of the centre of mass remains constant. (We assume throughout the discussion on systems of particles in this chapter that the total mass of the system remains constant.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "Note that on account of the internal forces, i.e. the forces exerted by the particles on one another, the individual particles may have",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "149",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 9; the page visibly opens mid-sentence with lowercase 'problems without explicitly outlining...', so first_block_continues_from_previous is set true from the page itself. Equations 7.12-7.18a and Fig. 7.12 artwork deferred to A2S; inline subscripted symbols (m₁, vₙ, m₂v₂) transcribed from the image."
+}

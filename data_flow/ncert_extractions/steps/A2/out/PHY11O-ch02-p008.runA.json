@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [355, 205, 1368, 960],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "closer to the true value) but less precision (its resolution is only 0.1 cm), while the second measurement is less accurate but more precise. Thus every measurement is approximate due to errors in measurement. In general, the errors in measurement can be broadly classified as (a) systematic errors and (b) random errors.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "Systematic errors"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The systematic errors are those errors that tend to be in one direction, either positive or negative. Some of the sources of systematic errors are :",
+      "bold_terms": ["systematic errors"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "(a) Instrumental errors that arise from the errors due to imperfect design or calibration of the measuring instrument, zero error in the instrument, etc. For example, the temperature graduations of a thermometer may be inadequately calibrated (it may read 104 °C at the boiling point of water at STP whereas it should read 100 °C); in a vernier callipers the zero mark of vernier scale may not coincide with the zero mark of the main scale, or simply an ordinary metre scale may be worn off at one end.\n(b) Imperfection in experimental technique or procedure To determine the temperature of a human body, a thermometer placed under the armpit will always give a temperature lower than the actual value of the body temperature. Other external conditions (such as changes in temperature, humidity, wind velocity, etc.) during the experiment may systematically affect the measurement.\n(c) Personal errors that arise due to an individual’s bias, lack of proper setting of the apparatus or individual’s carelessness in taking observations without observing proper precautions, etc. For example, if you, by habit, always hold your head a bit too far to the right while reading the position of a needle on the scale, you will introduce an error due to parallax.",
+      "bold_terms": ["Instrumental errors", "Imperfection in experimental technique or procedure", "Personal errors", "parallax"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Systematic errors can be minimised by improving experimental techniques, selecting better instruments and removing personal bias as far as possible. For a given set-up, these errors may be estimated to a certain extent and the necessary corrections may be applied to the readings.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "Random errors"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The random errors are those errors, which occur irregularly and hence are random with respect",
+      "continues_on_next": true,
+      "bold_terms": ["random errors"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "UNITS AND MEASUREMENT",
+    "23",
+    "2022-23"
+  ],
+  "note": "Table 2.5 (Range and order of time intervals) sits at the top of the page and is deferred whole to the special transcriber; its bbox includes its title line. previous_page_last_block was null, but the first text block on the page plainly opens mid-sentence (\"closer to the true value) ...\"), so first_block_continues_from_previous is true. The page's reprint stamp reads 2022-23 (not 2024-25)."
+}

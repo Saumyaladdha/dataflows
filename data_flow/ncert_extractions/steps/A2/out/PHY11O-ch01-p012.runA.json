@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Energy is a scalar quantity. But all conserved quantities are not necessarily scalars. The total linear momentum and the total angular momentum (both vectors) of an isolated system are also conserved quantities. These laws can be derived from Newton’s laws of motion in mechanics. But their validity goes beyond mechanics. They are the basic conservation laws of nature in all domains, even in those where Newton’s laws may not be valid.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Besides their great simplicity and generality, the conservation laws of nature are very useful in practice too. It often happens that we cannot solve the full dynamics of a complex problem involving different particles and forces. The conservation laws can still provide useful results. For example, we may not know the complicated forces that act during a collision of two automobiles; yet momentum conservation law enables us to bypass the complications and predict or rule out possible outcomes of the collision. In nuclear and elementary particle phenomena also, the conservation laws are important tools of analysis. Indeed, using the conservation laws of energy and momentum for β-decay, Wolfgang Pauli (1900-1958) correctly predicted in 1931 the existence of a new particle (now called neutrino) emitted in β-decay along with the electron.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Conservation laws have a deep connection with symmetries of nature that you will explore in more advanced courses in physics. For example, an important observation is that the laws of nature do not change with time! If you perform an experiment in your laboratory today and repeat the same experiment (on the same objects under identical conditions) after a year, the results are bound to be the same. It turns out that this symmetry of nature with respect to translation (i.e. displacement) in time is equivalent to the law of conservation of energy. Likewise, space is homogeneous and there is no (intrinsically) preferred location in the universe. To put it more clearly, the laws of nature are the same everywhere in the universe. (Caution : the phenomena may differ from place to place because of differing conditions at different locations. For example, the acceleration due to gravity at the moon is one-sixth that at the earth, but the law of gravitation is the same both on the moon and the earth.) This symmetry of the laws of nature with respect to translation in space gives rise to conservation of linear momentum. In the same way isotropy of space (no intrinsically preferred direction in space) underlies the law of conservation of angular momentum*. The conservation laws of charge and other attributes of elementary particles can also be related to certain abstract symmetries. Symmetries of space and time and other abstract symmetries play a central role in modern theories of fundamental forces in nature.",
+      "bold_terms": ["law of gravitation"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Conservation laws in physics\nConservation of energy, momentum, angular momentum, charge, etc are considered to be fundamental laws in physics. At this moment, there are many such conservation laws. Apart from the above four, there are others which mostly deal with quantities which have been introduced in nuclear and particle physics. Some of the conserved quantities are called spin, baryon number, strangeness, hypercharge, etc, but you need not worry about them.\nA conservation law is a hypothesis, based on observations and experiments. It is important to remember that a conservation law cannot be proved. It can be verified, or disproved, by experiments. An experiment whose result is in conformity with the law verifies or substantiates the law; it does not prove the law. On the other hand, a single experiment whose result goes against the law is enough to disprove it.\nIt would be wrong to ask somebody to prove the law of conservation of energy. This law is an outcome of our experience over several centuries, and it has been found to be valid in all experiments, in mechanics, thermodynamics, electromagnetism, optics, atomic and nuclear physics, or any other area.\nSome students feel that they can prove the conservation of mechanical energy from a body falling under gravity, by adding the kinetic and potential energies at a point and showing that it turns out to be constant. As pointed out above, this is only a verification of the law, not its proof.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "* See Chapter 7",
+      "bold_terms": [],
+      "italic_terms": ["See Chapter 7"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "12",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Two-column page. Block 3 starts at the foot of the left column and continues in the right column below the 'Conservation laws in physics' box; it is kept as one block, with the box (block 4) after it. Block 5 is the page footnote for the asterisk on 'momentum*' in block 3. The box heading is bold heading type and is the first line of the box text, not a bold term."
+}

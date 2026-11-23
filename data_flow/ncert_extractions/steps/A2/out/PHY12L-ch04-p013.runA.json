@@ -1,0 +1,63 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "possesses what is called a cylindrical symmetry. The field that normally can depend on three coordinates depends only on one: r. Whenever there is symmetry, the solutions simplify.\n(ii) The field direction at any point on this circle is tangential to it. Thus, the lines of constant magnitude of magnetic field form concentric circles. Notice now, in Fig. 4.1(c), the iron filings form concentric circles. These lines called magnetic field lines form closed loops. This is unlike the electrostatic field lines which originate from positive charges and end at negative charges. The expression for the magnetic field of a straight wire provides a theoretical justification to Oersted’s experiments.\n(iii) Another interesting point to note is that even though the wire is infinite, the field due to it at a non-zero distance is not infinite. It tends to blow up only when we come very close to the wire. The field is directly proportional to the current and inversely proportional to the distance from the (infinitely long) current source.\n(iv) There exists a simple rule to determine the direction of the magnetic field due to a long wire. This rule, called the right-hand rule*, is:",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["cylindrical symmetry", "magnetic field lines", "not", "right-hand rule"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Grasp the wire in your right hand with your extended thumb pointing in the direction of the current. Your fingers will curl around in the direction of the magnetic field.",
+      "bold_terms": [],
+      "italic_terms": ["Grasp the wire in your right hand with your extended thumb pointing in the direction of the current. Your fingers will curl around in the direction of the magnetic field."]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Ampere’s circuital law is not new in content from Biot-Savart law. Both relate the magnetic field and the current, and both express the same physical consequences of a steady electrical current. Ampere’s law is to Biot-Savart law, what Gauss’s law is to Coulomb’s law. Both, Ampere’s and Gauss’s law relate a physical quantity on the periphery or boundary (magnetic or electric field) to another physical quantity, namely, the source, in the interior (current or charge). We also note that Ampere’s circuital law holds for steady currents which do not fluctuate with time. The following example will help us understand what is meant by the term enclosed current.",
+      "bold_terms": [],
+      "italic_terms": ["enclosed"]
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 4.7 Figure 4.13 shows a long straight wire of a circular cross-section (radius a) carrying steady current I. The current I is uniformly distributed across this cross-section. Calculate the magnetic field in the region r < a and r > a.",
+      "continues_on_next": true,
+      "bold_terms": ["Example 4.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [421, 1555, 907, 1840],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.13"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "* Note that there are two distinct right-hand rules: One which gives the direction of B on the axis of current-loop and the other which gives direction of B for a straight conducting wire. Fingers and thumb play different roles in the two.",
+      "bold_terms": [],
+      "italic_terms": ["two distinct"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "119",
+    "Moving Charges and",
+    "Magnetism",
+    "EXAMPLE 4.7",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block was null, but the page clearly opens mid-item (continuation of list item (i), 'possesses what is called a cylindrical symmetry...'), so first_block_continues_from_previous is true. Example 4.7 box (n=4, with Figure 4.13 inside it) presumably continues with its Solution on the next page; it is flagged continues_on_next, but the page's last block in reading order is the complete footnote (n=7), so last_block_continues_on_next is false. Reprint stamp on this page reads 'Reprint 2026-27'. Bold B in the footnote is vector notation and is excluded from bold_terms; italic scalars r, a, I excluded from italic_terms."
+}

@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "title": "A parallel plate capacitor (two circular discs) connected across an AC source",
+    "width": 310,
+    "height": 215,
+    "draw": [
+      {"kind": "ellipse", "centre": [97, 158], "rx": 23, "ry": 53},
+      {"kind": "curve", "points": [[91, 211], [79.5, 203.9], [71.1, 184.5], [68, 158], [71.1, 131.5], [79.5, 112.1], [91, 105]]},
+      {"kind": "line", "from": [91, 211], "to": [97, 211]},
+      {"kind": "line", "from": [91, 105], "to": [97, 105]},
+      {"kind": "ellipse", "centre": [208, 158], "rx": 24, "ry": 53},
+      {"kind": "curve", "points": [[202, 211], [190, 203.9], [181.2, 184.5], [178, 158], [181.2, 131.5], [190, 112.1], [202, 105]]},
+      {"kind": "line", "from": [202, 211], "to": [208, 211]},
+      {"kind": "line", "from": [202, 105], "to": [208, 105]},
+      {"kind": "line", "from": [12, 158], "to": [68, 158]},
+      {"kind": "line", "from": [208, 158], "to": [298, 158]},
+      {"kind": "line", "from": [12, 158], "to": [12, 32]},
+      {"kind": "line", "from": [298, 158], "to": [298, 32]},
+      {"kind": "line", "from": [12, 32], "to": [133, 32]},
+      {"kind": "line", "from": [177, 32], "to": [298, 32]},
+      {"kind": "circle", "centre": [155, 32], "r": 22},
+      {"kind": "curve", "points": [[145, 32], [147.5, 38], [150, 40], [152.5, 38], [155, 32], [157.5, 26], [160, 24], [162.5, 26], [165, 32]]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Two circular capacitor plates drawn in perspective (each a face ellipse plus the visible left rim of its thickness, blue-shaded in print, drawn in black ink) wired to an AC source (circle with a sine symbol). No text is printed inside the figure; the caption FIGURE 8.7 is not drawn. The plates are drawn as discs, not a capacitor schematic symbol, so no two-terminal component and no netlist are declared."
+}

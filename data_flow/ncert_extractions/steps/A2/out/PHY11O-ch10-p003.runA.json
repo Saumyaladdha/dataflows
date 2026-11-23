@@ -1,0 +1,133 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 10.1 The two thigh bones (femurs), each of cross-sectional area10 cm² support the upper part of a human body of mass 40 kg. Estimate the average pressure sustained by the femurs.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 10.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Answer Total cross-sectional area of the femurs is A = 2 × 10 cm² = 20 × 10⁻⁴ m². The force acting on them is F = 40 kg wt = 400 N (taking g = 10 m s⁻²). This force is acting vertically down and hence, normally on the femurs. Thus, the average pressure is",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [325, 683, 885, 739],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "10.2.1 Pascal’s Law"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The French scientist Blaise Pascal observed that the pressure in a fluid at rest is the same at all points if they are at the same height. This fact may be demonstrated in a simple way.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [319, 974, 806, 1344],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 10.2 Proof of Pascal’s law. ABC-DEF is an element of the interior of a fluid at rest. This element is in the form of a right-angled prism. The element is small so that the effect of gravity can be ignored, but it has been enlarged for the sake of clarity."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Fig. 10.2 shows an element in the interior of a fluid at rest. This element ABC-DEF is in the form of a right-angled prism. In principle, this prismatic element is very small so that every part of it can be considered at the same depth from the liquid surface and therefore, the effect of the gravity is the same at all these points. But for clarity we have enlarged this element. The forces on this element are those exerted by the rest of the fluid and they must be normal to the surfaces of the element as discussed above. Thus, the fluid exerts pressures Pa, Pb and Pc on this element of area corresponding to the normal forces Fa, Fb and Fc as shown in Fig. 10.2 on the faces BEFC, ADFC and ADEB denoted by Aa, Ab and Ac respectively. Then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [963, 375, 1562, 445],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [974, 487, 1568, 566],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Hence, pressure exerted is same in all directions in a fluid at rest. It again reminds us that like other types of stress, pressure is not a vector quantity. No direction can be assigned to it. The force against any area within (or bounding) a fluid at rest and under pressure is normal to the area, regardless of the orientation of the area.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Now consider a fluid element in the form of a horizontal bar of uniform cross-section. The bar is in equilibrium. The horizontal forces exerted at its two ends must be balanced or the pressure at the two ends should be equal. This proves that for a liquid in equilibrium the pressure is same at all points in a horizontal plane. Suppose the pressure were not equal in different parts of the fluid, then there would be a flow as the fluid will have some net force acting on it. Hence in the absence of flow the pressure in the fluid must be same everywhere in a horizontal plane.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "10.2.2 Variation of Pressure with Depth"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Consider a fluid at rest in a container. In Fig. 10.3 point 1 is at height h above a point 2. The pressures at points 1 and 2 are P₁ and P₂ respectively. Consider a cylindrical element of fluid having area of base A and height h. As the fluid is at rest the resultant horizontal forces should be zero and the resultant vertical forces should balance the weight of the element. The forces acting in the vertical direction are due to the fluid pressure at the top (P₁A) acting downward, at the bottom (P₂A) acting upward. If mg is weight of the fluid in the cylinder we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [963, 1792, 1568, 1826],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Now, if ρ is the mass density of the fluid, we have the mass of fluid to be m = ρV= ρhA so that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [963, 1932, 1568, 1971],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "252",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Paragraph n=8 spans the column break (left column bottom to right column top). Letter subscripts a, b, c on P, F and A (Pa, Pb, Pc, Fa, Fb, Fc, Aa, Ab, Ac) are printed as subscripts but have no consistent Unicode subscript form, so they are written inline as plain letters, matching the text layer. The two example end-markers (triangle glyphs) were omitted as decoration."
+}

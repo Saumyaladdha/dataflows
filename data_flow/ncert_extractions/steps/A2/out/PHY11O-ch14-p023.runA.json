@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [495, 230, 1115, 1180],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 14.23"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "14.4 Which of the following functions of time represent (a) simple harmonic, (b) periodic but not simple harmonic, and (c) non-periodic motion? Give period for each case of periodic motion (ω is any positive constant):\n(a) sin ωt – cos ωt\n(b) sin³ ωt\n(c) 3 cos (π/4 – 2ωt)\n(d) cos ωt + cos 3ωt + cos 5ωt\n(e) exp (–ω²t²)\n(f) 1 + ωt + ω²t²"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "14.5 A particle is in linear simple harmonic motion between two points, A and B, 10 cm apart. Take the direction from A to B as the positive direction and give the signs of velocity, acceleration and force on the particle when it is\n(a) at the end A,\n(b) at the end B,\n(c) at the mid-point of AB going towards A,\n(d) at 2 cm away from B going towards A,\n(e) at 3 cm away from A going towards B, and\n(f) at 4 cm away from B going towards A."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "14.6 Which of the following relationships between the acceleration a and the displacement x of a particle involve simple harmonic motion?\n(a) a = 0.7x\n(b) a = –200x²\n(c) a = –10x\n(d) a = 100x³"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "363",
+    "2022-23"
+  ],
+  "note": "Exercises page. Block 1 is the four-panel graph Fig. 14.23 (a)-(d), which belongs to exercise 14.3 on the previous page; previous_page_last_block was null so continuation could not be confirmed, and the page itself starts with a complete figure rather than mid-sentence. Page ends on a complete option line, 14.6 (d), so last block is not marked as continuing. Reprint stamp on this page reads 2022-23 (not 2024-25)."
+}

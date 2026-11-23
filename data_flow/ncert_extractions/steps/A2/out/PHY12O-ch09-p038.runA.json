@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(b) What is the answer if there is no outer covering of the pipe?",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "9.18 Answer the following questions:\n(a) You have learnt that plane and convex mirrors produce virtual images of objects. Can they produce real images under some circumstances? Explain.\n(b) A virtual image, we always say, cannot be caught on a screen. Yet when we ‘see’ a virtual image, we are obviously bringing it on to the ‘screen’ (i.e., the retina) of our eye. Is there a contradiction?\n(c) A diver under water, looks obliquely at a fisherman standing on the bank of a lake. Would the fisherman look taller or shorter to the diver than what he actually is?\n(d) Does the apparent depth of a tank of water change if viewed obliquely?  If so, does the apparent depth increase or decrease?\n(e) The refractive index of diamond is much greater than that of ordinary glass. Is this fact of some use to a diamond cutter?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "9.19 The image of a small electric bulb fixed on the wall of a room is to be obtained on the opposite wall 3m away by means of a large convex lens. What is the maximum possible focal length of the lens required for the purpose?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "9.20 A screen is placed 90cm from an object. The image of the object on the screen is formed by a convex lens at two different locations separated by 20cm. Determine the focal length of the lens."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "9.21 (a) Determine the ‘effective focal length’ of the combination of the two lenses in Exercise 9.10, if they are placed 8.0cm apart with their principal axes coincident. Does the answer depend on which side of the combination a beam of parallel light is incident? Is the notion of effective focal length of this system useful at all?\n(b) An object 1.5 cm in size is placed on the side of the convex lens in the arrangement (a) above. The distance between the object and the convex lens is 40 cm. Determine the magnification produced by the two-lens system, and the size of the image."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "9.22 At what angle should a ray of light be incident on the face of a prism of refracting angle 60° so that it just suffers total internal reflection at the other face? The refractive index of the material of the prism is 1.524."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "9.23 A card sheet divided into squares each of size 1 mm² is being viewed at a distance of 9 cm through a magnifying glass (a converging lens of focal length 9 cm) held close to the eye.\n(a) What is the magnification produced by the lens?  How much is the area of each square in the virtual image?\n(b) What is the angular magnification (magnifying power) of the lens?\n(c) Is the magnification in (a) equal to the magnifying power in (b)? Explain."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "346",
+    "2022-23"
+  ],
+  "note": "Exercises page. Block n=1 is sub-part (b) of exercise 9.17, which begins on the previous page (previous_page_last_block was null, but the page clearly opens mid-question). Each exercise is its own question block with sub-parts on their own lines. Running header 'Physics', page number '346' and reprint stamp '2022-23' removed."
+}

@@ -1,0 +1,131 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Of course, as expected, if we put b = 0, all equations of a damped oscillator in this section reduce to the corresponding equations of an undamped oscillator.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 14.10 For the damped oscillator shown in Fig. 14.19, the mass m of the block is 200 g, k = 90 N m⁻¹ and the damping constant b is 40 g s⁻¹. Calculate (a) the period of oscillation, (b) time taken for its amplitude of vibrations to drop to half of its initial value, and (c) the time taken for its mechanical energy to drop to half its initial value.",
+      "bold_terms": ["Example 14.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Answer (a) We see that km = 90×0.2 = 18 kg N m⁻¹ = kg² s⁻²; therefore √km = 4.243 kg s⁻¹, and b = 0.04 kg s⁻¹. Therefore, b is much less than √km . Hence, the time period T from Eq. (14.34) is given by",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [200, 955, 445, 1245],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "(b) Now, from Eq. (14.33), the time, T₁/₂, for the amplitude to drop to half of its initial value is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [200, 1420, 512, 1710],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(c) For calculating the time, t₁/₂, for its mechanical energy to drop to half its initial value we make use of Eq. (14.35). From this equation we have,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [200, 1898, 612, 1945],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [815, 233, 1205, 500],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "This is just half of the decay period for amplitude. This is not surprising, because, according to Eqs. (14.33) and (14.35), energy depends on the square of the amplitude. Notice that there is a factor of 2 in the exponents of the two exponentials.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "14.10 FORCED OSCILLATIONS AND RESONANCE"
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "When a system (such as a simple pendulum or a block attached to a spring) is displaced from its equilibrium position and released, it oscillates with its natural frequency ω, and the oscillations are called free oscillations. All free oscillations eventually die out because of the ever present damping forces. However, an external agency can maintain these oscillations. These are called forced or driven oscillations. We consider the case when the external force is itself periodic, with a frequency ωd called the driven frequency. The most important fact of forced periodic oscillations is that the system oscillates not with its natural frequency ω, but at the frequency ωd of the external agency; the free oscillations die out due to damping. The most familiar example of forced oscillation is when a child in a garden swing periodically presses his feet against the ground (or someone else periodically gives the child a push) to maintain the oscillations.",
+      "bold_terms": ["free oscillations", "forced", "driven"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Suppose an external force F(t) of amplitude F₀ that varies periodically with time is applied to a damped oscillator. Such a force can be represented as,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [882, 1615, 1455, 1660],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The motion of a particle under the combined action of a linear restoring force, damping force and a time dependent driving force represented by Eq. (14.36) is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [882, 1808, 1455, 1860],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Substituting d²x/dt² for acceleration in Eq. (14.37a) and rearranging it, we get",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "357",
+    "2022-23"
+  ],
+  "note": "Two-column page; left column first. Display equations deferred: T = 2π√(m/k) working (n=4), T₁/₂ working (n=6), and the t₁/₂ energy derivation which spans the column break (n=8 left-column bottom, n=9 right-column top). The end-of-example triangle marker is decoration and omitted.'ωd' is printed with a subscript d; Unicode has no subscript d, so it is kept as 'ωd' as in the text layer. In 'F(t) = Fo cos ωd t' the text layer writes 'Fo'; prose amplitude F₀ is written with subscript zero as printed. bbox values are in original image pixels (1690x2223). previous_page_last_block was null; page opens with an indented new paragraph, so no continuation."
+}

@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [272, 206, 787, 521],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 10.14 Steady state heat flow by conduction in a bar with its two ends maintained at temperatures TC and TD; (TC > TD)."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "experimentally that in this steady state, the rate of flow of heat (or heat current) H is proportional to the temperature difference (TC – TD) and the area of cross-section A and is inversely proportional to the length L :",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [234, 858, 842, 934],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The constant of proportionality K is called the thermal conductivity of the material. The greater the value of K for a material, the more rapidly will it conduct heat. The SI unit of K is J s⁻¹ m⁻¹ K⁻¹ or W m⁻¹ K⁻¹. The thermal conductivities of various substances are listed in Table 10.6. These values vary slightly with temperature, but can be considered to be constant over a normal temperature range.",
+      "bold_terms": ["thermal conductivity"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Compare the relatively large thermal conductivities of good thermal conductors and, metals, with the relatively small thermal conductivities of some good thermal insulators, such as wood and glass wool. You may have noticed that some cooking pots have copper coating on the bottom. Being a good conductor of heat, copper promotes the distribution of heat over the bottom of a pot for uniform cooking. Plastic foams, on the other hand, are good insulators, mainly because they contain pockets of air. Recall that gases are poor conductors, and note the low thermal conductivity of air in the Table 10.5. Heat retention and transfer are important in many other applications. Houses made of concrete roofs get very hot during summer days because thermal conductivity of concrete (though much smaller than that of a metal) is still not small enough. Therefore, people, usually, prefer to give a layer of earth or foam insulation on the ceiling so that heat transfer is prohibited and keeps the room cooler. In some situations, heat transfer is critical. In a nuclear reactor, for example, elaborate heat transfer systems need to be installed so that the enormous energy produced by nuclear fission in the core transits out sufficiently fast, thus preventing the core from overheating.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Table 10.6 Thermal conductivities of some material"
+    },
+    {
+      "n": 8,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [887, 570, 1521, 1553],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 10.6 What is the temperature of the steel-copper junction in the steady state of the system shown in Fig. 10.15. Length of the steel rod = 15.0 cm, length of the copper rod = 10.0 cm, temperature of the furnace = 300 °C, temperature of the other end = 0 °C. The area of cross section of the steel rod is twice that of the copper rod. (Thermal conductivity of steel = 50.2 J s⁻¹ m⁻¹ K⁻¹; and of copper = 385 J s⁻¹m⁻¹ K⁻¹).",
+      "continues_on_next": true,
+      "bold_terms": ["Example 10.6"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "215",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 14, not page 1; the page's prose visibly starts mid-sentence ('experimentally that in this steady state...'), so the paragraph is marked as continuing from the previous page. The Example 10.6 box ends with the problem statement; its solution continues on the next page. Subscript capital C/D (T_C, T_D) have no Unicode subscript form and are written as TC/TD as in the text layer. The '⊳' glyph in the text layer is the Example box's arrow marker, not text."
+}

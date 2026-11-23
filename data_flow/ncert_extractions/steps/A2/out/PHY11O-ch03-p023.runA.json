@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "heading", "text": "APPENDIX 3.1 : ELEMENTS OF CALCULUS"},
+    {"n": 2, "kind": "heading", "text": "Differential Calculus"},
+    {"n": 3, "kind": "paragraph", "text": "Using the concept of ‘differential coefficient’ or ‘derivative’, we can easily define velocity and acceleration. Though you will learn in detail in mathematics about derivatives, we shall introduce this concept in brief in this Appendix so as to facilitate its use in describing physical quantities involved in motion.", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "paragraph", "text": "Suppose we have a quantity y whose value depends upon a single variable x, and is expressed by an equation defining y as some specific function of x. This is represented as:", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [540, 545, 1500, 592], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "This relationship can be visualised by drawing a graph of function y = f (x) regarding y and x as Cartesian coordinates, as shown in Fig. 3.30 (a).", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "figure", "needs_special": true, "bbox": [223, 681, 1494, 1092], "text": ""},
+    {"n": 8, "kind": "figure_caption", "text": "Fig. 3.30"},
+    {"n": 9, "kind": "paragraph", "text": "Consider the point P on the curve y = f (x) whose coordinates are (x, y) and another point Q where coordinates are (x + ∆x, y + ∆y). The slope of the line joining P and Q is given by:", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [540, 1215, 1494, 1290], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "Suppose now that the point Q moves along the curve towards P. In this process, ∆y and ∆x decrease and approach zero; though their ratio ∆y/∆x will not necessarily vanish. What happens to the line PQ as ∆y→ 0, ∆x→ 0. You can see that this line becomes a tangent to the curve at point P as shown in Fig. 3.30(b). This means that tan θ approaches the slope of the tangent at P, denoted by m:", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [501, 1518, 1494, 1600], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "The limit of the ratio ∆y/∆x as ∆x approaches zero is called the derivative of y with respect to x and is written as dy/dx. It represents the slope of the tangent line to the curve y = f (x) at the point (x, y).", "bold_terms": [], "italic_terms": ["The limit of the ratio ∆y/∆x as ∆x approaches zero is called the derivative of y with respect to x"]},
+    {"n": 14, "kind": "paragraph", "text": "Since y = f (x) and y + ∆y = f (x + ∆x), we can write the definition of the derivative as:", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [403, 1742, 985, 1825], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "Given below are some elementary formulae for derivatives of functions. In these u (x) and v (x) represent arbitrary functions of x, and a and b denote constant quantities that are independent of x. Derivatives of some common functions are also listed .", "continues_on_next": false, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MOTION IN A STRAIGHT LINE",
+    "61",
+    "2022-23"
+  ],
+  "note": "Page is Appendix 3.1 (Elements of Calculus), printed inside this chapter's own PDF under the chapter's running header; it is the chapter's own numbered appendix, so it is transcribed as content rather than dropped as book back matter. Reprint stamp on this page reads 2022-23 (not 2024-25). Display equations (1), (2), (3) and the derivative definition are deferred as equation blocks; the inline stacked fraction in block 11 is written linearly as ∆y/∆x. In block 11 the word 'and' in '∆y and ∆x' prints in italic (typesetting slip, not recorded as a term). Bbox values are in original image pixels (1825x2182)."
+}

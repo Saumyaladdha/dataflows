@@ -1,0 +1,34 @@
+{
+  "spec": {
+    "title": "Block diagram of a receiver: antenna, amplifier, IF stage, detector, amplifier, output",
+    "width": 1284,
+    "height": 216,
+    "draw": [
+      {"kind": "line", "from": [127, 205], "to": [153, 160]},
+      {"kind": "line", "from": [179, 205], "to": [153, 160]},
+      {"kind": "line", "from": [153, 160], "to": [153, 51]},
+      {"kind": "line", "from": [153, 51], "to": [268.5, 51]},
+      {"kind": "block", "centre": [349.75, 48], "w": 162.5, "h": 60},
+      {"kind": "line", "from": [431, 51], "to": [510, 51], "arrow": "end"},
+      {"kind": "block", "centre": [591.5, 48], "w": 163, "h": 60},
+      {"kind": "line", "from": [673, 51], "to": [747.5, 51], "arrow": "end"},
+      {"kind": "block", "centre": [829.25, 48], "w": 163.5, "h": 60},
+      {"kind": "line", "from": [911, 51], "to": [1003.5, 51], "arrow": "end"},
+      {"kind": "block", "centre": [1085.25, 48], "w": 163.5, "h": 60},
+      {"kind": "line", "from": [1167, 45.5], "to": [1259, 45.5], "arrow": "end"},
+      {"kind": "label", "text": "RECEIVING", "at": [70, 196], "style": "serif", "size": 17},
+      {"kind": "label", "text": "ANTENNA", "at": [61, 171], "style": "serif", "size": 17},
+      {"kind": "label", "text": "Received signal", "at": [177, 26], "style": "serif", "size": 17},
+      {"kind": "label", "text": "AMPLIFIER", "at": [349.75, 48], "style": "serif", "size": 17},
+      {"kind": "label", "text": "IF STAGE", "at": [591.5, 48], "style": "serif", "size": 17},
+      {"kind": "label", "text": "DETECTOR", "at": [829.25, 48], "style": "serif", "size": 17},
+      {"kind": "label", "text": "AMPLIFIER", "at": [1085.25, 48], "style": "serif", "size": 17},
+      {"kind": "label", "text": "OUTPUT", "at": [1225, 69], "style": "serif", "size": 17}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Block diagram (no circuit components, no labelled angles). Coordinates measured from the cut image (1284 x 216 px, y flipped). Boxes are printed with a light-blue fill; drawn as plain blocks. printed_text is empty, so the labels may be outlined art in the PDF."
+}

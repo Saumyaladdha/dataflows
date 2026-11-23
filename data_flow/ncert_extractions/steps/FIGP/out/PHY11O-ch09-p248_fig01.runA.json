@@ -1,0 +1,23 @@
+{"spec": {"title": "Steel and brass wires in series hanging from a ceiling with 4.0 kg and 6.0 kg loads", "width": 330, "height": 400, "draw": [
+{"kind": "line", "from": [12, 362], "to": [298, 362]},
+{"kind": "line", "from": [16, 362], "to": [28, 385]},
+{"kind": "line", "from": [46, 362], "to": [58, 385]},
+{"kind": "line", "from": [76, 362], "to": [88, 385]},
+{"kind": "line", "from": [106, 362], "to": [118, 385]},
+{"kind": "line", "from": [136, 362], "to": [148, 385]},
+{"kind": "line", "from": [166, 362], "to": [178, 385]},
+{"kind": "line", "from": [196, 362], "to": [208, 385]},
+{"kind": "line", "from": [226, 362], "to": [238, 385]},
+{"kind": "line", "from": [256, 362], "to": [268, 385]},
+{"kind": "line", "from": [286, 362], "to": [298, 385]},
+{"kind": "line", "from": [148, 362], "to": [148, 190]},
+{"kind": "polygon", "points": [[125, 190], [175, 190], [175, 165], [125, 165]], "fill": "#dddddd"},
+{"kind": "line", "from": [148, 165], "to": [148, 35]},
+{"kind": "polygon", "points": [[115, 35], [185, 35], [185, 5], [115, 5]], "fill": "#dddddd"},
+{"kind": "label", "text": "1.5 m", "at": [200, 290], "style": "serif"},
+{"kind": "label", "text": "Steel", "at": [210, 245], "style": "serif"},
+{"kind": "label", "text": "4.0 kg", "at": [248, 172], "style": "serif"},
+{"kind": "label", "text": "1.0 m", "at": [195, 115], "style": "serif"},
+{"kind": "label", "text": "Brass", "at": [213, 75], "style": "serif"},
+{"kind": "label", "text": "6.0 kg", "at": [248, 18], "style": "serif"}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": ""}

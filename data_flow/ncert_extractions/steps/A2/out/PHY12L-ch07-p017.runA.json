@@ -1,0 +1,121 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Since ϕ is negative, the current in the circuit lags the voltage across the source.\n(c) The power dissipated in the circuit is",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [243, 405, 756, 562],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "(d) Power factor = cos ϕ = cos(–53.1°) = 0.6",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 7.9 Suppose the frequency of the source in the previous example can be varied. (a) What is the frequency of the source at which resonance occurs? (b) Calculate the impedance, the current, and the power dissipated at the resonant condition.",
+      "bold_terms": ["Example 7.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Solution\n(a) The frequency at which the resonance occurs is",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 880, 756, 1112],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "(b) The impedance Z at resonant condition is equal to the resistance:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1183, 416, 1215],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "The rms current at resonance is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1291, 621, 1372],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "The power dissipated at resonance is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1436, 707, 1474],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "You can see that in the present case, power dissipated at resonance is more than the power dissipated in Example 7.8.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Example 7.10 At an airport, a person is made to walk through the doorway of a metal detector, for security reasons. If she/he is carrying anything made of metal, the metal detector emits a sound. On what principle does this detector work?",
+      "bold_terms": ["Example 7.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Solution The metal detector works on the principle of resonance in ac circuits. When you walk through a metal detector, you are, in fact, walking through a coil of many turns. The coil is connected to a capacitor tuned so that the circuit is in resonance. When you walk through with metal in your pocket, the impedance of the circuit changes – resulting in significant change in current in the circuit. This change in current is detected and the electronic circuitry causes a sound to be emitted as an alarm.",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "193",
+    "Alternating Current",
+    "EXAMPLE 7.8",
+    "EXAMPLE 7.9",
+    "EXAMPLE 7.10",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-way through the Example 7.8 solution box (continued from the previous page). The text layer renders the phase angle as 'f'; the image prints ϕ, transcribed as ϕ. Display equations deferred to A2S. The page carries the stamp 'Reprint 2026-27' (no '2024-25' stamp is printed); the margin tabs 'EXAMPLE 7.8/7.9/7.10' are removed as furniture."
+}

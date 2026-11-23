@@ -1,0 +1,164 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "This clearly shows that the force due to earth’s gravity decreases with distance.  If one assumes that the gravitational force due to the earth decreases in proportion to the inverse square of the distance from the centre of the earth, we will have",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [455, 392, 690, 438],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "and we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [267, 452, 845, 540],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "in agreement with a value of g ≃ 9.8  m s⁻² and the value of aₘ from Eq. (8.3).  These observations led Newton to propose the following Universal Law of Gravitation :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Every body in the universe attracts every other body with a force which is directly proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The quotation is essentially from Newton’s famous treatise  called ‘Mathematical Principles of Natural Philosophy’ (Principia for short).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Stated Mathematically, Newton’s gravitation law reads : The force F on a point mass m₂ due to another point mass m₁ has the magnitude",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [267, 1063, 845, 1139],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Equation (8.5) can be expressed in vector form as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [267, 1194, 763, 1379],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where G is the universal gravitational constant, r̂ is the unit vector from m₁ to m₂ and r = r₂ – r₁ as shown in Fig. 8.3.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [262, 1504, 796, 1886],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig. 8.3 Gravitational force on m₁ due to m₂ is along r where the vector r is (r₂– r₁)."
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The  gravitational force is attractive, i.e., the force F is along – r. The force on point mass m₁ due to m₂ is of course – F by Newton’s third law. Thus, the gravitational force F₁₂ on the body 1 due to 2 and F₂₁ on the body 2 due to 1 are related as F₁₂ = – F₂₁.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Before we can apply Eq. (8.5) to objects under consideration, we have to be careful since the law refers to point masses whereas we deal with extended objects which have finite size. If we have a collection of point masses, the force on any one of them is the vector sum of the gravitational forces exerted by the other point masses as shown in Fig 8.4.",
+      "bold_terms": ["point"],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [959, 719, 1466, 1194],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "figure_caption",
+      "text": "Fig. 8.4 Gravitational force on point mass m₁ is the vector sum of the gravitational forces exerted by m₂, m₃ and m₄."
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "The total force on m₁ is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 1406, 1510, 1488],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "box",
+      "text": "Example 8.2  Three equal masses of m kg each are fixed at the vertices of an equilateral triangle ABC.\n(a) What is the force acting on a mass 2m placed at the centroid G of the triangle?\n(b) What is the force if the mass at the vertex A is doubled ?\nTake AG = BG = CG = 1 m (see Fig. 8.5)",
+      "bold_terms": ["Example 8.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "Answer  (a) The angle between GC and the positive x-axis is 30° and so is the angle between GB and the negative x-axis. The individual forces in vector notation are",
+      "continues_on_next": true,
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "GRAVITATION",
+    "187",
+    "2022-23"
+  ],
+  "note": "Inline proportionality expression 'aₘ α Rₘ⁻² ; g α R_E⁻²' (subscript E has no Unicode form; text layer scrambled it) deferred as its own equation block n=2, leaving 'and we get' as a short block n=3. Vector symbols (bold F, r, F₁₂, F₂₁) are excluded from bold_terms by the vector-notation rule. Stray figure label 'O' in the text layer belongs to Fig. 8.3."
+}

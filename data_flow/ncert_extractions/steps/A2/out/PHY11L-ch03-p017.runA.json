@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "heading", "text": "SUMMARY"},
+    {"n": 2, "kind": "paragraph", "text": "1. Scalar quantities are quantities with magnitudes only. Examples are distance, speed, mass and temperature.", "bold_terms": [], "italic_terms": ["Scalar quantities"]},
+    {"n": 3, "kind": "paragraph", "text": "2. Vector quantities are quantities with magnitude and direction both. Examples are displacement, velocity and acceleration. They obey special rules of vector algebra.", "bold_terms": [], "italic_terms": ["Vector quantities"]},
+    {"n": 4, "kind": "paragraph", "text": "3. A vector A multiplied by a real number λ is also a vector, whose magnitude is λ times the magnitude of the vector A and whose direction is the same or opposite depending upon whether λ is positive or negative.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "4. Two vectors A and B may be added graphically using head-to-tail method or parallelogram method.", "bold_terms": [], "italic_terms": ["added graphically", "head-to-tail method", "parallelogram method"]},
+    {"n": 6, "kind": "paragraph", "text": "5. Vector addition is commutative :\nA + B = B + A\nIt also obeys the associative law :\n(A + B) + C = A + (B + C)", "bold_terms": [], "italic_terms": ["commutative", "associative law"]},
+    {"n": 7, "kind": "paragraph", "text": "6. A null or zero vector is a vector with zero magnitude. Since the magnitude is zero, we don’t have to specify its direction. It has the properties :\nA + 0 = A\nλ0 = 0\n0 A = 0", "bold_terms": [], "italic_terms": ["null", "zero vector"]},
+    {"n": 8, "kind": "paragraph", "text": "7. The subtraction of vector B from A is defined as the sum of A and –B :\nA – B = A+ (–B)", "bold_terms": [], "italic_terms": ["subtraction"]},
+    {"n": 9, "kind": "paragraph", "text": "8. A vector A can be resolved into component along two given vectors a and b lying in the same plane :\nA = λ a + µ b\nwhere λ and µ are real numbers.", "bold_terms": [], "italic_terms": ["resolved"]},
+    {"n": 10, "kind": "paragraph", "text": "9. A unit vector associated with a vector A has magnitude 1 and is along the vector A:", "bold_terms": [], "italic_terms": ["unit vector"]},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [690, 1070, 820, 1155], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "The unit vectors î, ĵ, k̂ are vectors of unit magnitude and point in the direction of the x-, y-, and z-axes, respectively in a right-handed coordinate system.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "10. A vector A can be expressed as", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [695, 1270, 885, 1322], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "where Ax, Ay are its components along x-, and y -axes. If vector A makes an angle θ with the x-axis, then Ax = A cos θ, Ay=A sin θ and", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [980, 1360, 1420, 1450], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "11. Vectors can be conveniently added using analytical method. If sum of two vectors A and B, that lie in x-y plane, is R, then :", "bold_terms": [], "italic_terms": ["analytical method"]},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [365, 1518, 1045, 1570], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "12. The position vector of an object in x-y plane is given by r = x î + y ĵ and the displacement from position r to position r’ is given by", "bold_terms": [], "italic_terms": ["position vector", "displacement"]},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [495, 1640, 785, 1785], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "13. If an object undergoes a displacement ∆r in time ∆t, its average velocity is given by\nv = ∆r/∆t. The velocity of an object at time t is the limiting value of the average velocity as ∆t tends to zero :", "bold_terms": [], "italic_terms": ["average velocity", "velocity"], "continues_on_next": true}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "43",
+    "2024-25"
+  ],
+  "note": "Page is the start of the chapter SUMMARY box; each numbered summary point is its own block. Display equations with fractions, hats, radicals or letter subscripts (n̂ = A/|A|; A = Axî + Ayĵ; A = |A| = √(Ax² + Ay²), tanθ = Ay/Ax; R = Rxî + Ryĵ with Rx, Ry; the three-line ∆r derivation) are deferred as needs_special. Inline letter subscripts (Ax, Ay) are left as plain letters because Unicode has no subscript y; the page prints them as subscripts. Item 13's inline fraction ∆r over ∆t is written as ∆r/∆t. Bold single-letter vectors (A, B, C, R, r, a, b, v, 0) are vector notation and not listed in bold_terms. Summary continues on the next page."
+}

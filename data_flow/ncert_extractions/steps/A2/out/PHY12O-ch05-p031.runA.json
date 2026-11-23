@@ -1,0 +1,62 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "earth’s magnetic field at the place is 0.39 G, and the angle of dip is 35°. The magnetic declination is nearly zero. What are the resultant magnetic fields at points 4.0 cm below the cable?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "5.20 A compass needle free to turn in a horizontal plane is placed at the centre of circular coil of 30 turns and radius 12 cm. The coil is in a vertical plane making an angle of 45° with the magnetic meridian. When the current in the coil is 0.35 A, the needle points west to east.\n(a) Determine the horizontal component of the earth’s magnetic field at the location.\n(b) The current in the coil is reversed, and the coil is rotated about its vertical axis by an angle of 90° in the anticlockwise sense looking from above. Predict the direction of the needle. Take the magnetic declination at the places to be zero.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "5.21 A magnetic dipole is under the influence of two magnetic fields. The angle between the field directions is 60°, and one of the fields has a magnitude of 1.2 × 10⁻² T. If the dipole comes to stable equilibrium at an angle of 15° with this field, what is the magnitude of the other field?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "5.22 A monoenergetic (18 keV) electron beam initially in the horizontal direction is subjected to a horizontal magnetic field of 0.04 G normal to the initial direction. Estimate the up or down deflection of the beam over a distance of 30 cm (mₑ = 9.11 × 10⁻³¹ kg). [Note: Data in this exercise are so chosen that the answer will give you an idea of the effect of earth’s magnetic field on the motion of the electron beam from the electron gun to the screen in a TV set.]",
+      "bold_terms": ["Note:"],
+      "italic_terms": ["Data"]
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "5.23 A sample of paramagnetic salt contains 2.0 × 10²⁴ atomic dipoles each of dipole moment 1.5 × 10⁻²³ J T⁻¹. The sample is placed under a homogeneous magnetic field of 0.64 T, and cooled to a temperature of 4.2 K. The degree of magnetic saturation achieved is equal to 15%. What is the total dipole moment of the sample for a magnetic field of 0.98 T and a temperature of 2.8 K? (Assume Curie’s law)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "5.24 A Rowland ring of mean radius 15 cm has 3500 turns of wire wound on a ferromagnetic core of relative permeability 800. What is the magnetic field B in the core for a magnetising current of 1.2 A?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "5.25 The magnetic moment vectors µₛ and µₗ associated with the intrinsic spin angular momentum S and orbital angular momentum l, respectively, of an electron are predicted by quantum theory (and verified experimentally to a high accuracy) to be given by:\nµₛ = –(e/m) S,\nµₗ = –(e/2m)l\nWhich of these relations is in accordance with the result expected classically? Outline the derivation of the classical result.",
+      "bold_terms": [],
+      "italic_terms": ["classically"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and Matter",
+    "203",
+    "2022-23"
+  ],
+  "note": "Exercises page. previous_page_last_block is null, but the page plainly opens mid-question (tail of exercise 5.19, 'earth’s magnetic field at the place is 0.39 G...'), so block 1 is marked as continuing from the previous page. The two short relations in 5.25 are kept inline inside the question block so the question stays one citable unit; bold vector symbols (µ, S, l, B) are not listed in bold_terms per the vector-notation rule."
+}

@@ -1,0 +1,77 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "10.2 HUYGENS PRINCIPLE"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We would first define a wavefront: when we drop a small stone on a calm pool of water, waves spread out from the point of impact. Every point on the surface starts oscillating with time. At any instant, a photograph of the surface would show circular rings on which the disturbance is maximum. Clearly, all points on such a circle are oscillating in phase because they are at the same distance from the source. Such a locus of points, which oscillate in phase is called a wavefront; thus a wavefront is defined as a surface of constant phase. The speed with which the wavefront moves outwards from the source is called the speed of the wave. The energy of the wave travels in a direction perpendicular to the wavefront.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["wavefront", "a wavefront is defined as a surface of constant phase"]
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1150, 341, 1422, 559],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.1 (a) A diverging spherical wave emanating from a point source. The wavefronts are spherical."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "If we have a point source emitting waves uniformly in all directions, then the locus of points which have the same amplitude and vibrate in the same phase are spheres and we have what is known as a spherical wave as shown in Fig. 10.1(a). At a large distance from the source, a small portion of the sphere can be considered as a plane and we have what is known as a plane wave [Fig. 10.1(b)].",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["spherical wave", "plane wave"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1140, 937, 1448, 1108],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.1 (b) At a large distance from the source, a small portion of the spherical wave can be approximated by a plane wave."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Now, if we know the shape of the wavefront at t = 0, then Huygens principle allows us to determine the shape of the wavefront at a later time τ. Thus, Huygens principle is essentially a geometrical construction, which given the shape of the wafefront at any time allows us to determine the shape of the wavefront at a later time. Let us consider a diverging wave and let F₁F₂ represent a portion of the spherical wavefront at t = 0 (Fig. 10.2). Now, according to Huygens principle, each point of the wavefront is the source of a secondary disturbance and the wavelets emanating from these points spread out in all directions with the speed of the wave. These wavelets emanating from the wavefront are usually referred to as secondary wavelets and if we draw a common tangent to all these spheres, we obtain the new position of the wavefront at a later time.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["each point of the wavefront is the source of a secondary disturbance and the wavelets emanating from these points spread out in all directions with the speed of the wave. These wavelets emanating from the wavefront are usually referred to as secondary wavelets and if we draw a common tangent to all these spheres, we obtain the new position of the wavefront at a later time"]
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [320, 1491, 916, 1832],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.2 F₁F₂ represents the spherical wavefront (with O as centre) at t = 0. The envelope of the secondary wavelets emanating from F₁F₂ produces the forward moving wavefront G₁G₂. The backwave D₁D₂ does not exist."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "257",
+    "Reprint 2026-27"
+  ],
+  "note": "Image prints 'at a later time τ' (Greek tau) where the text layer has 't'; transcribed tau from the image. 'wafefront' is a misprint on the page, kept as printed. Subscripts in F₁F₂, G₁G₂, D₁D₂ restored from the image (text layer flattens them)."
+}

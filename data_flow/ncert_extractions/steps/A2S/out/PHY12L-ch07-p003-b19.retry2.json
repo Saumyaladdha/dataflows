@@ -1,0 +1,6 @@
+{
+ "kind": "equation",
+ "latex": "\\textcolor{#00AEEF}{\\textbf{**}}\\;\\; < \\cos 2\\omega t > = \\frac{1}{T} \\int_{0}^{T} \\cos 2\\omega t \\, dt = \\frac{1}{T} \\left[ \\frac{\\sin 2\\omega t}{2\\omega} \\right]_{0}^{T} = \\frac{1}{2\\omega T} \\left[ \\sin 2\\omega T - 0 \\right] = 0",
+ "number": "",
+ "note": "No equation number printed. A blue footnote marker '**' precedes the equation inside the target box; it is a footnote reference, not part of the equation, so it is omitted from latex. The line above (average value of a function F(t) over a period T) and 'Reprint 2026-27' lie outside the target box and are excluded. | retry2: the ** footnote marker kept, in the book's cyan."
+}

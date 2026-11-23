@@ -1,0 +1,59 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 2,
+      "kind": "list",
+      "text": "1. Atom, as a whole, is electrically neutral and therefore contains equal amount of positive and negative charges.\n2. In Thomson’s model, an atom is a spherical cloud of positive charges with electrons embedded in it.\n3. In Rutherford’s model, most of the mass of the atom and all its positive charge are concentrated in a tiny nucleus (typically one by ten thousand the size of an atom), and the electrons revolve around it.\n4. Rutherford nuclear model has two main difficulties in explaining the structure of atom: (a) It predicts that atoms are unstable because the accelerated electrons revolving around the nucleus must spiral into the nucleus. This contradicts the stability of matter. (b) It cannot explain the characteristic line spectra of atoms of different elements.\n5. Atoms of most of the elements are stable and emit characteristic spectrum. The spectrum consists of a set of isolated parallel lines termed as line spectrum. It provides useful information about the atomic structure.\n6. The atomic hydrogen emits a line spectrum consisting of various series. The frequency of any line in a series can be expressed as a difference of two terms;",
+      "bold_terms": [],
+      "italic_terms": ["Thomson’s model", "Rutherford’s model"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [272, 1035, 860, 1428],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "7. To explain the line spectra emitted by atoms, as well as the stability of atoms, Niel’s Bohr proposed a model for hydrogenic (single elctron) atoms. He introduced three postulates and laid the foundations of quantum mechanics:\n(a) In a hydrogen atom, an electron revolves in certain stable orbits (called stationary orbits) without the emission of radiant energy.\n(b) The stationary orbits are those for which the angular momentum is some integral multiple of h/2π. (Bohr’s quantisation condition.) That is L = nh/2π, where n is an integer called the principal quantum number.\n(c) The third postulate states that an electron might make a transition from one of its specified non-radiating orbits to another of lower energy. When it does so, a photon is emitted having energy equal to the energy difference between the initial and final states. The frequency (ν) of the emitted photon is then given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [322, 1880, 488, 1922],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "An atom absorbs radiation of the same frequency the atom emits, in which case the electron is transferred to an orbit with a higher value of n.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [322, 2020, 498, 2063],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Atoms",
+    "433",
+    "2022-23"
+  ],
+  "note": "Whole page is the chapter SUMMARY box (items 1-7(c)); it continues on the next page. Display equations (five hydrogen series formulas, hν = Ei – Ef, Ei + hν = Ef) deferred as needs_special. Inline italic symbols (h/2π, L = nh/2π, n) not listed as italic_terms per the scalar-symbol rule. Printed misspellings 'Niel’s' and 'elctron' kept as printed. Diagonal '© NCERT not to be republished' watermark ignored."
+}

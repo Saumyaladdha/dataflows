@@ -1,0 +1,14 @@
+{
+  "kind": "table",
+  "header": [],
+  "rows": [
+    ["Speed", "", "[LT⁻¹]", "m s⁻¹", ""],
+    ["(a) Average", "", "", "", "$= \\frac{\\textit{Path length}}{\\textit{Time interval}}$"],
+    ["(b) Instantaneous", "", "", "", "$= \\frac{dx}{dt}$"],
+    ["Acceleration", "", "[LT⁻²]", "m s⁻²", ""],
+    ["(a) Average", "$\\overline{a}$", "", "", "$= \\frac{\\Delta v}{\\Delta t}$"],
+    ["(b) Instantaneous", "$a$", "", "", "$= \\lim_{\\Delta t \\to 0} \\frac{\\Delta v}{\\Delta t} = \\frac{dv}{dt}$ In one dimension, its sign indicates the direction."]
+  ],
+  "repeated_header": false,
+  "note": "Continuation of a table from the previous page; no header row is repeated on this page, so header is empty. Two ruled rows (Speed, Acceleration) are printed; each is split here into its printed sub-lines ((a) Average, (b) Instantaneous) so each formula stays beside the sub-item it is aligned with. The running header 'MOTION IN A STRAIGHT LINE 23' above and the 'POINTS TO PONDER' box below lie outside target_box_in_crop and are excluded; the diagonal watermark is ignored."
+}

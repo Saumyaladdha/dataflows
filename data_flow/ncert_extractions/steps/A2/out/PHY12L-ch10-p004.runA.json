@@ -1,0 +1,82 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Thus, if we wish to determine the shape of the wavefront at t = τ, we draw spheres of radius vτ from each point on the spherical wavefront where v represents the speed of the waves in the medium. If we now draw a common tangent to all these spheres, we obtain the new position of the wavefront at t = τ. The new wavefront shown as G₁G₂ in Fig. 10.2 is again spherical with point O as the centre.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The above model has one shortcoming: we also have a backwave which is shown as D₁D₂ in Fig. 10.2. Huygens argued that the amplitude of the secondary wavelets is maximum in the forward direction and zero in the backward direction; by making this adhoc assumption, Huygens could explain the absence of the backwave. However, this adhoc assumption is not satisfactory and the absence of the backwave is really justified from more rigorous wave theory.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In a similar manner, we can use Huygens principle to determine the shape of the wavefront for a plane wave propagating through a medium (Fig. 10.3).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [190, 282, 362, 810],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.3 Huygens geometrical construction for a plane wave propagating to the right. F₁ F₂ is the plane wavefront at t = 0 and G₁G₂ is the wavefront at a later time τ. The lines A₁A₂, B₁B₂ … etc., are normal to both F₁F₂ and G₁G₂ and represent rays."
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "10.3 REFRACTION AND REFLECTION OF PLANE WAVES USING HUYGENS PRINCIPLE"
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "10.3.1 Refraction of a plane wave"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We will now use Huygens principle to derive the laws of refraction. Let PP′ represent the surface separating medium 1 and medium 2, as shown in Fig. 10.4. Let v₁ and v₂ represent the speed of light in medium 1 and medium 2, respectively. We assume a plane wavefront AB propagating in the direction A′A incident on the interface at an angle i as shown in the figure. Let τ be the time taken by the wavefront to travel the distance BC. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 1320, 700, 1378],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [564, 1400, 1193, 1848],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.4 A plane wave AB is incident at an angle i on the surface PP′ separating medium 1 and medium 2. The plane wave undergoes refraction and CE represents the refracted wavefront. The figure corresponds to v₂ < v₁ so that the refracted waves bends towards the normal."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "258",
+    "Reprint 2026-27"
+  ],
+  "note": "Text layer flattens τ to 't', subscripts (G1G2, v1) and primes (PP¢, A¢A); transcribed from the image as τ, G₁G₂, v₁, PP′, A′A. previous_page_last_block is null although this is page 4; the page opens with a complete sentence ('Thus, if we wish...') that reads as a new paragraph. Equation 'BC = v₁ τ' deferred to A2S."
+}

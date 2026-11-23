@@ -1,0 +1,32 @@
+{
+  "spec": {
+    "title": "Block diagram of a transmitter: message signal into an amplitude modulator with carrier, then a power amplifier feeding the transmitting antenna",
+    "width": 1030,
+    "height": 250,
+    "draw": [
+      {"kind": "line", "from": [12, 75], "to": [212, 75], "arrow": "end"},
+      {"kind": "block", "centre": [308.5, 76.5], "w": 193, "h": 67},
+      {"kind": "line", "from": [305, 18], "to": [305, 43], "arrow": "end"},
+      {"kind": "line", "from": [405, 75], "to": [488, 75], "arrow": "end"},
+      {"kind": "block", "centre": [585.5, 86.5], "w": 195, "h": 87},
+      {"kind": "line", "from": [683, 75], "to": [805, 75]},
+      {"kind": "line", "from": [805, 75], "to": [805, 192]},
+      {"kind": "line", "from": [805, 192], "to": [784, 238]},
+      {"kind": "line", "from": [805, 192], "to": [827, 238]},
+      {"kind": "label", "text": "m(t)", "italic": true, "at": [128, 105]},
+      {"kind": "label", "text": "Message signal", "style": "serif", "at": [115, 37]},
+      {"kind": "label", "text": "AMPLITUDE", "style": "serif", "at": [308.5, 90]},
+      {"kind": "label", "text": "MODULATOR", "style": "serif", "at": [308.5, 57]},
+      {"kind": "label", "text": "Carrier", "style": "serif", "at": [312, 10]},
+      {"kind": "label", "text": "POWER", "style": "serif", "at": [585.5, 95]},
+      {"kind": "label", "text": "AMPLIFIER", "style": "serif", "at": [585.5, 60]},
+      {"kind": "label", "text": "TRANSMITTING", "style": "serif", "at": [914, 188]},
+      {"kind": "label", "text": "ANTENNA", "style": "serif", "at": [879, 160]}
+    ],
+    "angles_claimed": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Block diagram redrawn as two boxes (printed with a light blue fill, drawn as plain blocks) with arrows and a V antenna. printed_text from the PDF text layer is empty, so the labels may be outlined art."
+}

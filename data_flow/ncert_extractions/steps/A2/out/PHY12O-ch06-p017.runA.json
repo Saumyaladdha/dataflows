@@ -1,0 +1,27 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "and intrinsic material properties. This aspect is akin to capacitance which for a parallel plate capacitor depends on the plate area and plate separation (geometry) and the dielectric constant K of the intervening medium (intrinsic material property).", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "Inductance is a scalar quantity. It has the dimensions of [M L² T⁻² A⁻²] given by the dimensions of flux divided by the dimensions of current. The SI unit of inductance is henry and is denoted by H. It is named in honour of Joseph Henry who discovered electromagnetic induction in USA, independently of Faraday in England.", "bold_terms": [], "italic_terms": ["henry"]},
+    {"n": 3, "kind": "heading", "text": "6.9.1 Mutual inductance"},
+    {"n": 4, "kind": "paragraph", "text": "Consider Fig. 6.15 which shows two long co-axial solenoids each of length l. We denote the radius of the inner solenoid S₁ by r₁ and the number of turns per unit length by n₁. The corresponding quantities for the outer solenoid S₂ are r₂ and n₂, respectively. Let N₁ and N₂ be the total number of turns of coils S₁ and S₂, respectively.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "When a current I₂ is set up through S₂, it in turn sets up a magnetic flux through S₁. Let us denote it by Φ₁. The corresponding flux linkage with solenoid S₁ is", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [577, 975, 1536, 1013], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "M₁₂ is called the mutual inductance of solenoid S₁ with respect to solenoid S₂. It is also referred to as the coefficient of mutual induction.", "bold_terms": [], "italic_terms": ["mutual inductance", "coefficient of mutual induction"]},
+    {"n": 8, "kind": "paragraph", "text": "For these simple co-axial solenoids it is possible to calculate M₁₂. The magnetic field due to the current I₂ in S₂ is µ₀n₂I₂. The resulting flux linkage with coil S₁ is,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [577, 1209, 1536, 1312], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "where n₁l is the total number of turns in solenoid S₁. Thus, from Eq. (6.9) and Eq. (6.10),", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [795, 1400, 1536, 1437], "text": ""},
+    {"n": 12, "kind": "figure", "needs_special": true, "bbox": [212, 1410, 719, 1900], "text": ""},
+    {"n": 13, "kind": "figure_caption", "text": "FIGURE 6.15 Two long co-axial solenoids of same length l."},
+    {"n": 14, "kind": "paragraph", "text": "Note that we neglected the edge effects and considered the magnetic field µ₀n₂I₂ to be uniform throughout the length and width of the solenoid S₂. This is a good approximation keeping in mind that the solenoid is long, implying l >> r₂.", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "We now consider the reverse case. A current I₁ is passed through the solenoid S₁ and the flux linkage with coil S₂ is,", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [795, 1742, 1536, 1782], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "M₂₁ is called the mutual inductance of solenoid S₂ with respect to solenoid S₁.", "bold_terms": [], "italic_terms": ["mutual inductance"]},
+    {"n": 18, "kind": "paragraph", "text": "The flux due to the current I₁ in S₁ can be assumed to be confined solely inside S₁ since the solenoids are very long. Thus, flux linkage with solenoid S₂ is", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [806, 1993, 1170, 2045], "text": "", "continues_on_next": true}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": ["Physics", "220", "2022-23"],
+  "note": "previous_page_last_block is null but the page visibly opens mid-sentence ('and intrinsic material properties.'), so the first block is marked as continuing. The page ends on the first line of the N2Φ2 flux-linkage derivation (no equation number yet), which presumably continues on the next page. FIGURE 6.15 caption given as its own figure_caption block; 'K', 'l' and other single-letter italic symbols excluded from italic_terms per the scalar-symbol rule."
+}

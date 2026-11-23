@@ -1,0 +1,11 @@
+{"spec": {"title": "Two discs (polaroids) one behind the other on a common axis, with light along the axis", "width": 345, "height": 190, "draw": [
+{"kind": "polygon", "points": [[69,180],[50.25,173.53],[34.35,155.10],[23.73,127.53],[20,95],[23.73,62.47],[34.35,34.90],[50.25,16.47],[69,10],[76,10],[57.25,16.47],[41.35,34.90],[30.73,62.47],[27,95],[30.73,127.53],[41.35,155.10],[57.25,173.53],[76,180]], "fill": "#1ea7e1"},
+{"kind": "ellipse", "centre": [76,95], "rx": 49, "ry": 85},
+{"kind": "polygon", "points": [[264,180],[245.25,173.53],[229.35,155.10],[218.73,127.53],[215,95],[218.73,62.47],[229.35,34.90],[245.25,16.47],[264,10],[271,10],[252.25,16.47],[236.35,34.90],[225.73,62.47],[222,95],[225.73,127.53],[236.35,155.10],[252.25,173.53],[271,180]], "fill": "#1ea7e1"},
+{"kind": "ellipse", "centre": [271,95], "rx": 49, "ry": 85},
+{"kind": "line", "from": [0,95], "to": [20,95], "arrow": "end"},
+{"kind": "line", "from": [20,95], "to": [125,95]},
+{"kind": "line", "from": [125,95], "to": [215,95], "dashed": true},
+{"kind": "line", "from": [215,95], "to": [334,95], "arrow": "end"}
+], "angles_claimed": [], "netlist": []},
+"out_of_scope": false, "unreadable": [], "note": "Two thin discs (polaroids) drawn as a front ellipse plus a filled crescent for the disc edge, as printed in blue; axis solid through each disc and dash-dot between them, arrowheads before the first disc and after the second. No printed labels; the caption FIGURE 8.6 is not drawn."}

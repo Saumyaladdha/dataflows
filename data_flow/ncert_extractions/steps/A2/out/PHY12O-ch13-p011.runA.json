@@ -1,0 +1,113 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "1 becquerel is simply equal to 1 disintegration or decay per second. There is also another unit named “curie” that is widely used and is related to the SI unit as:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 420, 1400, 502],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Different radionuclides differ greatly in their rate of decay. A common way to characterize this feature is through the notion of half-life. Half-life of a radionuclide (denoted by T₁/₂) is the time it takes for a sample that has initially, say N₀ radionuclei to reduce to N₀/2. Putting N = N₀/2 and t = T₁/₂ in Eq. (13.14), we get",
+      "bold_terms": [],
+      "italic_terms": ["half-life"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 719, 1499, 790],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Clearly if N₀ reduces to half its value in time T₁/₂, R₀ will also reduce to half its value in the same time according to Eq. (13.16).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Another related measure is the average or mean life τ. This again can be obtained from Eq. (13.14). The number of nuclei which decay in the time interval t to t + ∆t is R(t)∆t (= λN₀e^{–λt}∆t). Each of them has lived for time t. Thus the total life of all these nuclei would be t λN₀e^{–λt} ∆t. It is clear that some nuclei may live for a short time while others may live longer. Therefore to obtain the mean life, we have to sum (or integrate) this expression over all times from 0 to ∞, and divide by the total number N₀ of nuclei at t = 0. Thus,",
+      "bold_terms": [],
+      "italic_terms": ["average", "mean life"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 1253, 1145, 1379],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "One can show by performing this integral that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 1428, 872, 1466],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We summarise these results with the following:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [763, 1537, 1499, 1613],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Radioactive elements (e.g., tritium, plutonium) which are short-lived i.e., have half-lives much less than the age of the universe (~ 15 billion years) have obviously decayed long ago and are not found in nature. They can, however, be produced artificially in nuclear reactions.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "MARIE SKLODOWSKA CURIE (1867-1934)\nMarie Sklodowska Curie (1867-1934) Born in Poland. She is recognised both as a physicist and as a chemist. The discovery of radioactivity by Henri Becquerel in 1896 inspired Marie and her husband Pierre Curie in their researches and analyses which led to the isolation of radium and polonium elements. She was the first person to be awarded two Nobel Prizes- for Physics in 1903 and for Chemistry in 1911.",
+      "bold_terms": ["Marie Sklodowska Curie (1867-1934)"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Example 13.4 The half-life of ²³⁸₉₂U undergoing α-decay is 4.5 × 10⁹ years. What is the activity of 1g sample of ²³⁸₉₂U ?\nSolution\nT₁/₂ = 4.5 × 10⁹ y\n= 4.5 × 10⁹ y x 3.16 x 10⁷ s/y\n= 1.42 × 10¹⁷s",
+      "continues_on_next": true,
+      "bold_terms": ["Example 13.4", "Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "448",
+    "EXAMPLE 13.4",
+    "2022-23"
+  ],
+  "note": "The Marie Curie biography sidebar (left column, beside the first half of the page) is placed as block 13, with its vertical side label kept as the box's first line. The vertical 'EXAMPLE 13.4' margin tab is listed as removed furniture; the example's own bold 'Example 13.4' lead-in is kept in block 14. The exponent e^{–λt} in block 6 is written in brace notation because Unicode has no superscript lambda. The text layer drops the '~' before '15 billion' in block 12; it is restored from the image. Example 13.4 continues on the next page."
+}

@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "by P₂ followed by P₁ is nearly zero. When turned by 90° from this position, P₁ transmits nearly the full intensity emerging from P₂ (Fig. 10.22).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [741, 436, 1221, 938],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.22 (a) Passage of light through two polaroids P₂ and P₁. The transmitted fraction falls from 1 to 0 as the angle between them varies from 0° to 90°. Notice that the light seen through a single polaroid P₁ does not vary with angle. (b) Behaviour of the electric vector when light passes through two polaroids. The transmitted polarisation is the component parallel to the polaroid axis. The double arrows show the oscillations of the electric vector."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The above experiment can be easily understood by assuming that light passing through the polaroid P₂ gets polarised along the pass-axis of P₂. If the pass-axis of P₂ makes an angle θ with the pass-axis of P₁, then when the polarised beam passes through the polaroid P₂, the component E cos θ (along the pass-axis of P₂) will pass through P₂. Thus, as we rotate the polaroid P₁ (or P₂), the intensity will vary as:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 1428, 1493, 1466],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where I₀ is the intensity of the polarized light after passing through P₁. This is known as Malus’ law. The above discussion shows that the intensity coming out of a single polaroid is half of the incident intensity. By putting a second polaroid, the intensity can be further controlled from 50% to zero of the incident intensity by adjusting the angle between the pass-axes of two polaroids.",
+      "bold_terms": [],
+      "italic_terms": ["Malus’ law"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Polaroids can be used to control the intensity, in sunglasses, windowpanes, etc. Polaroids are also used in photographic cameras and 3D movie cameras.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 10.8 Discuss the intensity of transmitted light when a polaroid sheet is rotated between two crossed polaroids?\nSolution Let I₀ be the intensity of polarised light after passing through the first polariser P₁. Then the intensity of light after passing through second polariser P₂ will be",
+      "bold_terms": ["Example 10.8", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [529, 2014, 1450, 2055],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "378",
+    "EXAMPLE 10.8",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence (previous_page_last_block is null but the text 'by P2 followed by P1 is nearly zero' plainly continues the previous page). Example 10.8 box (blocks 8-9) continues onto the next page: the solution stops after the first equation 'I = I0cos^2 theta,' ending in a comma. Block 9 is that inline solution equation, deferred as needs_special. Reprint stamp on this page reads 2022-23 (not 2024-25). The 'EXAMPLE 10.8' side tab is listed as removed furniture."
+}

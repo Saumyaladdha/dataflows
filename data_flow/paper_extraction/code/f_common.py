@@ -18,13 +18,18 @@ agent's output file (CLAUDE.md "Never edit an agent's output"). Stage F approval
 or `ncert/change_log.csv` — see `load_approvals()` for the reasoning.
 """
 import datetime
-import fcntl
 import glob
 import hashlib
 import json
 import os
 import re
 import sys
+
+try:
+    import fcntl
+    _HAS_FCNTL = True
+except ImportError:  # pragma: no cover - non-POSIX fallback
+    _HAS_FCNTL = False
 
 _SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 if _SCRIPTS_DIR not in sys.path:
@@ -120,12 +125,14 @@ def save_flags(flags, path=None):
     lib_io.ensure_parent(path)
     lock_path = path + ".lock"
     with open(lock_path, "a+") as lock:
-        fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+        if _HAS_FCNTL:
+            fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
         try:
             body = "".join(json.dumps(f, ensure_ascii=False) + "\n" for f in flags)
             lib_io.atomic_write_text(path, body)
         finally:
-            fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
+            if _HAS_FCNTL:
+                fcntl.flock(lock.fileno(), fcntl.LOCK_UN)
 
 
 SEVERITY_RANK = {"blocker": 0, "high": 1, "normal": 2, "low": 3}

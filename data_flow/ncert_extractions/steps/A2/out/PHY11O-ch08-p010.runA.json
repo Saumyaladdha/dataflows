@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "If we associate a potential energy W(h) at a point at a height h above the surface such that", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [370, 290, 940, 332], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "(where Wₒ = constant) ;\nthen it is clear that", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [370, 395, 940, 440], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "The work done in moving the particle is just the difference of potential energy between its final and initial positions.Observe that the constant Wₒ cancels out in Eq. (8.22). Setting h = 0 in the last equation, we get W ( h = 0 ) = Wₒ. . h = 0 means points on the surface of the earth. Thus, Wₒ is the potential energy on the surface of the earth.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "If we consider points at arbitrary distance from the surface of the earth, the result just derived is not valid since the assumption that the gravitational force mg is a constant is no longer valid. However, from our discussion we know that a point outside the earth, the force of gravitation on a particle directed towards the centre of the earth is", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [370, 970, 940, 1052], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "where ME = mass of earth, m = mass of the particle and r its distance from the centre of the earth. If we now calculate the work done in lifting a particle from r = r₁ to r = r₂ (r₂ > r₁) along a vertical path, we get instead of Eq. (8.20)", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [370, 1225, 940, 1418], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "In place of Eq. (8.21), we can thus associate a potential energy W(r) at a distance r, such that", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [370, 1495, 940, 1578], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "valid for r > R ,\nso that once again W₁₂ = W(r₂) – W(r₁). Setting r = infinity in the last equation, we get W ( r = infinity ) = W₁ . Thus, W₁ is the potential energy at infinity. One should note that only the difference of potential energy between two points has a definite meaning from Eqs. (8.22) and (8.24). One conventionally sets W₁ equal to zero, so that the potential energy at a point is just the amount of work done in displacing the particle from infinity to that point.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "We have calculated the potential energy at a point of a particle due to gravitational forces on it due to the earth and it is proportional to the mass of the particle. The gravitational potential due to the gravitational force of the earth is defined as the potential energy of a particle of unit mass at that point. From the earlier discussion, we learn that the gravitational potential energy associated with two particles of masses m₁ and m₂ separated by distance by a distance r is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [1030, 593, 1622, 668], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "It should be noted that an isolated system of particles will have the total potential energy that equals the sum of energies (given by the above equation) for all possible pairs of its constituent particles. This is an example of the application of the superposition principle.", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "box", "text": "Example 8.3 Find the potential energy of a system of four particles placed at the vertices of a square of side l. Also obtain the potential at the centre of the square.", "bold_terms": ["Example 8.3"], "italic_terms": []},
+    {"n": 17, "kind": "paragraph", "text": "Answer Consider four masses each of mass m at the corners of a square of side l; See Fig. 8.9. We have four mass pairs at distance l and two diagonal pairs at distance √2 l", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 18, "kind": "paragraph", "text": "Hence,", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [1050, 1278, 1405, 1368], "text": ""},
+    {"n": 20, "kind": "figure", "needs_special": true, "bbox": [1075, 1420, 1495, 1880], "text": ""},
+    {"n": 21, "kind": "figure_caption", "text": "Fig. 8.9", "continues_on_next": false}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "192",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Example 8.3's Answer ends this page with the equation W(r) = -4Gm²/l - 2Gm²/(√2 l) and no closing sentence, so the answer is taken to continue on the next page (the figure and its caption sit below it in the right column). The constant is printed as W with a small subscript 'o' (written Wₒ); the potential at infinity is printed as W with a small subscript that looks like '1' (written W₁, matching the text layer). M with subscript capital E (mass of earth) is written ME because Unicode has no subscript capital E. The text layer drops the radical in 'distance √2 l'; the image prints √2, restored here."
+}

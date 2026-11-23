@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [193, 328, 1170, 907],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.4 Sky wave propagation. The layer nomenclature\nis given in Table 15.3."
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "15.6.3 Space wave"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Another mode of radio wave propagation is by space waves. A space\nwave travels in a straight line from transmitting antenna to the receiving\nantenna. Space waves are used for line-of-sight (LOS) communication as\nwell as satellite communication. At frequencies above 40 MHz,\ncommunication is essentially limited to line-of-sight paths. At these\nfrequencies, the antennas are relatively smaller and can be placed at\nheights of many wavelengths above the ground. Because of line-of-sight\nnature of propagation, direct waves get blocked at some point by the\ncurvature of the earth as illustrated in Fig. 15.5. If the signal is to be\nreceived beyond the horizon then the receiving antenna must be high\nenough to intercept the line-of-sight waves.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["space waves"]
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [222, 1492, 1170, 1638],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.5 Line of sight communication by space waves."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "If the transmitting antenna is at a height hT, then you can show that\nthe distance to the horizon dT is given as dT = √(2RhT), where R is the\nradius of the earth (approximately 6400 km). dT is also called the radio\nhorizon of the transmitting antenna. With reference to Fig. 15.5 the\nmaximum line-of-sight distance dM between the two antennas having\nheights hT and hR above the earth is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [199, 1977, 1188, 2024],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where hR is the height of receiving antenna.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Communication System",
+    "521"
+  ],
+  "note": "No '2024-25' reprint stamp is printed on this page or present in its text layer. Subscripts T, M, R on h and d (hT, dT, dM, hR) are printed as subscript capitals, which have no Unicode subscript form; written inline as plain letters as in the text layer. The inline radical in block 7 is kept as dT = √(2RhT) (the overbar spans 2RhT). Equation (15.1), dM = √(2RhT) + √(2RhR), is deferred as needs_special."
+}

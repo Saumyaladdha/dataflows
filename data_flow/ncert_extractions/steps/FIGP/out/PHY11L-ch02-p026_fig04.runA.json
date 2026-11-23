@@ -1,0 +1,38 @@
+{
+  "spec": {
+    "title": "Speed-time graph of a particle with three equal shaded time intervals 1, 2, 3",
+    "width": 908,
+    "height": 312,
+    "draw": [
+      {"kind": "line", "from": [490, 37], "to": [490, 257], "arrow": "end"},
+      {"kind": "line", "from": [490, 37], "to": [898, 37], "arrow": "end"},
+      {"kind": "curve", "points": [[490, 79], [540, 82], [595, 105], [630, 132], [645, 157], [660, 197], [672, 205], [685, 197], [697, 162], [710, 132], [725, 109], [737, 104], [750, 117], [765, 162], [785, 217], [810, 244], [825, 232], [833, 194]]},
+      {"kind": "polygon", "points": [[590, 37], [602, 37], [602, 108], [590, 103]], "fill": "#cccccc"},
+      {"kind": "line", "from": [590, 37], "to": [590, 103], "dashed": true},
+      {"kind": "line", "from": [602, 37], "to": [602, 108], "dashed": true},
+      {"kind": "polygon", "points": [[697, 37], [709, 37], [709, 134], [697, 162]], "fill": "#cccccc"},
+      {"kind": "line", "from": [697, 37], "to": [697, 162], "dashed": true},
+      {"kind": "line", "from": [709, 37], "to": [709, 134], "dashed": true},
+      {"kind": "polygon", "points": [[803, 37], [815, 37], [815, 242], [803, 245]], "fill": "#cccccc"},
+      {"kind": "line", "from": [803, 37], "to": [803, 245], "dashed": true},
+      {"kind": "line", "from": [815, 37], "to": [815, 242], "dashed": true},
+      {"kind": "label", "text": "A", "at": [505, 94], "style": "serif"},
+      {"kind": "label", "text": "B", "at": [670, 215], "style": "serif"},
+      {"kind": "label", "text": "C", "at": [741, 83], "style": "serif"},
+      {"kind": "label", "text": "D", "at": [809, 255], "style": "serif"},
+      {"kind": "label", "text": "Speed", "at": [465, 152], "style": "serif"},
+      {"kind": "label", "text": "1", "at": [596, 14], "style": "serif"},
+      {"kind": "label", "text": "2", "at": [701, 14], "style": "serif"},
+      {"kind": "label", "text": "3", "at": [807, 14], "style": "serif"},
+      {"kind": "label", "text": "t", "at": [872, 16], "italic": true, "style": "serif"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [
+    {"text": "Figure 2.15 gives a speed-time graph of a particle in motion along a constant direction. Three equal intervals of time are shown. In which interval is the average acceleration greatest in magnitude? In which interval is the average speed greatest ? Choosing the positive direction as the constant direction of motion, give the signs of v and a in the three intervals. What are", "why": "exercise question text printed to the left of the graph inside the cut box, not part of the figure"}
+  ],
+  "note": "The axis title 'Speed' is printed rotated vertically along the speed axis; the label primitive has no rotation, so it is placed upright beside the axis."
+}

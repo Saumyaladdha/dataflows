@@ -1,0 +1,94 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "For instance for the configuration Q₃ for which Q is along the perpendicular bisector of the dipole P, the magnetic moment of Q is parallel to the magnetic field at the position 3. Hence Q₃ is stable.\nThus,\n(a) PQ₁ and PQ₂\n(b) (i) PQ₃, PQ₆ (stable); (ii) PQ₅, PQ₄ (unstable)\n(c) PQ₆",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "KARL FRIEDRICH GAUSS (1777 – 1855)\nKarl Friedrich Gauss (1777 – 1855) He was a child prodigy and was gifted in mathematics, physics, engineering, astronomy and even land surveying. The properties of numbers fascinated him, and in his work he anticipated major mathematical development of later times. Along with Wilhelm Welser, he built the first electric telegraph in 1833. His mathematical theory of curved surface laid the foundation for the later work of Riemann.",
+      "bold_terms": ["Karl Friedrich Gauss (1777 – 1855)"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [335, 646, 662, 1010],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "5.3 MAGNETISM AND GAUSS’S LAW"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In Chapter 1, we studied Gauss’s law for electrostatics. In Fig 5.2(c), we see that for a closed surface represented by (i), the number of lines leaving the surface is equal to the number of lines entering it. This is consistent with the fact that no net charge is enclosed by the surface. However, in the same figure, for the closed surface (ii), there is a net outward flux, since it does include a net (positive) charge.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The situation is radically different for magnetic fields which are continuous and form closed loops. Examine the Gaussian surfaces represented by (i) or (ii) in Fig 5.2(a) or Fig. 5.2(b). Both cases visually demonstrate that the number of magnetic field lines leaving the surface is balanced by the number of lines entering it. The net magnetic flux is zero for both the surfaces. This is true for any closed surface.",
+      "bold_terms": [],
+      "italic_terms": ["net magnetic flux is zero for both the surfaces"]
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [896, 1231, 1415, 1588],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.5"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Consider a small vector area element ∆S of a closed surface S as in Fig. 5.5. The magnetic flux through ÄS is defined as ∆φB = B.∆S, where B is the field at ∆S. We divide S into many small area elements and calculate the individual flux through each. Then, the net flux φB is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1798, 1534, 1868],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "where ‘all’ stands for ‘all area elements ∆S′. Compare this with the Gauss’s law of electrostatics. The flux through a closed surface in that case is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1993, 767, 2074],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "142",
+    "EXAMPLE 5.2",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-way through the Example 5.2 solution box (side tab 'EXAMPLE 5.2'), so first block is marked as continuing. Block 3 is the Gauss portrait inside the biography box. The circled labels i / ii in blocks 5-6 are printed as circled numerals; written as (i)/(ii). 'ÄS' in block 9 is the page's own misprint for ∆S, kept as printed. φB is φ with subscript B (no Unicode subscript capital B exists); the page prints B·∆S with a centred dot in block 9, written as in the text layer 'B.∆S'. Page ends with the electrostatic Gauss's law equation; the sentence explaining it continues on the next page."
+}

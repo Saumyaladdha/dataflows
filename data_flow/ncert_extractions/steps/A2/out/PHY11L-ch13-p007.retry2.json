@@ -1,0 +1,180 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    248,
+    211,
+    767,
+    729
+   ],
+   "text": ""
+  },
+  {
+   "n": 2,
+   "kind": "figure_caption",
+   "text": "Fig. 13.10"
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "will make an angle of ωt + φ with the +ve x-axis. Next, consider the projection of the position vector OP on the x-axis. This will be OP′. The position of P′ on the x-axis, as the particle P moves on the circle, is given by",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    265,
+    945,
+    540,
+    977
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "which is the defining equation of SHM. This shows that if P moves uniformly on a circle, its projection P′ on a diameter of the circle executes SHM. The particle P and the circle on which it moves are sometimes referred to as the reference particle and the reference circle, respectively.",
+   "bold_terms": [],
+   "italic_terms": [
+    "reference particle",
+    "reference circle"
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "We can take projection of the motion of P on any diameter, say the y-axis. In that case, the displacement y(t) of P′ on the y-axis is given by",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    265,
+    1309,
+    497,
+    1345
+   ],
+   "text": ""
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "which is also an SHM of the same amplitude as that of the projection on x-axis, but differing by a phase of π/2.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "In spite of this connection between circular motion and SHM, the force acting on a particle in linear simple harmonic motion is very different from the centripetal force needed to keep a particle in uniform circular motion.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "box",
+   "text": "Example 13.4 The figure given below depicts two circular motions. The radius of the circle, the period of revolution, the initial position and the sense of revolution are indicated in the figures. Obtain the simple harmonic motions of the x-projection of the radius vector of the rotating particle P in each case.",
+   "bold_terms": [
+    "Example 13.4"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    896,
+    491,
+    1507,
+    821
+   ],
+   "text": ""
+  },
+  {
+   "n": 12,
+   "kind": "heading",
+   "text": "Answer"
+  },
+  {
+   "n": 13,
+   "kind": "paragraph",
+   "text": "(a) At t = 0, OP makes an angle of 45° = π/4 rad with the (positive direction of) x-axis. After time t, it covers an angle $\\footnotesize \\dfrac{2\\pi}{T}t$ in the anticlockwise sense, and makes an angle of $\\footnotesize \\dfrac{2\\pi}{T}t + \\dfrac{\\pi}{4}$ with the x-axis.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 14,
+   "kind": "paragraph",
+   "text": "The projection of OP on the x-axis at time t is given by,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 15,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    948,
+    1242,
+    1247,
+    1312
+   ],
+   "text": ""
+  },
+  {
+   "n": 16,
+   "kind": "paragraph",
+   "text": "For T = 4 s,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 17,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    948,
+    1388,
+    1253,
+    1460
+   ],
+   "text": ""
+  },
+  {
+   "n": 18,
+   "kind": "paragraph",
+   "text": "which is a SHM of amplitude A, period 4 s, and an initial phase* = $\\footnotesize \\dfrac{\\pi}{4}$.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 19,
+   "kind": "paragraph",
+   "text": "* The natural unit of angle is radian, defined through the ratio of arc to radius. Angle is a dimensionless quantity. Therefore it is not always necessary to mention the unit ‘radian’ when we use π, its multiples or submultiples. The conversion between radian and degree is not similar to that between metre and centimetre or mile. If the argument of a trigonometric function is stated without units, it is understood that the unit is radian. On the other hand, if degree is to be used as the unit of angle, then it must be shown explicitly. For example, sin(15°) means sine of 15 degree, but sin(15) means sine of 15 radians. Hereafter, we will often drop ‘rad’ as the unit, and it should be understood that whenever angle is mentioned as a numerical value, without units, it is to be taken as radians.",
+   "bold_terms": [],
+   "italic_terms": [
+    "The natural unit of angle is radian, defined through the ratio of arc to radius. Angle is a dimensionless quantity. Therefore it is not always necessary to mention the unit ‘radian’ when we use",
+    ", its multiples or submultiples. The conversion between radian and degree is not similar to that between metre and centimetre or mile. If the argument of a trigonometric function is stated without units, it is understood that the unit is radian. On the other hand, if degree is to be used as the unit of angle, then it must be shown explicitly. For example, sin(15°) means sine of 15 degree, but sin(15) means sine of 15 radians. Hereafter, we will often drop ‘rad’ as the unit, and it should be understood that whenever angle is mentioned as a numerical value, without units, it is to be taken as radians."
+   ]
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "OSCILLATIONS",
+  "265",
+  "2024-25"
+ ],
+ "note": "previous_page_last_block was null although this is page 7; the page visibly opens mid-sentence ('will make an angle of ωt + φ ...'), so continuation is set to true from the image. Inline stacked fractions in the Answer (a) prose and the final phase are written in linear form ((2π/T)t, π/4) because the text layer scrambles them; display equations are deferred. The text layer's '45o' and 'sin(150)' are written as 45° and sin(15°) per the image. Example 13.4 continues with part (b) on the next page, but the page's last block (the footnote) ends a complete sentence. Two-column page: left column then right column, footnote last. | retry2: inline fractions the book prints stacked (2π/T, π/4, π/2, π/15) written as inline LaTeX."
+}

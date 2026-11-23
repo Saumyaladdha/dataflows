@@ -1,0 +1,119 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "where n₂l is the total number of turns of S₂. From Eq. (6.12),",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 332, 1172, 382],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Using Eq. (6.11) and Eq. (6.12), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 447, 1172, 491],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We have demonstrated this equality for long co-axial solenoids. However, the relation is far more general. Note that if the inner solenoid was much shorter than (and placed well inside) the outer solenoid, then we could still have calculated the flux linkage N₁Φ₁ because the inner solenoid is effectively immersed in a uniform magnetic field due to the outer solenoid. In this case, the calculation of M₁₂ would be easy. However, it would be extremely difficult to calculate the flux linkage with the outer solenoid as the magnetic field due to the inner solenoid would vary across the length as well as cross section of the outer solenoid. Therefore, the calculation of M₂₁ would also be extremely difficult in this case. The equality M₁₂=M₂₁ is very useful in such situations.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "We explained the above example with air as the medium within the solenoids. Instead, if a medium of relative permeability µᵣ had been present, the mutual inductance would be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1008, 480, 1047],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "It is also important to know that the mutual inductance of a pair of coils, solenoids, etc., depends on their separation as well as their relative orientation.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 6.9 Two concentric circular coils, one of small radius r₁ and the other of large radius r₂, such that r₁ << r₂, are placed co-axially with centres coinciding. Obtain the mutual inductance of the arrangement.\nSolution Let a current I₂ flow through the outer circular coil. The field at the centre of the coil is B₂ = µ₀I₂ / 2r₂. Since the other co-axially placed coil has a very small radius, B₂ may be considered constant over its cross-sectional area. Hence,",
+      "bold_terms": ["Example 6.9", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1486, 392, 1661],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1693, 376, 1770],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "From Eq. (6.14)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [212, 1830, 463, 1906],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Note that we calculated M₁₂ from an approximate value of Φ₁, assuming the magnetic field B₂ to be uniform over the area π r₁². However, we can accept this value because r₁ << r₂.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "221",
+    "EXAMPLE 6.9",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('where n₂l is the total number of turns of S₂...'), continuing the derivation from page 17, so first_block_continues_from_previous is true. Blocks 9-15 are all inside the shaded Example 6.9 box: its prose is split into box blocks around the deferred display equations (Φ₁ chain, M₁₂ fraction, M₁₂ = M₂₁ fraction). Display equations (6.13), (6.14) and M = µᵣµ₀n₁n₂πr₁²l are deferred to A2S. The reprint stamp on this page is '2022-23' (not 2024-25)."
+}

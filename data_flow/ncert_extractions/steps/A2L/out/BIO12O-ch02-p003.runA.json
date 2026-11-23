@@ -1,0 +1,47 @@
+{
+  "page": {
+    "width_px": 1653,
+    "height_px": 2339,
+    "page_kind": "ordinary",
+    "body_text_size_px": 19.5,
+    "text_block": [0.118, 0.165, 0.677, 0.850],
+    "fill": 0.98,
+    "columns": [
+      {"id": "full", "x0": 0.118, "x1": 0.677},
+      {"id": "left", "x0": 0.118, "x1": 0.501},
+      {"id": "right", "x0": 0.508, "x1": 0.854}
+    ]
+  },
+  "elements": [
+    {"n": null, "role": "page_header_band", "bbox": [0.025, 0.070, 0.756, 0.105],
+     "column": "full", "size_rel": 1.0, "fill": "#4a7a35"},
+    {"n": null, "role": "decorative_image", "bbox": [0.770, 0.070, 0.975, 0.155],
+     "column": "right", "size_rel": 1.0},
+    {"n": null, "role": "running_header", "bbox": [0.118, 0.138, 0.408, 0.145],
+     "column": "full", "size_rel": 0.75, "align": "left", "font": "sans", "text_color": "#4d4d4d"},
+    {"n": 1, "role": "section_heading", "bbox": [0.118, 0.165, 0.589, 0.176],
+     "column": "full", "size_rel": 1.15, "size_pt": 12, "align": "left", "font": "serif-bold",
+     "text_color": "#58595b", "space_before": 0.020},
+    {"n": 2, "role": "paragraph", "bbox": [0.118, 0.188, 0.677, 0.383],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.012},
+    {"n": 3, "role": "paragraph", "bbox": [0.118, 0.388, 0.501, 0.550],
+     "column": "left", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.005},
+    {"n": 4, "role": "paragraph", "bbox": [0.118, 0.556, 0.501, 0.614],
+     "column": "left", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.006},
+    {"n": 5, "role": "figure", "bbox": [0.517, 0.220, 0.853, 0.580],
+     "column": "right", "size_rel": 1.0},
+    {"n": 6, "role": "figure_caption", "bbox": [0.508, 0.590, 0.854, 0.630],
+     "column": "right", "size_rel": 0.9, "size_pt": 10, "align": "left", "font": "serif",
+     "fill": "#fde6d0", "space_before": 0.010},
+    {"n": 7, "role": "paragraph", "bbox": [0.118, 0.620, 0.677, 0.755],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.006},
+    {"n": 8, "role": "paragraph", "bbox": [0.118, 0.759, 0.677, 0.800],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.004},
+    {"n": 9, "role": "paragraph", "bbox": [0.118, 0.807, 0.677, 0.850],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.007},
+    {"n": null, "role": "page_number", "bbox": [0.800, 0.743, 0.975, 0.785],
+     "column": "right", "size_rel": 1.2, "align": "left", "font": "sans", "fill": "#f7941d",
+     "text_color": "#ffffff"}
+  ],
+  "note": "Ordinary recto body page with a run-around figure. Body measure is x 0.118-0.677 ('full'). Figure 2.2 (n=5) and its caption (n=6) sit to the RIGHT of the text, the figure extending into the outer margin to x~0.853, and the prose narrows to x 0.118-0.501 ('left') beside them from y~0.220 to y~0.640. Paragraphs n=3 and n=4 lie wholly in the narrowed measure. n=2 starts at full measure for two lines then narrows (marked 'full', bbox is its overall extent); n=7 starts narrowed for two lines then returns to full measure (marked 'full'); the caption's bbox overlaps n=7's first narrowed lines vertically. The figure has no space_before because it sits beside text rather than below it. Header band on the left on this recto (ends x~0.756) with the leaf/figure ornament at top right; orange folio tab '21' in the right margin with a thin orange rule beneath. Heading n=1 is a grey bold serif subsection heading. The '2022-23' stamp, watermark and a stray short rule at bottom right (y~0.929) are omitted. Scanned page: body_text_size_px estimated; size_pt derived assuming A4 at ~200 dpi, approximate."
+}

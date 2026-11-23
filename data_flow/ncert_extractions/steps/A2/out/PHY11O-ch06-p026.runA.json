@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "Show that the two-body decay of this type must necessarily give an electron of fixed energy and, therefore, cannot account for the observed continuous energy distribution in the β-decay of a neutron or a nucleus (Fig. 6.19).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [686, 370, 1123, 758],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 6.19"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "[Note: The simple result of this exercise was one among the several arguments advanced by W. Pauli to predict the existence of a third particle in the decay products of β-decay.  This particle is known as neutrino.  We now know that it is a particle of intrinsic spin ½  (like e⁻, p or n), but is neutral, and either massless or having an extremely small mass (compared to the mass of electron) and which interacts very weakly with matter. The correct decay process of neutron is : n → p + e⁻ + ν ]",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "139",
+    "2022-23"
+  ],
+  "note": "Page is the tail of the chapter's last exercise: block 1 continues the exercise question begun on the previous page (previous_page_last_block was null, so continuation judged from the page: the text is indented question-body text with no question number). The [Note: ...] after Fig. 6.19 belongs to the same exercise; kept as its own paragraph because the figure intervenes. The text layer drops the arrow and superscript minus in 'n p + e – + ν'; written from the image as 'n → p + e⁻ + ν'. Lower half of the page is blank."
+}

@@ -1,0 +1,106 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "4.3 MOTION IN A MAGNETIC FIELD",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We will now consider, in greater detail, the motion of a charge moving in a magnetic field. We have learnt in Mechanics (see Class XI book, Chapter 5) that a force on a particle does work if the force has a component along (or opposed to) the direction of motion of the particle. In the case of motion of a charge in a magnetic field, the magnetic force is perpendicular to the velocity of the particle. So no work is done and no change in the magnitude of the velocity is produced (though the direction of momentum may be changed). [Notice that this is unlike the force due to an electric field, qE, which can have a component parallel (or antiparallel) to motion and thus can transfer energy in addition to momentum.]",
+      "bold_terms": [],
+      "italic_terms": ["can"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We shall consider motion of a charged particle in a uniform magnetic field. First consider the case of v perpendicular to B. The perpendicular force, q v × B, acts as a centripetal force and produces a circular motion perpendicular to the magnetic field. The particle will describe a circle if v and B are perpendicular to each other (Fig. 4.5).",
+      "bold_terms": [],
+      "italic_terms": ["uniform", "The particle will describe a circle if v and B are perpendicular to each other"]
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [210, 756, 637, 1242],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.5 Circular motion"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "If velocity has a component along B, this component remains unchanged as the motion along the magnetic field will not be affected by the magnetic field. The motion in a plane perpendicular to B is as before a circular one, thereby producing a helical motion (Fig. 4.6).",
+      "bold_terms": [],
+      "italic_terms": ["helical motion"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "You have already learnt in earlier classes (See Class XI, Chapter 3) that if r is the radius of the circular path of a particle, then a force of m v² / r, acts perpendicular to the path towards the centre of the circle, and is called the centripetal force. If the velocity v is perpendicular to the magnetic field B, the magnetic force is perpendicular to both v and B and acts like a centripetal force. It has a magnitude q v B. Equating the two expressions for centripetal force,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [918, 1420, 1534, 1517],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "for the radius of the circle described by the charged particle. The larger the momentum, the larger is the radius and bigger the circle described. If ω is the angular frequency, then v = ω r. So,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [907, 1701, 1534, 1739],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "which is independent of the velocity or energy . Here ν is the frequency of rotation. The independence of ν from energy has important application in the design of a cyclotron.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [200, 1339, 837, 1944],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.6 Helical motion"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The time taken for one revolution is T= 2π/ ω ≡ 1/ν. If there is a component of the velocity parallel to the magnetic field (denoted by v||), it will make the particle move along the field and the path of the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "112",
+    "Reprint 2026-27"
+  ],
+  "note": "Two-column layout: figures 4.5 and 4.6 sit in the left margin beside the prose; prose kept in reading order with each figure and caption placed beside the text it accompanies. Equations m v²/r = q v B, which gives / r = m v / qB (4.5) and ω = 2π ν = q B/ m [4.6(a)] deferred as needs_special. The text layer's 'w', 'p', 'n', 'º' are Symbol-font losses for ω, π, ν, ≡ and were restored from the image; 'v2' restored as v². The subscript '||' on v|| (parallel component) is printed as a subscript and has no Unicode subscript form, so it is kept as 'v||'. The vectors v, B, E print in bold as vector notation and are deliberately left out of bold_terms."
+}

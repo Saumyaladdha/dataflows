@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "title": "Capillary rise: (a) narrow tube dipped in water in a vessel, (b) enlarged meniscus near the interface",
+    "width": 570,
+    "height": 325,
+    "draw": [
+      {"kind": "line", "from": [12, 205], "to": [12, 75]},
+      {"kind": "line", "from": [12, 75], "to": [287, 75]},
+      {"kind": "line", "from": [287, 75], "to": [287, 205]},
+      {"kind": "curve", "points": [[14, 140], [16, 156], [24, 162], [70, 162], [122, 162], [128, 158], [130, 150]]},
+      {"kind": "curve", "points": [[180, 150], [182, 158], [188, 162], [235, 162], [278, 162], [284, 156], [286, 140]]},
+      {"kind": "line", "from": [130, 307], "to": [130, 107]},
+      {"kind": "line", "from": [180, 307], "to": [180, 107]},
+      {"kind": "line", "from": [130, 107], "to": [180, 107]},
+      {"kind": "curve", "points": [[131, 262], [136, 244], [155, 233], [174, 244], [179, 262]]},
+      {"kind": "line", "from": [186, 235], "to": [206, 235]},
+      {"kind": "line", "from": [186, 167], "to": [206, 167]},
+      {"kind": "line", "from": [196, 235], "to": [196, 167], "arrow": "both"},
+      {"kind": "label", "text": "P", "sub": "a", "italic": true, "at": [153, 259]},
+      {"kind": "label", "text": "P", "sub": "0", "italic": true, "at": [155, 205]},
+      {"kind": "label", "text": "h", "italic": true, "at": [204, 200], "anchor": "start"},
+      {"kind": "label", "text": "A", "at": [66, 177]},
+      {"kind": "label", "text": "B", "at": [155, 142]},
+      {"kind": "label", "text": "(a)", "at": [150, 28]},
+
+      {"kind": "line", "from": [373, 285], "to": [373, 80]},
+      {"kind": "line", "from": [525, 285], "to": [525, 80]},
+      {"kind": "curve", "points": [[375, 240], [400, 220], [450, 205], [495, 213], [523, 238]]},
+      {"kind": "line", "from": [375, 240], "to": [455, 240]},
+      {"kind": "line", "from": [375, 240], "to": [465, 285]},
+      {"kind": "angle", "vertex": [375, 240], "r": 30, "from_deg": 0, "to_deg": 26.6},
+      {"kind": "curve", "points": [[398, 312], [415, 300], [412, 270], [403, 250]]},
+      {"kind": "line", "from": [378, 233], "to": [408, 197], "arrow": "end"},
+      {"kind": "line", "from": [520, 232], "to": [497, 195], "arrow": "end"},
+      {"kind": "curve", "points": [[512, 218], [508, 205], [518, 192], [532, 196]]},
+      {"kind": "label", "text": "θ", "italic": true, "at": [390, 303]},
+      {"kind": "label", "text": "r", "italic": true, "at": [482, 277]},
+      {"kind": "label", "text": "a", "italic": true, "at": [415, 225]},
+      {"kind": "label", "text": "θ", "italic": true, "at": [548, 185]},
+      {"kind": "label", "text": "(b)", "at": [430, 28]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "The contact angle theta is a symbol, not a numeric value, so no angle is claimed. The blue water fill (a tonal gradient) is not redrawn; only the vessel, tube, water surfaces and meniscus outlines are drawn. printed_text is empty, so the labels may be outlined art in the PDF."
+}

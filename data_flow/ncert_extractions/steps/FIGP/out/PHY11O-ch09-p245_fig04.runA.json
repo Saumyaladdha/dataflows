@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "title": "Two pillars: (a) a plain cylindrical pillar with rounded ends, (b) a pillar with flared, distributed ends",
+    "width": 360,
+    "height": 370,
+    "draw": [
+      {"kind": "ellipse", "centre": [45, 348], "rx": 35, "ry": 8},
+      {"kind": "line", "from": [10, 348], "to": [10, 70]},
+      {"kind": "line", "from": [80, 348], "to": [80, 70]},
+      {"kind": "curve", "points": [[10, 70], [20, 63], [45, 60], [70, 63], [80, 70]]},
+
+      {"kind": "ellipse", "centre": [272, 348], "rx": 70, "ry": 10},
+      {"kind": "line", "from": [202, 348], "to": [240, 308]},
+      {"kind": "line", "from": [342, 348], "to": [306, 308]},
+      {"kind": "curve", "points": [[240, 308], [256, 301], [273, 298], [290, 301], [306, 308]]},
+      {"kind": "line", "from": [240, 308], "to": [240, 102]},
+      {"kind": "line", "from": [306, 308], "to": [306, 102]},
+      {"kind": "curve", "points": [[240, 102], [256, 95], [273, 92], [290, 95], [306, 102]]},
+      {"kind": "line", "from": [240, 102], "to": [205, 70]},
+      {"kind": "line", "from": [306, 102], "to": [340, 70]},
+      {"kind": "curve", "points": [[205, 70], [230, 50], [273, 38], [316, 50], [340, 70]]},
+
+      {"kind": "label", "text": "(a)", "at": [45, 18]},
+      {"kind": "label", "text": "(b)", "at": [283, 18]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Unshaded line drawing of two pillars, redrawn with ellipses, lines and curves. No angles or circuit. Panel letters (a), (b) drawn as labels; caption not drawn."
+}

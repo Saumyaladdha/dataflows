@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [204, 331, 1140, 1708],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.7"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Solution\n(a) Wrong. Magnetic field lines can never emanate from a point, as shown in figure. Over any closed surface, the net flux of B must always be zero, i.e., pictorially as many field lines should seem to enter the surface as the number of lines leaving it. The field lines shown, in fact, represent electric field of a long positively charged wire. The correct magnetic field lines are circling the straight conductor, as described in Chapter 4.",
+      "continues_on_next": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": ["Wrong"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "183",
+    "EXAMPLE 5.6",
+    "2022-23"
+  ],
+  "note": "Page sits inside the Example 5.6 box: it opens with Figure 5.7 (panels (a)-(g), incl. label 'Empty space') belonging to the example statement begun on the previous page, and ends after Solution part (a); parts (b) onward continue on the next page. previous_page_last_block was null, so the continuation flags are judged from the page itself. The vertical 'EXAMPLE 5.6' box tab is treated as margin furniture. Bold B in part (a) is vector notation, not listed in bold_terms."
+}

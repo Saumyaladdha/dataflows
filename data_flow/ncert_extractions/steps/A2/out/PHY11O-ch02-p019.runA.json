@@ -1,0 +1,60 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [294, 238, 470, 330],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Note that value of constant k can not be obtained by the method of dimensions. Here it does not matter if some number multiplies the right side of this formula, because that does not affect its dimensions.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [294, 526, 765, 618],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Dimensional analysis is very useful in deducing relations among the interdependent physical quantities. However, dimensionless constants cannot be obtained by this method. The method of dimensions can only test the dimensional validity, but not  the exact relationship between physical quantities in any equation. It does not distinguish between the physical quantities having same dimensions.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "A number of exercises at the end of this chapter will help you develop skill in dimensional analysis.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "1. Physics is a quantitative science, based on measurement of physical quantities.  Certain physical quantities have been chosen as fundamental or base quantities (such as length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity).\n2. Each base quantity is defined in terms of a certain basic, arbitrarily chosen but properly standardised reference standard called unit (such as metre, kilogram, second, ampere, kelvin, mole and candela).  The units for the fundamental or base quantities are called fundamental or base units.\n3. Other physical quantities, derived from the base quantities, can be expressed as a combination of the base units and are called derived units.  A complete set of units, both fundamental and derived, is called a system of units.\n4. The International System of Units (SI) based on seven base units is at present internationally accepted unit system and is widely used throughout the world.\n5. The SI units are used in all physical measurements, for both the base quantities and the derived quantities obtained from them.  Certain derived units are expressed by means of SI units with special names (such as joule, newton, watt, etc).\n6. The SI units have well defined and internationally accepted unit symbols (such as m for metre, kg for kilogram, s for second, A for ampere, N for newton etc.).\n7. Physical measurements are usually expressed for small and large quantities in scientific notation, with powers of 10.  Scientific notation and the prefixes are used to simplify measurement notation and numerical computation, giving indication to the precision of the numbers.\n8. Certain general rules and guidelines must be followed for using notations for physical quantities and standard symbols for SI units, some other units and SI prefixes for expressing properly the physical quantities and measurements.\n9. In computing any physical quantity, the units for derived quantities involved in the relationship(s) are treated as though they were algebraic quantities till the desired units are obtained.\n10. Direct and indirect methods can be used for the measurement of physical quantities. In measured quantities, while expressing the result, the accuracy and precision of measuring instruments along with errors in measurements should be taken into account.\n11. In measured and computed quantities proper significant figures only should be retained. Rules for determining the number of significant figures, carrying out arithmetic operations with them, and ‘rounding off ‘ the uncertain digits must be followed.\n12. The dimensions of base quantities and combination of these dimensions describe the nature of physical quantities. Dimensional analysis can be used to check the dimensional consistency of equations, deducing relations among the physical quantities, etc. A dimensionally consistent equation need not be actually an exact (correct) equation, but a dimensionally wrong or inconsistent equation must be wrong.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "34",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 19; the page opens with 'or, T = k√(l/g)', which plainly continues the pendulum derivation from the previous page, so first block is marked as continuing. Block 3 defers the whole line 'Actually, k = 2π so that T = 2π√(l/g)' because it contains a radical. The SUMMARY box is given as a heading plus one box block with its 12 numbered items on separate lines. The blue triangle marker beside block 3 is decoration and was omitted."
+}

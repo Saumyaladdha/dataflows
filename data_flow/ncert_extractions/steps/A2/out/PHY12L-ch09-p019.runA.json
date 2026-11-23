@@ -1,0 +1,152 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "The image formed by the first lens serves as the object for the second. This is at a distance of (15 – 5) cm = 10 cm to the right of the second lens. Though the image is real, it serves as a virtual object for the second lens, which means that the rays appear to come from it for the second lens.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 479, 352, 594],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "The virtual image is formed at an infinite distance to the left of the second lens. This acts as an object for the third lens.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 665, 394, 863],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "The final image is formed 30 cm to the right of the third lens.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "9.6 REFRACTION THROUGH A PRISM"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Figure 9.21 shows the passage of light through a triangular prism ABC. The angles of incidence and refraction at the first face AB are i and r₁, while the angle of incidence (from glass to air) at the second face AC is r₂ and the angle of refraction or emergence e. The angle between the emergent ray RS and the direction of the incident ray PQ is called the angle of deviation, δ.",
+      "bold_terms": [],
+      "italic_terms": ["angle of deviation"]
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [820, 1028, 1438, 1395],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.21 A ray of light passing through a triangular glass prism."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "In the quadrilateral AQNR, two of the angles (at the vertices Q and R) are right angles. Therefore, the sum of the other angles of the quadrilateral is 180°.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1459, 437, 1497],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "From the triangle QNR,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [213, 1546, 538, 1587],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Comparing these two equations, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1635, 1129, 1672],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "The total deviation δ is the sum of deviations at the two faces,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1723, 447, 1763],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "that is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1810, 1129, 1848],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Thus, the angle of deviation depends on the angle of incidence. A plot between the angle of deviation and angle of incidence is shown in Fig. 9.22. You can see that, in general, any given value of δ, except for i = e, corresponds to two values i and hence of e. This, in fact, is expected from the symmetry of i and e in Eq. (9.35), i.e., δ remains the same if i",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "239",
+    "EXAMPLE 9.8",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-way through the Example 9.8 solution box (previous_page_last_block was null, but the box content clearly continues the example from the previous page); the box is split into three box blocks around its two deferred equation groups. The 'EXAMPLE 9.8' side tab is listed as removed furniture. The text layer renders δ as 'd' and ∠ as 'Ð'; the image prints δ and ∠, which are used here. Eq. (9.34) and (9.35) and the other displayed equations are deferred to A2S."
+}

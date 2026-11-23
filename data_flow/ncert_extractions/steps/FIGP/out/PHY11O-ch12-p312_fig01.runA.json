@@ -1,0 +1,21 @@
+{"spec": {"title": "P-V cycle of two isothermals and two adiabatics, P axis vertical", "width": 398, "height": 326, "draw": [
+{"kind": "line", "from": [35.5, 0], "to": [35.5, 326]},
+{"kind": "line", "from": [17.1, 274.3], "to": [17.1, 314.8], "arrow": "end"},
+{"kind": "label", "text": "P", "at": [19, 257], "style": "serif"},
+{"kind": "curve", "points": [[75.0, 290.8], [96.8, 280.1], [119.2, 270.1], [142.3, 261.0], [165.8, 252.6], [189.8, 245.0], [214.2, 238.2], [238.9, 232.3], [263.8, 227.2]]},
+{"kind": "curve", "points": [[263.6, 226.7], [270.1, 199.9], [279.3, 173.1], [291.2, 146.8], [305.6, 121.4], [322.5, 97.2], [341.6, 74.7], [362.9, 54.3], [386.2, 36.3]]},
+{"kind": "curve", "points": [[386.2, 36.3], [358.4, 37.0], [330.6, 39.0], [302.9, 42.1], [275.2, 46.4], [247.9, 51.8], [220.8, 58.2], [194.1, 65.7], [167.9, 74.1]]},
+{"kind": "curve", "points": [[168.3, 74.3], [146.5, 99.6], [127.6, 124.5], [111.6, 149.6], [98.5, 175.2], [88.4, 201.6], [81.1, 229.4], [76.8, 258.8], [75.3, 290.3]]},
+{"kind": "dot", "centre": [75.4, 290.4], "r": 1.5},
+{"kind": "dot", "centre": [263.0, 227.4], "r": 1.5},
+{"kind": "dot", "centre": [385.4, 36.4], "r": 1.5},
+{"kind": "dot", "centre": [168.4, 74.3], "r": 1.5},
+{"kind": "line", "from": [163.4, 253.7], "to": [172.8, 250.5], "arrow": "mid"},
+{"kind": "line", "from": [307.2, 118.5], "to": [313.0, 110.3], "arrow": "mid"},
+{"kind": "line", "from": [270.0, 47.3], "to": [260.0, 49.3], "arrow": "mid"},
+{"kind": "line", "from": [118.5, 138.0], "to": [113.1, 146.4], "arrow": "mid"},
+{"kind": "label", "text": "Isothermal", "at": [178, 271], "style": "serif"},
+{"kind": "label", "text": "Adiabatic", "at": [325, 136], "style": "serif"},
+{"kind": "label", "text": "Isothermal", "at": [262, 34], "style": "serif"},
+{"kind": "label", "text": "Adiabatic", "at": [90, 141], "style": "serif"}
+], "angles_claimed": []}, "out_of_scope": false, "unreadable": [], "excluded_text": [], "note": "Curves, corner dots, arrowheads, the P arrow and the axis are taken from the PDF's own vector paths, in the frame of the cut image (398 x 326, y up). The words P, Isothermal and Adiabatic are outlined glyphs in the PDF (printed_text is empty), so they have no text layer; they are drawn as serif labels, unrotated (the print sets Isothermal/Adiabatic along the curves). The check fails, apparently because of a frame offset, not a drawing error: this page's CropBox starts at (26.76, 21.125) pt inside its MediaBox, and the same curves pass only when shifted by about (+74.5, +58.8) units (that offset in pt), which puts them outside the figure. The y-axis line runs past the bbox (it continues down past the bottom of the bbox) and seems to be missing from the checker's print set, so drawing it lowers the score. I did not shift the spec to pass the check."}

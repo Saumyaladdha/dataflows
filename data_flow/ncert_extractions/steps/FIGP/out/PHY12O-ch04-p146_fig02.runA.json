@@ -1,0 +1,23 @@
+{
+  "spec": {
+    "title": "Two wire paths with a semicircular bend: (a) bending upward, (b) bending downward, with current arrows",
+    "width": 745,
+    "height": 246,
+    "draw": [
+      {"kind": "line", "from": [12, 143], "to": [92, 143], "arrow": "mid"},
+      {"kind": "curve", "points": [[92.0, 143.0], [94.9, 165.3], [103.5, 186.0], [117.2, 203.8], [135.0, 217.5], [155.7, 226.1], [178.0, 229.0], [200.3, 226.1], [221.0, 217.5], [238.8, 203.8], [252.5, 186.0], [261.1, 165.3], [264.0, 143.0]]},
+      {"kind": "line", "from": [172, 229], "to": [180, 229], "arrow": "end"},
+      {"kind": "line", "from": [264, 143], "to": [349, 143], "arrow": "mid"},
+      {"kind": "line", "from": [396, 140], "to": [476, 140], "arrow": "mid"},
+      {"kind": "curve", "points": [[476.0, 140.0], [478.9, 117.7], [487.5, 97.0], [501.2, 79.2], [519.0, 65.5], [539.7, 56.9], [562.0, 54.0], [584.3, 56.9], [605.0, 65.5], [622.8, 79.2], [636.5, 97.0], [645.1, 117.7], [648.0, 140.0]]},
+      {"kind": "line", "from": [556, 54], "to": [564, 54], "arrow": "end"},
+      {"kind": "line", "from": [648, 140], "to": [734, 140], "arrow": "mid"},
+      {"kind": "label", "text": "(a)", "at": [185, 22]},
+      {"kind": "label", "text": "(b)", "at": [569, 22]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Coordinates are the PDF's own vector geometry scaled to the crop (2.78 units/pt): wires at page y 670.3/671.6, semicircles r = 31 pt centred between the wire ends (a: x 274-336 bulging up, b: x 412-474 bulging down), arrowheads on each wire and at each arc's apex. The panel letters (a), (b) are outlined glyphs in the PDF (printed_text is empty), so they cannot anchor the fit. The trace check fails (precision 23%) because the figure's line art is cyan (0, 0.68, 0.94), whose grey value (~129) is above the checker's dark-ink threshold (<128): the only 'print ink' it sees is the two black panel-letter glyphs (x 303-450, y 710-717 pt), so the ink-extent fit squashes the whole spec onto that strip. This is a checker limitation for colour line art, not a mismatch in the drawing."
+}

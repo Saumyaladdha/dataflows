@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "title": "Uniform field B crossing a small area element of a surface at angle theta to its normal",
+    "width": 861,
+    "height": 398,
+    "draw": [
+      {"kind": "line", "from": [498.05, 347], "to": [217.8, 52]},
+      {"kind": "line", "from": [376.3, 172], "to": [247.1, 36]},
+      {"kind": "line", "from": [409.05, 167], "to": [278.9, 30]},
+      {"kind": "line", "from": [453.25, 163], "to": [323.1, 26]},
+      {"kind": "line", "from": [503.15, 165], "to": [373, 28]},
+      {"kind": "line", "from": [694.5, 318], "to": [414.25, 23]},
+      {"kind": "polygon", "fill": "#d2d2d2", "points": [[363, 203], [372, 215], [385, 226], [398, 237], [412, 247], [428, 252], [455, 253], [480, 251], [503, 240], [518, 228], [532, 217], [545, 207], [550, 195], [546, 182], [532, 173], [510, 166], [480, 163], [450, 162], [420, 163], [392, 166], [370, 174], [359, 187]]},
+      {"kind": "curve", "closed": true, "points": [[363, 203], [372, 215], [385, 226], [398, 237], [412, 247], [428, 252], [455, 253], [480, 251], [503, 240], [518, 228], [532, 217], [545, 207], [550, 195], [546, 182], [532, 173], [510, 166], [480, 163], [450, 162], [420, 163], [392, 166], [370, 174], [359, 187]]},
+      {"kind": "line", "from": [535.9, 340], "to": [407.65, 205]},
+      {"kind": "line", "from": [570.55, 337], "to": [534, 299]},
+      {"kind": "line", "from": [618.55, 337], "to": [490.3, 202]},
+      {"kind": "line", "from": [661.8, 332], "to": [533.55, 197]},
+      {"kind": "polygon", "fill": "#555555", "points": [[433, 197], [457, 197], [457, 212], [433, 212]]},
+      {"kind": "line", "from": [443, 204], "to": [443, 349], "arrow": "end"},
+      {"kind": "line", "from": [443, 204], "to": [534, 299], "arrow": "end", "width": 3.5},
+      {"kind": "angle", "vertex": [443, 204], "r": 29, "from_deg": 46.2, "to_deg": 90},
+      {"kind": "label", "text": "n̂", "at": [444, 357]},
+      {"kind": "label", "text": "B", "at": [552, 288]},
+      {"kind": "label", "text": "θ", "italic": true, "at": [462, 240]},
+      {"kind": "label", "text": "Δ", "at": [403, 191]},
+      {"kind": "label", "text": "S", "italic": true, "at": [421, 191]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Six parallel field lines at about 46 deg (measured from the print), each hidden where it passes under the shaded surface; the surface is a closed curve over a light grey fill; the small dark square is the area element labelled ΔS. theta is a symbol, not a stated value, so no angle is claimed; B is drawn at the printed direction (about 46 deg) and the arc marks the angle between n-hat (vertical) and B. printed_text is empty, so the labels may be outlined art in the PDF."
+}

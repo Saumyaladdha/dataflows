@@ -1,0 +1,154 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "If the cross-sectional area of the tank A₂ is much larger than that of the hole (A₂ >>A₁), then we may take the fluid to be approximately at rest at the top, i.e., v₂ = 0. Now, applying the Bernoulli equation at points 1 and 2 and noting that at the hole P₁ = Pₐ, the atmospheric pressure, we have from Eq. (10.12)",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [380, 485, 805, 560],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Taking y₂ – y₁ = h we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [279, 608, 887, 698],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "When P >>Pₐ and 2 g h may be ignored, the speed of efflux is determined by the container pressure. Such a situation occurs in rocket propulsion. On the other hand, if the tank is open to the atmosphere, then P = Pₐ and",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [279, 887, 887, 927],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "This is also the speed of a freely falling body. Equation (10.15) represents Torricelli’s law.",
+      "bold_terms": ["Torricelli’s law"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "10.4.2 Venturi-meter"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The Venturi-meter is a device to measure the flow speed of incompressible fluid. It consists of a tube with a broad diameter and a small constriction at the middle as shown in Fig. (10.11). A manometer in the form of a U-tube is also attached to it, with one arm at the broad neck point of the tube and the other at constriction as shown in Fig. (10.11). The manometer contains a liquid of density ρₘ. The speed v₁ of the liquid flowing through the tube at the broad neck area A is to be measured from equation of continuity Eq. (10.10) the speed at the constriction becomes v₂ = (A/a)v₁. Then using Bernoulli’s equation (Eq.10.12) for (h₁=h₂), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [279, 1618, 742, 1697],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "So that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [279, 1752, 887, 1842],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "This pressure difference causes the fluid in the U-tube connected at the narrow neck to rise in comparison to the other arm. The difference in height h measure the pressure difference.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1021, 234, 1490, 642],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "Fig. 10.11 A schematic diagram of Venturi-meter."
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [960, 759, 1451, 848],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "So that the speed of fluid at wide neck is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [960, 915, 1568, 1010],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "The principle behind this meter has many applications. The carburetor of automobile has a Venturi channel (nozzle) through which air flows with a high speed. The pressure is then lowered at the narrow neck and the petrol (gasoline) is sucked up in the chamber to provide the correct mixture of air to fuel necessary for combustion. Filter pumps or aspirators, Bunsen burner, atomisers and sprayers [See Fig. 10.12] used for perfumes or to spray insecticides work on the same principle.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [982, 1412, 1568, 1842],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "figure_caption",
+      "text": "Fig. 10.12 The spray gun. Piston forces air at high speeds causing a lowering of pressure at the neck of the container."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "260",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Inline stacked fraction in block 9 (v₂ = A over a times v₁) written linearly as v₂ = (A/a)v₁; the parentheses are not printed. Display equations (Bernoulli at points 1 and 2, 10.14-10.17 and the two unnumbered ones) deferred as needs_special. previous_page_last_block was null; page opens with a new sentence."
+}

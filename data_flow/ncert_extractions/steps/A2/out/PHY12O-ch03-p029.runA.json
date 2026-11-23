@@ -1,0 +1,126 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "standard known resistance S. The jockey is connected to some point D on the wire, a distance l cm from the end A. The jockey can be moved along the wire. The portion AD of the wire has a resistance Rcml, where Rcm is the resistance of the wire per unit centimetre. The portion DC of the wire similarly has a resistance Rcm (100-l).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The four arms AB, BC, DA and CD [with resistances R, S, Rcm l and Rcm(100-l)] obviously form a Wheatstone bridge with AC as the battery arm and BD the galvanometer arm. If the jockey is moved along the wire, then there will be one position where the galvanometer will show no current. Let the distance of the jockey from the end A at the balance point be l= l₁. The four resistances of the bridge at the balance point then are R, S, Rcm l₁ and Rcm(100–l₁). The balance condition, Eq. [3.83(a)] gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 772, 1169, 858],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Thus, once we have found out l₁, the unknown resistance R is known in terms of the standard known resistance S by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 950, 1169, 1033],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "By choosing various values of S, we would get various values of l₁, and calculate R each time. An error in measurement of l₁ would naturally result in an error in R. It can be shown that the percentage error in R can be minimised by adjusting the balance point near the middle of the bridge, i.e., when l₁ is close to 50 cm. (This requires a suitable choice of S.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Example 3.9 In a meter bridge (Fig. 3.27), the null point is found at a distance of 33.7 cm from A. If now a resistance of 12Ω is connected in parallel with S, the null point occurs at 51.9 cm. Determine the values of R and S.",
+      "bold_terms": ["Example 3.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Solution From the first balance point, we get",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1494, 1136, 1563],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "After S is connected in parallel with a resistance of 12Ω , the resistance across the gap changes from S to Seq, where",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1643, 1136, 1714],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "and hence the new balance condition now gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1764, 1136, 1841],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Substituting the value of R/S from Eq. (3.87), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1894, 1136, 1968],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "which gives S = 13.5Ω. Using the value of R/S above, we get R = 6.86 Ω.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "121",
+    "EXAMPLE 3.9",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('standard known resistance S.') continuing the meter-bridge description, so first_block_continues_from_previous is true. Blocks 7-16 all sit inside the shaded Example 3.9 box (problem statement as the box block, solution lines and its equations following). The subscripts 'cm' on R and 'eq' on S have no full Unicode subscript form, so they are written inline as 'Rcm' and 'Seq' as the text layer has them; the l₁ subscripts are real subscript digits. QR-free page; side tab 'EXAMPLE 3.9' and page number 121 removed as furniture."
+}

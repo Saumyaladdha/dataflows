@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Exactly as before", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [209, 341, 1166, 385], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "and applying Ohm’s law to R₁, R₂ and R₃ we get,", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [209, 429, 1166, 473], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "So that", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [209, 528, 1166, 616], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "An equivalent resistance $R_{eq}$ that replaces the combination, would be such that", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [209, 698, 1166, 776], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "and hence", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [209, 836, 1166, 913], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "We can reason similarly for any number of resistors in parallel. The equivalent resistance of n resistors R₁, R₂ . . . ,Rₙ is", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [209, 1012, 1166, 1095], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "These formulae for equivalent resistances can be used to find out currents and voltages in more complicated circuits. Consider for example, the circuit in Fig. (3.17), where there are three resistors R₁, R₂ and R₃. R₂ and R₃ are in parallel and hence we can replace them by an equivalent $R_{eq}^{23}$ between point B and C with", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [214, 1337, 413, 1419], "text": ""},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [165, 1441, 748, 1524], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "The circuit now has R₁ and $R_{eq}^{23}$ in series and hence their combination can be replaced by an equivalent resistance with", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [214, 1661, 748, 1711], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "If the voltage between A and C is V, the current I is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [214, 1793, 1166, 1991], "text": ""},
+    {"n": 20, "kind": "figure", "needs_special": true, "bbox": [775, 1265, 1480, 1650], "text": ""},
+    {"n": 21, "kind": "figure_caption", "text": "FIGURE 3.17 A combination of three resistors R₁, R₂ and R₃. R₂, R₃ are in parallel with an equivalent resistance $R_{eq}^{23}$. R₁ and $R_{eq}^{23}$ are in series with an equivalent resistance $R_{eq}^{123}$."}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "109",
+    "2022-23"
+  ],
+  "note": "R with subscript eq (and superscripts 23 / 123) has no Unicode subscript form for 'q', so it is written inline as $R_{eq}$, $R_{eq}^{23}$, $R_{eq}^{123}$; the text layer scrambles these as '23 eq R'. Equations (3.46)-(3.54) and the unnumbered 1/R_eq^23 equation are deferred. Fig. 3.17 sits in the right column beside the left-column text from 'R2 and R3 are in parallel' to (3.53); placed after the left column per reading order. previous_page_last_block was null; page opens with 'Exactly as before', a fresh sentence."
+}

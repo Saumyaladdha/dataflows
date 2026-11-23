@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "and flow of charge carriers in the semiconductor devices are within the solid itself, while in the earlier vacuum tubes/valves, the mobile electrons were obtained from a heated cathode and they were made to flow in an evacuated space or vacuum. No external heating or large evacuated space is required by the semiconductor devices. They are small in size, consume low power, operate at low voltages and have long life and high reliability. Even the Cathode Ray Tubes (CRT) used in television and computer monitors which work on the principle of vacuum tubes are being replaced by Liquid Crystal Display (LCD) monitors with supporting solid state electronics. Much before the full implications of the semiconductor devices was formally understood, a naturally occurring crystal of galena (Lead sulphide, PbS) with a metal point contact attached to it was used as detector of radio waves.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["within the solid itself", "evacuated", "galena", "detector"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In the following sections, we will introduce the basic concepts of semiconductor physics and discuss some semiconductor devices like junction diodes (a 2-electrode device) and bipolar junction transistor (a 3-electrode device). A few circuits illustrating their applications will also be described.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "14.2 CLASSIFICATION OF METALS, CONDUCTORS AND SEMICONDUCTORS"
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "On the basis of conductivity"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "On the basis of the relative values of electrical conductivity (σ) or resistivity (ρ = 1/σ), the solids are broadly classified as:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "list",
+      "text": "(i) Metals: They possess very low resistivity (or high conductivity).\nρ ~ 10⁻² – 10⁻⁸ Ω m\nσ ~ 10² – 10⁸ S m⁻¹\n(ii) Semiconductors: They have resistivity or conductivity intermediate to metals and insulators.\nρ ~ 10⁻⁵ – 10⁶ Ω m\nσ ~ 10⁵ – 10⁻⁶ S m⁻¹\n(iii) Insulators: They have high resistivity (or low conductivity).\nρ ~ 10¹¹ – 10¹⁹ Ω m\nσ ~ 10⁻¹¹ – 10⁻¹⁹ S m⁻¹",
+      "bold_terms": ["Metals:", "Semiconductors:", "Insulators:"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The values of ρ and σ given above are indicative of magnitude and could well go outside the ranges as well. Relative values of the resistivity are not the only criteria for distinguishing metals, insulators and semiconductors from each other. There are some other differences, which will become clear as we go along in this chapter.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Our interest in this chapter is in the study of semiconductors which could be:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "list",
+      "text": "(i) Elemental semiconductors: Si and Ge\n(ii) Compound semiconductors: Examples are:\n• Inorganic: CdS, GaAs, CdSe, InP, etc.\n• Organic: anthracene, doped pthalocyanines, etc.\n• Organic polymers:  polypyrrole, polyaniline, polythiophene, etc.",
+      "bold_terms": [],
+      "italic_terms": ["Elemental semiconductors", "Compound semiconductors"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Most of the currently available semiconductor devices are based on elemental semiconductors Si or Ge and compound inorganic semiconductors. However, after 1990, a few semiconductor devices using",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["inorganic"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "324",
+    "Reprint 2025-26"
+  ],
+  "note": "previous_page_last_block is null but the page opens mid-sentence ('and flow of charge carriers...'), so it continues from page 1. Text layer renders Symbol-font glyphs as s/r/W and flattens exponents; transcribed from the image as σ, ρ, Ω and real superscripts (e.g. 10⁻², S m⁻¹). Italic σ/ρ scalar symbols not listed in italic_terms; 'Metals:', 'Semiconductors:', 'Insulators:' print bold italic and are recorded as bold."
+}

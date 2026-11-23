@@ -1,0 +1,29 @@
+{
+  "page": {
+    "width_px": 1653,
+    "height_px": 2339,
+    "page_kind": "ordinary",
+    "body_text_size_px": 20.0,
+    "text_block": [0.118, 0.165, 0.854, 0.843],
+    "fill": 0.97,
+    "columns": [
+      {"id": "left", "x0": 0.118, "x1": 0.602},
+      {"id": "right", "x0": 0.612, "x1": 0.854}
+    ]
+  },
+  "elements": [
+    {"n": null, "role": "page_header_band", "bbox": [0.025, 0.070, 0.756, 0.106], "column": "full", "size_rel": 1.0, "fill": "#4b7a36", "space_before": 0.0},
+    {"n": null, "role": "decorative_image", "bbox": [0.771, 0.070, 0.975, 0.153], "column": "full", "size_rel": 1.0, "space_before": 0.0},
+    {"n": null, "role": "running_header", "bbox": [0.118, 0.137, 0.408, 0.146], "column": "left", "size_rel": 0.8, "align": "left", "font": "sans", "space_before": 0.031},
+    {"n": 1, "role": "paragraph", "bbox": [0.118, 0.165, 0.594, 0.361], "column": "left", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.019},
+    {"n": 2, "role": "paragraph", "bbox": [0.118, 0.365, 0.594, 0.484], "column": "left", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.004},
+    {"n": 3, "role": "section_heading", "bbox": [0.118, 0.499, 0.253, 0.513], "column": "left", "size_rel": 1.2, "size_pt": 12.7, "align": "left", "font": "serif-bold", "space_before": 0.015},
+    {"n": 4, "role": "paragraph", "bbox": [0.118, 0.522, 0.594, 0.673], "column": "left", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.009},
+    {"n": 5, "role": "paragraph", "bbox": [0.118, 0.676, 0.602, 0.780], "column": "left", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.003},
+    {"n": 6, "role": "paragraph", "bbox": [0.118, 0.783, 0.602, 0.843], "column": "left", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.003},
+    {"n": 7, "role": "figure", "bbox": [0.630, 0.165, 0.854, 0.680], "column": "right", "size_rel": 1.0, "space_before": 0.019},
+    {"n": 8, "role": "figure_caption", "bbox": [0.612, 0.687, 0.854, 0.730], "column": "right", "size_rel": 0.9, "size_pt": 9.5, "align": "left", "font": "sans", "fill": "#fdebd8", "space_before": 0.007},
+    {"n": null, "role": "page_number", "bbox": [0.800, 0.743, 0.975, 0.785], "column": "full", "size_rel": 1.2, "align": "left", "font": "sans", "fill": "#f7941d", "space_before": 0.013}
+  ],
+  "note": "Ordinary recto body page (folio 35). Two columns side by side: body prose runs in a LEFT column 0.118-0.602 for the full depth of the page, and Figure 2.14 (a) over (b) with its shaded caption box sits in a narrower RIGHT column 0.612-0.854 beside it, top-aligned with the first line of prose. Only full/left/right are allowed column values, so the prose is marked left and the figure/caption right; a consumer that treats 'right' as the body flow should note the body here is the LEFT column. Paragraphs n2, n5 and n6 open with a first-line indent of ~0.028 page width (whole-element indent is 0, so no indent field). Paragraph n2 ends in italic sentences. Header: dark green band left, brown/orange decorative block with leaf and figure logo at top-right; running header 'SEXUAL REPRODUCTION IN FLOWERING PLANTS' under the band at left. Page number '35' sits in an orange tab in the right margin with a thin orange rule below (included in its bbox). The '2022-23' stamp at y~0.891-0.899 centred is not reported (no fitting role); a short scan line at bottom-right is ignored. Diagonal NCERT watermark is not an element. Fills estimated by eye from flat interiors. size_pt derived from ~200 DPI (A4 595.32pt at 1653px). Paragraph n1 continues from the previous page and n6 continues onto the next. All block matches confident."
+}

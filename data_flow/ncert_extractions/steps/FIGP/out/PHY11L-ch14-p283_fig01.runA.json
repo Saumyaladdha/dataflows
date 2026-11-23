@@ -1,0 +1,14 @@
+{"spec": {"title": "Displacement y of one string element against time t: amplitude a, period T", "width": 602, "height": 305, "draw": [
+{"kind": "line", "from": [12, 151.3], "to": [570, 151.3]},
+{"kind": "line", "from": [104, 42], "to": [104, 295]},
+{"kind": "curve", "points": [[11.0, 234.9], [19.8, 247.6], [28.0, 255.8], [35.7, 259.9], [43.2, 260.0], [50.5, 256.5], [57.8, 249.5], [65.1, 239.2], [72.6, 225.9], [80.5, 209.8], [88.9, 191.1], [97.8, 170.2], [107.5, 147.1], [119.6, 114.2], [132.1, 87.8], [144.9, 67.7], [157.9, 53.7], [171.0, 45.7], [184.2, 43.6], [197.4, 47.1], [210.5, 56.1], [223.5, 70.4], [236.3, 90.0], [248.8, 114.6], [260.9, 144.1], [271.8, 177.1], [282.4, 205.2], [292.8, 228.0], [303.2, 245.3], [313.7, 256.7], [324.5, 261.9], [335.8, 260.6], [347.6, 252.3], [360.3, 236.9], [373.8, 213.9], [388.4, 183.1], [404.2, 144.1], [424.0, 98.0], [441.8, 67.0], [458.0, 49.5], [472.8, 43.6], [486.5, 47.7], [499.3, 59.9], [511.5, 78.6], [523.2, 101.9], [534.7, 128.2], [546.3, 155.7], [558.2, 182.6], [570.6, 207.2]], "width": 2.5},
+{"kind": "dot", "centre": [234.5, 86.5], "r": 4},
+{"kind": "dot", "centre": [518.5, 92.5], "r": 4},
+{"kind": "line", "from": [330.7, 151.3], "to": [330.7, 259.3], "arrow": "both"},
+{"kind": "line", "from": [234.5, 25.6], "to": [355, 25.6], "arrow": "start"},
+{"kind": "line", "from": [391, 25.6], "to": [510.4, 25.6], "arrow": "end"},
+{"kind": "label", "text": "y", "italic": true, "at": [101, 275]},
+{"kind": "label", "text": "t", "italic": true, "at": [586, 154]},
+{"kind": "label", "text": "a", "italic": true, "at": [315, 202]},
+{"kind": "label", "text": "T", "italic": true, "at": [373, 23]}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": "Sinusoidal y-t graph of one string element; the wave follows the printed curve, amplitude a is the double arrow from the t axis to the crest, period T the split double arrow below. printed_text is empty: the labels y, t, a, T are outlined glyphs in the PDF, not text. Curve points are sampled from the PDF's own 4 Bezier segments. The overlap check fails for reasons outside the spec: the check reads each printed Bezier as a straight chord between its endpoints (a chord-only test spec passes 100%, the true curve only ~31%), and the black t and y axes and the a and T arrow shafts are not in the PDF's vector layer (only their arrowheads are), so they count as not printed. The spec draws the figure as printed rather than drawing chords to pass."}

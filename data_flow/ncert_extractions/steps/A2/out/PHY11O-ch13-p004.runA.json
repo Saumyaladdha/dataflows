@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "absolute temperature, R = 8.314 J mol⁻¹K⁻¹. Here", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [272, 316, 877, 394], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "where M is the mass of the gas containing N molecules, M₀ is the molar mass and NA the Avogadro’s number. Using Eqs. (13.4) and (13.3) can also be written as", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [272, 533, 688, 572], "text": ""},
+    {"n": 5, "kind": "figure", "needs_special": true, "bbox": [250, 599, 882, 1066], "text": ""},
+    {"n": 6, "kind": "figure_caption", "text": "Fig.13.1 Real gases approach ideal gas behaviour at low pressures and high temperatures."},
+    {"n": 7, "kind": "paragraph", "text": "where n is the number density, i.e. number of molecules per unit volume. kB is the Boltzmann constant introduced above. Its value in SI units is 1.38 × 10⁻²³ J K⁻¹.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "Another useful form of Eq. (13.3) is", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [272, 1338, 877, 1415], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "where ρ is the mass density of the gas.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "A gas that satisfies Eq. (13.3) exactly at all pressures and temperatures is defined to be an ideal gas. An ideal gas is a simple theoretical model of a gas. No real gas is truly ideal. Fig. 13.1 shows departures from ideal gas behaviour for a real gas at three different temperatures. Notice that all curves approach the ideal gas behaviour for low pressures and high temperatures.", "bold_terms": ["ideal gas"], "italic_terms": []},
+    {"n": 12, "kind": "paragraph", "text": "At low pressures or high temperatures the molecules are far apart and molecular interactions are negligible. Without interactions the gas behaves like an ideal one.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "If we fix µ and T in Eq. (13.3), we get", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [272, 1931, 877, 1965], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "i.e., keeping temperature constant, pressure of a given mass of gas varies inversely with volume. This is the famous Boyle’s law. Fig. 13.2 shows comparison between experimental P-V curves and the theoretical curves predicted by Boyle’s law. Once again you see that the agreement is good at high temperatures and low pressures. Next, if you fix P, Eq. (13.1) shows that V ∝ T i.e., for a fixed pressure, the volume of a gas is proportional to its absolute temperature T (Charles’ law). See Fig. 13.3.", "bold_terms": ["Boyle’s law", "(Charles’ law)"], "italic_terms": []},
+    {"n": 16, "kind": "figure", "needs_special": true, "bbox": [955, 627, 1532, 1188], "text": ""},
+    {"n": 17, "kind": "figure_caption", "text": "Fig.13.2 Experimental P-V curves (solid lines) for steam at three temperatures compared with Boyle’s law (dotted lines). P is in units of 22 atm and V in units of 0.09 litres."},
+    {"n": 18, "kind": "paragraph", "text": "Finally, consider a mixture of non-interacting ideal gases: µ₁ moles of gas 1, µ₂ moles of gas 2, etc. in a vessel of volume V at temperature T and pressure P. It is then found that the equation of state of the mixture is :", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [955, 1537, 1560, 1576], "text": ""},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [955, 1593, 1560, 1671], "text": ""},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [955, 1682, 1560, 1715], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "Clearly P₁ = µ₁ R T/V is the pressure that gas 1 would exert at the same conditions of volume and temperature if no other gases were present. This is called the partial pressure of the gas. Thus, the total pressure of a mixture of ideal gases is the sum of partial pressures. This is Dalton’s law of partial pressures.", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "326",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence ('absolute temperature, R = ...') continuing the previous page; previous_page_last_block was null so this is judged from the text alone. Subscripts with capital letters (N_A, k_B) have no Unicode subscript form and are written as 'NA' and 'kB' as in the text layer. Display equations 13.4-13.9 and the unnumbered 'PV = kB NT or P = kB nT' line are deferred as equation blocks; the axis labels inside Figs. 13.1 and 13.2 are left to the figure blocks."
+}

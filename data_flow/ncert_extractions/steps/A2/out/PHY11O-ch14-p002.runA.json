@@ -1,0 +1,106 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "14.2 PERIODIC AND OSCILLATORY MOTIONS"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Fig. 14.1 shows some periodic motions. Suppose an insect climbs up a ramp and falls down, it comes back to the initial point and repeats the process identically. If you draw a graph of its height above the ground versus time, it would look something like Fig. 14.1 (a). If a child climbs up a step, comes down, and repeats the process identically, its height above the ground would look like that in Fig. 14.1 (b). When you play the game of bouncing a ball off the ground, between your palm and the ground, its height versus time graph would look like the one in Fig. 14.1 (c). Note that both the curved parts in Fig. 14.1 (c) are sections of a parabola given by the Newton’s equation of motion (see section 3.6),",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [237, 795, 795, 867],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [237, 884, 795, 956],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "with different values of u in each case. These are examples of periodic motion. Thus, a motion that repeats itself at regular intervals of time is called periodic motion.",
+      "bold_terms": ["periodic motion"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [228, 1128, 878, 1867],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 14.1 Examples of periodic motion. The period T is shown in each case."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Very often, the body undergoing periodic motion has an equilibrium position somewhere inside its path. When the body is at this position no net external force acts on it. Therefore, if it is left there at rest, it remains there forever. If the body is given a small displacement from the position, a force comes into play which tries to bring the body back to the equilibrium point, giving rise to oscillations or vibrations. For example, a ball placed in a bowl will be in equilibrium at the bottom. If displaced a little from the point, it will perform oscillations in the bowl. Every oscillatory motion is periodic, but every periodic motion need not be oscillatory. Circular motion is a periodic motion, but it is not oscillatory.",
+      "bold_terms": ["oscillations", "vibrations"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "There is no significant difference between oscillations and vibrations. It seems that when the frequency is small, we call it oscillation (like, the oscillation of a branch of a tree), while when the frequency is high, we call it vibration (like, the vibration of a string of a musical instrument).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Simple harmonic motion is the simplest form of oscillatory motion. This motion arises when the force on the oscillating body is directly proportional to its displacement from the mean position, which is also the equilibrium position. Further, at any point in its oscillation, this force is directed towards the mean position.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "In practice, oscillating bodies eventually come to rest at their equilibrium positions because of the damping due to friction and other dissipative causes. However, they can be forced to remain oscillating by means of some external periodic agency. We discuss the phenomena of damped and forced oscillations later in the chapter.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Any material medium can be pictured as a collection of a large number of coupled oscillators. The collective oscillations of the constituents of a medium manifest themselves as waves. Examples of waves include water waves, seismic waves, electromagnetic waves. We shall study the wave phenomenon in the next chapter.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "14.2.1 Period and frequency"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "We have seen that any motion that repeats itself at regular intervals of time is called periodic motion. The smallest interval of time after which the motion is repeated is called its period. Let us denote the period by the symbol T. Its SI unit is second. For periodic motions,",
+      "continues_on_next": true,
+      "bold_terms": ["periodic motion", "The smallest interval of time after which the motion is repeated is called its period"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "342",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "The two inline equations h = ut ± (1/2)gt² (with their trailing words 'for downward motion, and' / 'for upward motion,') are deferred as equation blocks. Fig. 14.1 graph panels (a), (b), (c) with their axis labels are deferred as one figure block. previous_page_last_block was null although page is 2; the page opens with the section heading 14.2, so it does not continue from the previous page."
+}

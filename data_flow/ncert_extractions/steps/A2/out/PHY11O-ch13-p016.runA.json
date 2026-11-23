@@ -1,0 +1,62 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "absorption, the energy in each mode being equal to ½ kB T. Each translational and rotational degree of freedom corresponds to one energy mode of absorption and has energy ½ kB T. Each vibrational frequency has two modes of energy (kinetic and potential) with corresponding energy equal to\n2 × ½ kB T = kB T.\n5. Using the law of equipartition of energy, the molar specific heats of gases can be determined and the values are in agreement with the experimental values of specific heats of several gases. The agreement can be improved by including vibrational modes of motion.\n6. The mean free path l is the average distance covered by a molecule between two successive collisions :",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 600, 775, 700],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "where n is the number density and d the diameter of the molecule.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "POINTS TO PONDER\n1. Pressure of a fluid is not only exerted on the wall. Pressure exists everywhere in a fluid. Any layer of gas inside the volume of a container is in equilibrium because the pressure is the same on both sides of the layer.\n2. We should not have an exaggerated idea of the intermolecular distance in a gas. At ordinary pressures and temperatures, this is only 10 times or so the interatomic distance in solids and liquids. What is different is the mean free path which in a gas is 100 times the interatomic distance and 1000 times the size of the molecule.\n3. The law of equipartition of energy is stated thus: the energy for each degree of freedom in thermal equilibrium is ½ kB T. Each quadratic term in the total energy expression of a molecule is to be counted as a degree of freedom. Thus, each vibrational mode gives 2 (not 1) degrees of freedom (kinetic and potential energy modes), corresponding to the energy 2 × ½ kB T = kB T.\n4. Molecules of air in a room do not all fall and settle on the ground (due to gravity) because of their high speeds and incessant collisions. In equilibrium, there is a very slight increase in density at lower heights (like in the atmosphere). The effect is small since the potential energy (mgh) for ordinary heights is much less than the average kinetic energy ½ mv² of the molecules.\n5. < v² > is not always equal to ( < v >)². The average of a squared quantity is not necessarily the square of the average. Can you find examples for this statement.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "13.1 Estimate the fraction of molecular volume to the actual volume occupied by oxygen gas at STP. Take the diameter of an oxygen molecule to be 3 Å."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "13.2 Molar volume is the volume occupied by 1 mol of any (ideal) gas at standard temperature and pressure (STP : 1 atmospheric pressure, 0 °C). Show that it is 22.4 litres."
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "13.3 Figure 13.8 shows plot of PV/T versus P for 1.00×10⁻³ kg of oxygen gas at two different temperatures.",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "338",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null, but the page visibly opens mid-sentence inside the shaded SUMMARY box (item 4 continues from the previous page), so first_block_continues_from_previous is true. k with subscript B (Boltzmann constant) is written as 'kB' because Unicode has no subscript capital B. The mean-free-path formula l = 1/(√2 n π d²) is deferred as an equation. Exercise 13.3 continues on the next page (its figure and sub-parts), so last_block_continues_on_next is true. The text layer repeats 'EXERCISES' and each exercise number five times (a print shadow effect); each is transcribed once. Italic math symbols (kB, T, l, n, mgh, mv², v) are notation, not recorded in italic_terms. Reprint stamp on this page reads 2022-23."
+}

@@ -1,0 +1,111 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution (a) Consider the case r > a. The Amperian loop, labelled 2, is a circle concentric with the cross-section. For this loop,\nL = 2 π r\nIₑ = Current enclosed by the loop = I\nThe result is the familiar expression for a long straight wire\nB (2π r) = µ₀I",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [570, 505, 860, 575],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 595, 790, 665],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Now the current enclosed Iₑ is not I, but is less than this value. Since the current distribution is uniform, the current enclosed is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 745, 810, 830],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Using Ampere’s law,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [835, 850, 1060, 925],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 935, 1475, 1015],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1020, 775, 1060],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [785, 1080, 1325, 1430],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.14"
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Figure (4.14) shows a plot of the magnitude of B with distance r from the centre of the wire. The direction of the field is tangential to the respective circular loop (1 or 2) and given by the right-hand rule described earlier in this section.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "This example possesses the required symmetry so that Ampere’s law can be applied readily.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "It should be noted that while Ampere’s circuital law holds for any loop, it may not always facilitate an evaluation of the magnetic field in every case. For example, for the case of the circular loop discussed in Section 4.5, it cannot be applied to extract the simple expression B = µ₀I/2R [Eq. (4.12)] for the field at the centre of the loop. However, there exists a large number of situations of high symmetry where the law can be conveniently applied. We shall use  it in the next section to calculate",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "120",
+    "EXAMPLE 4.7",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-box: the Solution of Example 4.7 continues the example box begun on the previous page (previous_page_last_block was null, judged from the image). 'EXAMPLE 4.7' is the box's vertical side label, removed as furniture. Displayed equations [4.15(a)], B ∝ 1/r (r > a), the Iₑ expression, the inline Ampere's-law equation, [4.15(b)] and B ∝ r (r < a) deferred as equation blocks. Bold B in block 12 is vector notation, not listed."
+}

@@ -1,0 +1,101 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Consider a rectangular Amperian loop abcd. Along cd the field is zero as argued above. Along transverse sections bc and ad, the field component is zero. Thus, these two sections  make no contribution. Let the field along ab be B. Thus, the relevant length of the Amperian loop is, L = h.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Let n be the number of turns per unit length, then the total number of turns is  nh. The enclosed current is,  Iₑ = I (n h), where I is the current in the solenoid. From Ampere’s circuital law [Eq. 4.13 (b)]",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [572, 670, 1534, 756],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The direction of the field is given by the right-hand rule. The solenoid is commonly used to obtain a uniform magnetic field. We shall see in the next chapter that a large field is possible by inserting a soft iron core inside the solenoid.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 4.8 A solenoid of length 0.5 m has a radius of 1 cm and is made up of 500 turns. It carries a current of 5 A. What is the magnitude of the magnetic field inside the solenoid?\nSolution  The number of turns per unit length is,",
+      "bold_terms": ["Example 4.8", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1095, 920, 1165],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "The length l = 0.5 m and radius r = 0.01 m. Thus, l/a = 50 i.e., l >> a. Hence, we can use the long solenoid formula, namely, Eq. (4.20)",
+      "bold_terms": [],
+      "italic_terms": ["long"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1235, 870, 1335],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [216, 1415, 691, 1793],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.17 Two long straight parallel conductors carrying steady currents Iₐ and Ib and separated by a distance d. Bₐ is the magnetic field set up by conductor ‘a’ at conductor ‘b’."
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "4.8 FORCE BETWEEN TWO PARALLEL CURRENTS, THE AMPERE"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "We have learnt that there exists a magnetic field due to a conductor carrying a current which obeys the Biot-Savart law. Further, we have learnt that an external magnetic field will exert a force on a current-carrying conductor. This follows from the Lorentz force formula. Thus, it is logical to expect that two current-carrying conductors placed near each other will exert (magnetic) forces on each other. In the period 1820-25, Ampere studied the nature of this magnetic force and its dependence on the magnitude of the current, on the shape and size of the conductors, as well as, the distances between the conductors. In this section, we shall take the simple example of two parallel current- carrying conductors, which will perhaps help us to appreciate Ampere’s painstaking work.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "122",
+    "EXAMPLE 4.8",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-sentence (lowercase 'solenoid is made longer...') so it continues from page 15 although previous_page_last_block is null. Example 4.8 box is split into box text + deferred equations (n = 500/0.5 = 1000 turns/m; B = µ0 n I = 4π × 10⁻⁷ × 10³ × 5 = 6.28 × 10⁻³ T). Eq. 4.16 lines deferred. 'EXAMPLE 4.8' vertical side tab removed as furniture. In the Figure 4.17 caption the subscript a is written as Unicode ₐ, but Unicode has no subscript b, so 'Ib' (printed I with subscript b) is written flat."
+}

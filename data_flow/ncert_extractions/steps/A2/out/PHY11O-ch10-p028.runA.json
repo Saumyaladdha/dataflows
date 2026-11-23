@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "maximum as the blood is pumped by the heart (systolic  pressure) and a minimum as the heart relaxes (diastolic pressure). The sphygmomanometer is a device, which measures these extreme pressures. It works on the principle that blood flow in the brachial (upper arm) artery can be made to go from laminar to turbulent by suitable compression. Turbulent flow is dissipative, and its sound can be picked up on the stethoscope.",
+      "continues_from_previous": true,
+      "bold_terms": ["systolic  pressure", "diastolic pressure", "blood flow in the brachial (upper arm) artery can be made to go from laminar to turbulent by suitable compression. Turbulent flow is dissipative, and its sound can be picked up on the stethoscope"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The gauge pressure in an air sack wrapped around the upper arm is measured using a manometer or a dial pressure gauge (Fig. 10.27). The pressure in the sack is first increased till the brachial artery is closed. The pressure in the sack is then slowly reduced while a stethoscope placed just below the sack is used to listen to noises arising in the brachial artery. When the pressure is just below the systolic (peak) pressure, the artery opens briefly. During this brief period, the blood velocity in the highly constricted artery is high and turbulent and hence noisy. The resulting noise is heard as a tapping sound on the stethoscope. When the pressure in the sack is lowered further, the artery remains open for a longer portion of the heart cycle. Nevertheless, it remains closed during the diastolic (minimum pressure) phase of the heartbeat. Thus the duration of the tapping sound is longer. When the pressure in the sack reaches the diastolic pressure the artery is open during the entire heart cycle. The flow is however, still turbulent and noisy. But instead of a tapping sound we hear a steady, continuous roar on the stethoscope.",
+      "bold_terms": ["systolic", "tapping sound", "diastolic"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [806, 538, 1473, 935],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 10.27 Blood pressure measurement using the sphygmomanometer and stethoscope."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The blood pressure of a patient is presented as the ratio of systolic/diastolic pressures. For a resting healthy adult it is typically 120/80 mm of Hg (120/80 torr). Pressures above 140/90 require medical attention and advice. High blood pressures may seriously damage the heart, kidney and other organs and must be controlled.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "277",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('maximum as the blood is pumped...'), so block 1 is marked as continuing from the previous page. The double space in 'systolic  pressure' is copied from the text layer. Page ends with a complete sentence and blank space below."
+}

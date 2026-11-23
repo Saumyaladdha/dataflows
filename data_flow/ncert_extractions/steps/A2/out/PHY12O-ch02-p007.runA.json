@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "where r̂ is the unit vector along the position vector OP.", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "The electric potential of a dipole is then given by", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [215, 400, 1172, 482], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "Equation (2.15) is, as indicated, approximately true only for distances large compared to the size of the dipole, so that higher order terms in a/r are negligible. For a point dipole p at the origin, Eq. (2.15) is, however, exact.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "From Eq. (2.15), potential on the dipole axis (θ = 0, π ) is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [215, 680, 1172, 762], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "(Positive sign for θ = 0, negative sign for θ = π.) The potential in the equatorial plane (θ = π/2) is zero.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "The important contrasting features of electric potential of a dipole from that due to a single charge are clear from Eqs. (2.8) and (2.15):", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "list", "text": "(i) The potential due to a dipole depends not just on r but also on the angle between the position vector r and the dipole moment vector p. (It is, however, axially symmetric about p. That is, if you rotate the position vector r about p, keeping θ fixed, the points corresponding to P on the cone so generated will have the same potential as at P.)\n(ii) The electric dipole potential falls off, at large distance, as 1/r², not as 1/r, characteristic of the potential due to a single charge. (You can refer to the Fig. 2.5 for graphs of 1/r² versus r and 1/r versus r, drawn there in another context.)", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "heading", "text": "2.5 POTENTIAL DUE TO A SYSTEM OF CHARGES"},
+    {"n": 11, "kind": "paragraph", "text": "Consider a system of charges q₁, q₂,…, qₙ with position vectors r₁, r₂,…, rₙ relative to some origin (Fig. 2.6). The potential V₁ at P due to the charge q₁ is", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [215, 1458, 403, 1541], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "where r₁P is the distance between q₁ and P.", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "Similarly, the potential V₂ at P due to q₂ and V₃ due to q₃ are given by", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [215, 1674, 613, 1757], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "where r₂P and r₃P are the distances of P from charges q₂ and q₃, respectively; and so on for the potential due to other charges. By the superposition principle, the potential V at P due to the total charge configuration is the algebraic sum of the potentials due to the individual charges", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [215, 2016, 840, 2066], "text": ""},
+    {"n": 18, "kind": "figure", "needs_special": true, "bbox": [873, 1547, 1492, 1834], "text": ""},
+    {"n": 19, "kind": "figure_caption", "text": "FIGURE 2.6 Potential at a point due to a system of charges is the sum of potentials due to individual charges.", "bold_terms": ["FIGURE 2.6"], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electrostatic Potential",
+    "and Capacitance",
+    "57",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 7; the page opens mid-sentence with lowercase 'where r̂ is ...' (follows an equation on the previous page), so first block marked as continuing. Subscripts '1P', '2P', '3P' on r are printed as subscripts; Unicode has no subscript capital P, so written as r₁P / r₂P / r₃P. Bold r, p, OP are vector notation and excluded from bold_terms. Figure 2.6 sits in the right column beside the final paragraph and Eq. (2.17)."
+}

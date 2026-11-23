@@ -1,0 +1,33 @@
+{
+  "spec": {
+    "title": "Current element Δx at the origin along x and point P at 0.5 m on the y-axis, field out of the page",
+    "width": 432,
+    "height": 325,
+    "draw": [
+      {"kind": "line", "from": [10, 75], "to": [85, 75]},
+      {"kind": "line", "from": [147, 75], "to": [400, 75], "arrow": "end"},
+      {"kind": "block", "centre": [116, 75], "w": 62, "h": 23},
+      {"kind": "line", "from": [100, 75], "to": [140, 75], "arrow": "end"},
+      {"kind": "line", "from": [116, 86.5], "to": [116, 231]},
+      {"kind": "circle", "centre": [116, 248], "r": 17},
+      {"kind": "dot", "centre": [116, 248], "r": 5},
+      {"kind": "line", "from": [116, 265], "to": [116, 292], "arrow": "end"},
+      {"kind": "label", "text": "y", "italic": true, "at": [118, 310]},
+      {"kind": "label", "text": "x", "italic": true, "at": [412, 70]},
+      {"kind": "label", "text": "P", "style": "serif", "at": [88, 250]},
+      {"kind": "line", "from": [57, 195], "to": [57, 248], "arrow": "end"},
+      {"kind": "line", "from": [57, 145], "to": [57, 77], "arrow": "end"},
+      {"kind": "label", "text": "0.5 m", "style": "serif", "at": [62, 170]},
+      {"kind": "line", "from": [40, 45], "to": [82, 45], "arrow": "end"},
+      {"kind": "line", "from": [192, 45], "to": [150, 45], "arrow": "end"},
+      {"kind": "label", "text": "Δ", "style": "serif", "at": [108, 45]},
+      {"kind": "label", "text": "x", "italic": true, "at": [124, 45]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "printed_text is empty; labels y, x, P, 0.5 m and Δx are copied from the image. Arrow in the element and the dot at P are printed in blue; drawn in black ink as the figure is not about colour."
+}

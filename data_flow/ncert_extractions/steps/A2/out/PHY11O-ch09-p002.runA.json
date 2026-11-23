@@ -1,0 +1,105 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "elastic behaviour and mechanical properties of solids which would answer many such questions.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "9.2 ELASTIC BEHAVIOUR OF SOLIDS"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We know that in a solid, each atom or molecule is surrounded by neighbouring atoms or molecules. These are bonded together by interatomic or intermolecular forces and stay in a stable equilibrium position. When a solid is deformed, the atoms or molecules are displaced from their equilibrium positions causing a change in the interatomic (or intermolecular) distances. When the deforming force is removed, the interatomic forces tend to drive them back to their original positions. Thus the body regains its original shape and size. The restoring mechanism can be visualised by taking a model of spring-ball system shown in the Fig. 9.1. Here the balls represent atoms and springs represent interatomic forces.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [250, 993, 846, 1517],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 9.1 Spring-ball model for the illustration of elastic behaviour of solids."
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "If you try to displace any ball from its equilibrium position, the spring system tries to restore the ball back to its original position. Thus elastic behaviour of solids can be explained in terms of microscopic nature of the solid. Robert Hooke, an English physicist (1635 - 1703 A.D) performed experiments on springs and found that the elongation (change in the length) produced in a body is proportional to the applied force or load. In 1676, he presented his law of elasticity, now called Hooke’s law. We shall study about it in Section 9.4. This law, like Boyle’s law, is one of the earliest quantitative relationships in science. It is very important to know the behaviour of the materials under various kinds of load from the context of engineering design.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "9.3 STRESS AND STRAIN"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "When forces are applied on a body in such a manner that the body is still in static equilibrium, it is deformed to a small or large extent depending upon the nature of the material of the body and the magnitude of the deforming force. The deformation may not be noticeable visually in many materials but it is there. When a body is subjected to a deforming force, a restoring force is developed in the body. This restoring force is equal in magnitude but opposite in direction to the applied force. The restoring force per unit area is known as stress. If F is the force applied normal to the cross–section and A is the area of cross section of the body,",
+      "bold_terms": ["stress"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [943, 1017, 1550, 1054],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The SI unit of stress is N m⁻² or pascal (Pa) and its dimensional formula is [ ML⁻¹T⁻² ].",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "There are three ways in which a solid may change its dimensions when an external force acts on it. These are shown in Fig. 9.2. In Fig.9.2(a), a cylinder is stretched by two equal forces applied normal to its cross-sectional area. The restoring force per unit area in this case is called tensile stress. If the cylinder is compressed under the action of applied forces, the restoring force per unit area is known as compressive stress. Tensile or compressive stress can also be termed as longitudinal stress.",
+      "bold_terms": ["tensile stress", "compressive stress"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "In both the cases, there is a change in the length of the cylinder. The change in the length ∆L to the original length L of the body (cylinder in this case) is known as longitudinal strain.",
+      "bold_terms": ["longitudinal strain"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [943, 1612, 1550, 1700],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "However, if two equal and opposite deforming forces are applied parallel to the cross-sectional area of the cylinder, as shown in Fig. 9.2(b), there is relative displacement between the opposite faces of the cylinder. The restoring force per unit area developed due to the applied tangential force is known as tangential or shearing stress.",
+      "bold_terms": ["tangential", "shearing stress"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "236",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('elastic behaviour and mechanical properties of solids which would answer many such questions.'), so block 1 and first_block_continues_from_previous are set true. Equations (9.1) Magnitude of the stress = F/A and (9.2) Longitudinal strain = ∆L/L deferred as equation blocks. Superscripts in N m⁻² and [ ML⁻¹T⁻² ] read from the image (layer shows N m–2, ML–1T–2)."
+}

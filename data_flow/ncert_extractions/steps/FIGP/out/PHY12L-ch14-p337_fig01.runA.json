@@ -1,0 +1,43 @@
+{
+  "spec": {
+    "title": "I-V characteristic of a silicon diode with marked points",
+    "width": 1045,
+    "height": 550,
+    "draw": [
+      {"kind": "line", "from": [482, 45], "to": [482, 490]},
+      {"kind": "line", "from": [255, 136], "to": [700, 136]},
+      {"kind": "line", "from": [482, 455], "to": [492, 455]},
+      {"kind": "line", "from": [482, 107], "to": [490, 107]},
+      {"kind": "curve", "points": [[482, 136], [520, 138], [560, 150], [590, 180], [610, 220], [618, 244], [625, 298], [633, 351], [648, 475]]},
+      {"kind": "curve", "points": [[248, 101], [455, 103], [470, 106], [478, 115], [482, 136]]},
+      {"kind": "line", "from": [485, 351], "to": [633, 351], "dashed": true},
+      {"kind": "line", "from": [485, 298], "to": [625, 298], "dashed": true},
+      {"kind": "line", "from": [485, 244], "to": [618, 244], "dashed": true},
+      {"kind": "line", "from": [618, 244], "to": [618, 136], "dashed": true},
+      {"kind": "line", "from": [633, 351], "to": [633, 136], "dashed": true},
+      {"kind": "line", "from": [643, 380], "to": [680, 390]},
+      {"kind": "dot", "centre": [482, 298], "r": 6},
+      {"kind": "dot", "centre": [342, 136], "r": 6},
+      {"kind": "dot", "centre": [342, 103], "r": 6},
+      {"kind": "label", "text": "I", "italic": true, "at": [508, 495]},
+      {"kind": "label", "text": "(mA)", "at": [545, 495]},
+      {"kind": "label", "text": "30", "at": [464, 455]},
+      {"kind": "label", "text": "20", "at": [462, 351]},
+      {"kind": "label", "text": "15", "at": [462, 298]},
+      {"kind": "label", "text": "10", "at": [462, 244]},
+      {"kind": "label", "text": "Silicon", "at": [730, 387]},
+      {"kind": "label", "text": "–10 V", "at": [357, 157]},
+      {"kind": "label", "text": "0", "at": [493, 117]},
+      {"kind": "label", "text": "0.5", "at": [577, 117]},
+      {"kind": "label", "text": "0.8", "at": [632, 117]},
+      {"kind": "label", "text": "V", "italic": true, "at": [688, 120]},
+      {"kind": "label", "text": "(V)", "at": [715, 120]},
+      {"kind": "label", "text": "1μA", "at": [527, 87]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Diode I-V graph. printed_text is empty in the input, so the labels are copied from the image."
+}

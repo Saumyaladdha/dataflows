@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [480, 300, 865, 392], "text": ""},
+    {"n": 2, "kind": "paragraph", "text": "Now according to our sign convention, v is negative, and is equal in magnitude to D. Thus, the magnification is", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [490, 482, 1452, 572], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "Since D is about 25 cm, to have a magnification of six, one needs a convex lens of focal length, f = 5 cm.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "Note that m = h′/h where h is the size of the object and h′ the size of the image. This is also the ratio of the angle subtended by the image to that subtended by the object, if placed at D for comfortable viewing. (Note that this is not the angle actually subtended by the object at the eye, which is h/u.) What a single-lens simple magnifier achieves is that it allows the object to be brought closer to the eye than D.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "We will now find the magnification when the image is at infinity. In this case we will have to obtained the angular magnification. Suppose the object has a height h. The maximum angle it can subtend, and be clearly visible (without a lens), is when it is at the near point, i.e., a distance D. The angle subtended is then given by", "bold_terms": [], "italic_terms": ["angular"]},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [490, 1082, 1452, 1168], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "We now find the angle subtended at the eye by the image when the object is at u. From the relations", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [500, 1265, 685, 1348], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "we have the angle subtended by the image", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [450, 1398, 852, 1478], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "The angle subtended by the object, when it is at u = –f.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [490, 1550, 1452, 1638], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "as is clear from Fig. 9.23(c). The angular magnification is, therefore", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [490, 1718, 1452, 1808], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "This is one less than the magnification when the image is at the near point, Eq. (9.39), but the viewing is more comfortable and the difference in magnification is usually small. In subsequent discussions of optical instruments (microscope and telescope) we shall assume the image to be at infinity.", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["Physics", "242", "Reprint 2026-27"],
+  "note": "Page opens with a displayed equation (m = v/u = v(1/v - 1/f) = (1 - v/f)) that likely completes a derivation begun on the previous page; previous_page_last_block was null so continuation could not be confirmed and is set false. Block 11 is the inline expression tan θi = h′/(-v) = (h/(-v))·(v/u) = h/(-u) ≈ θ deferred as an equation; the sentence following it on the same line is block 12. Text layer prime corrupted to ¢ (h¢) restored as h′ from the image."
+}

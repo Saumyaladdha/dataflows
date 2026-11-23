@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [377, 238, 1405, 1040],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 15.12 Stationary waves arising from superposition of two harmonic waves travelling in opposite directions. Note that the positions of zero displacement (nodes) remain fixed at all times."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "positions of antinodes (where the amplitude is the largest) are given by the largest value of sin kx :",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [266, 1323, 422, 1355],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "which implies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [272, 1396, 688, 1432],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "With k = 2π/λ, we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [277, 1515, 871, 1582],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Again the distance between any two consecutive antinodes is λ/2. Eq. (15.38) can be applied to the case of a stretched string of length L fixed at both ends. Taking one end to be at x = 0, the boundary conditions are that x = 0 and x = L are positions of nodes. The x = 0 condition is already satisfied. The x = L node condition requires that the length L is related to λ by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [266, 1926, 871, 1981],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Thus, the possible wavelengths of stationary waves are constrained by the relation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [949, 1326, 1554, 1404],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "with corresponding frequencies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [949, 1498, 1554, 1571],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "We have thus obtained the natural frequencies - the normal modes of oscillation of the system. The lowest possible natural frequency of a system is called its fundamental mode or the first harmonic. For the stretched string fixed at either end it is given by v = v/2L, corresponding to n = 1 of Eq. (15.42). Here v is the speed of wave determined by the properties of the medium. The n = 2 frequency is called the second harmonic; n = 3 is the third harmonic",
+      "continues_on_next": true,
+      "bold_terms": ["fundamental mode", "first harmonic"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "380",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page's first prose block opens mid-sentence ('positions of antinodes ...'), so it is flagged as continuing from the previous page. Fig. 15.12 sits at the top of the page above the two-column text; the figure is deferred and its caption is its own block. Inline stacked fractions λ/2 (block 9) and v/2L (block 15) are written with a slash. The reprint stamp printed on this page is 2022-23."
+}

@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "title": "Three springs joined end to end, fixed to a wall at the right; end A pulled to the left",
+    "width": 610,
+    "height": 100,
+    "draw": [
+      {"kind": "line", "from": [60, 87], "to": [5, 87], "arrow": "end"},
+      {"kind": "line", "from": [22, 58], "to": [95, 58]},
+      {"kind": "spring", "from": [95, 58], "to": [205, 58], "coils": 6, "amp": 10},
+      {"kind": "line", "from": [205, 58], "to": [255, 58]},
+      {"kind": "spring", "from": [255, 58], "to": [365, 58], "coils": 6, "amp": 10},
+      {"kind": "line", "from": [365, 58], "to": [425, 58]},
+      {"kind": "spring", "from": [425, 58], "to": [525, 58], "coils": 6, "amp": 10},
+      {"kind": "line", "from": [525, 58], "to": [580, 58]},
+      {"kind": "line", "from": [580, 20], "to": [580, 72]},
+      {"kind": "line", "from": [580, 22], "to": [590, 30]},
+      {"kind": "line", "from": [580, 30], "to": [590, 38]},
+      {"kind": "line", "from": [580, 38], "to": [590, 46]},
+      {"kind": "line", "from": [580, 46], "to": [590, 54]},
+      {"kind": "line", "from": [580, 54], "to": [590, 62]},
+      {"kind": "line", "from": [580, 62], "to": [590, 70]},
+      {"kind": "label", "text": "A", "at": [18, 25]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": ""
+}

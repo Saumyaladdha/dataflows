@@ -1,0 +1,108 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "(iii) The electrostatic field is along the displacement vector joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector r and the current element I dl.\n(iv) There is an angle dependence in the Biot-Savart law which is not present in the electrostatic case. In Fig. 4.9, the magnetic field at any point in the direction of dl (the dashed line) is zero. Along this line, θ = 0, sin θ = 0 and from Eq. [4.11(a)], |dB| = 0.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "There is an interesting relation between ε₀, the permittivity of free space; µ₀, the permeability of free space; and c, the speed of light in vacuum:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [579, 711, 1345, 790],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "We will discuss this connection further in Chapter 8 on the electromagnetic waves. Since the speed of light in vacuum is constant, the product µ₀ε₀ is fixed in magnitude. Choosing the value of either ε₀ or µ₀, fixes the value of the other. In SI units, µ₀ is fixed to be equal to 4π × 10⁻⁷ in magnitude.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 4.5 An element ∆l = ∆x î is placed at the origin and carries a large current I = 10 A (Fig. 4.10). What is the magnetic field on the y-axis at a distance of 0.5 m. ∆x = 1 cm.",
+      "bold_terms": ["Example 4.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [838, 1147, 1257, 1446],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.10"
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "Solution"
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [562, 1538, 1345, 1821],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The direction of the field is in the +z-direction. This is so since,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [579, 1867, 1069, 1915],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "We remind you of the following cyclic property of cross-products,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [579, 1960, 926, 2003],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Note that the field is small in magnitude.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "144",
+    "EXAMPLE 4.5",
+    "2022-23"
+  ],
+  "note": "Page opens with item (iii) of a numbered list begun on the previous page (previous_page_last_block was null), so the first block is marked as continuing. Blocks 5-14 all sit inside the shaded Example 4.5 box; the vertical 'EXAMPLE 4.5' side tab is removed as furniture. The reprint stamp on this page reads 2022-23. bboxes are in original image pixels (1700x2205). Solution working (|dB| formula, dl = ∆x = 10⁻² m line, θ = 90° line and the numeric |dB| = 4 × 10⁻⁸ T) is deferred as one equation region."
+}

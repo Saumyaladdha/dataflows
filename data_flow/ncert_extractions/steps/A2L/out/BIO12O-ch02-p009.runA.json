@@ -1,0 +1,43 @@
+{
+  "page": {
+    "width_px": 1653,
+    "height_px": 2339,
+    "page_kind": "ordinary",
+    "body_text_size_px": 19.0,
+    "text_block": [0.118, 0.167, 0.677, 0.855],
+    "fill": 1.0,
+    "columns": [
+      {"id": "full", "x0": 0.118, "x1": 0.677}
+    ]
+  },
+  "elements": [
+    {"n": null, "role": "page_header_band", "bbox": [0.025, 0.070, 0.757, 0.106],
+     "column": "full", "size_rel": 1.0, "fill": "#4b7335"},
+    {"n": null, "role": "decorative_image", "bbox": [0.771, 0.070, 0.975, 0.155],
+     "column": "full", "size_rel": 1.0, "fill": "#735322"},
+    {"n": null, "role": "running_header", "bbox": [0.118, 0.138, 0.408, 0.145],
+     "column": "full", "size_rel": 0.68, "align": "left", "font": "sans", "space_before": 0.032},
+    {"n": 1, "role": "paragraph", "bbox": [0.118, 0.167, 0.677, 0.373],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.023},
+    {"n": 2, "role": "paragraph", "bbox": [0.118, 0.378, 0.677, 0.517],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.005},
+    {"n": 3, "role": "section_heading", "bbox": [0.119, 0.538, 0.279, 0.547],
+     "column": "full", "size_rel": 1.1, "size_pt": 11.2, "align": "left", "font": "serif-bold",
+     "text_color": "#696969", "space_before": 0.021},
+    {"n": 4, "role": "paragraph", "bbox": [0.118, 0.561, 0.677, 0.620],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.014},
+    {"n": 5, "role": "paragraph", "bbox": [0.118, 0.626, 0.677, 0.716],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.006},
+    {"n": 6, "role": "paragraph", "bbox": [0.118, 0.727, 0.677, 0.753],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.011},
+    {"n": 7, "role": "list", "bbox": [0.118, 0.763, 0.677, 0.855],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "indent": 0.0,
+     "space_before": 0.010},
+    {"n": null, "role": "page_number", "bbox": [0.800, 0.742, 0.975, 0.776],
+     "column": "full", "size_rel": 1.45, "align": "left", "font": "sans", "fill": "#f7941d",
+     "text_color": "#ffffff"},
+    {"n": null, "role": "footer_rule", "bbox": [0.800, 0.780, 0.975, 0.786],
+     "column": "full", "size_rel": 1.0, "fill": "#f6921c"}
+  ],
+  "note": "Scanned ordinary recto body page (folio 27), text only, single column x 0.118-0.677; no figure. Blocks 1, 2 and 5 have a first-line indent of ~0.027 page width; blocks 4 and 6 start flush (6 with a bold run-in head). Block 7 is list item (i): its label '(i)' sits flush at the column edge (indent 0.0) and the item text hangs at x~0.160, i.e. a hanging indent of ~0.042 page width; the item continues onto the next page. Section heading 2.2.3 is bold grey serif (ink colour is the median of the darkest heading pixels). body_text_size_px is body cap height from a pixel row profile (line pitch ~38px on this page). size_pt is derived from 200 dpi (1653px over A4 595pt) and approximate; size_rel is the trusted value. Not reported: print-year line '2022-23' at y~0.892-0.898 (no allowed role) and the diagonal watermark."
+}

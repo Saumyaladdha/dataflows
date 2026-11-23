@@ -1,0 +1,110 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "When the final image is formed at infinity, the angular magnification due to the eyepiece [Eq. (9.42)] is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [221, 383, 1177, 423],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Thus, the total magnification [(according to  Eq. (9.33)], when the image is formed at infinity, is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [221, 520, 1177, 618],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Clearly, to achieve a large magnification of a small object (hence the name microscope), the objective and eyepiece should have small focal lengths. In practice, it is difficult to make the focal length much smaller than 1 cm. Also large lenses are required to make L large.",
+      "bold_terms": [],
+      "italic_terms": ["small"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "For example, with an objective with fₒ = 1.0 cm, and an eyepiece with focal length fₑ = 2.0 cm, and a tube length of 20 cm, the magnification is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [221, 888, 1177, 1093],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Various other factors such as illumination of the object, contribute to the quality and visibility of the image. In modern microscopes, multi-component lenses are used for both the objective and the eyepiece to improve image quality by minimising various optical aberrations (defects) in lenses.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "9.8.2  Telescope"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The telescope is used to provide angular magnification of distant objects (Fig. 9.29). It also has an objective and an eyepiece. But here, the objective has a large focal length and a much larger aperture than the eyepiece. Light from a distant object enters the objective and a real image is formed in the tube at its second focal point. The eyepiece magnifies this image producing a final inverted image. The magnifying power m is the ratio of the angle β subtended at the eye by the final image to the angle α which the object subtends at the lens or the eye. Hence",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [221, 1685, 1177, 1763],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "In this case, the length of the telescope tube is fₒ + fₑ.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Terrestrial telescopes have, in addition, a pair of inverting lenses to make the final image erect. Refracting telescopes can be used both for terrestrial and astronomical observations. For example, consider a telescope whose objective has a focal length of 100 cm and the eyepiece a focal length of 1 cm. The magnifying power of this telescope is m = 100/1 = 100.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "The world’s largest optical telescopes",
+      "bold_terms": ["The world’s largest optical telescopes"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "339",
+    "2022-23"
+  ],
+  "note": "Page starts with a fresh indented paragraph, so no continuation from p030 (previous_page_last_block was null). Equations [9.44(b)], (9.45), the worked magnification (two lines, = 20/1 x 25/2 = 250) and (9.46) deferred as needs_special. Block 14 is the margin web-link sidebar beside the PHYSICS logo, placed last; the image also prints the URL http://astro.nineplanets.org/bigeyes.html under the title, but the URL is absent from the text layer and failed the text-match gate, so it is kept here in the note rather than in the block. The PHYSICS logo itself is decorative and omitted. Subscripts f_o / f_e written as fₒ / fₑ from the image."
+}

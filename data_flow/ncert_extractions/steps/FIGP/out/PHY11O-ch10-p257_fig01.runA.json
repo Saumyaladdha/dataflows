@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "title": "Streamlines: (a) a fluid particle's trajectory with velocity tangents at P and Q; (b) streamline flow through cross-sections P, R, Q",
+    "width": 550,
+    "height": 310,
+    "draw": [
+      {"kind": "curve", "points": [[85, 270], [120, 253], [155, 245], [190, 255], [230, 278], [270, 290], [310, 280], [350, 255], [395, 245], [430, 253], [460, 270]]},
+      {"kind": "line", "from": [120, 243], "to": [200, 243], "arrow": "end"},
+      {"kind": "dot", "centre": [157, 245], "r": 2.5},
+      {"kind": "line", "from": [210, 268], "to": [270, 296], "arrow": "end"},
+      {"kind": "dot", "centre": [233, 278], "r": 2.5},
+      {"kind": "line", "from": [285, 295], "to": [348, 268], "arrow": "end"},
+      {"kind": "dot", "centre": [310, 283], "r": 2.5},
+      {"kind": "line", "from": [358, 242], "to": [438, 242], "arrow": "end"},
+      {"kind": "dot", "centre": [397, 245], "r": 2.5},
+      {"kind": "label", "text": "P", "style": "serif", "at": [160, 225]},
+      {"kind": "label", "text": "Q", "style": "serif", "at": [397, 225]},
+      {"kind": "label", "text": "(a)", "style": "serif", "at": [287, 210]},
+
+      {"kind": "line", "from": [48, 120], "to": [163, 135], "arrow": "end"},
+      {"kind": "curve", "points": [[163, 135], [215, 145], [270, 153], [330, 147], [370, 138]]},
+      {"kind": "line", "from": [370, 138], "to": [400, 134], "arrow": "end"},
+      {"kind": "line", "from": [400, 134], "to": [505, 120]},
+
+      {"kind": "line", "from": [48, 92], "to": [160, 92], "arrow": "end"},
+      {"kind": "line", "from": [160, 92], "to": [395, 92], "arrow": "end"},
+      {"kind": "line", "from": [395, 92], "to": [505, 92]},
+
+      {"kind": "line", "from": [48, 64], "to": [163, 49], "arrow": "end"},
+      {"kind": "curve", "points": [[163, 49], [215, 39], [270, 31], [330, 37], [370, 46]]},
+      {"kind": "line", "from": [370, 46], "to": [400, 50], "arrow": "end"},
+      {"kind": "line", "from": [400, 50], "to": [505, 64]},
+
+      {"kind": "curve", "points": [[48, 127], [39, 92], [48, 58]]},
+      {"kind": "curve", "points": [[48, 127], [55, 92], [48, 58]]},
+      {"kind": "curve", "points": [[505, 127], [498, 92], [505, 58]]},
+      {"kind": "curve", "points": [[505, 127], [513, 92], [505, 58]]},
+      {"kind": "curve", "points": [[270, 155], [257, 92], [270, 28]]},
+      {"kind": "curve", "points": [[270, 155], [283, 92], [270, 28]]},
+
+      {"kind": "label", "text": "P", "style": "serif", "at": [25, 92]},
+      {"kind": "label", "text": "Q", "style": "serif", "at": [528, 92]},
+      {"kind": "label", "text": "R", "style": "serif", "at": [243, 60]},
+      {"kind": "label", "text": "(b)", "style": "serif", "at": [283, 15]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "printed_text is empty; labels P, Q, (a), (b), R are read from the image. Streamlines are printed in blue but the figure is not about colour, so drawn in default ink."
+}

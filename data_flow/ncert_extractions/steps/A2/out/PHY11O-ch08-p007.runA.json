@@ -1,0 +1,114 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "(2) The force of attraction due to a hollow spherical shell of uniform density, on a point mass situated inside it is zero.\nQualitatively, we can again understand this result. Various regions of the spherical shell attract the point mass inside it in various directions. These forces cancel each other completely.",
+      "continues_from_previous": false,
+      "bold_terms": ["The force of attraction due to a hollow spherical shell of uniform density, on a point mass situated inside it is zero."],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "8.4 THE GRAVITATIONAL CONSTANT"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The value of the gravitational constant G entering the Universal law of gravitation can be determined experimentally and this was first done by English scientist Henry Cavendish in 1798. The apparatus used by him is schematically shown in figure.8.6",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [207, 845, 839, 1237],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 8.6 Schematic drawing of Cavendish’s experiment. S₁ and S₂ are large spheres which are kept on either side (shown shades) of the masses at A and B. When the big spheres are taken to the other side of the masses (shown by dotted circles), the bar AB rotates a little since the torque reverses direction. The angle of rotation can be measured experimentally.",
+      "bold_terms": ["Fig. 8.6"],
+      "italic_terms": ["Schematic drawing of Cavendish’s experiment. S₁ and S₂ are large spheres which are kept on either side (shown shades) of the masses at A and B. When the big spheres are taken to the other side of the masses (shown by dotted circles), the bar AB rotates a little since the torque reverses direction. The angle of rotation can be measured experimentally."]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The bar AB has two small lead spheres attached at its ends. The bar is suspended from a rigid support by a fine wire. Two large lead spheres are brought close to the small ones but on opposite sides as shown. The big spheres attract the nearby small ones by equal and opposite force as shown. There is no net force on the bar but only a torque which is clearly equal to F times the length of the bar,where F is the force of attraction between a big sphere and its neighbouring small sphere. Due to this torque, the suspended wire gets twisted till such time as the restoring torque of the wire equals the gravitational torque . If θ is the angle of twist of the suspended wire, the restoring torque is proportional to θ, equal to τθ. Where τ is the restoring couple per unit angle of twist. τ can be measured independently e.g. by applying a known torque and measuring the angle of twist. The gravitational force between the spherical balls is the same as if their masses are concentrated at their centres. Thus if d is the separation between the centres of the big and its neighbouring small ball, M and m their masses, the gravitational force between the big sphere and its neighouring small ball is.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [948, 785, 1521, 856],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "If L is the length of the bar AB , then the torque arising out of F is F multiplied by L. At equilibrium, this is equal to the restoring torque and hence",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [948, 1008, 1521, 1079],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Observation of θ thus enables one to calculate G from this equation.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Since Cavendish’s experiment, the measurement of G has been refined and the currently accepted value is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [948, 1253, 1521, 1292],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "8.5 ACCELERATION DUE TO GRAVITY OF THE EARTH"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The earth can be imagined to be a sphere made of a large number of concentric spherical shells with the smallest one at the centre and the largest one at its surface. A point outside the earth is obviously outside all the shells. Thus, all the shells exert a gravitational force at the point outside just as if their masses are concentrated at their common centre according to the result stated in section 8.3. The total mass of all the shells combined is just the mass of the earth. Hence, at a point outside the earth, the gravitational force is just as if its entire mass of the earth is concentrated at its centre.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "For a point inside the earth, the situation is different. This is illustrated in Fig. 8.7.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "GRAVITATION",
+    "189",
+    "2022-23"
+  ],
+  "note": "Equations (8.6), (8.7) and (8.8) deferred as needs_special; Fig. 8.6 deferred with its caption as a separate figure_caption block. Text kept as printed, including 'bar,where', 'figure.8.6' and 'neighouring'."
+}

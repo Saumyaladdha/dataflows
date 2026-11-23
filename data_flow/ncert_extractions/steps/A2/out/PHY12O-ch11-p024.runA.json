@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "11.20 (a) Estimate the speed with which electrons emitted from a heated emitter of an evacuated tube impinge on the collector maintained at a potential difference of 500 V with respect to the emitter. Ignore the small initial speeds of the electrons. The specific charge of the electron, i.e., its e/m is given to be 1.76 × 10¹¹ C kg⁻¹.\n(b) Use the same formula you employ in (a) to obtain electron speed for an collector potential of 10 MV. Do you see what is wrong ? In what way is the formula to be modified?",
+      "bold_terms": ["11.20"],
+      "italic_terms": ["specific charge"]
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "11.21 (a) A monoenergetic electron beam with electron speed of 5.20 × 10⁶ m s⁻¹ is subject to a magnetic field of 1.30 × 10⁻⁴ T normal to the beam velocity. What is the radius of the circle traced by the beam, given e/m for electron equals 1.76 × 10¹¹C kg⁻¹.\n(b) Is the formula you employ in (a) valid for calculating radius of the path of a 20 MeV electron beam? If not, in what way is it modified?",
+      "bold_terms": ["11.21"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "[Note: Exercises 11.20(b) and 11.21(b) take you to relativistic mechanics which is beyond the scope of this book. They have been inserted here simply to emphasise the point that the formulas you use in part (a) of the exercises are not valid at very high speeds or energies. See answers at the end to know what ‘very high speed or energy’ means.]",
+      "bold_terms": ["Note:"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "11.22 An electron gun with its collector at a potential of 100 V fires out electrons in a spherical bulb containing hydrogen gas at low pressure (∼10⁻² mm of Hg). A magnetic field of 2.83 × 10⁻⁴ T curves the path of the electrons in a circular orbit of radius 12.0 cm. (The path can be viewed because the gas ions in the path focus the beam by attracting electrons, and emitting light by electron capture; this method is known as the ‘fine beam tube’ method.) Determine e/m from the data.",
+      "bold_terms": ["11.22"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "11.23 (a) An X-ray tube produces a continuous spectrum of radiation with its short wavelength end at 0.45 Å. What is the maximum energy of a photon in the radiation?\n(b) From your answer to (a), guess what order of accelerating voltage (for electrons) is required in such a tube?",
+      "bold_terms": ["11.23"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "11.24 In an accelerator experiment on high-energy collisions of electrons with positrons, a certain event is interpreted as annihilation of an electron-positron pair of total energy 10.2 BeV into two γ-rays of equal energy. What is the wavelength associated with each γ-ray? (1BeV = 10⁹ eV)",
+      "bold_terms": ["11.24"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "11.25 Estimating the following two numbers should be interesting. The first number will tell you why radio engineers do not need to worry much about photons! The second number tells you why our eye can never ‘count photons’, even in barely detectable light.\n(a) The number of photons emitted per second by a Medium wave transmitter of 10 kW power, emitting radiowaves of wavelength 500 m.\n(b) The number of photons entering the pupil of our eye per second corresponding to the minimum intensity of white light that we",
+      "continues_on_next": true,
+      "bold_terms": ["11.25"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Dual Nature of Radiation",
+    "and Matter",
+    "409",
+    "2022-23"
+  ],
+  "note": "Exercises page (Additional Exercises 11.20-11.25), one block per question; the bracketed Note after 11.21 kept as its own paragraph block. Superscript exponents and minus signs restored from the image where the text layer flattens them (e.g. 10¹¹, kg⁻¹, 10⁻⁴). Question 11.25(b) runs onto the next page. Reprint stamp on this page reads 2022-23."
+}

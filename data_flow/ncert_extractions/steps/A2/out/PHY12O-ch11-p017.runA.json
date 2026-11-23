@@ -1,0 +1,85 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [588, 327, 861, 436],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The de Broglie wavelength of electron is comparable with X-ray wavelengths. However, for the ball it is about 10⁻¹⁹ times the size of the proton, quite beyond experimental measurement.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Example 11.5 An electron, an α-particle, and a proton have the same kinetic energy. Which of these particles has the shortest de Broglie wavelength?",
+      "bold_terms": ["Example 11.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Solution\nFor a particle, de Broglie wavelength, λ = h/p\nKinetic energy, K = p²/2m",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [535, 795, 800, 838],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "For the same kinetic energy K, the de Broglie wavelength associated with the particle is inversely proportional to the square root of their masses. A proton (¹₁H) is 1836 times massive than an electron and an α-particle (⁴₂He) four times that of a proton.\nHence, α – particle has the shortest de Broglie wavelength.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "PROBABILITY INTERPRETATION TO MATTER WAVES"
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "It is worth pausing here to reflect on just what a matter wave associated with a particle, say, an electron, means. Actually, a truly satisfactory physical understanding of the dual nature of matter and radiation has not emerged so far. The great founders of quantum mechanics (Niels Bohr, Albert Einstein, and many others) struggled with this and related concepts for long. Still the deep physical interpretation of quantum mechanics continues to be an area of active research. Despite this, the concept of matter wave has been mathematically introduced in modern quantum mechanics with great success. An important milestone in this connection was when Max Born (1882-1970) suggested a probability interpretation to the matter wave amplitude. According to this, the intensity (square of the amplitude) of the matter wave at a point determines the probability density of the particle  at that point. Probability density means probability per unit volume. Thus, if A is the amplitude of the wave at a point, |A|² ∆V is the probability of the particle being found in a small volume ∆V around that point. Thus, if the intensity of matter wave is large in a certain region, there is a greater probability of the particle being found there than where the intensity is small.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Example 11.6 A particle is moving three times as fast as an electron. The ratio of the de Broglie wavelength of the particle to that of the electron is 1.813 × 10⁻⁴. Calculate the particle’s mass and identify the particle.",
+      "bold_terms": ["Example 11.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Solution\nde Broglie wavelength of a moving particle, having mass m and velocity v:",
+      "continues_on_next": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "402",
+    "2022-23",
+    "EXAMPLE 11.4",
+    "EXAMPLE 11.5",
+    "EXAMPLE 11.6"
+  ],
+  "note": "Page opens mid-way through the Example 11.4 solution (the final step of the lambda-prime calculation), so first block continues from the previous page although previous_page_last_block is null. Page ends inside the Example 11.6 solution. The 'EXAMPLE 11.x' strings are the vertical side-tab labels of the example boxes, removed as furniture. The reprint stamp on this page reads 2022-23. The lambda = h/sqrt(2mK) line is deferred as an equation because it contains a radical."
+}

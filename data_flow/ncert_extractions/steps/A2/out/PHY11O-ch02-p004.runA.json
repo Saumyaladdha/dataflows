@@ -1,0 +1,142 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the radius AS = BS so that AB = b = D θ where\nθ is in radians.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [261, 304, 837, 375],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [402, 364, 630, 832],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 2.2 Parallax method."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Having determined D, we can employ a similar\nmethod to determine the size or angular diameter\nof the planet. If d is the diameter of the planet\nand α the angular size of the planet (the angle\nsubtended by d at the earth), we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [234, 1049, 837, 1082],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The angle α can be measured from the same\nlocation on the earth. It is the angle between\nthe two directions when two diametrically\nopposite points of the planet are viewed through\nthe telescope. Since D is known, the diameter d\nof the planet can be determined using Eq. (2.2).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 2.1 Calculate the angle of\n(a) 1° (degree) (b) 1′ (minute of arc or arcmin)\nand (c) 1″(second of arc or arc second) in\nradians. Use 360°=2π rad, 1°=60′ and\n1′ = 60 ″",
+      "bold_terms": ["Example 2.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Answer (a) We have 360° = 2π rad\n1° = (π /180) rad = 1.745×10⁻² rad\n(b) 1° = 60′ = 1.745×10⁻² rad\n1′ = 2.908×10⁻⁴ rad ≃ 2.91×10⁻⁴ rad\n(c) 1′ = 60″ = 2.908×10⁻⁴ rad\n1″ = 4.847×10⁻⁴ rad ≃ 4.85×10⁻⁶ rad",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Example 2.2 A man wishes to estimate\nthe distance of a nearby tower from him.\nHe stands at a point A in front of the tower\nC and spots a very distant object O in line\nwith AC. He then walks perpendicular to\nAC up to B, a distance of 100 m, and looks\nat O and C again. Since O is very distant,\nthe direction BO is practically the same as\nAO; but he finds the line of sight of C shifted\nfrom the original line of sight by an angle θ\n= 40° (θ is known as ‘parallax’) estimate\nthe distance of the tower C from his original\nposition A.",
+      "bold_terms": ["Example 2.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1060, 418, 1299, 842],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "Fig. 2.3"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Answer We have, parallax angle θ = 40°\nFrom Fig. 2.3, AB = AC tan θ\nAC = AB/tanθ = 100 m/tan 40°\n= 100 m/0.8391 = 119 m",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Example 2.3 The moon is observed from\ntwo diametrically opposite points A and B\non Earth. The angle θ subtended at the\nmoon by the two directions of observation\nis 1° 54′. Given the diameter of the Earth to\nbe about 1.276 × 10⁷ m, compute the\ndistance of the moon from the Earth.",
+      "bold_terms": ["Example 2.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Answer We have θ = 1° 54′ = 114′",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1043, 1353, 1489, 1462],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "since 1″ = 4.85 × 10⁻⁶ rad.\nAlso b = AB = 1.276 × 10⁷ m\nHence from Eq. (2.1), we have the earth-moon\ndistance,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [913, 1620, 1304, 1799],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "box",
+      "text": "Example 2.4 The Sun’s angular diameter\nis measured to be 1920″. The distance D of\nthe Sun from the Earth is 1.496 × 10¹¹ m.\nWhat is the diameter of the Sun ?",
+      "bold_terms": ["Example 2.4"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "UNITS AND MEASUREMENT",
+    "19",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 4; the page visibly opens mid-sentence ('the radius AS = BS ...'), so first block is marked as continuing. Degree marks printed as raised 0 (1⁰, 40⁰, 360⁰) and lost by the text layer as '10', '400', '3600' are written as °. The ≃ signs missing from the text layer are restored from the image. Printed misprint kept as is: Example 2.1 (c) '1″ = 4.847×10⁻⁴ rad ≃ 4.85×10⁻⁶ rad' (exponent -4 should be -6). Displayed equations (2.1), (2.2) and the two multi-line calculations in the Example 2.3 answer are deferred as equations. Example 2.2 box spans the column break and is kept as one block."
+}

@@ -1,0 +1,21 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "heading", "text": "EXERCISES"},
+    {"n": 2, "kind": "question", "text": "7.1 Give the location of the centre of mass of a (i) sphere, (ii) cylinder, (iii) ring, and (iv) cube, each of uniform mass density. Does the centre of mass of a body necessarily lie inside the body ?", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "question", "text": "7.2 In the HCl molecule, the separation between the nuclei of the two atoms is about 1.27 Å (1 Å = 10⁻¹⁰ m). Find the approximate location of the CM of the molecule, given that a chlorine atom is about 35.5 times as massive as a hydrogen atom and nearly all the mass of an atom is concentrated in its nucleus.", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "question", "text": "7.3 A child sits stationary at one end of a long trolley moving uniformly with a speed V on a smooth horizontal floor. If the child gets up and runs about on the trolley in any manner, what is the speed of the CM of the (trolley + child) system ?", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "question", "text": "7.4 Show that the area of the triangle contained between the vectors a and b is one half of the magnitude of a × b.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "question", "text": "7.5 Show that a.(b × c) is equal in magnitude to the volume of the parallelepiped formed on the three vectors , a, b and c.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "question", "text": "7.6 Find the components along the x, y, z axes of the angular momentum l of a particle, whose position vector is r with components x, y, z and momentum is p with components pₓ, p_y and p_z. Show that if the particle moves only in the x-y plane the angular momentum has only a z-component.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "question", "text": "7.7 Two particles, each of mass m and speed v, travel in opposite directions along parallel lines separated by a distance d. Show that the angular momentum vector of the two particle system is the same whatever be the point about which the angular momentum is taken.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "question", "text": "7.8 A non-uniform bar of weight W is suspended at rest by two strings of negligible weight as shown in Fig.7.39. The angles made by the strings with the vertical are 36.9° and 53.1° respectively. The bar is 2 m long. Calculate the distance d of the centre of gravity of the bar from its left end.", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "figure", "needs_special": true, "bbox": [655, 1150, 1275, 1580], "text": ""},
+    {"n": 11, "kind": "figure_caption", "text": "Fig. 7.39"},
+    {"n": 12, "kind": "question", "text": "7.9 A car weighs 1800 kg. The distance between its front and back axles is 1.8 m. Its centre of gravity is 1.05 m behind the front axle. Determine the force exerted by the level ground on each front wheel and each back wheel.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "question", "text": "7.10 (a) Find the moment of inertia of a sphere about a tangent to the sphere, given the moment of inertia of the sphere about any of its diameters to be 2MR²/5, where M is the mass of the sphere and R is the radius of the sphere.\n(b) Given the moment of inertia of a disc of mass M and radius R about any of its diameters to be MR²/4, find its moment of inertia about an axis normal to the disc and passing through a point on its edge.", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["178", "PHYSICS", "2022-23"],
+  "note": "Exercises page. Subscripts y and z in 7.6 (p_y, p_z) have no Unicode subscript letter, written with underscore; pₓ uses the real subscript. Superscripts restored from the image: 10⁻¹⁰, 2MR²/5, MR²/4."
+}

@@ -1,0 +1,59 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [313, 243, 1500, 685],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "10.1 Explain why\n(a) The blood pressure in humans is greater at the feet than at the brain\n(b) Atmospheric pressure at a height of about 6 km decreases to nearly half of its value at the sea level, though the height of the atmosphere is more than 100 km\n(c) Hydrostatic pressure is a scalar quantity even though pressure is force divided by area.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "10.2 Explain why\n(a) The angle of contact of mercury with glass is obtuse, while that of water with glass is acute.\n(b) Water on a clean glass surface tends to spread out while mercury on the same surface tends to form drops. (Put differently, water wets glass while mercury does not.)\n(c) Surface tension of a liquid is independent of the area of the surface\n(d) Water with detergent disolved in it should have small angles of contact.\n(e) A drop of liquid under no external forces is always spherical in shape",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "10.3 Fill in the blanks using the word(s) from the list appended with each statement:\n(a) Surface tension of liquids generally ... with temperatures (increases / decreases)\n(b) Viscosity of gases ... with temperature, whereas viscosity of liquids ... with temperature (increases / decreases)\n(c) For solids with elastic modulus of rigidity, the shearing force is proportional to ... , while for fluids it is proportional to ... (shear strain / rate of shear strain)\n(d) For a fluid in a steady flow, the increase in flow speed at a constriction follows (conservation of mass / Bernoulli’s principle)\n(e) For the model of a plane in a wind tunnel, turbulence occurs at a ... speed for turbulence for an actual plane (greater / smaller)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "10.4 Explain why\n(a) To keep a piece of paper horizontal, you should blow over, not under, it\n(b) When we try to close a water tap with our fingers, fast jets of water gush through the openings between our fingers\n(c) The size of the needle of a syringe controls flow rate better than the thumb pressure exerted by a doctor while administering an injection\n(d) A fluid flowing out of a small hole in a vessel results in a backward thrust on the vessel\n(e) A spinning cricket ball in air does not follow a parabolic trajectory",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "10.5 A 50 kg girl wearing high heel shoes balances on a single heel. The heel is circular with a diameter 1.0 cm. What is the pressure exerted by the heel on the horizontal floor ?",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "272",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "The table at the top (Physical Quantity / Symbol / Dimensions / Unit / Remarks: Pressure, Density, Specific Gravity, Co-efficient of viscosity, Surface Tension) is printed in the image but absent from the text_layer; deferred whole to A2S. It has its own header row and previous_page_last_block is null, so it is not flagged as continuing, though it is likely the end-of-chapter summary table begun on the previous page. Misprints 'disolved' and 'temperatures' (10.3a) kept as printed. Question 10.5 may continue on the next page with more exercises, but the question itself ends on this page."
+}

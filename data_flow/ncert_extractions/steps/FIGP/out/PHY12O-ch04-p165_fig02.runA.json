@@ -1,0 +1,47 @@
+{
+  "spec": {
+    "title": "A galvanometer G with its resistance R_G converted to a voltmeter by a large resistance R in series",
+    "width": 340,
+    "height": 290,
+    "draw": [
+      {"kind": "dot", "centre": [68, 246], "r": 3},
+      {"kind": "line", "from": [68, 246], "to": [120, 246]},
+      {"kind": "meter", "centre": [132, 246], "r": 12, "text": "G"},
+      {"kind": "line", "from": [144, 246], "to": [170, 246]},
+      {"kind": "resistor", "id": "RG1", "from": [170, 246], "to": [232, 246]},
+      {"kind": "line", "from": [232, 246], "to": [265, 246]},
+      {"kind": "dot", "centre": [265, 246], "r": 3},
+      {"kind": "label", "text": "R", "sub": "G", "italic": true, "beside": {"from": [170, 246], "to": [232, 246], "offset": 22, "side": 1}},
+
+      {"kind": "polygon", "points": [[155, 195], [175, 195], [175, 160], [182, 160], [165, 125], [148, 160], [155, 160]], "fill": "#888888"},
+
+      {"kind": "line", "from": [35, 105], "to": [300, 105], "dashed": true},
+      {"kind": "line", "from": [300, 105], "to": [300, 32], "dashed": true},
+      {"kind": "line", "from": [300, 32], "to": [35, 32], "dashed": true},
+      {"kind": "line", "from": [35, 32], "to": [35, 105], "dashed": true},
+
+      {"kind": "dot", "centre": [13, 59], "r": 3},
+      {"kind": "line", "from": [13, 59], "to": [70, 59]},
+      {"kind": "meter", "centre": [82, 59], "r": 12, "text": "G"},
+      {"kind": "line", "from": [94, 59], "to": [133, 59]},
+      {"kind": "resistor", "id": "RG2", "from": [133, 59], "to": [195, 59]},
+      {"kind": "line", "from": [195, 59], "to": [237, 59]},
+      {"kind": "resistor", "id": "R", "from": [237, 59], "to": [283, 59]},
+      {"kind": "line", "from": [283, 59], "to": [328, 59]},
+      {"kind": "dot", "centre": [328, 59], "r": 3},
+      {"kind": "label", "text": "R", "sub": "G", "italic": true, "beside": {"from": [133, 59], "to": [195, 59], "offset": 22, "side": 1}},
+      {"kind": "label", "text": "R", "italic": true, "beside": {"from": [237, 59], "to": [283, 59], "offset": 22, "side": 1}},
+
+      {"kind": "label", "text": "Voltmeter", "at": [155, 13], "style": "serif"}
+    ],
+    "angles_claimed": [],
+    "netlist": [
+      {"id": "RG1", "between": ["a", "b"]},
+      {"id": "RG2", "between": ["c", "d"]},
+      {"id": "R", "between": ["d", "e"]}
+    ]
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty, so the labels G, R_G, R and Voltmeter are drawn from the image. The fragment '0)' at the crop's left edge is a cut-off label from outside the figure and is not drawn. The grey block arrow between the two circuits is drawn as a filled polygon."
+}

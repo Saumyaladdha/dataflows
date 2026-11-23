@@ -1,0 +1,49 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [166, 307, 1484, 953],
+      "text": "",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 5.10 A solenoid has a core of a material with relative permeability 400. The windings of the solenoid are insulated from the core and carry a current of 2A. If the number of turns is 1000 per metre, calculate (a) H, (b) M, (c) B and (d) the magnetising current Iₘ.\nSolution\n(a) The field H is dependent of the material of the core, and is\nH = nI = 1000 × 2.0 = 2 ×10³ A/m.\n(b) The magnetic field B is given by\nB = µᵣ µ₀ H\n= 400 × 4π ×10⁻⁷ (N/A²) × 2 × 10³ (A/m)\n= 1.0 T\n(c) Magnetisation is given by\nM = (B– µ₀ H)/ µ₀\n= (µᵣ µ₀ H–µ₀ H)/µ₀ = (µᵣ – 1)H = 399 × H\n≅ 8 × 10⁵ A/m\n(d) The magnetising current I_M is the additional current that needs to be passed through the windings of the solenoid in the absence of the core which would give a B value as in the presence of the core. Thus B = µᵣ n (I + I_M). Using I = 2A, B = 1 T, we get I_M = 794 A.",
+      "bold_terms": ["Example 5.10", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "5.6 MAGNETIC PROPERTIES OF MATERIALS"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The discussion in the previous section helps us to classify materials as diamagnetic, paramagnetic or ferromagnetic. In terms of the susceptibility χ , a material is diamagnetic if χ is negative, para- if χ is positive and small, and ferro- if χ is large and positive.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "A glance at Table 5.3 gives one a better feeling for these materials. Here ε is a small positive number introduced to quantify paramagnetic materials. Next, we describe these materials in some detail.",
+      "bold_terms": [],
+      "italic_terms": [],
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "EXAMPLE 5.10",
+    "191",
+    "2022-23"
+  ],
+  "note": "Page opens with Table 5.2 (deferred whole). Reading order is visual: table, Example 5.10 box, then section 5.6; the text layer stores the example first. 'EXAMPLE 5.10' removed is the vertical side tab, not the bold lead-in inside the box. The subscript capital M in I_M has no Unicode subscript form, so it is written I_M; the question line prints a lowercase subscript m (Iₘ) while part (d) prints capital M, as on the page. Paragraph text cites 'Table 5.3' as printed although the table on this page is 5.2."
+}

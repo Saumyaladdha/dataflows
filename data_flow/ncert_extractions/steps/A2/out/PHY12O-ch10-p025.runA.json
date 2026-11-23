@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 332, 1177, 414],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "If the medium between the object and the objective lens is not air but a medium of refractive index n, Eq. (10.29) gets modified to",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 512, 1177, 594],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The product n sinβ is called the numerical aperture and is sometimes marked on the objective.",
+      "bold_terms": [],
+      "italic_terms": ["numerical aperture"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The resolving power of the microscope is given by the reciprocal of the minimum separation of two points seen as distinct. It can be seen from Eq. (10.30) that the resolving power can be increased by choosing a medium of higher refractive index. Usually an oil having a refractive index close to that of the objective glass is used. Such an arrangement is called an ‘oil immersion objective’. Notice that it is not possible to make sinβ larger than unity. Thus, we see that the resolving power of a microscope is basically determined by the wavelength of the light used.",
+      "bold_terms": [],
+      "italic_terms": ["oil immersion objective"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "There is a likelihood of confusion between resolution and magnification, and similarly between the role of a telescope and a microscope to deal with these parameters. A telescope produces images of far objects nearer to our eye. Therefore objects which are not resolved at far distance, can be resolved by looking at them through a telescope. A microscope, on the other hand, magnifies objects (which are near to us) and produces their larger image. We may be looking at two stars or two satellites of a far-away planet, or we may be looking at different regions of a living cell. In this context, it is good to remember that a telescope resolves whereas a microscope magnifies.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "10.6.4 The validity of ray optics"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "An aperture (i.e., slit or hole) of size a illuminated by a parallel beam sends diffracted light into an angle of approximately ≈ λ/a. This is the angular size of the bright central maximum. In travelling a distance z, the diffracted beam therefore acquires a width zλ/a due to diffraction. It is interesting to ask at what value of z the spreading due to diffraction becomes comparable to the size a of the aperture. We thus approximately equate zλ/a with a. This gives the distance beyond which divergence of the beam of width a becomes significant. Therefore,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 1711, 1177, 1793],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We define a quantity zF called the Fresnel distance by the following equation",
+      "bold_terms": [],
+      "italic_terms": ["Fresnel distance"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 1875, 1177, 1924],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Equation (10.31) shows that for distances much smaller than zF, the spreading due to diffraction is smaller compared to the size of the beam. It becomes comparable when the distance is approximately zF. For distances much greater than zF, the spreading due to diffraction",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "375",
+    "2022-23"
+  ],
+  "note": "Page opens mid-derivation with the right-hand side of Eq. (10.29) (≃ 1.22λ/2 sinβ), so the first block continues from the previous page; previous_page_last_block was null in the input although page is 25. Page ends mid-sentence ('the spreading due to diffraction'). The reprint stamp on this page reads '2022-23' (not 2024-25). z_F is printed with a subscript italic F; no Unicode subscript capital F exists, so it is written 'zF' as in the text layer. Four display equations (10.29, 10.30, 10.31 and zF ≃ a²/λ) deferred to A2S."
+}

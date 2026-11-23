@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "title": "An irreversible engine I coupled to a reversible refrigerator R between reservoirs T1 and T2",
+    "width": 620,
+    "height": 380,
+    "draw": [
+      {"kind": "line", "from": [10, 303], "to": [190, 303]},
+      {"kind": "line", "from": [190, 303], "to": [190, 90]},
+      {"kind": "line", "from": [10, 90], "to": [190, 90]},
+      {"kind": "line", "from": [430, 303], "to": [610, 303]},
+      {"kind": "line", "from": [430, 303], "to": [430, 90]},
+      {"kind": "line", "from": [430, 90], "to": [610, 90]},
+      {"kind": "ellipse", "centre": [308, 255], "rx": 60, "ry": 45},
+      {"kind": "ellipse", "centre": [308, 130], "rx": 60, "ry": 45},
+      {"kind": "line", "from": [308, 210], "to": [308, 175], "dashed": true},
+      {"kind": "line", "from": [308, 300], "to": [308, 360], "arrow": "end"},
+      {"kind": "line", "from": [165, 255], "to": [248, 255], "arrow": "end"},
+      {"kind": "line", "from": [345, 255], "to": [425, 255], "arrow": "end"},
+      {"kind": "line", "from": [430, 130], "to": [372, 130], "arrow": "end"},
+      {"kind": "line", "from": [248, 130], "to": [192, 130], "arrow": "end"},
+      {"kind": "line", "from": [308, 40], "to": [308, 105], "arrow": "end"},
+      {"kind": "label", "text": "I", "at": [308, 255], "style": "serif"},
+      {"kind": "label", "text": "R", "at": [308, 130], "style": "serif"},
+      {"kind": "label", "text": "W", "at": [308, 18], "style": "serif"},
+      {"kind": "label", "text": "W'", "at": [332, 358], "style": "serif"},
+      {"kind": "label", "text": "Q", "sub": "1", "at": [222, 275], "style": "serif"},
+      {"kind": "label", "text": "Q", "sub": "1", "at": [172, 130], "style": "serif"},
+      {"kind": "label", "text": "Q", "sub": "1", "at": [452, 255], "style": "serif"},
+      {"kind": "label", "text": "–W'", "at": [490, 255], "style": "serif"},
+      {"kind": "label", "text": "Q", "sub": "1", "at": [472, 130], "style": "serif"},
+      {"kind": "label", "text": "–W", "at": [508, 130], "style": "serif"},
+      {"kind": "label", "text": "T", "sub": "1", "at": [90, 195], "style": "serif"},
+      {"kind": "label", "text": "T", "sub": "2", "at": [520, 190], "style": "serif"}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Reservoir boxes are printed with a light-blue fill and the engine/refrigerator ellipses with a grey fill; drawn as outlines in black ink."
+}

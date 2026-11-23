@@ -1,0 +1,51 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "12.7 A steam engine delivers 5.4×10⁸J of work per minute and services 3.6 × 10⁹J of heat per minute from its boiler. What is the efficiency of the engine? How much heat is wasted per minute?",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "12.8 An electric heater supplies heat to a system at a rate of 100W. If system performs work at a rate of 75 joules per second. At what rate is the internal energy increasing?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "12.9 A thermodynamic system is taken from an original state to an intermediate state by the linear process shown in Fig. (12.13)"
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [655, 495, 1140, 945],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 12.13"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "Its volume is then reduced to the original value from E to F by an isobaric process. Calculate the total work done by the gas from D to E to F"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "12.10 A refrigerator is to maintain eatables kept inside at 9°C. If room temperature is 36°C, calculate the coefficient of performance.",
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "322",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercises page. Question 12.9 is interrupted by Fig. 12.13; its second half (\"Its volume is then reduced...\") is block n=6, still part of exercise 12.9. The page prints the temperatures in 12.10 as a superscript zero (9⁰C, 36⁰C) standing for the degree sign; written as ° per the notation rule. Text layer reads them as 90C/360C."
+}

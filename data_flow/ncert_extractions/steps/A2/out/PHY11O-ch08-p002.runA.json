@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Copernicus (1473-1543) proposed a definitive model in which the planets moved in circles around a fixed central sun. His theory was discredited by the church, but notable amongst its supporters was Galileo who had to face prosecution from the state for his beliefs.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "It was around the same time as Galileo, a nobleman called Tycho Brahe (1546-1601) hailing from Denmark, spent his entire lifetime recording observations of the planets with the naked eye. His compiled data were analysed later by his assistant Johannes Kepler (1571-1640). He could extract from the data three elegant laws that now go by the name of Kepler’s laws. These laws were known to Newton and enabled him to make a great scientific leap in proposing his universal law of gravitation.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "8.2 KEPLER’S LAWS"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The three laws of Kepler can be stated as follows:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "1. Law of orbits : All planets move in elliptical orbits with the Sun situated at one of the foci of the ellipse (Fig. 8.1a). This law was a deviation from the Copernican model which allowed only circular orbits. The ellipse, of which the circle is a special case, is a closed curve which can be drawn very simply as follows.",
+      "bold_terms": ["1. Law of orbits :"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [414, 945, 830, 1256],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 8.1(a) An ellipse traced out by a planet around the sun. The closest point is P and the farthest point is A, P is called the perihelion and A the aphelion. The semimajor axis is half the distance AP."
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [370, 1433, 874, 1768],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "Fig. 8.1(b) Drawing an ellipse. A string has its ends fixed at F₁ and F₂. The tip of a pencil holds the string taut and is moved around."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Select two points F₁ and F₂. Take a length of a string and fix its ends at F₁ and F₂ by pins. With the tip of a pencil stretch the string taut and then draw a curve by moving the pencil keeping the string taut throughout.(Fig. 8.1(b)) The closed curve you get is called an ellipse. Clearly for any point T on the ellipse, the sum of the distances from F₁ and F₂ is a constant. F₁, F₂ are called the focii. Join the points F₁ and F₂ and extend the line to intersect the ellipse at points P and A as shown in Fig. 8.1(b). The midpoint of the line PA is the centre of the ellipse O and the length PO = AO is called the semi-major axis of the ellipse. For a circle, the two focii merge into one and the semi-major axis becomes the radius of the circle.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "2. Law of areas : The line that joins any planet to the sun sweeps equal areas in equal intervals of time (Fig. 8.2). This law comes from the observations that planets appear to move slower when they are farther from the sun than when they are nearer.",
+      "bold_terms": ["2. Law of areas :"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1078, 1148, 1572, 1478],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 8.2 The planet P moves around the sun in an elliptical orbit. The shaded area is the area ∆A swept out in a small interval of time ∆t."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "3. Law of periods : The square of the time period of revolution of a planet is proportional to the cube of the semi-major axis of the ellipse traced out by the planet.",
+      "bold_terms": ["3. Law of periods :"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Table 8.1 gives the approximate time periods of revolution of eight* planets around the sun along with values of their semi-major axes.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "* Refer to information given in the Box on Page 182",
+      "bold_terms": [],
+      "italic_terms": ["Refer to information given in the Box on Page 182"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "184",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Two-column page. The Law of orbits sentence runs from the foot of the left column ('...at one of the foci') to the top of the right column ('of the ellipse (Fig. 8.1a)...'), so it is kept as one block (n=5); Fig. 8.1(a)/(b) and their captions sit below it in the left column. Block n=16 is the page's footnote for the asterisk on 'eight*' (left column foot). Subscripts F₁/F₂ are written as printed; the text layer flattens them to F1/F2. Figure-internal labels (B, A, C, P, S, S', 2a, 2b) belong to the deferred figures."
+}

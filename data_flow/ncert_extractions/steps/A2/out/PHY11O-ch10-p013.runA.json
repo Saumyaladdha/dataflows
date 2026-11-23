@@ -1,0 +1,111 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Aerofoil or lift on aircraft wing: Figure 10.13 (c) shows an aerofoil, which is a solid piece shaped to provide an upward dynamic lift when it moves horizontally through air. The cross-section of the wings of an aeroplane looks somewhat like the aerofoil shown in Fig. 10.13 (c) with streamlines around it. When the aerofoil moves against the wind, the orientation of the wing relative to flow direction causes the streamlines to crowd together above the wing more than those below it. The flow speed on top is higher than that below it. There is an upward force resulting in a dynamic lift of the wings and this balances the weight of the plane. The following example illustrates this.",
+      "continues_from_previous": false,
+      "bold_terms": ["Aerofoil or lift on aircraft wing:"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 10.8 A fully loaded Boeing aircraft has a mass of 3.3 × 10⁵ kg. Its total wing area is 500 m². It is in level flight with a speed of 960 km/h. (a) Estimate the pressure difference between the lower and upper surfaces of the wings (b) Estimate the fractional increase in the speed of the air on the upper surface of the wing relative to the lower surface. [The density of air is ρ = 1.2 kg m⁻³]",
+      "bold_terms": ["Example 10.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Answer (a) The weight of the Boeing aircraft is balanced by the upward force due to the pressure difference",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [248, 1357, 782, 1502],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "(b) We ignore the small height difference between the top and bottom sides in Eq. (10.12). The pressure difference between them is then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [281, 1668, 494, 1740],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where v₂ is the speed of air over the upper surface and v₁ is the speed under the bottom surface.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [281, 1858, 550, 1940],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Taking the average speed\nvₐᵥ = (v₂ + v₁)/2 = 960 km/h = 267 m s⁻¹,\nwe have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [962, 383, 1312, 460],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The speed above the wing needs to be only 8 % higher than that below.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "10.5 VISCOSITY"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Most of the fluids are not ideal ones and offer some resistance to motion. This resistance to fluid motion is like an internal friction analogous to friction when a solid moves on a surface. It is called viscosity. This force exists when there is relative motion between layers of the liquid. Suppose we consider a fluid like oil enclosed between two glass plates as shown in Fig. 10.14 (a). The bottom plate is fixed while the top plate is moved with a constant velocity v relative to the fixed plate. If oil is replaced by honey, a greater force is required to move the plate with the same velocity. Hence we say that honey is more viscous than oil. The fluid in contact with a surface has the same velocity as that of the surfaces. Hence, the layer of the liquid in contact with top surface moves with a velocity v and the layer of the liquid in contact with the fixed surface is stationary. The velocities of layers increase uniformly from bottom (zero velocity) to the top layer (velocity v). For any layer of liquid, its upper layer pulls it forward while lower layer pulls it backward. This results in force between the layers. This type of flow is known as laminar. The layers of liquid slide over one another as the pages of a book do when it is placed flat on a table and a horizontal force is applied to the top cover. When a fluid is flowing in a pipe or a tube, then velocity of the liquid layer along the axis of the tube is maximum and decreases gradually as we move towards the walls where it becomes zero, Fig. 10.14 (b). The velocity on a cylindrical surface in a tube is constant.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "On account of this motion, a portion of liquid, which at some instant has the shape ABCD, take the shape of AEFD after short interval of time",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "262",
+    "PHYSICS",
+    "2022-23",
+    "◁"
+  ],
+  "note": "Example 10.8 answer equations (ΔP × A line with its ΔP = ... continuation lines, ΔP = ρ/2(v₂² – v₁²), (v₂ – v₁) = 2ΔP/ρ(v₂ + v₁), and (v₂ – v₁)/vₐᵥ = ΔP/ρvₐᵥ² ≈ 0.08) deferred as equation blocks. '◁' is the example start/end marker glyph from the text layer, not content. Bold single-letter vector v in block 13 excluded from bold_terms per brief."
+}

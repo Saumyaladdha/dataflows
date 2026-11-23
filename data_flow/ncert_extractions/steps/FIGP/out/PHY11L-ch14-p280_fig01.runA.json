@@ -1,0 +1,16 @@
+{"spec": {"title": "A harmonic wave travelling along a stretched string tied to a wall, with x and y axes", "width": 525, "height": 315, "draw": [
+{"kind": "line", "from": [15, 17], "to": [363, 17]},
+{"kind": "block", "centre": [189, 10], "w": 348, "h": 14, "hatch": true},
+{"kind": "line", "from": [363, 17], "to": [363, 303]},
+{"kind": "block", "centre": [373, 160], "w": 20, "h": 286, "hatch": true},
+{"kind": "line", "from": [95, 160], "to": [258, 160], "width": 0.6},
+{"kind": "curve", "points": [[74.25, 142.32], [86.5, 135], [98.75, 142.32], [111, 160], [123.25, 177.68], [135.5, 185], [147.75, 177.68], [160, 160], [172.25, 142.32], [184.5, 135], [196.75, 142.32], [209, 160], [221.25, 177.68], [233.5, 185], [245.75, 177.68], [258, 160]]},
+{"kind": "line", "from": [258, 160], "to": [362, 160], "dashed": true, "width": 2.5},
+{"kind": "line", "from": [215, 122], "to": [297, 122], "arrow": "end"},
+{"kind": "label", "text": "Harmonic", "at": [148, 125], "style": "serif"},
+{"kind": "label", "text": "wave", "at": [148, 95], "style": "serif"},
+{"kind": "line", "from": [408, 207], "to": [408, 120]},
+{"kind": "line", "from": [408, 120], "to": [495, 120]},
+{"kind": "label", "text": "y", "at": [408, 222], "italic": true, "style": "serif"},
+{"kind": "label", "text": "x", "at": [510, 120], "italic": true, "style": "serif"}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": "Wave drawn as one sinusoid of wavelength 98 and amplitude 25 about the string line y=160, ending at the dashed section that reaches the wall. The small hand holding the string end at the left is pictorial and not redrawn. The wave is printed in blue as house style, not because the figure is about colour, so it is drawn in black."}

@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Examples: Sycon (Scypha), Spongilla (Fresh water sponge) and Euspongia\n(Bath sponge).",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["Sycon", "Spongilla", "Euspongia"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "4.2.2 Phylum – Coelenterata (Cnidaria)"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "They are aquatic, mostly marine, sessile or free-swimming, radially\nsymmetrical animals (Figure 4.6). The name cnidaria is derived from the",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [377, 585, 1284, 1213],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Figure 4.6 Examples of  Coelenterata indicating outline of their body form :\n(a) Aurelia (Medusa) (b) Adamsia (Polyp)",
+      "bold_terms": ["Figure 4.6"],
+      "italic_terms": ["Aurelia", "Adamsia"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [273, 1339, 448, 1700],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Figure 4.7\nDiagrammatic view of\nCnidoblast",
+      "bold_terms": ["Figure 4.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "cnidoblasts or cnidocytes (which contain the stinging capsules or\nnematocysts) present on the tentacles and the body. Cnidoblasts are used\nfor anchorage, defense and for the capture of prey (Figure 4.7). Cnidarians\nexhibit tissue level of organisation and are diploblastic. They have a central\ngastro-vascular cavity with a single opening, mouth on hypostome.\nDigestion is extracellular and intracellular. Some of the cnidarians, e.g.,\ncorals have a skeleton composed of calcium carbonate. Cnidarians exhibit\ntwo basic body forms called polyp and medusa (Figure 4.6). The former\nis a sessile and cylindrical form like Hydra, Adamsia, etc. whereas, the\nlatter is umbrella-shaped and free-swimming like Aurelia or jelly fish.\nThose cnidarians which exist in both forms exhibit alternation of\ngeneration (Metagenesis), i.e., polyps produce medusae asexually and\nmedusae form the polyps sexually (e.g., Obelia).",
+      "bold_terms": ["hypostome", "corals", "polyp", "medusa"],
+      "italic_terms": ["Adamsia", "Aurelia", "Obelia"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Examples: Physalia (Portuguese man-of-war), Adamsia (Sea anemone),\nPennatula (Sea-pen), Gorgonia (Sea-fan) and Meandrina (Brain coral).",
+      "bold_terms": [],
+      "italic_terms": ["Physalia", "Adamsia", "Pennatula", "Gorgonia", "Meandrina"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["50", "BIOLOGY", "2022-23"],
+  "note": "previous_page_last_block was null although page is 5; page opens with a complete new 'Examples:' paragraph so no continuation assumed. Blocks 3 and 8 are one sentence ('...derived from the cnidoblasts or cnidocytes...') interrupted by Figure 4.6 and its caption; kept as two blocks in visual reading order. 'Hydra' in block 8 prints in roman (not italic) on the page. Figure panel labels (a)/(b) left inside the deferred Figure 4.6."
+}

@@ -1,0 +1,32 @@
+{
+  "page": {
+    "width_px": 1653,
+    "height_px": 2339,
+    "page_kind": "ordinary",
+    "body_text_size_px": 19.5,
+    "text_block": [0.147, 0.164, 0.885, 0.853],
+    "fill": 0.98,
+    "columns": [
+      {"id": "full", "x0": 0.323, "x1": 0.882}
+    ]
+  },
+  "elements": [
+    {"n": null, "role": "decorative_image", "bbox": [0.025, 0.070, 0.230, 0.155],
+     "column": "full", "size_rel": 1.0},
+    {"n": null, "role": "page_header_band", "bbox": [0.244, 0.070, 0.975, 0.106],
+     "column": "full", "size_rel": 1.0, "fill": "#4b7d38"},
+    {"n": null, "role": "running_header", "bbox": [0.827, 0.138, 0.882, 0.145],
+     "column": "full", "size_rel": 0.75, "align": "right", "font": "sans"},
+    {"n": 1, "role": "figure", "bbox": [0.150, 0.164, 0.880, 0.569],
+     "column": "full", "size_rel": 1.0, "space_before": 0.019},
+    {"n": 2, "role": "figure_caption", "bbox": [0.147, 0.580, 0.885, 0.647],
+     "column": "full", "size_rel": 0.95, "align": "justify", "font": "serif", "fill": "#fdeee0", "space_before": 0.011},
+    {"n": 3, "role": "paragraph", "bbox": [0.323, 0.670, 0.882, 0.805],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.023},
+    {"n": 4, "role": "paragraph", "bbox": [0.323, 0.808, 0.882, 0.853],
+     "column": "full", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.003},
+    {"n": null, "role": "page_number", "bbox": [0.025, 0.742, 0.202, 0.778],
+     "column": "full", "size_rel": 1.2, "align": "right", "font": "sans", "fill": "#f7941d", "text_color": "#ffffff"}
+  ],
+  "note": "Ordinary body page (decorative corner block top-left, green header band, running head 'BIOLOGY' right). Figure 2.12 (n1) is one wide composite spanning x 0.150-0.880, wider than the text measure: three panels (a) photo, (b) photo, (c) labelled LS diagram with its own sub-caption 'Longitudinal section of a flower showing growth of pollen tube' (part of the figure artwork, not a separate block), then (d) and (e) labelled diagrams below; panel letters included in the figure box. Caption n2 spans the same wide area on a pale peach tint with 'Figure 2.12' as a hanging label at left. Body text column x 0.323-0.882 resumes below. Page number '32' white on an orange tab in the left margin with thin orange rule below (y~0.779-0.784), folded into page_number. The '2022-23' stamp (y~0.895) and watermark omitted. Colours are visual estimates. size_pt omitted: DPI not given in the input."
+}

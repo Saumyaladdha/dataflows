@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "the inductor. The negative sign follows from Lenz’s law (Chapter 6). Combining Eqs. (7.1) and (7.10), we have", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [583, 362, 1534, 437], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "Equation (7.11) implies that the equation for i(t), the current as a function of time, must be such that its slope di/dt is a sinusoidally varying quantity, with the same phase as the source voltage and an amplitude given by vₘ/L. To obtain the current, we integrate di/dt with respect to time:", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [578, 637, 907, 713], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "and get,", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [578, 772, 961, 837], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "The integration constant has the dimension of current and is time-independent. Since the source has an emf which oscillates symmetrically about zero, the current it sustains also oscillates symmetrically about zero, so that no constant or time-independent component of the current exists. Therefore, the integration constant is zero.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "Using", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [578, 1075, 1048, 1156], "text": ""},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [578, 1177, 1534, 1253], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "where", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [643, 1280, 761, 1350], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "is the amplitude of the current. The quantity ω L is analogous to the resistance and is called inductive reactance, denoted by XL:", "bold_terms": [], "italic_terms": ["inductive reactance"]},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [578, 1436, 1534, 1474], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "The amplitude of the current is, then", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [583, 1534, 1534, 1615], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "The dimension of inductive reactance is the same as that of resistance and its SI unit is ohm (Ω). The inductive reactance limits the current in a purely inductive circuit in the same way as the resistance limits the current in a purely resistive circuit. The inductive reactance is directly proportional to the inductance and to the frequency of the current.", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "paragraph", "text": "A comparison of Eqs. (7.1) and (7.12) for the source voltage and the current in an inductor shows that the current lags the voltage by π/2 or one-quarter (1/4) cycle. Figure 7.6 (a) shows the voltage and the current phasors in the present case at instant t₁. The current phasor I is π/2 behind the voltage phasor V. When rotated with frequency ω counter-clockwise, they generate the voltage and current given by Eqs. (7.1) and (7.12), respectively and as shown in Fig. 7.6(b).", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "182",
+    "Reprint 2026-27",
+    "Interactive animation on Phasor diagrams of ac circuits containing, R, L, C and RLC series circuits:",
+    "http://www.animations.physics.unsw.edu.au//jw/AC.html"
+  ],
+  "note": "previous_page_last_block is null but the page opens mid-sentence ('the inductor. ...'), so block 1 is marked as continuing from the previous page. Display equations (7.11)-(7.14), the integral, the cos(ωt) identity line (including its trailing ', we have') and the inline i_m = v_m/ωL fraction are deferred as equations. 'X_L' is written as 'XL' because Unicode has no subscript capital L; the image prints L as a subscript. Text layer's 'W' for ohm and 'w'/'p' for ω/π were restored from the image. The vertical margin note with the animation URL and the PHYSICS logo are side furniture and were removed."
+}

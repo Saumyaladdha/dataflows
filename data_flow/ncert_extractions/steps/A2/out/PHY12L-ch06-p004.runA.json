@@ -1,0 +1,105 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "a plane of area A placed in a uniform magnetic field B (Fig. 6.4) can be written as",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 355, 1097, 397],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "where θ is angle between B and A. The notion of the area as a vector has been discussed earlier in Chapter 1. Equation (6.1) can be extended to curved surfaces and nonuniform fields.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "If the magnetic field has different magnitudes and directions at various parts of a surface as shown in Fig. 6.5, then the magnetic flux through the surface is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 618, 1097, 690],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where ‘all’ stands for summation over all the area elements dAᵢ comprising the surface and Bᵢ is the magnetic field at the area element dAᵢ. The SI unit of magnetic flux is weber (Wb) or tesla meter squared (T m²). Magnetic flux is a scalar quantity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "6.4 FARADAY’S LAW OF INDUCTION"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "From the experimental observations, Faraday arrived at a conclusion that an emf is induced in a coil when magnetic flux through the coil changes with time. Experimental observations discussed in Section 6.2 can be explained using this concept.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The motion of a magnet towards or away from coil C₁ in Experiment 6.1 and moving a current-carrying coil C₂ towards or away from coil C₁ in Experiment 6.2, change the magnetic flux associated with coil C₁. The change in magnetic flux induces emf in coil C₁. It was this induced emf which caused electric current to flow in coil C₁ and through the galvanometer. A plausible explanation for the observations of Experiment 6.3 is as follows: When the tapping key K is pressed, the current in coil C₂ (and the resulting magnetic field) rises from zero to a maximum value in a short time. Consequently, the magnetic flux through the neighbouring coil C₁ also increases. It is the change in magnetic flux through coil C₁ that produces an induced emf in coil C₁. When the key is held pressed, current in coil C₂ is constant. Therefore, there is no change in the magnetic flux through coil C₁ and the current in coil C₁ drops to zero. When the key is released, the current in C₂ and the resulting magnetic field decreases from the maximum value to zero in a short time. This results in a decrease in magnetic flux through coil C₁ and hence again induces an electric current in coil C₁*. The common point in all these observations is that the time rate of change of magnetic flux through a circuit induces emf in it. Faraday stated experimental observations in the form of a law called Faraday’s law of electromagnetic induction. The law is stated below.",
+      "bold_terms": [],
+      "italic_terms": ["Faraday’s law of electromagnetic induction"]
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1145, 275, 1487, 655],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.4 A plane of surface area A placed in a uniform magnetic field B."
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1063, 830, 1482, 1242],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.5 Magnetic field Bᵢ at the iᵗʰ area element. dAᵢ represents area vector of the iᵗʰ area element."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "* Note that sensitive electrical instruments in the vicinity of an electromagnet can be damaged due to the induced emfs (and the resulting currents) when the electromagnet is turned on or off.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "157",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-sentence (continuation of the magnetic-flux definition from p003) although previous_page_last_block was null. Equations (6.1) and (6.2) and Figures 6.4 and 6.5 deferred to A2S. Block 14 is the page's footnote attached to the asterisk after coil C₁ in block 9. Text layer renders θ as 'q'; image shows θ."
+}

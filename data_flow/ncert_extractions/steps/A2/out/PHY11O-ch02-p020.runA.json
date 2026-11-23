@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "EXERCISES",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Note : In stating numerical answers, take care of significant figures.",
+      "bold_terms": ["Note : In stating numerical answers, take care of significant figures."],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "2.1 Fill in the blanks\n(a) The volume of a cube of side 1 cm is equal to .....m³\n(b) The surface area of a solid cylinder of radius 2.0 cm and height 10.0 cm is equal to ...(mm)²\n(c) A vehicle moving with a speed of 18 km h⁻¹ covers....m in 1 s\n(d) The relative density of lead is 11.3. Its density is ....g cm⁻³ or ....kg m⁻³."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "2.2 Fill in the blanks by suitable conversion of units\n(a) 1 kg m² s⁻² = ....g cm² s⁻²\n(b) 1 m = ..... ly\n(c) 3.0 m s⁻² = .... km h⁻²\n(d) G = 6.67 × 10⁻¹¹ N m² (kg)⁻² = .... (cm)³ s⁻² g⁻¹."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "2.3 A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m² s⁻². Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α⁻¹ β⁻² γ² in terms of the new units."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "2.4 Explain this statement clearly :\n“To call a dimensional quantity ‘large’ or ‘small’ is meaningless without specifying a standard for comparison”. In view of this, reframe the following statements wherever necessary :\n(a) atoms are very small objects\n(b) a jet plane moves with great speed\n(c) the mass of Jupiter is very large\n(d) the air inside this room contains a large number of molecules\n(e) a proton is much more massive than an electron\n(f) the speed of sound is much smaller than the speed of light."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "2.5 A new unit of length is chosen such that the speed of light in vacuum is unity. What is the distance between the Sun and the Earth in terms of the new unit if light takes 8 min and 20 s to cover this distance ?"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "2.6 Which of the following is the most precise device for measuring length :\n(a) a vernier callipers with 20 divisions on the sliding scale\n(b) a screw gauge of pitch 1 mm and 100 divisions on the circular scale\n(c) an optical instrument that can measure length to within a wavelength of light ?"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "2.7 A student measures the thickness of a human hair by looking at it through a microscope of magnification 100. He makes 20 observations and finds that the average width of the hair in the field of view of the microscope is 3.5 mm. What is the estimate on the thickness of hair ?"
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "2.8 Answer the following :\n(a)You are given a thread and a metre scale. How will you estimate the diameter of the thread ?\n(b)A screw gauge has a pitch of 1.0 mm and 200 divisions on the circular scale. Do you think it is possible to increase the accuracy of the screw gauge arbitrarily by increasing the number of divisions on the circular scale ?\n(c) The mean diameter of a thin brass rod is to be measured by vernier callipers. Why is a set of 100 measurements of the diameter expected to yield a more reliable estimate than a set of 5 measurements only ?"
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "2.9 The photograph of a house occupies an area of 1.75 cm² on a 35 mm slide. The slide is projected on to a screen, and the area of the house on the screen is 1.55 m². What is the linear magnification of the projector-screen arrangement."
+    },
+    {
+      "n": 12,
+      "kind": "question",
+      "text": "2.10 State the number of significant figures in the following :\n(a) 0.007 m²\n(b) 2.64 × 10²⁴ kg\n(c) 0.2370 g cm⁻³",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "UNITS AND MEASUREMENT",
+    "35",
+    "2022-23"
+  ],
+  "note": "Page opens the chapter's EXERCISES section with a fresh heading, so it does not continue from the previous page (previous_page_last_block was null although page is 20). Exercise 2.10 ends after option (c) at the foot of the page with no closing punctuation; its remaining options appear to continue on the next page, so last_block_continues_on_next is true. Exponents written as real superscripts (minus as ⁻) per the image; the text layer flattens them (e.g. 'h–1', '10–11'). Italic G, α, β, γ are single-letter symbols and are not recorded as italic_terms."
+}

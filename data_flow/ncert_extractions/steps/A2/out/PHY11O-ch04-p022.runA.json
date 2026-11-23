@@ -1,0 +1,78 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(c) |a−b| ≤ |a| + |b|\n(d) |a−b| ≥ ||a| − |b||\nWhen does the equality sign above apply?",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "4.7 Given a + b + c + d = 0, which of the following statements are correct :\n(a) a, b, c, and d must each be a null vector,\n(b) The magnitude of (a + c) equals the magnitude of ( b + d),\n(c) The magnitude of a can never be greater than the sum of the magnitudes of b, c, and d,\n(d) b + c must lie in the plane of a and d if a and d are not collinear, and in the line of a and d, if they are collinear ?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "4.8 Three girls skating on a circular ice ground of radius 200 m start from a point P on the edge of the ground and reach a point Q diametrically opposite to P following different paths as shown in Fig. 4.20. What is the magnitude of the displacement vector for each ? For which girl is this equal to the actual length of path skate ?"
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1180, 375, 1540, 845],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 4.20"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "4.9 A cyclist starts from the centre O of a circular park of radius 1 km, reaches the edge P of the park, then cycles along the circumference, and returns to the centre along QO as shown in Fig. 4.21. If the round trip takes 10 min, what is the (a) net displacement, (b) average velocity, and (c) average speed of the cyclist ?"
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [768, 1065, 1158, 1465],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 4.21"
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "4.10 On an open ground, a motorist follows a track that turns to his left by an angle of 60° after every 500 m. Starting from a given turn, specify the displacement of the motorist at the third, sixth and eighth turn. Compare the magnitude of the displacement with the total path length covered by the motorist in each case."
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "4.11 A passenger arriving in a new town wishes to go from the station to a hotel located 10 km away on a straight road from the station. A dishonest cabman takes him along a circuitous path 23 km long and reaches the hotel in 28 min. What is (a) the average speed of the taxi, (b) the magnitude of average velocity ? Are the two equal ?"
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "4.12 Rain is falling vertically with a speed of 30 m s⁻¹. A woman rides a bicycle with a speed of 10 m s⁻¹ in the north to south direction. What is the direction in which she should hold her umbrella ?"
+    },
+    {
+      "n": 12,
+      "kind": "question",
+      "text": "4.13 A man can swim with a speed of 4.0 km/h in still water. How long does he take to cross a river 1.0 km wide if the river flows steadily at 3.0 km/h and he makes his",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "86",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercises page. previous_page_last_block is null, but the page plainly opens mid-exercise with options (c) and (d) of the previous page's question (4.6), so block 1 is marked as continuing. Text layer flattens ≤/≥ to </> and 60° to 600; the image prints ≤, ≥ and a raised degree sign, written as such. s-1 restored to s⁻¹. Bold vector letters (a, b, c, d, 0) not listed as bold_terms per the vector-notation rule; italic P/O are scalar point labels, not italic_terms. Figure labels (Q, A, B, P, O) left to the figure transcriber. Question 4.13 runs onto the next page."
+}

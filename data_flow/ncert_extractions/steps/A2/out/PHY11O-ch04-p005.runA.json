@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [207, 272, 1525, 594], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig. 4.6 (a) Two vectors A and B with their tails brought to a common origin. (b) The sum A + B obtained using the parallelogram method. (c) The parallelogram method of vector addition is equivalent to the triangle method."},
+    {"n": 3, "kind": "box", "text": "Example 4.1 Rain is falling vertically with a speed of 35 m s⁻¹. Winds starts blowing after sometime with a speed of 12 m s⁻¹ in east to west direction. In which direction should a boy waiting at a bus stop hold his umbrella ?", "continues_from_previous": false, "bold_terms": ["Example 4.1"], "italic_terms": []},
+    {"n": 4, "kind": "figure", "needs_special": true, "bbox": [283, 980, 762, 1296], "text": ""},
+    {"n": 5, "kind": "figure_caption", "text": "Fig. 4.7"},
+    {"n": 6, "kind": "paragraph", "text": "Answer The velocity of the rain and the wind are represented by the vectors vr and vw in Fig. 4.7 and are in the direction specified by the problem. Using the rule of vector addition, we see that the resultant of vr and vw is R as shown in the figure. The magnitude of R is", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [234, 1563, 779, 1623], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "The direction θ that R makes with the vertical is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [283, 1715, 604, 1791], "text": ""},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [201, 1813, 566, 1851], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "Therefore, the boy should hold his umbrella in the vertical plane at an angle of about 19° with the vertical towards the east.", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "heading", "text": "4.5 RESOLUTION OF VECTORS"},
+    {"n": 13, "kind": "paragraph", "text": "Let a and b be any two non-zero vectors in a plane with different directions and let A be another vector in the same plane(Fig. 4.8). A can be expressed as a sum of two vectors — one obtained by multiplying a by a real number and the other obtained by multiplying b by another real number. To see this, let O and P be the tail and head of the vector A. Then, through O, draw a straight line parallel to a, and through P, a straight line parallel to b. Let them intersect at Q. Then, we have", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [1040, 1165, 1525, 1200], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "But since OQ is parallel to a, and QP is parallel to b, we can write :", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [1040, 1287, 1525, 1323], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "where λ and µ are real numbers.", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [887, 1374, 1525, 1410], "text": ""},
+    {"n": 19, "kind": "figure", "needs_special": true, "bbox": [1002, 1432, 1399, 1721], "text": ""},
+    {"n": 20, "kind": "figure_caption", "text": "Fig. 4.8 (a) Two non-colinear vectors a and b. (b) Resolving a vector A in terms of vectors a and b."},
+    {"n": 21, "kind": "paragraph", "text": "We say that A has been resolved into two component vectors λ a and µ b along a and b respectively. Using this method one can resolve", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": ["MOTION IN A PLANE", "69", "2022-23"],
+  "note": "previous_page_last_block is null although page is 5; page opens with Fig. 4.6 artwork so no continuation. The subscripts on v_r and v_w (printed as subscript r and w) are written flattened as vr/vw because Unicode has no subscript w; kept consistent for both. Block n=10 ('Or, θ = tan⁻¹(0.343) = 19°') and n=18 ('Therefore, A = λ a + µ b (4.8)') are deferred as equations. Bold single-letter vectors (A, B, R, a, b, OQ, QP, v) excluded from bold_terms by rule."
+}

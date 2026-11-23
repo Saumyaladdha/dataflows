@@ -1,0 +1,65 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(b) Obtain the de Broglie wavelength associated with thermal neutrons at room temperature (27 °C). Hence explain why a fast neutron beam needs to be thermalised with the environment before it can be used for neutron diffraction experiments.",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "11.33 An electron microscope uses electrons accelerated by a voltage of 50 kV. Determine the de Broglie wavelength associated with the electrons. If other factors (such as numerical aperture, etc.) are taken to be roughly the same, how does the resolving power of an electron microscope compare with that of an optical microscope which uses yellow light?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "11.34 The wavelength of a probe is roughly a measure of the size of a structure that it can probe in some detail. The quark structure of protons and neutrons appears at the minute length-scale of 10⁻¹⁵ m or less. This structure was first probed in early 1970’s using high energy electron beams produced by a linear accelerator at Stanford, USA. Guess what might have been the order of energy of these electron beams. (Rest mass energy of electron = 0.511 MeV.)"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "11.35 Find the typical de Broglie wavelength associated with a He atom in helium gas at room temperature (27 °C) and 1 atm pressure; and compare it with the mean separation between two atoms under these conditions."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "11.36 Compute the typical de Broglie wavelength of an electron in a metal at 27 °C and compare it with the mean separation between two electrons in a metal which is given to be about 2 × 10⁻¹⁰ m."
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "[Note: Exercises 11.35 and 11.36 reveal that while the wave-packets associated with gaseous molecules under ordinary conditions are non-overlapping, the electron wave-packets in a metal strongly overlap with one another. This suggests that whereas molecules in an ordinary gas can be distinguished apart, electrons in a metal cannot be distintguished apart from one another. This indistinguishibility has many fundamental implications which you will explore in more advanced Physics courses.]",
+      "bold_terms": [],
+      "italic_terms": ["Note:"]
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "11.37 Answer the following questions:\n(a) Quarks inside protons and neutrons are thought to carry fractional charges [(+2/3)e ;  (–1/3)e]. Why do they not show up in Millikan’s oil-drop experiment?\n(b) What is so special about the combination e/m? Why do we not simply talk of e and m separately?\n(c) Why should gases be insulators at ordinary pressures and start conducting at very low pressures?\n(d) Every metal has a definite work function. Why do all photoelectrons not come out with the same energy if incident radiation is monochromatic? Why is there an energy distribution of photoelectrons?\n(e) The energy and momentum of an electron are related to the frequency and wavelength of the associated matter wave by the relations:"
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [310, 1870, 540, 1960],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "But while the value of λ is physically significant, the value of ν (and therefore, the value of the phase speed ν λ) has no physical significance. Why?",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Dual Nature of Radiation",
+    "and Matter",
+    "411",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens with sub-part (b) of exercise 11.32 begun on the previous page, so the first block is marked as continuing. Blocks 8 (the inline display equation E = h ν, p = h/λ) and 9 ('But while the value of λ ...') are the tail of exercise 11.37(e), split out only because the equation is deferred to A2S. Block 6 is the bracketed Note printed under 11.36. Misprints 'distintguished' and 'indistinguishibility' are kept as printed."
+}

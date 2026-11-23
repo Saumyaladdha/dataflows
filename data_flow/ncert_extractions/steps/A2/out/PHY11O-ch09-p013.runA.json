@@ -1,0 +1,65 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length.\n6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic.\n7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant.  For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called Poisson ratio).\n8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["Poisson ratio"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "9.1 A steel wire of length 4.7 m and cross-sectional area 3.0 × 10⁻⁵ m² stretches by the same amount as a copper wire of length 3.5 m and cross-sectional area of 4.0 × 10⁻⁵ m² under a given load. What is the ratio of the Young’s modulus of steel to that of copper?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "9.2 Figure 9.11 shows the strain-stress curve for a given material. What are (a) Young’s modulus and (b) approximate yield strength for this material?"
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [495, 1040, 1080, 1495],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 9.11"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "9.3 The stress-strain graphs for materials A and B are shown in Fig. 9.12.",
+      "continues_on_next": true
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [485, 1615, 1065, 1880],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "Fig. 9.12"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF SOLIDS",
+    "247",
+    "2022-23"
+  ],
+  "note": "Page opens mid-box: items 5-8 of a numbered points box that began on the previous page (previous_page_last_block was null in the input, so continuation is judged from the item numbering and the box's open top border). Question 9.3 continues on the next page (its sub-questions follow Fig. 9.12), so the page is marked as continuing. The text layer prints the first exponent as '10-5' and the second as '10–5'; both are superscript minus-five in the image and are written as 10⁻⁵. Italic single-letter labels A and B in 9.3 are not recorded as italic terms."
+}

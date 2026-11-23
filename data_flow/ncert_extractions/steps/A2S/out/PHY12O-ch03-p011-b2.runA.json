@@ -1,0 +1,26 @@
+{
+  "kind": "table",
+  "header": [
+    "Colour",
+    "Number",
+    "Multiplier",
+    "Tolerance (%)"
+  ],
+  "rows": [
+    ["Black", "0", "1", ""],
+    ["Brown", "1", "10¹", ""],
+    ["Red", "2", "10²", ""],
+    ["Orange", "3", "10³", ""],
+    ["Yellow", "4", "10⁴", ""],
+    ["Green", "5", "10⁵", ""],
+    ["Blue", "6", "10⁶", ""],
+    ["Violet", "7", "10⁷", ""],
+    ["Gray", "8", "10⁸", ""],
+    ["White", "9", "10⁹", ""],
+    ["Gold", "", "10⁻¹", "5"],
+    ["Silver", "", "10⁻²", "10"],
+    ["No colour", "", "", "20"]
+  ],
+  "repeated_header": false,
+  "note": "Table title printed above the header: \"Table 3.2 Resistor colour codes\" (set in small caps). Empty cells are blank in print. Multiplier exponents are printed as superscripts and given here as Unicode superscripts. Excluded prose above and below the table and the 'not to be republished' watermark, which lie outside the target box."
+}

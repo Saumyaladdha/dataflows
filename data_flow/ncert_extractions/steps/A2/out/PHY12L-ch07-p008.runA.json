@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "heading", "text": "7.5  AC VOLTAGE APPLIED TO A CAPACITOR"},
+    {"n": 2, "kind": "paragraph", "text": "Figure 7.7 shows an ac source ε generating ac voltage v = vₘ sin ωt connected to a capacitor only, a purely capacitive ac circuit.", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "figure", "needs_special": true, "bbox": [210, 460, 772, 748], "text": ""},
+    {"n": 4, "kind": "figure_caption", "text": "FIGURE 7.7  An ac source connected to a capacitor."},
+    {"n": 5, "kind": "paragraph", "text": "When a capacitor is connected to a voltage source in a dc circuit, current will flow for the short time required to charge the capacitor. As charge accumulates on the capacitor plates, the voltage across them increases, opposing the current. That is, a capacitor in a dc circuit will limit or oppose the current as it charges. When the capacitor is fully charged, the current in the circuit falls to zero.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "When the capacitor is connected to an ac source, as in Fig. 7.7, it limits or regulates the current, but does not completely prevent the flow of charge. The capacitor is alternately charged and discharged as the current reverses each half cycle. Let q  be the charge on the capacitor at any time t. The instantaneous voltage v across the capacitor is", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [580, 962, 1536, 1040], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "From the Kirchhoff’s loop rule, the voltage across the source and the capacitor are equal,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [580, 1125, 780, 1202], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "To find the current, we use the relation", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [1088, 1218, 1180, 1298], "text": ""},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [580, 1310, 1065, 1395], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "Using the relation,", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [800, 1408, 1110, 1490], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": ", we have", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [580, 1508, 1536, 1590], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "where the amplitude of the oscillating current is iₘ = ωCvₘ. We can rewrite it as", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [580, 1672, 760, 1748], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "Comparing it to  iₘ= vₘ/R for a purely resistive circuit, we find that (1/ωC)  plays the role of resistance. It is called capacitive reactance and is denoted by Xc,", "bold_terms": [], "italic_terms": ["capacitive reactance"]},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [580, 1860, 1536, 1912], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "so that the amplitude of the current is", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [580, 1962, 1536, 2045], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "184",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with section heading 7.5, so no continuation. Displayed equations (7.15)-(7.18), the unnumbered vm sin ωt = q/C, i = d/dt(...) and im = vm/(1/ωC), plus the inline i = dq/dt and cos(ωt) = sin(ωt + π/2) are deferred as needs_special. Text layer renders ε as 'e' and ω as 'w'; the image's ε and ω are written. Subscript c in 'Xc' has no Unicode subscript form and is written as plain 'Xc'."
+}

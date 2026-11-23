@@ -1,0 +1,101 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 13.1 Given the mass of iron nucleus as 55.85u and A=56, find the nuclear density?\nSolution",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 13.1", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [523, 441, 1232, 578],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "The density of matter in neutron stars (an astrophysical object) is comparable to this density. This shows that matter in these objects has been compressed to such an extent that they resemble a big nucleus.",
+      "bold_terms": [],
+      "italic_terms": ["big nucleus"]
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "13.4  MASS-ENERGY AND NUCLEAR BINDING ENERGY"
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "13.4.1  Mass – Energy"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Einstein showed from his theory of special relativity that it is necessary to treat mass as another form of energy. Before the advent of this theory of special relativity it was presumed  that mass and energy were conserved separately in a reaction. However, Einstein showed that mass is another form of energy and one can convert mass-energy into other forms of energy, say kinetic energy and vice-versa.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Einstein gave the famous mass-energy equivalence relation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 1106, 1499, 1145],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Here the energy equivalent of mass m is related by the above equation and c is the velocity of light in vacuum and is approximately equal to 3×10⁸ m s⁻¹.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Example 13.2 Calculate the energy equivalent of 1 g of substance.\nSolution\nEnergy, E = 10⁻³ × ( 3 × 10⁸)² J\nE = 10⁻³ × 9 × 10¹⁶ = 9 × 10¹³ J\nThus, if one gram of matter is converted to energy, there is a release of enormous amount of energy.",
+      "bold_terms": ["Example 13.2", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Experimental verification of the Einstein’s mass-energy relation has been achieved in the study of nuclear reactions amongst nucleons, nuclei, electrons and other more recently discovered particles. In a reaction the conservation law of energy states that the initial energy and the final energy are equal provided the energy associated with mass is also included. This concept is important in understanding nuclear masses and the interaction of nuclei with one another. They form the subject matter of the next few sections.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "13.4.2  Nuclear binding energy"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "In Section 13.2 we have seen that the nucleus is made up of neutrons and protons.  Therefore it may be expected that the mass of the nucleus is equal to the total mass of its individual protons and neutrons.  However,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "442",
+    "EXAMPLE 13.2",
+    "EXAMPLE 13.1",
+    "2022-23"
+  ],
+  "note": "Page opens with a fresh Example 13.1 box (previous_page_last_block is null). Block 2 defers the Example 13.1 solution lines (m_Fe = 55.85, u = 9.27 × 10⁻²⁶ kg; the nuclear density fraction with π and (1.2×10⁻¹⁵)³; = 2.29 × 10¹⁷ kg m⁻³) because the text layer scrambles the fraction. Block 8 defers equation (13.6) E = mc². Vertical 'EXAMPLE 13.1'/'EXAMPLE 13.2' side labels removed as furniture. Reprint stamp on this page is 2022-23."
+}

@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [200, 227, 710, 538],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 11.14 Steady state heat flow by conduction in a bar with its two ends maintained at temperatures TC and TD; (TC > TD)."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "experimentally that in this steady state, the rate of flow of heat (or heat current) H is proportional to the temperature difference (TC – TD) and the area of cross-section A and is inversely proportional to the length L :",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [155, 878, 766, 955],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The constant of proportionality K is called the thermal conductivity of the material. The greater the value of K for a material, the more rapidly will it conduct heat. The SI unit of K is J s⁻¹ m⁻¹ K⁻¹ or W m⁻¹ K⁻¹. The thermal conductivities of various substances are listed in Table 11.6. These values vary slightly with temperature, but can be considered to be constant over a normal temperature range.",
+      "bold_terms": ["thermal conductivity"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Compare the relatively large thermal conductivities of good thermal conductors and, metals, with the relatively small thermal conductivities of some good thermal insulators, such as wood and glass wool. You may have noticed that some cooking pots have copper coating on the bottom. Being a good conductor of heat, copper promotes the distribution of heat over the bottom of a pot for uniform cooking. Plastic foams, on the other hand, are good insulators, mainly because they contain pockets of air. Recall that gases are poor conductors, and note the low thermal conductivity of air in the Table 11.5. Heat retention and transfer are important in many other applications. Houses made of concrete roofs get very hot during summer days because thermal conductivity of concrete (though much smaller than that of a metal) is still not small enough. Therefore, people, usually, prefer to give a layer of earth or foam insulation on the ceiling so that heat transfer is prohibited and keeps the room cooler. In some situations, heat transfer is critical. In a nuclear reactor, for example, elaborate heat transfer systems need to be installed so that the enormous energy produced by nuclear fission in the core transits out sufficiently fast, thus preventing the core from overheating.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "Table 11.6 Thermal conductivities of some material"
+    },
+    {
+      "n": 8,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [813, 588, 1449, 1574],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 11.6 What is the temperature of the steel-copper junction in the steady state of the system shown in Fig. 11.15. Length of the steel rod = 15.0 cm, length of the copper rod = 10.0 cm, temperature of the furnace = 300 °C, temperature of the other end = 0 °C. The area of cross section of the steel rod is twice that of the copper rod. (Thermal conductivity of steel = 50.2 J s⁻¹ m⁻¹K⁻¹; and of copper = 385 J s⁻¹m⁻¹K⁻¹).",
+      "bold_terms": ["Example 11.6"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "291",
+    "2022-23",
+    "◁"
+  ],
+  "note": "Page opens mid-sentence ('experimentally that in this steady state...') so it continues from the previous page although previous_page_last_block is null. The paragraph beginning 'Compare the relatively large...' runs from the foot of the left column into the top of the right column and is kept as one block. The figure caption (n=2) and paragraph n=3 print subscript capital C and D on T (T with subscript C, T with subscript D); Unicode has no subscript capital C/D, so they are written TC/TD as in the text layer. Block n=7 is the Table 11.6 caption. The Example 11.6 box closes on this page; its solution presumably follows on the next page. '◁' is the example-marker glyph from the text layer, not prose. Text layer has a double space in 'of  good'; written with a single space. The text refers to 'Table 11.5' for the air conductivity although the table on this page is Table 11.6; kept as printed."
+}

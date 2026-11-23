@@ -1,0 +1,87 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "[Eq. (3.57) between the positive terminal P and the negative terminal N; I here is the current flowing from N to P through the cell]. If, while labelling the current I through the cell one goes from P to N, then of course",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [215, 402, 800, 778],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.22 At junction a the current leaving is I₁ + I₂ and current entering is I₃. The junction rule says I₃ = I₁ + I₂. At point h current entering is I₁. There is only one current leaving h and by junction rule that will also be I₁. For the loops ‘ahdcba’ and ‘ahdefga’, the loop rules give –30I₁ – 41 I₃ + 45 = 0 and –30I₁ + 21 I₂ – 80 = 0."
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [882, 441, 1538, 476],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Having clarified labelling, we now state the rules and the proof:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(a) Junction rule: At any junction, the sum of the currents entering the junction is equal to the sum of currents leaving the junction (Fig. 3.22). This applies equally well if instead of a junction of several lines, we consider a point in a line.",
+      "bold_terms": [],
+      "italic_terms": ["(a) Junction rule: At any junction, the sum of the currents entering the junction is equal to the sum of currents leaving the junction"]
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The proof of this rule follows from the fact that when currents are steady, there is no accumulation of charges at any junction or at any point in a line. Thus, the total current flowing in, (which is the rate at which charge flows into the junction), must equal the total current flowing out.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(b) Loop rule: The algebraic sum of changes in potential around any closed loop involving resistors and cells in the loop is zero (Fig. 3.22). This rule is also obvious, since electric potential is dependent on the location of the point. Thus starting with any point if we come back to the same point, the total change must be zero. In a closed loop, we do come back to the starting point and hence the rule.",
+      "bold_terms": [],
+      "italic_terms": ["(b) Loop rule: The algebraic sum of changes in potential around any closed loop involving resistors and cells in the loop is zero"]
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 3.6 A battery of 10 V and negligible internal resistance is connected across the diagonally opposite corners of a cubical network consisting of 12 resistors each of resistance 1 Ω (Fig. 3.23). Determine the equivalent resistance of the network and the current along each edge of the cube.",
+      "bold_terms": ["Example 3.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [777, 1444, 1284, 1996],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.23"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "116",
+    "EXAMPLE 3.6",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('[Eq. (3.57) between ...'), so first block is marked as continuing. Example 3.6 box (question + Fig. 3.23) continues onto the next page with its solution. Reprint stamp on this page is 2022-23."
+}

@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Since the distances S₁ P and S₂ P are equal, waves from S₁ and S₂ will take the same time to travel to the point P and waves that emanate from S₁ and S₂ in phase will also arrive, at the point P, in phase.", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "Thus, if the displacement produced by the source S₁ at the point P is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [170, 474, 357, 511], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "then, the displacement produced by the source S₂ (at the point P) will also be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [170, 598, 357, 637], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "Thus, the resultant of displacement at P would be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [170, 703, 495, 740], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "Since the intensity is proportional to the square of the amplitude, the resultant intensity will be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [170, 847, 272, 884], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "where I₀ represents the intensity produced by each one of the individual sources; I₀ is proportional to a². In fact at any point on the perpendicular bisector of S₁S₂, the intensity will be 4I₀. The two sources are said to interfere constructively and we have what is referred to as constructive interference. We next consider a point Q [Fig. 10.9(a)] for which", "bold_terms": [], "italic_terms": ["constructive interference"]},
+    {"n": 11, "kind": "figure", "needs_special": true, "bbox": [1150, 282, 1448, 964], "text": ""},
+    {"n": 12, "kind": "figure_caption", "text": "FIGURE 10.9 (a) Constructive interference at a point Q for which the path difference is 2λ. (b) Destructive interference at a point R for which the path difference is 2.5 λ."},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [170, 1118, 384, 1159], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "The waves emanating from S₁ will arrive exactly two cycles earlier than the waves from S₂ and will again be in phase [Fig. 10.9(a)]. Thus, if the displacement produced by S₁ is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [170, 1287, 357, 1326], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "then the displacement produced by S₂ will be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [170, 1374, 596, 1416], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "where we have used the fact that a path difference of 2λ corresponds to a phase difference of 4π. The two displacements are once again in phase and the intensity will again be 4 I₀ giving rise to constructive interference.", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "paragraph", "text": "In the above analysis we have assumed that the distances S₁Q and S₂Q are much greater than d (which represents the distance between S₁ and S₂) so that although S₁Q and S₂Q are not equal, the amplitudes of the displacement produced by each wave are very nearly the same.", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "paragraph", "text": "We next consider a point R [Fig. 10.9(b)] for which", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [170, 1715, 400, 1755], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "The waves emanating from S₁ will arrive exactly two and a half cycles later than the waves from S₂ [Fig. 10.10(b)]. Thus if the displacement produced by S₁ is given by", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [170, 1880, 357, 1919], "text": ""},
+    {"n": 24, "kind": "paragraph", "text": "then the displacement produced by S₂ will be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [170, 1970, 618, 2013], "text": ""},
+    {"n": 26, "kind": "figure", "needs_special": true, "bbox": [1134, 1597, 1448, 1800], "text": ""},
+    {"n": 27, "kind": "figure_caption", "text": "FIGURE 10.10 Locus of points for which S₁P – S₂P is equal to zero, ±λ, ± 2λ, ± 3λ."}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "263",
+    "Reprint 2026-27"
+  ],
+  "note": "The text layer renders λ as 'l', π as 'p' and ω as 'w'; λ, π and subscripts/superscripts were transcribed from the image. The page ends on the equation y₂ = a cos (ωt + 5π) = – a cos ωt, which closes the sentence 'then the displacement produced by S₂ will be given by'; the explanation of it most likely continues on the next page, so last_block_continues_on_next is set to true. The body text cites '[Fig. 10.10(b)]' for point R, although the figure that shows R is Fig. 10.9(b). This misprint is kept as printed."
+}

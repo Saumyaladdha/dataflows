@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Eq. (11.1), the total heat absorbed equals the work done by the system.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "11.9 SECOND LAW OF THERMODYNAMICS"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The First Law of Thermodynamics is the principle of conservation of energy.  Common experience shows that there are many conceivable processes that are perfectly allowed by the First Law and yet are never observed.  For example, nobody has ever seen a book lying on a table jumping to a height by itself.  But such a thing would be possible if the principle of conservation of energy were the only restriction. The table could cool spontaneously, converting some of its internal energy into an equal amount of mechanical energy of the book, which would then hop to a height with potential energy equal to the mechanical energy it acquired.  But this never happens. Clearly, some additional basic principle of nature forbids the above, even though it satisfies the energy conservation principle.  This principle, which disallows many phenomena consistent with the First Law of Thermodynamics is known as the Second Law of Thermodynamics.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The Second Law of Thermodynamics gives a fundamental limitation to the efficiency of a heat engine and the co-efficient of performance of a refrigerator. In simple terms, it says that efficiency of a heat engine can never be unity. For a refrigerator, the Second Law says that the co-efficient of performance can never be infinite.  The following two statements, one due to Kelvin and Planck denying the possibility of a perfect heat engine, and another due to Clausius denying the possibility of a perfect refrigerator or heat pump, are a concise summary of these observations.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "Kelvin-Planck statement"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "No process is possible whose sole result is the absorption of heat from a reservoir and the complete conversion of the heat into work.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "Clausius statement"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "No process is possible whose sole result is the transfer of heat from a colder object to a hotter object.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "It can be proved that the two statements above are completely equivalent.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "11.10 REVERSIBLE AND IRREVERSIBLE PROCESSES"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Imagine some process in which a thermodynamic system goes from an initial state i to a final state f. During the process the system absorbs heat Q from the surroundings and performs work W on it. Can we reverse this process and bring both the system and surroundings to their initial states with no other effect anywhere ? Experience suggests that for most processes in nature this is not possible. The spontaneous processes of nature are irreversible. Several examples can be cited. The base of a vessel on an oven is hotter than its other parts. When the vessel is removed, heat is transferred from the base to the other parts, bringing the vessel to a uniform temperature (which in due course cools to the temperature of the surroundings). The process cannot be reversed; a part of the vessel will not get cooler spontaneously and warm up the base. It will violate the Second Law of Thermodynamics, if it did. The free expansion of a gas is irreversible. The combustion reaction of a mixture of petrol and air ignited by a spark cannot be reversed. Cooking gas leaking from a gas cylinder in the kitchen diffuses to the entire room. The diffusion process will not spontaneously reverse and bring the gas back to the cylinder. The stirring of a liquid in thermal contact with a reservoir will convert the work done into heat, increasing the internal energy of the reservoir. The process cannot be reversed exactly; otherwise it would amount to conversion of heat entirely into work, violating the Second Law of Thermodynamics. Irreversibility is a rule rather an exception in nature.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Irreversibility arises mainly from two causes: one, many processes (like a free expansion, or an explosive chemical reaction) take the system to non-equilibrium states; two, most processes involve friction, viscosity and other dissipative effects (e.g., a moving body coming to a stop and losing its mechanical energy as heat to the floor and the body; a rotating blade in a liquid coming to a stop due to viscosity and losing its mechanical energy with corresponding gain in the internal energy  of the liquid). Since dissipative effects are present everywhere and can be minimised but not fully eliminated, most processes that we deal with are irreversible.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "236",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 11; the page visibly opens mid-sentence (\"Eq. (11.1), the total heat absorbed equals the work done by the system.\"), so the first block is marked as a continuation. The italic letters i, f, Q, W are scalar symbols and are not recorded as italic_terms."
+}

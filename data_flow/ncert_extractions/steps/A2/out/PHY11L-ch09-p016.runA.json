@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "A fluid will stick to a solid surface if the surface energy between fluid and the solid is smaller than the sum of surface energies between solid-air, and fluid-air. Now there is attraction between the solid surface and the liquid. It can be directly measured experimentaly as schematically shown in Fig. 9.16. A flat vertical glass plate, below which a vessel of some liquid is kept, forms one arm of the balance. The plate is balanced by weights on the other side, with its horizontal edge just over water. The vessel is raised slightly till the liquid just touches the glass plate and pulls it down a little because of surface tension. Weights are added till the plate just clears water.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [248, 810, 788, 1172],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 9.16 Measuring Surface Tension."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Suppose the additional weight required is W. Then from Eq. 9.20 and the discussion given there, the surface tension of the liquid-air interface is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [248, 1431, 837, 1474],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where m is the extra mass and l is the length of the plate edge. The subscript (la) emphasises the fact that the liquid-air interface tension is involved.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "9.6.3 Angle of Contact"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The surface of liquid near the plane of contact, with another medium is in general curved. The angle between tangent to the liquid surface at the point of contact and solid surface inside the liquid is termed as angle of contact. It is denoted by θ. It is different at interfaces of different pairs of liquids and solids. The value of θ determines whether a liquid will spread on the surface of a solid or it will form droplets on it. For example, water forms droplets on lotus leaf as shown in Fig. 9.17 (a) while spreads over a clean plastic plate as shown in Fig. 9.17(b).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [886, 486, 1517, 1080],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "Fig. 9.17 Different shapes of water drops with interfacial tensions (a) on a lotus leaf (b) on a clean plastic plate."
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "We consider the three interfacial tensions at all the three interfaces, liquid-air, solid-air and solid-liquid denoted by Sₗₐ, Sₛₐ and Sₛₗ, respectively as given in Fig. 9.17 (a) and (b). At the line of contact, the surface forces between the three media must be in equilibrium. From the Fig. 9.17(b) the following relation is easily derived.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [913, 1496, 1517, 1539],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The angle of contact is an obtuse angle if Sₛₗ > Sₗₐ as in the case of water-leaf interface while it is an acute angle if Sₛₗ < Sₗₐ as in the case of water-plastic interface. When θ is an obtuse angle then molecules of liquids are attracted strongly to themselves and weakly to those of solid, it costs a lot of energy to create a liquid-solid surface, and liquid then does not wet the solid. This is what happens with water on a waxy or oily surface, and with mercury on",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "195",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 16; page opens with an indented new paragraph so first block judged not a continuation. Subscripts la/sa/sl written as Unicode subscript letters per the image (text layer flattens them to Sla/Ssa/Ssl). Equations 9.21 and 9.22 and Figs 9.16, 9.17 deferred to special transcriber."
+}

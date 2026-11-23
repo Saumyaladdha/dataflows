@@ -1,0 +1,94 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "APPENDIX 10.1 : WHAT IS BLOOD PRESSURE ?",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "In evolutionary history there occurred a time when animals started spending a significant amount of time in the upright position. This placed a number of demands on the circulatory system. The venous system that returns blood from the lower extremities to the heart underwent changes. You will recall that veins are blood vessels through which blood returns to the heart. Humans and animals such as the giraffe have adapted to the problem of moving blood upward against gravity. But animals such as snakes, rats and rabbits will die if held upwards, since the blood remains in the lower extremities and the venous system is unable to move it towards the heart.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [560, 555, 1262, 965],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 10.26 Schematic view of the gauge pressures in the arteries in various parts of the human body while standing or lying down. The pressures shown are averaged over a heart cycle."
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Figure 10.26 shows the average pressures observed in the arteries at various points in the human body. Since viscous effects are small, we can use Bernoulli’s equation, Eq. (10.13),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 1140, 930, 1215],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "to understand these pressure values. The kinetic energy term (ρ v²/2) can be ignored since the velocities in the three arteries are small (≈ 0.1 m s⁻¹) and almost constant. Hence the gauge pressures at the brain PB, the heart PH, and the foot PF are related by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [555, 1308, 1572, 1356],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where ρ is the density of blood.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Typical values of the heights to the heart and the brain are hH = 1.3 m and hB = 1.7 m. Taking ρ = 1.06 × 10³ kg m⁻³ we obtain that PF = 26.8 kPa (kilopascals) and PB = 9.3 kPa given that PH = 13.3 kPa. Thus the pressures in the lower and upper parts of the body are so different when a person is standing, but are almost equal when he is lying down. As mentioned in the text the units for pressure more commonly employed in medicine and physiology are torr and mm of Hg. 1 mm of Hg = 1 torr = 0.133 kPa. Thus the average pressure at the heart is PH = 13.3 kPa = 100 mm of Hg.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The human body is a marvel of nature. The veins in the lower extremities are equipped with valves, which open when blood flows towards the heart and close if it tends to drain down. Also, blood is returned at least partially by the pumping action associated with breathing and by the flexing of the skeletal muscles during walking. This explains why a soldier who is required to stand at attention may faint because of insufficient return of the blood to the heart. Once he is made to lie down, the pressures become equalized and he regains consciousness.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "An instrument called the sphygmomanometer usually measures the blood pressure of humans. It is a fast, painless and non-invasive technique and gives the doctor a reliable idea about the patient’s health. The measurement process is shown in Fig. 10.27. There are two reasons why the upper arm is used. First, it is at the same level as the heart and measurements here give values close to that at the heart. Secondly, the upper arm contains a single bone and makes the artery there (called the brachial artery) easy to compress. We have all measured pulse rates by placing our fingers over the wrist. Each pulse takes a little less than a second. During each pulse the pressure in the heart and the circulatory system goes through a",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "276",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page is the chapter's own Appendix 10.1, kept as content. The subscripted symbols PB, PH, PF, hH, hB are written as plain letters because Unicode has no subscript capital B/H/F; the image prints them with the second letter subscripted (P_B, P_H, P_F, h_H, h_B). Real superscripts were restored from the image: v², s⁻¹, 10³, m⁻³. Equations (Bernoulli's equation and Eq. 10.34) and Fig. 10.26 are deferred to the special transcriber. Reprint stamp on this page reads 2022-23."
+}

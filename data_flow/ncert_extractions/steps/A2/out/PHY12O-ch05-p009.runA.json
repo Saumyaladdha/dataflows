@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 5.5  Figure 5.5 shows a small magnetised needle P placed at a point O. The arrow shows the direction of its magnetic moment. The other arrows show different positions (and orientations of the magnetic moment) of another identical magnetised needle Q.\n(a) In which configuration the system is not in equilibrium?\n(b) In which configuration is the system in (i) stable, and (ii) unstable equilibrium?\n(c) Which configuration corresponds to the lowest potential energy among all the configurations shown?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 5.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [464, 630, 884, 1033],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.5"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Solution\nPotential energy of the configuration arises due to the potential energy of one dipole (say, Q) in the magnetic field due to other (P). Use the result that the field due to P is given by the expression [Eqs. (5.7) and (5.8)]:",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1215, 773, 1376],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where mP is the magnetic moment of the dipole P.\nEquilibrium is stable when mQ is parallel to BP, and unstable when it is anti-parallel to BP.\nFor instance for the configuration Q₃ for which Q is along the perpendicular bisector of the dipole P, the magnetic moment of Q is parallel to the magnetic field at the position 3. Hence Q₃ is stable.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "Thus,\n(a) PQ₁ and PQ₂\n(b) (i) PQ₃, PQ₆ (stable); (ii) PQ₅, PQ₄ (unstable)\n(c) PQ₆",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "5.3  MAGNETISM AND GAUSS’S LAW"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "In Chapter 1, we studied Gauss’s law for electrostatics. In Fig 5.3(c), we see that for a closed surface represented by i, the number of lines leaving the surface is equal to the number of lines entering it. This is consistent with the fact that no net charge is enclosed by the surface. However, in the same figure, for the closed surface ii, there is a net outward flux, since it does include a net (positive) charge.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "181",
+    "EXAMPLE 5.5",
+    "2022-23"
+  ],
+  "note": "Block 6: the page prints bold vector symbols m and B with a subscript capital P/Q (mP, mQ, BP); Unicode has no subscript capital P/Q, so they are written as in the text layer (mP, mQ, BP). Block 9: the page prints the surface labels i and ii inside circles; written as plain i and ii as the text layer has them. Example 5.5 vertical side-bar label removed as furniture. The two B_P equations (with their '(on the normal bisector)' / '(on the axis)' labels) are deferred as one equation block."
+}

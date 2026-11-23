@@ -1,0 +1,74 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "field, how much time (roughly) would be required to neutralise the earth’s surface? (This never happens in practice because there is a mechanism to replenish electric charges, namely the continual thunderstorms and lightning in different parts of the globe). (Radius of earth = 6.37 × 10⁶ m.)",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "3.15\n(a) Six lead-acid type of secondary cells each of emf 2.0 V and internal resistance 0.015 Ω are joined in series to provide a supply to a resistance of 8.5 Ω. What are the current drawn from the supply and its terminal voltage?\n(b) A secondary cell after long use has an emf of 1.9 V and a large internal resistance of 380 Ω. What maximum current can be drawn from the cell? Could the cell drive the starting motor of a car?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "3.16 Two wires of equal length, one of aluminium and the other of copper have the same resistance. Which of the two wires is lighter? Hence explain why aluminium wires are preferred for overhead power cables. (ρAl = 2.63 × 10⁻⁸ Ω m, ρCu = 1.72 × 10⁻⁸ Ω m, Relative density of Al = 2.7, of Cu = 8.9.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "3.17 What conclusion can you draw from the following observations on a resistor made of alloy manganin?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [
+        165,
+        897,
+        1168,
+        1199
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "3.18 Answer the following questions:\n(a) A steady current flows in a metallic conductor of non-uniform cross-section. Which of these quantities is constant along the conductor: current, current density, electric field, drift speed?\n(b) Is Ohm’s law universally applicable for all conducting elements? If not, give examples of elements which do not obey Ohm’s law.\n(c) A low voltage supply from which one needs high currents must have very low internal resistance. Why?\n(d) A high tension (HT) supply of, say, 6 kV must have a very large internal resistance. Why?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "3.19 Choose the correct alternative:\n(a) Alloys of metals usually have (greater/less) resistivity than that of their constituent metals.\n(b) Alloys usually have much (lower/higher) temperature coefficients of resistance than pure metals.\n(c) The resistivity of the alloy manganin is nearly independent of/ increases rapidly with increase of temperature.\n(d) The resistivity of a typical insulator (e.g., amber) is greater than that of a metal by a factor of the order of (10²²/10²³).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "3.20\n(a) Given n resistors each of resistance R, how will you combine them to get the (i) maximum (ii) minimum effective resistance? What is the ratio of the maximum to minimum resistance?\n(b) Given the resistances of 1 Ω, 2 Ω, 3 Ω, how will be combine them to get an equivalent resistance of (i) (11/3) Ω (ii) (11/5) Ω, (iii) 6 Ω, (iv) (6/11) Ω?\n(c) Determine the equivalent resistance of networks shown in Fig. 3.31.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "129",
+    "2022-23"
+  ],
+  "note": "Exercises page: one block per question. Block 1 is the tail of question 3.14 from the previous page (previous_page_last_block was null, but the page plainly opens mid-question). The manganin observation table under 3.17 is deferred as needs_special. The subscripts in ρAl and ρCu are printed as subscripts on the page; Unicode has no subscript A or C, so they are written inline as in the text layer. The text layer's flattened 106, 10–8 and 1022/1023 are written as the real superscripts 10⁶, 10⁻⁸ and 10²²/10²³. 'how will be combine them' in 3.20(b) is the book's own misprint and is kept as printed."
+}

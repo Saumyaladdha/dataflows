@@ -1,0 +1,121 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Solution\n(a) From Eq. (4.12)",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [260, 380, 420, 470],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Here, N = 100; I = 3.2 A, and R = 0.1 m. Hence,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [255, 515, 1020, 635],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The direction is given by the right-hand thumb rule.\n(b) The magnetic moment is given by Eq. (4.24),\nm = N I A = N I π r² = 100 × 3.2 × 3.14 × 10⁻² = 10 A m²\nThe direction is once again given by the right-hand thumb rule.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(c) τ = |m × B| [from Eq. (4.23)]\n= m B sin θ",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Initially, θ = 0. Thus, initial torque τᵢ = 0. Finally, θ = π/2 (or 90°).\nThus, final torque τf = m B = 10 × 2 = 20 N m.\n(d) From Newton’s second law,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [260, 1010, 490, 1095],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where ℐ is the moment of inertia of the coil. From chain rule,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [260, 1170, 535, 1250],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Using this,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [260, 1320, 570, 1360],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Integrating from θ = 0 to θ = π/2,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [255, 1400, 750, 1680],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Example 4.11\n(a) A current-carrying circular loop lies on a smooth horizontal plane. Can a uniform magnetic field be set up in such a manner that the loop turns around itself (i.e., turns about the vertical axis).\n(b) A current-carrying circular loop is located in a uniform external magnetic field. If the loop is free to turn, what is its orientation of stable equilibrium? Show that in this orientation, the flux of",
+      "bold_terms": ["Example 4.11"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "EXAMPLE 4.10",
+    "EXAMPLE 4.11",
+    "127",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with the Solution of Example 4.10, whose statement is on the previous page (previous_page_last_block was null for this page 21, so the continuation is judged from the page itself: the example box continues). Ends mid-sentence in Example 4.11 (b). The vertical side labels 'EXAMPLE 4.10' / 'EXAMPLE 4.11' are margin furniture. The moment of inertia is printed as a script I, written as ℐ (text layer lost it). τf: Unicode has no subscript f, so the printed subscript f is written plain; τᵢ uses the real subscript i. Displayed equations deferred as needs_special."
+}

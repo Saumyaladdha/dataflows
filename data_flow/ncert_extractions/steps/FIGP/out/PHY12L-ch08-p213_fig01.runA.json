@@ -1,0 +1,14 @@
+{"spec": {"title": "Two thin discs set face to face on a common axis, the axis passing through both with an arrow", "width": 345, "height": 185, "draw": [
+{"kind": "curve", "points": [[67, 175], [45.5, 163.9], [29.8, 133.5], [24, 92], [29.8, 50.5], [45.5, 20.1], [67, 9]]},
+{"kind": "line", "from": [67, 175], "to": [82, 175]},
+{"kind": "line", "from": [67, 9], "to": [82, 9]},
+{"kind": "ellipse", "centre": [82, 92], "rx": 43, "ry": 83},
+{"kind": "curve", "points": [[262, 175], [240.5, 163.9], [224.8, 133.5], [219, 92], [224.8, 50.5], [240.5, 20.1], [262, 9]]},
+{"kind": "line", "from": [262, 175], "to": [277, 175]},
+{"kind": "line", "from": [262, 9], "to": [277, 9]},
+{"kind": "ellipse", "centre": [277, 92], "rx": 43, "ry": 83},
+{"kind": "line", "from": [5, 92], "to": [17, 92], "arrow": "end"},
+{"kind": "line", "from": [17, 92], "to": [75, 92]},
+{"kind": "line", "from": [75, 92], "to": [268, 92], "dashed": true},
+{"kind": "line", "from": [268, 92], "to": [340, 92], "arrow": "end"}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "excluded_text": [], "note": "No printed text inside the figure; caption FIGURE 8.5 not drawn. The blue tint of each disc's rim is shown as an outlined crescent (back edge curve), not filled."}

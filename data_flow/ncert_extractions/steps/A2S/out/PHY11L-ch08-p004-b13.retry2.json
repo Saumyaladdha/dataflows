@@ -1,0 +1,77 @@
+{
+  "kind": "table",
+  "header": [
+    "Substance",
+    "Density ρ (kg m-3)",
+    "Young's modulus Y (109N m-2)",
+    "Ultimate strength, σu (106 N m-2)",
+    "Yield strength σy (106 N m-2)"
+  ],
+  "rows": [
+    [
+      "Aluminium",
+      "2710",
+      "70",
+      "110",
+      "95"
+    ],
+    [
+      "Copper",
+      "8890",
+      "110",
+      "400",
+      "200"
+    ],
+    [
+      "Iron (wrought)",
+      "7800-7900",
+      "190",
+      "330",
+      "170"
+    ],
+    [
+      "Steel",
+      "7860",
+      "200",
+      "400",
+      "250"
+    ],
+    [
+      "Glass#",
+      "2190",
+      "65",
+      "50",
+      "—"
+    ],
+    [
+      "Concrete",
+      "2320",
+      "30",
+      "40",
+      "—"
+    ],
+    [
+      "Wood#",
+      "525",
+      "13",
+      "50",
+      "—"
+    ],
+    [
+      "Bone#",
+      "1900",
+      "9.4",
+      "170",
+      "—"
+    ],
+    [
+      "Polystyrene",
+      "1050",
+      "3",
+      "48",
+      "—"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Title printed above the table (inside the target box, fully legible): \"Table 8.1 Young's moduli and yield strenghs of some material\" (misprint 'strenghs' and singular 'material' kept as printed). Header superscripts/subscripts written inline as in the earlier read: Density ρ (kg m^-3), Y (10^9 N m^-2), σ_u (10^6 N m^-2), σ_y (10^6 N m^-2); the Young's modulus header prints no space between '10^9' and 'N'. Footnote printed below the table, inside the box: \"# Substance tested under compression\". Blank yield-strength cells are printed as em dashes. 9 data rows. Prose lines above the title ('are called elastomers.' / 'that for metals Young's moduli are large.') and the page footer '2024-25' are outside the box and excluded."
+}

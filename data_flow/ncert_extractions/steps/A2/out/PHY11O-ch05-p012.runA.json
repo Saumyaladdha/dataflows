@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Answer Figures 5.8(b) and 5.8(c) are known as free-body diagrams. Figure 5.8(b) is the free-body diagram of W and Fig. 5.8(c) is the free-body diagram of point P.",
+      "continues_from_previous": false,
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Consider the equilibrium of the weight W. Clearly,T₂ = 6 × 10 = 60 N.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Consider the equilibrium of the point P under the action of three forces - the tensions T₁ and T₂, and the horizontal force 50 N. The horizontal and vertical components of the resultant force must vanish separately :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [376, 598, 682, 679],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "which gives that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [398, 711, 846, 788],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Note the answer does not depend on the length of the rope (assumed massless) nor on the point at which the horizontal force is applied.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "5.9 COMMON FORCES IN MECHANICS"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "In mechanics, we encounter several kinds of forces. The gravitational force is, of course, pervasive. Every object on the earth experiences the force of gravity due to the earth. Gravity also governs the motion of celestial bodies. The gravitational force can act at a distance without the need of any intervening medium.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "All the other forces common in mechanics are contact forces.* As the name suggests, a contact force on an object arises due to contact with some other object: solid or fluid. When bodies are in contact (e.g. a book resting on a table, a system of rigid bodies connected by rods, hinges and other types of supports), there are mutual contact forces (for each pair of bodies) satisfying the third law. The component of contact force normal to the surfaces in contact is called normal reaction. The component parallel to the surfaces in contact is called friction. Contact forces arise also when solids are in contact with fluids. For example, for a solid immersed in a fluid, there is an upward bouyant force equal to the weight of the fluid displaced. The viscous force, air resistance, etc are also examples of contact forces (Fig. 5.9).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Two other common forces are tension in a string and the force due to spring. When a spring is compressed or extended by an external force, a restoring force is generated. This force is usually proportional to the compression or elongation (for small displacements). The spring force F is written as F = – k x where x is the displacement and k is the force constant. The negative sign denotes that the force is opposite to the displacement from the unstretched state. For an inextensible string, the force constant is very high. The restoring force in a string is called tension. It is customary to use a constant tension T throughout the string. This assumption is true for a string of negligible mass.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "In Chapter 1, we learnt that there are four fundamental forces in nature. Of these, the weak and strong forces appear in domains that do not concern us here. Only the gravitational and electrical forces are relevant in the context of mechanics. The different contact forces of mechanics mentioned above fundamentally arise from electrical forces. This may seem surprising",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [344, 1418, 1593, 1800],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig. 5.9 Some examples of contact forces in mechanics.",
+      "bold_terms": ["Fig. 5.9"],
+      "italic_terms": ["Some examples of contact forces in mechanics."]
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "* We are not considering, for simplicity, charged and magnetic bodies. For these, besides gravity, there are electrical and magnetic non-contact forces.",
+      "bold_terms": [],
+      "italic_terms": ["We are not considering, for simplicity, charged and magnetic bodies. For these, besides gravity, there are electrical and magnetic non-contact forces."]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "100",
+    "2022-23"
+  ],
+  "note": "Last column prose (block 12) ends mid-sentence ('This may seem surprising') and continues on the next page; the figure, its caption and the footnote are set below both columns. The page opens with a new 'Answer' paragraph, so it does not continue from the previous page (previous_page_last_block was null). Block 15 is the page's footnote attached to 'contact forces.*' in block 10. Reprint stamp on this page is 2022-23."
+}

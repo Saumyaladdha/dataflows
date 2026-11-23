@@ -1,0 +1,114 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the slower one and so there is more of the lighter molecule (enrichment) outside the porous cylinder (Fig. 13.5). The method is not very efficient and has to be repeated several times for sufficient enrichment.].",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "When gases diffuse, their rate of diffusion is inversely proportional to square root of the masses (see Exercise 13.12 ). Can you guess the explanation from the above answer?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [366, 560, 727, 1088],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 13.5 Molecules going through a porous wall."
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 13.7 (a) When a molecule (or an elastic ball) hits a ( massive) wall, it rebounds with the same speed. When a ball hits a massive bat held firmly, the same thing happens. However, when the bat is moving towards the ball, the ball rebounds with a different speed. Does the ball move faster or slower? (Ch.6 will refresh your memory on elastic collisions.)\n(b) When gas in a cylinder is compressed by pushing in a piston, its temperature rises. Guess at an explanation of this in terms of kinetic theory using (a) above.\n(c) What happens when a compressed gas pushes a piston out and expands. What would you observe ?\n(d) Sachin Tendulkar used a heavy cricket bat while playing. Did it help him in anyway ?",
+      "bold_terms": ["Example 13.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Answer (a) Let the speed of the ball be u relative to the wicket behind the bat. If the bat is moving towards the ball with a speed V relative to the wicket, then the relative speed of the ball to bat is V + u towards the bat. When the ball rebounds (after hitting the massive bat) its speed, relative to bat, is V + u moving away from the bat. So relative to the wicket the speed of the rebounding ball is V + (V + u) = 2V + u, moving away from the wicket. So the ball speeds up after the collision with the bat. The rebound speed will be less than u if the bat is not massive. For a molecule this would imply an increase in temperature.",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "You should be able to answer (b) (c) and (d) based on the answer to (a).\n(Hint: Note the correspondence, piston→ bat, cylinder → wicket, molecule → ball.)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "13.5 LAW OF EQUIPARTITION OF ENERGY"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The kinetic energy of a single molecule is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 849, 1560, 921],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "For a gas in thermal equilibrium at temperature T the average value of energy denoted by < εₜ > is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [925, 1049, 1560, 1127],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Since there is no preferred direction, Eq. (13.23) implies",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [925, 1204, 1560, 1388],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "A molecule free to move in space needs three coordinates to specify its location. If it is constrained to move in a plane it needs two; and if constrained to move along a line, it needs just one coordinate to locate it. This can also be expressed in another way. We say that it has one degree of freedom for motion in a line, two for motion in a plane and three for motion in space. Motion of a body as a whole from one point to another is called translation. Thus, a molecule free to move in space has three translational degrees of freedom. Each translational degree of freedom contributes a term that contains square of some variable of motion, e.g., ½ mvₓ² and similar terms in v_y and v_z. In, Eq. (13.24) we see that in thermal equilibrium, the average of each such term is ½ k_BT .",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "332",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence (tail of the previous example's answer), so block 1 continues from the previous page even though previous_page_last_block is null. Reprint stamp on this page is 2022-23. Text layer's 'à' in the Hint line is a garbled arrow; the image prints →, written as such. Subscripts y, z and B have no Unicode subscript form, written as v_y, v_z, k_B. Equations 13.22-13.24 deferred to A2S. Bbox values are in original-image pixels (1706x2219)."
+}

@@ -1,0 +1,98 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "10.6.1 Surface Energy"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "A liquid stays together because of attraction between molecules. Consider a molecule well inside a liquid. The intermolecular distances are such that it is attracted to all the surrounding molecules [Fig. 10.16(a)]. This attraction results in a negative potential energy for the molecule, which depends on the number and distribution of molecules around the chosen one. But the average potential energy of all the molecules is the same. This is supported by the fact that to take a collection of such molecules (the liquid)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "and to disperse them far away from each other in order to evaporate or vaporise, the heat of evaporation required is quite large. For water it is of the order of 40 kJ/mol.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        146,
+        717,
+        1473,
+        1131
+      ],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "Fig. 10.16 Schematic picture of molecules in a liquid, at the surface and balance of forces. (a) Molecule inside a liquid. Forces on a molecule due to others are shown. Direction of arrows indicates attraction of repulsion. (b) Same, for a molecule at a surface. (c) Balance of attractive (AI and repulsive (R) forces."
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Let us consider a molecule near the surface Fig. 10.16(b). Only lower half side of it is surrounded by liquid molecules. There is some negative potential energy due to these, but obviously it is less than that of a molecule in bulk, i.e., the one fully inside. Approximately it is half of the latter. Thus, molecules on a liquid surface have some extra energy in comparison to molecules in the interior. A liquid, thus, tends to have the least surface area which external conditions permit. Increasing surface area requires energy. Most surface phenomenon can be understood in",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "terms of this fact. What is the energy required for having a molecule at the surface? As mentioned above, roughly it is half the energy required to remove it entirely from the liquid i.e., half the heat of evaporation.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Finally, what is a surface? Since a liquid consists of molecules moving about, there cannot be a perfectly sharp surface. The density of the liquid molecules drops rapidly to zero around z = 0 as we move along the direction indicated Fig 10.16 (c) in a distance of the order of a few molecular sizes.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "10.6.2 Surface Energy and Surface Tension"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "As we have discussed that an extra energy is associated with surface of liquids, the creation of more surface (spreading of surface) keeping other things like volume fixed requires additional energy. To appreciate this, consider a horizontal liquid film ending in bar free to slide over parallel guides Fig (10.17).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        834,
+        1602,
+        1467,
+        1854
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "Fig. 10.17 Stretching a film. (a) A film in equilibrium; (b) The film stretched an extra distance."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "265",
+    "2022-23"
+  ],
+  "note": "Two-column page with full-width Fig. 10.16 in the middle; reading order is left column above and below the figure, then right column above and below it. The 10.6.1 paragraph is interrupted by the figure mid-sentence ('(the liquid)' / 'and to disperse'), and the paragraph ending the left column continues mid-sentence at the top of the right column ('surface phenomenon can be understood in' / 'terms of this fact.'); each is split into two consecutive blocks (n=2/3 and n=6/7) at the physical break because the text layer stores the halves separately; the halves belong to one paragraph. previous_page_last_block is null, so the opening 10.6.1 heading is treated as not continuing. Caption misprints ('attraction of repulsion', '(AI and repulsive') kept as printed."
+}

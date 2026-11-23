@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "THE DROWNING CHILD, LIFEGUARD AND SNELL’S LAW\nConsider a rectangular swimming pool PQSR; see figure here. A lifeguard sitting at G outside the pool notices a child drowning at a point C. The guard wants to reach the child in the shortest possible time. Let SR be the side of the pool between G and C. Should he/she take a straight line path GAC between G and C or GBC in which the path BC in water would be the shortest, or some other path GXC? The guard knows that his/her running speed v₁ on ground is higher than his/her swimming speed v₂.\nSuppose the guard enters water at X. Let GX =l₁ and XC =l₂. Then the time taken to reach from G to C would be",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [994, 508, 1447, 929],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 837, 421, 918],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "To make this time minimum, one has to differentiate it (with respect to the coordinate of X) and find the point X when t is a minimum. On doing all this algebra (which we skip here), we find that the guard should enter water at a point where Snell’s law is satisfied. To understand this, draw a perpendicular LM to side SR at X. Let ∠GXM = i and ∠CXL = r. Then it can be seen that t is minimum when",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 1150, 416, 1231],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "In the case of light v₁/v₂, the ratio of the velocity of light in vacuum to that in the medium, is the refractive index n of the medium.\nIn short, whether it is a wave or a particle or a human being, whenever two mediums and two velocities are involved, one must follow Snell’s law if one wants to take the shortest time.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "9.4 TOTAL INTERNAL REFLECTION"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "When light travels from an optically denser medium to a rarer medium at the interface, it is partly reflected back into the same medium and partly refracted to the second medium. This reflection is called the internal reflection.",
+      "bold_terms": [],
+      "italic_terms": ["internal reflection"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "When a ray of light enters from a denser medium to a rarer medium, it bends away from the normal, for example, the ray AO₁ B in Fig. 9.12. The incident ray AO₁ is partially reflected (O₁C) and partially transmitted (O₁B) or refracted, the angle of refraction (r) being larger than the angle of incidence (i). As the angle of incidence increases, so does the angle of refraction, till for the ray AO₃, the angle of refraction is π/2. The refracted ray is bent so much away from the normal that it grazes the surface at the interface between the two media. This is shown by the ray AO₃ D in Fig. 9.12. If the angle of incidence is increased still further (e.g., the ray AO₄), refraction is not possible, and the incident ray is totally reflected.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "319",
+    "2022-23"
+  ],
+  "note": "Page opens with the boxed feature 'The drowning child, lifeguard and Snell's law' (printed above section 9.4 although the text layer stores it after); box split around its figure (pool PQSR diagram) and two displayed equations (t = l1/v1 + l2/v2 and sin i/sin r = v1/v2), which are deferred as needs_special. Single-letter italic symbols (t, i, r, n) are not listed as italic terms. Diagonal 'not to be republished' watermark ignored."
+}

@@ -1,0 +1,90 @@
+{
+  "chapter": "PHY12-CH07",
+  "subtopics": [
+    {
+      "n": 1,
+      "name": "Introduction to alternating current",
+      "from_heading": "7.1",
+      "passages": ["PHY12O-CH07-P01", "PHY12O-CH07-P02", "PHY12O-CH07-P03", "PHY12O-CH07-P06", "PHY12O-CH07-P14"]
+    },
+    {
+      "n": 2,
+      "name": "AC voltage applied to a resistor",
+      "from_heading": "7.2",
+      "passages": ["PHY12O-CH07-P04", "PHY12O-CH07-P05", "PHY12O-CH07-P07", "PHY12O-CH07-P08", "PHY12O-CH07-P09", "PHY12O-CH07-P10", "PHY12O-CH07-P11", "PHY12O-CH07-P138"]
+    },
+    {
+      "n": 3,
+      "name": "Average power and rms (effective) values of current and voltage",
+      "from_heading": "7.2",
+      "passages": ["PHY12O-CH07-P12", "PHY12O-CH07-P13", "PHY12O-CH07-P15", "PHY12O-CH07-P16", "PHY12O-CH07-P17", "PHY12O-CH07-P18", "PHY12O-CH07-P19", "PHY12O-CH07-P20", "PHY12O-CH07-P21", "PHY12O-CH07-P22", "PHY12O-CH07-P23", "PHY12O-CH07-P24", "PHY12O-CH07-P25", "PHY12O-CH07-P26", "PHY12O-CH07-P138", "PHY12O-CH07-P139", "PHY12O-CH07-P145", "PHY12O-CH07-P148", "PHY12O-CH07-P149"]
+    },
+    {
+      "n": 4,
+      "name": "Representation of AC current and voltage by rotating vectors (phasors)",
+      "from_heading": "7.3",
+      "passages": ["PHY12O-CH07-P27", "PHY12O-CH07-P28", "PHY12O-CH07-P29", "PHY12O-CH07-P30", "PHY12O-CH07-P34", "PHY12O-CH07-P147"]
+    },
+    {
+      "n": 5,
+      "name": "AC voltage applied to an inductor: inductive reactance",
+      "from_heading": "7.4",
+      "passages": ["PHY12O-CH07-P31", "PHY12O-CH07-P32", "PHY12O-CH07-P33", "PHY12O-CH07-P35", "PHY12O-CH07-P36", "PHY12O-CH07-P37", "PHY12O-CH07-P38", "PHY12O-CH07-P39", "PHY12O-CH07-P40", "PHY12O-CH07-P41", "PHY12O-CH07-P54", "PHY12O-CH07-P55", "PHY12O-CH07-P139", "PHY12O-CH07-P150", "PHY12O-CH07-P152", "PHY12O-CH07-P162"]
+    },
+    {
+      "n": 6,
+      "name": "AC voltage applied to a capacitor: capacitive reactance",
+      "from_heading": "7.5",
+      "passages": ["PHY12O-CH07-P42", "PHY12O-CH07-P43", "PHY12O-CH07-P44", "PHY12O-CH07-P45", "PHY12O-CH07-P46", "PHY12O-CH07-P47", "PHY12O-CH07-P48", "PHY12O-CH07-P49", "PHY12O-CH07-P50", "PHY12O-CH07-P51", "PHY12O-CH07-P52", "PHY12O-CH07-P53", "PHY12O-CH07-P140", "PHY12O-CH07-P151", "PHY12O-CH07-P152", "PHY12O-CH07-P164"]
+    },
+    {
+      "n": 7,
+      "name": "Series LCR circuit: phasor-diagram solution, impedance and phase angle",
+      "from_heading": "7.6.1",
+      "passages": ["PHY12O-CH07-P56", "PHY12O-CH07-P57", "PHY12O-CH07-P58", "PHY12O-CH07-P59", "PHY12O-CH07-P60", "PHY12O-CH07-P61", "PHY12O-CH07-P62", "PHY12O-CH07-P63", "PHY12O-CH07-P64", "PHY12O-CH07-P65", "PHY12O-CH07-P66", "PHY12O-CH07-P67", "PHY12O-CH07-P68", "PHY12O-CH07-P69", "PHY12O-CH07-P70", "PHY12O-CH07-P71", "PHY12O-CH07-P72", "PHY12O-CH07-P73", "PHY12O-CH07-P74", "PHY12O-CH07-P75", "PHY12O-CH07-P76", "PHY12O-CH07-P77", "PHY12O-CH07-P99", "PHY12O-CH07-P140", "PHY12O-CH07-P146", "PHY12O-CH07-P161", "PHY12O-CH07-P162", "PHY12O-CH07-P163", "PHY12O-CH07-P164", "PHY12O-CH07-P166", "PHY12O-CH07-P170"]
+    },
+    {
+      "n": 8,
+      "name": "Series LCR circuit: analytical solution",
+      "from_heading": "7.6.2",
+      "passages": ["PHY12O-CH07-P78", "PHY12O-CH07-P79", "PHY12O-CH07-P80", "PHY12O-CH07-P81", "PHY12O-CH07-P82", "PHY12O-CH07-P83", "PHY12O-CH07-P84", "PHY12O-CH07-P85"]
+    },
+    {
+      "n": 9,
+      "name": "Resonance in a series LCR circuit",
+      "from_heading": "7.6.3",
+      "passages": ["PHY12O-CH07-P86", "PHY12O-CH07-P87", "PHY12O-CH07-P88", "PHY12O-CH07-P89", "PHY12O-CH07-P90", "PHY12O-CH07-P91", "PHY12O-CH07-P92", "PHY12O-CH07-P107", "PHY12O-CH07-P108", "PHY12O-CH07-P153", "PHY12O-CH07-P156", "PHY12O-CH07-P157", "PHY12O-CH07-P158", "PHY12O-CH07-P159", "PHY12O-CH07-P165", "PHY12O-CH07-P168"]
+    },
+    {
+      "n": 10,
+      "name": "Sharpness of resonance, bandwidth and quality factor",
+      "from_heading": "7.6.3",
+      "passages": ["PHY12O-CH07-P93", "PHY12O-CH07-P94", "PHY12O-CH07-P95", "PHY12O-CH07-P96", "PHY12O-CH07-P97", "PHY12O-CH07-P98", "PHY12O-CH07-P153", "PHY12O-CH07-P169"]
+    },
+    {
+      "n": 11,
+      "name": "Power in AC circuit: the power factor and wattless current",
+      "from_heading": "7.7",
+      "passages": ["PHY12O-CH07-P100", "PHY12O-CH07-P101", "PHY12O-CH07-P102", "PHY12O-CH07-P103", "PHY12O-CH07-P104", "PHY12O-CH07-P105", "PHY12O-CH07-P106", "PHY12O-CH07-P141", "PHY12O-CH07-P166", "PHY12O-CH07-P167"]
+    },
+    {
+      "n": 12,
+      "name": "LC oscillations",
+      "from_heading": "7.8",
+      "passages": ["PHY12O-CH07-P109", "PHY12O-CH07-P110", "PHY12O-CH07-P111", "PHY12O-CH07-P112", "PHY12O-CH07-P113", "PHY12O-CH07-P114", "PHY12O-CH07-P115", "PHY12O-CH07-P116", "PHY12O-CH07-P117", "PHY12O-CH07-P118", "PHY12O-CH07-P119", "PHY12O-CH07-P120", "PHY12O-CH07-P124", "PHY12O-CH07-P125", "PHY12O-CH07-P142", "PHY12O-CH07-P154", "PHY12O-CH07-P155", "PHY12O-CH07-P160"]
+    },
+    {
+      "n": 13,
+      "name": "Analogy between forced damped oscillator and driven LCR circuit",
+      "from_heading": "7.8",
+      "passages": ["PHY12O-CH07-P121", "PHY12O-CH07-P122", "PHY12O-CH07-P123", "PHY12O-CH07-P144"]
+    },
+    {
+      "n": 14,
+      "name": "Transformers",
+      "from_heading": "7.9",
+      "passages": ["PHY12O-CH07-P126", "PHY12O-CH07-P127", "PHY12O-CH07-P128", "PHY12O-CH07-P129", "PHY12O-CH07-P130", "PHY12O-CH07-P131", "PHY12O-CH07-P132", "PHY12O-CH07-P133", "PHY12O-CH07-P134", "PHY12O-CH07-P135", "PHY12O-CH07-P136", "PHY12O-CH07-P137", "PHY12O-CH07-P143", "PHY12O-CH07-P171", "PHY12O-CH07-P172", "PHY12O-CH07-P173", "PHY12O-CH07-P174", "PHY12O-CH07-P175"]
+    }
+  ],
+  "note": "Input chapter id is PHY12-CH07 but passage ids carry the PHY12O-CH07 prefix; ids copied as given. Box-headed 'Two different phenomena, same mathematical treatment' given its own subtopic. P175 is the bare 'ADDITIONAL EXERCISES' header, placed with the last subtopic. Biographical boxes P06 (Tesla) and P14 (Westinghouse) placed with the introduction. Several near-empty passages (P11, P17, P18, P114, P137) assigned to the subtopic of the surrounding text."
+}

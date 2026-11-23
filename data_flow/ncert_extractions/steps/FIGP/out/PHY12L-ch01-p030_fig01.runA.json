@@ -1,0 +1,27 @@
+{
+  "spec": {
+    "title": "A cylinder with its axis along a uniform field E; faces 1 and 2, curved surface 3",
+    "width": 503,
+    "height": 168,
+    "draw": [
+      {"kind": "ellipse", "centre": [100, 66], "rx": 27, "ry": 55},
+      {"kind": "ellipse", "centre": [393, 66], "rx": 27, "ry": 55},
+      {"kind": "line", "from": [100, 121], "to": [393, 121]},
+      {"kind": "line", "from": [100, 11], "to": [393, 11]},
+      {"kind": "line", "from": [10, 66], "to": [100, 66]},
+      {"kind": "line", "from": [100, 66], "to": [393, 66], "dashed": true},
+      {"kind": "line", "from": [393, 66], "to": [472, 66], "arrow": "end"},
+      {"kind": "line", "from": [425, 148], "to": [470, 148], "arrow": "end"},
+      {"kind": "label", "text": "3", "at": [245, 138]},
+      {"kind": "label", "text": "1", "at": [103, 50]},
+      {"kind": "label", "text": "2", "at": [394, 50]},
+      {"kind": "label", "text": "E", "at": [484, 148]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Cylinder drawn as line art (two end ellipses, top and bottom edges, dashed axis); the blue shading is decorative and not reproduced. printed_text is empty, so labels 1, 2, 3 and E may be outlined art in the PDF. E is printed bold upright."
+}

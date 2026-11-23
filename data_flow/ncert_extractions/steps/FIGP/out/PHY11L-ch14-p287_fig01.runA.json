@@ -1,0 +1,62 @@
+{
+  "spec": {
+    "title": "Two equal and opposite pulses on a string at t = 0, 1, 2, 3, 4 s",
+    "width": 424,
+    "height": 633,
+    "draw": [
+      {"kind": "line", "from": [17, 571], "to": [52, 571]},
+      {"kind": "curve", "points": [[52.0, 571.0], [60.2, 573.6], [68.5, 580.0], [76.8, 586.4], [85.0, 589.0], [93.2, 586.4], [101.5, 580.0], [109.8, 573.6], [118.0, 571.0]]},
+      {"kind": "line", "from": [118, 571], "to": [196, 571]},
+      {"kind": "curve", "points": [[196.0, 571.0], [205.0, 567.8], [214.0, 560.0], [223.0, 552.2], [232.0, 549.0], [241.0, 552.2], [250.0, 560.0], [259.0, 567.8], [268.0, 571.0]]},
+      {"kind": "line", "from": [268, 571], "to": [408, 571]},
+      {"kind": "line", "from": [17, 451.5], "to": [55, 451.5]},
+      {"kind": "curve", "points": [[55.0, 451.5], [62.9, 454.1], [70.8, 460.2], [78.6, 466.4], [86.5, 469.0], [94.4, 466.4], [102.2, 460.2], [110.1, 454.1], [118.0, 451.5]]},
+      {"kind": "curve", "points": [[118.0, 451.5], [125.9, 448.9], [133.8, 442.8], [141.6, 436.6], [149.5, 434.0], [157.4, 436.6], [165.2, 442.8], [173.1, 448.9], [181.0, 451.5]]},
+      {"kind": "line", "from": [181, 451.5], "to": [408, 451.5]},
+      {"kind": "line", "from": [17, 316.5], "to": [408, 316.5]},
+      {"kind": "ellipse", "centre": [213.5, 317], "rx": 51, "ry": 27, "dashed": true},
+      {"kind": "line", "from": [17, 160.5], "to": [55, 160.5]},
+      {"kind": "curve", "points": [[55.0, 160.5], [63.0, 157.9], [71.0, 151.8], [79.0, 145.6], [87.0, 143.0], [95.0, 145.6], [103.0, 151.8], [111.0, 157.9], [119.0, 160.5]]},
+      {"kind": "curve", "points": [[119.0, 160.5], [126.8, 163.1], [134.5, 169.2], [142.2, 175.4], [150.0, 178.0], [157.8, 175.4], [165.5, 169.2], [173.2, 163.1], [181.0, 160.5]]},
+      {"kind": "line", "from": [181, 160.5], "to": [408, 160.5]},
+      {"kind": "line", "from": [17, 35.5], "to": [54, 35.5]},
+      {"kind": "curve", "points": [[54.0, 35.5], [61.9, 32.9], [69.8, 26.8], [77.6, 20.6], [85.5, 18.0], [93.4, 20.6], [101.2, 26.8], [109.1, 32.9], [117.0, 35.5]]},
+      {"kind": "line", "from": [117, 35.5], "to": [196, 35.5]},
+      {"kind": "curve", "points": [[196.0, 35.5], [204.4, 38.2], [212.8, 44.8], [221.1, 51.3], [229.5, 54.0], [237.9, 51.3], [246.2, 44.8], [254.6, 38.2], [263.0, 35.5]]},
+      {"kind": "line", "from": [263, 35.5], "to": [408, 35.5]},
+
+      {"kind": "label", "text": "t", "italic": true, "at": [349, 614]},
+      {"kind": "label", "text": "= 0 s", "at": [382, 614]},
+      {"kind": "label", "text": "(a)", "at": [393, 590]},
+      {"kind": "label", "text": "0", "at": [43, 551]},
+      {"kind": "label", "text": "1", "at": [77, 549]},
+      {"kind": "label", "text": "2", "at": [108, 551]},
+      {"kind": "label", "text": "3", "at": [142, 551]},
+      {"kind": "label", "text": "4", "at": [175, 551]},
+      {"kind": "label", "text": "5", "at": [227, 577]},
+      {"kind": "label", "text": "6", "at": [265, 551]},
+
+      {"kind": "label", "text": "t", "italic": true, "at": [349, 497]},
+      {"kind": "label", "text": "= 1 s", "at": [382, 497]},
+      {"kind": "label", "text": "(b)", "at": [393, 472]},
+
+      {"kind": "label", "text": "t", "italic": true, "at": [349, 362]},
+      {"kind": "label", "text": "= 2 s", "at": [382, 362]},
+      {"kind": "label", "text": "(c)", "at": [393, 337]},
+
+      {"kind": "label", "text": "t", "italic": true, "at": [349, 208]},
+      {"kind": "label", "text": "= 3 s", "at": [382, 208]},
+      {"kind": "label", "text": "(d)", "at": [393, 183]},
+
+      {"kind": "label", "text": "t", "italic": true, "at": [349, 82]},
+      {"kind": "label", "text": "= 4 s", "at": [382, 82]},
+      {"kind": "label", "text": "(r)", "at": [394, 61]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Five panels of a string carrying two equal and opposite pulses. The printed rope is drawn as a hatched band; redrawn as a single line through its centre. Panel (e) is printed as '(r)' in the book (misprint), copied as printed."
+}

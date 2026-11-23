@@ -1,0 +1,10 @@
+{
+  "spec": {"width": 1, "height": 1, "draw": []},
+  "out_of_scope": true,
+  "unreadable": [
+    "Panel (a) is built around a drawn right hand (the right-hand rule), which is pictorial art and carries the meaning of the panel.",
+    "Both panels draw the charges as shaded 3-D spheres and the planes/sheets in perspective; panel (b) is a perspective view of a slanted sheet with field lines passing through it.",
+    "printed_text is empty: the labels F, B, v, +q, θ, (a), (b) are not in the PDF text layer (outlined art), so they cannot be drawn as checked labels; a redraw without them would miss what the figure shows."
+  ],
+  "note": "Out of scope per rule 6: the hand in (a) and the shaded spheres/perspective sheet in (b) are pictorial; a partial line redraw would lose the right-hand-rule picture and all labels. Keep the printed crop."
+}

@@ -1,0 +1,51 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "POINTS TO PONDER\n1. The relation connecting Kelvin temperature (T) and the Celsius temperature tc\nT = tc + 273.15\nand the assignment T = 273.16 K for the triple point of water are exact relations (by choice). With this choice, the Celsius temperature of the melting point of water and boiling point of water (both at 1 atm pressure) are very close to, but not exactly equal to 0 °C and 100 °C respectively. In the original Celsius scale, these latter fixed points were exactly at 0 °C and 100 °C (by choice), but now the triple point of water is the preferred choice for the fixed point, because it has a unique temperature.\n2. A liquid in equilibrium with vapour has the same pressure and temperature throughout the system; the two phases in equilibrium differ in their molar volume (i.e. density). This is true for a system with any number of phases in equilibrium.\n3. Heat transfer always involves temperature difference between two systems or two parts of the same system. Any energy transfer that does not involve temperature difference in some way is not heat.\n4. Convection involves flow of matter within a fluid due to unequal temperatures of its parts. A hot bar placed under a running tap loses heat by conduction between the surface of the bar and water and not by convection within water.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["within a fluid"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "10.1 The triple points of neon and carbon dioxide are 24.57 K and 216.55 K respectively. Express these temperatures on the Celsius and Fahrenheit scales."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "10.2 Two absolute scales A and B have triple points of water defined to be 200 A and 350 B. What is the relation between TA and TB ?"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "10.3 The electrical resistance in ohms of a certain thermometer varies with temperature according to the approximate law :\nR = Rₒ [1 + α (T – Tₒ)]\nThe resistance is 101.6 Ω at the triple-point of water 273.16 K, and 165.5 Ω at the normal melting point of lead (600.5 K). What is the temperature when the resistance is 123.4 Ω ?"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "10.4 Answer the following :\n(a) The triple-point of water is a standard fixed point in modern thermometry. Why ? What is wrong in taking the melting point of ice and the boiling point of water as standard fixed points (as was originally done in the Celsius scale) ?\n(b) There were two fixed points in the original Celsius scale as mentioned above which were assigned the number 0 °C and 100 °C respectively. On the absolute scale, one of the fixed points is the triple-point of water, which on the Kelvin absolute scale is assigned the number 273.16 K. What is the other fixed point on this (Kelvin) scale ?\n(c) The absolute temperature (Kelvin scale) T is related to the temperature tc on the Celsius scale by\ntc = T – 273.15\nWhy do we have 273.15 in this relation, and not 273.16 ?\n(d) What is the temperature of the triple-point of water on an absolute scale whose unit interval size is equal to that of the Fahrenheit scale ?"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "10.5 Two ideal gas thermometers A and B use oxygen and hydrogen respectively. The following observations are made :",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "223",
+    "2024-25"
+  ],
+  "note": "Subscripts c (in tc), A and B (in TA, TB) are printed as subscripts but have no Unicode subscript form, so they are kept as plain letters as in the text layer; the subscript o in Rₒ and Tₒ is written with U+2092. Exercise 10.5 ends with 'observations are made :' and its data (a table) continues on the next page. The diagonal 'NCERT not to be republished' watermark is not page text."
+}

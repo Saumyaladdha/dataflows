@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [772, 331, 1268, 650],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.27"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Solution\n(a) Total resistance in the circuit is,",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [634, 792, 1185, 832],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "(b) Resistance of the galvanometer converted to an ammeter is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [634, 876, 1069, 954],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Total resistance in the circuit is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [634, 995, 1290, 1033],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "(c) For the ideal ammeter with zero resistance,\nI = 3/3 = 1.00 A",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 11,
+      "kind": "list",
+      "text": "1. The total force on a charge q moving with velocity v in the presence of magnetic and electric fields B and E, respectively is called the Lorentz force. It is given by the expression:\nF = q (v × B + E)\nThe magnetic force q (v × B) is normal to v and work done by it is zero.\n2. A straight conductor of length l and carrying a steady current I experiences a force F in a uniform external magnetic field B,\nF = I l × B\nwhere |l| = l and the direction of l is given by the direction of the current.\n3. In a uniform magnetic field B, a charge q executes a circular orbit in a plane normal to B. Its frequency of uniform circular motion is called the cyclotron frequency and is given by:",
+      "bold_terms": [],
+      "italic_terms": ["Lorentz force", "cyclotron frequency"]
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [634, 1698, 772, 1770],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "list",
+      "text": "This frequency is independent of the particle’s speed and radius. This fact is exploited in a machine, the cyclotron, which is used to accelerate charged particles.\n4. The Biot-Savart law asserts that the magnetic field dB due to an element dl carrying a steady current I at a point P at a distance r from the current element is:",
+      "bold_terms": [],
+      "italic_terms": ["Biot-Savart"]
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [634, 1979, 832, 2051],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "166",
+    "EXAMPLE 4.13",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but this page opens inside the Example 4.13 box (figure + solution), which began on the previous page, so first block is flagged as continuing. The SUMMARY box runs on past item 4's Biot-Savart equation onto the next page. Line (a)'s 'R_G + 3 = 63 Ω. Hence, I = 3/63 = 0.048 A.' line (b)'s fraction and the line '0.02 Ω + 3 Ω = 3.02 Ω. Hence, I = 3/3.02 = 0.99 A.' are deferred as equations because R_G / r_s subscripts are scrambled in the text layer. Bold single-letter vector symbols (v, B, E, F, l, dB, dl, r) are excluded from bold_terms per the vector-notation rule."
+}

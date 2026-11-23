@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "3.5 ANGIOSPERMS",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Unlike the gymnosperms where the ovules are naked, in the angiosperms or flowering plants, the pollen grains and ovules are developed in specialised structures called flowers. In angiosperms, the seeds are enclosed in fruits. The angiosperms are an exceptionally large group of plants occurring in wide range of habitats. They range in size from the smallest Wolffia to tall trees of Eucalyptus (over 100 metres). They provide us with food, fodder,  fuel, medicines and several other commercially important products. They are divided into two classes : the dicotyledons and the monocotyledons (Figure 3.5). The dicotyledons are characterised by seeds having two cotyledons, reticulate venations in leaves, and tetramerous or pentamerous flowers, i.e., having four or five members in each floral whorls. The monocotyledons on the other hand are characterised by single cotyledonous seeds, parallel venation in leaves, and trimerous flowers having three members in each floral whorls. The male sex organ in a flower is the stamen. Each stamen consists of a slender filament with an anther at the tip. Within the anthers, the pollen mother cell divide by meiosis to produce microspores which matures into pollen grains. The female sex organ in a flower is the pistil. Pistil consists of a swollen ovary at its base, a long slender style and stigma. Inside the ovary, ovules are present. Generally each ovule has a megaspore mother cell that undergoes meiosis to form four haploid megaspores. Three of them degenerate and one divide to form the embryo sac. Each embryo-sac has a three-celled egg apparatus – one egg cell and two synergids, three antipodal cells and two polar nuclei. The polar",
+      "continues_from_previous": false,
+      "continues_on_next": true,
+      "bold_terms": ["flowers", "dicotyledons", "monocotyledons", "egg apparatus", "egg cell", "synergids", "antipodal", "polar nuclei"],
+      "italic_terms": ["Wolffia", "Eucalyptus"]
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [645, 1380, 1415, 1945],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Figure 3.5 Angiosperms : (a) A dicotyledon (b) A monocotyledon"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "40",
+    "BIOLOGY",
+    "2022-23"
+  ],
+  "note": "The paragraph (block n=2) ends mid-sentence ('The polar') and continues on the next page; the figure and its caption sit below it on the page, so last_block_continues_on_next is set true for that prose continuation. Figure panel labels '(a)' and '(b)' are left inside the deferred figure. bbox is in original-image pixels (1700x2186)."
+}

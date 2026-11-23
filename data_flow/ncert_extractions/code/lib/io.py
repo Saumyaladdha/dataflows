@@ -5,6 +5,8 @@ import csv
 import json
 import os
 import tempfile
+import time
+from contextlib import contextmanager
 
 # scripts/lib/io.py -> scripts/lib -> scripts -> project root
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -22,6 +24,55 @@ def ensure_parent(path):
         os.makedirs(d, exist_ok=True)
 
 
+def _replace(tmp_path, path, tries=40):
+    """`os.replace`, retried while Windows refuses it. Five chapters building at once all write
+    the shared registers (`run_log.csv`, `register/counters.json`), and Windows will not rename
+    over a file another process holds open: the swap raised PermissionError mid-check, and
+    PHY11O ch05's A2 check stopped after page 2 with 23 pages unrecorded (2026-11-02)."""
+    for k in range(tries):
+        try:
+            os.replace(tmp_path, path)
+            return
+        except PermissionError:
+            if k == tries - 1:
+                raise
+            time.sleep(0.05 * (k + 1))
+
+
+@contextmanager
+def file_lock(path, timeout=120.0, stale=600.0):
+    """Hold `<path>.lock` while a shared file is read, changed and written back. Chapters build
+    in parallel and every one of them rewrites `ncert/blocks/<BOOK>.jsonl`; without the lock the
+    last writer drops whatever another chapter wrote between its read and its write. A lock
+    older than `stale` seconds is a crashed holder's and is broken."""
+    lock = path + ".lock"
+    ensure_parent(lock)
+    t0 = time.time()
+    while True:
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.write(fd, str(os.getpid()).encode())
+            os.close(fd)
+            break
+        except FileExistsError:
+            try:
+                if time.time() - os.path.getmtime(lock) > stale:
+                    os.remove(lock)
+                    continue
+            except OSError:
+                continue
+            if time.time() - t0 > timeout:
+                raise TimeoutError("lock held: " + lock)
+            time.sleep(0.1)
+    try:
+        yield
+    finally:
+        try:
+            os.remove(lock)
+        except OSError:
+            pass
+
+
 def atomic_write_bytes(path, data: bytes):
     """Write `data` to `path` by writing to a temp file in the same directory and renaming it,
     so a crash mid-write never leaves a half-written file at `path`."""
@@ -33,7 +84,7 @@ def atomic_write_bytes(path, data: bytes):
             f.write(data)
             f.flush()
             os.fsync(f.fileno())
-        os.replace(tmp_path, path)
+        _replace(tmp_path, path)
     except BaseException:
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
@@ -89,7 +140,7 @@ def write_csv(path, rows, fieldnames):
                 writer.writerow(row)
             f.flush()
             os.fsync(f.fileno())
-        os.replace(tmp_path, path)
+        _replace(tmp_path, path)
     except BaseException:
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
@@ -107,10 +158,33 @@ def read_csv(path):
 
 def append_csv_row(path, row, fieldnames):
     """Append one row to a CSV file, writing the header first if the file doesn't exist yet.
-    Rewrites the whole file atomically (CSVs here are small register tables, not logs)."""
-    rows = read_csv(path)
-    rows.append(row)
-    write_csv(path, rows, fieldnames)
+
+    A real append, not read-everything-and-rewrite: with chapters building in parallel, two
+    rewrites racing each other kept only one of their rows, and the rename lost to whichever
+    process had the file open. The whole-file rewrite stays only for a file whose header is not
+    `fieldnames` (a column added since it was written), so old rows are re-keyed once."""
+    header = None
+    if os.path.exists(path):
+        with open(path, "r", newline="", encoding="utf-8") as f:
+            header = next(csv.reader(f), None)
+    if header is not None and header != list(fieldnames):
+        rows = read_csv(path)
+        rows.append(row)
+        write_csv(path, rows, fieldnames)
+        return
+    ensure_parent(path)
+    for k in range(40):
+        try:
+            with open(path, "a", newline="", encoding="utf-8") as f:
+                writer = csv.DictWriter(f, fieldnames=fieldnames)
+                if header is None and f.tell() == 0:
+                    writer.writeheader()
+                writer.writerow(row)
+            return
+        except PermissionError:
+            if k == 39:
+                raise
+            time.sleep(0.05 * (k + 1))
 
 
 if __name__ == "__main__":

@@ -71,6 +71,38 @@ def a2l_figure_boxes(book_chapter):
     return out
 
 
+def _a2_figure_above(doc, pf, page_no, cap, w, h):
+    """A2's figure block standing just above a caption, as page fractions -- or None.
+
+    A2 measures on its 200 dpi page image; the block is the artwork when its foot is within a
+    tenth of the page above the caption's head and it shares the caption's column."""
+    try:
+        import json as _json
+        import join_agent_text
+        cid = f"{doc['book_id']}-ch{doc['chapter']['number']:02d}"
+        path = join_agent_text.best_a2_path(cid, page_no, os.path.join(ROOT, "steps"))
+        if not path:
+            return None
+        with open(path, encoding="utf-8") as fh:
+            blocks = _json.load(fh).get("blocks") or []
+    except Exception:                                                     # noqa: BLE001
+        return None
+    k = 72.0 / 200.0
+    best = None
+    for b in blocks:
+        bb = b.get("bbox")
+        if (b.get("kind") or "").lower() != "figure" or not bb or len(bb) != 4:
+            continue
+        f = [bb[0] * k / w, bb[1] * k / h, bb[2] * k / w, bb[3] * k / h]
+        if not (-0.01 <= cap[1] - f[3] <= 0.10):
+            continue
+        if min(f[2], cap[2]) - max(f[0], cap[0]) <= 0.3 * (cap[2] - cap[0]):
+            continue
+        if best is None or f[3] > best[3]:
+            best = f
+    return [round(v, 4) for v in best] if best else None
+
+
 def crop_chapter(cdir, doc):
     src = os.path.join(ROOT, doc.get("source_pdf") or "")
     if not os.path.exists(src):
@@ -137,6 +169,19 @@ def crop_chapter(cdir, doc):
                 n["figure_box_source"] = "a2l-agent"
         page = pdf[pages[pf]]
         w, h = page.rect.width, page.rect.height
+        # ...OR A2'S OWN FIGURE BLOCK, when A2L measured none: PHY11L ch10 p004's Fig. 10.6
+        # (the copper αV-T graph) had only its caption's box, and the "figure" cropped was the
+        # caption -- the page printed one stray axis line and no graph. A2's figure block just
+        # above the caption, in its column, is the artwork.
+        if (box.get("src") != "a2l-agent" and n["kind"] == "figure"
+                and (n.get("caption") or "").strip()
+                and box["bbox"][3] - box["bbox"][1] < 0.06):
+            fb = _a2_figure_above(doc, pf, pages[pf] + 1, box["bbox"], w, h)
+            if fb:
+                n.setdefault("caption_box", {**box, "page_file": pf})
+                box = {**box, "bbox": fb, "src": "a2-agent"}
+                n["boxes"] = [{**box, "page_file": pf}] + (n.get("boxes") or [])[1:]
+                n["figure_box_source"] = "a2-agent"
         x0, y0, x1, y1 = box["bbox"]
         rect = pymupdf.Rect(max(0, x0 * w - PAD_PT), max(0, y0 * h - PAD_PT),
                             min(w, x1 * w + PAD_PT), min(h, y1 * h + PAD_PT))

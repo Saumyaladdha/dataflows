@@ -1,0 +1,18 @@
+{"spec": {"title": "P-V cycle of two isothermal and two adiabatic processes", "width": 398, "height": 326, "draw": [
+{"kind": "line", "from": [35, 1], "to": [35, 326]},
+{"kind": "line", "from": [17, 276], "to": [17, 314], "arrow": "end"},
+{"kind": "label", "text": "P", "at": [20, 257], "style": "serif"},
+{"kind": "curve", "points": [[75.0, 291.0], [92.4, 282.4], [110.2, 274.2], [128.4, 266.6], [146.9, 259.4], [165.8, 252.7], [184.9, 246.5], [204.3, 240.9], [224.0, 235.8], [243.8, 231.3], [263.7, 227.3]]},
+{"kind": "line", "from": [158, 255.4], "to": [172, 250.7], "arrow": "end"},
+{"kind": "curve", "points": [[263.5, 226.8], [268.5, 205.3], [275.2, 183.9], [283.7, 162.6], [293.8, 141.7], [305.6, 121.4], [318.8, 101.9], [333.6, 83.4], [349.7, 66.2], [367.2, 50.4], [386.0, 36.2]]},
+{"kind": "line", "from": [301, 129.3], "to": [309, 115.7], "arrow": "end"},
+{"kind": "curve", "points": [[385.5, 35.9], [363.5, 36.5], [341.4, 37.8], [319.2, 39.9], [297.1, 42.8], [275.1, 46.3], [253.2, 50.5], [231.5, 55.5], [210.0, 61.0], [188.8, 67.3], [167.9, 74.1]]},
+{"kind": "line", "from": [272, 45.5], "to": [260, 47.8], "arrow": "end"},
+{"kind": "curve", "points": [[168.3, 74.2], [150.6, 94.5], [134.8, 114.5], [120.9, 134.5], [108.8, 154.7], [98.5, 175.2], [90.2, 196.3]]},
+{"kind": "curve", "points": [[90.2, 196.3], [83.7, 218.2], [79.0, 241.1], [76.2, 265.1], [75.3, 290.5]]},
+{"kind": "line", "from": [122, 132.4], "to": [114, 145.6], "arrow": "end"},
+{"kind": "label", "text": "Isothermal", "at": [178, 271], "style": "serif"},
+{"kind": "label", "text": "Adiabatic", "at": [325, 136], "style": "serif"},
+{"kind": "label", "text": "Adiabatic", "at": [88, 141], "style": "serif"},
+{"kind": "label", "text": "Isothermal", "at": [262, 33], "style": "serif"}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "excluded_text": [], "note": "Curves now use the exact Bezier geometry read from the PDF (control points mapped to the 398 x 326 crop, y flipped), so they lie on the print. The geometry check still fails, and the cause looks like the checker, not the spec: (1) the vertical P axis and the shaft of the small arrow by P are in the printed image but missing from the PDF vector layer, so drawing them counts as 'not on the print'; (2) P, Isothermal and Adiabatic are outlined glyphs with no text layer (printed_text is empty), so the labels cannot anchor the alignment; (3) in probes, straight chords between the curve end points scored higher than the exact curves, which suggests the checker reads each Bezier 'c' segment as a straight line. The labels are printed rotated along the curves and are drawn upright in the same places. Arrowheads on the curves are short arrowed segments in the direction of the cycle."}

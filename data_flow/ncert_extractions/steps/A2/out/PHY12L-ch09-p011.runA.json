@@ -1,0 +1,93 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Shine the beam from below the beaker such that it strikes at the upper water surface at the other end. Do you find that it undergoes partial reflection (which is seen as a spot on the table below) and partial refraction [which comes out in the air and is seen as a spot on the roof; Fig. 9.12(a)]? Now direct the laser beam from one side of the beaker such that it strikes the upper surface of water more obliquely [Fig. 9.12(b)]. Adjust the direction of laser beam until you find the angle for which the refraction above the water surface is totally absent and the beam is totally reflected back to water. This is total internal reflection at its simplest.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Pour this water in a long test tube and shine the laser light from top, as shown in Fig. 9.12(c). Adjust the direction of the laser beam such that it is totally internally reflected every time it strikes the walls of the tube. This is similar to what happens in optical fibres.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Take care not to look into the laser beam directly and not to point it at anybody’s face.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1165, 280, 1435, 1040],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.12 Observing total internal reflection in water with a laser beam (refraction due to glass of beaker neglected being very thin)."
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "9.4.1 Total internal reflection in nature and its technological applications"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(i) Prism: Prisms designed to bend light by 90° or by 180° make use of total internal reflection [Fig. 9.13(a) and (b)]. Such a prism is also used to invert images without changing their size [Fig. 9.13(c)].\nIn the first two cases, the critical angle i_c for the material of the prism must be less than 45°. We see from Table 9.1 that this is true for both crown glass and dense flint glass.",
+      "bold_terms": [],
+      "italic_terms": ["Prism"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(ii) Optical fibres: Nowadays optical fibres are extensively used for transmitting audio and video signals through long distances. Optical fibres too make use of the phenomenon of total internal reflection. Optical fibres are fabricated with high quality composite glass/quartz fibres. Each fibre consists of a core and cladding. The refractive index of the material of the core is higher than that of the cladding.",
+      "bold_terms": [],
+      "italic_terms": ["Optical fibres"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "When a signal in the form of light is directed at one end of the fibre at a suitable angle, it undergoes repeated total internal reflections along the length of the fibre and finally comes out at the other end (Fig. 9.14). Since light undergoes total internal reflection at each stage, there is no appreciable loss in the intensity of the light signal. Optical fibres are fabricated such that light reflected at one side of inner surface strikes the other at an angle larger than the critical angle. Even if the fibre is bent, light can easily travel along its length. Thus, an optical fibre can be used to act as an optical pipe.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "A bundle of optical fibres can be put to several uses. Optical fibres are extensively used for transmitting and receiving",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [750, 1285, 1450, 1870],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.13 Prisms designed to bend rays by 90° and 180° or to invert image without changing its size make use of total internal reflection."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "231",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with a new indented paragraph (previous_page_last_block is null), so no continuation flagged. Page ends mid-sentence ('transmitting and receiving'). Degree signs are missing in the rendered image but present in the text layer; written as 90°, 180°, 45°. The critical angle symbol i with subscript c has no Unicode subscript-c character, written as i_c. Figure 9.12 (beaker/test-tube sketches) and Figure 9.13 (prisms, with 45°/90° labels) deferred to special transcription; their captions are separate figure_caption blocks."
+}

@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [215, 302, 638, 770], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "FIGURE 4.5 Circular motion"},
+    {"n": 3, "kind": "paragraph", "text": "of a charge in a magnetic field, the magnetic force is perpendicular to the velocity of the particle. So no work is done and no change in the magnitude of the velocity is produced (though the direction of momentum may be changed). [Notice that this is unlike the force due to an electric field, qE, which can have a component parallel (or antiparallel) to motion and thus can transfer energy in addition to momentum.]", "continues_from_previous": true, "bold_terms": [], "italic_terms": ["can"]},
+    {"n": 4, "kind": "paragraph", "text": "We shall consider motion of a charged particle in a uniform magnetic field. First consider the case of v perpendicular to B. The perpendicular force, q v × B, acts as a centripetal force and produces a circular motion perpendicular to the magnetic field. The particle will describe a circle if v and B are perpendicular to each other (Fig. 4.5).", "bold_terms": [], "italic_terms": ["uniform", "The particle will describe a circle if v and B are perpendicular to each other"]},
+    {"n": 5, "kind": "paragraph", "text": "If velocity has a component along B, this component remains unchanged as the motion along the magnetic field will not be affected by the magnetic field. The motion in a plane perpendicular to B is as before a circular one, thereby producing a helical motion (Fig. 4.6).", "bold_terms": [], "italic_terms": ["helical motion"]},
+    {"n": 6, "kind": "figure", "needs_special": true, "bbox": [215, 864, 836, 1463], "text": ""},
+    {"n": 7, "kind": "figure_caption", "text": "FIGURE 4.6 Helical motion"},
+    {"n": 8, "kind": "paragraph", "text": "You have already learnt in earlier classes (See Class XI, Chapter 4) that if r is the radius of the circular path of a particle, then a force of m v² / r, acts perpendicular to the path towards the centre of the circle, and is called the centripetal force. If the velocity v is perpendicular to the magnetic field B, the magnetic force is perpendicular to both v and B and acts like a centripetal force. It has a magnitude q v B. Equating the two expressions for centripetal force,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [930, 1375, 1320, 1419], "text": ""},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [930, 1425, 1531, 1469], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "for the radius of the circle described by the charged particle. The larger the momentum, the larger is the radius and bigger the circle described. If ω is the angular frequency, then v = ω r. So,", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [528, 1617, 1531, 1659], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "which is independent of the velocity or energy . Here ν is the frequency of rotation. The independence of ν from energy has important application in the design of a cyclotron (see Section 4.4.2).", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "The time taken for one revolution is T= 2π/ω ≡ 1/ν. If there is a component of the velocity parallel to the magnetic field (denoted by v||), it will make the particle move along the field and the path of the particle would be a helical one (Fig. 4.6). The distance moved along the magnetic field in one rotation is called pitch p. Using Eq. [4.6 (a)], we have", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [528, 1947, 1531, 1991], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "The radius of the circular component of motion is called the radius of the helix.", "bold_terms": [], "italic_terms": ["radius", "helix"]}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["Physics", "138", "2022-23"],
+  "note": "Page opens mid-sentence (\"of a charge in a magnetic field...\") although previous_page_last_block is null, so the first prose block is marked as continuing. Displayed equations (m v²/r = q v B, which gives; (4.5); [4.6(a)]; [4.6(b)]) deferred to the special transcriber. v|| is printed as v with a subscript double bar."
+}

@@ -1,0 +1,62 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [598, 220, 808, 300],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The time taken to reach this height is :",
+      "bold_terms": [],
+      "italic_terms": ["time"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [558, 338, 716, 407],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The horizontal distance travelled by a projectile from its initial position to the position it passes y = 0 during its fall is called the range, R of the projectile.  It is :",
+      "bold_terms": [],
+      "italic_terms": ["range"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [558, 486, 732, 560],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "17. When an object follows a circular path at constant speed, the motion of the object is called uniform circular motion. The magnitude of its acceleration is a_c = v² /R. The direction of a_c is always towards the centre of the circle.\nThe angular speed ω, is the rate of change of angular distance. It is related to velocity v by v = ω R. The acceleration is a_c = ω²R.\nIf T is the time period of revolution of the object in circular motion and ν is its frequency, we have ω = 2π ν, v = 2πνR, a_c = 4π²ν²R",
+      "bold_terms": [],
+      "italic_terms": ["uniform circular motion"]
+    },
+    {
+      "n": 7,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [369, 824, 1561, 1908],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "84",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page is the continuation of the chapter-end Summary box (item 16's projectile formulas continue from the previous page, so the page opens mid-box; previous_page_last_block was null, judged from the image). Blocks 1-6 sit inside the Summary box; the closing table of physical quantities (block 7) is part of the summary and ends with a closed border on this page. The subscript c in the centripetal acceleration symbol has no Unicode subscript letter, so it is written a_c (text layer flattens it to 'ac')."
+}

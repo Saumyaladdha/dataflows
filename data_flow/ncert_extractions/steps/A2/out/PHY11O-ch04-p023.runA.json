@@ -1,0 +1,91 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "strokes normal to the river current?  How far down the river does he go when he reaches the other bank ?",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "4.14 In a harbour, wind is blowing at the speed of 72 km/h and the flag on the mast of a boat anchored in the harbour flutters along the N-E direction. If the boat starts moving at a speed of 51 km/h to the north, what is the direction of the flag on the mast of the boat ?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "4.15 The ceiling of a long hall is 25 m high.  What is the maximum horizontal distance that a ball thrown with a speed  of 40 m s⁻¹ can go without hitting the ceiling of the hall ?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "4.16 A cricketer can throw a ball to a maximum horizontal distance of 100 m.  How much high above the ground can the cricketer throw the same ball ?"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "4.17 A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with a constant speed.  If the stone makes 14 revolutions in 25 s, what is the magnitude and direction of acceleration of the stone ?"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "4.18 An  aircraft executes  a  horizontal  loop of  radius 1.00 km  with a steady speed of 900 km/h. Compare its centripetal acceleration with the acceleration due to gravity."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "4.19 Read each statement below carefully and state, with reasons, if it is true or false :\n(a) The net acceleration of a particle in circular motion is always along the radius of the circle towards the centre\n(b) The velocity vector of a particle at a point is always along the tangent to the path of the particle at that point\n(c) The acceleration vector of a particle in uniform circular motion averaged over one cycle is a null vector",
+      "italic_terms": ["always", "uniform"]
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "4.20 The position of a particle is given by"
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [530, 940, 935, 995],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "where t is in seconds and the coefficients  have the proper units for r to be in  metres.\n(a) Find the v and a of the particle? (b) What is the magnitude and direction of velocity of the particle at t = 2.0 s ?"
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "4.21 A particle starts from the origin at t = 0 s with a velocity of 10.0 ĵ m/s and moves in the x-y plane with  a constant acceleration of (8.0î + 2.0ĵ) m s⁻². (a) At what time is the x- coordinate of the particle 16 m?  What is the y-coordinate of the particle at that time? (b) What is the speed of the particle at the time ?"
+    },
+    {
+      "n": 12,
+      "kind": "question",
+      "text": "4.22 î and ĵ are unit vectors along x- and y- axis respectively. What is the magnitude and direction of the vectors î + ĵ, and î − ĵ ?  What are the components of a vector A= 2 î + 3ĵ along the directions of î + ĵ and î − ĵ? [You may use graphical method]"
+    },
+    {
+      "n": 13,
+      "kind": "question",
+      "text": "4.23 For any arbitrary motion in space, which of the following relations are true :\n(a) v_average = (1/2) (v (t₁) + v (t₂))\n(b) v_average = [r(t₂) - r(t₁) ] /(t₂ – t₁)\n(c) v (t) = v (0) + a t\n(d) r (t) = r (0) + v (0) t + (1/2) a t²\n(e) a_average =[ v (t₂) - v (t₁ )] /( t₂ – t₁)\n(The ‘average’ stands for average of the quantity over the time interval t₁ to t₂)"
+    },
+    {
+      "n": 14,
+      "kind": "question",
+      "text": "4.24 Read each statement below carefully and state, with reasons and examples, if it is true or false :\nA scalar quantity is one that\n(a) is conserved in a process\n(b) can never take negative values\n(c) must be dimensionless\n(d) does not vary from one point to another in space\n(e) has the same value for observers with different orientations of axes."
+    },
+    {
+      "n": 15,
+      "kind": "question",
+      "text": "4.25 An aircraft is flying at a height of 3400 m above the ground. If the angle subtended at a ground observation point by the aircraft positions 10.0 s apart is 30°, what is the speed of the aircraft ?"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "87",
+    "2022-23"
+  ],
+  "note": "Page is the Exercises section (4.13 tail to 4.25). previous_page_last_block is null although this is page 23, but the page visibly opens mid-question (tail of exercise 4.13), so the first block is marked as continuing. Exercise 4.20's displayed equation (r = 3.0t î − 2.0t² ĵ + 4.0 k̂ m) is deferred as an equation block; the question is split around it into blocks 8 and 10. In 4.23 the word 'average' is printed as a subscript on v and a; Unicode has no subscript form for it, so it is written as v_average / a_average. Bold single-letter vectors (r, v, a, A) and italic scalar symbols (t, x, y) are not recorded as bold/italic terms."
+}

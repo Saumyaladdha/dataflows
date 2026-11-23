@@ -1,0 +1,132 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "placed on the platform) F₂ = PA₂ = F₁A₂/A₁. By changing the force at A₁, the platform can be moved up or down. Thus, the applied force has been increased by a factor of A₂/A₁ and this factor is the mechanical advantage of the device. The example below clarifies it.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [295, 560, 810, 955],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig 10.6 (b) Schematic diagram illustrating the principle behind the hydraulic lift, a device used to lift heavy loads."
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 10.5 Two syringes of different cross-sections (without needles) filled with water are connected with a tightly fitted rubber tube filled with water. Diameters of the smaller piston and larger piston are 1.0 cm and 3.0 cm respectively. (a) Find the force exerted on the larger piston when a force of 10 N is applied to the smaller piston. (b) If the smaller piston is pushed in through 6.0 cm, how much does the larger piston move out?",
+      "bold_terms": ["Example 10.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Answer (a) Since pressure is transmitted undiminished throughout the fluid,",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [295, 1495, 800, 1655],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Archimedes (287–212 B.C.)\nArchimedes was a Greek philosopher, mathematician, scientist and engineer. He invented the catapult and devised a system of pulleys and levers to handle heavy loads. The king of his native city Syracuse, Hiero II, asked him to determine if his gold crown was alloyed with some cheaper metal, such as silver without damaging the crown. The partial loss of weight he experienced while lying in his bathtub suggested a solution to him. According to legend, he ran naked through the streets of Syracuse, exclaiming “Eureka, eureka!”, which means “I have found it, I have found it!”",
+      "bold_terms": ["Archimedes (287–212 B.C.)"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(b) Water is considered to be perfectly incompressible. Volume covered by the movement of smaller piston inwards is equal to volume moved outwards due to the larger piston.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 375, 1490, 585],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Note, atmospheric pressure is common to both pistons and has been ignored.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 10.6 In a car lift compressed air exerts a force F₁ on a small piston having a radius of 5.0 cm. This pressure is transmitted to a second piston of radius 15 cm (Fig 10.7). If the mass of the car to be lifted is 1350 kg, calculate F₁. What is the pressure necessary to accomplish this task? (g = 9.8 ms⁻²).",
+      "bold_terms": ["Example 10.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Answer Since pressure is transmitted undiminished throughout the fluid,",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [925, 1080, 1575, 1250],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The air pressure that will produce this force is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [955, 1345, 1435, 1440],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "This is almost double the atmospheric pressure.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Hydraulic brakes in automobiles also work on the same principle. When we apply a little force on the pedal with our foot the master piston",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "256",
+    "PHYSICS",
+    "2022-23",
+    "◁"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence (\"placed on the platform) ...\"), so the first block is marked as continuing. The two inline stacked fractions in block 1 (F₁A₂ over A₁, and A₂ over A₁) are written in linear form F₁A₂/A₁ and A₂/A₁; the text layer scrambles them. The Archimedes biography box spans the foot of both columns; it is placed after the left column (n=7) so that the right column's final paragraph, which runs on to the next page, is the last block. The portrait of Archimedes inside that box is decorative and was not given a figure block. ◁ is the end-of-example marker glyph."
+}

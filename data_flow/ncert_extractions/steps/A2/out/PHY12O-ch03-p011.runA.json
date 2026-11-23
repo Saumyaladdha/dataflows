@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Resistors in the higher range are made mostly from carbon. Carbon resistors are compact, inexpensive and thus find extensive use in electronic circuits. Carbon resistors are small in size and hence their values are given using a colour code.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [165, 468, 1484, 1142],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The resistors have a set of co-axial coloured rings on them whose significance are listed in Table 3.2. The first two bands from the end indicate the first two significant figures of the resistance in ohms. The third band indicates the decimal multiplier (as listed in Table 3.2). The last band stands for tolerance or possible variation in percentage about the indicated values. Sometimes, this last band is absent and that indicates a tolerance of 20% (Fig. 3.8). For example, if the four colours are orange, blue, yellow and gold, the resistance value is 36 × 10⁴ Ω, with a tolerence value of 5%.",
+      "bold_terms": [],
+      "italic_terms": ["bands"]
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "3.8 TEMPERATURE DEPENDENCE OF RESISTIVITY"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The resistivity of a material is found to be dependent on the temperature. Different materials do not exhibit the same dependence on temperatures. Over a limited range of temperatures, that is not too large, the resistivity of a metallic conductor is approximately given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1897, 924, 1942],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [966, 1190, 1480, 1764],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 3.8 Colour coded resistors\n(a) (22 × 10² Ω) ± 10%,\n(b) (47 × 10 Ω) ± 5%."
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where ρT is the resistivity at a temperature T and ρ₀ is the same at a reference temperature T₀. α is called the temperature co-efficient of resistivity, and from Eq. (3.26), the dimension of α is (Temperature)⁻¹.",
+      "bold_terms": [],
+      "italic_terms": ["temperature co-efficient of resistivity"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "103",
+    "2022-23"
+  ],
+  "note": "Image is 1700x2205; bboxes in original image pixels. Figure 3.8 sits in the right column beside the left-column prose; it and its caption are placed after the left-column flow, before the full-width closing paragraph. In block 9 the subscript T of ρT is kept as plain T (no Unicode subscript T exists); ρ₀ and T₀ use real subscript zero. 'tolerence' is the book's own spelling, kept."
+}

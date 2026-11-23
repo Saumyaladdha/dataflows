@@ -1,0 +1,51 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "(vii) Amplification: It is the process of increasing the amplitude (and consequently the strength) of a signal using an electronic circuit called the amplifier (reference Chapter 14). Amplification is necessary to compensate for the attenuation of the signal in communication systems. The energy needed for additional signal strength is obtained from a DC power source. Amplification is done at a place between the source and the destination wherever signal strength becomes weaker than the required strength.\n(viii) Range: It is the largest distance between a source and a destination up to which the signal is received with sufficient strength.\n(ix) Bandwidth: Bandwidth refers to the frequency range over which an equipment operates or the portion of the spectrum occupied by the signal.\n(x) Modulation: The original low frequency message/information signal cannot be transmitted to long distances because of reasons given in Section 15.7. Therefore, at the transmitter, information contained in the low frequency message signal is superimposed on a high frequency wave, which acts as a carrier of the information. This process is known as modulation. As will be explained later, there are several types of modulation, abbreviated as AM, FM and PM.\n(xi) Demodulation: The process of retrieval of information from the carrier wave at the receiver is termed demodulation. This is the reverse process of modulation.\n(xii) Repeater: A repeater is a combination of a receiver and a transmitter. A repeater, picks up the signal from the transmitter, amplifies and retransmits it to the receiver sometimes with a change in carrier frequency. Repeaters are used to extend the range of a communication system as shown in Fig. 15.2. A communication satellite is essentially a repeater station in space.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["Amplification", "increasing the amplitude", "Range", "Bandwidth", "Modulation", "Demodulation", "Repeater"]
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [300, 1385, 1035, 1665],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.2 Use of repeater station to increase the range of communication."
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "15.4 BANDWIDTH OF SIGNALS"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In a communication system, the message signal can be voice, music, picture or computer data. Each of these signals has different ranges of frequencies. The type of communication system needed for a given signal depends on the band of frequencies which is considered essential for the communication process.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "For speech signals, frequency range 300 Hz to 3100 Hz is considered adequate. Therefore speech signal requires a bandwidth of 2800 Hz (3100 Hz – 300 Hz) for commercial telephonic communication. To transmit music,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Communication System",
+    "517"
+  ],
+  "note": "previous_page_last_block is null although this is page 5; the page opens at item (vii) of the numbered terminology list begun on the previous page, so block 1 is marked as continuing that list (mid-list, though item (vii) itself starts cleanly). No '2024-25' reprint stamp is printed on this page; only the running header and page number were removed. Item labels (Amplification, Range, etc.) are italic, colon excluded."
+}

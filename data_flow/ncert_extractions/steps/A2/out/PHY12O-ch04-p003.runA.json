@@ -1,0 +1,103 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [797, 308, 1535, 352],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "where r̂ is unit vector along r, and the field E is a vector field. A charge q interacts with this field and experiences a force F given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [836, 482, 1535, 528],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "As pointed out in the Chapter 1, the field E is not just an artefact but has a physical role. It can convey energy and momentum and is not established instantaneously but takes finite time to propagate. The concept of a field was specially stressed by Faraday and was incorporated by Maxwell in his unification of electricity and magnetism. In addition to depending on each point in space, it can also vary with time, i.e., be a function of time. In our discussions in this chapter, we will assume that the fields do not change with time.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The field at a particular point can be due to one or more charges. If there are more charges the fields add vectorially. You have already learnt in Chapter 1 that this is called the principle of superposition. Once the field is known, the force on a test charge is given by Eq. (4.2).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Just as static charges produce an electric field, the currents or moving charges produce (in addition) a magnetic field, denoted by B (r), again a vector field. It has several basic properties identical to the electric field. It is defined at each point in space (and can in addition depend on time). Experimentally, it is found to obey the principle of superposition: the magnetic field of several sources is the vector addition of magnetic field of each individual source.",
+      "bold_terms": [],
+      "italic_terms": ["the magnetic field of several sources is the vector addition of magnetic field of each individual source"]
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "4.2.2 Magnetic Field, Lorentz Force"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Let us suppose that there is a point charge q (moving with a velocity v and, located at r at a given time t) in presence of both the electric field E (r) and the magnetic field B (r). The force on an electric charge q due to both of them can be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [330, 374, 662, 814],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "HENDRIK ANTOON LORENTZ (1853 – 1928)\nHendrik Antoon Lorentz (1853 – 1928) Dutch theoretical physicist, professor at Leiden. He investigated the relationship between electricity, magnetism, and mechanics. In order to explain the observed effect of magnetic fields on emitters of light (Zeeman effect), he postulated the existence of electric charges in the atom, for which he was awarded the Nobel Prize in 1902. He derived a set of transformation equations (known after him, as Lorentz transformation equations) by some tangled mathematical arguments, but he was not aware that these equations hinge on a new concept of space and time.",
+      "bold_terms": ["Hendrik Antoon Lorentz (1853 – 1928)"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [572, 1655, 1535, 1707],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "This force was given first by H.A. Lorentz based on the extensive experiments of Ampere and others. It is called the Lorentz force. You have already studied in detail the force due to the electric field. If we look at the interaction with the magnetic field, we find the following features.",
+      "bold_terms": [],
+      "italic_terms": ["Lorentz force"]
+    },
+    {
+      "n": 13,
+      "kind": "list",
+      "text": "(i) It depends on q, v and B (charge of the particle, the velocity and the magnetic field). Force on a negative charge is opposite to that on a positive charge.\n(ii) The magnetic force q [ v × B ] includes a vector product of velocity and magnetic field. The vector product makes the force due to magnetic",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["Force on a negative charge is opposite to that on a positive charge"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "134",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 3; the page opens with display equation (4.1) followed by 'where r̂ is unit vector along r', so it plainly continues the previous page's passage — first_block_continues_from_previous set true on that basis. The Lorentz biography sidebar (portrait n=9, box n=10, with its vertical side title 'HENDRIK ANTOON LORENTZ (1853 – 1928)' as the box's first line) sits in the left column beside the main text; it is placed after paragraph n=8, where the sidebar ends vertically, so the main flow's first and last blocks stay at the page edges. As printed, Eq. (4.1) reads 'E = Q / (4πε0)r²' with no r̂ (a gap where it would be) — deferred to the special transcriber unchanged. List item (ii) breaks mid-sentence at the page foot."
+}

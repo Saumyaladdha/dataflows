@@ -1,0 +1,146 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [205, 200, 1523, 660],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 3.15 The average acceleration for three time intervals (a) ∆t₁, (b) ∆t₂, and (c) ∆t₃, (∆t₁> ∆t₂> ∆t₃). (d) In the limit ∆t →0, the average acceleration becomes the acceleration."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Note that in one dimension, the velocity and the acceleration of an object are always along the same straight line (either in the same direction or in the opposite direction). However, for motion in two or three dimensions, velocity and acceleration vectors may have any angle between 0° and 180° between them.",
+      "bold_terms": ["Note that in one dimension, the velocity and the acceleration of an object are always along the same straight line (either in the same direction or in the opposite direction). However, for motion in two or three dimensions, velocity and acceleration vectors may have any angle between 0° and 180° between them"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 3.4 The position of a particle is given by",
+      "bold_terms": ["Example 3.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [416, 1199, 718, 1237],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "where t is in seconds and the coefficients have the proper units for r to be in metres. (a) Find v(t) and a(t) of the particle. (b) Find the magnitude and direction of v(t) at t = 1.0 s.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "Answer"
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [302, 1490, 767, 1706],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "a = 4.0 m s⁻² along y- direction",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [203, 1755, 583, 1798],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [203, 1814, 756, 1863],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "and direction is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [956, 848, 1523, 934],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "3.8 MOTION IN A PLANE WITH CONSTANT ACCELERATION"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Suppose that an object is moving in x-y plane and its acceleration a is constant. Over an interval of time, the average acceleration will equal this constant value. Now, let the velocity of the object be v₀ at time t = 0 and v at time t. Then, by definition",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [961, 1328, 1226, 1399],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [886, 1404, 1517, 1442],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "In terms of components :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [961, 1485, 1517, 1566],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Let us now find how the position r changes with time. We follow the method used in the one-dimensional case. Let rₒ and r be the position vectors of the particle at time 0 and t and let the velocities at these instants be vₒ and v. Then, over this time interval t, the average velocity is (vₒ + v)/2. The displacement is the average velocity multiplied by the time interval :",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "37",
+    "2024-25"
+  ],
+  "note": "Two-column page under a full-width Fig. 3.15 (continued from the previous page's figure set). Example 3.4 box text runs into its Answer, which ends in the right column with the theta equation and the end-of-example marker. Inline equations with hats, fractions and radicals deferred as needs_special. Block 3 is printed entirely in bold. Page ends with a colon introducing the displacement equation on the next page."
+}

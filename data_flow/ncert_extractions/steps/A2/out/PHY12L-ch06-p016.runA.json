@@ -1,0 +1,140 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the role of inertia. It is the electromagnetic analogue of mass in mechanics. So, work needs to be done against the back emf (ε) in establishing the current. This work done is stored as magnetic potential energy. For the current I at an instant in a circuit, the rate of work done is",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["the role of inertia"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 443, 362, 518],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "If we ignore the resistive losses and consider only inductive effect, then using Eq. (6.14),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 621, 400, 697],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Total amount of work done in establishing the current I is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 756, 486, 842],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Thus, the energy required to build up the current I is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 907, 1172, 983],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "This expression reminds us of mv²/2 for the (mechanical) kinetic energy of a particle of mass m, and shows that L is analogous to m (i.e., L is electrical inertia and opposes growth and decay of current in the circuit).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Consider the general case of currents flowing simultaneously in two nearby coils. The flux linked with one coil will be the sum of two fluxes which exist independently. Equation (6.7) would be modified into",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1226, 508, 1264],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where M₁₁ represents inductance due to the same coil.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Therefore, using Faraday’s law,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1366, 535, 1442],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "M₁₁ is the self-inductance and is written as L₁. Therefore,",
+      "bold_terms": [],
+      "italic_terms": ["self-inductance"]
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 1501, 513, 1571],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "Example 6.9 (a) Obtain the expression for the magnetic energy stored in a solenoid in terms of magnetic field B, area A and length l of the solenoid. (b) How does this magnetic energy compare with the electrostatic energy stored in a capacitor?\nSolution\n(a) From Eq. (6.17), the magnetic energy is",
+      "bold_terms": ["Example 6.9", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [259, 1831, 1004, 2014],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "169",
+    "EXAMPLE 6.9",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although this is page 16; the page visibly opens mid-sentence ('the role of inertia. ...'), so the first block is flagged as continuing. The Example 6.9 box continues onto the next page. Block 18 (inside the Example 6.9 box) covers U_B = (1/2)LI² = (1/2)L(B/μ₀n)² together with its side remark '(since B = μ₀nI, for a solenoid)'. Running header 'Electromagnetic Induction' is printed on two lines."
+}

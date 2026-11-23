@@ -1,0 +1,139 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Let θ be the angle made by the string with the vertical. When the bob is at the mean position, θ = 0",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "There are only two forces acting on the bob; the tension T along the string and the vertical force due to gravity (=mg). The force mg can be resolved into the component mg cosθ along the string and mg sinθ perpendicular to it. Since the motion of the bob is along a circle of length L and centre at the support point, the bob has a radial acceleration (ω²L) and also a tangental acceleration; the latter arises since motion along the arc of the circle is not uniform. The radial acceleration is provided by the net radial force T –mg cosθ, while the tangential acceleration is provided by mg sinθ. It is more convenient to work with torque about the support since the radial force gives zero torque. Torque τ about the support is entirely provided by the tangental component of force",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [283, 932, 871, 977],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "This is the restoring torque that tends to reduce angular displacement — hence the negative sign. By Newton’s law of rotational motion,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [283, 1090, 871, 1134],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where I is the moment of inertia of the system about the support and α is the angular acceleration. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [294, 1245, 871, 1290],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Or,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [294, 1393, 871, 1471],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We can simplify Eq. (14.25) if we assume that the displacement θ is small. We know that sin θ can be expressed as,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [300, 1593, 871, 1671],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where θ is in radians.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Now if θ is small, sin θ can be approximated by θ and Eq. (14.25) can then be written as,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [305, 1787, 871, 1876],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "SHM - how small should the amplitude be?\nWhen you perform the experiment to determine the time period of a simple pendulum, your teacher tells you to keep the amplitude small. But have you ever asked how small is small? Should the amplitude to 5°, 2°, 1°, or 0.5°? Or could it be 10°, 20°, or 30°?\nTo appreciate this, it would be better to measure the time period for different amplitudes, up to large amplitudes. Of course, for large oscillations, you will have to take care that the pendulum oscillates in a vertical plane. Let us denote the time period for small-amplitude oscillations as T (0) and write the time period for amplitude θ₀ as T(θ₀) = cT (0), where c is the multiplying factor. If you plot a graph of c versus θ₀, you will get values somewhat like this:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [949, 921, 1521, 1005],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "This means that the error in the time period is about 2% at an amplitude of 20°, 5% at an amplitude of 50°, and 10% at an amplitude of 70° and 18% at an amplitude of 90°.\nIn the experiment, you will never be able to measure T (0) because this means there are no oscillations. Even theoretically, sin θ is exactly equal to θ only for θ = 0. There will be some inaccuracy for all other values of θ . The difference increases with increasing θ . Therefore we have to decide how much error we can tolerate. No measurement is ever perfectly accurate. You must also consider questions like these: What is the accuracy of the stopwatch? What is your own accuracy in starting and stopping the stopwatch? You will realise that the accuracy in your measurements at this level is never better than 5% or 10%. Since the above table shows that the time period of the pendulum increases hardly by 5% at an amplitude of 50° over its low amplitude value, you could very well keep the amplitude to be 50° in your experiments.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "In Table 14.1, we have listed the angle θ in degrees, its equivalent in radians, and the value",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "354",
+    "2022-23"
+  ],
+  "note": "Two-column page: left column is main text, right column is a self-contained boxed sidebar 'SHM - how small should the amplitude be?'. The box (n=15-17) is placed before the left column's final paragraph (n=18) so that the last block is the main-text paragraph that genuinely ends mid-sentence ('...and the value') and continues on the next page; the box itself is complete on this page. The box's small two-row c-versus-θ₀ table is deferred as n=16, splitting the box text around it. The box prints its amplitudes with a raised zero (e.g. 5⁰, 20⁰) that the text layer flattens to '50', '200'; written as degree signs (5°, 20°), matching the box's own final '50°'. 'tangental' (twice) is the book's own spelling, kept. Previous-page block was null although page is 14; page opens with a fresh sentence ('Let θ be...')."
+}

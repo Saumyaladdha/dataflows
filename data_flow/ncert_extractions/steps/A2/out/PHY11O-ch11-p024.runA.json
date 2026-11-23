@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "11.11 The coefficient of volume expansion of glycerine is 49 × 10⁻⁵ K⁻¹.  What is the fractional change in its density for a 30 °C rise in temperature ?",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "11.12 A 10 kW drilling machine is used to drill a bore in a small aluminium block of mass 8.0 kg.  How much is the rise in temperature of the block in 2.5 minutes, assuming 50% of power is used up in heating the machine itself or lost to the surroundings. Specific heat of aluminium = 0.91 J g⁻¹ K⁻¹."
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "11.13 A copper block of mass 2.5 kg is heated in a furnace to a temperature of 500 °C and then placed on a large ice block.  What is the maximum amount of  ice that  can melt?  (Specific heat of copper = 0.39 J g⁻¹ K⁻¹; heat of fusion of water = 335 J g⁻¹ )."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "11.14 In an experiment on the specific heat of a metal, a 0.20 kg block of the metal at 150 °C is dropped in a copper calorimeter (of water equivalent 0.025 kg) containing 150 cm³ of water at 27 °C.  The final temperature is 40 °C. Compute the specific heat of the metal. If heat losses to the surroundings are not negligible, is your answer greater or smaller than the actual value for specific heat of the metal ?"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "11.15 Given below are observations on molar specific heats at room temperature of some common gases."
+    },
+    {
+      "n": 6,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [377, 793, 1110, 1077],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The measured molar specific heats of these gases are markedly different from those for monatomic gases.  Typically, molar specific heat of a monatomic gas is 2.92 cal/mol K.  Explain this difference.  What can you infer from the somewhat larger (than the rest) value for  chlorine ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "11.16 A child running a temperature of 101°F is given an antipyrin (i.e. a medicine that lowers fever) which causes an increase in the rate of evaporation of sweat from his body. If the fever is brought down to 98 °F in 20 minutes, what is the average rate of extra evaporation caused, by the drug. Assume the evaporation mechanism to be the only way by which heat is lost.  The mass of the child is 30 kg.  The specific heat of human body is approximately the same as that of water, and latent heat of evaporation of water at that temperature is about 580 cal g⁻¹."
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "11.17 A ‘thermacole’ icebox is a cheap and an efficient method for storing small quantities of cooked food in summer in particular. A cubical icebox of side 30 cm has a thickness of 5.0 cm. If 4.0 kg of ice is put in the box, estimate the amount of ice remaining after 6 h. The outside temperature is 45 °C, and co-efficient of thermal conductivity of thermacole is 0.01 J s⁻¹ m⁻¹ K⁻¹. [Heat of fusion of water = 335 × 10³ J kg⁻¹]"
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "11.18 A brass boiler has a base area of 0.15 m² and thickness 1.0 cm.  It boils water at the rate of 6.0 kg/min when placed on a gas stove.  Estimate the temperature of the part of the flame in contact with the boiler.  Thermal conductivity of brass = 109 J s⁻¹ m⁻¹ K⁻¹ ;  Heat of vaporisation of water =  2256 × 10³ J kg⁻¹."
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "11.19 Explain why :\n(a) a body with large reflectivity is a poor emitter\n(b) a brass tumbler feels much colder than a wooden tray on a chilly day\n(c) an optical pyrometer (for measuring high temperatures) calibrated for an ideal black body radiation gives too low a value for the temperature of a red hot iron piece in the open, but gives a correct value for the temperature when the same piece is  in the furnace",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "301",
+    "2022-23"
+  ],
+  "note": "Exercises page (11.11-11.19). Block n=7 is the second half of exercise 11.15, printed after its table (n=6, deferred to the special transcriber). Exercise 11.19 lists (a)-(c) and ends without a full stop; its remaining sub-parts presumably continue on the next page. previous_page_last_block was null, but 11.11 starts a fresh question so the page does not begin mid-sentence."
+}

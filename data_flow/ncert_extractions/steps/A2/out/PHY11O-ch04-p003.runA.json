@@ -1,0 +1,116 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [207, 212, 845, 518],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 4.2 (a) Two equal vectors A and B. (b) Two vectors A′ and B′ are unequal though they are of the same length."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "as A = B. Note that in Fig. 4.2(b), vectors A′ and B′ have the same magnitude but they are not equal because they have different directions. Even if we shift B′ parallel to itself so that its tail Q′ coincides with the tail O′ of A′ , the tip S′ of B′ does not coincide with the tip P′ of A′ .",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "4.3 MULTIPLICATION OF VECTORS BY REAL NUMBERS"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Multiplying a vector A with a positive number λ gives a vector whose magnitude is changed by the factor λ but the direction is the same as that of A :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [278, 1095, 578, 1150],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "For example, if A is multiplied by 2, the resultant vector 2A is in the same direction as A and has a magnitude twice of |A| as shown in Fig. 4.3(a).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Multiplying a vector A by a negative number −λ gives another vector whose direction is opposite to the direction of A and whose magnitude is λ times |A|.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Multiplying a given vector A by negative numbers, say –1 and –1.5, gives vectors as shown in Fig 4.3(b).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [207, 1504, 845, 1733],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "Fig. 4.3 (a) Vector A and the resultant vector after multiplying A by a positive number 2. (b) Vector A and resultant vectors after multiplying it by a negative number –1 and –1.5."
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The factor λ by which a vector A is multiplied could be a scalar having its own physical dimension. Then, the dimension of λ A is the product of the dimensions of λ and A. For example, if we multiply a constant velocity vector by duration (of time), we get a displacement vector.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "4.4 ADDITION AND SUBTRACTION OF VECTORS — GRAPHICAL METHOD"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "As mentioned in section 4.2, vectors, by definition, obey the triangle law or equivalently, the parallelogram law of addition. We shall now describe this law of addition using the graphical method. Let us consider two vectors A and B that lie in a plane as shown in Fig. 4.4(a). The lengths of the line segments representing these vectors are proportional to the magnitude of the vectors. To find the sum A + B, we place vector B so that its tail is at the head of the vector A, as in Fig. 4.4(b). Then, we join the tail of A to the head of B. This line OQ represents a vector R, that is, the sum of the vectors A and B. Since, in this procedure of vector addition, vectors are",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [883, 1063, 1520, 1788],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure_caption",
+      "text": "Fig. 4.4 (a) Vectors A and B. (b) Vectors A and B added graphically. (c) Vectors B and A added graphically. (d) Illustrating the associative law of vector addition."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MOTION IN A PLANE",
+    "67",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 3; the page visibly opens mid-sentence ('as A = B. ...'), so the first text block is flagged as continuing from the previous page. Block 6 is the displayed equation |λA| = λ|A| if λ > 0, deferred because the text layer drops the absolute-value bars. Bold single-letter vector symbols (A, B, R, A′, B′) are vector notation and are not recorded in bold_terms. Panel labels '(c)', '(d)' in the text layer belong to Fig. 4.4."
+}

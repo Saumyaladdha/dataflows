@@ -1,0 +1,58 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [330, 282, 916, 554],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.6 Reflection of a plane wave AB by the reflecting surface MN.\nAB and CE represent incident and reflected wavefronts."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "If we now consider the triangles EAC and BAC we will find that they are congruent and therefore, the angles i and r (as shown in Fig. 10.6) would be equal. This is the law of reflection.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["law of reflection"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Once we have the laws of reflection and refraction, the behaviour of prisms, lenses, and mirrors can be understood. These phenomena were discussed in detail in Chapter 9 on the basis of rectilinear propagation of light. Here we just describe the behaviour of the wavefronts as they undergo reflection or refraction. In Fig. 10.7(a) we consider a plane wave passing through a thin prism. Clearly, since the speed of light waves is less in glass, the lower portion of the incoming wavefront (which travels through the greatest thickness of glass) will get delayed resulting in a tilt in the emerging wavefront as shown in the figure. In Fig. 10.7(b) we consider a plane wave incident on a thin convex lens; the central part of the incident plane wave traverses the thickest portion of the lens and is delayed the most. The emerging wavefront has a depression at the centre and therefore the wavefront becomes spherical and converges to the point F which is known as the focus. In Fig. 10.7(c) a plane wave is incident on a concave mirror and on reflection we have a spherical wave converging to the focal point F. In a similar manner, we can understand refraction and reflection by concave lenses and convex mirrors.",
+      "bold_terms": [],
+      "italic_terms": ["focus"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "From the above discussion it follows that the total time taken from a point on the object to the corresponding point on the image is the same measured along any ray. For example, when a convex lens focusses light to form a real image, although the ray going through the centre traverses a shorter path, but because of the slower speed in glass, the time taken is the same as for rays travelling near the edge of the lens.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [112, 1603, 1358, 1954],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.7 Refraction of a plane wave by (a) a thin prism, (b) a convex lens.\n(c) Reflection of a plane wave by a concave mirror."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "261",
+    "Reprint 2026-27"
+  ],
+  "note": "Page has no 2024-25 stamp; the printed reprint stamp is \"Reprint 2026-27\", listed as removed. Two figures (10.6, 10.7) deferred to special transcription; captions kept as figure_caption blocks."
+}

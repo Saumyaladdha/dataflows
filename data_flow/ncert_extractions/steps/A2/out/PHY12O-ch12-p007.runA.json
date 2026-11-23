@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Thus the relation between the orbit radius and the electron velocity is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [544, 397, 1501, 484],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The kinetic energy (K) and electrostatic potential energy (U) of the electron in hydrogen atom are",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [544, 582, 1055, 664],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "(The negative sign in U signifies that the electrostatic force is in the –r direction.) Thus the total energy E of the electron in a hydrogen atom is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [544, 761, 1501, 952],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The total energy of the electron is negative. This implies the fact that the electron is bound to the nucleus. If E were positive, an electron will not follow a closed orbit around the nucleus.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "Example 12.3 It is found experimentally that 13.6 eV energy is required to separate a hydrogen atom into a proton and an electron. Compute the orbital radius and the velocity of the electron in a hydrogen atom.\nSolution Total energy of the electron in hydrogen atom is –13.6 eV = –13.6 × 1.6 × 10⁻¹⁹ J = –2.2 ×10⁻¹⁸ J. Thus from Eq. (12.4), we have",
+      "bold_terms": ["Example 12.3", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [527, 1354, 881, 1425],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "This gives the orbital radius",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [538, 1485, 1153, 1604],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "The velocity of the revolving electron can be computed from Eq. (12.3) with m = 9.1 × 10⁻³¹ kg,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [527, 1680, 914, 1757],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "12.3 ATOMIC SPECTRA"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "As mentioned in Section 12.1, each element has a characteristic spectrum of radiation, which it emits. When an atomic gas or vapour is excited at low pressure, usually by passing an electric current through it, the emitted radiation has a spectrum which contains certain specific wavelengths only. A spectrum of this kind is termed as emission line spectrum and it",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "420",
+    "2022-23",
+    "EXAMPLE 12.3"
+  ],
+  "note": "Blocks 8-13 together form the Example 12.3 box (shaded panel with the vertical 'EXAMPLE 12.3' side tab, removed as furniture); its display equations are deferred separately, and the line '= 5.3 × 10⁻¹¹ m.' is included in the bbox of equation block 11. The reprint stamp on this page reads 2022-23, not 2024-25. Text layer places the Example box after the section 12.3 text; blocks follow visual reading order. Page opens with a new sentence after the previous page (previous_page_last_block was null)."
+}

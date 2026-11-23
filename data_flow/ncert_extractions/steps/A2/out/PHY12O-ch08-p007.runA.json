@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "succeeded in producing and observing electromagnetic waves of much shorter wavelength (25 mm to 5 mm). His experiment, like that of Hertz’s, was confined to the laboratory.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "At around the same time, Guglielmo Marconi in Italy followed Hertz’s work and succeeded in transmitting electromagnetic waves over distances of many kilometres. Marconi’s experiment marks the beginning of the field of communication using electromagnetic waves.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "8.3.2 Nature of electromagnetic waves"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "It can be shown from Maxwell’s equations that electric and magnetic fields in an electromagnetic wave are perpendicular to each other, and to the direction of propagation. It appears reasonable, say from our discussion of the displacement current. Consider Fig. 8.2. The electric field inside the plates of the capacitor is directed perpendicular to the plates. The magnetic field this gives rise to via the displacement current is along the perimeter of a circle parallel to the capacitor plates. So B and E are perpendicular in this case. This is a general feature.",
+      "bold_terms": [],
+      "italic_terms": ["and"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In Fig. 8.4, we show a typical example of a plane electromagnetic wave propagating along the z direction (the fields are shown as a function of the z coordinate, at a given time t). The electric field Eₓ is along the x-axis, and varies sinusoidally with z, at a given time. The magnetic field B_y is along the y-axis, and again varies sinusoidally with z. The electric and magnetic fields Eₓ and B_y are perpendicular to each other, and to the direction z of propagation. We can write Eₓ and B_y as follows:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [207, 1458, 937, 1497],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [207, 1500, 937, 1540],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Here k is related to the wave length λ of the wave by the usual equation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [207, 1618, 622, 1702],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1028, 349, 1370, 770],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Heinrich Rudolf Hertz (1857 – 1894) German physicist who was the first to broadcast and receive radio waves. He produced electro-magnetic waves, sent them through space, and measured their wave-length and speed. He showed that the nature of their vibration, reflection and refraction was the same as that of light and heat waves, establishing their identity for the first time. He also pioneered research on discharge of electricity through gases, and discovered the photoelectric effect.",
+      "bold_terms": ["Heinrich Rudolf Hertz (1857 – 1894)"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [652, 1590, 1490, 1855],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 8.4 A linearly polarised electromagnetic wave, propagating in the z-direction with the oscillating electric field E along the x-direction and the oscillating magnetic field B along the y-direction."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "and ω is the angular frequency. k is the magnitude of the wave vector (or propagation vector) k and its direction describes the direction of propagation of the wave. The speed of propagation of the wave is (ω/k). Using Eqs. [8.7(a) and (b)] for Eₓ and B_y and Maxwell’s equations, one finds that",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electromagnetic Waves",
+    "HEINRICH RUDOLF HERTZ (1857–1894)",
+    "275",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence (continues the previous page's account of an experimenter's work). Blocks 10-13 (Hertz portrait, Hertz biography sidebar box, Figure 8.4 and its caption) sit in the right-hand column beside the left-column prose; they are listed before block 14 so that the last block is the left-column paragraph that runs onto the next page (it ends 'one finds that' before an equation). Subscript y has no Unicode subscript character, so B_y is written with an underscore; Eₓ uses the real subscript x. The vertical side banner 'HEINRICH RUDOLF HERTZ (1857–1894)' is treated as furniture. Equations 8.7(a), 8.7(b) and 8.8 are deferred."
+}

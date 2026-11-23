@@ -1,0 +1,47 @@
+{
+  "spec": {
+    "title": "Uniform field between charged plates: (a) electron -e, (b) positive charge +e",
+    "width": 611,
+    "height": 242,
+    "draw": [
+      {"kind": "line", "from": [12, 211], "to": [279, 211]},
+      {"kind": "line", "from": [12, 82], "to": [279, 82]},
+      {"kind": "line", "from": [29, 82], "to": [29, 210], "arrow": "end"},
+      {"kind": "line", "from": [96, 82], "to": [96, 210], "arrow": "end"},
+      {"kind": "line", "from": [166, 82], "to": [166, 210], "arrow": "end"},
+      {"kind": "line", "from": [229, 82], "to": [229, 210], "arrow": "end"},
+      {"kind": "dot", "centre": [129, 163], "r": 5},
+      {"kind": "line", "from": [129, 158], "to": [129, 130], "arrow": "end"},
+      {"kind": "label", "text": "−", "at": [28, 227]},
+      {"kind": "label", "text": "−", "at": [142, 229]},
+      {"kind": "label", "text": "−", "at": [261, 227]},
+      {"kind": "label", "text": "+", "at": [20, 64]},
+      {"kind": "label", "text": "+", "at": [140, 66]},
+      {"kind": "label", "text": "+", "at": [264, 64]},
+      {"kind": "label", "text": "−e", "at": [135, 195]},
+      {"kind": "label", "text": "(a)", "at": [146, 27]},
+
+      {"kind": "line", "from": [330, 211], "to": [598, 211]},
+      {"kind": "line", "from": [325, 82], "to": [598, 82]},
+      {"kind": "line", "from": [371, 203], "to": [371, 83], "arrow": "end"},
+      {"kind": "line", "from": [441, 203], "to": [441, 83], "arrow": "end"},
+      {"kind": "line", "from": [510, 203], "to": [510, 83], "arrow": "end"},
+      {"kind": "line", "from": [575, 203], "to": [575, 83], "arrow": "end"},
+      {"kind": "dot", "centre": [473, 167], "r": 5},
+      {"kind": "line", "from": [473, 162], "to": [473, 134], "arrow": "end"},
+      {"kind": "label", "text": "+", "at": [349, 224]},
+      {"kind": "label", "text": "+", "at": [476, 224]},
+      {"kind": "label", "text": "+", "at": [593, 224]},
+      {"kind": "label", "text": "−", "at": [351, 62]},
+      {"kind": "label", "text": "−", "at": [464, 62]},
+      {"kind": "label", "text": "−", "at": [585, 62]},
+      {"kind": "label", "text": "+e", "at": [485, 195]},
+      {"kind": "label", "text": "(b)", "at": [471, 27]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Two panels of parallel charged plates with a uniform field (field lines printed in blue, drawn in black ink since the figure is not about colour). The caption FIGURE 1.10 is not drawn."
+}

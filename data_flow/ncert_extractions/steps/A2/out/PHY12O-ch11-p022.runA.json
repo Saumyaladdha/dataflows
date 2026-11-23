@@ -1,0 +1,62 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "4.\tObservations on photoelectric effect imply that in the event of matter-light interaction, absorption of energy takes place in discrete units of hν. This is not quite the same as saying that light consists of particles, each of energy hν.\n5.\tObservations on the stopping potential (its independence of intensity and dependence on frequency) are the crucial discriminator between the wave-picture and photon-picture of photoelectric effect.\n6.\tThe wavelength of a matter wave given by λ = h/p has physical significance; its phase velocity vₚ has no physical significance. However, the group velocity of the matter wave is physically meaningful and equals the velocity of the particle.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["absorption of energy takes place in discrete units of hν"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "11.1 Find the\n(a) maximum frequency, and\n(b) minimum wavelength of X-rays produced by 30 kV electrons."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "11.2 The work function of caesium metal is 2.14 eV. When light of frequency 6 ×10¹⁴Hz is incident on the metal surface, photoemission of electrons occurs. What is the\n(a) maximum kinetic energy of the emitted electrons,\n(b) Stopping potential, and\n(c) maximum speed of the emitted photoelectrons?"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "11.3 The photoelectric cut-off voltage in a certain experiment is 1.5 V. What is the maximum kinetic energy of photoelectrons emitted?"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "11.4 Monochromatic light of wavelength 632.8 nm is produced by a helium-neon laser. The power emitted is 9.42 mW.\n(a) Find the energy and momentum of each photon in the light beam,\n(b) How many photons per second, on the average, arrive at a target irradiated by this beam? (Assume the beam to have uniform cross-section which is less than the target area), and\n(c) How fast does a hydrogen atom have to travel in order to have the same momentum as that of the photon?"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "11.5 The energy flux of sunlight reaching the surface of the earth is 1.388 × 10³ W/m². How many photons (nearly) per square metre are incident on the Earth per second? Assume that the photons in the sunlight have an average wavelength of 550 nm."
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "11.6 In an experiment on photoelectric effect, the slope of the cut-off voltage versus frequency of incident light is found to be 4.12 × 10⁻¹⁵ V s. Calculate the value of Planck’s constant."
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "11.7 A 100W sodium lamp radiates energy uniformly in all directions. The lamp is located at the centre of a large sphere that absorbs all the sodium light which is incident on it. The wavelength of the sodium light is 589 nm. (a) What is the energy per photon associated",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Dual Nature of Radiation",
+    "and Matter",
+    "407",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens with items 4-6 of a shaded box whose items 1-3 are on the previous page, so first block is marked as continuing. Item 6 has an inline fraction lambda = h over p, written inline as λ = h/p. Exercise 11.7 runs on to the next page."
+}

@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "3. The expression for pressure",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [371, 262, 513, 292],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "holds true if fluid is incompressible. Practically speaking it holds for liquids, which are largely incompressible and hence  is a constant with height.\n4. The gauge pressure is the difference of the actual pressure and the atmospheric pressure.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [371, 381, 492, 413],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Many pressure-measuring devices measure the gauge pressure. These include the tyre pressure gauge and the blood pressure gauge (sphygmomanometer).\n5. A streamline is a map of fluid flow. In a steady flow two streamlines do not intersect as it means that the fluid particle will have two possible velocities at the point.\n6. Bernoulli’s principle does not hold in presence of viscous drag on the fluid. The work done by this dissipative viscous force must be taken into account in this case, and P₂ [Fig. 9.9] will be lower than the value given by Eq. (9.12).\n7. As the temperature rises the atoms of the liquid become more mobile and the coefficient of viscosity, η  falls. In a gas the temperature rise increases the random motion of atoms and η  increases.\n8. Surface tension arises due to excess potential energy of the molecules on the surface in comparison to their potential energy in the interior. Such a surface energy is present at the interface separating two substances at least one of which is a fluid. It is not the property of a single fluid alone.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [270, 918, 1450, 1353],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "9.1 Explain why\n(a) The blood pressure in humans is greater at the feet than at the brain\n(b) Atmospheric pressure at a height of about 6 km decreases to nearly half of its value at the sea level, though the height of the atmosphere is more than 100 km\n(c) Hydrostatic pressure is a scalar quantity even though pressure is force divided by area."
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "9.2 Explain why\n(a) The angle of contact of mercury with glass is obtuse, while that of water with glass is acute.\n(b) Water on a clean glass surface tends to spread out while mercury on the same surface tends to form drops. (Put differently, water wets glass while mercury does not.)"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "199",
+    "2024-25"
+  ],
+  "note": "Page opens mid-box at item 3 of a numbered points box whose items 1-2 are on the previous page, so the first block continues from previous even though previous_page_last_block is null. The box is split into three box blocks around its two displayed equations (P = Pa + ρgh and P – Pa = Pg, with subscripts a and g), which are deferred as needs_special equation blocks because subscript g has no faithful Unicode form. Item 3 prints a blank where a symbol should be ('and hence  is a constant with height'); copied as printed. The summary table of physical quantities (with superscript exponents and a ρsubstance/ρwater fraction) is deferred whole. Exercise 9.2 ends at a complete sentence after part (b); it may continue with further parts on the next page."
+}

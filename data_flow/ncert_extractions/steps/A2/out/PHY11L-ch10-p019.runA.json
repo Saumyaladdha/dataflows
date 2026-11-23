@@ -1,0 +1,164 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "a graph by taking each value of temperature ∆T = T₂ – T₁ along y-axis and the coresponding value of t along x-axis (Fig. 10.19).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [391, 315, 842, 657],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "Fig. 10.19 Curve showing cooling of hot water with time."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "From the graph you can infer how the cooling of hot water depends on the difference of its temperature from that of the surroundings. You will also notice that initially the rate of cooling is higher and decreases as the temperature of the body falls.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The above activity shows that a hot body loses heat to its surroundings in the form of heat radiation. The rate of loss of heat depends on the difference in temperature between the body and its surroundings. Newton was the first to study, in a systematic manner, the relation between the heat lost by a body in a given enclosure and its temperature.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "According to Newton’s law of cooling, the rate of loss of heat, – dQ/dt of the body is directly proportional to the difference of temperature ∆T = (T₂–T₁) of the body and the surroundings. The law holds good only for small difference of temperature. Also, the loss of heat by radiation depends upon the nature of the surface of the body and the area of the exposed surface. We can write",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [331, 1494, 940, 1575],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where k is a positive constant depending upon the area and nature of the surface of the body. Suppose a body of mass m and specific heat capacity s is at temperature T₂. Let T₁ be the temperature of the surroundings. If the temperature falls by a small amount dT₂ in time dt, then the amount of heat lost is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [337, 1809, 500, 1847],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "∴ Rate of loss of heat is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [337, 1901, 940, 1977],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "From Eqs. (10.15) and (10.16) we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1016, 255, 1624, 413],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "where K = k/m s",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "On integrating,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1016, 500, 1624, 538],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1016, 543, 1624, 581],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Equation (10.23) enables you to calculate the time of cooling of a body through a particular range of temperature.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "For small temperature differences, the rate of cooling, due to conduction, convection, and radiation combined, is proportional to the difference in temperature. It is a valid approximation in the transfer of heat from a radiator to a room, the loss of heat through the wall of a room, or the cooling of a cup of tea on the table.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [994, 961, 1624, 1407],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "figure_caption",
+      "text": "Fig. 10.20 Verification of Newton’s Law of cooling."
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "Newton’s law of cooling can be verified with the help of the experimental set-up shown in Fig. 10.20(a). The set-up consists of a double-walled vessel (V) containing water between the two walls. A copper calorimeter (C) containing hot water is placed inside the double-walled vessel. Two thermometers through the corks are used to note the temperatures T₂ of water in calorimeter and T₁ of hot water in between the double walls, respectively. Temperature of hot water in the calorimeter is noted after equal intervals of time. A graph is plotted between logₑ (T₂–T₁) [or ln(T₂–T₁)] and time (t). The nature of the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "220",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 19; the page visibly opens mid-sentence ('a graph by taking each value...') continuing the previous page's activity, so first_block_continues_from_previous is set true from the image. Equations 10.19-10.23 and the inline 'dQ = ms dT₂' display line are deferred as equation blocks. The text layer's 'coresponding' spelling is kept as printed."
+}

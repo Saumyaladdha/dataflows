@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "Additional Exercises",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "13.11 A metre long narrow bore held horizontally (and closed at one end) contains a 76 cm long mercury thread, which traps a 15 cm column of air. What happens if the tube is held vertically with the open end at the bottom ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "13.12 From a certain apparatus, the diffusion rate of hydrogen has an average value of 28.7 cm³ s⁻¹. The diffusion of another gas under the same conditions is measured to have an average rate of 7.2 cm³ s⁻¹. Identify the gas.\n[Hint : Use Graham’s law of diffusion: R₁/R₂ = ( M₂ /M₁ )¹/², where R₁, R₂ are diffusion rates of gases 1 and 2, and M₁ and M₂ their respective molecular masses. The law is a simple consequence of kinetic theory.]",
+      "bold_terms": ["Hint"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "13.13 A gas in equilibrium has uniform density and pressure throughout its volume. This is strictly true only if there are no external influences. A gas column under gravity, for example, does not have uniform density (and pressure). As you might expect, its density decreases with height. The precise dependence is given by the so-called law of atmospheres",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [600, 795, 1030, 855],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where n₂, n₁ refer to number density at heights h₂ and h₁ respectively. Use this relation to derive the equation for sedimentation equilibrium of a suspension in a liquid column:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 950, 1060, 1010],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "where ρ is the density of the suspended particle, and ρ′ , that of surrounding medium.\n[N_A is Avogadro’s number, and R the universal gas constant.] [Hint : Use Archimedes principle to find the apparent weight of the suspended particle.]",
+      "bold_terms": ["Hint"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "13.14 Given below are densities of some solids and liquids. Give rough estimates of the size of their atoms :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [428, 1250, 1372, 1512],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "[Hint : Assume the atoms to be ‘tightly packed’ in a solid or liquid phase, and use the known value of Avogadro’s number. You should, however, not take the actual numbers you obtain for various atomic sizes too literally. Because of the crudeness of the tight packing approximation, the results only indicate that atomic sizes are in the range of a few Å].",
+      "bold_terms": ["Hint"],
+      "italic_terms": [],
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "340",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Exercise questions 13.11-13.14, kind 'question' per the exercises rule. Question 13.13 contains two display equations (law of atmospheres; sedimentation equilibrium) deferred as needs_special equation blocks, so its remaining text continues in paragraph blocks n=6 and n=8; likewise question 13.14's Hint after the table is paragraph n=11. Subscript capital A in N_A (Avogadro's number) has no Unicode subscript form and is written N_A. Graham's law exponent written as superscript ¹/². Reprint stamp on this page reads 2022-23."
+}

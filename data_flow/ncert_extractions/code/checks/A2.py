@@ -160,16 +160,32 @@ _EXPONENT_RE = re.compile(rf"(?<=\d)([{_SCRIPT_DIGITS}]+)")
 # 10^{11} -> 1011, but p_2^0 must stay untouched.
 _LATEX_EXPONENT_RE = re.compile(r"(?<=\d)[\^_]\s*\{?\s*(\d+)\s*\}?")
 
+# The same flattening hits temperatures. Older NCERT prints the degree mark as a raised zero, so
+# the layer reads "37°C" as "370C" and "800°C" as "8000C"; the brief tells the agent to write a
+# real "°", and the faithful "37°C" then failed against the layer's "370". Found on 8 BIO12O pages
+# (Miller's 800°C, body temperature 37°C, ...). Fold a degree sign that directly follows a digit to
+# the "0" the layer shows -- only after a digit, for the same reason as the exponent fold above.
+_DEGREE_RE = re.compile(r"(?<=\d)[°º˚]")
 
-def _numbers(s):
+
+def _numbers(s, fold=True):
     """Multi-digit numbers. Single digits are skipped: they are both the commonest
     sub/superscript debris and too weak to carry a fidelity signal.
 
-    Unicode sub/superscript digits and LaTeX ^{n}/_{n} are folded into the adjacent number first,
-    so a superscripted exponent compares equal to the text layer's flattened form -- see the
-    comment above `_DIGIT_FOLD` for why that matters."""
-    raw = _EXPONENT_RE.sub(lambda m: m.group(1).translate(_SCRIPT_TO_ASCII), s or "")
-    raw = _LATEX_EXPONENT_RE.sub(r"\1", raw)
+    Unicode sub/superscript digits, LaTeX ^{n}/_{n} and a degree sign are folded into the adjacent
+    number first, so a superscripted exponent or a raised-zero degree compares equal to the text
+    layer's flattened form -- see the comments above `_SCRIPT_DIGITS` and `_DEGREE_RE`.
+
+    `fold=False` drops exponent runs instead of folding them: the layer sometimes breaks the line
+    between base and power ("3 × 10\\n6"), leaving "10" and "6" as separate tokens, and the folded
+    "106" can then never match even though the transcription is right."""
+    if fold:
+        raw = _EXPONENT_RE.sub(lambda m: m.group(1).translate(_SCRIPT_TO_ASCII), s or "")
+        raw = _LATEX_EXPONENT_RE.sub(r"\1", raw)
+        raw = _DEGREE_RE.sub("0", raw)
+    else:
+        raw = _EXPONENT_RE.sub("", s or "")
+        raw = _LATEX_EXPONENT_RE.sub("", raw)
     cleaned = normalise_quote(latex_normalise(raw))
     return [t for t in re.findall(r"\d+", cleaned) if len(t) >= 2]
 
@@ -352,9 +368,12 @@ def _text_layer_segments(blocks, text_layer, stamps, deferred_words=None):
 
     # --- numeric precision: every multi-digit number written must exist in the layer ---
     layer_numbers = set(_numbers("\n".join(lines)))
-    block_numbers = _numbers(" ".join(_block_text(blocks)))
+    block_text = " ".join(_block_text(blocks))
+    block_numbers = _numbers(block_text)
     if block_numbers:
         missing = [t for t in block_numbers if t not in layer_numbers]
+        if missing and not [t for t in _numbers(block_text, fold=False) if t not in layer_numbers]:
+            missing = []        # every number matches once exponents are read as split tokens
         if missing:
             shown = ", ".join(sorted(set(missing))[:6])
             segments.append(

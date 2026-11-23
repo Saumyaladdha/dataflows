@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "title": "Three parallel plane wavefronts with parallel rays passing through them",
+    "width": 330,
+    "height": 185,
+    "draw": [
+      {"kind": "line", "from": [42, 145], "to": [42, 12]},
+      {"kind": "line", "from": [42, 145], "to": [128, 173]},
+      {"kind": "line", "from": [128, 173], "to": [128, 153.14]},
+      {"kind": "line", "from": [42, 12], "to": [103, 35.4]},
+
+      {"kind": "line", "from": [103, 145], "to": [103, 12]},
+      {"kind": "line", "from": [103, 145], "to": [189, 173]},
+      {"kind": "line", "from": [189, 173], "to": [189, 153.14]},
+      {"kind": "line", "from": [103, 12], "to": [164, 35.4]},
+
+      {"kind": "polygon", "points": [[164, 145], [250, 173], [250, 45], [164, 12]]},
+
+      {"kind": "line", "from": [10, 142], "to": [42, 136.9]},
+      {"kind": "line", "from": [70, 132.4], "to": [103, 127.1]},
+      {"kind": "line", "from": [125, 123.6], "to": [164, 117.4]},
+      {"kind": "line", "from": [198, 111.9], "to": [312, 93.7], "arrow": "end"},
+
+      {"kind": "line", "from": [10, 112], "to": [42, 106.9]},
+      {"kind": "line", "from": [70, 102.4], "to": [103, 97.1]},
+      {"kind": "line", "from": [125, 93.6], "to": [164, 87.4]},
+      {"kind": "line", "from": [198, 81.9], "to": [312, 63.7], "arrow": "end"},
+
+      {"kind": "line", "from": [14, 78], "to": [42, 73.5]},
+      {"kind": "line", "from": [70, 69], "to": [103, 63.8]},
+      {"kind": "line", "from": [125, 60.2], "to": [164, 54]},
+      {"kind": "line", "from": [198, 48.6], "to": [312, 30.3], "arrow": "end"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Three parallel plane wavefronts drawn as parallelograms in perspective; the front two show only their visible edges (hidden parts behind the next plane omitted, as printed). Parallel rays drawn as the printed visible segments, with arrowheads only on the rays leaving the last plane. Rays are printed in blue; drawn in default black ink since the figure is not about colour. No text is printed inside the figure."
+}

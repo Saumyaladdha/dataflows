@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [161, 250, 741, 655],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 11.10"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "After the whole of ice gets converted into water and as we continue further heating, we shall see that temperature begins to rise (Fig.11.9). The temperature keeps on rising till it reaches nearly 100 °C when it again becomes steady. The heat supplied is now being utilised to change water from liquid state to vapour or  gaseous state.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The change of state from liquid to vapour (or gas) is called vaporisation. It is observed that the temperature remains constant until the entire amount of the liquid is converted into vapour. That is, both the liquid and vapour states of the substance coexist in thermal equilibrium, during the change of state from liquid to vapour. The temperature at which the liquid and the vapour states of the substance coexist is called its boiling point. Let us do the following activity to understand the process of boiling of water.",
+      "bold_terms": ["vaporisation", "boiling point"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Take a round-bottom flask, more than half filled with water. Keep it over a burner and fix a",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Triple Point\nThe temperature of a substance remains constant during its change of state (phase change). A graph between the temperature T and the Pressure P of the substance is called a phase diagram or P – T diagram. The following figure shows the phase diagram of water and CO₂. Such a phase diagram divides the P – T plane into a solid-region, the vapour-region and the liquid-region. The regions are separated by the curves such as sublimation curve (BO), fusion curve (AO) and vaporisation curve (CO). The points on sublimation curve represent states in which solid and vapour phases coexist. The point on the sublimation curve BO represent states in which the solid and vapour phases co-exist. Points on the fusion curve AO represent states in which solid and liquid phase coexist. Points on the vapourisation curve CO represent states in which the liquid and vapour phases coexist. The temperature and pressure at which the fusion curve, the vaporisation curve and the sublimation curve meet and all the three phases of  a substance coexist is called the triple point of the substance. For example the triple point of water is represented by the temperature 273.16 K and pressure 6.11×10⁻³ Pa.",
+      "bold_terms": ["fusion curve", "vaporisation curve", "sublimation curve", "triple point"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [278, 1449, 1288, 1887],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 11.11:  Pressure-temperature phase diagrams for (a) water and (b) CO₂ (not to the scale)."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "287",
+    "2022-23"
+  ],
+  "note": "Page opens with Fig. 11.10 and a new indented paragraph, so nothing continues from the previous page (previous_page_last_block was null in the input although this is page 10). The running two-column prose ends mid-sentence in block n=5 ('...fix a'), which continues on the next page; the full-width 'Triple Point' box (n=6) with its Fig. 11.11 (n=7, n=8) is a complete floating box printed below the columns and is placed after n=5 in top-to-bottom reading order. last_block_continues_on_next is set true for the running prose of n=5, not for the box. The box's title 'Triple Point' is kept as the first line of the box block. Italic single-letter scalars T and P in the box are excluded from italic_terms per the brief. The '(a)'/'(b)' panel labels belong to figure n=7."
+}

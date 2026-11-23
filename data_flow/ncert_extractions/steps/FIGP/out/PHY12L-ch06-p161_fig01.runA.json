@@ -1,0 +1,83 @@
+{
+  "spec": {
+    "title": "Three loops (i) rectangle, (ii) triangle, (iii) irregular, moving in a magnetic field into the page",
+    "width": 552, "height": 574,
+    "draw": [
+      {"kind": "line", "from": [71, 485], "to": [79, 493]}, {"kind": "line", "from": [71, 493], "to": [79, 485]},
+      {"kind": "line", "from": [133, 485], "to": [141, 493]}, {"kind": "line", "from": [133, 493], "to": [141, 485]},
+      {"kind": "line", "from": [194, 485], "to": [202, 493]}, {"kind": "line", "from": [194, 493], "to": [202, 485]},
+      {"kind": "line", "from": [256, 485], "to": [264, 493]}, {"kind": "line", "from": [256, 493], "to": [264, 485]},
+      {"kind": "line", "from": [318, 485], "to": [326, 493]}, {"kind": "line", "from": [318, 493], "to": [326, 485]},
+      {"kind": "line", "from": [380, 485], "to": [388, 493]}, {"kind": "line", "from": [380, 493], "to": [388, 485]},
+      {"kind": "line", "from": [439, 485], "to": [447, 493]}, {"kind": "line", "from": [439, 493], "to": [447, 485]},
+
+      {"kind": "line", "from": [71, 414], "to": [79, 422]}, {"kind": "line", "from": [71, 422], "to": [79, 414]},
+      {"kind": "line", "from": [133, 414], "to": [141, 422]}, {"kind": "line", "from": [133, 422], "to": [141, 414]},
+      {"kind": "line", "from": [194, 414], "to": [202, 422]}, {"kind": "line", "from": [194, 422], "to": [202, 414]},
+      {"kind": "line", "from": [256, 414], "to": [264, 422]}, {"kind": "line", "from": [256, 422], "to": [264, 414]},
+      {"kind": "line", "from": [318, 414], "to": [326, 422]}, {"kind": "line", "from": [318, 422], "to": [326, 414]},
+      {"kind": "line", "from": [380, 414], "to": [388, 422]}, {"kind": "line", "from": [380, 422], "to": [388, 414]},
+      {"kind": "line", "from": [439, 414], "to": [447, 422]}, {"kind": "line", "from": [439, 422], "to": [447, 414]},
+
+      {"kind": "line", "from": [71, 344], "to": [79, 352]}, {"kind": "line", "from": [71, 352], "to": [79, 344]},
+      {"kind": "line", "from": [133, 344], "to": [141, 352]}, {"kind": "line", "from": [133, 352], "to": [141, 344]},
+      {"kind": "line", "from": [194, 344], "to": [202, 352]}, {"kind": "line", "from": [194, 352], "to": [202, 344]},
+      {"kind": "line", "from": [256, 344], "to": [264, 352]}, {"kind": "line", "from": [256, 352], "to": [264, 344]},
+      {"kind": "line", "from": [318, 344], "to": [326, 352]}, {"kind": "line", "from": [318, 352], "to": [326, 344]},
+      {"kind": "line", "from": [380, 344], "to": [388, 352]}, {"kind": "line", "from": [380, 352], "to": [388, 344]},
+      {"kind": "line", "from": [439, 344], "to": [447, 352]}, {"kind": "line", "from": [439, 352], "to": [447, 344]},
+
+      {"kind": "line", "from": [71, 273], "to": [79, 281]}, {"kind": "line", "from": [71, 281], "to": [79, 273]},
+      {"kind": "line", "from": [133, 273], "to": [141, 281]}, {"kind": "line", "from": [133, 281], "to": [141, 273]},
+      {"kind": "line", "from": [194, 273], "to": [202, 281]}, {"kind": "line", "from": [194, 281], "to": [202, 273]},
+      {"kind": "line", "from": [256, 273], "to": [264, 281]}, {"kind": "line", "from": [256, 281], "to": [264, 273]},
+      {"kind": "line", "from": [318, 273], "to": [326, 281]}, {"kind": "line", "from": [318, 281], "to": [326, 273]},
+      {"kind": "line", "from": [380, 273], "to": [388, 281]}, {"kind": "line", "from": [380, 281], "to": [388, 273]},
+      {"kind": "line", "from": [439, 273], "to": [447, 281]}, {"kind": "line", "from": [439, 281], "to": [447, 273]},
+
+      {"kind": "line", "from": [71, 203], "to": [79, 211]}, {"kind": "line", "from": [71, 211], "to": [79, 203]},
+      {"kind": "line", "from": [133, 203], "to": [141, 211]}, {"kind": "line", "from": [133, 211], "to": [141, 203]},
+      {"kind": "line", "from": [194, 203], "to": [202, 211]}, {"kind": "line", "from": [194, 211], "to": [202, 203]},
+      {"kind": "line", "from": [256, 203], "to": [264, 211]}, {"kind": "line", "from": [256, 211], "to": [264, 203]},
+      {"kind": "line", "from": [318, 203], "to": [326, 211]}, {"kind": "line", "from": [318, 211], "to": [326, 203]},
+      {"kind": "line", "from": [380, 203], "to": [388, 211]}, {"kind": "line", "from": [380, 211], "to": [388, 203]},
+      {"kind": "line", "from": [439, 203], "to": [447, 211]}, {"kind": "line", "from": [439, 211], "to": [447, 203]},
+
+      {"kind": "line", "from": [71, 132], "to": [79, 140]}, {"kind": "line", "from": [71, 140], "to": [79, 132]},
+      {"kind": "line", "from": [133, 132], "to": [141, 140]}, {"kind": "line", "from": [133, 140], "to": [141, 132]},
+      {"kind": "line", "from": [194, 132], "to": [202, 140]}, {"kind": "line", "from": [194, 140], "to": [202, 132]},
+      {"kind": "line", "from": [256, 132], "to": [264, 140]}, {"kind": "line", "from": [256, 140], "to": [264, 132]},
+      {"kind": "line", "from": [318, 132], "to": [326, 140]}, {"kind": "line", "from": [318, 140], "to": [326, 132]},
+      {"kind": "line", "from": [380, 132], "to": [388, 140]}, {"kind": "line", "from": [380, 140], "to": [388, 132]},
+      {"kind": "line", "from": [439, 132], "to": [447, 140]}, {"kind": "line", "from": [439, 140], "to": [447, 132]},
+
+      {"kind": "polygon", "points": [[20, 496], [70, 546], [168, 448], [118, 398]], "fill": "#d4d4d4"},
+      {"kind": "line", "from": [143, 423], "to": [188, 379], "arrow": "end"},
+      {"kind": "label", "text": "d", "style": "serif", "at": [77, 556]},
+      {"kind": "label", "text": "a", "style": "serif", "at": [12, 479]},
+      {"kind": "label", "text": "c", "style": "serif", "at": [178, 452]},
+      {"kind": "label", "text": "b", "style": "serif", "at": [115, 387]},
+      {"kind": "label", "text": "(i)", "style": "serif", "at": [25, 422]},
+
+      {"kind": "polygon", "points": [[416, 383], [416, 310], [483, 347]], "fill": "#d4d4d4"},
+      {"kind": "line", "from": [483, 347], "to": [540, 347], "arrow": "end"},
+      {"kind": "label", "text": "a", "style": "serif", "at": [416, 394]},
+      {"kind": "label", "text": "b", "style": "serif", "at": [407, 302]},
+      {"kind": "label", "text": "c", "style": "serif", "at": [490, 334]},
+      {"kind": "label", "text": "(ii)", "style": "serif", "at": [500, 287]},
+
+      {"kind": "curve", "closed": true, "fill": "#d4d4d4", "points": [[100, 229], [115, 239], [125, 274], [140, 284], [180, 289], [230, 282], [250, 259], [262, 214], [260, 189], [235, 159], [213, 134], [210, 74], [190, 59], [130, 54], [80, 74], [40, 99], [27, 134], [45, 189], [80, 224]]},
+      {"kind": "line", "from": [75, 77], "to": [35, 29], "arrow": "end"},
+      {"kind": "label", "text": "a", "style": "serif", "at": [78, 238]},
+      {"kind": "label", "text": "b", "style": "serif", "at": [265, 252]},
+      {"kind": "label", "text": "c", "style": "serif", "at": [226, 132]},
+      {"kind": "label", "text": "d", "style": "serif", "at": [73, 47]},
+      {"kind": "label", "text": "(iii)", "style": "serif", "at": [140, 24]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Three shaded loops (i) rectangle, (ii) triangle, (iii) irregular loop, each with a velocity arrow, in a uniform field of crosses (into the page; printed in blue, drawn black). Crosses drawn as short line pairs."
+}

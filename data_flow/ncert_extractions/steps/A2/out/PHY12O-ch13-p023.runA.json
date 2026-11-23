@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "β-rays are electrons. γ-rays are electromagnetic radiation of wavelengths shorter than X-rays;",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "11. Law of radioactive decay :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [910, 388, 1110, 430],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "where λ is the decay constant or disintegration constant.\nThe half-life T₁/₂ of a radionuclide is the time in which N has been reduced to one-half of its initial value. The mean life τ is the time at which N has been reduced to e⁻¹ of its initial value",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [594, 565, 830, 640],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "12. Energy is released when less tightly bound nuclei are transmuted into more tightly bound nuclei. In fission, a heavy nucleus like ²³⁵₉₂U breaks into two smaller fragments, e.g.,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1005, 722, 1402, 765],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "13. The fact that more neutrons are produced in fission than are consumed gives the possibility of a chain reaction with each neutron that is produced triggering another fission. The chain reaction is uncontrolled and rapid in a nuclear bomb explosion. It is controlled and steady in a nuclear reactor. In a reactor, the value of the neutron multiplication factor k is maintained at 1.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "14. In fusion, lighter nuclei combine to form a larger nucleus. Fusion of hydrogen nuclei into helium nuclei is the source of energy of all stars including our sun.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [180, 1097, 1498, 1778],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "heading",
+      "text": "POINTS TO PONDER"
+    },
+    {
+      "n": 12,
+      "kind": "list",
+      "text": "1. The density of nuclear matter is independent of the size of the nucleus. The mass density of the atom does not follow this rule.\n2. The radius of a nucleus determined by electron scattering is found to be slightly different from that determined by alpha-particle scattering.",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "460",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-way through item 10 of the chapter Summary box (no item number, β-rays sentence), so the first block is marked as continuing from the previous page. Inline law N(t) = N(0) e^(−λt) (exponent −λt has no faithful Unicode superscript form), the display equation T₁/₂ = ln 2/λ = τ ln 2, the fission reaction and the summary table of physical quantities are deferred as needs_special. The POINTS TO PONDER box shows items 1-2 only and very likely continues with further items on the next page, so last_block_continues_on_next is true although item 2 ends with a full stop."
+}

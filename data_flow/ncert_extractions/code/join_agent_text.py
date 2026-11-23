@@ -49,9 +49,10 @@ import glob
 import json
 import os
 import re
+import unicodedata
 
 # Most settled run wins, matching build_html_layout_data.py's own ordering.
-_RUN_PRIORITY = {"adjudicated": 0, "retry2": 1, "retry1": 2, "runB": 3, "runA": 4}
+_RUN_PRIORITY = {"adjudicated": 0, "retry3": 1, "retry2": 2, "retry1": 3, "runB": 4, "runA": 5}
 
 # The roles that carry a page's readable text. Furniture is excluded deliberately: the folio and
 # the running head are measured off the page and must not be replaced by a block the agent
@@ -69,10 +70,17 @@ _A2_KIND_TO_ROLE = {
     # Markdown as a bullet point and its figure never got its number.
     "figure_caption": "figure_caption",
     "table": "table",
+    # An exercise, as the brief's `question` kind: an item of the Exercises list (the build
+    # splits it into its question), never the bold-numbered heading the layer took it for.
+    "question": "list",
 }
 
 
 _SCRIPT_DIGITS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉", "01234567890123456789")
+
+
+# Greek as the Symbol font encodes it: the text layer of a Symbol-set `λ` reads `l`, `ω` `w`.
+_SYMBOL_LATIN = str.maketrans("αβγδεζηθικλμνξπρστυφχψωΔΦΩΛΘΣΠ", "abgdezhqiklmnxprstufcywDFWLQSP")
 
 
 def _norm(s):
@@ -81,6 +89,10 @@ def _norm(s):
     # and the block went unclaimed -- its sentence printed twice (BIO12L ch05 p105).
     s = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉]+",
                lambda m: " " + m.group().translate(_SCRIPT_DIGITS) + " ", s or "")
+    # ...and a raised or lowered LETTER is that letter: the agent's `Cₚ` lost its `ₚ` and
+    # `where Cₚ is the molar specific heat at constant pressure` never matched the layer's
+    # `where Cp is ...` (PHY11O ch13 p012) -- the sentence was dropped from the chapter
+    s = unicodedata.normalize("NFKC", s)
     return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
 
 
@@ -94,6 +106,22 @@ def best_a2_path(chapter, page_num, steps_dir="steps"):
         label = os.path.basename(p).split(".")[-2]
         return _RUN_PRIORITY.get(label, 9)
     return sorted(cands, key=rank)[0]
+
+
+def _opening_score(p, q):
+    """How alike two normalised keys are where they BEGIN, cut to the shorter (`_align`).
+
+    The texts must start together: cut to 25 letters, `the fundamental frequency corresponds
+    ...` and the layer's later line `fundamental frequency : 3 v` (PHY11O ch15 p015) share 21
+    of them, and the paragraph was paired with its own fourth line."""
+    k = min(len(p), len(q))
+    if k >= 12:
+        p, q = p[:k], q[:k]
+    sm = difflib.SequenceMatcher(None, p, q, autojunk=False)
+    first = next((blk for blk in sm.get_matching_blocks() if blk.size >= 3), None)
+    if first is None or abs(first.a - first.b) > 2 or min(first.a, first.b) > 3:
+        return 0.0
+    return sm.ratio()
 
 
 def _align(agent_texts, pdf_texts):
@@ -126,18 +154,32 @@ def _align(agent_texts, pdf_texts):
                 pairs.append((i1 + k, j1 + k))
         elif tag == "replace":
             # A replace is usually the SAME block worded slightly differently (the agent fixed
-            # notation). Pair them up positionally within the replaced span, and only where the
-            # two are recognisably the same text.
-            for k in range(max(i2 - i1, j2 - j1)):
-                ai = i1 + k if i1 + k < i2 else None
-                bj = j1 + k if j1 + k < j2 else None
-                if ai is not None and bj is not None:
-                    ratio = difflib.SequenceMatcher(None, a[ai], b[bj]).ratio()
-                    pairs.append((ai, bj) if ratio >= 0.55 else (ai, None))
-                    if ratio < 0.55 and bj is not None:
-                        pairs.append((None, bj))
+            # notation). Pair them up in order within the replaced span, and only where the
+            # two are recognisably the same text -- the best in-order pairing, not position by
+            # position: PHY11O ch14 p010's `F₁ = -k x (...` / `F₂ = -k x (...` against the
+            # layer's `F1 = -k x (... on` / `the left side, ...` / `F2 = ...` paired F₂ with F₁'s
+            # second line, and F₂ was printed on F₁'s line over the text beside it.
+            # (scored on their OPENINGS, cut to the shorter: whole, `2.4 KINEMATIC EQUATIONS FOR
+            # UNIFORMLY ACCELERATED MOTION` resembled the layer's second line `FOR UNIFORMLY
+            # ...` more than its first `2.4 KINEMATIC EQUATIONS`, and the heading split in two)
+            n, m = i2 - i1, j2 - j1
+            r = [[_opening_score(a[i1 + x], b[j1 + y]) for y in range(m)] for x in range(n)]
+            best = [[0.0] * (m + 1) for _ in range(n + 1)]
+            for x in range(n - 1, -1, -1):
+                for y in range(m - 1, -1, -1):
+                    take = (r[x][y] + best[x + 1][y + 1]) if r[x][y] >= 0.65 else -1.0
+                    best[x][y] = max(take, best[x + 1][y], best[x][y + 1])
+            x = y = 0
+            while x < n or y < m:
+                if x < n and y < m and r[x][y] >= 0.65 and best[x][y] == r[x][y] + best[x + 1][y + 1]:
+                    pairs.append((i1 + x, j1 + y))
+                    x, y = x + 1, y + 1
+                elif x < n and (y >= m or best[x][y] == best[x + 1][y]):
+                    pairs.append((i1 + x, None))
+                    x += 1
                 else:
-                    pairs.append((ai, bj))
+                    pairs.append((None, j1 + y))
+                    y += 1
         elif tag == "delete":
             pairs += [(i, None) for i in range(i1, i2)]
         elif tag == "insert":
@@ -170,6 +212,11 @@ def _pair_out_of_order(pairs, agent_texts, pdf_texts, min_ratio=0.6):
             b = _norm(pdf_texts[bj])[:200]
             if a and b:
                 r = difflib.SequenceMatcher(None, a, b, autojunk=False).ratio()
+                # ...or a layer piece that IS the block's opening line: PHY11O ch15 p015's
+                # `The fundamental frequency corresponds to n = 0,` ends the left column and the
+                # paragraph runs on in the right; whole against whole they share a fifth.
+                if r < min_ratio and len(b) >= 25:
+                    r = max(r, _opening_score(a, b) - 0.1)
                 if r >= min_ratio:
                     cands.append((r, ai, bj))
     match, used_b = {}, set()
@@ -203,7 +250,18 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
     for pi, page in enumerate(layout["pages"], 1):
         stats["pages"] += 1
         path = best_a2_path(chapter, pi, steps_dir)
-        els = [e for e in page["elements_in_reading_order"] if e["role"] in _TEXT_ROLES]
+        # A MARKER IS NO TEXT: the Example arrow `⊳` (a Wingdings3 glyph, split off its
+        # neighbours) beside PHY11L ch12 p005's Example 12.2 was absorbed into the right
+        # column's list, whose box then reached up over the Answer above it.
+        els = [e for e in page["elements_in_reading_order"] if e["role"] in _TEXT_ROLES
+               and re.search(r"[A-Za-z0-9]", e.get("text") or "")]
+        # the page's whole layer text, for `_restore_symbol_words`: a read paired with a block of
+        # one line sees the Symbol words of the lines absorbed under it (PHY12L ch01 p031's
+        # `± π/2`, `φ = E.ΔS`, two lines below the `(a) Since ...` it was paired with)
+        _PAGE_LAYER[0] = " ".join(e.get("text") or "" for e in page["elements_in_reading_order"])
+        for e in page["elements_in_reading_order"]:
+            if e["role"] in _TEXT_ROLES and not any(e is x for x in els):
+                e["text_source"] = "pdf-text-layer"
         if not path:
             stats["pages_missing"].append(page.get("printed_page_number") or pi)
             page["text_source"] = "pdf-text-layer (NO AGENT READ)"
@@ -217,6 +275,7 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
         except (OSError, json.JSONDecodeError):
             page["text_source"] = "pdf-text-layer (agent file unreadable)"
             continue
+        a2["blocks"] = _split_example_answer(a2.get("blocks") or [])
         blocks = [b for b in (a2.get("blocks") or []) if (b.get("text") or "").strip()]
         # A PAGE THE AGENT FOUND EMPTY keeps none of the layer's text it listed as furniture.
         # The blank notes page closing BIO11L ch19 prints only `NOTE`; it survived as a
@@ -284,12 +343,104 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             continue
 
         if _split_leading_tails(blocks, els, page):
-            els = [e for e in page["elements_in_reading_order"] if e["role"] in _TEXT_ROLES]
+            els = [e for e in page["elements_in_reading_order"] if e["role"] in _TEXT_ROLES
+                   and re.search(r"[A-Za-z0-9]", e.get("text") or "")]
+        if new_rules and _split_at_equations(a2.get("blocks") or [], page):
+            els = [e for e in page["elements_in_reading_order"] if e["role"] in _TEXT_ROLES
+                   and re.search(r"[A-Za-z0-9]", e.get("text") or "")]
         pairs = _align([b.get("text", "") for b in blocks], [e.get("text", "") for e in els])
         followers = _claim_followers(pairs, blocks, els)
         claimed = {ai for tail in followers.values() for ai in tail}
         absorbed = _claim_absorbed(pairs, blocks, els)
-        matched_pdf, inserts, dropped, heads_before = set(), [], [], []
+        if new_rules:
+            # An equation's own line is never absorbed into prose: A2S's LaTeX lands on it
+            # (PHY11L ch01 p006 lost both relative-error equations into the sentence above).
+            eq_boxes = _special_boxes(a2.get("blocks") or [])  # equations carry no text
+            # (a line an INLINE equation ends is still prose: PHY12O ch07 p016's `ω0, Xc = XL,
+            # and the impedance is minimum (Z = √(R²+0²) = R). This` has the formula in its last
+            # quarter; kept out of the paragraph, it printed under its first line, over it)
+            absorbed = {bj: [j for j in js if not _in_equation(els[j].get("bbox_pt"), eq_boxes, 0.5)]
+                        for bj, js in absorbed.items()}
+            # ...nor a CAPTION'S LAST LINE: PHY12L ch01 p014's `charge –Q.` ends FIGURE 1.8's
+            # caption, a side note set right under it; its one word was in Example 1.6's text,
+            # the paragraph took it, and its box ran from the page's head to the foot margin
+            caps = [e["bbox_pt"] for e in els if e.get("role") == "figure_caption" and e.get("bbox_pt")]
+
+            def _caption_tail(j):
+                b = els[j].get("bbox_pt")
+                if not b or els[j].get("role") not in ("side_note", "paragraph"):
+                    return False
+                if len(re.findall(r"[A-Za-z]{2,}", els[j].get("text") or "")) > 6:
+                    return False
+                chain = [c for c in caps]
+                for e in els:            # the caption's own further lines
+                    eb = e.get("bbox_pt")
+                    if e is not els[j] and eb and e.get("role") == "side_note" and any(
+                            0 <= eb[1] - c[3] <= 4 and min(eb[2], c[2]) - max(eb[0], c[0]) > 0 for c in chain):
+                        chain.append(eb)
+                return any(0 <= b[1] - c[3] <= 4 and min(b[2], c[2]) - max(b[0], c[0]) > 0 for c in chain)
+            absorbed = {bj: [j for j in js if not _caption_tail(j)] for bj, js in absorbed.items()}
+            # ...nor a piece INSIDE A TABLE A2 deferred: PHY12L ch01 p040's `positive charge`
+            # (the last line of a Remarks cell) shared words with Points to Ponder's first item,
+            # the list took it, and its box reached up over the summary table
+            tbl_boxes = [[v * 72.0 / 200.0 for v in b["bbox"]] for b in a2.get("blocks") or []
+                         if b.get("needs_special") and (b.get("kind") or "") in ("table", "figure")
+                         and len(b.get("bbox") or []) == 4]
+            absorbed = {bj: [j for j in js if not _in_equation(els[j].get("bbox_pt"), tbl_boxes, 0.5)]
+                        for bj, js in absorbed.items()}
+        matched_pdf, inserts, dropped, heads_before, hosts = set(), [], [], [], []
+        # A HEADING ON THE FIRST LINE OF THE NEXT LAYER BLOCK. The layer reads `EXERCISES` and
+        # `7.1 Answer the following : (a) ...` as one block (PHY11L ch07 p015); A2 reads the
+        # heading apart, the alignment pairs the block with `7.1` and the heading was dropped
+        # as unmatched -- so the chapter had no Exercises section and every exercise fell into
+        # the Summary. The heading takes the block's first printed line; the block keeps the rest.
+        matched_at = {ai: bj for ai, bj in pairs if ai is not None and bj is not None}
+        # ...or the layer took the heading for page furniture: PHY11L ch13 p016 prints
+        # `Exercises` at the head of the page, where the running head sits, and the layer filed
+        # it with the folio -- the chapter had no Exercises section. A furniture element saying
+        # exactly what A2's unmatched heading says is that heading.
+        for ai, bj in pairs:
+            if bj is not None or ai is None:
+                continue
+            hb = blocks[ai]
+            if (hb.get("kind") or "").lower() != "heading" or not _norm(hb.get("text")):
+                continue
+            # only a heading that opens a section: a numbered one, or Summary / Exercises /
+            # Points to Ponder -- not an example's `Answer` label (ch13 p004), which as a
+            # section swallowed everything after it
+            import chapter_tree as _ct
+            _h = (hb.get("text") or "").strip()
+            if not (re.match(r"\d+(\.\d+)+\s", _h)
+                    or re.sub(r"[^a-z]", "", _h.lower()) in _ct._UNNUMBERED):
+                continue
+            furn = next((e for e in page["elements_in_reading_order"]
+                         if e.get("role") in ("running_header", "page_furniture", "page_header")
+                         and _norm(e.get("text")) == _norm(hb.get("text"))), None)
+            if furn is not None:
+                _take_agent_block(furn, hb)
+                furn["role"] = "section_heading"
+                stats["headings_from_furniture"] = stats.get("headings_from_furniture", 0) + 1
+        for ai, bj in pairs:
+            if bj is not None or ai is None or ai + 1 not in matched_at:
+                continue
+            hb = blocks[ai]
+            if (hb.get("kind") or "").lower() != "heading":
+                continue
+            host = els[matched_at[ai + 1]]
+            lines = host.get("line_boxes_pt") or []
+            if len(lines) < 2 or not _norm(hb.get("text")) or _norm(lines[0].get("text")) != _norm(hb.get("text")):
+                continue
+            head = dict(host)
+            head.pop("continues_from_previous", None)
+            _take_agent_block(head, hb)
+            head["role"] = "section_heading"
+            first = [ln for ln in lines if abs(ln["bbox_pt"][3] - lines[0]["bbox_pt"][3]) < 1.0]
+            _set_part_geometry(head, host, first, page)
+            _set_part_geometry(host, dict(host), lines[len(first):], page)
+            host["text"] = re.sub(r"^\s*" + re.escape((lines[0].get("text") or "").strip())
+                                  + r"[\s:.]*", "", host.get("text") or "", count=1)
+            heads_before.append((head, host))
+            stats["headings_split_from_layer"] = stats.get("headings_split_from_layer", 0) + 1
         for ai, bj in pairs:
             if ai is None or bj is None:
                 if ai is not None and ai not in claimed:
@@ -302,6 +453,7 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             src = dict(el)
             _take_agent_block(el, blk)
             matched_pdf.add(bj)
+            hosts.append((bj, src, blk))
             stats["blocks_replaced"] += 1
             # A HEADING THE AGENT'S BLOCK OPENS WITH STAYS A HEADING. A2 reads the boxed Summary
             # as one block, `SUMMARY` included; absorbed, the centred heading also failed the
@@ -326,18 +478,74 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             # plus` | `the first uncertain digit ...`, p005, p008). The piece in the other column
             # keeps its own box and takes the agent's words from its own first words on, marked
             # as continuing -- the build joins the two into one node with a box per piece.
+            conts = []
             for j in list(absorbed.get(bj) or []) if new_rules else []:
                 cut = _column_continuation_cut(src, els[j], el.get("text") or "")
                 if cut is None:
+                    # ...THE OTHER WAY ROUND: the absorbed piece is the paragraph's HEAD and the
+                    # matched block its continuation. PHY11O ch06 p016's `where F12 is the force
+                    # exerted on the first particle` closes the left column and `by the second
+                    # particle. F21 is likewise ...` opens the right; A2's block was paired with
+                    # the right piece, the left was absorbed, and the union box covered the page.
+                    rev = _column_continuation_cut(els[j], src, el.get("text") or "")
+                    mb_, hb_ = els[j].get("bbox_pt"), src.get("bbox_pt")
+                    if rev is not None and mb_ and hb_ and (mb_[0] < hb_[0] or mb_[1] > hb_[1]):
+                        head_text = el["text"][:rev].rstrip()
+                        el["text"] = el["text"][rev:].strip()
+                        _take_runs(el, src)
+                        _take_agent_block(els[j], dict(blk, text=head_text))
+                        absorbed[bj].remove(j)
+                        matched_pdf.add(j)
+                        els[j]["col_key"] = els[j].get("col_key") or f"{pi}-{j}h"
+                        el["continues_from_previous"] = True
+                        el["col_cont_of"] = els[j]["col_key"]
+                        stats["column_heads_split"] = stats.get("column_heads_split", 0) + 1
+                        # ...with the other pieces of the head's column: PHY11L ch12 p004's
+                        # `1 moles of gas 1, µ` / `2 moles of gas 2,` (the layer's cuts at µ1, µ2)
+                        # were unioned into the right column's piece and drew it over the page
+                        for j2 in list(absorbed.get(bj) or []):
+                            b2 = els[j2].get("bbox_pt")
+                            if b2 and min(b2[2], mb_[2]) - max(b2[0], mb_[0]) > 0.3 * min(
+                                    b2[2] - b2[0], mb_[2] - mb_[0]):
+                                _set_union_geometry(els[j], [dict(els[j]), els[j2]], page)
+                                absorbed[bj].remove(j2)
+                                matched_pdf.add(j2)
+                                dropped.append(els[j2])
                     continue
+                conts.append(j)
                 absorbed[bj].remove(j)
                 tail_text = el["text"][cut:].strip()
                 el["text"] = el["text"][:cut].rstrip()
                 _take_runs(el, src)
                 _take_agent_block(els[j], dict(blk, text=tail_text, continues_from_previous=True))
                 els[j]["continues_from_previous"] = True
+                # Tied to its OWN host: "the paragraph before it" joined p005's right-column
+                # `decimal place. The final result ...` to the paragraph overleaf instead.
+                el["col_key"] = el.get("col_key") or f"{pi}-{bj}"
+                els[j]["col_cont_of"] = el["col_key"]
                 matched_pdf.add(j)
                 stats["column_continuations"] = stats.get("column_continuations", 0) + 1
+            # ...AND EVERY OTHER PIECE IN THAT COLUMN GOES WITH THE CONTINUATION, never into the
+            # host's box. PHY11O ch01 p008's right column opens with two layer pieces (`electric
+            # force between two protons, for example, is` and `36 times the gravitational force
+            # ...`, split at the superscript of 10^36): the first was cut off as the continuation,
+            # the second was looked for in the host's REMAINING words, not found, and its box was
+            # unioned with the left column's -- the paragraph was drawn across both columns.
+            for j in list(absorbed.get(bj) or []) if conts else []:
+                mb, hb = els[j].get("bbox_pt"), src.get("bbox_pt")
+                if not mb or not hb or min(hb[2], mb[2]) - max(hb[0], mb[0]) > 0.3 * min(
+                        hb[2] - hb[0], mb[2] - mb[0]):
+                    continue                              # same column as the host
+                home = next((c for c in conts if els[c].get("bbox_pt") and min(
+                    els[c]["bbox_pt"][2], mb[2]) - max(els[c]["bbox_pt"][0], mb[0]) > 0.5 * min(
+                    els[c]["bbox_pt"][2] - els[c]["bbox_pt"][0], mb[2] - mb[0])), None)
+                if home is None:
+                    continue
+                _set_union_geometry(els[home], [dict(els[home]), els[j]], page)
+                absorbed[bj].remove(j)
+                matched_pdf.add(j)
+                dropped.append(els[j])
+                stats["column_continuation_pieces"] = stats.get("column_continuation_pieces", 0) + 1
             if absorbed.get(bj):
                 # SEVERAL LAYER BLOCKS, ONE AGENT BLOCK -- the agent's text already holds them,
                 # so they leave the page and the element takes their measured boxes.
@@ -392,6 +600,76 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             inserts.append((el, parts))
             stats["blocks_split_from_layer"] = stats.get("blocks_split_from_layer", 0) + len(parts)
             stats["blocks_replaced"] += len(parts)
+        # A COLUMN'S CONTINUATION THE ALIGNMENT NEVER REACHED. PHY11O ch05 p009's list `1. ...
+        # 2. ... 3. Action and reaction forces act on different bodies ...` runs from the foot of
+        # the left column to the head of the right, but the Newton box (full width, under both)
+        # sits between them in the layer's order, so the right column's piece (`comes before
+        # reaction i.e action is the cause ...`) was never absorbed: the list kept its words in
+        # one left-column box and printed them down over the box. An unmatched layer piece in
+        # another column whose opening words a matched agent block holds past its start is that
+        # block's continuation, as if absorbed.
+        for j, e in enumerate(els) if new_rules else []:
+            if (j in matched_pdf or e.get("role") not in _TEXT_ROLES or not e.get("bbox_pt")
+                    or len(re.findall(r"[A-Za-z]{3,}", e.get("text") or "")) < 6):
+                continue
+            for bj, src, blk in hosts:
+                el0 = els[bj]
+                if any(el0 is d for d in dropped) or not (el0.get("text") or "").strip():
+                    continue
+                # (or a piece split off it: the list's items 2-3 became their own element when
+                # its left-column lines were divided, and the host's own text no longer held
+                # `comes before reaction ...` -- PHY11O ch05 p009 again)
+                parts_ = [el0] + [x for x in page["elements_in_reading_order"]
+                                  if x is not el0 and x.get("a2_block_n") == el0.get("a2_block_n")
+                                  and x.get("a2_block_n") is not None
+                                  and x.get("text_source") == "a2-agent"]
+                cut, el = None, el0
+                # (a FIGURE between them in their column is the same as a box: PHY11L ch13
+                # p003's paragraph gives two lines, then Figs. 13.2(a) and (b) with their
+                # captions, then `in the context of position only ... different times.` --
+                # left unpaired, its words printed squeezed into the two-line box over the
+                # figure)
+                def _between(a, b):
+                    a, b = a.get("bbox_pt"), b.get("bbox_pt")
+                    if not a or not b:
+                        return False
+                    lo, hi = min(a[3], b[3]), max(a[1], b[1])
+                    return any(x.get("role") in ("figure", "figure_caption", "table")
+                               and x.get("bbox_pt") and lo - 2 <= x["bbox_pt"][1]
+                               and x["bbox_pt"][3] <= hi + 2
+                               and min(x["bbox_pt"][2], b[2]) - max(x["bbox_pt"][0], b[0]) > 0
+                               for x in page["elements_in_reading_order"])
+                for cand in reversed(parts_):
+                    cut = _column_continuation_cut(cand if cand is not el0 else src, e,
+                                                   cand.get("text") or "",
+                                                   between=_between(cand, e))
+                    if cut is not None:
+                        el = cand
+                        break
+                if cut is None:
+                    continue
+                tail_text = el["text"][cut:].strip()
+                if len(tail_text) > 1.5 * len(e.get("text") or "") + 80:
+                    continue                    # the host goes on well past this piece
+                el["text"] = el["text"][:cut].rstrip()
+                _take_runs(el, dict(el))
+                _take_agent_block(e, dict(blk, text=tail_text, continues_from_previous=True))
+                e["continues_from_previous"] = True
+                # (a piece split off the host keeps a key of its OWN: given the host's `{pi}-{bj}`,
+                # PHY11L ch13 p003's text below the figure followed the left column's host, before
+                # the two lines above the figure it continues)
+                el["col_key"] = el.get("col_key") or (f"{pi}-{bj}" if el is el0
+                                                      else f"{pi}-{bj}-{j}c")
+                e["col_cont_of"] = el["col_key"]
+                matched_pdf.add(j)
+                stats["column_continuations_rescued"] = stats.get("column_continuations_rescued", 0) + 1
+                break
+        if new_rules:
+            _rescue_inline_math_pairs(blocks, els, pairs, claimed, matched_pdf, dropped, stats,
+                                      a2.get("blocks") or [], page=page)
+            _rescue_line_runs(blocks, els, matched_pdf, dropped, stats, page)
+            _absorb_line_scraps(els, matched_pdf, dropped, stats,
+                                _special_boxes(a2.get("blocks") or []))
         for j, e in enumerate(els):
             if j not in matched_pdf:
                 e["text_source"] = "pdf-text-layer"
@@ -427,8 +705,147 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             page["elements_in_reading_order"] = [e for e in order
                                                  if not any(e is t for t in twins)]
             stats["equation_twins_dropped"] = stats.get("equation_twins_dropped", 0) + len(twins)
+        # AN EQUATION'S LOOSE SUBSCRIPTS. The layer gives a displayed formula's small letters as
+        # their own lines (`g d g` / `E E E` under PHY11L ch07 p014's g(d) equation); split off
+        # as a leftover block they were joined to the next list item, which then printed
+        # `gdgEEE 5. The gravitational force ...` with its box over the equation. A leftover
+        # holding only one- or two-letter tokens, inside a box A2 read as an equation, goes.
+        eq_boxes = [[v * 72.0 / 200.0 for v in b["bbox"]] for b in (a2.get("blocks") or [])
+                    if (b.get("kind") or "").lower() == "equation" and len(b.get("bbox") or []) == 4]
+        def _inside_eq(bp):
+            area = max(1e-6, (bp[2] - bp[0]) * (bp[3] - bp[1]))
+            for q in eq_boxes:
+                ix = max(0.0, min(bp[2], q[2]) - max(bp[0], q[0]))
+                iy = max(0.0, min(bp[3], q[3]) - max(bp[1], q[1]))
+                if ix * iy / area >= 0.5:
+                    return True
+            return False
+        order = page["elements_in_reading_order"]
+        # Only a piece cut off the head of a block (`_split_leading_tails`): the equation's own
+        # layer block is short tokens too, and is what the transcription joins to.
+        scraps = [e for e in order if e.get("text_source") == "pdf-text-layer" and e.get("_lead_piece")
+                  and e["role"] in _TEXT_ROLES and e.get("bbox_pt") and (e.get("text") or "").strip()
+                  and all(len(w) <= 2 for w in (e.get("text") or "").split())
+                  and _inside_eq(e["bbox_pt"])]
+        if scraps:
+            page["elements_in_reading_order"] = [e for e in order
+                                                 if not any(e is s for s in scraps)]
+            stats["equation_scraps_dropped"] = stats.get("equation_scraps_dropped", 0) + len(scraps)
+        if new_rules:
+            _move_foot_lines(page, stats)
     layout["text_join"] = stats
     return stats
+
+
+def _move_foot_lines(page, stats):
+    """A block's last measured lines that print the NEXT block's words are the next block's.
+
+    The layer runs the head of a list into the paragraph above it: PHY11L ch10 p009 gave
+    `Answer In solving this example ...` with `Mass of water (m2) = 0.25 kg` and `Mass of
+    calorimeter (m3) = 0.14 kg` under it, so the paragraph's box covered them, the list of
+    five was pressed into three lines' room and ran over `Specific heat capacity of ...`.
+    A foot line whose letters are in the next agent block of its column and not in its own
+    block's text moves, box and all, to that block."""
+    def letters(t):
+        return re.sub(r"[^a-z]", "", (t or "").lower())
+    order = page["elements_in_reading_order"]
+    agent = [e for e in order if e.get("text_source") == "a2-agent" and e.get("bbox_pt")
+             and e.get("role") in ("paragraph", "list") and not e.get("latex")]
+    pw, ph = page["page_width_pt"], page["page_height_pt"]
+    sw, sh = page.get("sheet_pt") or (pw, ph)
+    dx, dy = page.get("sheet_offset_pt") or (0.0, 0.0)
+
+    def reset(e, lines):
+        x0 = min(ln["bbox_pt"][0] for ln in lines); y0 = min(ln["bbox_pt"][1] for ln in lines)
+        x1 = max(ln["bbox_pt"][2] for ln in lines); y1 = max(ln["bbox_pt"][3] for ln in lines)
+        e["line_boxes_pt"] = sorted(lines, key=lambda ln: ln["bbox_pt"][3])
+        e["line_count"] = len(lines)
+        e["bbox_pt"] = [x0, y0, x1, y1]
+        e["bbox"] = [round(x0 / pw, 4), round(y0 / ph, 4), round(x1 / pw, 4), round(y1 / ph, 4)]
+        e["bbox_sheet"] = [round((x0 + dx) / sw, 4), round((y0 + dy) / sh, 4),
+                           round((x1 + dx) / sw, 4), round((y1 + dy) / sh, 4)]
+    for a in agent:
+        lines = sorted([ln for ln in a.get("line_boxes_pt") or [] if ln.get("bbox_pt")],
+                       key=lambda ln: ln["bbox_pt"][3])
+        if len(lines) < 2:
+            continue
+        ab = a["bbox_pt"]
+        # the next agent block below in the same column
+        below = [b for b in agent if b is not a and b["bbox_pt"][1] >= ab[1] + 2
+                 and min(b["bbox_pt"][2], ab[2]) - max(b["bbox_pt"][0], ab[0])
+                 > 0.5 * min(b["bbox_pt"][2] - b["bbox_pt"][0], ab[2] - ab[0])]
+        if not below:
+            continue
+        b = min(below, key=lambda x: x["bbox_pt"][1])
+        own, nxt = letters(a.get("text")), letters(b.get("text"))
+        moved = []
+        for ln in reversed(lines[1:]):
+            lt = letters(ln.get("text"))
+            if len(lt) >= 8 and lt in nxt and lt not in own:
+                moved.append(ln)
+            else:
+                break
+        if not moved:
+            continue
+        keep = [ln for ln in lines if not any(ln is m for m in moved)]
+        reset(a, keep)
+        reset(b, [ln for ln in b.get("line_boxes_pt") or [] if ln.get("bbox_pt")] + moved)
+        stats["foot_lines_moved"] = stats.get("foot_lines_moved", 0) + len(moved)
+    # ...and a block's FIRST line that ENDS A ROW of the block above: PHY12O ch13 p006's `8 O
+    # nucleus to be 15.99053 u.` finishes `from this, we get the experimental mass of 16` (a
+    # nuclide's lowered 8 cut the row), but the layer filed it at the head of the next paragraph,
+    # whose box then opened on that row and printed over it.
+    for a in agent:
+        lines = sorted([ln for ln in a.get("line_boxes_pt") or [] if ln.get("bbox_pt")],
+                       key=lambda ln: ln["bbox_pt"][3])
+        if len(lines) < 2:
+            continue
+        ln = lines[0]
+        lb, lt = ln["bbox_pt"], letters(ln.get("text"))
+        if len(lt) < 8 or lt in letters(a.get("text")):
+            continue
+        up = next((b for b in agent if b is not a and lt in letters(b.get("text"))
+                   and any(min(lb[3], q[3]) - max(lb[1], q[1]) >= 0.5 * min(lb[3] - lb[1], q[3] - q[1])
+                           and -8 <= lb[0] - q[2] <= 12
+                           for q in (x["bbox_pt"] for x in b.get("line_boxes_pt") or []
+                                     if x.get("bbox_pt") and x is not ln))), None)
+        if up is None:
+            continue
+        n_a, n_up = a.get("line_count"), up.get("line_count")
+        reset(a, lines[1:])
+        reset(up, [x for x in up.get("line_boxes_pt") or [] if x.get("bbox_pt")] + [ln])
+        # (the line is a row's end: the block above keeps its row count, this one loses a row)
+        a["line_count"] = max(1, (n_a or len(lines)) - 1)
+        up["line_count"] = n_up or up["line_count"]
+        stats["head_row_ends_moved"] = stats.get("head_row_ends_moved", 0) + 1
+    # ...and a block's FIRST lines that print an equation's words go to that equation: A2S read
+    # `Specific heat capacity of water (sw) = 4.18 × 10^3 J kg-1 K-1` whole (ch10 p009), and its
+    # first half headed the paragraph under it, which then printed over the formula
+    eqs = [e for e in order if e.get("latex") and e.get("bbox_pt") and (e.get("text") or "").strip()]
+    for a in agent:
+        lines = sorted([ln for ln in a.get("line_boxes_pt") or [] if ln.get("bbox_pt")],
+                       key=lambda ln: ln["bbox_pt"][3])
+        if len(lines) < 2 or not eqs:
+            continue
+        own = letters(a.get("text"))
+        ln = lines[0]
+        lt = letters(ln.get("text"))
+        if len(lt) < 8 or lt in own:
+            continue
+        lb = ln["bbox_pt"]
+        tgt = next((q for q in eqs if lt in letters(q.get("text"))
+                    and -2 <= q["bbox_pt"][1] - lb[3] <= 16
+                    and min(q["bbox_pt"][2], lb[2]) - max(q["bbox_pt"][0], lb[0]) > 0), None)
+        if tgt is None:
+            continue
+        reset(a, lines[1:])
+        qb = tgt["bbox_pt"]
+        x0, y0, x1, y1 = min(qb[0], lb[0]), min(qb[1], lb[1]), max(qb[2], lb[2]), max(qb[3], lb[3])
+        tgt["bbox_pt"] = [x0, y0, x1, y1]
+        tgt["bbox"] = [round(x0 / pw, 4), round(y0 / ph, 4), round(x1 / pw, 4), round(y1 / ph, 4)]
+        tgt["bbox_sheet"] = [round((x0 + dx) / sw, 4), round((y0 + dy) / sh, 4),
+                             round((x1 + dx) / sw, 4), round((y1 + dy) / sh, 4)]
+        stats["head_lines_to_equations"] = stats.get("head_lines_to_equations", 0) + 1
 
 
 def _split_leading_tails(blocks, els, page):
@@ -449,6 +866,13 @@ def _split_leading_tails(blocks, els, page):
     starts = [_norm(b.get("text"))[:25] for b in blocks
               if (b.get("kind") or "paragraph").lower() in ("paragraph", "list", "box", "question")]
     starts = [s for s in starts if len(s) >= 15]
+    # ...and a HEADING the layer ran onto the foot of the block above: PHY11L ch03 p013 gave
+    # `Tf is known as the time of flight ... parabolic path. Maximum height of a projectile`
+    # as one block, so A2's heading paired with the paragraph under it and that paragraph
+    # (`The maximum height hm reached by the projectile ...`) was lost. A line that IS a
+    # heading's whole text (12+ letters) is cut off.
+    heads = {_norm(b.get("text")) for b in blocks if (b.get("kind") or "").lower() == "heading"}
+    heads = {h for h in heads if len(h) >= 12}
     cut_any = False
     for el in list(els):
         lines = sorted(el.get("line_boxes_pt") or [], key=lambda ln: ln["bbox_pt"][3])
@@ -459,7 +883,13 @@ def _split_leading_tails(blocks, els, page):
         for k in range(1, len(lines)):
             joined = " ".join(norms[k:k + 3])
             probe = next((s for s in starts if joined.startswith(s)), None)
-            if not probe:
+            # ...or, on the block's LAST line, the start of an agent block's opening: PHY12L
+            # ch13 p006's `= 8 × 2.01593 u = 16.12744 u. The atomic mass of 16` ends where the
+            # nuclide's `8 O found ...` opens the next layer block, so the line held only 21 of
+            # the 25 letters looked for, and the paragraph's own line was drawn under the next
+            if not probe and k == len(lines) - 1 and len(joined) >= 15:
+                probe = next((s for s in starts if s.startswith(joined)), None)
+            if not probe and norms[k] not in heads:
                 continue
             words = (lines[k].get("text") or "").split()[:4]
             at, _ = _find_flex(el["text"], " ".join(words), cuts[-1][1] + 1 if cuts else 1,
@@ -482,6 +912,7 @@ def _split_leading_tails(blocks, els, page):
         order = page["elements_in_reading_order"]
         at_el = next(i for i, e in enumerate(order) if e is el)
         order[at_el + 1:at_el + 1] = pieces[1:]
+        el["_lead_piece"] = True                      # what ran into the next block; see scraps
         cut_any = True
     return cut_any
 
@@ -508,19 +939,107 @@ def _claim_absorbed(pairs, blocks, els):
         # Compared without spaces: the agent's `T₄` normalises to `t 4`, the layer's `T4` to
         # `t4`, and Q9's match rows (BIO11L ch19 p251) went unclaimed and printed twice.
         flat = agent.replace(" ", "")
+        agent_words = " " + " ".join(re.findall(r"[a-z]{3,}", agent)) + " "
+        # ...and with its Greek as the Symbol font's Latin: the layer gives `±λ` as `±l`, so
+        # PHY12L ch10 p009's caption line `zero, ±l, ± 2l, ± 3l.` was never found in A2's
+        # `zero, ±λ, ± 2λ, ± 3λ` and printed under it a second time
+        flat_sym = _norm((blocks[ai].get("text") or "").translate(_SYMBOL_LATIN)).replace(" ", "")
+        agent_raw = blocks[ai].get("text") or ""
+        agent_lines = [sorted(_norm(ln).replace(" ", "")) for ln in agent_raw.split("\n")]
         claim = []
         for step in (1, -1):
             j = bj + step
             blanks = []
             while j in unmatched and j not in claim:
+                # A SIDEWAYS LABEL is never a block's text, even saying the block's words: PHY12L
+                # ch05 p009's `EXAMPLE 5.4` tab was taken into `Example 5.4 (a) Magnetic field
+                # ...`, whose box then reached out over the margin and lost its printed lines.
+                if els[j].get("rotated"):
+                    j += step
+                    continue
+                # ...nor is a CAPTION a prose block's text: PHY11O ch09 p011's bare `Fig. 9.9`
+                # label was claimed by the paragraph that mentions `Fig. 9.9(b)`, which was then
+                # cut there as if continuing in the other column, and set in the caption's place
+                if (els[j].get("role") == "figure_caption"
+                        and (blocks[ai].get("kind") or "").lower() not in ("figure_caption", "caption")):
+                    break
                 probe = _norm(els[j].get("text"))[:25]
+                # A ONE- OR TWO-LETTER SCRAP is found in any text: PHY11O ch08 p009's caption
+                # `Fig. 8.8 (b) ...` (y 0.84) took `g` and `E` -- scraps of (8.14) at the head of
+                # the page -- and its box ran the page's height. Only a scrap beside the block.
+                # (beside the block as claimed so far: PHY12O ch13 p026's `m ( 2`, the first mass
+                # row of a question already grown six lines past its host line)
+                jb_ = els[j].get("bbox_pt")
+                near_ = [els[k].get("bbox_pt") for k in [bj] + claim if els[k].get("bbox_pt")]
+                if (probe and len(probe.replace(" ", "")) <= 2 and jb_ and near_
+                        and min(max(jb_[1] - hb_[3], hb_[1] - jb_[3], jb_[0] - hb_[2], hb_[0] - jb_[2])
+                                for hb_ in near_) > 20):
+                    break
                 # A blank's own line (`_______.`, BIO11L ch16 p216) has no words to probe; it
                 # joins the block only if a worded block past it does, so the scan goes on.
+                # (So does a scrap of inline maths with no word in it: PHY11O ch08 p008's
+                # `4π M = RE ρ 3` between `We assume that the entire earth is of uniform` and
+                # `density and hence its mass is` stopped the scan, and the paragraph's other
+                # four lines printed again as layer text under the agent's.)
                 if not probe:
                     blanks.append(j)
                     j += step
                     continue
+                # A LINE THE LAYER SCRAMBLED AROUND AN INLINE FRACTION opens on the fraction's
+                # pieces: PHY12O ch07 p030's `i = v . The current is in phase with R` is A2's
+                # `iₘ = vₘ/R. The current is in phase with`. Its opening letters are not the
+                # agent's, the scan stopped on it, and the summary's items 1-2 kept one line's box
+                # with their other lines printed again as layer text. Its WORDS, all of them in
+                # the agent's order with nothing between, are the block's.
+                words = re.findall(r"[a-z]{3,}", _norm(els[j].get("text")))
+                # (...and no VALUE the agent's text does not hold: PHY11L ch10 p023's table row
+                # `Normal melting point 1.797 × 105 Pa 0.287 × 105 Pa of sulphur` has the words
+                # of exercise 10.5(a), was taken into it, and the table lost the row)
+                foreign_vals = [v for v in re.findall(r"\d+\.\d+", els[j].get("text") or "")
+                                if v not in agent_raw]
+                if (probe.replace(" ", "") not in flat and len(words) >= 4 and not foreign_vals
+                        and " " + " ".join(words) + " " in agent_words):
+                    claim += blanks + [j]
+                    blanks = []
+                    j += step
+                    continue
+                if (probe.replace(" ", "") not in flat
+                        and len(probe.replace(" ", "")) >= 8
+                        and probe.replace(" ", "") in flat_sym):
+                    claim += blanks + [j]
+                    blanks = []
+                    j += step
+                    continue
+                # A LINE OF NUCLIDES: the layer lists each symbol's stacked mass and atomic
+                # numbers out of order, so PHY12O ch13 p026's `(i) 11H+ H13 →12 H+ H12` is A2's
+                # `(i) ¹₁H+³₁H →²₁H+²₁H` with its characters shuffled. The scan stopped on it and
+                # the question's last six lines printed again, overlapping, as layer text. A
+                # whole line holding exactly one agent line's characters is that line.
+                # (...or, a script lost, a line whose MEASURED VALUES are the agent's in order:
+                # p013's `23490 Th = 234.04363 u 1H= 1.00783 u` dropped ¹₁H's lower 1, but
+                # `234.04363` and `1.00783` are not numbers two blocks share by chance)
+                whole = _norm(els[j].get("text")).replace(" ", "")
+                vals = re.findall(r"\d+\.\d{3,}", els[j].get("text") or "")
+                at_ = 0
+                for v_ in vals:
+                    at_ = agent_raw.find(v_, at_)
+                    if at_ < 0:
+                        break
+                    at_ += len(v_)
+                if (len(whole) >= 8 and sorted(whole) in agent_lines) or (len(vals) >= 2 and at_ >= 0):
+                    claim += blanks + [j]
+                    blanks = []
+                    j += step
+                    continue
                 if probe.replace(" ", "") not in flat:
+                    # (...but never past a question's or item's own number: `15.11`, `2.11`
+                    # start the next item -- stepping past them took PHY11O ch15 p026's 15.11
+                    # into 15.10)
+                    if (len(probe) <= 16 and not re.search(r"[a-z]{3,}", probe)
+                            and not re.match(r"\d+ \d+\b|[a-z]$|[ivx]{1,4}$", probe)):
+                        blanks.append(j)
+                        j += step
+                        continue
                     break
                 claim += blanks + [j]
                 blanks = []
@@ -528,6 +1047,50 @@ def _claim_absorbed(pairs, blocks, els):
         if claim:
             out[bj] = sorted(claim)
             unmatched -= set(claim)
+    # ...and a piece OUT OF REACH of the scan: PHY11L ch04 p003's `Galileo thus, arrived ...`
+    # runs on under the boxed `Ideas on Motion in Ancient Indian Science`, and the layer lists
+    # the box's text between the two pieces, so the scan stopped at it and `no net force acting
+    # on the body ...` went to the wrong paragraph. A left-over piece whose opening words one
+    # matched block alone holds is that block's.
+    for j in sorted(unmatched):
+        probe = _norm(els[j].get("text"))[:30].replace(" ", "")
+        if len(probe) < 20:
+            continue
+        jb = els[j].get("bbox_pt")
+        # (in the host's own column: PHY11O ch05 p009's boxed list in the right column took a
+        # left-column paragraph whose words it repeats, and its box covered both columns)
+        owners = [bj for bj, ai in matched.items()
+                  if probe in _norm(blocks[ai].get("text")).replace(" ", "")
+                  and probe not in _norm(els[bj].get("text")).replace(" ", "")
+                  and jb and els[bj].get("bbox_pt")
+                  and min(jb[2], els[bj]["bbox_pt"][2]) - max(jb[0], els[bj]["bbox_pt"][0])
+                  >= 0.6 * min(jb[2] - jb[0], els[bj]["bbox_pt"][2] - els[bj]["bbox_pt"][0])
+                  # (and FAR from it -- the case the scan cannot reach: a piece just under its
+                  # host, PHY11O ch10 p007's `is the mechanical advantage ...`, claimed here
+                  # got a box over the host's own lines)
+                  and max(jb[1] - els[bj]["bbox_pt"][3], els[bj]["bbox_pt"][1] - jb[3]) > 40]
+        # ...with OTHER TEXT set between: Galileo's paragraph resumes under the boxed feature,
+        # whereas PHY11O ch10 p007's lines are one paragraph the layer cut at every fraction --
+        # its pieces between hold the host's own words, and the "distant" line was its next
+        def _foreign_between(bj):
+            hb_, ai_ = els[bj]["bbox_pt"], matched[bj]
+            own = set(re.findall(r"[a-z]{3,}", _norm(blocks[ai_].get("text"))))
+            lo, hi = (hb_[3], jb[1]) if jb[1] > hb_[3] else (jb[3], hb_[1])
+            for k, o in enumerate(els):
+                ob = o.get("bbox_pt")
+                if k in (j, bj) or not ob or ob[1] < lo - 2 or ob[3] > hi + 2:
+                    continue
+                if min(ob[2], jb[2]) - max(ob[0], jb[0]) <= 0:
+                    continue
+                ws = re.findall(r"[a-z]{3,}", _norm(o.get("text")))
+                if len(ws) >= 3 and sum(w in own for w in ws) < 0.6 * len(ws):
+                    return True
+            return False
+        owners = [bj for bj in owners if _foreign_between(bj)]
+        if len(owners) == 1:
+            els[j]["_distant"] = True
+            out.setdefault(owners[0], []).append(j)
+            out[owners[0]].sort()
     return out
 
 
@@ -551,6 +1114,13 @@ def _split_absorbed_paragraphs(el, group, page):
     for g in group[1:]:
         first = min(g["line_boxes_pt"], key=lambda ln: ln["bbox_pt"][1])
         if not 8.0 <= first["bbox_pt"][0] - left <= 30.0:
+            return None
+        # ...and a paragraph's indent is its FIRST line's only: the line under it is back on the
+        # edge. A hanging list indents every line after an item's marker, so PHY12L ch05 p009's
+        # Solution (a)-(g) -- layer blocks of indented lines -- was cut into "paragraphs" that
+        # each began mid-item, and every item's last character printed at the next one's head.
+        rest = sorted(g["line_boxes_pt"], key=lambda ln: ln["bbox_pt"][1])[1:]
+        if rest and abs(rest[0]["bbox_pt"][0] - first["bbox_pt"][0]) < 3.0:
             return None
     text, cuts = el["text"], [0]
     for g in group[1:]:
@@ -577,7 +1147,473 @@ def _split_absorbed_paragraphs(el, group, page):
     return parts
 
 
-def _column_continuation_cut(host, member, agent_text):
+def _special_boxes(blocks):
+    """A2's deferred equations (`needs_special`), their pixel boxes (200 dpi) as points."""
+    return [[v * 72.0 / 200.0 for v in b["bbox"]] for b in blocks
+            if b.get("needs_special") and (b.get("kind") or "") == "equation"
+            and len(b.get("bbox") or []) == 4]
+
+
+def _in_equation(bb, boxes, across=0.0):
+    """Most of `bb`'s height inside an equation box it overlaps across (by more than `across`
+    of its width)."""
+    if not bb:
+        return False
+    h = max(bb[3] - bb[1], 1e-6)
+    return any(min(bb[2], s[2]) - max(bb[0], s[0]) > across * (bb[2] - bb[0])
+               and min(bb[3], s[3]) - max(bb[1], s[1]) >= 0.6 * h for s in boxes)
+
+
+def _split_at_equations(blocks, page):
+    """Cut a layer block at the equations A2 deferred (`needs_special`), before alignment.
+
+    PHY11L ch01 p006 prints `= (± 0.01/1.02) × 100 %`, `Similarly, the relative error in 9.89 g
+    is` and `= (± 0.01/9.89) × 100 %` as ONE layer block. A2 read the sentence and deferred both
+    equations, so the sentence took the whole block: the 1.02 g equation had no line left to
+    land on and the 9.89 g one landed on the sentence, replacing it. The block's lines that lie
+    in an equation's box become elements of their own -- the place A2S's LaTeX lands -- and the
+    rest stays prose. Returns True when the page changed."""
+    special = [[v * 72.0 / 200.0 for v in b["bbox"]] for b in blocks
+               if b.get("needs_special") and len(b.get("bbox") or []) == 4]
+    if not special:
+        return False
+
+    def in_eq(lb):
+        # most of the line's height inside the box: `Similarly, ... 9.89 g is` sits with its
+        # centre exactly on the 9.89 g equation's top edge
+        cx, h = (lb[0] + lb[2]) / 2, max(lb[3] - lb[1], 1e-6)
+        return any(s[0] - 4 <= cx <= s[2] + 4
+                   and (min(lb[3], s[3]) - max(lb[1], s[1])) >= 0.6 * h for s in special)
+
+    def _wd(t):
+        return re.findall(r"[a-z]{3,}", _norm((t or "").translate(_SYMBOL_LATIN)))
+    agent_wds = " " + " | ".join(" ".join(_wd(b.get("text"))) for b in blocks if b.get("text")) + " "
+    changed, out = False, []
+    for e in page["elements_in_reading_order"]:
+        lines = sorted(e.get("line_boxes_pt") or [], key=lambda ln: ln["bbox_pt"][1])
+        # (never a line of PROSE: A2's box is an estimate, and PHY12L ch02 p028's (2.65) box
+        # sat on `parallel combination of n capacitors [Fig. 2.28 (b)]` -- cut off as the
+        # equation's line, the sentence lost it and the formula printed over the words)
+        flags = [in_eq(ln["bbox_pt"]) for ln in lines]
+        # (prose that A2 READ: its words run in order in an agent block. PHY11O ch11 p013's
+        # `specific heat capacity of ice, sice` is the first row of the givens A2 deferred as an
+        # equation -- prose by count, it kept `Mass of the ice, m = 3 kg` above it from being
+        # cut free, and that line printed twice)
+        # (a word broken at a line's end is no word of A2's: drop the pieces either side)
+        def _read(k):
+            t = (lines[k].get("text") or "").strip()
+            w = _wd(t)
+            if t.endswith("-") and w:
+                w = w[:-1]
+            if k and (lines[k - 1].get("text") or "").strip().endswith("-") and w:
+                w = w[1:]
+            return not w or (" " + " ".join(w) + " ") in agent_wds
+        prose_ = [len(re.findall(r"[A-Za-z]{4,}", ln.get("text") or "")) >= 2 and _read(k)
+                  for k, ln in enumerate(lines)]
+        # ...and a box lying MOSTLY on a block's prose is A2's misplaced estimate for the whole
+        # block: it is not split at all (cutting only its wordless lines split PHY11L ch02
+        # p005's `Fig. 2.4` label off its caption, which A2's box happened to cover). A box on
+        # formula lines and one sentence -- PHY11O ch10 p006's `(b) Gauge pressure is ...` over
+        # its working -- is split, the sentence kept out of it.
+        n_in = sum(flags)
+        n_prose = sum(1 for f, p_ in zip(flags, prose_) if f and p_)
+        if n_in and n_prose * 2 >= n_in:
+            flags = [False] * len(lines)
+        else:
+            flags = [f and not p_ for f, p_ in zip(flags, prose_)]
+        # (nor a CAPTION: set in a narrow column, PHY11L ch06 p026's `Fig.6.29 Specifying the
+        # angular position of a rigid body.` has lines of one word -- `angular`, `body.` -- no
+        # "prose" by count, and cut at A2's equation box beside it they printed over the text)
+        if (e.get("role") not in _TEXT_ROLES or e.get("role") == "figure_caption"
+                or len(lines) < 2 or all(flags) or not any(flags)):
+            out.append(e)
+            continue
+        groups = []
+        for ln, f in zip(lines, flags):
+            if groups and groups[-1][0] == f:
+                groups[-1][1].append(ln)
+            else:
+                groups.append((f, [ln]))
+        text, pieces, at = e.get("text") or "", [], 0
+        for f, g in groups:
+            piece = " ".join((ln.get("text") or "").strip() for ln in g).strip()
+            # (by its words, whatever the spaces: a line's `volume of  22.4` is `volume of 22.4`
+            # in the block's text, the find failed and PHY11L ch12 p011's `Heat required = ...`
+            # stayed in the Answer's block -- the equation took only its last two lines and
+            # printed squeezed into half its depth)
+            m_ = (re.compile(r"\s+".join(re.escape(w) for w in piece.split())).search(text, at)
+                  if piece else None)
+            if not m_:
+                pieces = None
+                break
+            pieces.append((f, g, m_.start(), m_.end(), text[m_.start():m_.end()]))
+            at = m_.end()
+        if not pieces:
+            out.append(e)
+            continue
+        for f, g, a, z, piece in pieces:
+            part = {**e, "text": piece, "runs": _slice_runs(e.get("runs"), a, z) or [],
+                    "split_at_equation": f}
+            _set_union_geometry(part, [{"bbox_pt": ln["bbox_pt"]} for ln in g], page)
+            part["line_count"] = len(g)
+            part["line_boxes_pt"] = list(g)
+            out.append(part)
+        changed = True
+    page["elements_in_reading_order"] = out
+    return changed
+
+
+def _words(text):
+    return re.findall(r"\w+", (text or "").lower())
+
+
+def _rescue_inline_math_pairs(blocks, els, pairs, claimed, matched_pdf, dropped, stats,
+                              all_blocks=(), page=None):
+    """Pair what the alignment missed around INLINE MATHS (physics, after `_align`).
+
+    A sentence carrying `T = t/n` or `2π√(L/g)` reaches the layer with the fraction scattered,
+    so the alignment left A2's `or 2.0000 as required. Similarly, in T = t/n ...` (PHY11L ch01
+    p005) and `of significant figures. The value of π ...` (p006) unpaired, and their layer twins
+    printed instead -- across both columns, glued to scraps like `= 2π , have a lare (infinite)
+    number g`. (1) An unpaired agent block takes the unpaired layer block holding most of its
+    words. (2) A short unpaired layer block whose words are nearly all in an agent block set
+    right beside it is that block's scrap, and leaves the page."""
+    done = {ai for ai, bj in pairs if ai is not None and bj is not None} | set(claimed)
+    free = [j for j in range(len(els)) if j not in matched_pdf
+            and not any(els[j] is d for d in dropped)]
+    for ai, blk in enumerate(blocks):
+        if ai in done or (blk.get("kind") or "").lower() not in ("paragraph", "list", "box"):
+            continue
+        aw = set(_words(blk.get("text")))
+        if len(aw) < 4:
+            continue
+        best = max(((len(aw & set(_words(els[j].get("text")))) / len(aw), j) for j in free),
+                   default=(0, None))
+        if best[0] >= 0.6:
+            _take_agent_block(els[best[1]], blk)
+            matched_pdf.add(best[1])
+            free.remove(best[1])
+            stats["inline_math_rescued"] = stats.get("inline_math_rescued", 0) + 1
+    # A layer block where A2 deferred an EQUATION (`needs_special`, pixel box at 200 dpi) is that
+    # equation's own line, the place A2S's LaTeX lands: dropped as a scrap, p006's `= (±0.01/1.02)
+    # × 100 %` had nowhere to go and the 9.89 g equation took over the sentence above it.
+    # (`blocks` holds only blocks with text; a deferred equation has none, so `all_blocks`)
+    special = [[v * 72.0 / 200.0 for v in b["bbox"]] for b in all_blocks
+               if b.get("needs_special") and len(b.get("bbox") or []) == 4]
+
+    def in_special(bb):
+        return bb and any(min(bb[2], s[2]) - max(bb[0], s[0]) > 0
+                          and min(bb[3], s[3]) - max(bb[1], s[1]) > 0 for s in special)
+    for j in list(free):
+        e = els[j]
+        ew = _words(e.get("text"))
+        if (not 2 <= len(ew) <= 14 or e.get("role") == "section_heading"
+                or in_special(e.get("bbox_pt"))):
+            continue
+        eb = e.get("bbox_pt")
+        for k in matched_pdf:
+            o = els[k]
+            ob = o.get("bbox_pt")
+            if not eb or not ob or o.get("text_source") != "a2-agent":
+                continue
+            # within a few lines (p004's scrap sits 34pt under its paragraph, past the line of
+            # inline maths the layer printed between them); INSIDE the paragraph's own box a
+            # broken word (`lar e` for `large`) is allowed for
+            near = (min(eb[2], ob[2]) - max(eb[0], ob[0]) > 0
+                    and max(eb[1] - ob[3], ob[1] - eb[3]) < 40)
+            inside = (eb[0] >= ob[0] - 2 and eb[2] <= ob[2] + 2
+                      and eb[1] >= ob[1] - 2 and eb[3] <= ob[3] + 2)
+            ow = set(_words(o.get("text")))
+            if near and sum(w in ow for w in ew) >= (0.6 if inside else 0.8) * len(ew):
+                # ...and a scrap BELOW the paragraph is its lines: the paragraph's box takes it
+                # in, unless something else is set between them. PHY11L ch13 p007's Answer (a)
+                # prints five lines, three of them broken by inline fractions into scraps; they
+                # left the page and the box kept the first two lines only, so the whole answer
+                # was set in two lines' depth at a fraction of the type size.
+                if not inside:
+                    lo, hi = sorted([(ob[1], ob[3]), (eb[1], eb[3])])
+                    between = any(
+                        x is not e and x is not o and x.get("bbox_pt")
+                        and not any(x is d for d in dropped)
+                        and min(x["bbox_pt"][2], eb[2]) - max(x["bbox_pt"][0], eb[0]) > 0
+                        and x["bbox_pt"][1] >= lo[1] - 1 and x["bbox_pt"][3] <= hi[0] + 1
+                        for x in els)
+                    if not between and page is not None:
+                        _set_union_geometry(o, [dict(o), e], page)
+                # ...and a scrap INSIDE it that is a printed row the paragraph's lines do not
+                # hold keeps that row: PHY12L ch02 p017's `= 6 × 10–6` is Example 2.6's line of
+                # its own, and dropped with its line the row matched `C m` alone -- `= 6 × 10⁻⁶`
+                # ran on at the end of the line above
+                else:
+                    ol = o.get("line_boxes_pt") or []
+
+                    def _held(lb):
+                        return any(min(lb[2], q["bbox_pt"][2]) - max(lb[0], q["bbox_pt"][0]) > 0
+                                   and min(lb[3], q["bbox_pt"][3]) - max(lb[1], q["bbox_pt"][1])
+                                   >= 0.5 * (lb[3] - lb[1]) for q in ol if q.get("bbox_pt"))
+                    new = [ln for ln in e.get("line_boxes_pt") or []
+                           if ln.get("bbox_pt") and (ln.get("text") or "").strip()
+                           and not _held(ln["bbox_pt"])]
+                    if ol and new:
+                        o["line_boxes_pt"] = sorted(ol + new, key=lambda ln: ln["bbox_pt"][3])
+                dropped.append(e)
+                matched_pdf.add(j)
+                stats["inline_math_scraps"] = stats.get("inline_math_scraps", 0) + 1
+                break
+
+
+def _long_words(text):
+    return [w for w in _words(text) if len(w) >= 3 and w.isalpha()]
+
+
+def _absorb_line_scraps(els, matched_pdf, dropped, stats, eq_boxes=()):
+    """A few layer tokens left over BESIDE an agent paragraph's line are that line's (physics).
+
+    An inline fraction breaks the layer's line: PHY11L ch01 p005's `... Similarly, in T = t/n,
+    n is` left `t T = , n is` as a block of its own at the line's end. Unpaired, it stayed a
+    paragraph, the build stitched it in front of the agent's (`t T = , n is n or 2.0000 as
+    required ...`) and the two boxes printed over each other. A leftover of at most six tokens,
+    all of them in the agent's text, set on one of its lines and touching it across, joins
+    its box and leaves the page."""
+    def toks(t):
+        # (the agent's `P₂V₂ᵞ` is the layer's `P2V2`: compared raw, PHY11O ch12 p010's `γ or
+        # P2V2` had a `2` the sentence did not, and printed a second time beside it)
+        import unicodedata
+        return re.findall(r"[A-Za-z]+|\d+", unicodedata.normalize("NFKC", t or ""))
+    hosts = [e for j, e in enumerate(els) if j in matched_pdf and e.get("bbox_pt")
+             and e.get("role") in ("paragraph", "list")
+             and not any(e is d for d in dropped)]
+    for j, e in enumerate(els):
+        if (j in matched_pdf or e.get("role") not in ("paragraph", "list") or not e.get("bbox_pt")
+                or any(e is d for d in dropped)):
+            continue
+        st = toks(e.get("text"))
+        # never an equation's own layer block: the transcription joins to it
+        if not st or len(st) > 6 or _in_equation(
+                e["bbox_pt"], [[q[0] - 40, q[1] - 8, q[2] + 40, q[3] + 8] for q in eq_boxes]):
+            continue
+        sb = e["bbox_pt"]
+        for h in hosts:
+            ht = set(toks(h.get("text")))
+            if not all(t in ht for t in st):
+                continue
+            # ...beside a PROSE line: PHY11L ch12 p006's `PV = constant` stood beside `(12.6)`,
+            # a line of the paragraph under it, and was taken from its equation
+            near = [ln["bbox_pt"] for ln in h.get("line_boxes_pt") or [] if ln.get("bbox_pt")
+                    and re.search(r"[A-Za-z]{4,}", ln.get("text") or "")
+                    and min(ln["bbox_pt"][3], sb[3]) - max(ln["bbox_pt"][1], sb[1])
+                    >= 0.4 * min(sb[3] - sb[1], ln["bbox_pt"][3] - ln["bbox_pt"][1])
+                    and max(sb[0] - ln["bbox_pt"][2], ln["bbox_pt"][0] - sb[2]) < 15]
+            if not near:
+                continue
+            hb = h["bbox_pt"]
+            h["bbox_pt"] = [min(hb[0], sb[0]), min(hb[1], sb[1]), max(hb[2], sb[2]), max(hb[3], sb[3])]
+            for k_ in ("bbox", "bbox_sheet"):
+                if h.get(k_) and e.get(k_):
+                    a_, b_ = h[k_], e[k_]
+                    h[k_] = [min(a_[0], b_[0]), min(a_[1], b_[1]), max(a_[2], b_[2]), max(a_[3], b_[3])]
+            matched_pdf.add(j)
+            dropped.append(e)
+            stats["line_scraps_absorbed"] = stats.get("line_scraps_absorbed", 0) + 1
+            break
+
+
+def _rescue_line_runs(blocks, els, matched_pdf, dropped, stats, page):
+    """An agent block still unpaired takes the RUN OF LAYER LINES that prints it (physics).
+
+    Inline hats and scripts break the layer's paragraphs into one block per printed line:
+    PHY11L ch06 p012 came through as `Note that the magnitude of ˆi × ˆj is sin900`, `or 1,
+    since ˆi and ˆj both have unit`, ... -- each line far too short to resemble A2's whole
+    paragraph, so nothing paired, A2's text was lost and the layer's lines were later dropped
+    as leftovers: the page printed without `From this follow the results`, most of the
+    `Note that ...` paragraph, `Note if î, ĵ, k̂ occur cyclically ...` and Example 6.4.
+
+    The run is consecutive free lines (in reading order, in one column) whose words are nearly
+    all the block's words, around the line that matches best; it must cover at least half the
+    block's words. The first line hosts the block, at the run's union box; the rest leave the
+    page. A line the layer filed as a running head at the top of the column (`From this follow
+    the results`, set where a page's first line sits) is a candidate too."""
+    order = page["elements_in_reading_order"]
+    taken_n = {e.get("a2_block_n") for e in order if e.get("text_source") == "a2-agent"}
+    idx = {id(e): j for j, e in enumerate(els)}
+    # Only body lines: a caption's or heading's line is never a paragraph's (p011's run reached
+    # down into Figure 6.15's caption and cut it to its last line).
+    cands = [e for e in order
+             if not any(e is d for d in dropped)
+             and ((id(e) in idx and idx[id(e)] not in matched_pdf
+                   and e.get("role") in ("paragraph", "list", "side_note")
+                   and e.get("a2_block_n") is None)
+                  or (e.get("role") == "running_header" and (e.get("text") or "").strip()))
+             and e.get("bbox_pt") and (e.get("text") or "").strip()]
+    # ...and a block already printed is not printed twice: a follower joined onto its
+    # neighbour's element (p011's list `(i) magnitude of c ...`, joined under `A vector product
+    # of two vectors a and b is a vector c such that`) carries no `a2_block_n` of its own.
+    placed = " ".join(_norm(e.get("text")) for e in order if e.get("text_source") == "a2-agent")
+    for blk in blocks:
+        kind = (blk.get("kind") or "").lower()
+        if blk.get("n") in taken_n or kind not in ("paragraph", "list", "box", "heading",
+                                                   "question"):
+            continue
+        if _norm(blk.get("text"))[:60] and _norm(blk.get("text"))[:60] in placed:
+            continue
+        bw = set(_long_words(blk.get("text")))
+        if not bw:
+            continue
+
+        def inside(e):
+            ew = _long_words(e.get("text"))
+            return (sum(w in bw for w in ew) / len(ew)) if ew else 0.0
+        seeds = [(inside(e), len(_long_words(e.get("text"))), k) for k, e in enumerate(cands)]
+        seeds = [s for s in seeds if s[0] >= 0.8 and (s[1] >= 2 or len(bw) == 1)]
+        if not seeds:
+            continue
+        _, _, k0 = max(seeds)
+        sb = cands[k0]["bbox_pt"]
+
+        def same_col(e):
+            b = e["bbox_pt"]
+            return min(b[2], sb[2]) - max(b[0], sb[0]) > 0.3 * min(b[2] - b[0], sb[2] - sb[0])
+        run = [k0]
+        for step in (-1, 1):
+            k, prev = k0 + step, cands[k0]["bbox_pt"]
+            # consecutive lines: no more than a blank line between them
+            while (0 <= k < len(cands) and same_col(cands[k]) and inside(cands[k]) >= 0.7
+                   and max(cands[k]["bbox_pt"][1] - prev[3], prev[1] - cands[k]["bbox_pt"][3])
+                   < 18):
+                prev = cands[k]["bbox_pt"]
+                run.append(k)
+                k += step
+        run.sort()
+        members = [cands[k] for k in run]
+        got = {w for e in members for w in _long_words(e.get("text"))} & bw
+        # ...or the run IS the block's opening (25+ letters): PHY11L ch07 p007's `This is clearly
+        # less than the value of g on the` is all the layer kept of a paragraph whose formula
+        # (`g = GM_E/(R_E + h)^2 ...`) A2 typed, too few of its words -- and it was lost
+        lead_ = _norm(" ".join(m.get("text") or "" for m in members))
+        if len(got) < 0.5 * len(bw) and not (len(lead_) >= 25
+                                             and _norm(blk.get("text")).startswith(lead_[:25])):
+            continue
+        host = members[0]
+        if host.get("role") == "running_header":
+            host["role"] = _A2_KIND_TO_ROLE.get(kind, "paragraph")
+        runs = []
+        for m in members:
+            rs = m.get("runs") or []
+            if runs and rs:
+                runs.append(dict(runs[-1], t=" ", b=False, i=False, sc=False, script=None))
+            runs += rs
+        _take_agent_block(host, blk)
+        _set_union_geometry(host, members, page)
+        _take_runs(host, {**host, "runs": runs})
+        for m in members:
+            if id(m) in idx:
+                matched_pdf.add(idx[id(m)])
+        dropped += members[1:]
+        cands = [e for k, e in enumerate(cands) if k not in run]
+        stats["line_runs_rescued"] = stats.get("line_runs_rescued", 0) + 1
+    # AN AGENT BLOCK'S BOX TAKES THE LINES BESIDE IT THAT PRINT ITS OWN WORDS. A follower joined
+    # onto its neighbour (p011's list under `... is a vector c such that`) keeps the neighbour's
+    # one-line box, and the list's other lines stayed on the page as layer text -- printed twice.
+    # A free line directly above or below an agent element, in its column, whose words are
+    # nearly all that element's words, is part of it.
+    cands = [e for e in cands if e.get("role") != "running_header"]
+    # A FREE BLOCK OF OTHER BLOCKS' ROW ENDS. PHY12O ch13 p006's layer set `8 O nucleus to be
+    # 15.99053 u.` (the end of one paragraph's last row) and `8 O nucleus is less than the total`
+    # (the end of the next one's first row) as one block -- each cut off its row by a nuclide's
+    # lowered number. Whole, it went to the lower paragraph, whose box then opened a row early
+    # over the upper one's last line. A block whose every line ends a row of a different agent
+    # block that holds that line's words is shared out line by line.
+    hosts_ = [e for e in order if e.get("text_source") == "a2-agent" and e.get("bbox_pt")
+              and e.get("role") in ("paragraph", "list", "box", "side_note")
+              and not any(e is d for d in dropped)]
+
+    def _row_owner(ln):
+        b, ew = ln.get("bbox_pt"), _long_words(ln.get("text"))
+        if not b or not ew:
+            return None
+        for h in hosts_:
+            hw = set(_long_words(h.get("text")))
+            if sum(w in hw for w in ew) < 0.85 * len(ew):
+                continue
+            for hl in h.get("line_boxes_pt") or []:
+                lb = hl.get("bbox_pt")
+                if (lb and min(b[3], lb[3]) - max(b[1], lb[1]) >= 0.5 * min(b[3] - b[1], lb[3] - lb[1])
+                        and -8 <= b[0] - lb[2] <= 12):
+                    return h
+        return None
+    for e in list(cands):
+        lines = [ln for ln in e.get("line_boxes_pt") or [] if ln.get("bbox_pt")]
+        if len(lines) < 2:
+            continue
+        owners = [_row_owner(ln) for ln in lines]
+        if any(o is None for o in owners) or len({id(o) for o in owners}) < 2:
+            continue
+        for o, ln in zip(owners, lines):
+            _set_union_geometry(o, [o, {"bbox_pt": ln["bbox_pt"], "line_boxes_pt": [ln],
+                                        "line_count": 1}], page)
+        if id(e) in idx:
+            matched_pdf.add(idx[id(e)])
+        dropped.append(e)
+        cands.remove(e)
+        stats["row_ends_shared"] = stats.get("row_ends_shared", 0) + 1
+    for host in [e for e in order if e.get("text_source") == "a2-agent" and e.get("bbox_pt")
+                 and e.get("role") in ("paragraph", "list", "box", "side_note")
+                 and not any(e is d for d in dropped)]:
+        hw = set(_long_words(host.get("text")))
+        if len(hw) < 4:
+            continue
+        hb = host["bbox_pt"]
+        members = [host]
+        hlines = [ln["bbox_pt"] for ln in host.get("line_boxes_pt") or [] if ln.get("bbox_pt")]
+
+        # ...or the END OF ONE OF ITS ROWS: PHY12O ch13 p006's `8 O nucleus` is the rest of
+        # `Therefore the expected mass of 16` (the nuclide's lowered 8 put it on a line of its
+        # own). Right of that block's narrow column, it went to the wide paragraph under it,
+        # whose box then opened a row early and printed over the line.
+        def row_end(b):
+            return any(min(b[3], lb[3]) - max(b[1], lb[1]) >= 0.5 * min(b[3] - b[1], lb[3] - lb[1])
+                       and -8 <= b[0] - lb[2] <= 12 for lb in hlines)
+
+        # ...never ACROSS another agent block: PHY12O ch01 p031's `= 2 q a E sinθ` (the last row
+        # of the torque's formula) holds `sinθ`, a word of `The magnitude of p × E is also p E
+        # sinθ ...`, and was taken over `Its direction is normal to the plane ...` between them
+        def across(b):
+            lo, hi = (b[3], host["bbox_pt"][1]) if b[3] <= host["bbox_pt"][1] else (host["bbox_pt"][3], b[1])
+            return any(o is not host and o.get("text_source") == "a2-agent" and o.get("bbox_pt")
+                       and o["bbox_pt"][1] >= lo - 2 and o["bbox_pt"][3] <= hi + 2
+                       and min(o["bbox_pt"][2], b[2]) - max(o["bbox_pt"][0], b[0]) > 0
+                       for o in order)
+        grew = True
+        while grew:
+            grew = False
+            for e in list(cands):
+                b, ew = e["bbox_pt"], _long_words(e.get("text"))
+                # (never a line with VALUES the host does not print: PHY11L ch10 p023's table row
+                # `Normal melting point 1.797 × 105 Pa ... of sulphur` shares exercise 10.5(a)'s
+                # words, was joined to it, and the table printed without its last row)
+                if any(v not in (host.get("text") or "")
+                       for v in re.findall(r"\d+\.\d+", e.get("text") or "")):
+                    continue
+                if (not ew or sum(w in hw for w in ew) < 0.85 * len(ew)
+                        or (min(b[2], hb[2]) - max(b[0], hb[0]) < 0.5 * min(b[2] - b[0], hb[2] - hb[0])
+                            and not row_end(b))
+                        or max(b[1] - hb[3], hb[1] - b[3]) >= 30
+                        or across(b)):
+                    continue
+                members.append(e)
+                cands.remove(e)
+                hb = [min(hb[0], b[0]), min(hb[1], b[1]), max(hb[2], b[2]), max(hb[3], b[3])]
+                grew = True
+        if len(members) > 1:
+            _set_union_geometry(host, members, page)
+            for m in members[1:]:
+                if id(m) in idx:
+                    matched_pdf.add(idx[id(m)])
+            dropped += members[1:]
+            stats["lines_joined_to_agent"] = stats.get("lines_joined_to_agent", 0) + len(members) - 1
+
+
+def _column_continuation_cut(host, member, agent_text, between=False):
     """Where in the agent's text `member` -- an absorbed layer block in ANOTHER column -- begins,
     or None. Another column: the two boxes barely overlap across. The cut is found by the
     member's own opening words (layer text), so the agent's words are divided exactly where the
@@ -586,21 +1622,60 @@ def _column_continuation_cut(host, member, agent_text):
     if not hb or not mb:
         return None
     overlap = min(hb[2], mb[2]) - max(hb[0], mb[0])
-    if overlap > 0.3 * min(hb[2] - hb[0], mb[2] - mb[0]):
+    # (...or the same column far below, with something set between: PHY11L ch04 p003's
+    # paragraph resumes 250pt down, under a boxed feature; one union box would cover the box)
+    # (only for a piece claimed from afar, `_claim_absorbed`'s last pass: applied to every piece,
+    # 40pt or 100pt, it cut PHY11O ch02 p008's two-column list and exercise 5.1's parts from
+    # their own lines, and they printed twice)
+    far = (member.get("_distant") or between) and (mb[1] - hb[3] > 40 or hb[1] - mb[3] > 40)
+    if overlap > 0.3 * min(hb[2] - hb[0], mb[2] - mb[0]) and not far:
         return None
     words = re.findall(r"[A-Za-z0-9]+", member.get("text") or "")[:6]
-    if len(words) < 3:
+    if len(words) >= 3:
+        pat = r"\b" + r"\W+".join(re.escape(w) for w in words)
+        m = re.search(pat, agent_text)
+        if m and m.start() >= 20:
+            # (from the item's opening bracket: matched on its words, PHY11L ch02 p004's `(c)
+            # An object ...` was cut after the `(`, and item (b) ended `acceleration. (`)
+            pos = m.start()
+            while pos > 0 and agent_text[pos - 1] in "([{":
+                pos -= 1
+            return pos
+    # A PIECE THAT OPENS ON NUMBERS AND SYMBOLS: PHY11O ch02 p007's right column begins
+    # `± 1 × 10–15, i.e. 1 part in 1015. This implies ...` where A2 wrote `10⁻¹⁵`, so the
+    # opening tokens never matched and the piece was unioned into the left column's paragraph,
+    # drawn across the page. Anchor on its first real words, then step back over as many
+    # tokens as the piece prints before them.
+    mt = (member.get("text") or "").split()
+    k0 = next((k for k, t in enumerate(mt) if re.fullmatch(r"[A-Za-z]{3,}[.,;:]?", t)), None)
+    if k0 is None:
         return None
-    pat = r"\b" + r"\W+".join(re.escape(w) for w in words)
-    m = re.search(pat, agent_text)
-    if not m or m.start() < 20:
+    alpha = [re.sub(r"\W", "", t) for t in mt[k0:] if re.fullmatch(r"[A-Za-z]{2,}[.,;:]?", t)][:4]
+    if len(alpha) < 3:
         return None
-    return m.start()
+    m = re.search(r"\b" + r"\W+(?:\S+\W+){0,2}?".join(re.escape(w) for w in alpha), agent_text)
+    if not m:
+        return None
+    pos = m.start()
+    for _ in range(k0):
+        back = agent_text.rfind(" ", 0, pos - 1)
+        if back < 0:
+            return None
+        pos = back + 1
+    return pos if pos >= 20 else None
 
 
 def _set_union_geometry(el, members, page):
     """The box of several measured layer blocks merged into one element: their union."""
     boxes = [m["bbox_pt"] for m in members]
+    # a scrap from the OTHER column is not the block's extent: PHY11O ch08 p008's right-column
+    # paragraph took the `E` of the left column's `M_E = (4π/3) R_E³ ρ` (x 277), and its box,
+    # 300pt wide from there, was drawn over the left column's prose
+    mid = page["page_width_pt"] / 2
+    big = [b for b in boxes if b[2] - b[0] >= 20]
+    if big and (all((b[0] + b[2]) / 2 > mid for b in big) or all((b[0] + b[2]) / 2 < mid for b in big)):
+        right = (big[0][0] + big[0][2]) / 2 > mid
+        boxes = [b for b in boxes if b[2] - b[0] >= 20 or ((b[0] + b[2]) / 2 > mid) == right]
     x0, y0 = min(b[0] for b in boxes), min(b[1] for b in boxes)
     x1, y1 = max(b[2] for b in boxes), max(b[3] for b in boxes)
     pw, ph = page["page_width_pt"], page["page_height_pt"]
@@ -613,6 +1688,20 @@ def _set_union_geometry(el, members, page):
     el["line_count"] = sum(m.get("line_count") or 0 for m in members) or el.get("line_count")
     el["line_boxes_pt"] = sorted((ln for m in members for ln in (m.get("line_boxes_pt") or [])),
                                  key=lambda ln: ln["bbox_pt"][3])
+    # PRINTED ROWS, not layer lines: the layer cuts a row at every inline fraction into the
+    # fraction's numerator, denominator and the words beside it, each its own "line". Summed,
+    # PHY12O ch07 p030's Summary items 1-2 (8 printed rows) counted 20 lines, and the renderer
+    # set them at 20 to the box -- crushed into its top half, over one another.
+    rows = []
+    for ln in sorted((ln["bbox_pt"] for ln in el["line_boxes_pt"]), key=lambda b: b[1]):
+        h = ln[3] - ln[1]
+        if rows and min(rows[-1][1], ln[3]) - max(rows[-1][0], ln[1]) >= 0.4 * min(
+                h, rows[-1][1] - rows[-1][0]):
+            rows[-1] = [min(rows[-1][0], ln[1]), max(rows[-1][1], ln[3])]
+        else:
+            rows.append([ln[1], ln[3]])
+    if rows and all(m.get("line_boxes_pt") for m in members) and len(rows) < el["line_count"]:
+        el["line_count"] = len(rows)
 
 
 def _claim_followers(pairs, blocks, els):
@@ -635,7 +1724,14 @@ def _claim_followers(pairs, blocks, els):
             host = None
             continue
         probe = _norm(blocks[ai].get("text"))[:25]
-        if probe and probe in _norm(els[host].get("text")):
+        # (compared without spaces: the agent's `W₁` normalises to `w 1`, the layer's `W1` to
+        # `w1`, and PHY11O ch07 p022's `Note W₁ and W act vertically down ...` was dropped)
+        # (...and with Greek as the Symbol font's Latin on both sides: the layer decodes PHY12L
+        # ch03 p023's `when r increases` to `when ρ increases`, A2 kept `r`, and the summary's
+        # `An example of (a) ...` and item 11 were never claimed -- lost from every output)
+        if probe and (probe.replace(" ", "") in _norm(els[host].get("text")).replace(" ", "")
+                      or _norm((blocks[ai].get("text") or "").translate(_SYMBOL_LATIN))[:25].replace(" ", "")
+                      in _norm((els[host].get("text") or "").translate(_SYMBOL_LATIN)).replace(" ", "")):
             followers[host].append(ai)
             nxt = ai + 1
         else:
@@ -654,7 +1750,13 @@ def _claim_followers(pairs, blocks, els):
         if (blocks[ai].get("kind") or "paragraph").lower() not in ("paragraph", "list", "box"):
             continue
         probe = _norm(blocks[ai].get("text"))[:25]
-        hosts = [h for a, h in matched if a < ai and probe and probe in _norm(els[h].get("text"))]
+        # (a probe of a few letters is found anywhere: PHY12O ch07 p030's `and` -- the word
+        # between two displayed equations of the Summary -- was claimed by the page's opening
+        # paragraph, which then gave it its last printed line `and utility poles ...`)
+        if len(probe.replace(" ", "")) < 10:
+            continue
+        hosts = [h for a, h in matched if a < ai and probe
+                 and probe.replace(" ", "") in _norm(els[h].get("text")).replace(" ", "")]
         if hosts:
             followers.setdefault(hosts[-1], []).append(ai)
             followers[hosts[-1]].sort()
@@ -667,15 +1769,37 @@ def _split_points(src, parts):
     lines = src.get("line_boxes_pt") or []
     if len(lines) < len(parts):
         return None
-    norms = [_norm(ln["text"]) for ln in lines]
+    # ONE PRINTED ROW, read left to right. The layer can list a row's pieces out of order:
+    # PHY11L ch07 p017 gives `A rocket is fired ...` and then its bold number `7.17` as two
+    # lines on one baseline, so `7.17 A rocket` was never found and four exercises were lost.
+    # A part starts at the first line of its row; a row's lines are consecutive in the list.
+    rows = []
+    for k, ln in enumerate(lines):
+        if rows and abs(ln["bbox_pt"][3] - lines[rows[-1][0]]["bbox_pt"][3]) < 1.0:
+            rows[-1].append(k)
+        else:
+            rows.append([k])
+    norms = [_norm(" ".join(lines[k]["text"] for k in sorted(r, key=lambda k: lines[k]["bbox_pt"][0])))
+             for r in rows]
+    norms_l = [_norm(" ".join(lines[k]["text"] for k in sorted(r, key=lambda k: lines[k]["bbox_pt"][0]))
+                     .translate(_SYMBOL_LATIN)) for r in rows]
     starts = [0]
     for blk in parts[1:]:
         probe = _norm(blk.get("text"))[:25]
-        hit = next((k for k in range(starts[-1] + 1, len(lines))
-                    if probe and " ".join(norms[k:k + 3]).startswith(probe)), None)
+        at = next(i for i, r in enumerate(rows) if starts[-1] in r)
+        # (without spaces: the agent's `W₁` is `w 1`, the layer's `W1` is `w1` -- PHY11O ch07
+        # p022's `Note W₁ and W act ...` found no line, and the two paragraphs kept one box)
+        flat = probe.replace(" ", "")
+        # (...and with Greek as the Symbol font's Latin on both sides: PHY12L ch03 p023's
+        # `An example of (a) is when r increases` is `... when ρ increases` in the layer)
+        flat_l = _norm((blk.get("text") or "").translate(_SYMBOL_LATIN))[:25].replace(" ", "")
+        hit = next((i for i in range(at + 1, len(rows))
+                    if flat and ("".join(norms[i:i + 3]).replace(" ", "").startswith(flat)
+                                 or "".join(norms_l[i:i + 3]).replace(" ", "").startswith(flat_l))),
+                   None)
         if hit is None:
             return None
-        starts.append(hit)
+        starts.append(rows[hit][0])
     return starts
 
 
@@ -686,6 +1810,13 @@ def _set_part_geometry(el, src, lines, page):
     `bbox_sheet` uses the chapter offset exactly as `extract_page_layout._apply_chapter_offset`.
     """
     x0, x1 = src["bbox_pt"][0], src["bbox_pt"][2]
+    # ...unless EVERY line of the part starts in from the block's edge: a sub-item set under its
+    # item -- PHY11L ch07 p013's Summary `(a) All planets ...` / `(b) The radius vector ...`
+    # (x 0.179) cut from the block that opens `3. Kepler's laws ...` (x 0.156) -- kept the
+    # item number's margin and printed level with `3.`
+    lx = min(ln["bbox_pt"][0] for ln in lines)
+    if lx >= x0 + 4:
+        x0 = lx
     y0 = min(ln["bbox_pt"][1] for ln in lines)
     y1 = max(ln["bbox_pt"][3] for ln in lines)
     pw, ph = page["page_width_pt"], page["page_height_pt"]
@@ -699,9 +1830,72 @@ def _set_part_geometry(el, src, lines, page):
     el["line_boxes_pt"] = lines
 
 
+_PAGE_LAYER = [""]
+_SYM_BACK = str.maketrans("ρΔΣΦΩΘΛΠΨΓΞαβγδεζηθικλμνξπστυφχψω′→∠",
+                          "rDSFWQLPYGXabgdezhqiklmnxpstufcyw¢®Ð")
+
+
+def _restore_symbol_words(text, layer):
+    """A2's word that is the layer's Symbol-font word read as Latin, put back as printed.
+
+    The page read copies the text layer's Symbol slots as letters -- PHY12L ch01 p029's `charge
+    density r`, `volume element DV is rDV`, `let DV®0` for ρ, ΔV, ρΔV, ΔV→0 -- and the layer
+    (decoded in `extract_page_layout._decode_symbol_spans`) holds them as printed. A word of
+    A2's that differs from a word of the layer's only by that encoding takes the layer's."""
+    if not layer or not re.search(r"[ρΔΣΦΩΘΛΠΨΓΞα-ω′→∠]", layer):
+        return text
+    swap = {}
+    for w in re.findall(r"\S+", layer):
+        if re.search(r"[ρΔΣΦΩΘΛΠΨΓΞα-ω′→∠]", w):
+            k = w.translate(_SYM_BACK)
+            if k != w and re.search(r"[A-Za-z¢®Ð]", k):
+                swap[k] = w
+    # (never a word the layer itself prints in Latin: a page with both `f` and `φ` keeps `f`)
+    latin = set(re.findall(r"\S+", layer))
+    swap = {k: v for k, v in swap.items() if k not in latin}
+    if not swap:
+        return text
+    return re.sub(r"\S+", lambda m: swap.get(m.group(0), m.group(0)), text)
+
+
+def _fix_loose_hats(text):
+    """A unit vector the layer split -- the hat `ˆ` (U+02C6) loose before its letter, its
+    subscript cut off beside it -- as the book prints it, a hatted bold letter.
+
+    PHY12L ch01's reads copy the layer: `where 21 ˆr is a unit vector` (r̂₂₁, p038), `1P ˆr`
+    (r̂₁P, p016), `F21 is along ˆr 21,` (p008), `ˆr¢` / `ˆ′r` (r̂′, p029), `DS ˆn`, `ˆp`, `200 ˆi`.
+    Only the loose hat is touched; a word without one is left as it is."""
+    if "ˆ" not in (text or ""):
+        return text
+
+    def hat(letter, sub="", prime=False):
+        s = r"\hat{\mathbf{%s}}" % letter
+        if prime:
+            s += "'"
+        if sub:
+            s += "_{%s}" % sub
+        return "$" + s + "$"
+    # subscript BEFORE the hat: `21 ˆr`, `1P ˆr`
+    text = re.sub(r"(?<![\w.])(\d[0-9A-Z]?|[0-9][A-Z]) ˆ([a-z])(?![a-z])",
+                  lambda m: hat(m.group(2), m.group(1)), text)
+    # subscript AFTER: `ˆr 21,`
+    text = re.sub(r"ˆ([a-z]) (\d{1,2})(?=[\s,.;:)])", lambda m: hat(m.group(1), m.group(2)), text)
+    # primed: `ˆr¢`, `ˆr′`, `ˆ′r`
+    text = re.sub(r"ˆ([a-z])[¢′]|ˆ[¢′]([a-z])",
+                  lambda m: hat(m.group(1) or m.group(2), prime=True), text)
+    # `ˆ = r` -- the hat set before the sign, its letter after (p014's `r̂ = r/r`)
+    text = re.sub(r"ˆ\s*=\s*([a-z])\b", lambda m: hat(m.group(1)) + " =", text)
+    # plain: `ˆn`, `ˆp`, `ˆi`
+    text = re.sub(r"ˆ\s?([a-z])(?![a-z])", lambda m: hat(m.group(1)), text)
+    return text
+
+
 def _take_agent_block(el, blk):
     """Put one A2 block's text onto one measured element, in place."""
     text = (blk.get("text") or "").strip()
+    # (what A2 read it as -- a `box` is a panel, never the paragraph the next page continues)
+    if blk.get("kind") and not el.get("a2_kind"):
+        el["a2_kind"] = str(blk["kind"]).lower()
     # DO NOT FLATTEN THE AGENT'S NEWLINES.
     #
     # A2 returns a numbered list as ONE block whose items are separated by `\n` --
@@ -713,7 +1907,32 @@ def _take_agent_block(el, blk):
     # answer and then trying to reconstruct it.
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n{2,}", "\n", text).strip()
+    # A QUESTION NUMBER ALONE ON ITS LINE opens the part under it, as the book prints them:
+    # PHY12L ch09 p030 reads `9.14\n(a) A giant refracting telescope ...` (and 9.17 alike) for
+    # the printed `9.14 (a) A giant ...`; on its own line the number was no question head, the
+    # page held eight boxes for six questions, and every exercise flowed over the others
+    text = re.sub(r"(?m)^(\d{1,2}\.\d{1,2}) ?\n(?=\(\s?(?:[a-z]|[ivx]{1,4})\s?\))", r"\1 ", text)
+    # ...or the text under it: PHY12L ch11 p016 reads every exercise `11.2\nThe work function
+    # ...` and its Points to Ponder `1.\nFree electrons ...` -- only the first number opened a
+    # question, and the page's 11.3-11.11 and points 2-6 ran on as one block
+    text = re.sub(r"(?m)^(\d{1,2}\.\d{1,2}|\d{1,2}\.) ?\n(?=[A-Z‘“(])", r"\1 ", text)
+    # ...and a BULLET alone on its line opens its item: PHY12L ch11 p009's items are the Symbol
+    # font's bullet (0xB7, which comes through as `·`), and A2 wrote `·\nAccording to ...` --
+    # printed as a small dot with the item's lines not hung under its text
+    text = re.sub(r"(?m)^[·•]\s*\n(?=\S)", "• ", text)
+    # A SCRIPT WRITTEN OUT: `L_{z}` / `i^{th}` in an adjudicated read. Unicode has no
+    # subscript z, so PHY11L ch06 p031's `L = Lz + L⊥` was adjudicated as `L_z`, and the page
+    # printed the underscore. The markup leaves the text; the characters become a script run.
+    text, forced = strip_script_markup(text)
+    text = _restore_symbol_words(text, (el.get("text") or "") + " " + _PAGE_LAYER[0])
+    text = _fix_loose_hats(text)
     el["text"] = text
+    # kept as (text before it, its characters, script): later passes trim and split the text and
+    # rebuild the runs (`_take_runs`), so offsets do not survive -- each is found again there
+    if forced:
+        el["_forced_ctx"] = [(text[max(0, a - 12):a], text[a:z], s) for a, z, s in forced]
+    else:
+        el.pop("_forced_ctx", None)
     el.pop("agent_terms", None)
     _add_agent_terms(el, blk)
     _take_runs(el, dict(el))
@@ -731,6 +1950,11 @@ def _take_agent_block(el, blk):
     # agent is for; the text layer's role is inferred from size and position. Where the
     # agent says `heading` and the heuristic said `paragraph`, the agent is right.
     if kind and kind != el["role"] and el["role"] in ("paragraph", "list"):
+        el["role"] = kind
+    # ...and where the agent says `list`, a layer `section_heading` is a bold item marker, not
+    # a heading: PHY11L sets each exercise number in bold (`7.2 Choose the correct alternative`),
+    # and as headings the exercises became sections, set on one line and cut off the page.
+    elif kind == "list" and el["role"] == "section_heading":
         el["role"] = kind
     # A caption set in a narrow column extracts as `side_note`, and a side_note becomes a `box`
     # node: Figure 5.12's caption on BIO11L ch05 p011 did. The agent saw a caption.
@@ -774,6 +1998,8 @@ def _find_flex(text, frag, start, boundary):
 
 _SUP_DIGITS = "⁰¹²³⁴⁵⁶⁷⁸⁹"
 _SUB_DIGITS = "₀₁₂₃₄₅₆₇₈₉"
+# letters with a Unicode subscript form, as A2 writes them (`iₘ`, `vₘ`)
+_SCRIPT_LETTERS = dict(zip("aeoxhklmnpstiruvj", "ₐₑₒₓₕₖₗₘₙₚₛₜᵢᵣᵤᵥⱼ"))
 
 
 class _Shift:
@@ -787,6 +2013,92 @@ class _Shift:
 
     def end(self, g=0):
         return self._m.end(g) + self._by
+
+
+def strip_script_markup(text):
+    """`L_{z}`, `i^{th}` -> (`Lz ith`, [(a, z, 'sub'|'sup'), ...]) -- the written-out scripts of
+    an adjudicated read, as plain text and the character ranges to set as scripts.
+    Inline `$...$` LaTeX is left as written: rewritten, PHY11L ch12 p006's `$\\overline{v_x^2}$`
+    and `$\\overline{v^{2}}$` became `$\\overline{vx^2}$` and `$\\overline{v2}$`, typeset as v-x
+    squared and v-two."""
+    # A NUCLIDE written `^198_80 Hg` (PHY12L ch13: A2 says so in its notes) is mass number over
+    # atomic number, STACKED against the symbol: as inline maths (before the maths is set aside),
+    # or as two scripts in a row p003's `198/80 Hg` printed ^198 then _80 side by side
+    text = re.sub(r"\^(\d{1,3})_(\d{1,3}) ?([A-Z][a-z]?)(?![a-z])",
+                  r"${}^{\1}_{\2}\\mathrm{\3}$", text or "")
+    maths = re.findall(r"\$[^$\n]+\$", text or "")
+    if maths:
+        k_ = iter(range(len(maths)))
+        held = re.sub(r"\$[^$\n]+\$",
+                      lambda m_: chr(0xE010 + next(k_) % 2) * len(m_.group(0)), text)
+        out, forced = strip_script_markup(held)
+        it = iter(maths)
+        return re.sub("+|+", lambda m_: next(it, m_.group(0)), out), forced
+    forced = []
+    # A NUCLIDE written `^56_26 Fe` (PHY12L ch13's exercises: A2 says so in its note) is mass
+    # number over atomic number, set against the symbol: `^{56}_{26}Fe`. Left as typed, the page
+    # printed `^56_26 Fe` and its sub-script half alone (`^56_₂₆ Fe`).
+    # (one not followed by a symbol: its scripts as markup)
+    text = re.sub(r"\^(\d{1,3})_(\d{1,3}) ?(?=[A-Z])", r"^{\1}_{\2}", text)
+    # ...and a ONE-CHARACTER subscript written bare, `E_b` (PHY12L ch13 p006's `E_b is related
+    # to the mass defect`), `m_A`: a letter's subscript, printed with its underscore otherwise
+    text = re.sub(r"(?<=[A-Za-zΑ-ω])_([A-Za-z0-9])(?![A-Za-z0-9{])", r"_{\1}", text)
+    # ...and a POWER written bare, `10^–8 m`, `10^-13`, `10^2`: PHY12L ch08 p012's X-ray and
+    # gamma-ray ranges printed `10^–8 m (10 nm) down to 10^–13 m` with their carets
+    text = re.sub(r"(?<=[0-9A-Za-z)])\^([–−-]?\d{1,3})(?!\d)", r"^{\1}", text)
+    if not re.search(r"[_^]\{[^{}]{1,12}\}", text or ""):
+        return text, forced
+    out_, pos_ = [], 0
+    for m in re.finditer(r"([_^])\{([^{}]{1,12})\}", text):
+        out_.append(text[pos_:m.start()])
+        at = sum(len(s) for s in out_)
+        forced.append((at, at + len(m.group(2)), "sub" if m.group(1) == "_" else "sup"))
+        out_.append(m.group(2))
+        pos_ = m.end()
+    out_.append(text[pos_:])
+    return "".join(out_), forced
+
+
+def _apply_forced(el):
+    """Re-place `_forced_ctx` scripts on `el`'s current text and runs (see `_take_agent_block`)."""
+    text = el.get("text") or ""
+    if "".join(r.get("t", "") for r in el.get("runs") or []) != text:
+        return
+    ranges, pos = [], 0
+    for ctx, s, kind in el.get("_forced_ctx") or []:
+        at = -1
+        for c in (ctx, ctx[-4:]):
+            # (the context may overlap the script found before it: `m_{i}r_{i}^{2}`)
+            k = text.find(c + s, max(0, pos - len(c)))
+            if k >= 0 and k + len(c) >= pos:
+                at = k + len(c)
+                break
+        if at < 0:
+            continue
+        ranges.append((at, at + len(s), kind))
+        pos = at + len(s)
+    if ranges:
+        _force_scripts(el, ranges)
+
+
+def _force_scripts(el, ranges):
+    """Set `script` on the characters [a, z) of `el["text"]` for each (a, z, script), splitting
+    runs at those offsets (`_take_agent_block`'s written-out `_{..}` / `^{..}`)."""
+    cuts = sorted({c for a, z, _s in ranges for c in (a, z)})
+    out, pos = [], 0
+    for r in el.get("runs") or []:
+        t = r.get("t", "")
+        inner = [c - pos for c in cuts if pos < c < pos + len(t)]
+        for a, z in zip([0] + inner, inner + [len(t)]):
+            if z > a:
+                out.append(dict(r, t=t[a:z], _at=pos + a))
+        pos += len(t)
+    for r in out:
+        at = r.pop("_at")
+        for a, z, s in ranges:
+            if a <= at < z:
+                r["script"] = s
+    el["runs"] = out
 
 
 def _take_runs(el, src):
@@ -830,6 +2142,11 @@ def _take_runs(el, src):
             flags["script"] = r["script"]
         else:
             frag = frag.lstrip(_LEAD_JUNK)
+            # ...and an Example's MARKER GLYPH: PHY11L ch13 sets the Wingdings ▶ as `u` in the
+            # label's bold run, `u Example 13.1`, which A2's text never holds -- the run was not
+            # placed, and as the layer's own bold term it barred A2's `Example 13.1` too, so
+            # every label in the chapter printed plain
+            frag = re.sub(r"^[u▶⊳]\s+(?=Example\b)", "", frag)
         # Up to 800 characters, not 120: an italic activity prompt runs several lines as one
         # run -- `Take out some seeds of orange ... Can they be called clones?` (BIO12L ch01
         # p023, 260 characters) -- and the cap dropped it, so the prompt printed upright. A long
@@ -855,7 +2172,10 @@ def _take_runs(el, src):
             spans.append((frag, flags, ctx, (glued, glued_after)))
     found, cursor = [], 0      # (start, end, flags) of each formatted range in `text`
     for frag, flags, ctx, (glued, glued_after) in spans:
-        if len(frag) <= 3 and glued:
+        # (a SCRIPT glued to its base is placed on that base whatever its length: PHY11L ch09
+        # p012's subscript `water` of `(η/ηwater)`, searched for freely, lowered the `water` of
+        # `like water, alcohol` six lines earlier)
+        if glued and (len(frag) <= 3 or flags.get("script")):
             tail = (r"(?=" + re.escape(glued_after) + ")" if glued_after and glued_after[:1].isalpha()
                     else r"(?![A-Za-z])")
             # The word it is glued to may END the formatted run placed just before it --
@@ -962,6 +2282,25 @@ def _take_runs(el, src):
             found.append((at, end, flags))
             cursor = end
             continue
+        # A ONE-LETTER SCRIPT IS NEVER THE LAST LETTER OF A WORD. PHY12L ch07 p020's summary
+        # item 2 prints `(1/2)i²ₘR`, the `m` run on the next layer line; A2 wrote it `iₘ²R`, the
+        # search found no `m` there and lowered the `m` of `form` -- `for_m as`. A letter A2
+        # already prints as a script (`ₘ`), or one ending a word of two letters or more, is
+        # not taken.
+        if flags.get("script") and len(frag) == 1 and frag.isalpha():
+            if _SCRIPT_LETTERS.get(frag, "\0") in text:
+                continue
+            at, probe = -1, cursor
+            while True:
+                at, end = _find_flex(text, frag, probe, boundary=False)
+                if at < 0 or not ((end < len(text) and text[end].isalpha())
+                                  or text[max(0, at - 2):at].isalpha()):
+                    break
+                probe = at + 1
+            if at >= 0:
+                found.append((at, end, flags))
+                cursor = end
+            continue
         at, probe = -1, cursor
         while True:
             at, end = _find_flex(text, frag, probe, boundary=False)
@@ -970,10 +2309,16 @@ def _take_runs(el, src):
             if len(frag) > 3:
                 break
             if numeric:
+                # (nor the whole part of a DECIMAL: PHY12L ch13 p006's raised `16` of a nuclide
+                # landed on `16.12744 u`)
                 if not (end < len(text) and text[end].isdigit()) and not (
-                        at > 0 and text[at - 1].isdigit()):
+                        at > 0 and text[at - 1].isdigit()) and not (
+                        flags.get("script") and re.match(r"[.,]\d", text[end:end + 2])):
                     break
-            elif not (end < len(text) and text[end].isalpha()):
+            elif not (end < len(text) and text[end].isalpha()) and not (
+                    len(frag) == 1 and at > 0 and text[at - 1].isalpha()):
+                # (a ONE-LETTER fragment is a word of its own: PHY12L ch11 p015's italic `h` of
+                # `λ = h/p` landed on the `h` ending `wavelength`, printed `wavelengt`+italic h)
                 break
             probe = at + 1
         if flags.get("sc"):
@@ -989,7 +2334,12 @@ def _take_runs(el, src):
             def pat(w):
                 return "".join(f"[{c}{_SUB_DIGITS[int(c)]}{'⁰¹²³⁴⁵⁶⁷⁸⁹'[int(c)]}]"
                                if c.isdigit() and c.isascii() else re.escape(c) for c in w)
-            m = re.compile(r"\s+".join(pat(w) for w in frag.split()), re.I).search(text, cursor)
+            # (a SHORT fragment only as a whole word: PHY12L ch01 p031's `El` -- E with its
+            # subscript L, taken for small caps -- matched inside `separately` and re-cased it
+            # `separatEly`)
+            _bd = len(frag) <= 3
+            m = re.compile(("(?<![A-Za-z])" if _bd else "") + r"\s+".join(pat(w) for w in frag.split())
+                           + ("(?![A-Za-z])" if _bd else ""), re.I).search(text, cursor)
             # ...and an EARLIER case-blind match beats a later exact one: the Unit 2 biography
             # opens `KATHERINE ESAU was born` (small caps) and names `Katherine Esau` again in
             # plain text near its end. The exact search took the late one, the cursor jumped
@@ -1058,6 +2408,8 @@ def _take_runs(el, src):
     el["runs"] = runs or [{"t": text, "b": False, "i": False, "sc": False,
                            "script": None, "color": plain["color"] or "#231f20",
                            "size": plain["size"], "font": plain["font"]}]
+    if el.get("_forced_ctx"):
+        _apply_forced(el)
 
 
 # ---------------------------------------------------------------------------------------------
@@ -1105,6 +2457,59 @@ def _box_gap(a, b):
 
 
 _PAGE_READS = {}
+
+
+def _blank_image(pg, xref, box=None):
+    """Whether embedded image `xref` does NOT print as itself: its pixels and the page rendered
+    over its box (downscaled to 24x24 grey) differ on average by more than 60 of 255
+    (measured: hidden 85, printed portraits 15-23).
+    PHY12L ch10 p012 carries a 791x677 picture beside the Young panel that the page clips away
+    -- the book shows the panel and white there -- and its crop printed the biography twice."""
+    if not xref or box is None:
+        return False
+    try:
+        import pymupdf
+        src = pymupdf.Pixmap(pg.parent, xref)
+        if src.alpha:
+            src = pymupdf.Pixmap(src, 0)
+        g1 = pymupdf.Pixmap(pymupdf.csGRAY, src) if src.n != 1 else src
+        rend = pg.get_pixmap(dpi=72, clip=pymupdf.Rect(*box), colorspace=pymupdf.csGRAY, alpha=False)
+
+        def grid(px):
+            w, h, sm = px.width, px.height, px.samples
+            n = 24
+            return [sm[min(h - 1, int((y + 0.5) * h / n)) * px.stride + min(w - 1, int((x + 0.5) * w / n))]
+                    for y in range(n) for x in range(n)]
+        a, b = grid(g1), grid(rend)
+        # (either way round: a Separation-Black or Adobe CMYK picture comes back inverted)
+        d1 = sum(abs(p_ - q_) for p_, q_ in zip(a, b)) / len(a)
+        d2 = sum(abs(255 - p_ - q_) for p_, q_ in zip(a, b)) / len(a)
+        return min(d1, d2) > 60
+    except Exception:
+        return False
+
+
+def _painted_over(pg, box, share=0.5):
+    """Whether an image drawn at `box` (points) is mostly covered by OPAQUE fills the page paints
+    after it (the bbox log's paint order) -- hidden, not printed."""
+    try:
+        log = pg.get_bboxlog()
+        opaque = {d.get("seqno") for d in pg.get_drawings()
+                  if d.get("fill") is not None and (d.get("fill_opacity") or 1.0) >= 0.99}
+    except Exception:
+        return False
+    area = max((box[2] - box[0]) * (box[3] - box[1]), 1e-6)
+    at = next((k for k, (kind, r) in enumerate(log) if kind == "fill-image"
+               and abs(r[0] - box[0]) < 2 and abs(r[1] - box[1]) < 2
+               and abs(r[2] - box[2]) < 2 and abs(r[3] - box[3]) < 2), None)
+    if at is None:
+        return False
+    cov = 0.0
+    for k, (kind, r) in enumerate(log[at + 1:], start=at + 1):
+        if kind == "fill-path" and k in opaque and (r[2] - r[0]) * (r[3] - r[1]) < 0.5 * pg.rect.width * pg.rect.height:
+            cov += (max(0.0, min(box[2], r[2]) - max(box[0], r[0]))
+                    * max(0.0, min(box[3], r[3]) - max(box[1], r[1])))
+    return cov >= share * area
 
 
 def _page_read(pg, what):
@@ -1554,8 +2959,23 @@ def _vector_ink(pdf_page, area, pw, ph):
         if r.width > 0.9 * pw or r.height > 0.9 * ph:
             continue
         b = [r.x0, r.y0, r.x1, r.y1]
-        if _centre_in(b, area) and _inside(b, area, 0.6 if r.width * r.height > 1 else 0.0):
-            out.append(b)
+        if not (_centre_in(b, area) and _inside(b, area, 0.6 if r.width * r.height > 1 else 0.0)):
+            continue
+        # a LINE counts by its length: PHY11L ch05 p019's rule at y 77 runs 97-523, its middle
+        # falls just inside Fig. 5.12's area, and taken as the figure's ink it stretched the box
+        # over exercise 5.4 -- the crop printed the question again over itself
+        if r.width * r.height <= 1:
+            # (by what it reaches OUT: Fig. 5.15's ground line, PHY11L ch05 p021, pokes a few
+            # points past A2's box and is the figure's; that rule ran 200pt out)
+            if r.width >= r.height:
+                inside = min(r.x1, area[2]) - max(r.x0, area[0])
+                if r.width - inside > 100:
+                    continue
+            else:
+                inside = min(r.y1, area[3]) - max(r.y0, area[1])
+                if r.height - inside > 100:
+                    continue
+        out.append(b)
     return out
 
 
@@ -1563,16 +2983,43 @@ def _element_from_spans(pdf_page, area, page):
     """A text element built from the PDF spans inside `area`, or None."""
     if pdf_page is None:
         return None
-    import pymupdf
-    lines = []
-    for b in pdf_page.get_text("dict", clip=pymupdf.Rect(*area))["blocks"]:
+    # WHOLE LINES, NEVER PROSE, NEVER ANOTHER EQUATION'S. Clipped to A2's box, PHY12L ch02
+    # p028's (2.65) took `arallel combination of n capacitors` -- the prose line its estimated
+    # box sat on, cut at the box's edge -- while its own line, 15pt lower, printed as layer text
+    # over it. A2's box is an estimate: with no formula line inside it, the nearest formula line
+    # within 36pt (its centre in the box's width) is the one -- PHY12L ch02 p026 put (2.52)'s box 26pt
+    # low, on the sentence under it.
+    used = page.setdefault("_eq_lines_used", [])
+    cands = []
+    for b in pdf_page.get_text("dict")["blocks"]:
         for ln in b.get("lines", []):
             t = "".join(sp["text"] for sp in ln["spans"]).strip()
-            if t and _centre_in(list(ln["bbox"]), area):
-                lines.append({"bbox_pt": list(ln["bbox"]), "text": t,
-                              "size": ln["spans"][0]["size"], "font": ln["spans"][0]["font"]})
+            lb = list(ln["bbox"])
+            cx = (lb[0] + lb[2]) / 2
+            if (not t or len(re.findall(r"[A-Za-z]{4,}", t)) >= 2
+                    or not area[0] - 4 <= cx <= area[2] + 4
+                    or any(abs(u[1] - lb[1]) < 1 and abs(u[0] - lb[0]) < 1 for u in used)):
+                continue
+            cands.append({"bbox_pt": lb, "text": t,
+                          "size": ln["spans"][0]["size"], "font": ln["spans"][0]["font"]})
+    lines = [c for c in cands if _centre_in(c["bbox_pt"], area)]
+    if not lines:
+        acy = (area[1] + area[3]) / 2
+        near = sorted(cands, key=lambda c: abs((c["bbox_pt"][1] + c["bbox_pt"][3]) / 2 - acy))
+        if near and abs((near[0]["bbox_pt"][1] + near[0]["bbox_pt"][3]) / 2 - acy) <= 36:
+            # ...with the rest of ITS row (a formula's scripts and number are lines of their own)
+            row = near[0]["bbox_pt"]
+            lines = [c for c in cands if min(c["bbox_pt"][3], row[3]) - max(c["bbox_pt"][1], row[1])
+                     > 0.4 * min(c["bbox_pt"][3] - c["bbox_pt"][1], row[3] - row[1])]
     if not lines:
         return None
+    # ...each with the rest of its row: `Q1 = C1V, Q2 = C2V` beside its `(2.61)` (p028)
+    rows_ = [ln["bbox_pt"] for ln in lines]
+    lines += [c for c in cands if not any(c is l for l in lines) and any(
+        min(c["bbox_pt"][3], r[3]) - max(c["bbox_pt"][1], r[1])
+        > 0.4 * min(c["bbox_pt"][3] - c["bbox_pt"][1], r[3] - r[1]) for r in rows_)]
+    lines.sort(key=lambda ln: (round(ln["bbox_pt"][3]), ln["bbox_pt"][0]))
+    used += [ln["bbox_pt"] for ln in lines]
     text = " ".join(ln["text"] for ln in lines)
     el = {"role": "paragraph", "text": text, "column": "body", "size_rel": 1.0,
           "runs": [{"t": text, "b": False, "i": False, "sc": False, "script": None,
@@ -1643,7 +3090,9 @@ def repair_cross_column_blocks(layout):
         new = []
         for e in els:
             lines = e.get("line_boxes_pt") or []
-            if e["role"] not in _TEXT_ROLES or len(lines) < 2:
+            # (never a note set sideways: its lines stand side by side by design -- PHY12O ch02
+            # p025's three vertical lines were cut apart here and printed one over another)
+            if e["role"] not in _TEXT_ROLES or len(lines) < 2 or e.get("rotated"):
                 continue
             # One group = lines that overlap horizontally OR share a baseline. The second clause
             # matters: a heading's number and title (`5.1.1` | `Regions of the Root`), a
@@ -1801,7 +3250,13 @@ def _grow_to_drawn(box, small, others, captions, page_size=None):
             if _box_gap(r, fb) > 6 or any(_box_gap(r, o) <= 0 for o in others):
                 continue
             nb = [min(fb[0], r[0]), min(fb[1], r[1]), max(fb[2], r[2]), max(fb[3], r[3])]
-            if any(_box_gap(nb, c) <= 0 for c in captions if c not in touching):
+            # ...except its OWN caption, printed under it, when the shape stands clear of it to
+            # one side: Fig. 5.12's axis label `x` (PHY11L ch05 p019) hangs under the arrow's
+            # tip, level with `Fig. 5.12`, and was left out of the crop. (The render notches the
+            # caption out of the crop, `render_exact`.)
+            if any(_box_gap(nb, c) <= 0 for c in captions if c not in touching
+                   and not (c[1] >= fb[3] - 1 and fb[0] <= (c[0] + c[2]) / 2 <= fb[2]
+                            and (r[0] >= c[2] + 2 or r[2] <= c[0] - 2))):
                 continue
             fb, grown = nb, True
     return fb
@@ -1828,7 +3283,7 @@ def _merge_panel_runs(blocks):
         text = (nxt.get("text") or "").strip()
         letters = set(re.findall(r"\(([a-h])\)", text))
         run = blocks[i:j + 1]
-        if (j > i and re.match(r"(Figure|Fig\.)\s*\d+\.\d+", text)
+        if (j > i and re.match(r"(Figure|FIGURE|Fig\.)\s*\d+\.\d+", text)
                 and len(letters) == len(run) and all(len(b.get("bbox") or []) == 4 for b in run)):
             bs = [b["bbox"] for b in run]
             out.append({**run[0], "bbox": [min(b[0] for b in bs), min(b[1] for b in bs),
@@ -1906,11 +3361,14 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
             return pdf[_pi - 1] if pdf is not None else None
 
         kept_all = " ".join(kept_text)
+        import extract_page_layout as _epl
+        cap_cont = _epl.caption_continuations(els)
 
         def short_text(i, area):
             e = els[i]
             t = (e.get("text") or "").strip()
-            if not (i not in gone and e["role"] not in _NOT_LABEL and e["role"] != "figure"
+            if not (i not in gone and i not in cap_cont
+                    and e["role"] not in _NOT_LABEL and e["role"] != "figure"
                     and e.get("a2_block_n") is None and t
                     and _norm(t) not in kept_text and _centre_in(e["bbox_pt"], area)):
                 return False
@@ -1936,12 +3394,22 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
                           and 0 < len((e.get("text") or "").strip()) <= 3
                           and _centre_in(e["bbox_pt"], area)]
                 parts.sort(key=lambda i: (els[i]["bbox_pt"][1], els[i]["bbox_pt"][0]))
+                # A MARKER IS NO PART OF A FORMULA: PHY11L ch07 p005's (b) equations are drawn,
+                # not set, and the only layer text in A2's box was the example's closing `◄` --
+                # the formulas were typeset into its 8pt box, tiny, over the paragraph below.
+                parts = [i for i in parts if re.search(r"[A-Za-z0-9]", els[i].get("text") or "")]
                 if not parts:
                     # `_absorb_figure_labels` reaches 14pt round a figure, so a formula set
                     # under its diagram is taken as a label -- Figure 5.16's floral formula on
                     # BIO11L ch05 p013 was, and its A2S transcription then had nowhere to land.
                     # Rebuild it from the PDF's own spans and pull the figure back off it.
                     eq = _element_from_spans(pdf_page(), area, page)
+                    # ...nor is a span far smaller than the formula A2 boxed (the same marker,
+                    # found again among the PDF's spans)
+                    if eq is not None and eq.get("bbox_pt") and (
+                            (eq["bbox_pt"][2] - eq["bbox_pt"][0]) < 0.25 * (raw[2] - raw[0])
+                            and (eq["bbox_pt"][3] - eq["bbox_pt"][1]) < 0.25 * (raw[3] - raw[1])):
+                        eq = None
                     if eq is None:
                         # A FORMULA DRAWN AS PATHS has no text at all: the Lyases reaction
                         # (BIO11L ch09 p117) is vector art, so nothing was found and A2S's
@@ -2002,6 +3470,19 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
             loose = []
             if images:
                 loose = [i for i in members if not _inside(els[i]["bbox_pt"], area, 0.8)]
+                members = [i for i in members if i not in loose]
+            # ...and with no pictures, a fragment reaching into ANOTHER figure A2 boxed is two
+            # figures clustered as one: PHY11L ch06 p022's fragment ran from Fig. 6.26 across the
+            # gutter into Fig. 6.27, Fig. 6.26 took it whole, and its crop printed the right
+            # column's `Answer` a second time over the live heading. Its own ink is taken back
+            # from A2's box below (`loose`).
+            elif pg is not None:
+                other_figs = [[r[0] - 4, r[1] - 4, r[2] + 4, r[3] + 4]
+                              for k_, n_, r in specials if k_ == "figure" and n_ != n]
+                loose = [i for i in members if not _inside(els[i]["bbox_pt"], area, 0.8)
+                         and any(min(els[i]["bbox_pt"][2], o[2]) - max(els[i]["bbox_pt"][0], o[0]) > 4
+                                 and min(els[i]["bbox_pt"][3], o[3]) - max(els[i]["bbox_pt"][1], o[1]) > 4
+                                 for o in other_figs)]
                 members = [i for i in members if i not in loose]
             pieces = [els[i]["bbox_pt"] for i in members + labels] + images
             # PRINTED WORDS IN A2'S BOX THAT NO TEXT BLOCK HOLDS ARE THIS FIGURE'S LABELS. The
@@ -2130,6 +3611,62 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
                             fig, [{"bbox_pt": [fb[0], max(area[1], min(top)), fb[2], fb[3]]}],
                             page)
                         stats["tops_extended"] = stats.get("tops_extended", 0) + 1
+                # ...and SIDEWAYS, the same way: PHY12L ch04 p002's Figure 4.1 was measured from
+                # panel (b) on (x 293), A2's box starts at 237, and panel (a) -- compass needles
+                # round a dot, all vector ink -- was left out of the crop. The box takes the
+                # figure's own ink inside A2's box on its rows, never past A2's sides.
+                fb = fig["bbox_pt"]
+                if fb[0] - area[0] > 10 or area[2] - fb[2] > 10:
+                    side = [b for b in own_ink()
+                            if area[0] <= b[0] and b[2] <= area[2]
+                            and min(b[3], fb[3]) - max(b[1], fb[1]) > 0
+                            and (b[2] <= fb[0] or b[0] >= fb[2])]
+                    if len(side) >= 3:
+                        nb = [min([fb[0]] + [b[0] for b in side]), fb[1],
+                              max([fb[2]] + [b[2] for b in side]), fb[3]]
+                        _set_union_geometry(fig, [{"bbox_pt": nb}], page)
+                        stats["sides_extended"] = stats.get("sides_extended", 0) + 1
+            # A FIGURE STOPS AT ITS PANEL'S SIDE BAR. PHY12L ch02 p009's Figure 2.8 sits in the
+            # Example 2.3 panel; its measured box ran on across the panel's blue bar to the
+            # margin's PHYSICS logo, and the crop printed the logo and the start of the margin
+            # note a second time. A tall filled bar that A2's box stays clear of, beside the
+            # figure, is where the figure ends.
+            if pg is not None:
+                from extract_page_layout import visible_drawings as _vd2
+                fb0 = list(fig["bbox_pt"])
+                fb = list(fb0)
+                cuts = []
+                _drw = _vd2(pg)
+                for d in _drw:
+                    r = d["rect"]
+                    if not d.get("fill") or not (4 <= r.width < 30 and r.height >= 100):
+                        continue
+                    if min(r.y1, fb[3]) - max(r.y0, fb[1]) < 0.5 * (fb[3] - fb[1]):
+                        continue
+                    if raw[2] - 2 <= r.x0 < fb[2]:
+                        fb[2] = r.x0 - 1
+                        cuts.append((r.x1 + 1, fb0[2] + 60))
+                    elif fb[0] < r.x1 <= raw[0] + 2:
+                        fb[0] = r.x1 + 1
+                        cuts.append((fb0[0] - 60, r.x0 - 1))
+                if fb != fb0 and fb[2] > fb[0]:
+                    _set_union_geometry(fig, [{"bbox_pt": fb}], page)
+                    stats["figures_held_to_panel"] = stats.get("figures_held_to_panel", 0) + 1
+                    # ...and the ink cut off past the bar is a picture of its own: there it was
+                    # the margin's PHYSICS logo, which A2 never listed and which printed only
+                    # inside Figure 2.8's crop (60pt past the box: the logo ran on to x 510, the
+                    # fragment that took it stopped at 469)
+                    for cx0, cx1 in cuts:
+                        ink = [[d["rect"].x0, d["rect"].y0, d["rect"].x1, d["rect"].y1] for d in _drw
+                               if cx0 <= (d["rect"].x0 + d["rect"].x1) / 2 <= cx1
+                               and fb0[1] - 2 <= (d["rect"].y0 + d["rect"].y1) / 2 <= fb0[3] + 2
+                               and d["rect"].width < 120 and d["rect"].height < 120]
+                        if len(ink) >= 3:
+                            art = {"role": "figure", "text": "", "runs": [], "column": "body",
+                                   "size_rel": 1.0, "figure_box_src": "cut-off-at-panel-bar"}
+                            _set_union_geometry(art, [{"bbox_pt": b} for b in ink], page)
+                            els.append(art)
+                            stats["panel_cut_art"] = stats.get("panel_cut_art", 0) + 1
             fig.pop("line_count", None)
             fig.pop("line_boxes_pt", None)
             # A label that A2 kept as a block of its own is running text, not a label -- the
@@ -2152,10 +3689,64 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
         # A figure A2 did not see, that is a bleed sliver or lies under the page's prose, is not
         # artwork the page prints.
         fig_areas = [raw for kind, _, raw in specials if kind == "figure"]
+        # (...or a shorter layer piece whose words A2 read as TEXT: PHY11L ch06 p012's Example
+        # 6.4 box is two pieces, `Example 6.4 Find the scalar and vector` and `products of two
+        # vectors. a = and b =`, both under the bar; the drawn hats of its unit vectors clustered
+        # into a "figure" over them, and its crop printed white bars over the example)
+        # (by its WORDS: the layer drops what is drawn -- `products of two vectors. a = and b =`
+        # has no vectors -- so the piece is A2's text when every word of it is in one A2 block)
+        kept_words = [set(re.findall(r"[a-z]{2,}", t)) for t in kept_text]
+
+        def _a2_read(t):
+            w = re.findall(r"[a-z]{2,}", _norm(t))
+            return len(w) >= 3 and any(set(w) <= kw for kw in kept_words)
         prose = [e["bbox_pt"] for e in els if e["role"] in _TEXT_ROLES
-                 and len((e.get("text") or "").strip()) > _LABEL_MAX]
+                 and (len((e.get("text") or "").strip()) > _LABEL_MAX
+                      or (len((e.get("text") or "").strip()) >= 12 and _a2_read(e.get("text"))))]
+
+        def _under_prose(b):
+            area_ = max((b[2] - b[0]) * (b[3] - b[1]), 1e-6)
+            cov = sum(max(0.0, min(b[2], t[2]) - max(b[0], t[0]))
+                      * max(0.0, min(b[3], t[3]) - max(b[1], t[1])) for t in prose)
+            return any(_inside(b, t, 0.3) for t in prose) or cov >= 0.4 * area_
+        # A PHOTOGRAPH NO FIGURE HOLDS is a picture of its own: PHY12L ch07 p003's portrait of
+        # Westinghouse is an embedded image that formed no cluster and that A2 never listed --
+        # its panel printed an empty frame. A photo-sized image, clear of the text and of every
+        # figure, is kept at its own box.
+        if pdf_page() is not None:
+            import book_design as _bd_ph
+            _figs_now = [e["bbox_pt"] for j, e in enumerate(els) if j not in gone
+                         and e["role"] == "figure" and e.get("bbox_pt")]
+            for info in _page_read(pdf_page(), "images_x"):
+                c = [max(info["bbox"][0], 0.0), max(info["bbox"][1], 0.0),
+                     min(info["bbox"][2], pw), min(info["bbox"][3], ph)]
+                iw, ih = c[2] - c[0], c[3] - c[1]
+                if not (0.08 * pw <= iw < 0.5 * pw and 0.08 * ph <= ih < 0.5 * ph):
+                    continue
+                if _bd_ph.is_watermark((c[0] / pw, c[1] / ph, c[2] / pw, c[3] / ph)):
+                    continue
+                if _under_prose(c) or any(
+                        max(0.0, min(c[2], f[2]) - max(c[0], f[0]))
+                        * max(0.0, min(c[3], f[3]) - max(c[1], f[1])) > 0.3 * iw * ih
+                        for f in _figs_now):
+                    continue
+                # ...and never one the page PAINTS OVER: PHY12L ch10 p012 keeps a copy of Figure
+                # 10.13's picture under the Young panel, whose blue fill is drawn after it -- the
+                # book shows the panel, and the crop of that place printed the biography's last
+                # lines a second time over the live text
+                if _painted_over(pdf_page(), c) or _blank_image(pdf_page(), info.get("xref"), c):
+                    continue
+                ph_ = {"role": "figure", "text": "", "runs": [], "column": "body",
+                       "size_rel": 1.0, "figure_box_src": "photo-in-dropped-cluster"}
+                _set_union_geometry(ph_, [{"bbox_pt": c}], page)
+                els.append(ph_)
+                _figs_now.append(c)
+                stats["photos_unlisted"] = stats.get("photos_unlisted", 0) + 1
         for i, e in enumerate(els):
             if i in gone or e["role"] != "figure" or e.get("a2_block_n") is not None:
+                continue
+            # (the ink cut off a figure at its panel's bar is printed art, measured: kept)
+            if e.get("figure_box_src") in ("cut-off-at-panel-bar", "photo-in-dropped-cluster"):
                 continue
             b = e["bbox_pt"]
             # 0.5, not "any overlap": p011's invented figure reaches 26% into Figure 5.12's box.
@@ -2165,7 +3756,16 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
             # read both pages and boxed no figure, yet each shipped as an unnumbered figure.
             ornament = (unseen and (b[2] - b[0]) < 0.12 * pw
                         and not (e.get("absorbed_labels") or []))
-            if _is_sliver(b) or ornament or (unseen and any(_inside(b, t, 0.3) for t in prose)):
+            # ...nor a cluster that A2's own figure CORRECTS: PHY12O ch07 p003's extractor figure
+            # ran from the equations at y 363 down through Figure 7.3 -- equations and a margin
+            # tab absorbed as its labels -- and, kept beside A2's tight box for the figure, it
+            # took the caption and hid `To express ac power ...` inside its crop
+            def _ov(p, q):
+                return (max(0.0, min(p[2], q[2]) - max(p[0], q[0]))
+                        * max(0.0, min(p[3], q[3]) - max(p[1], q[1])))
+            superseded = unseen and any(
+                _ov(b, a) >= 0.3 * max((a[2] - a[0]) * (a[3] - a[1]), 1e-6) for a in fig_areas)
+            if _is_sliver(b) or ornament or (unseen and _under_prose(b)) or superseded:
                 e["role"] = "page_furniture"
                 e["furniture_reason"] = ("sliver" if _is_sliver(b) else "ornament" if ornament
                                          else "not-a-printed-figure")
@@ -2182,6 +3782,20 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
                         for r in pdf_page().get_image_rects(xref):
                             c = [max(r.x0, 0.0), max(r.y0, 0.0), min(r.x1, pw), min(r.y1, ph)]
                             iw, ih = c[2] - c[0], c[3] - c[1]
+                            # ...and a PHOTOGRAPH in it, clear of the text, is a picture of its
+                            # own: PHY12L ch04 p002's portrait of Oersted clustered with its
+                            # biography panel's fill, the cluster was dropped, and the panel
+                            # printed empty above the biography
+                            if (iw >= 0.08 * pw and ih >= 0.08 * ph and iw < 0.5 * pw
+                                    and ih < 0.5 * ph and not _under_prose(c)
+                                    and (max(0.0, min(c[2], b[2]) - max(c[0], b[0]))
+                                         * max(0.0, min(c[3], b[3]) - max(c[1], b[1])))
+                                    >= 0.8 * iw * ih):
+                                ph_ = {"role": "figure", "text": "", "runs": [], "column": "body",
+                                       "size_rel": 1.0, "figure_box_src": "photo-in-dropped-cluster"}
+                                _set_union_geometry(ph_, [{"bbox_pt": c}], page)
+                                els.append(ph_)
+                                continue
                             if not (0 < iw < 0.12 * pw and ih > 3 * iw):
                                 continue
                             ov = (max(0.0, min(c[2], b[2]) - max(c[0], b[0]))
@@ -2286,8 +3900,19 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
                        o["bbox_pt"][2] + 8, o["bbox_pt"][3] + 8]
                       for o in page["elements_in_reading_order"]
                       if o["role"] == "page_number" and o.get("bbox_pt")]
+            # ...NOR A SHAPE IN PROSE: PHY11L ch05 p019's Fig. 5.12 grew over small shapes set in
+            # 5.4's text (an overbar, a rule), its box ran left over the whole question, and the
+            # crop printed 5.4 a second time over the live text
+            # (its LINES, not its box: question 5.19's box is a rectangle out to its full-width
+            # last line, and held off it Fig. 5.15 lost the ground line its bob stands on)
+            prose_boxes = [ln["bbox_pt"] for o in page["elements_in_reading_order"]
+                           if o["role"] in ("paragraph", "list", "section_heading")
+                           and len(re.findall(r"[A-Za-z]{3,}", o.get("text") or "")) >= 6
+                           for ln in (o.get("line_boxes_pt") or [])
+                           if ln.get("bbox_pt") and re.search(r"[A-Za-z]{3,}", ln.get("text") or "")]
             for e in figs_here:
-                others = [o["bbox_pt"] for o in figs_here if o is not e] + folios
+                others = [o["bbox_pt"] for o in figs_here if o is not e] + folios + [
+                    b for b in prose_boxes if _box_gap(b, e["bbox_pt"]) > 0]
                 fb = _grow_to_drawn(e["bbox_pt"], small, others, caps_all, (pw, ph))
                 if fb != e["bbox_pt"]:
                     _set_union_geometry(e, [{"bbox_pt": fb}], page)
@@ -2444,3 +4069,28 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
             else:
                 e.pop("panels", None)
     return stats
+
+
+def _split_example_answer(blocks):
+    """An `Example N.N` box and its `Answer` read as ONE block are two: the question is set in
+    the tinted box, in the box's ink, and the answer under it in black. PHY11L ch13 p003's
+    block 7 held `Example 13.1 On an average ...` and, on its next line, `Answer The beat
+    frequency ...`; joined as one paragraph, the whole answer printed blue inside the example's
+    tint. Split at the line that opens `Answer`; both halves keep the block's number and their
+    own bold terms."""
+    out = []
+    for b in blocks:
+        t = b.get("text") or ""
+        m = re.search(r"\n\s*(?=Answer\b)", t)
+        if (m and re.match(r"\s*Example\s+\d+(?:\.\d+)?\b", t)
+                and (b.get("kind") or "").lower() in ("box", "paragraph")):
+            q, a = t[:m.start()].rstrip(), t[m.end():]
+            bt = b.get("bold_terms") or []
+            out.append(dict(b, kind="box", text=q,
+                            bold_terms=[x for x in bt if x in q and not x.startswith("Answer")]))
+            out.append(dict(b, kind="paragraph", text=a, _answer_of_box=True,
+                            bold_terms=[x for x in bt if x.startswith("Answer")
+                                        or (x in a and x not in q)]))
+            continue
+        out.append(b)
+    return out

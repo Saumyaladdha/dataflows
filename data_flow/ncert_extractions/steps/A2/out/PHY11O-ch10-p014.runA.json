@@ -1,0 +1,87 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [145, 240, 782, 1050],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig 10.14 (a) A layer of liquid sandwiched between two parallel glass plates, in which the lower plate is fixed and the upper one is moving to the right with velocity v\n(b) velocity distribution for viscous flow in a pipe."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "(∆t). During this time interval the liquid has undergone a shear strain of ∆x/l. Since, the strain in a flowing fluid increases with time continuously. Unlike a solid, here the stress is found experimentally to depend on ‘rate of change of strain’ or ‘strain rate’ i.e. ∆x/(l ∆t) or v/l instead of strain itself. The coefficient of viscosity (pronounced ‘eta’) for a fluid is defined as the ratio of shearing stress to the strain rate.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [179, 1636, 782, 1715],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The SI unit of viscosity is poiseiulle (Pl). Its other units are N s m⁻² or Pa s. The dimensions of viscosity are [ML⁻¹T⁻¹]. Generally, thin liquids, like water, alcohol, etc., are less viscous than thick liquids, like coal tar, blood, glycerine, etc. The coefficients of viscosity for some common fluids are listed in Table 10.2. We point out two facts about blood and water that you may find interesting. As Table 10.2 indicates, blood is ‘thicker’ (more viscous) than water. Further, the relative viscosity (η/ηwater) of blood remains constant between 0 °C and 37 °C.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [916, 235, 1385, 575],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 10.15 Measurement of the coefficient of viscosity of a liquid."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The viscosity of liquids decreases with temperature, while it increases in the case of gases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 10.9 A metal block of area 0.10 m² is connected to a 0.010 kg mass via a string that passes over an ideal pulley (considered massless and frictionless), as in Fig. 10.15. A liquid with a film thickness of 0.30 mm is placed between the block and the table. When released the block moves to the right with a constant speed of 0.085 m s⁻¹. Find the coefficient of viscosity of the liquid.",
+      "bold_terms": ["Example 10.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Answer The metal block moves to the right because of the tension in the string. The tension T is equal in magnitude to the weight of the suspended mass m. Thus, the shear force F is",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [827, 1520, 1469, 1955],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "263",
+    "2022-23",
+    "◁"
+  ],
+  "note": "Two-column page. The left column's paragraph ends mid-sentence ('The coefficients of viscosity for some common') and continues at the top of the right column below Fig. 10.15 ('fluids are listed in Table 10.2...'); it is returned as one paragraph block (n=5), with Fig. 10.15 and its caption placed after it. previous_page_last_block is null, but the page plainly opens mid-sentence with '(∆t). During this time interval...', so first_block_continues_from_previous is true. The subscript 'water' in (η/ηwater) has no Unicode subscript form for 'w', so it is written as in the text layer. Block n=11 defers the whole Answer working (F = T = mg ... = 3.46 × 10⁻³ Pa s) as one equation region. The '◁'/'◀' example-end marker glyph is removed as furniture."
+}

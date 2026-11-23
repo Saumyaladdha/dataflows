@@ -128,11 +128,21 @@ def _extract_embedded(doc, page, el, out_path, tol=3.0):
                     pix = pymupdf.Pixmap(doc, xref)
                     if pix.colorspace and pix.colorspace.n > 3:      # CMYK -> RGB
                         pix = pymupdf.Pixmap(pymupdf.csRGB, pix)
-                    pix.save(out_path)
+                    # An INDEXED CMYK image reports a one-channel colorspace, so the test
+                    # above passes it through, and the PNG write then fails part-way and
+                    # leaves a 0-byte file: BIO12O ch01 p002's whole page ground (bands,
+                    # yellow panel, orange bar) was lost that way. Converted, it saves.
+                    try:
+                        pix.save(out_path)
+                    except Exception:                                 # noqa: BLE001
+                        pymupdf.Pixmap(pymupdf.csRGB, pix).save(out_path)
                     # The UNCLIPPED draw rectangle, truthy: where the image really sits, which
                     # for a bleed image is partly off the sheet.
                     return (r.x0, r.y0, r.x1, r.y1)
     except Exception:
+        # Never leave a half-written file behind: a 0-byte PNG looks cut to every later step.
+        if os.path.exists(out_path) and not os.path.getsize(out_path):
+            os.remove(out_path)
         return False
     return False
 
@@ -167,6 +177,10 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
         # and carried a column of half-letters down its left side.
         prose = [ln["bbox"] for b in p.get_text("dict")["blocks"] for ln in b.get("lines", [])
                  if len("".join(s["text"] for s in ln["spans"]).strip()) > 12]
+        # the printed lines of the page's own text blocks (paragraphs, lists, headings)
+        text_lines = [ln["bbox_pt"] for e in page["elements_in_reading_order"]
+                      if e.get("role") in ("paragraph", "list", "section_heading", "box")
+                      for ln in (e.get("line_boxes_pt") or []) if ln.get("bbox_pt")]
 
         def _clear_of_prose(rect, own):
             """Shrink `rect` off every prose line whose centre lies outside `own`."""
@@ -215,8 +229,9 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
                     y0 = max(y0, ty1 + 0.3)
             return x0, y0, x1, y1
 
-        def _save(el, name, pad, own=None):
-            x0, y0, x1, y1 = el["bbox_pt"]
+        def _save(el, name, pad, own=None, box=None):
+            x0, y0, x1, y1 = box or el["bbox_pt"]
+            own = own or box
             x0, y0, x1, y1 = _clear_of_prose((x0 - pad, y0 - pad, x1 + pad, y1 + pad),
                                              own or el["bbox_pt"])
             x0, y0, x1, y1 = _clear_of_tints((x0, y0, x1, y1), own or el["bbox_pt"])
@@ -237,11 +252,20 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
             # crop carried `tecture -` as pixels over the live line. Those pixels are made clear,
             # and the live text shows through. A crop no line enters is saved unchanged.
             own_box = own or el["bbox_pt"]
+
+            def _of_text(lx0, ly0, lx1, ly1):
+                # ...and a line of a TEXT BLOCK still on the page, wherever its centre: PHY11L
+                # ch06 p019's Fig. 6.21(a) is a picture whose white ground reaches up behind the
+                # paragraph's last two lines, its box held them, and the crop printed `a couple
+                # acting on ... earth's magnetic field.` a second time over the live lines
+                cx, cy = (lx0 + lx1) / 2, (ly0 + ly1) / 2
+                return any(t[0] <= cx <= t[2] and t[1] <= cy <= t[3] for t in text_lines)
             # Figures and their panels only: a table's crop holds its own cell text.
             holes = [] if el.get("role") == "table" else [
                      (lx0, ly0, lx1, ly1) for lx0, ly0, lx1, ly1 in prose
-                     if not (own_box[0] <= (lx0 + lx1) / 2 <= own_box[2]
-                             and own_box[1] <= (ly0 + ly1) / 2 <= own_box[3])
+                     if (not (own_box[0] <= (lx0 + lx1) / 2 <= own_box[2]
+                              and own_box[1] <= (ly0 + ly1) / 2 <= own_box[3])
+                         or _of_text(lx0, ly0, lx1, ly1))
                      and lx1 > rect.x0 and lx0 < rect.x1 and ly1 > rect.y0 and ly0 < rect.y1]
             if holes:
                 from PIL import Image, ImageDraw
@@ -260,7 +284,56 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
 
         for k, el in enumerate(sorted(figs, key=lambda e: (e["bbox_pt"][1], e["bbox_pt"][0])), 1):
             kind = "table" if el["role"] == "table" else "fig"
-            name = _save(el, f"{stem}_{kind}{k:02d}.png", PAD_PT)
+            # A TABLE'S CROP TAKES IN ITS OWN DRAWN CELLS. Its box is where its TEXT is, and the
+            # cell fills and rules run past that: PHY11L ch11 p241's summary table is filled to
+            # x 516pt, its box stopped at the text's 511, and the crop cut the Remark column's
+            # `Q is not a state` to `... a stat`. Each fill or rule centred inside the box widens it.
+            if kind == "table":
+                bx = el["bbox_pt"]
+                bw, bh = bx[2] - bx[0], bx[3] - bx[1]
+                grow = list(bx)
+                drawn = [d["rect"] for d in p.get_drawings()]
+                for r in drawn:
+                    cx, cy = (r.x0 + r.x1) / 2, (r.y0 + r.y1) / 2
+                    if not (bx[0] <= cx <= bx[2] and bx[1] <= cy <= bx[3]):
+                        continue
+                    # (at least 8pt either way: PHY11L ch13 p263's Fig. 13.6 frames its five rows
+                    # 6pt above them, past 8% of a short table, and the frame was left out)
+                    tx, ty = max(0.08 * bw, 8.0), max(0.08 * bh, 8.0)
+                    # (ACROSS, a row fill may run well past the text: PHY12L ch02 p034's summary
+                    # table's text ends at x 455pt, its header bar and row fill run to 552, both
+                    # were taken for a page panel, and the crop cut the Remark column to its first
+                    # word. A page panel is TALLER than the table; a row as wide as a third more
+                    # is the table's.)
+                    if r.height <= bh + 2 * ty:
+                        tx = max(tx, 0.35 * bw)
+                    if r.width > bw + 2 * tx or r.height > bh + 2 * ty:
+                        continue                  # a page panel the table sits in, not a cell
+                    if r.x0 < bx[0] - tx or r.x1 > bx[2] + tx \
+                            or r.y0 < bx[1] - ty or r.y1 > bx[3] + ty:
+                        continue
+                    grow = [min(grow[0], r.x0), min(grow[1], r.y0),
+                            max(grow[2], r.x1), max(grow[3], r.y1)]
+                # ...and DOWN a table-wide fill that starts inside the box: PHY11L ch11 p231's
+                # Table 11.1 sets its rows in outlined glyphs, no text, so its box ended under the
+                # header (y 603pt) while the grey body fill runs on to 668pt -- the crop held the
+                # header alone and the page showed six empty grey rows. A fill as wide as the
+                # table, its top inside the box, is the table's own body.
+                if grow[3] > grow[1]:
+                    gw = grow[2] - grow[0]
+                    for r in drawn:
+                        if (grow[1] <= r.y0 <= grow[3] and r.y1 > grow[3]
+                                and r.width >= 0.7 * gw
+                                and r.x0 >= grow[0] - 0.08 * gw and r.x1 <= grow[2] + 0.08 * gw
+                                and r.height <= 3 * (grow[3] - grow[1])):
+                            grow[3] = max(grow[3], r.y1)
+                            grow[0], grow[2] = min(grow[0], r.x0), max(grow[2], r.x1)
+                # (the box itself stays: the tree finds the crop by it, and `crop_bbox_pt` against
+                # it places the picture where it was cut)
+                name = _save(el, f"{stem}_{kind}{k:02d}.png", PAD_PT,
+                             box=grow if grow != list(bx) else None)
+            else:
+                name = _save(el, f"{stem}_{kind}{k:02d}.png", PAD_PT)
             if name:
                 el["figure_file"] = name
                 el["figure_dpi"] = dpi

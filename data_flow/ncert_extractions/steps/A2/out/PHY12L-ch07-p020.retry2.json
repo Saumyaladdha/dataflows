@@ -1,0 +1,96 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "list",
+   "text": "design of the core or the air gaps in the core. It can be reduced by winding the primary and secondary coils one over the other.\n(ii) Resistance of the windings: The wire used for the windings has some resistance and so, energy is lost due to heat produced in the wire (I²R). In high current, low voltage windings, these are minimised by using thick wire.\n(iii) Eddy currents: The alternating magnetic flux induces eddy currents in the iron core and causes heating. The effect is reduced by using a laminated core.\n(iv) Hysteresis: The magnetisation of the core is repeatedly reversed by the alternating magnetic field. The resulting expenditure of energy in the core appears as heat and is kept to a minimum by using a magnetic material which has a low hysteresis loss.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": [
+    "Resistance of the windings",
+    "Eddy currents",
+    "Hysteresis"
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "The large scale transmission and distribution of electrical energy over long distances is done with the use of transformers. The voltage output of the generator is stepped-up (so that current is reduced and consequently, the I²R loss is cut down). It is then transmitted over long distances to an area sub-station near the consumers. There the voltage is stepped down. It is further stepped down at distributing sub-stations and utility poles before a power supply of 240 V reaches our homes.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "heading",
+   "text": "SUMMARY"
+  },
+  {
+   "n": 10,
+   "kind": "box",
+   "text": "1. An alternating voltage $v = v_m \\sin \\omega t$ applied to a resistor R drives a current i = iₘ sinωt in the resistor, $\\displaystyle i_m = \\frac{v_m}{R}$. The current is in phase with the applied voltage.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "box",
+   "text": "2. For an alternating current i = iₘ sin ωt passing through a resistor R, the average power loss P (averaged over a cycle) due to joule heating is ( 1/2 )iₘ²R. To express it in the same form as the dc power (P = I²R), a special value of current is used. It is called root mean square (rms) current and is donoted by I:",
+   "bold_terms": [],
+   "italic_terms": [
+    "root mean square",
+    "current"
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    690,
+    1465,
+    925,
+    1540
+   ],
+   "text": ""
+  },
+  {
+   "n": 7,
+   "kind": "box",
+   "text": "Similarly, the rms voltage is defined by",
+   "bold_terms": [],
+   "italic_terms": [
+    "rms voltage"
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    690,
+    1595,
+    935,
+    1665
+   ],
+   "text": ""
+  },
+  {
+   "n": 9,
+   "kind": "box",
+   "text": "We have P = IV = I²R\n3. An ac voltage v = vₘ sin ωt applied to a pure inductor L, drives a current in the inductor i = iₘ sin (ωt – π/2), where iₘ = vₘ/X_L. X_L = ωL is called inductive reactance. The current in the inductor lags the voltage by π/2. The average power supplied to an inductor over one complete cycle is zero.",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": [
+    "inductive reactance"
+   ]
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "Physics",
+  "196",
+  "Reprint 2026-27"
+ ],
+ "note": "previous_page_last_block is null, but the page plainly opens mid-sentence inside item (i) of the transformer energy-loss list ('design of the core or the air gaps...'), so continuation is set true. The SUMMARY box continues on the next page (only items 1-3 here). The two display equations for rms current I = iₘ/√2 = 0.707 iₘ and rms voltage V = vₘ/√2 = 0.707 vₘ are deferred as needs_special. Summary item 1 (v = vₘ sin ωt applied to a resistor R; iₘ = vₘ/R stacked fraction) is deferred whole as a needs_special box because the text layer scrambles its inline expressions beyond a faithful match. X_L is written with an underscore because Unicode has no subscript capital L; the page prints X with subscript L. 'donoted' is the book's own misprint, kept. The reprint stamp on this page reads 'Reprint 2026-27' (not 2024-25). | retry2: summary item 1 transcribed as text with inline maths (was b4, deferred whole)."
+}

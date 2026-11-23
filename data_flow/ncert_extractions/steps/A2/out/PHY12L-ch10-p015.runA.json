@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "10.7  POLARISATION"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Consider holding a long string that is held horizontally, the other end of which is assumed to be fixed. If we move the end of the string up and down in a periodic manner, we will generate a wave propagating  in the +x direction (Fig. 10.17). Such a wave could be described by the following equation",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [138, 554, 1118, 1262],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.17 (a) The curves represent the displacement of a string at t = 0 and at t = Δt, respectively when a sinusoidal wave is propagating in the +x-direction. (b) The curve represents the time variation of the displacement at x = 0 when a sinusoidal wave is propagating in the +x-direction. At  x = Δx, the time variation of the displacement will be slightly displaced to the right."
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1523, 1129, 1573],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where a and ω(= 2πν) represent the amplitude and the angular frequency of the wave, respectively; further,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1683, 1129, 1770],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "represents the wavelength associated with the wave. We had discussed propagation of such waves in Chapter 14 of Class XI textbook. Since the displacement (which is along the y direction) is at right angles to the direction of propagation of the wave, we have what is known as a transverse wave. Also, since the displacement is in the y direction, it is often referred to as a y-polarised wave. Since each point on the string moves on a straight line, the wave is also referred to as a linearly polarised",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["transverse wave"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "269",
+    "Reprint 2026-27"
+  ],
+  "note": "Text layer flattens Greek letters (w for ω, p for π, n for ν, D for Δ); image readings used. Equations 10.15 and 10.16 and Fig. 10.17 (a),(b) deferred to A2S."
+}

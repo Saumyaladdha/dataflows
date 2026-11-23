@@ -1,0 +1,138 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Eq. (12.1), the total heat absorbed equals the work done by the system.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "12.9 HEAT ENGINES"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Heat engine is a device by which a system is made to undergo a cyclic process that results in conversion of heat to work.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "(1) It consists of a working substance–the system. For example, a mixture of fuel vapour and air in a gasoline or diesel engine or steam in a steam engine are the working substances.\n(2) The working substance goes through a cycle consisting of several processes. In some of these processes, it absorbs a total amount of heat Q₁ from an external reservoir at some high temperature T₁.\n(3) In some other processes of the cycle, the working substance releases a total amount of heat Q₂ to an external reservoir at some lower temperature T₂.\n(4) The work done (W ) by the system in a cycle is transferred to the environment via some arrangement (e.g. the working substance may be in a cylinder with a moving piston that transfers mechanical energy to the wheels of a vehicle via a shaft).",
+      "bold_terms": ["working substance"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The basic features of a heat engine are schematically represented in Fig. 12.9.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [139, 1215, 738, 1399],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 12.9 Schematic representation of a heat engine. The engine takes heat Q₁ from a hot reservoir at temperature T₁, releases heat Q₂ to a cold reservoir at temperature T₂ and delivers work W to the surroundings."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The cycle is repeated again and again to get useful work for some purpose. The discipline of thermodynamics has its roots in the study of heat engines. A basic question relates to the efficiency of a heat engine. The efficiency (η) of a heat engine is defined by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [189, 1820, 766, 1893],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where Q₁ is the heat input i.e., the heat absorbed by the system in one complete cycle and W is the work done on the environment in a cycle. In a cycle, a certain amount of heat (Q₂) may also be rejected to the environment. Then, according to the First Law of Thermodynamics, over one complete cycle,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [877, 450, 1443, 494],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "i.e.,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [877, 566, 1443, 655],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "For Q₂ = 0, η = 1, i.e., the engine will have 100% efficiency in converting heat into work. Note that the First Law of Thermodynamics i.e., the energy conservation law does not rule out such an engine. But experience shows that such an ideal engine with η = 1 is never possible, even if we can eliminate various kinds of losses associated with actual heat engines. It turns out that there is a fundamental limit on the efficiency of a heat engine set by an independent principle of nature, called the Second Law of Thermodynamics (section 12.11).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "The mechanism of conversion of heat into work varies for different heat engines.  Basically, there are two ways : the system (say a gas or a mixture of gases) is heated by an external furnace, as in a steam engine; or it is heated internally by an exothermic chemical reaction as in an internal combustion engine. The various steps involved in a cycle also differ from one engine to another.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "heading",
+      "text": "12.10 REFRIGERATORS AND HEAT PUMPS"
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "A refrigerator is the reverse of a heat engine. Here the working substance extracts heat Q₂ from the cold reservoir at temperature T₂, some external work W is done on it and heat Q₁ is released to the hot reservoir at temperature T₁ (Fig. 12.10).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [827, 1670, 1426, 1854],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "figure_caption",
+      "text": "Fig. 12.10 Schematic representation of a refrigerator or a heat pump, the reverse of a heat engine."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "THERMODYNAMICS",
+    "313",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-sentence ('Eq. (12.1), the total heat absorbed equals the work done by the system.'), so first_block_continues_from_previous is set true. Equations (12.18), (12.19), (12.20) and Figs. 12.9 and 12.10 deferred to the special transcriber. Paragraph n=10 runs from the bottom of the left column to the top of the right column."
+}

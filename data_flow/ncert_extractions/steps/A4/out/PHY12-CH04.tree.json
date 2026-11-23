@@ -1,0 +1,96 @@
+{
+  "chapter": "PHY12-CH04",
+  "subtopics": [
+    {
+      "n": 1,
+      "name": "Oersted's observation and the dot/cross convention for fields and currents",
+      "from_heading": "4.1",
+      "passages": ["PHY12L-CH04-P01", "PHY12L-CH04-P02", "PHY12L-CH04-P03", "PHY12L-CH04-P04", "PHY12L-CH04-P05", "PHY12L-CH04-P06", "PHY12L-CH04-P07"]
+    },
+    {
+      "n": 2,
+      "name": "Sources and fields",
+      "from_heading": "4.2.1",
+      "passages": ["PHY12L-CH04-P08", "PHY12L-CH04-P09", "PHY12L-CH04-P10", "PHY12L-CH04-P11", "PHY12L-CH04-P12", "PHY12L-CH04-P13", "PHY12L-CH04-P14", "PHY12L-CH04-P15", "PHY12L-CH04-P123"]
+    },
+    {
+      "n": 3,
+      "name": "Magnetic field, Lorentz force and the unit tesla",
+      "from_heading": "4.2.2",
+      "passages": ["PHY12L-CH04-P16", "PHY12L-CH04-P17", "PHY12L-CH04-P18", "PHY12L-CH04-P19", "PHY12L-CH04-P20", "PHY12L-CH04-P26", "PHY12L-CH04-P27", "PHY12L-CH04-P121"]
+    },
+    {
+      "n": 4,
+      "name": "Magnetic force on a current-carrying conductor",
+      "from_heading": "4.2.3",
+      "passages": ["PHY12L-CH04-P21", "PHY12L-CH04-P22", "PHY12L-CH04-P23", "PHY12L-CH04-P24", "PHY12L-CH04-P128", "PHY12L-CH04-P129"]
+    },
+    {
+      "n": 5,
+      "name": "Motion of a charged particle in a magnetic field (circular and helical motion)",
+      "from_heading": "4.3",
+      "passages": ["PHY12L-CH04-P25", "PHY12L-CH04-P28", "PHY12L-CH04-P29", "PHY12L-CH04-P30", "PHY12L-CH04-P31", "PHY12L-CH04-P32", "PHY12L-CH04-P33", "PHY12L-CH04-P34", "PHY12L-CH04-P35", "PHY12L-CH04-P134", "PHY12L-CH04-P135"]
+    },
+    {
+      "n": 6,
+      "name": "Magnetic field due to a current element, Biot-Savart law",
+      "from_heading": "4.4",
+      "passages": ["PHY12L-CH04-P36", "PHY12L-CH04-P37", "PHY12L-CH04-P38", "PHY12L-CH04-P39", "PHY12L-CH04-P40", "PHY12L-CH04-P42", "PHY12L-CH04-P43", "PHY12L-CH04-P44", "PHY12L-CH04-P122"]
+    },
+    {
+      "n": 7,
+      "name": "Relation between permittivity, permeability and the speed of light",
+      "from_heading": "4.4",
+      "passages": ["PHY12L-CH04-P41"]
+    },
+    {
+      "n": 8,
+      "name": "Magnetic field on the axis of a circular current loop",
+      "from_heading": "4.5",
+      "passages": ["PHY12L-CH04-P45", "PHY12L-CH04-P46", "PHY12L-CH04-P47", "PHY12L-CH04-P48", "PHY12L-CH04-P49", "PHY12L-CH04-P50", "PHY12L-CH04-P51", "PHY12L-CH04-P52", "PHY12L-CH04-P53", "PHY12L-CH04-P54", "PHY12L-CH04-P55", "PHY12L-CH04-P56", "PHY12L-CH04-P57", "PHY12L-CH04-P124"]
+    },
+    {
+      "n": 9,
+      "name": "Ampere's circuital law and field of a long straight wire",
+      "from_heading": "4.6",
+      "passages": ["PHY12L-CH04-P58", "PHY12L-CH04-P59", "PHY12L-CH04-P60", "PHY12L-CH04-P61", "PHY12L-CH04-P62", "PHY12L-CH04-P63", "PHY12L-CH04-P64", "PHY12L-CH04-P65", "PHY12L-CH04-P66", "PHY12L-CH04-P67", "PHY12L-CH04-P68", "PHY12L-CH04-P69", "PHY12L-CH04-P125", "PHY12L-CH04-P126", "PHY12L-CH04-P127"]
+    },
+    {
+      "n": 10,
+      "name": "The solenoid",
+      "from_heading": "4.7",
+      "passages": ["PHY12L-CH04-P70", "PHY12L-CH04-P71", "PHY12L-CH04-P72", "PHY12L-CH04-P73", "PHY12L-CH04-P74", "PHY12L-CH04-P75", "PHY12L-CH04-P131"]
+    },
+    {
+      "n": 11,
+      "name": "Force between two parallel currents, the ampere",
+      "from_heading": "4.8",
+      "passages": ["PHY12L-CH04-P76", "PHY12L-CH04-P77", "PHY12L-CH04-P78", "PHY12L-CH04-P79", "PHY12L-CH04-P80", "PHY12L-CH04-P81", "PHY12L-CH04-P82", "PHY12L-CH04-P83", "PHY12L-CH04-P84", "PHY12L-CH04-P85", "PHY12L-CH04-P130"]
+    },
+    {
+      "n": 12,
+      "name": "Torque on a rectangular current loop in a uniform magnetic field, magnetic moment",
+      "from_heading": "4.9.1",
+      "passages": ["PHY12L-CH04-P86", "PHY12L-CH04-P87", "PHY12L-CH04-P88", "PHY12L-CH04-P89", "PHY12L-CH04-P90", "PHY12L-CH04-P91", "PHY12L-CH04-P92", "PHY12L-CH04-P93", "PHY12L-CH04-P94", "PHY12L-CH04-P95", "PHY12L-CH04-P96", "PHY12L-CH04-P97", "PHY12L-CH04-P98", "PHY12L-CH04-P99", "PHY12L-CH04-P100", "PHY12L-CH04-P101", "PHY12L-CH04-P102", "PHY12L-CH04-P132", "PHY12L-CH04-P136"]
+    },
+    {
+      "n": 13,
+      "name": "Circular current loop as a magnetic dipole",
+      "from_heading": "4.9.2",
+      "passages": ["PHY12L-CH04-P103", "PHY12L-CH04-P104", "PHY12L-CH04-P105", "PHY12L-CH04-P106", "PHY12L-CH04-P107", "PHY12L-CH04-P108"]
+    },
+    {
+      "n": 14,
+      "name": "The moving coil galvanometer: construction, current and voltage sensitivity",
+      "from_heading": "4.10",
+      "passages": ["PHY12L-CH04-P109", "PHY12L-CH04-P110", "PHY12L-CH04-P111", "PHY12L-CH04-P112", "PHY12L-CH04-P117", "PHY12L-CH04-P118", "PHY12L-CH04-P133"]
+    },
+    {
+      "n": 15,
+      "name": "Conversion of a galvanometer into an ammeter and a voltmeter",
+      "from_heading": "4.10",
+      "passages": ["PHY12L-CH04-P113", "PHY12L-CH04-P114", "PHY12L-CH04-P115", "PHY12L-CH04-P116", "PHY12L-CH04-P119", "PHY12L-CH04-P120"]
+    }
+  ],
+  "note": "Summary (P121), summary table (P122), Points to Ponder (P123) and exercises (P124-P136) were assigned to the subtopic each mainly concerns. P41 (relation epsilon0 mu0 = 1/c^2) given its own subtopic as a short self-contained passage within 4.4."
+}

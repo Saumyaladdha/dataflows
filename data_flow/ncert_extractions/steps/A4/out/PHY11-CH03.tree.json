@@ -1,0 +1,96 @@
+{
+  "chapter": "PHY11-CH03",
+  "subtopics": [
+    {
+      "n": 1,
+      "name": "Scalars and vectors",
+      "from_heading": "3.2",
+      "passages": ["PHY11L-CH03-P01", "PHY11L-CH03-P02", "PHY11L-CH03-P03", "PHY11L-CH03-P04", "PHY11L-CH03-P05", "PHY11L-CH03-P06", "PHY11L-CH03-P11", "PHY11L-CH03-P112", "PHY11L-CH03-P113", "PHY11L-CH03-P131", "PHY11L-CH03-P132", "PHY11L-CH03-P133", "PHY11L-CH03-P134", "PHY11L-CH03-P135", "PHY11L-CH03-P153"]
+    },
+    {
+      "n": 2,
+      "name": "Position and displacement vectors",
+      "from_heading": "3.2.1",
+      "passages": ["PHY11L-CH03-P07", "PHY11L-CH03-P08", "PHY11L-CH03-P09", "PHY11L-CH03-P130", "PHY11L-CH03-P138", "PHY11L-CH03-P139", "PHY11L-CH03-P140", "PHY11L-CH03-P141", "PHY11L-CH03-P142", "PHY11L-CH03-P143"]
+    },
+    {
+      "n": 3,
+      "name": "Equality of vectors",
+      "from_heading": "3.2.2",
+      "passages": ["PHY11L-CH03-P10", "PHY11L-CH03-P12"]
+    },
+    {
+      "n": 4,
+      "name": "Multiplication of vectors by real numbers",
+      "from_heading": "3.3",
+      "passages": ["PHY11L-CH03-P13", "PHY11L-CH03-P14", "PHY11L-CH03-P15", "PHY11L-CH03-P16", "PHY11L-CH03-P114"]
+    },
+    {
+      "n": 5,
+      "name": "Addition and subtraction of vectors — graphical method (triangle and parallelogram laws)",
+      "from_heading": "3.4",
+      "passages": ["PHY11L-CH03-P17", "PHY11L-CH03-P18", "PHY11L-CH03-P19", "PHY11L-CH03-P23", "PHY11L-CH03-P24", "PHY11L-CH03-P25", "PHY11L-CH03-P26", "PHY11L-CH03-P27", "PHY11L-CH03-P115", "PHY11L-CH03-P116", "PHY11L-CH03-P118", "PHY11L-CH03-P136", "PHY11L-CH03-P137"]
+    },
+    {
+      "n": 6,
+      "name": "Null (zero) vector and its properties",
+      "from_heading": "3.4",
+      "passages": ["PHY11L-CH03-P20", "PHY11L-CH03-P21", "PHY11L-CH03-P22", "PHY11L-CH03-P117", "PHY11L-CH03-P137"]
+    },
+    {
+      "n": 7,
+      "name": "Resolution of vectors and unit vectors",
+      "from_heading": "3.5",
+      "passages": ["PHY11L-CH03-P28", "PHY11L-CH03-P29", "PHY11L-CH03-P30", "PHY11L-CH03-P31", "PHY11L-CH03-P32", "PHY11L-CH03-P33", "PHY11L-CH03-P34", "PHY11L-CH03-P35", "PHY11L-CH03-P36", "PHY11L-CH03-P37", "PHY11L-CH03-P38", "PHY11L-CH03-P39", "PHY11L-CH03-P46", "PHY11L-CH03-P119", "PHY11L-CH03-P120", "PHY11L-CH03-P121", "PHY11L-CH03-P135", "PHY11L-CH03-P151"]
+    },
+    {
+      "n": 8,
+      "name": "Vector addition — analytical method (law of cosines and law of sines)",
+      "from_heading": "3.6",
+      "passages": ["PHY11L-CH03-P40", "PHY11L-CH03-P41", "PHY11L-CH03-P42", "PHY11L-CH03-P43", "PHY11L-CH03-P44", "PHY11L-CH03-P45", "PHY11L-CH03-P47", "PHY11L-CH03-P48", "PHY11L-CH03-P49", "PHY11L-CH03-P50", "PHY11L-CH03-P51", "PHY11L-CH03-P52", "PHY11L-CH03-P53", "PHY11L-CH03-P122", "PHY11L-CH03-P136"]
+    },
+    {
+      "n": 9,
+      "name": "Motion in a plane: position, displacement and velocity",
+      "from_heading": "3.7",
+      "passages": ["PHY11L-CH03-P54", "PHY11L-CH03-P55", "PHY11L-CH03-P56", "PHY11L-CH03-P57", "PHY11L-CH03-P58", "PHY11L-CH03-P59", "PHY11L-CH03-P60", "PHY11L-CH03-P61", "PHY11L-CH03-P62", "PHY11L-CH03-P63", "PHY11L-CH03-P64", "PHY11L-CH03-P123", "PHY11L-CH03-P124", "PHY11L-CH03-P129", "PHY11L-CH03-P149", "PHY11L-CH03-P152", "PHY11L-CH03-P154"]
+    },
+    {
+      "n": 10,
+      "name": "Motion in a plane: average and instantaneous acceleration",
+      "from_heading": "3.7",
+      "passages": ["PHY11L-CH03-P65", "PHY11L-CH03-P66", "PHY11L-CH03-P67", "PHY11L-CH03-P68", "PHY11L-CH03-P69", "PHY11L-CH03-P70", "PHY11L-CH03-P71", "PHY11L-CH03-P72", "PHY11L-CH03-P73", "PHY11L-CH03-P125", "PHY11L-CH03-P129", "PHY11L-CH03-P149"]
+    },
+    {
+      "n": 11,
+      "name": "Motion in a plane with constant acceleration",
+      "from_heading": "3.8",
+      "passages": ["PHY11L-CH03-P74", "PHY11L-CH03-P75", "PHY11L-CH03-P76", "PHY11L-CH03-P77", "PHY11L-CH03-P78", "PHY11L-CH03-P126", "PHY11L-CH03-P150", "PHY11L-CH03-P152"]
+    },
+    {
+      "n": 12,
+      "name": "Projectile motion: equations of motion and equation of path",
+      "from_heading": "3.9",
+      "passages": ["PHY11L-CH03-P79", "PHY11L-CH03-P80", "PHY11L-CH03-P81", "PHY11L-CH03-P82", "PHY11L-CH03-P83", "PHY11L-CH03-P84", "PHY11L-CH03-P85", "PHY11L-CH03-P86", "PHY11L-CH03-P87", "PHY11L-CH03-P88", "PHY11L-CH03-P89", "PHY11L-CH03-P90", "PHY11L-CH03-P127"]
+    },
+    {
+      "n": 13,
+      "name": "Time of flight, maximum height and horizontal range of a projectile",
+      "from_heading": "3.9",
+      "passages": ["PHY11L-CH03-P91", "PHY11L-CH03-P92", "PHY11L-CH03-P93", "PHY11L-CH03-P94", "PHY11L-CH03-P95", "PHY11L-CH03-P96", "PHY11L-CH03-P97", "PHY11L-CH03-P127", "PHY11L-CH03-P144", "PHY11L-CH03-P145"]
+    },
+    {
+      "n": 14,
+      "name": "Uniform circular motion and centripetal acceleration",
+      "from_heading": "3.10",
+      "passages": ["PHY11L-CH03-P98", "PHY11L-CH03-P99", "PHY11L-CH03-P100", "PHY11L-CH03-P101", "PHY11L-CH03-P102", "PHY11L-CH03-P103", "PHY11L-CH03-P104", "PHY11L-CH03-P105", "PHY11L-CH03-P106", "PHY11L-CH03-P128", "PHY11L-CH03-P146", "PHY11L-CH03-P147", "PHY11L-CH03-P148"]
+    },
+    {
+      "n": 15,
+      "name": "Angular speed, time period and frequency in uniform circular motion",
+      "from_heading": "3.10",
+      "passages": ["PHY11L-CH03-P107", "PHY11L-CH03-P108", "PHY11L-CH03-P109", "PHY11L-CH03-P110", "PHY11L-CH03-P111", "PHY11L-CH03-P146"]
+    }
+  ],
+  "note": "Velocity and Acceleration are unnumbered sub-headings under 3.7; Equation of path, Maximum height and Horizontal range are unnumbered sub-headings under 3.9. P83 is a figure with empty caption text (sits beside the projectile passages, assigned to 3.9). P17 text says 'As mentioned in section 4.2' although scalars and vectors is section 3.2 in this edition; kept as is. Summary points (P112-P128), the quantities table (P129), Points to Ponder (P130) and exercises are assigned to the subtopic they test."
+}

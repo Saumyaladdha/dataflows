@@ -1,0 +1,42 @@
+{
+  "kind": "table",
+  "header": [
+    "Physical Quantity",
+    "Symbol",
+    "Dimensions",
+    "Unit",
+    "Remarks"
+  ],
+  "rows": [
+    [
+      "Gravitational Constant",
+      "$G$",
+      "$[\\mathrm{M}^{-1}\\,\\mathrm{L}^{3}\\mathrm{T}^{-2}]$",
+      "$\\mathrm{N\\,m^{2}\\,kg^{-2}}$",
+      "$6.67 \\times 10^{-11}$"
+    ],
+    [
+      "Gravitational Potential Energy",
+      "$V(\\mathrm{r})$",
+      "$[\\mathrm{M\\,L^{2}T^{-2}}]$",
+      "J",
+      "$-\\frac{GMm}{r}$ (scalar)"
+    ],
+    [
+      "Gravitational Potential",
+      "$U(\\mathrm{r})$",
+      "$[\\mathrm{L^{2}T^{-2}}]$",
+      "$\\mathrm{J\\,kg^{-1}}$",
+      "$-\\frac{GM}{r}$ (scalar)"
+    ],
+    [
+      "Gravitational Intensity",
+      "$\\mathbf{E}$ or $\\mathbf{g}$",
+      "$[\\mathrm{LT^{-2}}]$",
+      "$\\mathrm{m\\,s^{-2}}$",
+      "$\\frac{GM}{r^{2}}\\hat{\\mathrm{r}}$ (vector)"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Excluded the summary points 9 and 10 and the page footer '2024-25' above/below the target box; they belong to other blocks. Cell math written in inline LaTeX. Symbols copied as printed: V(r) for Gravitational Potential Energy and U(r) for Gravitational Potential; the Gravitational Intensity remark is printed without a minus sign. Wrapped cell text (e.g. 'Gravitational / Potential Energy') joined with a space."
+}

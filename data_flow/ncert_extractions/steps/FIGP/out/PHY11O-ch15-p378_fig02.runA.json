@@ -1,0 +1,33 @@
+{"spec": {"title": "A pulse on a string travelling to a rigid wall and returning inverted, shown at five successive instants", "width": 590, "height": 560, "draw": [
+{"kind": "line", "from": [10, 510], "to": [58, 510]},
+{"kind": "curve", "points": [[58, 510], [66, 516], [72, 533], [83, 547], [108, 552], [133, 547], [144, 533], [150, 516], [158, 510]]},
+{"kind": "line", "from": [158, 510], "to": [552, 510]},
+{"kind": "line", "from": [150, 533], "to": [190, 533], "arrow": "end"},
+{"kind": "block", "centre": [561, 505], "w": 18, "h": 84, "hatch": true},
+
+{"kind": "line", "from": [10, 392], "to": [192, 392]},
+{"kind": "curve", "points": [[192, 392], [200, 398], [206, 415], [217, 428], [242, 433], [267, 428], [278, 415], [284, 398], [292, 392]]},
+{"kind": "line", "from": [292, 392], "to": [552, 392]},
+{"kind": "line", "from": [288, 420], "to": [328, 420], "arrow": "end"},
+{"kind": "block", "centre": [561, 392], "w": 18, "h": 80, "hatch": true},
+
+{"kind": "line", "from": [14, 284], "to": [282, 284]},
+{"kind": "curve", "points": [[282, 284], [290, 290], [296, 306], [307, 319], [332, 324], [357, 319], [368, 306], [374, 290], [382, 284]]},
+{"kind": "line", "from": [382, 284], "to": [552, 284]},
+{"kind": "line", "from": [380, 310], "to": [418, 310], "arrow": "end"},
+{"kind": "block", "centre": [561, 282], "w": 18, "h": 80, "hatch": true},
+
+{"kind": "line", "from": [12, 160], "to": [385, 160]},
+{"kind": "curve", "points": [[385, 160], [393, 166], [399, 182], [410, 195], [435, 200], [460, 195], [471, 182], [477, 166], [485, 160]]},
+{"kind": "line", "from": [485, 160], "to": [552, 160]},
+{"kind": "line", "from": [478, 188], "to": [518, 188], "arrow": "end"},
+{"kind": "block", "centre": [561, 160], "w": 18, "h": 80, "hatch": true},
+
+{"kind": "line", "from": [12, 42], "to": [388, 42]},
+{"kind": "curve", "points": [[388, 42], [396, 36], [402, 22], [413, 10], [438, 5], [463, 10], [474, 22], [480, 36], [488, 42]]},
+{"kind": "line", "from": [488, 42], "to": [552, 42]},
+{"kind": "line", "from": [378, 15], "to": [340, 15], "arrow": "end"},
+{"kind": "block", "centre": [561, 45], "w": 18, "h": 80, "hatch": true}
+], "angles_claimed": [], "netlist": []},
+"out_of_scope": false, "unreadable": [], "excluded_text": [],
+"note": "Five stacked instants of a pulse on a string meeting a rigid (hatched) wall; the last shows the reflected inverted pulse moving left. The printed string is a hatched rope band; it is drawn here as a single line along its centre. No printed labels in the figure."}

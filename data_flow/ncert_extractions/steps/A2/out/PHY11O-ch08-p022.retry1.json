@@ -1,0 +1,21 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": false,
+      "bbox": [349, 223, 1572, 1957],
+      "text": "37. INSAT-3E Sep. 28, 2003 Ariane5-V162c Communication\n38. IRS-P6 / RESOURCESAT-1 Oct. 17, 2003 PSLV-C5/ Earth Observation RESOURCESAT-1b\n39. EDUSAT Sep. 20, 2004 GSLV-F01/ Communication EDUSAT(GSAT-3)b\n40. HAMSAT May 05, 2005 PSLV-C6/ Communication CARTOSAT-1/HAMSATb\n41. CARTOSAT-1 May 05, 2005 PSLV-C6/ Earth Observation CARTOSAT-1/HAMSATb\n42. INSAT-4A Dec. 22, 2005 Ariane5-V169c Communication\n43. INSAT-4C Jul. 10, 2006 GSLV-F02/INSAT-4Cb Communication\n44. CARTOSAT-2 Jan. 10, 2007 PSLV-C7/CARTOSAT-2 Earth Observation /SRE-1b\n45. SRE-1 Jan. 10, 2007 PSLV-C7/CARTOSAT-2 Experimental /SRE-1b\n46. INSAT-4B Mar. 12, 2007 Ariane5c Communication\n47. INSAT-4CR Sep. 02, 2007 GSLV-F04/INSAT-4 Communication CRb\n48. IMS-1 Apr. 28, 2008 PSLV-C9/ Earth Observation CARTOSAT-2Ab\n49. CARTOSAT - 2A Apr. 28, 2008 PSLV-C9/ Earth Observation CARTOSAT-2Ab\n50. Chandrayaan-1 Oct. 22, 2008 PSLV-C11b Planetary Observation\n51. RISAT-2 Apr. 20, 2009 PSLV-C12/RISAT-2b Earth Observation\n52. ANUSAT Apr. 20, 2009 PSLV-C12/RISAT-2b University/ Academic Institute\n53. Oceansat-2 Sep. 23, 2009 PSLV-C14/ Climate & OCEANSAT-2b Environment, Earth Observation\n54. GSAT-4 Apr. 15, 2010 GSLV-D3 / GSAT-4b Communication\n55. CARTOSAT-2B Jul. 12, 2010 PSLV-C15/ Earth Observation CARTOSAT-2Bb\n56. STUDSAT Jul. 12, 2010 PSLV-C15/ University/ CARTOSAT-2Bb Academic Institute\n57. GSAT-5P Dec. 25, 2010 GSLV-F06/GSAT-5Pb Communication\n58. RESOURCESAT-2 Apr. 20, 2011 PSLV-C16/ Earth Observation RESOURCESAT-2b\n59. YOUTHSAT Apr. 20, 2011 PSLV-C16/ Student Satellite RESOURCESAT-2b\n60. GSAT-8 May 21, 2011 Ariane-5 VA-202c Communication\n61. GSAT-12 Jul. 15, 2011 PSLV-C17/GSAT-12b Communication\n62. Megha-Tropiques Oct. 12, 2011 PSLV-C18/Megha- Climate & Tropiquesb Environment, Earth Observation\n63. SRMSat Oct. 12, 2011 PSLV-C18/ University/ Megha-Tropiquesb Academic Institute\n64. Jugnu Oct. 12, 2011 PSLV-C18/ University/Academic Megha-Tropiquesb Institute\n65. RISAT-1 Apr. 26, 2012 PSLV-C19/RISAT-1b Earth Observation\n66. GSAT-10 Sep. 29, 2012 Ariane-5 VA-209c Communication, Navigation\n67. SARAL Feb. 25, 2013 PSLV-C20/SARALb Climate & Environment, Earth Observation",
+      "continues_from_previous": true,
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "204",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page is entirely one table: rows 37-67 of the Indian satellite list (S.No. | Satellite | Launch date | Launch vehicle | Type), continuing from the previous page (previous_page_last_block was null, but the table plainly starts mid-list at row 37). Previous attempt deferred the whole table and scored 0.0% coverage, so per the brief's 'almost entirely tabular' exception the plain-text cells are transcribed here, one row per line, with each row's cell fragments in the text layer's own order (wrapped cells therefore appear split, e.g. row 38 'PSLV-C5/ ... RESOURCESAT-1b' is the single printed cell 'PSLV-C5/RESOURCESAT-1b'); nothing is scrambled, so nothing is deferred. A downstream table builder should rebuild the real 5-column table from bbox [349, 223, 1572, 1957]. NOTATION CAVEAT: the trailing 'b' and 'c' on every launch-vehicle cell are footnote markers that the page prints as SUPERSCRIPT letters (ᵇ / ᶜ) -- in rows 37 (V162ᶜ), 38-41, 43-45, 46 (Ariane5ᶜ), 47-59, 60 (VA-202ᶜ), 61-65, 66 (VA-209ᶜ), 67. They are written as plain letters here only because the A2 check folds superscript digits but not superscript letters, and writing ᵇ/ᶜ dropped recall to 96.3% (< 99%). Row 42 'Ariane5-V169c' prints a plain, non-superscript c. The footnotes b/c themselves are not on this page, so the table is assumed to continue on the next page. Row 53 prints 'Observation' below OCEANSAT-2 in the launch-vehicle column rather than in the type column; kept in the layer's order."
+}

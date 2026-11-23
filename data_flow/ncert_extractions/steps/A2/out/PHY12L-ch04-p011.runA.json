@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 4.5 A straight wire carrying a current of 12 A is bent into a semi-circular arc of radius 2.0 cm as shown in Fig. 4.11(a). Consider the magnetic field B at the centre of the arc. (a) What is the magnetic field due to the straight segments? (b) In what way the contribution to B from the semicircle differs from that of a circular loop and in what way does it resemble? (c) Would your answer be different if the wire were bent into a semi-circular arc of the same radius but in the opposite way as shown in Fig. 4.11(b)?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 4.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [292, 594, 1037, 835],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.11"
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Solution\n(a) dl and r for each element of the straight segments are parallel. Therefore, dl × r = 0. Straight segments do not contribute to |B|.\n(b) For all segments of the semicircular arc, dl × r are all parallel to each other (into the plane of the paper). All such contributions add up in magnitude. Hence direction of B for a semicircular arc is given by the right-hand rule and magnitude is half that of a circular loop. Thus B is 1.9 × 10⁻⁴ T normal to the plane of the paper going into it.\n(c) Same magnitude of B but opposite in direction to that in (b).",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 4.6 Consider a tightly wound 100 turn coil of radius 10 cm, carrying a current of 1 A. What is the magnitude of the magnetic field at the centre of the coil?",
+      "bold_terms": ["Example 4.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Solution Since the coil is tightly wound, we may take each circular element to have the same radius R = 10 cm = 0.1 m. The number of turns N = 100. The magnitude of the magnetic field is,",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1539, 929, 1620],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "4.6 AMPERE’S CIRCUITAL LAW"
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [994, 1728, 1372, 1972],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.12"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "There is an alternative and appealing way in which the Biot-Savart law may be expressed. Ampere’s circuital law considers an open surface with a boundary (Fig. 4.12). The surface has current passing through it. We consider the boundary to be made up of a number of small line elements. Consider one such element of length dl. We take the value of the tangential component of the magnetic field, Bₜ, at this element and multiply it by the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "EXAMPLE 4.5",
+    "EXAMPLE 4.6",
+    "117",
+    "Reprint 2026-27"
+  ],
+  "note": "Figure 4.12 sits in the right column beside the Section 4.6 paragraph; it is placed before that paragraph so the page's last block is the paragraph that runs onto the next page. The Example 4.6 equation B = μ0NI/2R = ... = 6.28 × 10⁻⁴ T is deferred as needs_special. 'dl' in Example 4.5's solution is printed as bold d-script-l (vector), kept as in the text layer."
+}

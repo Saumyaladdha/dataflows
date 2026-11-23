@@ -1,0 +1,159 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "of Fig. 7.11 had different masses. How will you then determine the centre of mass of the lamina?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "7.3 MOTION OF CENTRE OF MASS"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Equipped with the definition of the centre of mass, we are now in a position to discuss its physical importance for a system of n particles. We may rewrite Eq.(7.4d) as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [349, 545, 943, 594],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Differentiating the two sides of the equation with respect to time we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [349, 676, 943, 867],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where v₁ (= dr₁ /dt) is the velocity of the first particle v₂ (= dr₂/dt) is the velocity of the second particle etc. and V = dR/dt is the velocity of the centre of mass. Note that we assumed the masses m₁, m₂, ... etc. do not change in time. We have therefore, treated them as constants in differentiating the equations with respect to time.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Differentiating Eq.(7.8) with respect to time, we obtain",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [349, 1281, 943, 1455],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where a₁ (= dv₁ /dt) is the acceleration of the first particle, a₂ (= dv₂ /dt) is the acceleration of the second particle etc. and A (= dV /dt) is the acceleration of the centre of mass of the system of particles.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Now, from Newton’s second law, the force acting on the first particle is given by F₁ = m₁a₁. The force acting on the second particle is given by F₂ = m₂a₂ and so on. Eq. (7.9) may be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [349, 1891, 943, 1946],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Thus, the total mass of a system of particles times the acceleration of its centre of mass is the vector sum of all the forces acting on the system of particles.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Note when we talk of the force F₁ on the first particle, it is not a single force, but the vector sum of all the forces on the first particle; likewise for the second particle etc. Among these forces on each particle there will be external forces exerted by bodies outside the system and also internal forces exerted by the particles on one another. We know from Newton’s third law that these internal forces occur in equal and opposite pairs and in the sum of forces of Eq. (7.10), their contribution is zero. Only the external forces contribute to the equation. We can then rewrite Eq. (7.10) as",
+      "bold_terms": ["external", "internal"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1036, 807, 1624, 850],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "where Fₑₓₜ represents the sum of all external forces acting on the particles of the system.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Eq. (7.11) states that the centre of mass of a system of particles moves as if all the mass of the system was concentrated at the centre of mass and all the external forces were applied at that point.",
+      "bold_terms": ["the centre of mass of a system of particles moves as if all the mass of the system was concentrated at the centre of mass and all the external forces were applied at that point."],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Notice, to determine the motion of the centre of mass no knowledge of internal forces of the system of particles is required; for this purpose we need to know only the external forces.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "To obtain Eq. (7.11) we did not need to specify the nature of the system of particles. The system may be a collection of particles in which there may be all kinds of internal motions, or it may be a rigid body which has either pure translational motion or a combination of translational and rotational motion. Whatever is the system and the motion of its individual particles, the centre of mass moves according to Eq. (7.11).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Instead of treating extended bodies as single particles as we have done in earlier chapters, we can now treat them as systems of particles. We can obtain the translational component of their motion, i.e. the motion of the centre of mass of the system, by taking the mass of the whole system to be concentrated at the centre of mass and all the external forces on the system to be acting at the centre of mass.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "This is the procedure that we followed earlier in analysing forces on bodies and solving",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "148",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but page 8 opens mid-sentence (end of a worked example's question, closed by the end-of-example marker), so first block is flagged as continuing. Six display equations (7.7, the dR/dt line with 'or' and 7.8, the dV/dt line with 'or' and 7.9, 7.10, 7.11) deferred as needs_special. Inline vector symbols (v₁, r₁, F₁, a₁, Fₑₓₜ etc.) are bold vector notation and excluded from bold_terms."
+}

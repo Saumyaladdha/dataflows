@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [250, 207, 837, 258], "text": "", "continues_from_previous": false},
+    {"n": 2, "kind": "paragraph", "text": "When the relative error is expressed in per cent, it is called the percentage error (δa).", "bold_terms": ["percentage error"], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "Thus, Percentage error", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [201, 427, 837, 475], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Let us now consider an example.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "box", "text": "Example 2.6  Two clocks are being tested against a standard clock located in a national laboratory.  At 12:00:00 noon by the standard clock, the readings of the two clocks are :", "bold_terms": ["Example 2.6"], "italic_terms": []},
+    {"n": 7, "kind": "table", "needs_special": true, "bbox": [212, 734, 832, 1006], "text": ""},
+    {"n": 8, "kind": "box", "text": "If you are doing an experiment that requires precision time interval measurements, which of the two clocks will you prefer ?", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "Answer   The range of variation over the seven days of observations is 162 s for clock 1, and 31 s for clock 2.  The average reading of clock 1 is much closer to the standard time than the average reading of clock 2.  The important point is that a clock’s zero error is not as significant for precision work as its variation, because a ‘zero-error’ can always be easily corrected. Hence clock 2 is to be preferred to clock 1.", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 10, "kind": "box", "text": "Example 2.7  We measure the period of oscillation of a simple pendulum.  In successive measurements, the readings turn out to be 2.63 s, 2.56 s, 2.42 s, 2.71s and 2.80 s. Calculate the absolute errors, relative error or percentage error.", "bold_terms": ["Example 2.7"], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "Answer   The mean period of oscillation of the pendulum", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [277, 1780, 739, 1960], "text": ""},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [984, 205, 1152, 283], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "As the periods are measured to a resolution of 0.01 s, all times are to the second decimal; it is proper to put this mean period also to the second decimal.", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "The errors in the measurements are", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [886, 487, 1229, 660], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "Note that the errors have the same units as the quantity to be measured.", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "paragraph", "text": "The arithmetic mean of all the absolute errors (for arithmetic mean, we take only the magnitudes) is", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [918, 848, 1490, 953], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "That means, the period of oscillation of the simple pendulum is (2.62 ± 0.11) s i.e. it lies between (2.62 + 0.11) s and (2.62 – 0.11) s or between 2.73 s and 2.51 s.  As the arithmetic mean of all the absolute errors is 0.11 s, there is already an error in the tenth of a second. Hence there is no point in giving the period to a hundredth.  A more correct way will be to write", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [993, 1248, 1198, 1290], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "Note that the last numeral 6 is unreliable, since it may be anything between 5 and 7. We indicate this by saying that the measurement has two significant figures. In this case, the two significant figures are 2, which is reliable and 6, which has an error associated with it.  You will learn more about the significant figures in section 2.7.", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "paragraph", "text": "For this example, the relative error or the percentage error is", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "equation", "needs_special": true, "bbox": [960, 1670, 1220, 1760], "text": ""},
+    {"n": 25, "kind": "heading", "text": "2.6.2  Combination of Errors"},
+    {"n": 26, "kind": "paragraph", "text": "If we do an experiment involving several measurements, we must know how the errors in all the measurements combine.  For example,", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "UNITS AND MEASUREMENT",
+    "25",
+    "2022-23"
+  ],
+  "note": "Two-column page; the worked-example T calculation (n=12) runs from the foot of the left column into the top of the right column (n=13). Example 2.6 clock-readings table deferred as needs_special (n=7). The error-subtraction lines (n=16) deferred as an equation group. previous_page_last_block was null; page opens with displayed equation (2.9), judged not a continuation. bboxes are in original image pixels (1825x2174)."
+}

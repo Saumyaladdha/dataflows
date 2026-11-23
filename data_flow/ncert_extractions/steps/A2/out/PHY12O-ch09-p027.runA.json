@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [206, 292, 1083, 720],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.26  Sunlight travels through a longer distance in the\natmosphere at sunset and sunrise.",
+      "bold_terms": ["FIGURE 9.26"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "At sunset or sunrise, the sun’s rays have to pass through a larger distance in the atmosphere (Fig. 9.26). Most of the blue and other shorter wavelengths are removed by scattering. The least scattered light reaching our eyes, therefore, the sun looks reddish. This explains the reddish appearance of the sun and full moon near the horizon.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "9.8  OPTICAL INSTRUMENTS"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "A number of optical devices and instruments have been designed utilising reflecting and refracting properties of mirrors, lenses and prisms. Periscope, kaleidoscope, binoculars, telescopes, microscopes are some examples of optical devices and instruments that are in common use. Our eye is, of course, one of the most important optical device the nature has endowed us with. We have already studied about the human eye in Class X. We now go on to describe the principles of working of the microscope and the telescope.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "9.8.1  The microscope"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "A simple magnifier or microscope is a converging lens of small focal length (Fig. 9.27). In order to use such a lens as a microscope, the lens is held",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [303, 1559, 1072, 2047],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "335",
+    "2022-23"
+  ],
+  "note": "Reprint stamp on this page reads 2022-23 (not 2024-25). Block n=8 is Fig. 9.27 part (a) only (its caption and likely part (b) are on the next page); the paragraph n=7 ends mid-sentence ('the lens is held') and continues on the next page, so last_block_continues_on_next is true even though the figure is the last block in visual order. Diagonal 'not to be republished' watermark ignored."
+}

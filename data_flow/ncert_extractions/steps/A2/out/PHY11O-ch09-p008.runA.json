@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "heading", "text": "9.6.3 Shear Modulus", "continues_from_previous": false},
+    {"n": 2, "kind": "paragraph", "text": "The ratio of shearing stress to the corresponding shearing strain is called the shear modulus of the material and is represented by G. It is also called the modulus of rigidity.", "bold_terms": [], "italic_terms": ["shear modulus", "modulus of rigidity"]},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [256, 410, 868, 512], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "Similarly, from Eq. (9.4)", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [256, 545, 868, 616], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "The shearing stress σₛ can also be expressed as", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [256, 651, 868, 685], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "SI unit of shear modulus is N m⁻² or Pa. The shear moduli of a few common materials are given in Table 9.2. It can be seen that shear modulus (or modulus of rigidity) is generally less than Young’s modulus (from Table 9.1). For most materials G ≈ Y/3.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "figure_caption", "text": "Table 9.2 Shear moduli (G) of some common materials"},
+    {"n": 10, "kind": "table", "needs_special": true, "bbox": [306, 1011, 846, 1475], "text": ""},
+    {"n": 11, "kind": "box", "text": "Example 9.4 A square lead slab of side 50 cm and thickness 10 cm is subject to a shearing force (on its narrow face) of 9.0 × 10⁴ N. The lower edge is riveted to the floor. How much will the upper edge be displaced?", "bold_terms": ["Example 9.4"], "italic_terms": []},
+    {"n": 12, "kind": "paragraph", "text": "Answer The lead slab is fixed and the force is applied parallel to the narrow face as shown in Fig. 9.7. The area of the face parallel to which this force is applied is", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [395, 1857, 668, 1987], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "Therefore, the stress applied is", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [1180, 265, 1520, 332], "text": ""},
+    {"n": 16, "kind": "figure", "needs_special": true, "bbox": [924, 373, 1547, 724], "text": ""},
+    {"n": 17, "kind": "figure_caption", "text": "Fig. 9.7"},
+    {"n": 18, "kind": "paragraph", "text": "We know that shearing strain = (∆x/L)= Stress /G.\nTherefore the displacement ∆x = (Stress × L)/G", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [918, 875, 1553, 945], "text": ""},
+    {"n": 20, "kind": "heading", "text": "9.6.4 Bulk Modulus"},
+    {"n": 21, "kind": "paragraph", "text": "In Section (9.3), we have seen that when a body is submerged in a fluid, it undergoes a hydraulic stress (equal in magnitude to the hydraulic pressure). This leads to the decrease in the volume of the body thus producing a strain called volume strain [Eq. (9.5)]. The ratio of hydraulic stress to the corresponding hydraulic strain is called bulk modulus. It is denoted by symbol B.", "bold_terms": [], "italic_terms": ["bulk modulus"]},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [946, 1314, 1553, 1352], "text": ""},
+    {"n": 23, "kind": "paragraph", "text": "The negative sign indicates the fact that with an increase in pressure, a decrease in volume occurs. That is, if p is positive, ∆V is negative. Thus for a system in equilibrium, the value of bulk modulus B is always positive. SI unit of bulk modulus is the same as that of pressure i.e., N m⁻² or Pa. The bulk moduli of a few common materials are given in Table 9.3.", "bold_terms": [], "italic_terms": ["i.e."]},
+    {"n": 24, "kind": "paragraph", "text": "The reciprocal of the bulk modulus is called compressibility and is denoted by k. It is defined as the fractional change in volume per unit increase in pressure.", "bold_terms": [], "italic_terms": ["compressibility"]},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [946, 1786, 1553, 1824], "text": ""},
+    {"n": 26, "kind": "paragraph", "text": "It can be seen from the data given in Table 9.3 that the bulk moduli for solids are much larger than for liquids, which are again much larger than the bulk modulus for gases (air).", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "242",
+    "PHYSICS",
+    "2022-23",
+    "aaaaaaaaaaaaaaaaaaaaa"
+  ],
+  "note": "Equations (9.10)-(9.14), the worked-example calculation lines, Table 9.2 and Fig. 9.7 deferred to the special transcriber. The page prints '9.4 × 10⁴ N' in the stress calculation though the example states 9.0 × 10⁴ N; kept as printed inside the deferred equation. The example's end-marker triangle glyphs (text-layer 'u' and '◁') were omitted as decoration."
+}

@@ -1,0 +1,127 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "equilibrium is a stable one. Any small rotation of the coil produces a torque which brings it back to its original position. When they are antiparallel, the equilibrium is unstable as any rotation produces a torque which increases with the amount of rotation. The presence of this torque is also the reason why a small magnet or any magnetic dipole aligns itself with the external magnetic field.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "If the loop has N closely wound turns, the expression for torque, Eq. (4.29), still holds, with",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 595, 1169, 634],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 4.11 A 100 turn closely wound circular coil of radius 10 cm carries a current of 3.2 A. (a) What is the field at the centre of the coil? (b) What is the magnetic moment of this coil?\nThe coil is placed in a vertical plane and is free to rotate about a horizontal axis which coincides with its diameter. A uniform magnetic field of 2T in the horizontal direction exists such that initially the axis of the coil is in the direction of the field. The coil rotates through an angle of 90° under the influence of the magnetic field.\n(c) What are the magnitudes of the torques on the coil in the initial and final position? (d) What is the angular speed acquired by the coil when it has rotated by 90°? The moment of inertia of the coil is 0.1 kg m².",
+      "bold_terms": ["Example 4.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Solution\n(a) From Eq. (4.16)",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1163, 402, 1235],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Here, N = 100; I = 3.2 A, and R = 0.1 m. Hence,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1284, 1080, 1391],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The direction is given by the right-hand thumb rule.\n(b) The magnetic moment is given by Eq. (4.30),\nm = N I A = N I π r² = 100 × 3.2 × 3.14 × 10⁻² = 10 A m²\nThe direction is once again given by the right-hand thumb rule.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [215, 1549, 673, 1637],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Initially, θ = 0. Thus, initial torque τᵢ = 0. Finally, θ = π/2 (or 90°).\nThus, final torque τf = m B = 10 × 2 = 20 N m.\n(d) From Newton’s second law,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 1742, 491, 1819],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "where ℐ is the moment of inertia of the coil. From chain rule,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 1880, 529, 1951],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Using this,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [265, 2001, 551, 2040],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "EXAMPLE 4.11",
+    "159",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 28, but the page plainly opens mid-sentence in lower case ('equilibrium is a stable one.'), so first block is marked as continuing. Example 4.11 box (blocks 4-16) runs on past the page foot (ends at the equation 'ℐ ω dω = mB sin θ dθ'), so last_block_continues_on_next is true. 'EXAMPLE 4.11' removed is the vertical side tab of the example box, not the bold lead-in inside the box. Moment of inertia is printed as a script I (ℐ); text layer gives plain 'I'. Subscript f in 'τf' kept unsubscripted only because Unicode has no subscript f; the page prints τ with subscript f. '(or 90º)' written with a degree sign. Bboxes are in original image pixels (1700x2205)."
+}

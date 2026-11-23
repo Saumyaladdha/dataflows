@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "depending on their resistivities, in an increasing order of their values. Metals have low resistivities in the range of 10⁻⁸ Ωm to 10⁻⁶ Ωm. At the other end are insulators like ceramic, rubber and plastics having resistivities 10¹⁸ times greater than metals or more. In between the two are the semiconductors. These, however, have resistivities characteristically decreasing with a rise in temperature. The resistivities of semiconductors can be decreased by adding small amount of suitable impurities. This last feature is exploited in use of semiconductors for electronic devices.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "TABLE 3.1 RESISTIVITIES OF SOME MATERIALS"
+    },
+    {
+      "n": 3,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [216, 742, 1533, 1754],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Commercially produced resistors for domestic use or in laboratories are of two major types: wire bound resistors and carbon resistors. Wire bound resistors are made by winding the wires of an alloy, viz., manganin, constantan, nichrome or similar ones. The choice of these materials is dictated mostly by the fact that their resistivities are relatively insensitive to temperature. These resistances are typically in the range of a fraction of an ohm to a few hundred ohms.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["wire bound resistors", "carbon resistors"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "102",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 10; the page plainly opens mid-sentence ('depending on their resistivities...'), so first block is marked as continuing. Table 3.1 caption kept as a heading block; table body (incl. the (1/rho)(d rho/dT) header formula) deferred to the special transcriber."
+}

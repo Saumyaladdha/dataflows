@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [283, 250, 877, 322], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "The molar specific heat at constant volume, Cᵥ, is", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [294, 438, 877, 511], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "For an ideal gas,", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [289, 544, 877, 583], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "where Cₚ is the molar specific heat at constant pressure. Thus,", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [300, 666, 877, 744], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "The ratio of specific heats", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [599, 760, 877, 844], "text": ""},
+    {"n": 10, "kind": "heading", "text": "13.6.2 Diatomic Gases"},
+    {"n": 11, "kind": "paragraph", "text": "As explained earlier, a diatomic molecule treated as a rigid rotator, like a dumbbell, has 5 degrees of freedom: 3 translational and 2 rotational. Using the law of equipartition of energy, the total internal energy of a mole of such a gas is", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [283, 1104, 877, 1177], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "The molar specific heats are then given by", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [289, 1232, 877, 1315], "text": ""},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [289, 1326, 877, 1404], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "If the diatomic molecule is not rigid but has in addition a vibrational mode", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [283, 1465, 877, 1648], "text": ""},
+    {"n": 18, "kind": "heading", "text": "13.6.3 Polyatomic Gases"},
+    {"n": 19, "kind": "paragraph", "text": "In general a polyatomic molecule has 3 translational, 3 rotational degrees of freedom and a certain number ( f ) of vibrational modes. According to the law of equipartition of energy, it is easily seen that one mole of such a gas has", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [283, 1887, 710, 1981], "text": ""},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [960, 228, 1560, 372], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "Note that Cₚ – Cᵥ = R is true for any ideal gas, whether mono, di or polyatomic.", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "paragraph", "text": "Table 13.1 summarises the theoretical predictions for specific heats of gases ignoring any vibrational modes of motion. The values are in good agreement with experimental values of specific heats of several gases given in Table 13.2. Of course, there are discrepancies between predicted and actual values of specific heats of several other gases (not shown in the table), such as Cl₂, C₂H₆ and many other polyatomic gases. Usually, the experimental values for specific heats of these gases are greater than the predicted values as given in Table13.1 suggesting that the agreement can be improved by including vibrational modes of motion in the calculation. The law of equipartition of energy is, thus, well", "continues_on_next": true, "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "figure_caption", "text": "Table 13.1 Predicted values of specific heat capacities of gases (ignoring vibrational modes)"},
+    {"n": 25, "kind": "table", "needs_special": true, "bbox": [921, 1160, 1560, 1396], "text": ""},
+    {"n": 26, "kind": "figure_caption", "text": "Table13.2 Measured values of specific heat capacities of some gases"},
+    {"n": 27, "kind": "table", "needs_special": true, "bbox": [925, 1526, 1560, 1970], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "334",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens with displayed equation (13.27) with no lead-in sentence on this page, so it completes a sentence begun on the previous page; first_block_continues_from_previous set true on that basis. The right-column prose (block n=23) ends mid-sentence ('...is, thus, well') and continues on the next page; Tables 13.1 and 13.2 (blocks n=24-27) are floats placed below it, so last_block_continues_on_next refers to the prose of n=23, not to the tables. The polyatomic equation is split across columns: U = (...)N_A at the foot of the left column (n=20) and 'i.e., Cv = (3 + f) R, Cp = (4 + f) R, gamma = (4+f)/(3+f) (13.36)' at the top of the right column (n=21). Inline sentence 'The ratio of specific heats' (n=8) is followed on the same line by equation (13.31) (n=9)."
+}

@@ -1,0 +1,21 @@
+{"spec": {"title": "Stress-strain curve for the elastic tissue of the aorta", "width": 192, "height": 172, "draw": [
+{"kind": "line", "from": [44.3, 33.0], "to": [44.3, 169.5]},
+{"kind": "line", "from": [44.3, 33.0], "to": [190.2, 33.0]},
+{"kind": "line", "from": [35.8, 86.2], "to": [44.3, 86.2]},
+{"kind": "line", "from": [36.2, 140.2], "to": [44.3, 140.2]},
+{"kind": "line", "from": [98.7, 24.4], "to": [98.7, 33.0]},
+{"kind": "line", "from": [152.5, 25.9], "to": [152.5, 33.0]},
+{"kind": "curve", "points": [[44.8, 33.7], [55.2, 34.0], [65.2, 35.0], [74.8, 36.7], [84.0, 39.6], [92.8, 43.6], [101.1, 49.1], [115.6, 62.8], [127.5, 78.7], [137.0, 96.6], [144.4, 116.3], [149.9, 137.5], [153.8, 159.8]]},
+{"kind": "line", "from": [133.2, 6.5], "to": [155.2, 6.5], "arrow": "end"},
+{"kind": "line", "from": [10.2, 131.8], "to": [10.2, 152.0], "arrow": "end"},
+{"kind": "label", "text": "1.0", "at": [27.5, 140.2], "style": "serif"},
+{"kind": "label", "text": "0.5", "at": [27.3, 86.8], "style": "serif"},
+{"kind": "label", "text": "0", "at": [38.2, 36.9], "style": "serif"},
+{"kind": "label", "text": "0", "at": [46.0, 26.5], "style": "serif"},
+{"kind": "label", "text": "0.5", "at": [97.5, 19.3], "style": "serif"},
+{"kind": "label", "text": "1.0", "at": [152.4, 20.2], "style": "serif"},
+{"kind": "label", "text": "Strain", "at": [116.0, 7.6], "style": "serif"},
+{"kind": "label", "text": "Stress (10", "sup": "6", "at": [10.0, 72.0], "style": "serif"},
+{"kind": "label", "text": "N m", "sup": "-2", "at": [10.0, 104.0], "style": "serif"},
+{"kind": "label", "text": ")", "at": [10.0, 123.0], "style": "serif"}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": "Retry changes: the y-axis and x-axis now run to their full printed length (PDF strokes end at y=169.5 and x=190.2 in these coordinates, past bbox_frac), canvas widened to 192 x 172; everything else kept. All coordinates are the PDF's own vector geometry in points from the bbox's bottom-left corner: axes at x=44.3 / y=33.0, four ticks, the blue 2-segment Bezier curve sampled at 13 points, arrow shafts (x: 133.2-151.6 at y=6.5, tip 155.2; y: x=10.2, 131.8-148.6, tip 152.0). printed_text is empty because every label is outlined glyph art, not text; labels are copied from the image. The y-axis title Stress (10^6 N m^-2) is printed rotated 90 degrees and is drawn as horizontal runs along the left edge (labels have no rotation option). The curve is printed blue but drawn in default ink (the figure is not about colour). The geometry check still fails and this is a checker limitation, not a drawing error: probes showed axes+ticks alone pass, but adding the curve (which lies exactly on the PDF stroke) only lowers the score, so the check's view of the print leaves out the blue curve; adding the printed y-arrow shaft (on the PDF stroke at x=70.3 page) also lowers it. Dropping the curve would pass the check but remove what the figure is about, so it is kept. Needs a human look or a check that counts coloured strokes."}

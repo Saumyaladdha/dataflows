@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "title": "A galvanometer G with its resistance R_G, converted to an ammeter by a shunt r_s in parallel",
+    "width": 300,
+    "height": 340,
+    "draw": [
+      {"kind": "dot", "centre": [42, 295], "r": 3},
+      {"kind": "line", "from": [42, 295], "to": [92, 295]},
+      {"kind": "meter", "centre": [105, 295], "r": 13, "text": "G"},
+      {"kind": "line", "from": [118, 295], "to": [145, 295]},
+      {"kind": "resistor", "id": "RG1", "from": [145, 295], "to": [208, 295]},
+      {"kind": "line", "from": [208, 295], "to": [240, 295]},
+      {"kind": "dot", "centre": [240, 295], "r": 3},
+      {"kind": "label", "text": "R", "sub": "G", "italic": true, "style": "serif", "beside": {"from": [145, 295], "to": [208, 295], "offset": 22, "side": 1}},
+
+      {"kind": "polygon", "points": [[140, 265], [156, 265], [156, 230], [163, 230], [148, 192], [133, 230], [140, 230]], "fill": "#808080"},
+
+      {"kind": "line", "from": [52, 182], "to": [258, 182], "dashed": true},
+      {"kind": "line", "from": [258, 182], "to": [258, 42], "dashed": true},
+      {"kind": "line", "from": [258, 42], "to": [52, 42], "dashed": true},
+      {"kind": "line", "from": [52, 42], "to": [52, 182], "dashed": true},
+
+      {"kind": "dot", "centre": [14, 136], "r": 3},
+      {"kind": "line", "from": [14, 136], "to": [62, 136]},
+      {"kind": "line", "from": [62, 136], "to": [87, 136]},
+      {"kind": "meter", "centre": [100, 136], "r": 13, "text": "G"},
+      {"kind": "line", "from": [113, 136], "to": [152, 136]},
+      {"kind": "resistor", "id": "RG2", "from": [152, 136], "to": [215, 136]},
+      {"kind": "line", "from": [215, 136], "to": [247, 136]},
+      {"kind": "line", "from": [247, 136], "to": [293, 136]},
+      {"kind": "dot", "centre": [293, 136], "r": 3},
+      {"kind": "line", "from": [62, 136], "to": [62, 76]},
+      {"kind": "line", "from": [62, 76], "to": [118, 76]},
+      {"kind": "resistor", "id": "rs", "from": [118, 76], "to": [146, 76]},
+      {"kind": "line", "from": [146, 76], "to": [247, 76]},
+      {"kind": "line", "from": [247, 76], "to": [247, 136]},
+      {"kind": "label", "text": "R", "sub": "G", "italic": true, "style": "serif", "beside": {"from": [152, 136], "to": [215, 136], "offset": 22, "side": 1}},
+      {"kind": "label", "text": "r", "sub": "s", "italic": true, "style": "serif", "beside": {"from": [118, 76], "to": [146, 76], "offset": 18, "side": -1}},
+      {"kind": "label", "text": "Ammeter", "style": "serif", "at": [152, 20]}
+    ],
+    "angles_claimed": [],
+    "netlist": [
+      {"id": "RG1", "between": ["p", "q"]},
+      {"id": "RG2", "between": ["m", "d"]},
+      {"id": "rs", "between": ["c", "d"]}
+    ]
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "printed_text is empty, so the labels R_G, r_s, G and Ammeter may be outlined art in the PDF. The galvanometer G is drawn as a meter (not a netlist component), so RG2 runs from the node between G and R_G to the right junction; the shunt r_s runs between the left and right junctions."
+}

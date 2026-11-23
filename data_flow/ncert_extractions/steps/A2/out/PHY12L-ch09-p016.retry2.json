@@ -1,0 +1,130 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "in the same way as for spherical mirrors, it is easily seen that for a lens",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    490,
+    365,
+    1454,
+    445
+   ],
+   "text": ""
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "When we apply the sign convention, we see that, for erect (and virtual) image formed by a convex or concave lens, m is positive, while for an inverted (and real) image, m is negative.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "box",
+   "text": "Example 9.6 A magician during a show makes a glass lens with n = 1.47 disappear in a trough of liquid.  What is the refractive index of the liquid? Could the liquid be water?\nSolution\nThe refractive index of the liquid must be equal to 1.47 in order to make the lens disappear. This means n₁ = n₂. This gives 1/f  =0 or f → ∞. The lens in the liquid will act like a plane sheet of glass. No, the liquid is not water. It could be glycerine.",
+   "bold_terms": [
+    "Example 9.6",
+    "Solution"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    128,
+    937,
+    639,
+    1262
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "figure_caption",
+   "text": "FIGURE 9.18 Power of a lens."
+  },
+  {
+   "n": 7,
+   "kind": "heading",
+   "text": "9.5.3  Power of a lens"
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "Power of a lens is a measure of the convergence or divergence, which a lens introduces in the light falling on it. Clearly, a lens of shorter focal length bends the incident light more,  while converging it in case of a convex lens and diverging it in case of a concave lens. The power P of a lens is defined as the tangent of the angle by which it converges or diverges a beam of light parallel to the principal axis falling at unit distance from the optical centre (Fig. 9.18).",
+   "bold_terms": [],
+   "italic_terms": [
+    "power"
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    714,
+    1303,
+    1454,
+    1388
+   ],
+   "text": ""
+  },
+  {
+   "n": 10,
+   "kind": "paragraph",
+   "text": "value of δ. Thus,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    490,
+    1436,
+    1454,
+    1520
+   ],
+   "text": ""
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "The SI unit for power of a lens is dioptre (D): 1D = 1m⁻¹. The power of a lens of focal length of 1 metre is one dioptre. Power of a lens is positive for a converging lens and negative for a diverging lens. Thus, when an optician prescribes a corrective lens of power + 2.5 D, the required lens is a convex lens of focal length + 40 cm. A lens of power of – 4.0 D means a concave lens of focal length – 25 cm.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 13,
+   "kind": "box",
+   "text": "Example 9.7 (i) If f = 0.5 m for a glass lens, what is the power of the lens? (ii) The radii of curvature of the faces of a double convex lens are 10 cm and 15 cm. Its focal length is 12 cm. What is the refractive index of glass? (iii) A convex lens has 20 cm focal length in air. What is focal length in water? (Refractive index of air-water = 1.33, refractive index for air-glass = 1.5.)",
+   "continues_on_next": true,
+   "bold_terms": [
+    "Example 9.7"
+   ],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "Physics",
+  "236",
+  "EXAMPLE 9.6",
+  "EXAMPLE 9.7",
+  "Reprint 2026-27"
+ ],
+ "note": "Page opens mid-sentence (continues the lens magnification derivation from p015); previous_page_last_block was null in the input. Example 9.7 statement ends this page; its Solution is expected on the next page, so the box is flagged as continuing. Text layer garbles 'f → ∞' as 'f ® ¥' and 'δ' as 'd'; transcribed from the image. 1m⁻¹ written with real superscript (layer: 1m–1). The reprint stamp on this page reads 'Reprint 2026-27' (no 2024-25 stamp present). Equations (9.24), (9.25) and the inline tan δ derivation are deferred as needs_special; bboxes are in original 1575x2130 image pixels. | retry2: block 10 without `for small`, which ends b9's formula line."
+}

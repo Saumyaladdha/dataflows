@@ -1,0 +1,83 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [533, 307, 1533, 632],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "5.6.1  Diamagnetism"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Diamagnetic substances are those which have tendency to move from stronger to the weaker part of the external magnetic field. In other words, unlike the way a magnet attracts metals like iron, it would repel a diamagnetic substance.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Figure 5.12(a) shows a bar of diamagnetic material placed in an external magnetic field. The field lines are repelled or expelled and the field inside the material is reduced. In most cases, as is evident from Table 5.2, this reduction is slight, being one part in 10⁵. When placed in a non-uniform magnetic field, the bar will tend to move from high to low field.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [221, 933, 519, 1303],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.12\nBehaviour of magnetic field lines near a\n(a) diamagnetic,\n(b) paramagnetic substance."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The simplest explanation for diamagnetism is as follows. Electrons in an atom orbiting around nucleus possess orbital angular momentum. These orbiting electrons are equivalent to current-carrying loop and thus possess orbital magnetic moment. Diamagnetic substances are the ones in which resultant magnetic moment in an atom is zero. When magnetic field is applied, those electrons having orbital magnetic moment in the same direction slow down and those in the opposite direction speed up. This happens due to induced current in accordance with Lenz’s law which you will study in Chapter 6. Thus, the substance develops a net magnetic moment in direction opposite to that of the applied field and hence repulsion.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Some diamagnetic materials are bismuth, copper, lead, silicon, nitrogen (at STP), water and sodium chloride. Diamagnetism is present in all the substances. However, the effect is so weak in most cases that it gets shifted by other effects like paramagnetism, ferromagnetism, etc.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The most exotic diamagnetic materials are superconductors. These are metals, cooled to very low temperatures which exhibits both perfect conductivity and perfect diamagnetism. Here the field lines are completely expelled!  χ = –1 and µᵣ = 0. A superconductor repels a magnet and (by Newton’s third law) is repelled by the magnet. The phenomenon of perfect diamagnetism in superconductors is called the Meissner effect, after the name of its discoverer. Superconducting magnets can be gainfully exploited in variety of situations, for example, for running magnetically levitated superfast trains.",
+      "bold_terms": [],
+      "italic_terms": ["superconductors", "perfect conductivity", "perfect diamagnetism", "Meissner effect"]
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "5.6.2  Paramagnetism"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Paramagnetic substances are those which get weakly magnetised when placed in an external magnetic field. They have tendency to move from a region of weak magnetic field to strong magnetic field, i.e., they get weakly attracted to a magnet.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "192",
+    "2022-23"
+  ],
+  "note": "Table 5.3 (top of page) and Figure 5.12 (a),(b) deferred to the special transcriber; Figure 5.12 caption given as its own figure_caption block. The text layer prints 'µr' where the page shows µ with subscript r; written as µᵣ. The text layer's 'one part in 105' is 10⁵ on the page."
+}

@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [785, 321, 1319, 796],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.11"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Solution\nMethod I\nAs the rod is rotated, free electrons in the rod move towards the outer end due to Lorentz force and get distributed over the ring. Thus, the resulting separation of charges produces an emf across the ends of the rod. At a certain value of emf, there is no more flow of electrons and a steady state is reached. Using Eq. (6.5), the magnitude of the emf generated across a length dr of the rod as it moves at right angles to the magnetic field is given by",
+      "bold_terms": ["Solution"],
+      "italic_terms": ["Method I"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [561, 1144, 1046, 1286],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Note that we have used v = ω r. This gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [561, 1335, 894, 1444],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Method II\nTo calculate the emf, we can imagine a closed loop OPQ in which point O and P are connected with a resistor R and OQ is the rotating rod. The potential difference across the resistor is then equal to the induced emf and equals B × (rate of change of area of loop). If θ is the angle between the rod and the radius of the circle at P at time t, the area of the sector OPQ is given by",
+      "bold_terms": [],
+      "italic_terms": ["Method II"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [561, 1695, 796, 1760],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where R is the radius of the circle. Hence, the induced emf is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [561, 1798, 1052, 1875],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [561, 1883, 839, 1951],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "This expression is identical to the expression obtained by Method I and we get the same value of ε.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "214",
+    "EXAMPLE 6.6",
+    "2022-23"
+  ],
+  "note": "Page sits inside the Example 6.6 box (box side label 'EXAMPLE 6.6' listed as removed furniture); the example's question is on the previous page, so the first block continues the box from the previous page (previous_page_last_block was null). Display equations, including the 'dε = Bv dr. Hence,' line with the integral and the '[Note: dθ/dt = ω = 2πν]' line, are deferred as needs_special. Single-letter italic symbols (r, v, ω, R, B, θ, t, ε) are not listed in italic_terms."
+}

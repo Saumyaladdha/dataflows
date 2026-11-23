@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "potential energy is completely converted into the kinetic energy of the object just before it hits the ground. This law restricted for a conservative force should not be confused with the general law of conservation of energy of an isolated system (which is the basis of the First Law of Thermodynamics).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The concept of energy is central to physics and the expressions for energy can be written for every physical system. When all forms of energy e.g., heat, mechanical energy, electrical energy etc., are counted, it turns out that energy is conserved. The general law of conservation of energy is true for all forces and for any kind of transformation between different forms of energy. In the falling object example, if you include the effect of air resistance during the fall and see the situation after the object hits the ground and stays there, the total mechanical energy is obviously not conserved. The general law of energy conservation, however, is still applicable.  The initial potential energy of the stone gets transformed into other forms of energy : heat and sound. (Ultimately, sound after it is absorbed becomes heat.) The total energy of the system (stone plus the surroundings) remains unchanged.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The law of conservation of energy is thought to be valid across all domains of nature, from the microscopic to the macroscopic. It is routinely applied in the analysis of atomic, nuclear and elementary particle processes.  At the other end, all kinds of violent phenomena occur in the universe all the time.  Yet the total energy of the universe (the most ideal isolated system possible !) is believed to remain unchanged.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Until the advent of Einstein’s theory of relativity, the law of conservation of mass was regarded as another basic conservation law of nature, since matter was thought to be indestructible. It was (and still is) an important principle used, for example, in the analysis of chemical reactions. A chemical reaction is basically a rearrangement of atoms among different molecules.  If the total binding energy of the reacting molecules is less than the total binding energy of the product molecules, the difference appears as heat and the reaction is exothermic.  The opposite is true for energy absorbing (endothermic) reactions.  However, since the atoms are merely rearranged but not destroyed, the total mass of the reactants is the same as the total mass of the products in a chemical reaction. The changes in the binding energy are too small to be measured as changes in mass.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "According to Einstein’s theory, mass m is equivalent to energy E given by the relation E = mc², where c is speed of light in vacuum.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "In a nuclear process mass gets converted to energy (or vice-versa). This is the energy which is released in a nuclear power generation and nuclear explosions.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Sir C.V. Raman (1888-1970)\nChandrashekhara Venkata Raman  was born on 07 Nov 1888 in Thiruvanaikkaval. He finished his schooling by the age of eleven. He graduated from Presidency College, Madras. After finishing his education he joined financial services of the Indian Government.\nWhile in Kolkata, he started working on his area of interest at Indian Association for Cultivation of Science founded  by Dr. Mahendra Lal Sirkar, during his evening hours. His area of interest included vibrations, variety of musical instruments, ultrasonics, diffraction and so on.\nIn 1917 he was offered Professorship at Calcutta University. In 1924 he was elected ‘Fellow’ of the Royal Society of London and received Nobel prize in Physics in 1930 for his discovery, now known as Raman Effect.\nThe Raman Effect deals with scattering of light by molecules of a medium when they are excited to vibrational energy levels. This work opened totally new avenues for research for years to come.\nHe spent his later years at Bangalore, first at Indian Institute of Science and then at Raman Research Institute. His work has inspired generation of young students.",
+      "bold_terms": ["Raman Effect"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1238, 1400, 1500, 1782],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICAL WORLD",
+    "11",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 11; the page visibly opens mid-sentence (\"potential energy is completely converted...\"), so first block is marked as continuing. The C.V. Raman biography box is one box block (its bold-italic title kept as its first line); the portrait photo inside the box is deferred as a figure. Line-break hyphens in the box (Asso-ciation, instru-ments, Re-search) were joined. The reprint stamp on this page reads 2022-23."
+}

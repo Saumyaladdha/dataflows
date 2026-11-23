@@ -1,0 +1,55 @@
+{
+  "kind": "table",
+  "header": [
+    "Type",
+    "Wavelength range",
+    "Production",
+    "Detection"
+  ],
+  "rows": [
+    [
+      "Radio",
+      "> 0.1 m",
+      "Rapid acceleration and decelerations of electrons in aerials",
+      "Receiver’s aerials"
+    ],
+    [
+      "Microwave",
+      "0.1m to 1 mm",
+      "Klystron valve or magnetron valve",
+      "Point contact diodes"
+    ],
+    [
+      "Infra-red",
+      "1mm to 700 nm",
+      "Vibration of atoms and molecules",
+      "Thermopiles Bolometer, Infrared photographic film"
+    ],
+    [
+      "Light",
+      "700 nm to 400 nm",
+      "Electrons in atoms emit light when they move from one energy level to a lower energy level",
+      "The eye Photocells Photographic film"
+    ],
+    [
+      "Ultraviolet",
+      "400 nm to 1nm",
+      "Inner shell electrons in atoms moving from one energy level to a lower level",
+      "Photocells Photographic film"
+    ],
+    [
+      "X-rays",
+      "1nm to 10⁻³ nm",
+      "X-ray tubes or inner shell electrons",
+      "Photographic film Geiger tubes Ionisation chamber"
+    ],
+    [
+      "Gamma rays",
+      "<10⁻³ nm",
+      "Radioactive decay of the nucleus",
+      "-do-"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Table title printed above the header inside the box: \"TABLE 8.1 DIFFERENT TYPES OF ELECTROMAGNETIC WAVES\" (small caps). Cells wrapped across several printed lines are joined with single spaces; in the Detection column each printed line is a separate detector (e.g. \"Thermopiles\" / \"Bolometer, Infrared photographic film\"; \"The eye\" / \"Photocells\" / \"Photographic film\"; \"Photographic film\" / \"Geiger tubes\" / \"Ionisation chamber\"), joined here with spaces because the schema has no in-cell line break. Exponents printed as superscripts are written as 10⁻³. Spacing printed as \"0.1m\", \"1mm\", \"1nm\" kept as printed. Excluded as outside the target box: the body text above the table and page number 283 / \"2022-23\" below it."
+}

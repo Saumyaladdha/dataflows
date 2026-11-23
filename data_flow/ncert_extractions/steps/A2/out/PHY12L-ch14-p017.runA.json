@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "with respect to the centre tap at any instant is positive. It is clear that, at that instant, voltage at B being out of phase will be negative as shown in Fig.14.19(b). So, diode D₁ gets forward biased and conducts (while D₂ being reverse biased is not conducting). Hence, during this positive half cycle we get an output current (and a output voltage across the load resistor RL) as shown in Fig.14.19(c). In the course of the ac cycle when the voltage at A becomes negative with respect to centre tap, the voltage at B would be positive. In this part of the cycle diode D₁ would not conduct but diode D₂ would, giving an output current and output voltage (across RL) during the negative half cycle of the input ac. Thus, we get output voltage during both the positive as well as the negative half of the cycle. Obviously, this is a more efficient circuit for getting rectified voltage or current than the half-wave rectifier.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The rectified voltage is in the form of pulses of the shape of half sinusoids. Though it is unidirectional it does not have a steady value. To get steady dc output from the pulsating voltage normally a capacitor is connected across the output terminals (parallel to the load RL). One can also use an inductor in series with RL for the same purpose. Since these additional circuits appear to filter out the ac ripple and give a pure dc voltage, so they are called filters.",
+      "bold_terms": [],
+      "italic_terms": ["filter", "ac ripple", "pure dc"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Now we shall discuss the role of capacitor in filtering. When the voltage across the capacitor is rising, it gets charged. If there is no external load, it remains charged to the peak voltage of the rectified output. When there is a load, it gets discharged through the load and the voltage across it begins to fall. In the next half-cycle of rectified output it again gets charged to the peak value (Fig. 14.20). The rate of fall of the voltage across the capacitor depends inversely upon the product of capacitance C and the effective resistance RL used in the circuit and is called the time constant.  To make the time constant large value of C should be large. So capacitor input filters use large capacitors. The output voltage obtained by using capacitor input filter is nearer to the peak voltage of the rectified voltage. This type of filter is most widely used in power supplies.",
+      "bold_terms": [],
+      "italic_terms": ["time constant", "output voltage", "peak voltage"]
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [745, 275, 1390, 1365],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 14.19 (a) A Full-wave rectifier circuit; (b) Input wave forms given to the diode D₁ at A and to the diode D₂ at B; (c) Output waveform across the load RL connected in the full-wave rectifier circuit."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "339",
+    "Semiconductor Electronics:",
+    "Materials, Devices and",
+    "Simple Circuits",
+    "Reprint 2025-26"
+  ],
+  "note": "previous_page_last_block is null but the page plainly opens mid-sentence ('with respect to the centre tap at any instant is positive'), so first_block_continues_from_previous is true. R with italic subscript L (load resistor) is written 'RL' because Unicode has no subscript capital L; D₁/D₂ use real subscript digits. Figure 14.19 (circuit + three waveform panels) deferred whole; its caption is a separate figure_caption block."
+}

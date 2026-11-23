@@ -1,0 +1,95 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 4.9 A solenoid of length 0.5 m has a radius of 1 cm and is made up of 500 turns. It carries a current of 5 A. What is the magnitude of the magnetic field inside the solenoid?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 4.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Solution  The number of turns per unit length is,",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 476, 902, 554],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The length l = 0.5 m and radius r = 0.01 m. Thus, l/a = 50 i.e., l >> a.\nHence, we can use the long solenoid formula, namely, Eq. (4.20)",
+      "bold_terms": [],
+      "italic_terms": ["long"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 618, 886, 720],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "4.9 FORCE BETWEEN TWO PARALLEL CURRENTS, THE AMPERE"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "We have learnt that there exists a magnetic field due to a conductor carrying a current which obeys the Biot-Savart law. Further, we have learnt that an external magnetic field will exert a force on a current-carrying conductor. This follows from the Lorentz force formula. Thus, it is logical to expect that two current-carrying conductors placed near each other will exert (magnetic) forces on each other. In the period 1820-25, Ampere studied the nature of this magnetic force and its dependence on the magnitude of the current, on the shape and size of the conductors, as well as, the distances between the conductors. In this section, we shall take the simple example of two parallel current-carrying conductors, which will perhaps help us to appreciate Ampere’s painstaking work.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [212, 1005, 710, 1426],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.20 Two long straight parallel conductors carrying steady currents Ia and Ib and separated by a distance d. Ba is the magnetic field set up by conductor ‘a’ at conductor ‘b’."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Figure 4.20 shows two long parallel conductors a and b separated by a distance d and carrying (parallel) currents Ia and Ib, respectively. The conductor ‘a’ produces,  the same magnetic field Ba at all points along the conductor ‘b’. The right-hand rule tells us that the direction of this field is downwards (when the conductors are placed horizontally). Its magnitude is given by Eq. [4.19(a)] or from Ampere’s circuital law,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 1760, 736, 1845],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The conductor ‘b’ carrying a current Ib will experience a sideways force due to the  field Ba. The direction of this force is towards the conductor ‘a’ (Verify this). We label this force as Fba, the force on a segment L of ‘b’ due to ‘a’. The magnitude of this force is given by Eq. (4.4),",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "154",
+    "EXAMPLE 4.9",
+    "2022-23"
+  ],
+  "note": "Example 4.9 box split into question (box), Solution lead-in, deferred equations and the inline working sentence. The subscripts a, b, ba on I, B, F (Ia, Ib, Ba, Fba) are printed as subscripts in the image; Unicode has no subscript b, so they are kept in the text layer's run-on form rather than mixing styles. Bold vector symbols B, F excluded from bold_terms per brief. Page ends with 'Eq. (4.4),' introducing an equation on the next page."
+}

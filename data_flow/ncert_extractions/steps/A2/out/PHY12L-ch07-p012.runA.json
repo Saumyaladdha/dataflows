@@ -1,0 +1,113 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [216, 281, 616, 637],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.12 Impedance diagram."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Since phasor I is always parallel to phasor VR, the phase angle φ is the angle between VR and V and can be determined from Fig. 7.12:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [648, 410, 896, 481],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Using Eq. (7.22), we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [648, 535, 1534, 610],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Equations (7.26) and (7.27) are graphically shown in Fig. (7.12). This is called Impedance diagram which is a right-triangle with Z as its hypotenuse.",
+      "bold_terms": [],
+      "italic_terms": ["Impedance diagram"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Equation 7.25(a) gives the amplitude of the current and Eq. (7.27) gives the phase angle. With these, Eq. (7.21) is completely specified.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "If XC > XL, φ is positive and the circuit is predominantly capacitive. Consequently, the current in the circuit leads the source voltage. If XC < XL, φ is negative and the circuit is predominantly inductive. Consequently, the current in the circuit lags the source voltage.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Figure 7.13 shows the phasor diagram and variation of v and i with ω t for the case XC > XL.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [216, 1048, 896, 1415],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.13 (a) Phasor diagram of V and I.\n(b) Graphs of v and i versus ω t for a series LCR circuit where XC > XL."
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Thus, we have obtained the amplitude and phase of current for an LCR series circuit using the technique of phasors. But this method of analysing ac circuits suffers from certain disadvantages. First, the phasor diagram say nothing about the initial condition. One can take any arbitrary value of t (say, t₁, as done throughout this chapter) and draw different phasors which show the relative angle between different phasors. The solution so obtained is called the steady-state solution. This is not a general solution. Additionally, we do have a transient solution which exists even for v = 0. The general solution is the sum of the transient solution and the steady-state solution. After a sufficiently long time, the effects of the transient solution die out and the behaviour of the circuit is described by the steady-state solution.",
+      "bold_terms": [],
+      "italic_terms": ["steady-state solution", "transient solution"]
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "7.6.2 Resonance"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "An interesting characteristic of the series RLC circuit is the phenomenon of resonance. The phenomenon of resonance is common among systems that have a tendency to oscillate at a particular frequency. This frequency is called the system’s natural frequency. If such a system is driven by an energy source at a frequency that is near the natural frequency, the amplitude of oscillation is found to be large. A familiar example of this phenomenon is a child on a swing. The swing has a natural frequency for swinging back and forth like a pendulum. If the child pulls on the",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["natural frequency"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "188",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although page is 12; page opens with a fresh sentence ('Since phasor I...'), so no continuation. Text layer renders φ as 'f' and ω as 'w'; image values φ and ω written. Subscripts on capital letters (V_R, X_C, X_L) have no Unicode subscript form and are written as VR, XC, XL as in the text layer. Italic circuit-symbol strings 'LCR'/'RLC' omitted from italic_terms as symbol notation (same convention as single-letter scalars). Bold vectors I, V excluded per vector-notation rule. Two display equations (tan φ expressions, second numbered 7.27) deferred as needs_special."
+}

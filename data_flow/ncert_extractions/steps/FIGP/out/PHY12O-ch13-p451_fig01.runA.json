@@ -1,0 +1,35 @@
+{
+  "spec": {
+    "title": "Energy level diagram of the beta-decay of Co-60 to Ni-60 followed by two gamma emissions",
+    "width": 600,
+    "height": 370,
+    "draw": [
+      {"kind": "line", "from": [12, 358], "to": [122, 358]},
+      {"kind": "line", "from": [127, 358], "to": [283, 240], "arrow": "end"},
+      {"kind": "line", "from": [265, 239], "to": [498, 239]},
+      {"kind": "line", "from": [373, 239], "to": [373, 162], "arrow": "end"},
+      {"kind": "line", "from": [263, 162], "to": [497, 162]},
+      {"kind": "line", "from": [408, 162], "to": [408, 65], "arrow": "end"},
+      {"kind": "line", "from": [260, 60], "to": [493, 60]},
+      {"kind": "label", "text": "60", "at": [37, 345], "size": 9},
+      {"kind": "label", "text": "27", "at": [37, 322], "size": 9},
+      {"kind": "label", "text": "Co", "at": [60, 332]},
+      {"kind": "label", "text": "β", "sup": "−", "at": [240, 302]},
+      {"kind": "label", "text": "E", "sub": "γ", "italic": true, "at": [388, 205]},
+      {"kind": "label", "text": "=", "at": [420, 205]},
+      {"kind": "label", "text": "1.17 MeV", "at": [490, 205]},
+      {"kind": "label", "text": "E", "sub": "γ", "italic": true, "at": [428, 118]},
+      {"kind": "label", "text": "=", "at": [455, 118]},
+      {"kind": "label", "text": "1.33 MeV", "at": [530, 118]},
+      {"kind": "label", "text": "60", "at": [368, 47], "size": 9},
+      {"kind": "label", "text": "28", "at": [371, 22], "size": 9},
+      {"kind": "label", "text": "Ni", "at": [393, 35]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Nuclear prescripts (mass number above, atomic number below, to the left of Co and Ni) are drawn as separate small labels because sub/sup attach only after the symbol. printed_text was empty in the input."
+}

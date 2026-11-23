@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "7.7 POWER IN AC CIRCUIT: THE POWER FACTOR"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We have seen that a voltage v = vₘ sinωt applied to a series RLC circuit drives a current in the circuit given by i = iₘ sin(ωt + φ) where",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 432, 1062, 518],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Therefore, the instantaneous power p supplied by the source is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 571, 1536, 712],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The average power over a cycle is given by the average of the two terms in R.H.S. of Eq. (7.37). It is only the second term which is time-dependent. Its average is zero (the positive half of the cosine cancels the negative half). Therefore,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 881, 1536, 1022],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "This can also be written as,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 1090, 1536, 1140],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "So, the average power dissipated depends not only on the voltage and current but also on the cosine of the phase angle φ between them. The quantity cosφ is called the power factor. Let us discuss the following cases:",
+      "bold_terms": [],
+      "italic_terms": ["power factor"]
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Case (i) Resistive circuit: If the circuit contains only pure R, it is called resistive. In that case φ = 0, cos φ = 1. There is maximum power dissipation.",
+      "bold_terms": ["Case (i)"],
+      "italic_terms": ["Resistive circuit", "resistive"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Case (ii) Purely inductive or capacitive circuit: If the circuit contains only an inductor or capacitor, we know that the phase difference between voltage and current is π/2. Therefore, cos φ = 0, and no power is dissipated even though a current is flowing in the circuit. This current is sometimes referred to as wattless current.",
+      "bold_terms": ["Case (ii)"],
+      "italic_terms": ["Purely inductive or capacitive circuit", "wattless current"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Case (iii) LCR series circuit: In an LCR series circuit, power dissipated is given by Eq. (7.38) where φ = tan⁻¹ (Xc – XL )/ R. So, φ may be non-zero in a RL or RC or RCL circuit. Even in such cases, power is dissipated only in the resistor.",
+      "bold_terms": ["Case (iii)"],
+      "italic_terms": ["LCR series circuit"]
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Case (iv) Power dissipated at resonance in LCR circuit: At resonance Xc – XL= 0, and φ = 0. Therefore, cosφ = 1 and P = I²Z = I² R. That is, maximum power is dissipated in a circuit (through R) at resonance.",
+      "bold_terms": ["Case (iv)"],
+      "italic_terms": ["Power dissipated at resonance in LCR circuit"]
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Example 7.7 (a) For circuits used for transporting electric power, a low power factor implies large power loss in transmission. Explain.\n(b) Power factor can often be improved by the use of a capacitor of appropriate capacitance in the circuit. Explain.",
+      "continues_on_next": true,
+      "bold_terms": ["Example 7.7"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "252",
+    "EXAMPLE 7.7",
+    "2022-23"
+  ],
+  "note": "Four display equations (im/phi definitions, Eq. 7.37, Eq. 7.38(a), Eq. 7.38(b)) deferred to A2S. Subscripts c and L on X (Xc, XL) kept as plain letters because Unicode has no subscript c or capital L; the image prints them as subscripts. The page prints phi as the open form ϕ; text-layer φ kept. 'EXAMPLE 7.7' removed is the vertical side tab of the example box, not the bold 'Example 7.7' lead-in kept in block 15. Example 7.7 box ends with the question; its Solution is expected on the next page, so the last block is marked as continuing."
+}

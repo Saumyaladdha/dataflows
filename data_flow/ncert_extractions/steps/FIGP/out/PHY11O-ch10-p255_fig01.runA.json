@@ -1,0 +1,33 @@
+{
+  "spec": {
+    "title": "Three vessels C, A and B of different shapes joined to one horizontal tube closed by a piston, water standing at the same level in all three",
+    "width": 509,
+    "height": 225,
+    "draw": [
+      {"kind": "polygon", "points": [[81, 45], [104, 45], [104, 155], [129, 155], [129, 45], [211, 45], [176, 157], [264, 157], [219, 45], [325, 45], [368, 154], [416, 154], [451, 33], [495, 33], [495, 12.5], [81, 12.5]], "fill": "#cce8f7"},
+      {"kind": "line", "from": [12, 45], "to": [104, 45]},
+      {"kind": "line", "from": [12, 12.5], "to": [495, 12.5]},
+      {"kind": "line", "from": [104, 45], "to": [104, 189]},
+      {"kind": "line", "from": [129, 45], "to": [129, 189]},
+      {"kind": "line", "from": [129, 45], "to": [211, 45]},
+      {"kind": "line", "from": [166, 189], "to": [211, 45]},
+      {"kind": "line", "from": [278, 189], "to": [219, 45]},
+      {"kind": "line", "from": [219, 45], "to": [325, 45]},
+      {"kind": "line", "from": [325, 45], "to": [382, 189]},
+      {"kind": "line", "from": [406, 189], "to": [451, 33]},
+      {"kind": "line", "from": [451, 33], "to": [495, 33]},
+      {"kind": "line", "from": [495, 33], "to": [495, 12.5]},
+      {"kind": "line", "from": [0, 28.5], "to": [73, 28.5], "width": 5},
+      {"kind": "ellipse", "centre": [75, 29], "rx": 6, "ry": 16},
+      {"kind": "label", "text": "C", "style": "serif", "at": [117, 200]},
+      {"kind": "label", "text": "A", "style": "serif", "at": [217, 205]},
+      {"kind": "label", "text": "B", "style": "serif", "at": [392, 205]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Vessels C, A, B on a common tube with a piston at the left end; the water body is drawn as one filled polygon at the printed levels."
+}

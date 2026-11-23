@@ -1,0 +1,38 @@
+{
+  "page": {
+    "width_px": 1653,
+    "height_px": 2339,
+    "page_kind": "ordinary",
+    "body_text_size_px": 19.0,
+    "text_block": [0.146, 0.165, 0.883, 0.846],
+    "fill": 0.98,
+    "columns": [
+      {"id": "left",  "x0": 0.146, "x1": 0.480},
+      {"id": "right", "x0": 0.490, "x1": 0.883}
+    ]
+  },
+  "elements": [
+    {"n": null, "role": "page_header_band", "bbox": [0.244, 0.070, 0.975, 0.106],
+     "column": "full", "size_rel": 1.0, "fill": "#4b7335"},
+    {"n": null, "role": "decorative_image", "bbox": [0.025, 0.070, 0.244, 0.155],
+     "column": "full", "size_rel": 1.0, "fill": "#735222"},
+    {"n": null, "role": "running_header", "bbox": [0.827, 0.138, 0.883, 0.145],
+     "column": "full", "size_rel": 0.68, "align": "right", "font": "sans", "space_before": 0.032},
+    {"n": 1, "role": "figure", "bbox": [0.164, 0.165, 0.465, 0.765],
+     "column": "left", "size_rel": 1.0, "space_before": 0.020},
+    {"n": 2, "role": "figure_caption", "bbox": [0.146, 0.804, 0.480, 0.844],
+     "column": "left", "size_rel": 0.95, "size_pt": 9.7, "align": "left", "font": "serif",
+     "fill": "#fff2e2", "space_before": 0.039},
+    {"n": 3, "role": "list", "bbox": [0.490, 0.167, 0.883, 0.675],
+     "column": "right", "size_rel": 1.0, "align": "justify", "font": "serif", "indent": 0.0,
+     "space_before": 0.022},
+    {"n": 4, "role": "paragraph", "bbox": [0.490, 0.684, 0.883, 0.846],
+     "column": "right", "size_rel": 1.0, "align": "justify", "font": "serif", "space_before": 0.009},
+    {"n": null, "role": "page_number", "bbox": [0.025, 0.742, 0.202, 0.776],
+     "column": "full", "size_rel": 1.45, "align": "center", "font": "sans", "fill": "#f7941d",
+     "text_color": "#ffffff"},
+    {"n": null, "role": "footer_rule", "bbox": [0.025, 0.780, 0.202, 0.786],
+     "column": "full", "size_rel": 1.0, "fill": "#f6921c"}
+  ],
+  "note": "Scanned ordinary verso body page (folio 28) set in TWO columns: a left column (x 0.146-0.480) holding Figure 2.9 - photos (a) and (b) stacked above line drawing (c), each with its sub-label - and its tinted caption box at the foot; and a right text column (x 0.490-0.883) holding the text. The figure is one element (block 1) spanning y 0.165-0.765; its bottom overlaps the band of the left-margin page-number box vertically but not horizontally. Block 3 is the list: its first 18 lines continue item (i) from the previous page with text at x~0.533, then items (ii) Geitonogamy and (iii) Xenogamy whose labels sit flush at the right column's left edge (indent 0.0) with item text hanging at ~0.043 page width. Block 4 starts flush at 0.490 with a bold run-in head. Elements listed in A2 block order (left-column figure and caption, then right-column text). body_text_size_px is body cap height from a pixel row profile (line pitch ~38px). size_pt is derived from 200 dpi (1653px over A4 595pt) and approximate; size_rel is the trusted value. Not reported: print-year line '2022-23' at y~0.892-0.898 (no allowed role) and the diagonal watermark."
+}

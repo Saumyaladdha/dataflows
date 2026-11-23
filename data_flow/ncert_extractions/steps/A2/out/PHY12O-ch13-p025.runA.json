@@ -1,0 +1,73 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "You may find the following data useful in solving the exercises:",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [490, 430, 1450, 720],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "13.1 (a) Two stable isotopes of lithium ⁶₃Li and ⁷₃Li have respective abundances of 7.5% and 92.5%. These isotopes have masses 6.01512 u and 7.01600 u, respectively. Find the atomic mass of lithium.\n(b) Boron has two stable isotopes, ¹⁰₅B and ¹¹₅B. Their respective masses are 10.01294 u and 11.00931 u, and the atomic mass of boron is 10.811 u. Find the abundances of ¹⁰₅B and ¹¹₅B."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "13.2 The three stable isotopes of neon: ²⁰₁₀Ne, ²¹₁₀Ne and ²²₁₀Ne have respective abundances of 90.51%, 0.27% and 9.22%. The atomic masses of the three isotopes are 19.99 u, 20.99 u and 21.99 u, respectively. Obtain the average atomic mass of neon."
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "13.3 Obtain the binding energy (in MeV) of a nitrogen nucleus (¹⁴₇N), given m (¹⁴₇N)=14.00307 u"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "13.4 Obtain the binding energy of the nuclei ⁵⁶₂₆Fe and ²⁰⁹₈₃Bi in units of MeV from the following data:\nm (⁵⁶₂₆Fe) = 55.934939 u        m (²⁰⁹₈₃Bi) = 208.980388 u"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "13.5 A given coin has a mass of 3.0 g. Calculate the nuclear energy that would be required to separate all the neutrons and protons from each other. For simplicity assume that the coin is entirely made of ⁶³₂₉Cu atoms (of mass 62.92960 u)."
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "13.6 Write nuclear reaction equations for\n(i) α-decay of ²²⁶₈₈Ra\n(ii) α-decay of ²⁴²₉₄Pu\n(iii) β⁻-decay of ³²₁₅P\n(iv) β⁻-decay of ²¹⁰₈₃Bi\n(v) β⁺-decay of ¹¹₆C\n(vi) β⁺-decay of ⁹⁷₄₃Tc\n(vii) Electron capture of ¹²⁰₅₄Xe"
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "13.7 A radioactive isotope has a half-life of T years. How long will it take the activity to reduce to a) 3.125%, b) 1% of its original value?"
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "13.8 The normal activity of living carbon-containing matter is found to be about 15 decays per minute for every gram of carbon. This activity arises from the small proportion of radioactive ¹⁴₆C present with the stable carbon isotope ¹²₆C. When the organism is dead, its interaction with the atmosphere (which maintains the above equilibrium activity) ceases and its activity begins to drop. From the known half-life (5730 years) of ¹⁴₆C, and the measured activity, the age of the specimen can be approximately estimated. This is the principle of ¹⁴₆C dating",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "462",
+    "2022-23"
+  ],
+  "note": "Exercises page; one block per question. The physical-constants data panel (e, N, 1/(4πε0), k, MeV, u, year, mH, mn, m(⁴₂He), me) is deferred as a table to A2S. Nuclide symbols are written with Unicode superscript mass number and subscript atomic number as printed (stacked in the image). Question 13.8 continues onto the next page."
+}

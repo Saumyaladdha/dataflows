@@ -1,0 +1,97 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "2.3.3 Range of Lengths",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The sizes of the objects we come across in the universe vary over a very wide range. These may vary from the size of the order of 10⁻¹⁴ m of the tiny nucleus of an atom to the size of the order of 10²⁶ m of the extent of the observable universe. Table 2.3 gives the range and order of lengths and sizes of some of these objects.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We also use certain special length units for short and large lengths. These are",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "1 fermi = 1 f = 10⁻¹⁵ m\n1 angstrom = 1 Å = 10⁻¹⁰ m\n1 astronomical unit = 1 AU (average distance of the Sun from the Earth)\n= 1.496 × 10¹¹ m\n1 light year = 1 ly= 9.46 × 10¹⁵ m (distance that light travels with velocity of 3 × 10⁸ m s⁻¹ in 1 year)\n1 parsec = 3.08 × 10¹⁶ m (Parsec is the distance at which average radius of earth’s orbit subtends an angle of 1 arc second)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "2.4 MEASUREMENT OF MASS"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Mass is a basic property of matter. It does not depend on the temperature, pressure or location of the object in space. The SI unit of mass is kilogram (kg). It is defined by taking the fixed numerical value of the Plank Constant h to be 6.62607015×10⁻³⁴ when expressed in the unit of Js which is equal to kg m²s⁻¹, where the metre and the second are defined is terms of C and ∆νcs.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "While dealing with atoms and molecules, the kilogram is an inconvenient unit. In this case, there is an important standard unit of mass, called the unified atomic mass unit (u), which has been established for expressing the mass of atoms as",
+      "bold_terms": ["unified atomic mass unit"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [891, 447, 1526, 589],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Mass of commonly available objects can be determined by a common balance like the one used in a grocery shop. Large masses in the universe like planets, stars, etc., based on Newton’s law of gravitation can be measured by using gravitational method (See Chapter 8). For measurement of small masses of atomic/sub-atomic particles etc., we make use of mass spectrograph in which radius of the trajectory is proportional to the mass of a charged particle moving in uniform electric and magnetic field.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "2.4.1 Range of Masses"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The masses of the objects, we come across in the universe, vary over a very wide range. These may vary from tiny mass of the order of 10⁻³⁰ kg of an electron to the huge mass of about 10⁵⁵ kg of the known universe. Table 2.4 gives the range and order of the typical masses of various objects.",
+      "bold_terms": [],
+      "italic_terms": [],
+      "continues_on_next": false
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "Table 2.3 Range and order of lengths"
+    },
+    {
+      "n": 13,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [440, 1430, 1272, 1950],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "UNITS AND MEASUREMENT",
+    "21",
+    "2022-23"
+  ],
+  "note": "Equation block n=8 (unified atomic mass unit definition with stacked isotope notation ¹²₆C) deferred to A2S. In n=6 the page prints Δν with subscript 'cs' (Δν_cs); written as '∆νcs' as in the text layer since no Unicode subscript c exists. 'Plank' and 'defined is terms' are the page's own misprints, kept. Reprint stamp on this page is 2022-23."
+}

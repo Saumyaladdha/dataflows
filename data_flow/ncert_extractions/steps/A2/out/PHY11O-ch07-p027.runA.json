@@ -1,0 +1,141 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "7.10.1 Theorem of parallel axes",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "This theorem is applicable to a body of any shape. It allows to find the moment of inertia of a body about any axis, given the moment of inertia of the body about a parallel axis through the centre of mass of the body. We shall only state this theorem and not give its proof. We shall, however, apply it to a few simple situations which will be enough to convince us about the usefulness of the theorem. The theorem may be stated as follows:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The moment of inertia of a body about any axis is equal to the sum of the moment of inertia of the body about a parallel axis passing through its centre of mass and the product of its mass and the square of the distance between the two parallel axes. As shown in the Fig. 7.31, z and z′ are two parallel axes, separated by a distance a. The z-axis passes through the centre of mass O of the rigid body. Then according to the theorem of parallel axes",
+      "bold_terms": ["The moment of inertia of a body about any axis is equal to the sum of the moment of inertia of the body about a parallel axis passing through its centre of mass and the product of its mass and the square of the distance between the two parallel axes."],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [250, 930, 842, 972],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where I_z and I_z′ are the moments of inertia of the body about the z and z′ axes respectively, M is the total mass of the body and a is the perpendicular distance between the two parallel axes.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Example 7.11 What is the moment of inertia of a rod of mass M, length l about an axis perpendicular to it through one end?",
+      "bold_terms": ["Example 7.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Answer For the rod of mass M and length l, I = Ml²/12. Using the parallel axes theorem, I′ = I + Ma² with a = l/2 we get,",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [252, 1395, 592, 1480],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "We can check this independently since I is half the moment of inertia of a rod of mass 2M and length 2l about its midpoint,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [252, 1595, 560, 1685],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Example 7.12 What is the moment of inertia of a ring about a tangent to the circle of the ring?",
+      "bold_terms": ["Example 7.12"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Answer The tangent to the ring in the plane of the ring is parallel to one of the diameters of the ring. The distance between these two parallel axes is R, the radius of the ring. Using the parallel axes theorem,",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [892, 330, 1522, 712],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "Fig. 7.32"
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [886, 798, 1452, 875],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "heading",
+      "text": "7.11 KINEMATICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS"
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "We have already indicated the analogy between rotational motion and translational motion. For example, the angular velocity ω plays the same role in rotation as the linear velocity v in translation. We wish to take this analogy further. In doing so we shall restrict the discussion only to rotation about fixed axis. This case of motion involves only one degree of freedom, i.e., needs only one independent variable to describe the motion. This in translation corresponds to linear motion. This section is limited only to kinematics. We shall turn to dynamics in later sections.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "We recall that for specifying the angular displacement of the rotating body we take any particle like P (Fig.7.33) of the body. Its angular displacement θ in the plane it moves is the angular displacement of the whole body; θ is measured from a fixed direction in the plane of motion of P, which we take to be the x′-axis, chosen parallel to the x-axis. Note, as shown, the axis of rotation is the z – axis and the plane of the motion of the particle is the x - y plane. Fig. 7.33 also shows θ₀, the angular displacement at t = 0.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "We also recall that the angular velocity is the time rate of change of angular displacement, ω = dθ/dt. Note since the axis of rotation is fixed,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "167",
+    "2022-23"
+  ],
+  "note": "Equations (7.37), the two Example 7.11 derivations and the Example 7.12 I_tangent equation deferred as needs_special. Inline subscripts with no Unicode subscript letter written as I_z / I_z′. Page starts with a new subsection heading, so it does not continue from the previous page; it ends mid-sentence."
+}

@@ -1,0 +1,81 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "(i) B is tangential to the loop and is a non-zero constant B, or\n(ii) B is normal to the loop, or\n(iii) B vanishes.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["constant", "or"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Now, let L be the length (part) of the loop for which B is tangential. Let Iₑ be the current enclosed by the loop. Then, Eq. (4.17) reduces to,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [790, 575, 1535, 620],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "When there is a system with a symmetry such as for a straight infinite current-carrying wire in Fig. 4.15, the Ampere’s law enables an easy evaluation of the magnetic field, much the same way Gauss’ law helps in determination of the electric field. This is exhibited in the Example 4.9 below. The boundary of the loop chosen is a circle and magnetic field is tangential to the circumference of the circle. The law gives, for the left hand side of Eq. [4.17 (b)], B. 2πr. We find that the magnetic field at a distance r outside the wire is tangential and given by",
+      "bold_terms": [],
+      "italic_terms": ["straight infinite current-carrying wire", "tangential"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [790, 1030, 1535, 1132],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The above result for the infinite wire is interesting from several points of view.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "(i) It implies that the field at every point on a circle of radius r, (with the wire along the axis), is same in magnitude. In other words, the magnetic field possesses what is called a cylindrical symmetry. The field that normally can depend on three coordinates depends only on one: r. Whenever there is symmetry, the solutions simplify.\n(ii) The field direction at any point on this circle is tangential to it. Thus, the lines of constant magnitude of magnetic field form concentric circles. Notice now, in Fig. 4.1(c), the iron filings form concentric circles. These lines called magnetic field lines form closed loops. This is unlike the electrostatic field lines which originate from positive charges and end at negative charges. The expression for the magnetic field of a straight wire provides a theoretical justification to Oersted’s experiments.\n(iii) Another interesting point to note is that even though the wire is infinite, the field due to it at a non-zero distance is not infinite. It tends to blow up only when we come very close to the wire. The field is directly proportional to the current and inversely proportional to the distance from the (infinitely long) current source.",
+      "bold_terms": [],
+      "italic_terms": ["cylindrical symmetry", "magnetic field lines", "not"]
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "ANDRE AMPERE (1775 –1836)"
+    },
+    {
+      "n": 9,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [336, 352, 662, 788],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Andre Ampere (1775 – 1836) Andre Marie Ampere was a French physicist, mathematician and chemist who founded the science of electrodynamics. Ampere was a child prodigy who mastered advanced mathematics by the age of 12. Ampere grasped the significance of Oersted’s discovery. He carried out a large series of experiments to explore the relationship between current electricity and magnetism. These investigations culminated in 1827 with the publication of the ‘Mathematical Theory of Electrodynamic Phenomena Deduced Solely from Experiments’. He hypothesised that all magnetic phenomena are due to circulating electric currents. Ampere was humble and absent-minded. He once forgot an invitation to dine with the Emperor Napoleon. He died of pneumonia at the age of 61. His gravestone bears the epitaph: Tandem Felix (Happy at last).",
+      "bold_terms": ["Andre Ampere (1775 – 1836)"],
+      "italic_terms": ["all", "Tandem Felix"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "148",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 17; the page opens with item (i) of a list of conditions that the previous page's sentence introduces, so first block is marked as continuing. Bold B in the list items is vector notation and is not recorded. The Ampere biography sidebar (vertical side label, portrait, box text) is placed after the main column; line-break hyphens in the box ('Pheno-mena', 'hypo-thesised') are joined, 'absent-minded' keeps its real hyphen. Equations [4.17(b)] and (4.18) deferred to the special transcriber."
+}

@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Fig. 11.4 that the stopping potentials are in the order V₀₃ > V₀₂ > V₀₁ if the frequencies are in the order ν₃ > ν₂ > ν₁ . This implies that greater the frequency of incident light, greater is the maximum kinetic energy of the photoelectrons. Consequently, we need greater retarding potential to stop them completely. If we plot a graph between the frequency of incident radiation and the corresponding stopping potential for different metals we get a straight line, as shown in Fig. 11.5.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [179, 305, 816, 685],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 11.5 Variation of stopping potential V₀ with frequency ν of incident radiation for a given photosensitive material."
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The graph shows that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "(i) the stopping potential V₀ varies linearly with the frequency of incident radiation for a given photosensitive material.\n(ii) there exists a certain minimum cut-off frequency ν₀ for which the stopping potential is zero.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "These observations have two implications:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "(i) The maximum kinetic energy of the photoelectrons varies linearly with the frequency of incident radiation, but is independent of its intensity.\n(ii) For a frequency ν of incident radiation, lower than the cut-off frequency ν₀, no photoelectric emission is possible even if the intensity is large.",
+      "bold_terms": [],
+      "italic_terms": [
+        "The maximum kinetic energy of the photoelectrons varies linearly with the frequency of incident radiation, but is independent of its intensity",
+        "For a frequency ν of incident radiation, lower than the cut-off frequency ν₀, no photoelectric emission is possible even if the intensity is large"
+      ]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "This minimum, cut-off frequency ν₀, is called the threshold frequency. It is different for different metals.",
+      "bold_terms": [],
+      "italic_terms": ["threshold frequency"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Different photosensitive materials respond differently to light. Selenium is more sensitive than zinc or copper. The same photosensitive substance gives different response to light of different wavelengths. For example, ultraviolet light gives rise to photoelectric effect in copper while green or red light does not.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Note that in all the above experiments, it is found that, if frequency of the incident radiation exceeds the threshold frequency, the photoelectric emission starts instantaneously without any apparent time lag, even if the incident radiation is very dim. It is now known that emission starts in a time of the order of 10⁻⁹ s or less.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "We now summarise the experimental features and observations described in this section.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "list",
+      "text": "(i) For a given photosensitive material and frequency of incident radiation (above the threshold frequency), the photoelectric current is directly proportional to the intensity of incident light (Fig. 11.2).\n(ii) For a given photosensitive material and frequency of incident radiation, saturation current is found to be proportional to the intensity of incident radiation whereas the stopping potential is independent of its intensity (Fig. 11.3).\n(iii) For a given photosensitive material, there exists a certain minimum cut-off frequency of the incident radiation, called the threshold frequency, below which no emission of photoelectrons takes place, no matter how intense the incident light is. Above the threshold frequency, the stopping potential or equivalently the maximum kinetic",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["threshold frequency"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "392",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 7; the page plainly opens mid-sentence ('Fig. 11.4 that the stopping potentials...'), so first block is marked as continuing. Figure 11.5 graph deferred to special transcriber; its caption is its own figure_caption block. Page ends mid-sentence in summary item (iii)."
+}

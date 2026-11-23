@@ -1,0 +1,66 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "where θ is the angle between pass axes of P₁ and P₂. Since P₁ and P₃ are crossed the angle between the pass axes of P₂ and P₃ will be (π/2–θ). Hence the intensity of light emerging from P₃ will be",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 454, 645, 568],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "Therefore, the transmitted intensity will be maximum when θ = π/4.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "10.7.1 Polarisation by scattering"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The light from a clear blue portion of the sky shows a rise and fall of intensity when viewed through a polaroid which is rotated. This is nothing but sunlight, which has changed its direction (having been scattered) on encountering the molecules of the earth’s atmosphere. As Fig. 10.23(a) shows, the incident sunlight is unpolarised. The dots stand for polarisation perpendicular to the plane of the figure. The double arrows show polarisation in the plane of the figure. (There is no phase relation between these two in unpolarised light). Under the influence of the electric field of the incident wave the electrons in the molecules acquire components of motion in both these directions. We have drawn an observer looking at 90° to the direction of the sun. Clearly, charges accelerating parallel to the double arrows do not radiate energy towards this observer since their acceleration has no transverse component. The radiation scattered by the molecule is therefore represented by dots. It is polarised perpendicular to the plane of the figure. This explains the polarisation of scattered light from the sky.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [273, 1306, 1082, 1711],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.23 (a) Polarisation of the blue scattered light from the sky. The incident sunlight is unpolarised (dots and arrows). A typical molecule is shown. It scatters light by 90° polarised normal to the plane of the paper (dots only). (b) Polarisation of light reflected from a transparent medium at the Brewster angle (reflected ray perpendicular to refracted ray)."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The scattering of light by molecules was intensively investigated by C.V. Raman and his collaborators in Kolkata in the 1920s. Raman was awarded the Nobel Prize for Physics in 1930 for this work.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "379",
+    "Wave Optics",
+    "EXAMPLE 10.8",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through Example 10.8 (box continues from the previous page although previous_page_last_block is null). The displayed equation I = I₀cos²θ cos²(π/2 – θ) = I₀ cos²θ sin²θ = (I₀/4) sin²2θ is deferred as needs_special. Side tab 'EXAMPLE 10.8' treated as furniture. Reprint stamp on this page reads 2022-23, not 2024-25."
+}

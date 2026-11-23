@@ -1,0 +1,56 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "(b) If field lines were entirely confined between two ends of a straight solenoid, the flux through the cross-section at each end would be non-zero. But the flux of field B through any closed surface must always be zero. For a toroid, this difficulty is absent because it has no ‘ends’.\n(c) Gauss’s law of magnetism states that the flux of B through any closed surface is always zero ∫ₛ B.∆s = 0 .\nIf monopoles existed, the right hand side would be equal to the monopole (magnetic charge) qₘ enclosed by S. [Analogous to Gauss’s law of electrostatics, ∫ₛ B.∆s = µ₀qₘ where qₘ is the (monopole) magnetic charge enclosed by S.]\n(d) No. There is no force or torque on an element due to the field produced by that element itself. But there is a force (or torque) on an element of the same wire. (For the special case of a straight wire, this force is zero.)\n(e) Yes. The average of the charge in the system may be zero. Yet, the mean of the magnetic moments due to various current loops may not be zero. We will come across such examples in connection with paramagnetic material where atoms have net dipole moment through their net charge is zero.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["No", "Yes"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "5.4 THE EARTH’S MAGNETISM"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Earlier we have referred to the magnetic field of the earth. The strength of the earth’s magnetic field varies from place to place on the earth’s surface; its value being of the order of 10⁻⁵ T.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "What causes the earth to have a magnetic field is not clear. Originally the magnetic field was thought of as arising from a giant bar magnet placed approximately along the axis of rotation of the earth and deep in the interior. However, this simplistic picture is certainly not correct. The magnetic field is now thought to arise due to electrical currents produced by convective motion of metallic fluids (consisting mostly of molten iron and nickel) in the outer core of the earth. This is known as the dynamo effect.",
+      "bold_terms": [],
+      "italic_terms": ["dynamo effect"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The magnetic field lines of the earth resemble that of a (hypothetical) magnetic dipole located at the centre of the earth. The axis of the dipole does not coincide with the axis of rotation of the earth but is presently titled by approximately 11.3° with respect to the later. In this way of looking at it, the magnetic poles are located where the magnetic field lines due to the dipole enter or leave the earth. The location of the north magnetic pole is at a latitude of 79.74° N and a longitude of 71.8° W, a place somewhere in north Canada. The magnetic south pole is at 79.74° S, 108.22° E in the Antarctica.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The pole near the geographic north pole of the earth is called the north magnetic pole. Likewise, the pole near the geographic south pole is called",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["north magnetic pole"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "EXAMPLE 5.7",
+    "185",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the Example 5.7 answer box at part (b), so the first block continues from the previous page even though previous_page_last_block is null. The two inline surface integrals in (c) are transcribed inline (integral sign with subscript S, as printed, written with the subscript s character); q with subscript m is written qₘ and mu-zero as µ₀ as the image shows. Misprints 'titled' (for tilted), 'the later' and 'through their net charge' kept as printed."
+}

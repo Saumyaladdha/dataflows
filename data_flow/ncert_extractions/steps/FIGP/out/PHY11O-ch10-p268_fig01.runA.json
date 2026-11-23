@@ -1,0 +1,38 @@
+{
+  "spec": {
+    "title": "Drop, cavity and bubble of radius r, with outside pressure P0 and inside pressure Pi",
+    "width": 680,
+    "height": 270,
+    "draw": [
+      {"kind": "circle", "centre": [138, 112], "r": 80, "fill": "#bfe6f5"},
+      {"kind": "line", "from": [137, 128], "to": [76, 86], "arrow": "end"},
+      {"kind": "label", "text": "P", "sub": "0", "italic": true, "at": [148, 235]},
+      {"kind": "label", "text": "P", "sub": "i", "italic": true, "at": [153, 128]},
+      {"kind": "label", "text": "r", "italic": true, "at": [131, 108]},
+      {"kind": "label", "text": "(a)", "at": [136, 23]},
+
+      {"kind": "circle", "centre": [335, 125], "r": 80, "fill": "#bfe6f5"},
+      {"kind": "circle", "centre": [335, 127], "r": 62, "fill": "white"},
+      {"kind": "line", "from": [335, 128], "to": [274, 125], "arrow": "end"},
+      {"kind": "label", "text": "P", "sub": "0", "italic": true, "at": [341, 232]},
+      {"kind": "label", "text": "P", "sub": "i", "italic": true, "at": [350, 128]},
+      {"kind": "label", "text": "(b)", "at": [333, 23]},
+
+      {"kind": "circle", "centre": [532, 125], "r": 80, "fill": "#bfe6f5"},
+      {"kind": "circle", "centre": [532, 127], "r": 62, "fill": "white"},
+      {"kind": "line", "from": [530, 126], "to": [516, 66], "arrow": "end"},
+      {"kind": "label", "text": "P", "sub": "0", "italic": true, "at": [541, 235]},
+      {"kind": "label", "text": "P", "sub": "i", "italic": true, "at": [551, 132]},
+      {"kind": "label", "text": "r", "italic": true, "at": [538, 98]},
+      {"kind": "label", "text": "(c)", "at": [530, 23]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [
+    {"text": "See Fig 10.20 (b).", "why": "end of a prose sentence printed above the figure inside the cut box, not part of the drawing"}
+  ],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Three panels: (a) a drop, (b) a cavity (shaded liquid ring around an empty inside), (c) a bubble (thin liquid shell). The printed diagonal hatching over the light-blue liquid is shown as a plain light fill."
+}

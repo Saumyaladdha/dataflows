@@ -1,0 +1,157 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "From this follow the results",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [349, 256, 785, 360],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Note that the magnitude of î × ĵ is sin90° or 1, since î and ĵ both have unit magnitude and the angle between them is 90°. Thus, î × ĵ is a unit vector. A unit vector perpendicular to the plane of î and ĵ and related to them by the right hand screw rule is k̂. Hence, the above result. You may verify similarly,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [354, 757, 670, 796],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "From the rule for commutation of the cross product, it follows:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [354, 880, 785, 921],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Note if î, ĵ, k̂ occur cyclically in the above vector product relation, the vector product is positive. If î, ĵ, k̂ do not occur in cyclic order, the vector product is negative.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Now,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [303, 1153, 937, 1313],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "We have used the elementary cross products in obtaining the above relation. The expression for a × b can be put in a determinant form which is easy to remember.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [354, 1472, 616, 1602],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Example 7.4 Find the scalar and vector products of two vectors. a = (3î – 4ĵ + 5k̂ ) and b = (– 2î + ĵ – 3k̂ )",
+      "bold_terms": ["Example 7.4"],
+      "italic_terms": ["Find the scalar and vector products of two vectors.", "and"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Answer",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [403, 1842, 834, 1962],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1085, 234, 1521, 371],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1030, 398, 1373, 436],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "heading",
+      "text": "7.6 ANGULAR VELOCITY AND ITS RELATION WITH LINEAR VELOCITY"
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "In this section we shall study what is angular velocity and its role in rotational motion. We have seen that every particle of a rotating body moves in a circle. The linear velocity of the particle is related to the angular velocity. The relation between these two quantities involves a vector product which we learnt about in the last section.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "Let us go back to Fig. 7.4. As said above, in rotational motion of a rigid body about a fixed axis, every particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has its centre on the axis. In Fig. 7.16 we redraw Fig. 7.4, showing a typical particle (at a point P) of the rigid body rotating about a fixed axis (taken as the z-axis). The particle describes",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1106, 965, 1559, 1630],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "figure_caption",
+      "text": "Fig. 7.16 Rotation about a fixed axis. (A particle (P) of the rigid body rotating about the fixed (z-) axis moves in a circle with centre (C) on the axis.)"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "152",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Bboxes are in original image pixels (1825x2182). Example 7.4's Answer spans both columns: a.b equation (n=14) at foot of left column, then a x b determinant (n=15) and the 'Note b x a = ...' line (n=16) at top of right column. Block n=19 is one paragraph interrupted in layout by Fig. 7.16 (n=20) and its caption (n=21); kept whole so the sentence is not split. Printed 'sin90' and '90' carry a raised circle, written as degree sign."
+}

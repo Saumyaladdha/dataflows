@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "title": "A parallel plate capacitor with circular plates connected to an ac source",
+    "width": 310,
+    "height": 215,
+    "draw": [
+      {"kind": "ellipse", "centre": [90, 158], "rx": 22, "ry": 52},
+      {"kind": "ellipse", "centre": [98, 158], "rx": 22, "ry": 52},
+      {"kind": "ellipse", "centre": [201, 158], "rx": 22, "ry": 52},
+      {"kind": "ellipse", "centre": [209, 158], "rx": 22, "ry": 52},
+      {"kind": "line", "from": [12, 158], "to": [68, 158]},
+      {"kind": "line", "from": [205, 158], "to": [297, 158]},
+      {"kind": "line", "from": [12, 158], "to": [12, 30]},
+      {"kind": "line", "from": [297, 158], "to": [297, 30]},
+      {"kind": "line", "from": [12, 30], "to": [132, 30]},
+      {"kind": "line", "from": [174, 30], "to": [297, 30]},
+      {"kind": "circle", "centre": [153, 30], "r": 21},
+      {"kind": "curve", "points": [[142, 30], [145, 36], [148, 38], [151, 35], [153, 30], [155, 25], [158, 22], [161, 24], [164, 30]]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "No printed labels. The two circular capacitor plates are drawn as disc outlines (two offset ellipses each for the plate thickness; the blue edge shading is decorative and not reproduced), joined by wires to an ac source drawn as a circle with a sine curve. No two-terminal component primitives are used, so the netlist is empty."
+}

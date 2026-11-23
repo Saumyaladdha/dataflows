@@ -1,0 +1,177 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "to sign and size. These can arise due to random and unpredictable fluctuations in experimental conditions (e.g. unpredictable fluctuations in temperature, voltage supply, mechanical vibrations of experimental set-ups, etc), personal (unbiased) errors by the observer taking readings, etc. For example, when the same person repeats the same observation, it is very likely that he may get different readings everytime.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "Least count error"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The smallest value that can be measured by the measuring instrument is called its least count. All the readings or measured values are good only up to this value.",
+      "bold_terms": ["least count"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The least count error is the error associated with the resolution of the instrument. For example, a vernier callipers has the least count as 0.01cm; a spherometer may have a least count of 0.001 cm. Least count error belongs to the category of random errors but within a limited size; it occurs with both systematic and random errors. If we use a metre scale for measurement of length, it may have graduations at 1 mm division scale spacing or interval.",
+      "bold_terms": ["least count error"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Using instruments of higher precision, improving experimental techniques, etc., we can reduce the least count error. Repeating the observations several times and taking the arithmetic mean of all the observations, the mean value would be very close to the true value of the measured quantity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "2.6.1 Absolute Error, Relative Error and Percentage Error"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(a) Suppose the values obtained in several measurements are a₁, a₂, a₃...., aₙ. The arithmetic mean of these values is taken as the best possible value of the quantity under the given conditions of measurement as :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [380, 1636, 935, 1685],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "or,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [380, 1750, 935, 1837],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "This is because, as explained earlier, it is reasonable to suppose that individual measurements are as likely to overestimate as to underestimate the true value of the quantity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The magnitude of the difference between the individual measurement and the true value of the quantity is called the absolute error of the measurement. This is denoted by |∆a|. In absence of any other method of knowing true value, we considered arithmatic mean as the true value. Then the errors in the individual measurement values from the true value, are",
+      "bold_terms": ["The magnitude of the difference between the individual measurement and the true value of the quantity is called the absolute error of the measurement"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1033, 609, 1272, 788],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The ∆a calculated above may be positive in certain cases and negative in some other cases. But absolute error |∆a| will always be positive.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "(b) The arithmetic mean of all the absolute errors is taken as the final or mean absolute error of the value of the physical quantity a. It is represented by ∆aₘₑₐₙ.",
+      "bold_terms": [],
+      "italic_terms": ["absolute errors", "final", "mean absolute error"]
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1033, 1158, 1625, 1239],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1109, 1266, 1625, 1359],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "If we do a single measurement, the value we get may be in the range aₘₑₐₙ ± ∆aₘₑₐₙ",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1033, 1478, 1381, 1522],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "or,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1082, 1560, 1625, 1647],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "This implies that any measurement of the physical quantity a is likely to lie between (aₘₑₐₙ+ ∆aₘₑₐₙ) and (aₘₑₐₙ− ∆aₘₑₐₙ).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 24,
+      "kind": "paragraph",
+      "text": "(c) Instead of the absolute error, we often use the relative error or the percentage error (δa). The relative error is the ratio of the mean absolute error ∆aₘₑₐₙ to the mean value aₘₑₐₙ of the quantity measured.",
+      "bold_terms": ["relative error", "percentage error", "The relative error is the ratio of the mean absolute error ∆aₘₑₐₙ to the mean value aₘₑₐₙ of the quantity measured"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "24",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('to sign and size.'), so the first block is marked as continuing from the previous page. The subscript 'mean' and letter subscripts (a₁, aₙ) are written with Unicode subscript characters as printed; the text layer flattens them (amean, a1). Seven display equations (2.4-2.8 and the ∆a₁...∆aₙ list, and the 'i.e. a = ...' line) are deferred as needs_special. The reprint stamp on this page is '2022-23', not '2024-25'."
+}

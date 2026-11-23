@@ -1,0 +1,23 @@
+{
+  "kind": "table",
+  "header": [
+    "Input",
+    "Output"
+  ],
+  "rows": [
+    [
+      "A",
+      "Y"
+    ],
+    [
+      "0",
+      "1"
+    ],
+    [
+      "1",
+      "0"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "The printed table has two shaded header rows: 'Input | Output' and below it 'A | Y'; the schema allows one header row, so 'A | Y' is given as the first entry of rows. Sub-label '(b)' and caption printed below the table inside the target box: 'FIGURE 14.28 (a) Logic symbol, (b) Truth table of NOT gate.' Excluded as outside the target box: the '(a)' logic-symbol fragment above, body text on the left, and page number 491."
+}

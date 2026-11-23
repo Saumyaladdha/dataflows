@@ -1,0 +1,42 @@
+{
+  "spec": {
+    "title": "P-V diagram: cycle D to E to F to D (Fig. 11.11)",
+    "width": 480,
+    "height": 478,
+    "draw": [
+      {"kind": "line", "from": [105, 100], "to": [105, 470], "arrow": "end"},
+      {"kind": "line", "from": [105, 100], "to": [470, 100]},
+      {"kind": "line", "from": [105, 440], "to": [243, 440]},
+      {"kind": "line", "from": [243, 440], "to": [450, 270], "arrow": "mid"},
+      {"kind": "line", "from": [450, 270], "to": [243, 270], "arrow": "mid"},
+      {"kind": "line", "from": [243, 270], "to": [243, 440], "arrow": "mid"},
+      {"kind": "line", "from": [105, 270], "to": [243, 270], "dashed": true},
+      {"kind": "line", "from": [243, 100], "to": [243, 270], "dashed": true},
+      {"kind": "line", "from": [450, 100], "to": [450, 270], "dashed": true},
+      {"kind": "label", "text": "600", "at": [75, 440]},
+      {"kind": "label", "text": "300", "at": [75, 270]},
+      {"kind": "label", "text": "0", "at": [97, 74]},
+      {"kind": "label", "text": "2.0", "at": [243, 74]},
+      {"kind": "label", "text": "5.0", "at": [450, 74]},
+      {"kind": "label", "text": "D", "at": [265, 438]},
+      {"kind": "label", "text": "F", "at": [259, 252]},
+      {"kind": "label", "text": "E", "at": [465, 252]},
+      {"kind": "label", "text": "Volume,", "at": [258, 43]},
+      {"kind": "label", "text": "V", "italic": true, "at": [306, 43]},
+      {"kind": "label", "text": "(m", "sup": "3", "at": [334, 43]},
+      {"kind": "label", "text": ")", "at": [358, 43]},
+      {"kind": "line", "from": [370, 43], "to": [440, 43], "arrow": "end"},
+      {"kind": "label", "text": "Pressure,", "at": [22, 222]},
+      {"kind": "label", "text": "P", "italic": true, "at": [22, 270]},
+      {"kind": "label", "text": "(N/m", "sup": "2", "at": [22, 305]},
+      {"kind": "label", "text": ")", "at": [22, 332]},
+      {"kind": "line", "from": [22, 345], "to": [22, 400], "arrow": "end"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Axis titles are printed rotated 90 degrees along the P axis; drawn as label runs stacked along the axis since the label primitive has no rotation option. The P-V cycle D-E-F-D: D at (2.0 m3, 600 N/m2), E at (5.0 m3, 300 N/m2), F at (2.0 m3, 300 N/m2); x scale 69 units per m3, y scale 170 units per 300 N/m2 from origin (105,100)."
+}

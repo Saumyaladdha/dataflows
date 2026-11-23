@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Solution (a) We know that P = I V cosφ where cosφ is the power factor. To supply a given power at a given voltage, if cosφ is small, we have to increase current accordingly. But this will lead to large power loss (I²R) in transmission.",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "(b)Suppose in a circuit, current I lags the voltage by an angle φ. Then power factor cosφ =R/Z.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We can improve the power factor (tending to 1) by making Z tend to R. Let us understand, with the help of a phasor diagram (Fig. 7.17) how this can be achieved. Let us resolve I into two components. Ip along",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [413, 685, 936, 1160],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.17"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "the applied voltage V and Iq perpendicular to the applied voltage. Iq as you have learnt in Section 7.7, is called the wattless component since corresponding to this component of current, there is no power loss. IP  is known as the power component because it is in phase with the voltage and corresponds to power loss in the circuit.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "It’s clear from this analysis that if we want to improve power factor, we must completely neutralize the lagging wattless current Iq by an equal leading wattless current I′q. This can be done by connecting a capacitor of appropriate value in parallel so that Iq and I′q cancel each other and P is effectively Ip V.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Example 7.8 A sinusoidal voltage of peak value 283 V and frequency 50 Hz is applied to a series LCR circuit in which R = 3 Ω, L = 25.48 mH, and C = 796 µF. Find (a) the impedance of the circuit; (b) the phase difference between the voltage across the source and the current; (c) the power dissipated in the circuit; and (d) the power factor.",
+      "bold_terms": ["Example 7.8"],
+      "italic_terms": ["LCR"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Solution\n(a) To find the impedance of the circuit, we first calculate XL and XC.",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [370, 1893, 920, 2025],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Alternating Current",
+    "253",
+    "2022-23",
+    "EXAMPLE 7.7",
+    "EXAMPLE 7.8"
+  ],
+  "note": "Page opens mid-box: the Solution of Example 7.7 (question on the previous page; previous_page_last_block was null) so first block continues from previous. Page ends mid Example 7.8 solution (XL, XC calculation continues). Subscripted symbols (Ip, Iq, I′q, IP, XL, XC) are kept in the text layer's inline form because Unicode has no subscript q, L or C; the image prints them as subscripts. I²R restored from the image. The vertical 'EXAMPLE 7.7'/'EXAMPLE 7.8' side tabs were removed as furniture. Bold vector symbols V, I, Ip, Iq excluded from bold_terms per the vector rule. XL/XC equations deferred to A2S."
+}

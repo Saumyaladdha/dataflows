@@ -1,0 +1,36 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [259, 200, 842, 799], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "Fig. 14.14 Normal modes of an air column open at one end and closed at the other end. Only the odd harmonics are seen to be possible."},
+    {"n": 3, "kind": "paragraph", "text": "Now if one end of the pipe is closed (Fig. 14.15), it follows from Eq. (14.15) that the fundamental frequency is", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [259, 1053, 778, 1123], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "and only the odd numbered harmonics are present :", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [259, 1226, 680, 1301], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "For L = 30 cm and v = 330 m s⁻¹, the fundamental frequency of the pipe closed at one end is 275 Hz and the source frequency corresponds to its fourth harmonic. Since this harmonic is not a possible mode, no resonance will be observed with the source, the moment one end is closed.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "heading", "text": "14.7 BEATS"},
+    {"n": 9, "kind": "paragraph", "text": "‘Beats’ is an interesting phenomenon arising from interference of waves. When two harmonic sound waves of close (but not equal) frequencies are heard at the same time, we hear a sound of similar frequency (the average of two close frequencies), but we hear something else also. We hear audibly distinct waxing and waning of the intensity of the sound, with a frequency equal to the difference in the two close frequencies. Artists use this phenomenon often", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "figure", "needs_special": true, "bbox": [896, 205, 1512, 545], "text": ""},
+    {"n": 11, "kind": "figure_caption", "text": "Fig. 14.15 Standing waves in an open pipe, first four harmonics are depicted."},
+    {"n": 12, "kind": "paragraph", "text": "while tuning their instruments with each other. They go on tuning until their sensitive ears do not detect any beats.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "To see this mathematically, let us consider two harmonic sound waves of nearly equal angular frequency ω₁ and ω₂ and fix the location to be x = 0 for convenience. Eq. (14.2) with a suitable choice of phase (φ = π/2 for each) and, assuming equal amplitudes, gives", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [886, 972, 1517, 1015], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "Here we have replaced the symbol y by s, since we are referring to longitudinal not transverse displacement. Let ω₁ be the (slightly) greater of the two frequencies. The resultant displacement is, by the principle of superposition,", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [886, 1210, 1361, 1253], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "Using the familiar trignometric identity for cos A + cosB, we get", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [886, 1323, 1517, 1409], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "which may be written as :", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [886, 1442, 1517, 1480], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "If |ω₁ – ω₂| <<ω₁, ω₂, ωₐ >> ω_b, th", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "paragraph", "text": "where", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [886, 1566, 1361, 1647], "text": ""},
+    {"n": 24, "kind": "paragraph", "text": "Now if we assume |ω₁ – ω₂| <<ω₁, which means ωₐ >> ω_b, we can interpret Eq. (14.47) as follows. The resultant wave is oscillating with the average angular frequency ωₐ; however its amplitude is not constant in time, unlike a pure harmonic wave. The amplitude is the largest when the term cos ω_b t takes its limit +1 or –1. In other words, the intensity of the resultant wave waxes and wanes with a frequency which is 2ω_b = ω₁ –", "continues_on_next": true, "bold_terms": ["not"], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WAVES",
+    "293",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block was null although this is page 16, so continuation was judged from the page alone: the page opens with panels (d)-(f) of Fig. 14.14 (panels (a)-(c) presumably on the previous page), followed by a new indented paragraph, so first_block_continues_from_previous is false. Block n=21 ('If |ω₁ – ω₂| <<ω₁, ω₂, ωₐ >> ω_b, th') is a stray truncated line printed in the book (a misprint), kept exactly as printed. Unicode has no subscript 'b', so the subscript b on omega is written ω_b; subscript a is ωₐ. Image prints ϕ for phase; text-layer φ kept. The end-of-section triangle marker after 'one end is closed.' is decorative and omitted. 'trignometric' and 'cosB' are kept as printed."
+}

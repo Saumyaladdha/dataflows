@@ -1,0 +1,33 @@
+{
+  "spec": {
+    "title": "Square-wave message signal m(t) in volts against t in seconds",
+    "width": 960,
+    "height": 200,
+    "draw": [
+      {"kind": "line", "from": [158, 13], "to": [158, 195], "arrow": "end"},
+      {"kind": "line", "from": [158, 75], "to": [873, 75], "arrow": "end"},
+      {"kind": "line", "from": [158, 133], "to": [311, 133]},
+      {"kind": "line", "from": [311, 133], "to": [311, 12]},
+      {"kind": "line", "from": [311, 12], "to": [471, 12]},
+      {"kind": "line", "from": [471, 12], "to": [471, 133]},
+      {"kind": "line", "from": [471, 133], "to": [618, 133]},
+      {"kind": "line", "from": [618, 133], "to": [618, 12]},
+      {"kind": "line", "from": [618, 12], "to": [756, 12]},
+      {"kind": "line", "from": [756, 12], "to": [756, 133]},
+      {"kind": "line", "from": [756, 133], "to": [812, 133]},
+      {"kind": "label", "text": "1", "at": [146, 133], "anchor": "end"},
+      {"kind": "label", "text": "m(t)", "italic": true, "at": [10, 75], "anchor": "start"},
+      {"kind": "label", "text": "in volts", "at": [62, 75], "anchor": "start"},
+      {"kind": "label", "text": "1", "at": [478, 58], "anchor": "start"},
+      {"kind": "label", "text": "2", "at": [762, 58], "anchor": "start"},
+      {"kind": "label", "text": "t", "italic": true, "at": [812, 18], "anchor": "start"},
+      {"kind": "label", "text": "in seconds", "at": [826, 18], "anchor": "start"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Square wave read from the cut image: +1 V from t=0 to about 0.5 s, -1 V to 1 s, +1 V to about 1.5 s, -1 V to 2 s, then +1 V; transition x-positions follow the print, which is not perfectly periodic. printed_text was empty, so labels are taken from the image."
+}

@@ -58,9 +58,9 @@ SUBJECT_WORD = {"BIO": "biology", "CHE": "chemistry", "PHY": "physics"}
 SUBJECT_SHORT = {"BIO": "Bio", "CHE": "Chem", "PHY": "Phy"}
 
 _UNIT_RE = re.compile(r"^\s*unit\s+(\d+)\s*$", re.I)
-_FIG_REF = re.compile(r"\b(?:Figure|Fig\.)\s*(\d+\.\d+)", re.I)
+_FIG_REF = re.compile(r"\b(?:Figure|FIGURE|Fig\.)\s*(\d+\.\d+)", re.I)
 _TAB_REF = re.compile(r"\bTable\s*(\d+\.\d+)", re.I)
-_FIG_NUM = re.compile(r"^\s*(?:Figure|Fig\.)\s*(\d+\.\d+)", re.I)
+_FIG_NUM = re.compile(r"^\s*(?:Figure|FIGURE|Fig\.)\s*(\d+\.\d+)", re.I)
 _TAB_NUM = re.compile(r"^\s*TABLE\s*(\d+\.\d+)", re.I)
 _Q_RE = re.compile(r"^\s*(?:Q\.?\s*)?(\d{1,2})\s*[.)]\s+(\S)")
 
@@ -72,7 +72,7 @@ def split_unit_pages(layout):
     for i, p in enumerate(layout["pages"]):
         titles = [e["text"] for e in p["elements_in_reading_order"]
                   if e["role"] == "chapter_title"]
-        if any(re.match(r"^\s*chapter\s+\d+", t, re.I) for t in titles):
+        if any(re.match(r"^\s*chapter\s+(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\b", t, re.I) for t in titles):
             first_chapter_page = i
             break
     if first_chapter_page is None:
@@ -278,6 +278,15 @@ def collect_blocks(pages, two_col=False):
                                          (e.get("bbox_sheet") or e["bbox"])[0]))
         if two_col:                    # physics only: measured books keep down-the-page order
             elements = _two_column_order(elements)
+            # a column continuation follows ITS host (`join_agent_text`, `col_cont_of`)
+            for m in [e for e in elements if e.get("col_cont_of")]:
+                # (never itself: a piece that is both a continuation and a host carries its own
+                # key -- PHY12L ch08 crashed here, removed and then looked for)
+                host = next((e for e in elements if e.get("col_key") == m["col_cont_of"]
+                             and e is not m), None)
+                if host is not None:
+                    elements.remove(m)
+                    elements.insert(elements.index(host) + 1, m)
         for e in elements:
             if e["role"] in ct._FURNITURE:
                 continue
@@ -308,6 +317,13 @@ def stitch_across_pages(blocks):
     out = []
     for b in blocks:
         prev = out[-1] if out else None
+        # A PART THAT OPENS ITS LABEL -- `(b) In this case at t = 0, ...` -- starts a paragraph
+        # of its own, whatever A2 says of the page break: PHY11L ch13 p266's (b) continues the
+        # Answer begun overleaf, and stitched to the last block there it ran on from p265's
+        # footnote (`* The natural unit of angle is radian ...`) as one paragraph.
+        if (b["continues_from_previous"] and b["el"]["role"] == "paragraph"
+                and re.match(r"\s*\(\s?[a-h]\s?\)\s+[A-Z]", b["el"].get("text") or "")):
+            b = dict(b, continues_from_previous=False)
         # A FIGURE SET ACROSS THE MEASURE CUTS A PARAGRAPH ON ITS OWN PAGE too: `...The name
         # cnidaria is derived from the` | Figure 4.6 | `cnidoblasts or cnidocytes ...` (BIO11L
         # ch04 p041). A2 reads the halves as two blocks and no page break joins them, so the
@@ -336,7 +352,14 @@ def stitch_across_pages(blocks):
                               or (out[k]["el"]["role"] == "chapter_title"
                                   and out[k].get("page_file") == b.get("page_file"))):
                 k -= 1
-            pf_prev, pf_b = out[k].get("page_file") if k >= 0 else None, b.get("page_file")
+            # ...the page the paragraph ENDS on: one already stitched over the break keeps its
+            # first page's `page_file`, so PHY11L ch03's `...Therefore, the range R is` (p039 ->
+            # p040) took p040's (3.42a) and the paragraph after it as further "next pages".
+            pf_prev = None
+            if k >= 0:
+                pf_prev = ((out[k].get("char_ranges") or [{}])[-1].get("page_file")
+                           or out[k].get("page_file"))
+            pf_b = b.get("page_file")
             if (k >= 0 and out[k]["el"]["role"] == "paragraph" and pf_prev and pf_b
                     and pf_prev.isdigit() and pf_b.isdigit() and int(pf_b) == int(pf_prev) + 1
                     and re.search(r"[A-Za-z,]\s*$", out[k]["el"].get("text") or "")
@@ -362,6 +385,12 @@ def stitch_across_pages(blocks):
                 if (x["el"]["role"] == "chapter_title" and x.get("page_file") == b.get("page_file")
                         and bb[1] < 0.11):
                     return True
+                # ...and a BOXED FEATURE set between the halves: PHY11L ch10 p010 ends on the
+                # `Triple Point` box after `Take a round-bottom flask ... and fix`; p011's
+                # `thermometer and steam outlet ...` was stitched onto the box, and the page's
+                # prose printed in the box's blue bold type with its tint
+                if x["el"].get("a2_kind") == "box" and b["el"].get("a2_kind") != "box":
+                    return True
                 return (x["el"]["role"] in ("figure", "table", "figure_caption")
                         or (x["el"]["role"] == "list" and len(t) < 120
                             and re.match(r"^\(\s?[a-h]\s?\)\s*\S", t)
@@ -371,8 +400,11 @@ def stitch_across_pages(blocks):
                 k -= 1
             if k >= 0:
                 prev = out[k]
+        # An equation is never stitched into prose, nor prose into an equation: each is set on
+        # its own lines, and run together the formula printed as inline text.
         if (prev and b["continues_from_previous"]
-                and prev["el"]["role"] == b["el"]["role"] == "paragraph"):
+                and prev["el"]["role"] == b["el"]["role"] == "paragraph"
+                and not prev["el"].get("latex") and not b["el"].get("latex")):
             # Each page's printed lines, kept per fragment, so the halves can be placed line
             # by line on their own pages (`_apply_line_geom`) instead of reflowed.
             if "frag_rows" not in prev:
@@ -430,8 +462,15 @@ def collapse_lists(blocks):
             deferred.clear()
             return
         head = dict(run[0])
+        # ...each with its own printed lines: a Physics exercise list is one block per question
+        # (`_split_numbered_exercises`), and with only the HEAD block's lines (`print_lines`),
+        # PHY11L ch05 p021's 5.21-5.23 were judged on 5.20's three lines
         head["items"] = [{"text": r["el"].get("text", ""),
-                          "runs": r["el"].get("runs") or []} for r in run]
+                          "runs": r["el"].get("runs") or [],
+                          "print_lines": _printed_lines(r["el"]),
+                          # each item's own measured lines, for `line_geom` per item (Physics)
+                          "rows": None if r["el"].get("rotated") else _print_rows(r["el"])}
+                         for r in run]
         head["extra_boxes"] = head.get("extra_boxes", []) + [
             {"page": r["page"], "bbox": r["el"].get("bbox_sheet") or r["el"]["bbox"]}
             for r in run[1:]]
@@ -464,7 +503,10 @@ def collapse_lists(blocks):
         # stopped at (d) and four rows printed as loose paragraphs after it. A paragraph that
         # directly follows list items on the same page and opens with a list marker continues
         # the list.
-        if (b["el"]["role"] == "paragraph" and run
+        # (never a typeset EQUATION whose LaTeX opens on a label: PHY12L ch13 p016's 13.5
+        # reactions `\text{(i)}\quad ...` were taken into the list by their flattened text and
+        # printed `_6^12C + ... 0^20Ne`, the braces gone)
+        if (b["el"]["role"] == "paragraph" and run and not b["el"].get("latex")
                 and run[-1].get("page_file") == b.get("page_file")
                 and _MARK_AT_START.match(b["el"].get("text") or "")):
             b = dict(b, el=dict(b["el"], role="list"))
@@ -476,6 +518,15 @@ def collapse_lists(blocks):
             # continue their numbering across blocks (`_split_exercise_questions`), so nothing is
             # lost by keeping each page's items on their page.
             if run and run[-1].get("page_file") != b.get("page_file"):
+                flush()
+            # A LETTERED SUB-LIST SET IN UNDER A NUMBERED ITEM is a list of its own: PHY12L ch03
+            # p023's `(a) ... (b) ... (c) ...` under Summary item 10 joined items 9-10 as three
+            # more items -- five items for three measured boxes, and the render flowed them all
+            # squeezed through the boxes
+            elif run and re.match(r"\s*\((?:[a-h]|[ivx]{1,4})\)\s", b["el"].get("text") or "") \
+                    and re.match(r"\s*\d{1,2}[.)]?\s", run[-1]["el"].get("text") or "") \
+                    and ((b["el"].get("bbox_sheet") or b["el"]["bbox"])[0]
+                         > (run[-1]["el"].get("bbox_sheet") or run[-1]["el"]["bbox"])[0] + 0.01):
                 flush()
             run.append(b)
             continue
@@ -578,6 +629,23 @@ def _split_item_runs(runs):
     return out
 
 
+def _hang_pt(el):
+    """The hanging indent of a numbered heading's turnover lines, in points, or None.
+
+    PHY12L ch02 p018 sets `3. The interior of a conductor can have no excess charge in` /
+    `the static situation` with the second line 18pt in, under `The`; printed flush, the
+    heading lost its shape. Every line after the first starts at one x, well right of it."""
+    lbs = sorted((ln["bbox_pt"] for ln in el.get("line_boxes_pt") or [] if ln.get("bbox_pt")),
+                 key=lambda b: b[1])
+    if len(lbs) < 2:
+        return None
+    rest = [b[0] for b in lbs[1:]]
+    d = min(rest) - lbs[0][0]
+    if 8 <= d <= 40 and max(rest) - min(rest) < 2:
+        return round(d, 1)
+    return None
+
+
 def node_from(block, book_base, chapter_num, path):
     """One tree node, with everything the schema asks a node to carry."""
     el = block["el"]
@@ -641,6 +709,16 @@ def node_from(block, book_base, chapter_num, path):
         _lines = _printed_lines(el)
         if len(_lines) > 1 and any(_SPACED.search(x) for x in _lines):
             caption = "  ".join(_lines)
+        # A PHYSICS TABLE'S CAPTION IS ITS CAPTION LINES: the element's text runs on into the
+        # header (PHY11L ch08 p006 `Table 8.2 Shear moduli (G) of some common materials Material
+        # G (109 Nm–2`), which printed in the title and left the header band of the crop empty.
+        # Its measured lines are the caption's alone; the text is cut to them.
+        if kind == "table" and el.get("caption_bbox_sheet") and el.get("line_boxes_pt"):
+            _ls = sorted((ln for ln in el["line_boxes_pt"] if (ln.get("text") or "").strip()),
+                         key=lambda ln: (round(ln["bbox_pt"][3]), ln["bbox_pt"][0]))
+            _cap = re.sub(r"\s+", " ", " ".join(ln["text"].strip() for ln in _ls)).strip()
+            if _cap and re.sub(r"\s+", " ", caption).startswith(_cap) and len(_cap) < len(caption):
+                caption = _cap
         m = (_FIG_NUM if kind == "figure" else _TAB_NUM).match(caption)
         if m:
             node["number"] = m.group(1)
@@ -661,6 +739,10 @@ def node_from(block, book_base, chapter_num, path):
                 node["cell_italics"] = el["cell_italics"]
         # A table the book DRAWS (`join_agent_text.apply_agent_figures`): its crop is the
         # printed grid, and its caption keeps the box it was measured at.
+        if el.get("caption_bbox_sheet") and not el.get("grid_drawn"):
+            # a physics table's caption line (`_mark_tables`): the crop prints under it
+            node["caption_box"] = {"page": el.get("page"), "src": "measured",
+                                   "bbox": [round(v, 4) for v in el["caption_bbox_sheet"]]}
         if el.get("grid_drawn"):
             node["grid_drawn"] = True
             if el.get("caption_bbox_sheet"):
@@ -669,7 +751,11 @@ def node_from(block, book_base, chapter_num, path):
             # THE CELLS ARE TEXT. Storing only the grid left every cell out of `body`, so a
             # search for `Monocotyledonae` or `Anacardiaceae` found nothing -- 17 words of
             # Table 1.1 were absent from the chapter's text entirely.
-            node["body"] = " ".join(c for row in el["table_grid"]["cells"] for c in row if c)
+            # A drawn table the agent gave no grid (PHY11L ch12) keeps its flat text instead.
+            if el.get("table_grid"):
+                node["body"] = " ".join(c for row in el["table_grid"]["cells"] for c in row if c)
+            elif el.get("table_text"):
+                node["body"] = el["table_text"]
         for _k in ("table_fill", "table_header_fill", "fill"):
             if el.get(_k):
                 node[_k] = el[_k]
@@ -684,7 +770,8 @@ def node_from(block, book_base, chapter_num, path):
         if el.get("_bulleted"):
             node["marker"] = "•"
         for it in block["items"]:
-            for runs in (_split_item_runs(it["runs"]) if it["runs"] else [None]):
+            pieces_ = _split_item_runs(it["runs"]) if it["runs"] else [None]
+            for k_piece, runs in enumerate(pieces_):
                 body, marks = ct.runs_to_body_marks(runs) if runs else (it["text"], [])
                 # THE BULLET IS THE LIST'S, NOT THE ITEM'S TEXT. Kept, it printed twice in the
                 # Markdown (`- •  G1 phase`, BIO11L ch10 p121) and split the item's bold run.
@@ -697,6 +784,18 @@ def node_from(block, book_base, chapter_num, path):
                     marks = [{**m, "from": max(0, m["from"] - cut), "to": m["to"] - cut}
                              for m in marks if m["to"] > cut]
                 item = {"body": body, "marks": marks, "body_md": ct.to_body_md(body, marks)}
+                if it.get("print_lines"):
+                    item["_plines"] = it["print_lines"]     # dropped with `_lines`
+                # (only an item that is its whole layer block: a block cut into several items
+                # has rows for all of them)
+                if it.get("rows") and len(pieces_) == 1 and str(book_base).startswith("PHY"):
+                    item["_print_rows"] = it["rows"]     # popped by `_apply_line_geom`
+                # ...and a block cut into several items gives ALL its rows to its first: a
+                # question and its parts printed as one block (PHY11L ch13's 13.4 with (a)-(f))
+                # are one question, and its rows are its lines (`q_line_geom`)
+                elif (it.get("rows") and len(pieces_) > 1 and k_piece == 0
+                      and str(book_base).startswith("PHY")):
+                    item["_block_rows"] = it["rows"]
                 # The item's printed lines, for `_question_text` (and dropped once it has run):
                 # a question's sub-lines are lost once the body joins them with spaces.
                 raw = "".join(r.get("t") or "" for r in runs or [])
@@ -728,6 +827,17 @@ def node_from(block, book_base, chapter_num, path):
         if not body:
             body = (el.get("text") or "").strip()
         node["body"] = body
+        # THE CLASS 11 PHYSICS BOOKS SET `Example N.N` IN BOLD ITALIC (PHY11L, PHY11O; Class 12
+        # sets it bold upright). The slant is drawn by the text matrix -- the font is plain
+        # `Bookman,Bold`, its descriptor's ItalicAngle 0 -- so no run says italic; it is the
+        # book's design, applied where the label is already marked bold.
+        # (and its `Answer` label likewise: bold italic blue in both Class 11 books, where Class
+        # 12's `Solution` is bold upright)
+        _ex = re.match(r"Example\s+\d+\.\d+|Answer\b", body or "")
+        if (_ex and str(book_base).startswith("PHY11")
+                and any(m.get("b") and m["from"] <= 0 and m["to"] >= _ex.end() for m in marks or [])
+                and not any(m.get("i") and m["from"] <= 0 and m["to"] >= _ex.end() for m in marks or [])):
+            marks = list(marks) + [{"from": 0, "to": _ex.end(), "i": True}]
         if marks:
             node["marks"] = marks
         # AN EQUATION KEEPS ITS LaTeX. Only figures and tables carried A2S's `latex`, so
@@ -736,6 +846,10 @@ def node_from(block, book_base, chapter_num, path):
         # fraction and labelled arrow were gone. The body stays the readable flat form.
         if el.get("latex"):
             node["latex"] = el["latex"]
+            if el.get("eq_number"):
+                node["eq_number"] = el["eq_number"]
+                if el.get("eq_number_at") is not None:
+                    node["eq_number_at"] = el["eq_number_at"]
         node["body_md"] = ct.to_body_md(body, marks)
         node["sentences"] = ct.split_sentences(body)
         terms = ct.terms_in(body, marks)
@@ -785,7 +899,10 @@ def node_from(block, book_base, chapter_num, path):
         node["line_boxes"] = el["line_boxes"]
     node.update(_typography(el, node.get("body") or ""))
     # The printed lines, for line-by-line placement (`_apply_line_geom`, after the text passes).
-    if kind in ("para", "box") and not block.get("extra_boxes"):
+    # (and a QUESTION's, for its `q_line_geom`: PHY11L ch13's 13.4, 13.10 and 13.13 came in typed
+    # as questions and, with no rows, flowed -- 13.13's parts printed above Fig. 13.21, not under)
+    if (kind in ("para", "box") or (kind == "question" and str(book_base).startswith("PHY"))) \
+            and not block.get("extra_boxes"):
         rows = _print_rows(el)
         if rows:
             node["_print_rows"] = rows
@@ -796,7 +913,13 @@ def node_from(block, book_base, chapter_num, path):
         # something -- a line starting far right of the block's edge, not a hanging indent --
         # takes this, so every ordinary list keeps its marker-and-hang setting.
         rows = _print_rows(el)
-        if rows and max(r["bbox"][0] for r in rows) - min(r["bbox"][0] for r in rows) >= 0.15:
+        # ...and EVERY Physics list: flowed in the substitute face its lines broke where the
+        # book's do not -- PHY11L ch07 p013's Summary item 2 set `... Let F1, F2, ....Fn be the` /
+        # `individual forces ...` against the book's `... be the individual` / `forces due to`.
+        # Placed line by line, each line ends where the book's does; the measured boxes keep the
+        # number's margin and the hang, and a line that does not match leaves the item flowed.
+        if rows and (str(book_base).startswith("PHY")
+                     or max(r["bbox"][0] for r in rows) - min(r["bbox"][0] for r in rows) >= 0.15):
             node["_print_rows"] = rows
     elif kind == "para" and block.get("frag_rows"):
         node["_frag_rows"] = block["frag_rows"]
@@ -812,14 +935,60 @@ def node_from(block, book_base, chapter_num, path):
     # A numbered block's printed lines travel with it as far as the exercise split, so a
     # question can tell whether the book set its sub-parts on one line or one per line.
     # Removed again before the file is written (`_mark_inline_parts`).
-    if re.match(r"^\s*\d{1,2}[.)]\s", node.get("body") or ""):
+    # (Physics numbers its exercises `5.21`, chapter.question, with no stop after it: matched
+    # on `9.` alone, no Physics question carried its lines and every one set its parts one per
+    # line, the run-on ones too)
+    if re.match(r"^\s*(?:\d{1,2}[.)]|\d{1,2}\.\d{1,2})\s", node.get("body") or ""):
         pl = _printed_lines(el)
         if pl:
             node["print_lines"] = pl
+            node["print_pieces"] = _printed_pieces(el)
     # A3 groups blocks into passages by the number A2 gave them, so the number has to survive
     # into the tree or the passage join has nothing to match on.
     if el.get("a2_block_n") is not None:
         node["a2_block_n"] = el["a2_block_n"]
+    # text the book sets sideways (`extract_page_layout`, PHY12O's margin notes)
+    if node.get("kind") == "section" and _hang_pt(el):
+        node["hang_pt"] = _hang_pt(el)
+    if el.get("rotated"):
+        node["rotated"] = el["rotated"]
+        node.pop("_print_rows", None)
+        # ...each of its printed lines where it prints, in its own ink and size: PHY12L ch02
+        # p009's margin note is `Electric potential, equipotential surfaces:` (black, 9pt) and a
+        # URL in two blue 10pt lines; set as one run-on line it printed black over the book's
+        # three. (Lines of the layer, a tab's one line excepted.)
+        lbs = [ln for ln in el.get("line_boxes_pt") or []
+               if ln.get("bbox_pt") and (ln.get("text") or "").strip()]
+        # (the PDF's own sideways lines when the extractor kept them: the join left ch02 p025's
+        # note two line boxes for three lines, and `Interactive Java tutorial` was lost)
+        _rls = [s for s in el.get("rot_line_style") or [] if (s.get("text") or "").strip()]
+        if len(_rls) > len(lbs):
+            lbs = [{"bbox_pt": s["bbox_pt"], "text": s["text"]} for s in _rls]
+        pt, sh = el.get("bbox_pt"), el.get("bbox_sheet") or el.get("bbox")
+        if len(lbs) >= 2 and pt and sh and pt[2] > pt[0] and pt[3] > pt[1]:
+            sx = (sh[2] - sh[0]) / (pt[2] - pt[0])
+            sy = (sh[3] - sh[1]) / (pt[3] - pt[1])
+            runs = [r for r in el.get("runs") or [] if (r.get("t") or "").strip()]
+            out = []
+            # (reading order: a top-to-bottom note reads its RIGHTMOST line first)
+            for ln in sorted(lbs, key=lambda ln: -ln["bbox_pt"][0] if el["rotated"] == "down"
+                             else ln["bbox_pt"][0]):
+                b_ = ln["bbox_pt"]
+                t_ = ln["text"].strip()
+                r_ = next((r for r in runs if r["t"].strip() and (r["t"].strip() in t_ or t_ in r["t"])),
+                          None)
+                # (the layer's own style of the line, by its box, before a run's)
+                st_ = min((s for s in el.get("rot_line_style") or []
+                           if abs((s["bbox_pt"][0] + s["bbox_pt"][2]) / 2 - (b_[0] + b_[2]) / 2) < 4),
+                          key=lambda s: abs((s["bbox_pt"][0] + s["bbox_pt"][2]) / 2 - (b_[0] + b_[2]) / 2),
+                          default=None)
+                if st_:
+                    r_ = st_
+                out.append({"text": t_,
+                            "bbox": [round(sh[0] + (b_[0] - pt[0]) * sx, 4), round(sh[1] + (b_[1] - pt[1]) * sy, 4),
+                                     round(sh[0] + (b_[2] - pt[0]) * sx, 4), round(sh[1] + (b_[3] - pt[1]) * sy, 4)],
+                            **({"ink": r_.get("color"), "size_pt": r_.get("size")} if r_ else {})})
+            node["rot_lines"] = out
     return node
 
 
@@ -834,6 +1003,19 @@ def _printed_lines(el):
         else:
             rows.append([ln["bbox_pt"][3], [ln["text"]]])
     return [" ".join(t).strip() for _y, t in rows]
+
+
+def _printed_pieces(el):
+    """`_printed_lines`, each line kept as its separate pieces left to right -- `Hormones` and
+    `Target gland` are two column heads on one baseline, not one heading."""
+    rows = []
+    for ln in sorted(el.get("line_boxes_pt") or [],
+                     key=lambda ln: (ln["bbox_pt"][3], ln["bbox_pt"][0])):
+        if rows and abs(ln["bbox_pt"][3] - rows[-1][0]) < 2.0:
+            rows[-1][1].append(ln["text"].strip())
+        else:
+            rows.append([ln["bbox_pt"][3], [ln["text"].strip()]])
+    return [[t for t in ts if t] for _y, ts in rows]
 
 
 def _print_rows(el):
@@ -867,6 +1049,17 @@ def _print_rows(el):
             b = ln["bbox_pt"]
             if parts and b[0] - parts[-1]["pt"][2] < 6.0:
                 q = parts[-1]
+                # A PIECE INSIDE ANOTHER'S SPAN goes in where it prints: PHY12L ch03 p007's
+                # radical `sqrt(k_B T/M)` is the piece `k T M , where kB ...` with `B` and `/`
+                # set over it; added at its end (`... BoltzmannB/`) the row's letters no longer
+                # opened as the text's (`kBTM`) and the paragraph lost its line placement
+                if b[2] < q["pt"][2] - 1.0 and b[0] > q["pt"][0] and len(q["text"]) > 1:
+                    at_ = round((b[0] - q["pt"][0]) / max(q["pt"][2] - q["pt"][0], 1e-6)
+                                * len(q["text"]))
+                    at_ = max(1, min(len(q["text"]), at_))
+                    q["text"] = q["text"][:at_] + ln["text"] + q["text"][at_:]
+                    q["pt"] = [q["pt"][0], min(q["pt"][1], b[1]), q["pt"][2], max(q["pt"][3], b[3])]
+                    continue
                 q["pt"] = [min(q["pt"][0], b[0]), min(q["pt"][1], b[1]),
                            max(q["pt"][2], b[2]), max(q["pt"][3], b[3])]
                 q["text"] += ln["text"] if b[0] - q["pt"][2] < 0.5 else " " + ln["text"]
@@ -885,7 +1078,9 @@ def _print_rows(el):
 # reaches the text layer as `à` where A2 writes `→`, and A2 writes `10⁶` where the layer has the
 # 6 as a separate piece (BIO12L ch05 p090, p095, p105 -- each block lost its line placement,
 # flowed, and printed shrunk).
-_NOT_LETTER = set("àÀ⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉")
+_NOT_LETTER = set("àÀ⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉ºª")
+# (`º` is the Symbol font's `≡` -- PHY12L ch04 p006's `ω º 1/ν` -- and NFKC makes it an `o`
+# the agent's `≡` never has: the paragraph beside Figure 4.6 lost its lines)
 
 
 def _is_letter(ch):
@@ -897,8 +1092,20 @@ def _is_letter(ch):
 
 def _fold(ch):
     """`₂` and `²` match the `2` the text layer prints: `CO₂` in the body is `CO2` on the page
-    line, and the mismatch left BIO11L ch09 p105's paragraph unplaced, flowed across Table 9.1."""
-    return unicodedata.normalize("NFKC", ch).lower()[:1] or ch.lower()
+    line, and the mismatch left BIO11L ch09 p105's paragraph unplaced, flowed across Table 9.1.
+    ...and a Greek letter matches the Symbol font's Latin the layer may print for it: PHY12L ch04
+    p006's `T = 2π/ω ≡ 1/ν` is `T= 2p/ w º 1/n` on the page line, and the paragraph beside
+    Figure 4.6 flowed full width over the figure's caption."""
+    return (unicodedata.normalize("NFKC", ch).lower()[:1] or ch.lower()).translate(_GREEK_LATIN)
+
+
+_GREEK_LATIN = str.maketrans("αβγδεζηθικλμνξπρστυφχψω", "abgdezhqiklmnxprstufcyw")
+# lower-case Greek LaTeX commands as the letter `_fold` gives their glyph
+_GREEK_CMD = {"alpha": "a", "beta": "b", "gamma": "g", "delta": "d", "epsilon": "e",
+              "varepsilon": "e", "zeta": "z", "eta": "h", "theta": "q", "vartheta": "q",
+              "iota": "i", "kappa": "k", "lambda": "l", "mu": "m", "nu": "n", "xi": "x",
+              "pi": "p", "rho": "r", "sigma": "s", "tau": "t", "upsilon": "u", "phi": "f",
+              "varphi": "f", "chi": "c", "psi": "y", "omega": "w"}
 
 
 def _letters(s):
@@ -906,6 +1113,65 @@ def _letters(s):
 
 
 def _line_geom(rows, body):
+    """`_line_geom_raw`, with a row that the text breaks before its first letter starting AT
+    the break: PHY12L ch02 p017's Example 2.6 prints `= 6 × 10^-6 C m` as a line of its own,
+    and matched on its only letters (`C m`) the row started there -- `= 6 × 10^-6` stayed on
+    the line above and ran it past the measure."""
+    g = _line_geom_raw(rows, body)
+    # (never inside inline maths: PHY12L ch03 p007's row piece `k_B T/M, where ...` started in
+    # `$\sqrt{k_B T/M}$`, and the split maths printed as raw LaTeX -- it starts at the `$`)
+    if g and "$" in (body or ""):
+        spans_ = [(m.start(), m.end()) for m in re.finditer(r"\$[^$]+\$", body)]
+        for x in g:
+            f = x.get("from")
+            if isinstance(f, int):
+                for s_, e_ in spans_:
+                    if s_ < f < e_:
+                        x["from"] = s_
+                        break
+        # ...AND A FORMULA SET IN ITS LINE IS NOT A LINE OF ITS OWN. PHY12L ch07 p016's `(b)
+        # Phase difference, phi = tan^-1 (X_C - X_L)/R` is one printed line, but its formula's
+        # layer pieces (the numerator on the line's row, the `R` under it) came as pieces of
+        # their own starting at the `$`: the words were justified across to the formula and the
+        # formula was squeezed into the numerator's sliver, under the line. A piece starting at
+        # a formula, on its predecessor's row or at its predecessor's start, joins it.
+        starts_ = {s_ for s_, _e in spans_}
+        out_, last_f = [], None
+        for x in g:
+            f = x.get("from")
+            if (out_ and isinstance(f, int) and f in starts_
+                    and (x.get("row") == out_[-1].get("row") or f == last_f)
+                    and x.get("bbox") and out_[-1].get("bbox")):
+                p_ = out_[-1]
+                p_["bbox"] = [min(p_["bbox"][0], x["bbox"][0]), min(p_["bbox"][1], x["bbox"][1]),
+                              max(p_["bbox"][2], x["bbox"][2]), max(p_["bbox"][3], x["bbox"][3])]
+                p_["solo"] = bool(p_.get("solo")) and bool(x.get("solo"))
+                last_f = f
+                continue
+            out_.append(x)
+            last_f = f
+        g = out_
+    if g:
+        for i in range(1, len(g)):
+            f, p_ = g[i].get("from"), g[i - 1].get("from")
+            if not isinstance(f, int) or not isinstance(p_, int) or f <= p_:
+                continue
+            nl = body.rfind(chr(10), p_, f)
+            if nl >= 0 and nl + 1 < f and not _letters(body[nl + 1:f]):
+                g[i]["from"] = nl + 1
+                continue
+            # (the break is often gone by now -- the text joined with spaces: a row the book
+            # OPENS with an operator before its first letter starts at that operator)
+            rt = next((r.get("text") or "" for r in rows or [] if r.get("row") == g[i].get("row")), "")
+            pre = re.split(r"[^\W\d_]", rt.strip(), maxsplit=1)[0].strip()
+            if pre and pre[0] in "=≈+×<>":
+                k = body.rfind(pre[0], p_ + 1, f)
+                if k > p_ and not _letters(re.sub(r"\\[A-Za-z]+", "", body[k:f])):
+                    g[i]["from"] = k
+    return g
+
+
+def _line_geom_raw(rows, body):
     """Each printed piece of a block: its measured box and where it starts in `body`.
 
     A paragraph set around a figure is not a rectangle. BIO11L ch02 p014 prints the Mycoplasma
@@ -928,6 +1194,52 @@ def _line_geom(rows, body):
     # A piece that is only a script's digits (`6` of `10⁶`, set a little above its line) is not
     # a printed line of its own.
     rows = [r for r in (rows or []) if not re.fullmatch(r"\s*\d{1,3}\s*", r.get("text") or "")]
+    # (the Symbol font's bullet comes through the layer as `·`; the text writes `•` -- PHY12L ch11
+    # p009's bullet rows matched nothing and the items lost their lines)
+    if "•" in (body or ""):
+        rows = [dict(r, text=(r.get("text") or "").replace("·", "•")) for r in rows]
+    # ...and a bullet the text does not carry is the render's marker, not a line: PHY12L ch11
+    # p009's two items in one box carry a `·` row each, unfindable in the items' joined text
+    else:
+        rows = [r for r in rows if not re.fullmatch(r"\s*[·•●▪]\s*", r.get("text") or "")]
+    # ...nor a piece that is only ACCENTS: the hats of PHY11L ch06 p012's `î × ĵ` print above
+    # their letters as pieces of their own (`ˆ ˆ`), and with nothing to find them by the whole
+    # paragraph flowed -- six lines for the book's eight, and the equation under it stood apart.
+    rows = [r for r in rows if not (
+        (r.get("text") or "").strip()
+        and all(unicodedata.category(ch) in ("Sk", "Mn", "Zs") or ch in "→⃗^~"
+                for ch in (r.get("text") or "")))]
+    # ...nor a formula's RAISED PIECE inside another row's band: PHY12L ch07 p003's footnote
+    # sets `1/T int_0^T` inline, and the `1 ∫ T` over the line came as a row of its own -- by its
+    # one letter `T` it was taken for the footnote's first line, and the line was set from
+    # `he average ...` with `* T` at its right. A piece of two letters or fewer whose height lies
+    # mostly within another row's lettered line is part of that line.
+    def _band_inside(r):
+        b = r.get("bbox")
+        if not b or len(_letters(r.get("text"))) > 2:
+            return False
+        for q in rows:
+            qb = q.get("bbox")
+            if q is r or not qb or q.get("row") == r.get("row") or len(_letters(q.get("text"))) < 8:
+                continue
+            ov = min(b[3], qb[3]) - max(b[1], qb[1])
+            if ov > 0.5 * (qb[3] - qb[1]):
+                return True
+        return False
+    if rows and any(_band_inside(r) for r in rows):
+        rows = [r for r in rows if not _band_inside(r)]
+    # ...and a MIDDLE row of a formula's denominators: PHY12L ch10 p018's Summary item 5 stacks
+    # `±λ/a, ±2λ/a` in its line, and the two `a`s came as a row of their own between that line
+    # and the next -- by one letter it took a line, and the list lost its line placement. A row
+    # (not the first or last) of at most two letters, in a text with inline maths, is dropped.
+    if rows and "$" in (body or ""):
+        _rl = collections.defaultdict(str)
+        for r in rows:
+            _rl[r.get("row")] += _letters(r.get("text"))
+        _ord = sorted(k for k in _rl if k is not None)
+        _mid = {k for k in _ord[1:-1] if 0 < len(_rl[k]) <= 2}
+        if _mid:
+            rows = [r for r in rows if r.get("row") not in _mid]
     if not rows or len(rows) < 2 or not body:
         return None
     # A PRINTED LINE WITH NO LETTERS -- `11.5).` closing `... electron flow (Figure` on BIO11L
@@ -939,14 +1251,29 @@ def _line_geom(rows, body):
         keep = [r for r in rows if _letters(r["text"])]
         if not keep:
             return None
-        geom = (_line_geom(keep, body) if len(keep) > 1 else
+        # (RAW: paired one for one with `keep` below, and the wrapper may join a row piece into
+        # its neighbour -- PHY12L ch07 p020's summary item 1, `=vR. The current ...` joined to
+        # its line, shifted every later row and the item lost its lines. The caller's wrapper
+        # sees the whole result.)
+        geom = (_line_geom_raw(keep, body) if len(keep) > 1 else
                 [{"from": 0, "row": keep[0]["row"], "solo": keep[0]["solo"],
                   "hyphen": keep[0]["text"].rstrip().endswith("-"), "bbox": list(keep[0]["bbox"])}])
         if not geom:
             return None
+        # (formula rows set apart are no row of `keep`: paired one for one, they shifted every
+        # later row onto the wrong measured line; they go back in by position at the end)
+        apart = [g for g in geom if g.get("align") == "center"]
+        geom = [g for g in geom if g.get("align") != "center"]
         placed = dict(zip((id(r) for r in keep), geom))
         nb = unicodedata.normalize("NFKC", body)
         nb = nb if len(nb) == len(body) else body
+        # found ignoring spaces and the dash's form: PHY11L ch08 p006's row `= [(1078 × 0.5)/(9.4
+        # × 109 × 1.26 × 10-3)]` is A2's `... × 10⁻³)]` (NFKC gives `−`, the layer prints `-`), was
+        # not found, and the whole worked answer lost its lines and flowed as one paragraph
+        def _sq(s):
+            return re.sub(r"[‐-‒–—−-]", "-", s)
+        sq_idx = [i for i, ch in enumerate(nb) if not ch.isspace()]
+        sq = _sq("".join(nb[i] for i in sq_idx))
         out, lo = [], 0
         for k, r in enumerate(rows):
             if id(r) in placed:
@@ -956,12 +1283,56 @@ def _line_geom(rows, body):
             nxt = next((placed[id(q)]["from"] for q in rows[k + 1:] if id(q) in placed), len(body))
             at = nb.find(r["text"].strip(), lo, nxt)
             if at < 0:
+                probe = _sq(re.sub(r"\s+", "", unicodedata.normalize("NFKC", r["text"])))
+                s0 = next((j for j, i in enumerate(sq_idx) if i >= lo), len(sq_idx))
+                s1 = next((j for j, i in enumerate(sq_idx) if i >= nxt), len(sq_idx))
+                hit = sq.find(probe, s0, s1) if probe else -1
+                at = sq_idx[hit] if hit >= 0 else -1
+            # (a bare piece LEFT OF ITS ROW'S PLACED TEXT, where that text opens with it, is its
+            # own piece: a Summary item's `1.` hangs left of `The basic property ...`, which was
+            # placed from the item's first character -- the number skipped, it printed inline at
+            # the text's indent instead of hanging, PHY11L ch09 p016)
+            if at < 0:
+                tt = r["text"].strip()
+                q = next((placed[id(q_)] for q_ in rows if id(q_) in placed
+                          and q_.get("row") == r.get("row") and q_["bbox"][0] > r["bbox"][0]), None)
+                if q is not None and tt and nb.startswith(tt, q["from"]):
+                    at = q["from"]
+                    nf = at + len(tt)
+                    while nf < len(nb) and nb[nf].isspace():
+                        nf += 1
+                    q["from"] = nf
+            # (a bare piece ON A PLACED NEIGHBOUR'S ROW is already in that neighbour's words:
+            # PHY11L ch08 p006 prints `Y`, `=`, `9.4 × 109 N m–2.` as three pieces of one row; the
+            # third's start took the `=`, and the lone `=` sank the whole worked answer)
+            if at < 0 and any(id(q) in placed and q.get("row") == r.get("row") for q in rows):
+                continue
+            # (a bare piece AFTER the block's last lettered line is the next block's: PHY12L ch11
+            # p009's first bullet item carried the second item's bullet `·` as its last row, and
+            # unfound in its text it sank the item's line placement)
+            if at < 0 and not any(id(q) in placed for q in rows[k + 1:]):
+                continue
+            if at < 0:
                 return None
             out.append({"from": at, "row": r["row"], "solo": r["solo"], "hyphen": False,
                         "bbox": list(r["bbox"])})
             lo = at + 1
-        return out
-    letters = [(i, _fold(ch)) for i, ch in enumerate(body) if _is_letter(ch)]
+        return sorted(out + apart, key=lambda g: g["from"]) if apart else out
+    # (never a LaTeX command's name: PHY12L ch03 p007's `$\sqrt{k_B T/M}$` gave the text `sqrt`
+    # letters the printed line has not got, and the paragraph lost its line placement)
+    _cmd = {i for m in re.finditer(r"\\[A-Za-z]+", body) for i in range(m.start(), m.end())}
+    # (...but a lower-case GREEK command is its letter: PHY12L ch05 p010's `$... = \mu_0 q_m$`
+    # is `µ0qm` on the page line, and without its `m` the Example 5.4 solution lost its lines)
+    _gk = {m.start(): _GREEK_CMD[m.group(1)] for m in re.finditer(r"\\([a-z]+)", body)
+           if m.group(1) in _GREEK_CMD}
+    # (...and a FUNCTION NAME prints its letters: PHY12L ch07 p020's summary item 1 sets
+    # `$v = v_m \sin \omega t$`, the page line has `sin`, and without it the item lost its lines
+    # -- flowed, it broke `cur-rent` where the book breaks `drives a / current`)
+    _fn = [(m.start(1) + k, ch) for m in re.finditer(
+        r"\\(sinh|cosh|tanh|sin|cos|tan|cot|sec|csc|log|ln|exp|lim|max|min|det)(?![A-Za-z])", body)
+        for k, ch in enumerate(m.group(1))]
+    letters = sorted([(i, _fold(ch)) for i, ch in enumerate(body) if _is_letter(ch) and i not in _cmd]
+                     + list(_gk.items()) + _fn)
     flat = "".join(ch for _i, ch in letters)
     want = [_letters(r["text"]) for r in rows]
     if any(not w for w in want):
@@ -977,6 +1348,17 @@ def _line_geom(rows, body):
         while 0 <= at <= expect + 60:
             hits.append(at)
             at = flat.find(probe, at + 1)
+        # (a line OPENING on maths may have lost a script there: the same item's second line
+        # reads `=vR. The current ...` on the page, the `m` of v_m apart, and its first letters
+        # were nowhere in the text -- retried past its first one to three letters)
+        for skip in (1, 2, 3):
+            if hits or len(w) < skip + 10:
+                break
+            probe2 = w[skip:skip + 16]
+            at = flat.find(probe2, max(starts[-1] + 1, expect - 60))
+            while 0 <= at <= expect + 60 + skip:
+                hits.append(max(starts[-1] + 1, at - skip - 1))
+                at = flat.find(probe2, at + 1)
         if not hits:
             return None
         at = min(hits, key=lambda h: abs(h - expect))
@@ -984,20 +1366,62 @@ def _line_geom(rows, body):
         expect = at + len(w)
     # Every piece must carry the letters the book printed there, give or take a hyphen
     # rejoined or a symbol the agent wrote differently.
+    long_tail = False
+    wide_rows = set()                       # rows that carry words the layer set apart
     for k, w in enumerate(want):
         end = starts[k + 1] if k + 1 < len(starts) else len(flat)
         got = end - starts[k]
+        # (the LAST row may hold the words the layer set as pieces of their own: PHY11L ch09
+        # p012's paragraph ends `constant between 0` in its block, `°C and 37 °C.` apart, and
+        # the 5 letters over sank the placement -- the paragraph reflowed with new hyphens)
+        if (k == len(want) - 1 and got > len(w)
+                and got - len(w) <= max(12, 0.6 * len(w))):
+            long_tail = True
+            continue
+        # (a row holding INLINE MATHS may carry, besides the formula's own letters, the words the
+        # layer set beside it as a piece of their own: PHY12L ch11 p015's point 6 row is `The
+        # wavelength ... given by` on the layer, `λ = h/p has physical` apart -- the item lost
+        # its lines for the 14 letters over)
+        slack = 0
+        if "$" in body and got > len(w):
+            p0 = letters[starts[k]][0] if starts[k] < len(letters) else len(body)
+            p1 = letters[end - 1][0] + 1 if 0 < end <= len(letters) else len(body)
+            if "$" in body[p0:p1]:
+                slack = 16 + sum(len(_letters(re.sub(r"\\[A-Za-z]+", "", m_.group(0))))
+                                 for m_ in re.finditer(r"\$[^$]*\$", body[p0:p1]))
         if abs(got - len(w)) > max(4, 0.12 * len(w)):
-            return None
+            if not (0 < got - len(w) <= slack):
+                return None
+            wide_rows.add(k)
     out = []
     for k, (r, at) in enumerate(zip(rows, starts)):
         start = letters[at][0] if k else 0
+        first_letter = start
         # A line opens with the bracket or quote the book printed there, not with its first
         # letter: `(Figure 2.1)`, `(1898)`, `"virus"` began on the next line in the book and
         # left their `(` / `"` dangling at the end of the line above.
         # OPENING marks only: a `/` or `-` ending the line above stays there (`categories/`).
         while k and start > 0 and body[start - 1] in "([{“‘\"'":
             start -= 1
+        # ...and with ALL the non-letters it opens with: PHY11L ch06 p007's line `(3/2,1/2),
+        # (1/2,3/2) respectively. We take the` was found by its first letters (`respectively`),
+        # and its coordinates were set at the end of the line above, squeezed to fit.
+        # (letters only: `×` and `÷` sit inside À-ɏ, so PHY11L ch08 p006's row `= (9.4 × 104 N/
+        # 0.05 m2)` counted its lead as `= (9.4 ` and printed `= (9.` at the end of the line above)
+        lead_ = re.match(r"[^A-Za-zÀ-ÖØ-öø-ɏͰ-Ͽ]*", r["text"] or "").group(0)
+        need = len(re.sub(r"\s+", "", lead_))
+        # (counted back from the FIRST LETTER, not from where the bracket rule above already
+        # moved the start: PHY12L ch05 p009's `(b) Wrong ...` took its `(` twice -- once there,
+        # once here -- and the extra mark was the line above's closing `.`, `?`, or the `4` of
+        # `Example 5.4`, printed at the head of every item)
+        if k and need and first_letter > 0:
+            j, got_ = first_letter, 0
+            while j > 0 and got_ < need and not _is_letter(body[j - 1]):
+                j -= 1
+                if not body[j].isspace():
+                    got_ += 1
+            if got_ == need:
+                start = min(start, j)
         # ...and so does a SYMBOL printed in the gap before a piece. The book draws `♂`, `♀`,
         # `⚥` as glyphs outside the text layer's line pieces (BIO11L ch05 p067), so a piece
         # starts at `for male` and the slice before it ends `... ovary, ♂ ` -- the symbol
@@ -1010,7 +1434,11 @@ def _line_geom(rows, body):
             while j > 0 and body[j - 1].isspace():
                 j -= 1
             i = j
-            while i > 0 and unicodedata.category(body[i - 1]).startswith("S"):
+            # (never the `$` of inline maths -- category Sc, but no glyph: PHY12L ch08 p006's
+            # last line `B_y as follows:` opens with `$B_y$`, and its box was reached back to
+            # the margin, printing it inside Figure 8.3 beside the column)
+            while (i > 0 and body[i - 1] != "$"
+                   and unicodedata.category(body[i - 1]).startswith("S")):
                 i -= 1
             if i < j and (i == 0 or body[i - 1].isspace()):
                 start = i
@@ -1021,10 +1449,208 @@ def _line_geom(rows, body):
                     bbox[0] = round(min(x["bbox"][0] for x in rows), 4)
         out.append({"from": start, "row": r["row"], "solo": r["solo"],
                     "hyphen": r["text"].rstrip().endswith("-"), "bbox": bbox})
+    # (the last row holding words set apart reaches the paragraph's right edge, where they print)
+    # ...unless what is left over is a FORMULA, set on a line of its own: PHY11L ch10 p021's
+    # Points to Ponder item 5 ends `differs in the origin :` and the layer keeps `TC = T – 273.15`
+    # apart; given to the last row, the two were squeezed onto one line. The formula takes a row
+    # of its own under it, centred, as the book prints it.
+    # (the rows' common measure, for formula rows set apart)
+    mx0 = round(min(x["bbox"][0] for x in rows), 4)
+    mx1 = round(max(x["bbox"][2] for x in rows), 4)
+
+    def _tail_after(k):
+        """Where row k's own words end in `body` (past its closing punctuation)."""
+        li = starts[k] + len(want[k])
+        if li >= len(letters):
+            return len(body)
+        e = letters[li - 1][0] + 1
+        while e < len(body) and not body[e].isspace() and not _is_letter(body[e]):
+            e += 1
+        # (and a lone closing mark after a space -- `differs in the origin :` -- is the row's)
+        m_ = re.match(r"\s+[:;,.]+(?=\s|$)", body[e:])
+        if m_:
+            e += m_.end()
+        return e
+
+    # A FORMULA SET ON A LINE OF ITS OWN, which the layer keeps apart from the row above it, is
+    # its own row in the gap the book leaves for it, centred: PHY11L ch10 p020's Points to Ponder
+    # item 5 ends `differs in the origin :`, then `TC = T – 273.15` alone (item 3 likewise with
+    # `tF = (9/5) tC + 32`); counted into the row above, both were squeezed onto that one line.
+    extra = []
+    for k in range(len(out)):
+        e = _tail_after(k)
+        nxt_from = out[k + 1]["from"] if k + 1 < len(out) else len(body)
+        # (never past the NEXT ITEM'S NUMBER: the list's `4.`, `6.` are placed after this, and
+        # the formula row took them -- `tF = (9/5) tC + 32 4.`)
+        m_ = re.search(r"\s(?:\d{1,2}\.|\((?:[a-h]|i{1,3}|iv|vi{0,3})\))(?=\s)", body[e:nxt_from])
+        if m_:
+            nxt_from = e + m_.start()
+        tail = body[e:nxt_from].strip()
+        if "=" not in tail or len(tail) < 3:
+            continue
+        # (never INLINE maths of the sentence: PHY12L ch10 p012's `... region when xd/D = nλ.
+        # That is,` sets its stacked xd/D in the line -- the layer keeps `D` and `= nλ. That is,`
+        # apart, and taken for a formula row of its own they broke the paragraph's lines)
+        if "$" in body[max(0, e - 40):nxt_from]:
+            continue
+        lb = out[k]["bbox"]
+        h = lb[3] - lb[1]
+        below_top = out[k + 1]["bbox"][1] if k + 1 < len(out) else None
+        if below_top is not None and below_top - lb[3] < 1.0 * h:
+            continue                          # no room: the book ran it on (the row keeps it)
+        t0 = e
+        while t0 < nxt_from and body[t0].isspace():
+            t0 += 1
+        extra.append((k, {"from": t0, "row": out[k]["row"] + 0.5, "solo": True, "hyphen": False,
+                          "align": "center",
+                          "bbox": [mx0, round(lb[3] + 0.3 * h, 4), mx1, round(lb[3] + 1.3 * h, 4)]}))
+    for k, piece in reversed(extra):
+        out.insert(k + 1, piece)
+    if long_tail and out and not (extra and extra[-1][0] == len(starts) - 1):
+        out[-1]["bbox"][2] = mx1
+    # (...and such a row reaches the measure, where those words print)
+    for k in wide_rows:
+        rw = rows[k].get("row")
+        cands = [g for g in out if g.get("row") == rw and not g.get("align")]
+        if cands:
+            cands[-1]["bbox"][2] = max(cands[-1]["bbox"][2], mx1)
     return out
 
 
-def _apply_line_geom(tree):
+def _rows_hold(rows, text):
+    """Whether the measured rows print the words of `text` (physics guard for `_line_geom`).
+
+    Inline maths is missing from the layer's rows (`T = t/n` prints its fraction on lines of its
+    own), so A2's sentence holds words the rows do not: its line offsets slid and PHY11L ch01
+    p005's two-line `or 2.0000 as required. Similarly, in T = t/n, n is an exact number.` was set
+    as one line running across both columns. Such a piece flows in its box instead."""
+    have = set(re.findall(r"[A-Za-z]{2,}", " ".join(str(r.get("text") or "") for r in rows or [])))
+    # (never a LaTeX command's name: `\int`, `\mathbf`, `\Delta` of PHY12L ch05 p010's integrals
+    # are no words the page prints)
+    want = re.findall(r"[A-Za-z]{2,}", re.sub(r"\\[A-Za-z]+", " ", text or ""))
+    if not want or sum(w in have for w in want) >= 0.97 * len(want):
+        return True
+    # ...but the few words AFTER the last inline formula may be the layer's piece beside it:
+    # PHY12L ch10 p012's `... region when xd/D = nλ. That is,` keeps `= nλ. That is,` apart
+    # from the paragraph, and for its `That is` the paragraph lost its two lines
+    if "$" in (text or ""):
+        cut = (text or "").rstrip().rfind("$")
+        head = re.findall(r"[A-Za-z]{2,}", re.sub(r"\$[^$]*\$|\\[A-Za-z]+", " ", text[:cut + 1]))
+        tail = re.findall(r"[A-Za-z]{2,}", text[cut + 1:])
+        return (bool(head) and len(tail) <= 4
+                and sum(w in have for w in head) >= 0.97 * len(head))
+    return False
+
+
+def _class11_label_italics(tree):
+    """`Example N.N` and `Answer` bold italic in the Class 11 Physics books WHEREVER they fall
+    (see `node_from`, which italicises them only at the start of a block): PHY11L ch12 p004's
+    `Answer For a given mass of water molecules ...` runs on in its Example's paragraph, at
+    offset 137, and printed bold upright."""
+    for n in _walk_nodes(tree):
+        # ...and an `Answer` read as a HEADING of its own (PHY11L ch13 p007, over its (a) and
+        # (b)): its italic goes in the title's marks
+        if n.get("kind") == "section" and re.fullmatch(
+                r"\s*(?:Example\s+\d+\.\d+|Answer)\s*:?\s*", n.get("title") or ""):
+            tm = n.get("title_marks") or []
+            if not any(m.get("i") for m in tm):
+                n["title_marks"] = tm + [{"from": 0, "to": len(n["title"].rstrip()), "i": True}]
+            continue
+        body, marks = n.get("body") or "", n.get("marks") or []
+        add = []
+        for m in marks:
+            if not m.get("b"):
+                continue
+            seg = body[m["from"]:m["to"]]
+            if not re.fullmatch(r"\s*(?:Example\s+\d+\.\d+|Answer)\s*:?\s*", seg):
+                continue
+            if not any(x.get("i") and x["from"] <= m["from"] and x["to"] >= m["to"] for x in marks):
+                add.append({"from": m["from"], "to": m["to"], "i": True})
+        if add:
+            n["marks"] = marks + add
+            if "body_md" in n:
+                n["body_md"] = ct.to_body_md(body, n["marks"])
+
+
+_CAP_LABEL = re.compile(r"^(?:Fig\.?\s*\d+\.\d+(?:\s*\([a-z]\))?|Table\s+\d+\.\d+)")
+
+
+def _caption_label_ink(tree):
+    """A caption label printed in the chapter's label ink, where its own run lost it. PHY11L
+    ch13 p263's Fig. 13.6 captions a boxed TABLE; its caption came from one bold run, and
+    `Fig. 13.6` printed black where every other label in the chapter is the book's cyan. The
+    ink is the one most of the chapter's labels carry, never a guess."""
+    import collections
+    inks = collections.Counter()
+    nodes = [n for n in _walk_nodes(tree) if n.get("caption")]
+    for n in nodes:
+        m = _CAP_LABEL.match(n["caption"])
+        if m:
+            for mk in n.get("caption_marks") or []:
+                if mk.get("color") and mk["from"] <= 0 and mk["to"] >= m.end():
+                    inks[mk["color"]] += 1
+    if not inks:
+        return
+    ink, k = inks.most_common(1)[0]
+    if k < 3:
+        return
+    for n in nodes:
+        m = _CAP_LABEL.match(n["caption"])
+        if not m or (n.get("caption_ink") or "").lower() == ink.lower():
+            continue
+        if any(mk.get("color") and mk["from"] <= 0 and mk["to"] >= m.end()
+               for mk in n.get("caption_marks") or []):
+            continue
+        n["caption_marks"] = list(n.get("caption_marks") or []) + [
+            {"from": 0, "to": m.end(), "color": ink}]
+
+
+def _q_full_text(n):
+    """A question as ONE text, number first, then its stem and its parts, single-spaced -- the
+    text `q_line_geom` indexes (`render_exact._q_full_text` forms the same)."""
+    num = (n.get("number") or "").strip()
+    text = (num + " ") if num else ""
+    # (never a part printed on ANOTHER page: PHY12L ch05 5.6's (a)/(b) print on p018, and with
+    # them the stem's three lines on p017 matched nothing -- 5.6 flowed, its number inline)
+    own = n.get("page_file")
+    for t in [n.get("body") or ""] + [p.get("body") or "" for p in n.get("parts") or []
+                                       if not (p.get("page_file") and own and p["page_file"] != own)]:
+        if not t:
+            continue
+        if text and not text.endswith(" "):
+            text += " "
+        text += t
+    return text
+
+
+def _late_question_lines(tree):
+    """`q_line_geom` for a question cut from a list whose items carried no rows of their own
+    (PHY11L ch13's 13.4, 13.10, 13.13): the list's rows that stand in the question's measured
+    box are its lines. Run after `_finalise_for_consumers` has measured each question's box."""
+    for n in _walk_nodes(tree):
+        src = n.pop("_q_rows_src", None)
+        if n.get("kind") != "question" or not src or n.get("q_line_geom"):
+            continue
+        bxs = n.get("boxes") or []
+        if len(bxs) != 1 or not bxs[0].get("bbox"):
+            continue
+        if any(p.get("page_file") not in (None, n.get("page_file")) for p in n.get("parts") or []):
+            continue
+        q = bxs[0]["bbox"]
+        rows = [r for r in src if r.get("bbox")
+                and q[0] - 0.01 <= (r["bbox"][0] + r["bbox"][2]) / 2 <= q[2] + 0.01
+                and q[1] - 0.004 <= (r["bbox"][1] + r["bbox"][3]) / 2 <= q[3] + 0.004]
+        if len(rows) < 2:
+            continue
+        order = {k: i for i, k in enumerate(sorted({r["row"] for r in rows}))}
+        rows = [dict(r, row=order[r["row"]]) for r in rows]
+        qt = _q_full_text(n)
+        g = _line_geom(rows, qt)
+        if g and _rows_hold(rows, qt):
+            n["q_line_geom"] = g
+
+
+def _apply_line_geom(tree, physics=False):
     """Turn each node's measured `_print_rows` into `line_geom` against its FINAL body.
 
     Run after every pass that edits text (`_clean_text` adds a sentence space, `_despace`
@@ -1039,10 +1665,67 @@ def _apply_line_geom(tree):
             cg = _line_geom(crows, n["caption"])
             if cg:
                 n["caption_line_geom"] = cg
+        # A LIST PRINTED ONE ITEM TO A BOX, each item at its own lines: PHY11L ch07 p013's Summary
+        # point 3 -- its stem and (a), (b), (c) in four boxes -- reflowed in the substitute face,
+        # and (b) ended `... is central and` / (c) `... semi-major axis` where the book breaks
+        # before `and` and `axis`. The item is drawn as `N. body`, so its lines are found in that.
+        its = n.get("items") or []
+        same = len(its) == len(n.get("boxes") or []) and not n.get("char_ranges")
+        # ...and SEVERAL ITEMS IN ONE BOX are one text: PHY12L ch11 p009's last two bullets came
+        # as one layer block (one box, two items), each item kept its own rows and the list
+        # none, so neither placement ran and both items reflowed. Their rows, pooled in order,
+        # are matched against the list's whole text.
+        if (physics and its and len(its) > 1 and len(n.get("boxes") or []) == 1
+                and not n.get("char_ranges") and not n.get("_print_rows")):
+            pool, seen_, r0 = [], set(), 0
+            for it in its:
+                ir = it.get("_print_rows") or []
+                if not ir:
+                    pool = []
+                    break
+                base_ = min(r.get("row", 0) for r in ir)
+                for r in ir:
+                    key_ = tuple(round(v, 4) for v in r.get("bbox") or [])
+                    if key_ in seen_:
+                        continue
+                    seen_.add(key_)
+                    pool.append(dict(r, row=r.get("row", 0) - base_ + r0))
+                r0 = 1 + max(r["row"] for r in pool) if pool else r0
+            if pool and len({r["row"] for r in pool}) >= 2:
+                lg = _line_geom(pool, n.get("body") or "")
+                if lg and _rows_hold(pool, n.get("body") or ""):
+                    n["line_geom"] = lg
+        for it in its:
+            irows = it.pop("_print_rows", None)
+            it.pop("_block_rows", None)
+            if not (physics and same and irows):
+                continue
+            text = (f"{it['number']}. " if it.get("number") else "") + (it.get("body") or "")
+            ig = _line_geom(irows, text)
+            if ig and _rows_hold(irows, text):
+                it["line_geom"] = ig
         rows = n.pop("_print_rows", None)
+        # A QUESTION'S PRINTED LINES, against its whole text (number, stem, parts): the render
+        # sets it line by line (`render_exact._as_lines`). Only one printed on one page, every
+        # part with it -- a part carried overleaf keeps the question flowed.
+        qrows = n.pop("_q_rows", None)
+        n.pop("_q_rows_srcs", None)
+        if physics and n.get("kind") == "question":
+            qrows = qrows or rows
+            pf_ = n.get("page_file")
+            # (a part carried overleaf is left out of the text, `_q_full_text`: PHY12L ch05 5.6)
+            if (qrows
+                    and len({(b or {}).get("page_file") for b in n.get("boxes") or []} - {None}) <= 1):
+                qt = _q_full_text(n)
+                qg = _line_geom(qrows, qt)
+                if qg and _rows_hold(qrows, qt):
+                    n["q_line_geom"] = qg
+            continue
         if (rows and n.get("kind") in ("para", "box", "list") and len(n.get("boxes") or []) == 1
                 and not n.get("char_ranges")):
             geom = _line_geom(rows, n.get("body") or "")
+            if geom and physics and not _rows_hold(rows, n.get("body") or ""):
+                geom = None
             if geom:
                 n["line_geom"] = geom
         # A PARAGRAPH ACROSS A PAGE BREAK, placed line by line on BOTH pages. Only its first
@@ -1053,7 +1736,9 @@ def _apply_line_geom(tree):
         rngs = n.get("char_ranges") or []
         if frows and len(frows) == len(rngs) == len(n.get("boxes") or []):
             body = n.get("body") or ""
-            fg = [(_line_geom(fr, body[r["from"]:min(r["to"], len(body))]) if fr else None)
+            fg = [(_line_geom(fr, body[r["from"]:min(r["to"], len(body))])
+                   if fr and (not physics or _rows_hold(fr, body[r["from"]:min(r["to"], len(body))]))
+                   else None)
                   for fr, r in zip(frows, rngs)]
             # A FRAGMENT OF ONE PRINTED LINE is that line, at its measured box. `the following
             # key events:` opens BIO11L ch10 p124; with no geometry (one row is not enough for
@@ -1126,6 +1811,13 @@ def _typography(el, body):
         out["print_bold"] = True
     if sizes:
         out["print_size_pt"] = sizes.most_common(1)[0][0]
+        # A SMALL-CAPS HEADING IS SET AT ITS CAPITALS' SIZE. Its small capitals are the most
+        # characters, so the modal size is theirs: PHY12L ch05's `5.2 THE BAR MAGNET` (16pt
+        # capitals, 11.2pt small capitals) measured 11.2pt and printed as small as a caption.
+        if el.get("role") in ("section_heading", "chapter_title") and len(sizes) > 1:
+            big = max(sizes)
+            if big > out["print_size_pt"] and sizes[big] >= 0.15 * sum(sizes.values()):
+                out["print_size_pt"] = big
     # THE FIRST-LINE INDENT, where the book set one: NCERT indents every paragraph but the first
     # after a heading (measured 18.5pt on BIO11L ch01 p004). The first line starting right of
     # every other line of the block is the indent; nothing is inferred for a one-line block.
@@ -1217,6 +1909,17 @@ def build_tree(blocks, book_base, chapter_num):
                           if r.get("sc"))
                 if _sc and _sc >= 0.5 * len(re.sub(r"\s", "", title)):
                     node["small_caps"] = True
+                # (...and when the small capitals were read on its FIRST word only: PHY12L ch03
+                # p015 draws `3.11 CELLS IN SERIES AND IN PARALLEL` four times over for weight,
+                # the copies split the words apart, and only `Cells` kept its small capitals --
+                # the rest came as plain capitals, `Cells IN SERIES AND IN PARALLEL`)
+                _tw = title.split()
+                if (_sc and not node.get("small_caps") and len(_tw) >= 2
+                        and _tw[0][:1].isupper() and not _tw[0].isupper()
+                        and all(w.isupper() for w in _tw[1:] if re.search(r"[A-Za-z]", w))):
+                    title = " ".join(w[:1] + w[1:].lower() for w in _tw)
+                    node["title"] = title
+                    node["small_caps"] = True
                 # The title is normalised (`Exercises`); Class 12 prints `EXERCISES` and
                 # `SUMMARY` in plain capitals, not small caps. What it printed is kept for
                 # the page render.
@@ -1237,6 +1940,8 @@ def build_tree(blocks, book_base, chapter_num):
                 # rendered as a single sheet with every section piled on top of the next.
                 node["pages"] = [b["page"]] if b["page"] is not None else []
                 node["page_file"] = b.get("page_file")
+                if _hang_pt(el):
+                    node["hang_pt"] = _hang_pt(el)
                 node["source"] = ("page_image" if b.get("source") in ("a2-agent", "a2s-agent")
                                   else "text_layer")
                 node["qa"] = "auto"
@@ -1297,7 +2002,8 @@ _Q_LINE = re.compile(r"(?:^|\n)\s*(\d{1,2})\.\s+")
 _Q_SPLIT = re.compile(r"(?:(?<=^)|(?<=[.?!]\s))\s*(\d{1,2})\.\s+(?=[A-Z(])")
 
 
-_TYPO_KEYS = ("ink", "print_font", "print_size_pt", "line_pitch_pt", "print_lines")
+_TYPO_KEYS = ("ink", "print_font", "print_size_pt", "line_pitch_pt", "print_lines",
+              "print_pieces")
 
 
 def _typography_of(n):
@@ -1350,6 +2056,7 @@ def _question_text(it):
 def _drop_item_lines(n, _p):
     for it in n.get("items") or []:
         it.pop("_lines", None)
+        it.pop("_plines", None)
 
 
 def _split_exercise_questions(root, book_base, chapter_num):
@@ -1383,6 +2090,32 @@ def _split_exercise_questions(root, book_base, chapter_num):
             # number and everything the node measured; its marks move with the text.
             phys = re.match(r"^\s*(%d\.\d{1,2})\s+(.*\S)\s*$" % chapter_num, body, re.S)
             num_re = re.compile(r"^\s*(%d\.\d{1,2})\s+(.*\S)\s*$" % chapter_num, re.S)
+            # A RUN THAT OPENS ON THE LAST QUESTION'S CARRIED-OVER PARTS. PHY11O ch01 p014's
+            # list starts `(b) After the sea tragedy ...` -- question 1.6's second option,
+            # printed at the head of the next page -- and only then `1.7`, `1.8` ... The test
+            # above wants the list to OPEN on `C.k`, so the whole page fell through to the
+            # generic path: `(b)` was hung on 1.6 there AND the list was kept whole and flagged,
+            # printing 1.6(b) twice and leaving 1.7-1.15 a bulleted list.
+            sub_re = re.compile(r"^\s*\((?:[a-z]|[ivx]{1,5})\s?\)")
+            # (the question before may stand behind its FIGURE: PHY12L ch09 p030's 9.17 ends on
+            # Figure 9.28, and p031's list opens on 9.17's carried `(b)` -- seen against the figure
+            # it was no continuation, and the page's 9.18-9.24 stayed one bulleted list)
+            # (...or its EQUATION: 13.5's reactions on PHY12L ch13 p016 stand between it and
+            # the `Atomic masses ...` list that ends it)
+            _lq = next((o for o in reversed(out) if o.get("kind") not in ("figure", "table")
+                        and not o.get("latex")), None)
+            _lq = _lq if _lq is not None and _lq.get("kind") == "question" else None
+            if (not phys and n["kind"] == "list" and n.get("items") and _lq is not None):
+                its = [(it.get("body") or "").strip() for it in n["items"]]
+                first_q = next((k for k, t in enumerate(its) if num_re.match(t)), None)
+                # ...or on the last line of its SENTENCE: p015 opens `access to the general
+                # books ...`, the end of 1.15, before 1.16. Lower case is never a new question.
+                # (...or anything ON THE QUESTION'S OWN PAGE: PHY12L ch13 p016's list opens
+                # `Atomic masses are given to be`, 13.5's closing data under its equation)
+                same_pg = _lq.get("page_file") == n.get("page_file")
+                if first_q and all(sub_re.match(t) or t[:1].islower() or same_pg
+                                   for t in its[:first_q] if t):
+                    phys = num_re.match(its[first_q])
             if phys and n["kind"] == "list" and n.get("items"):
                 # A run of exercises collapsed into one list (`collapse_lists`): a question at
                 # every item that opens with `C.k`, its (a), (b) ... items joining it.
@@ -1393,6 +2126,14 @@ def _split_exercise_questions(root, book_base, chapter_num):
                          if num_re.match((it.get("body") or "").strip())]
                 per_q = (n.get("boxes") if not own and len(n.get("boxes") or []) == len(heads)
                          else None)
+                # ...and ONE MORE box when the list opens on the last question's carried-over
+                # parts: that box is theirs. PHY11L ch03 p021 opens with 3.6's (c) and (d), then
+                # 3.7 ...; with no mapping, 3.7 took the (c)/(d) box and was set over them.
+                lead_box = None
+                if (not own and not per_q and heads and heads[0] > 0
+                        and len(n.get("boxes") or []) == len(heads) + 1):
+                    lead_box = n["boxes"][0]
+                    per_q = n["boxes"][1:]
                 cur = None
                 for k_it, it in enumerate(n["items"]):
                     raw_t = it.get("body") or ""
@@ -1404,6 +2145,32 @@ def _split_exercise_questions(root, book_base, chapter_num):
                     it_marks = [dict(mk, **{"from": mk["from"] - lead_ws - cut,
                                             "to": mk["to"] - lead_ws - cut})
                                 for mk in it.get("marks") or [] if mk["from"] - lead_ws >= cut]
+                    # ...the carried-over parts join the question before the list, drawn on
+                    # THIS page, as the generic path places BIO12L ch02's (f)-(k).
+                    if (not m and cur is None and _lq is not None
+                            and (sub_re.match(t) or t[:1].islower()
+                                 or _lq.get("page_file") == n.get("page_file"))):
+                        prev = _lq
+                        if not prev.get("parts"):
+                            _split_parts(prev, None)
+                        part = {"body": t, "marks": it_marks}
+                        if n.get("page_file") != prev.get("page_file"):
+                            part["page_file"] = n.get("page_file")
+                            part["region"] = ((own[k_it] if own else
+                                               lead_box or (n.get("boxes") or [{}])[0])
+                                              .get("bbox"))
+                        # ...and ON ITS PAGE they bring their measured rows (once per block): PHY12L
+                        # ch08 p013's 8.1 is A2's stem block, its (a)-(c) a list block of their own;
+                        # without their rows the question's lines never matched its text and the
+                        # whole of 8.1 was squeezed into the stem's four-line box
+                        else:
+                            rows_ = it.get("_print_rows") or it.get("_block_rows") or n.get("_print_rows")
+                            srcs_ = prev.setdefault("_q_rows_srcs", [])
+                            if rows_ and id(rows_) not in srcs_:
+                                srcs_.append(id(rows_))
+                                _q_add_rows(prev, rows_)
+                        prev.setdefault("parts", []).append(part)
+                        continue
                     if not m and cur is not None:
                         off = len(cur["body"]) + 1
                         cur["marks"] += [dict(mk, **{"from": mk["from"] + off, "to": mk["to"] + off})
@@ -1420,11 +2187,45 @@ def _split_exercise_questions(root, book_base, chapter_num):
                                "id": ct.stable_id("question", book_base, chapter_num,
                                                   f"{n.get('path', 'x')}.{k_it}"),
                                **_typography_of(n)}
+                        # its OWN printed lines, not the list head's (see `collapse_lists`)
+                        cur.pop("print_lines", None)
+                        if it.get("_plines"):
+                            cur["print_lines"] = list(it["_plines"])
+                            cur["_pl_src"] = [id(it["_plines"])]
+                        # ...and its measured rows, for `q_line_geom` (`_apply_line_geom`); with
+                        # none of its own, the list's rows, cut to its box once it is measured
+                        # (`_late_question_lines`)
+                        cur["_q_rows"] = list(it.get("_print_rows") or it.get("_block_rows") or [])
+                        if not cur["_q_rows"] and n.get("_print_rows"):
+                            cur["_q_rows_src"] = n["_print_rows"]
                         out.append(cur)
                     else:
                         cur["body"] = cur["body"] + "\n" + t
+                        if cur.get("_q_rows") is not None and it.get("_print_rows"):
+                            # (row numbers run on: each item counts its rows from 0)
+                            r0 = 1 + max((r.get("row", 0) for r in cur["_q_rows"]), default=-1)
+                            cur["_q_rows"] = cur["_q_rows"] + [dict(r, row=r.get("row", 0) + r0)
+                                                               for r in it["_print_rows"]]
                         if own:
                             cur["boxes"] = cur["boxes"] + [own[k_it]]
+                        # a part from another block brings its block's lines (once per block)
+                        if (it.get("_plines") and "_pl_src" in cur
+                                and id(it["_plines"]) not in cur["_pl_src"]):
+                            cur["print_lines"] = cur.get("print_lines", []) + list(it["_plines"])
+                            cur["_pl_src"].append(id(it["_plines"]))
+                # ...and no box per item NOR per question (PHY12L ch13 p016: 12 items, 8 boxes,
+                # 6 questions -- every question took all 8 boxes and they were set over each
+                # other): each question's box is the union of its own items' measured rows
+                if not own and not per_q and len(heads) > 1:
+                    for q in out:
+                        qr = [r for r in q.get("_q_rows") or [] if r.get("bbox")]
+                        if (q.get("kind") == "question" and qr
+                                and q.get("boxes") is n.get("boxes")):
+                            bx = [min(r["bbox"][0] for r in qr), min(r["bbox"][1] for r in qr),
+                                  max(r["bbox"][2] for r in qr), max(r["bbox"][3] for r in qr)]
+                            q["boxes"] = [{"page": (n.get("pages") or [None])[0], "src": "measured",
+                                           "page_file": n.get("page_file"),
+                                           "bbox": [round(v, 4) for v in bx]}]
                 for q in out:
                     if q.get("kind") == "question" and "body_md" not in q:
                         q["body_md"] = ct.to_body_md(q["body"], q["marks"])
@@ -1528,6 +2329,14 @@ def _split_exercise_questions(root, book_base, chapter_num):
                             part["page_file"] = n.get("page_file")
                             part["region"] = ((own[k_it] if own else (n.get("boxes") or [{}])[0])
                                               .get("bbox"))
+                        # (on its page, with its measured rows, once per block: PHY12L ch08
+                        # p013's 8.1 -- see the physics path above)
+                        else:
+                            rows_ = it.get("_print_rows") or it.get("_block_rows") or n.get("_print_rows")
+                            srcs_ = out[-1].setdefault("_q_rows_srcs", [])
+                            if rows_ and id(rows_) not in srcs_:
+                                srcs_.append(id(rows_))
+                                _q_add_rows(out[-1], rows_)
                         out[-1].setdefault("parts", []).append(part)
                     elif t:
                         made.append({**n, "kind": "para", "items": None, "body": t})
@@ -1604,6 +2413,13 @@ def _split_exercise_questions(root, book_base, chapter_num):
             # their numbers. What matters is that the run is CONTIGUOUS and continues where
             # the section left off, not that it begins at one.
             want = _q_seen[0] + 1
+            # PROSE IS NOT AN UNSPLIT RUN. The `Note for the student` paragraph PHY11O ch01 prints
+            # above its exercises holds no question number at all; flagging it asked for an
+            # agent re-read that can only return the same paragraph.
+            if not nums and not re.search(r"(?:^|[.?!:]\s+)(?:%d\.)?\d{1,2}\.?\s+[A-Z(]" % chapter_num,
+                                          body):
+                out.append(n)
+                continue
             if not nums or nums != list(range(nums[0], nums[0] + len(nums))) \
                     or nums[0] not in (1, want):
                 n["needs_agent_split"] = True
@@ -1636,7 +2452,430 @@ def _split_exercise_questions(root, book_base, chapter_num):
     rec(root, ())
 
 
+def _absorb_question_tails(tree):
+    """Prose and bare-LaTeX parts that belong to the question before them (see below). Runs
+    after `_absorb_option_lines`, which is what makes a question's formula its part -- run inside
+    the split, the formula still stood between the question and its prose."""
+    def rec(nodes, in_ex):
+        for n in nodes:
+            if n.get("children"):
+                rec(n["children"], in_ex or n.get("kind") == "exercises")
+        if not in_ex:
+            return
+        out = list(nodes)
+        # PROSE BETWEEN TWO QUESTIONS IS THE FIRST ONE'S. A2 cuts a question at its formula:
+        # PHY11L ch03 p022's 3.17 came through as `The position of a particle is given by`, the
+        # formula, then two loose paragraphs (`where t is in seconds ... (a) Find the v and a`,
+        # `velocity of the particle at t = 2.0 s ?`). Flowed with its question group, 3.17 ran
+        # into those paragraphs, pinned at their own boxes. A paragraph after a question on the
+        # same page, starting with a lower-case word or a sub-part, is that question's text.
+        merged = []
+        for x in out:
+            prev = merged[-1] if merged else None
+            body = (x.get("body") or "").strip()
+            # ...and in an Exercises section ANY loose block before the next question is the
+            # question's (PHY11O ch02 p021's 2.13 continues `The percentage errors of
+            # measurement in a, b, c and d are ...`, capitalised); a formula A2 set apart in
+            # it is kept as inline maths.
+            if (prev is not None and prev.get("kind") == "question" and x.get("kind") == "para"
+                    and (body or x.get("latex"))
+                    and (x.get("page_file") == prev.get("page_file"))):
+                if x.get("latex"):
+                    tex = x["latex"].strip()
+                    # (rows the book prints one under another, each its own part on its own
+                    # measured row: PHY12L ch13 p016's 13.5 reactions `(i) ...` / `(ii) ...`, one
+                    # inline part, were squeezed onto the end of the stem's last line)
+                    rows_tex = [r_.strip() for r_ in re.split(r"\\\\(?:\[[^\]]*\])?", re.sub(
+                        r"\\(?:begin|end)\{(?:aligned|gathered|array)\}(?:\{[^}]*\})?", "", tex))
+                        if r_.strip()]
+                    xb = ((x.get("boxes") or [{}])[0]).get("bbox")
+                    if len(rows_tex) > 1 and xb and not x.get("eq_number"):
+                        h_ = (xb[3] - xb[1]) / len(rows_tex)
+                        for k_, rt in enumerate(rows_tex):
+                            rt = rt.replace("&", "")
+                            lab = re.match(r"\s*\\text\{\s*(\((?:[a-h]|[ivx]{1,4})\))\s*\}\s*(?:\\quad)?\s*", rt)
+                            b_ = (lab.group(1) + " " if lab else "") + "$" + rt[lab.end() if lab else 0:].strip() + "$"
+                            prev.setdefault("parts", []).append({"body": b_, "marks": [], "body_md": b_})
+                            _q_add_rows(prev, [{"text": re.sub(r"\\[A-Za-z]+", " ", b_),
+                                                "solo": True, "row": 0,
+                                                "bbox": [xb[0], xb[1] + k_ * h_, xb[2], xb[1] + (k_ + 1) * h_]}])
+                        continue
+                    body = "$" + tex + "$" + ((" " + x["eq_number"]) if x.get("eq_number") else "")
+                    prev.setdefault("parts", []).append(
+                        {"body": body, "marks": [], "body_md": body})
+                else:
+                    prev.setdefault("parts", []).append(
+                        {"body": body, "marks": x.get("marks") or [], "tail": True,
+                         "body_md": x.get("body_md") or body})
+                    # (a one-line block keeps no rows: its box is its line)
+                    xb = ((x.get("boxes") or [{}])[0]).get("bbox")
+                    _q_add_rows(prev, x.get("_print_rows") or (
+                        [{"text": body, "bbox": list(xb), "solo": True, "row": 0}] if xb else []))
+                continue
+            merged.append(x)
+        out = merged
+        # A PART A2 WROTE AS BARE LaTeX -- `r = 3.0t \hati - 2.0t^2 \hatj + 4.0 \hatk m` (PHY11L
+        # ch03 p022) -- printed its backslashes. It is set as inline maths, `\hati` given its
+        # brace; prose with `$...$` already, or none at all, is left as it is.
+        for x in out:
+            for pt in x.get("parts") or []:
+                b_ = pt.get("body") or ""
+                if "$" not in b_ and re.search(r"\\[A-Za-z]{2,}", b_):
+                    b_ = re.sub(r"\\(hat|vec|bar|dot)([A-Za-z])(?![A-Za-z{])", r"\\\1{\2}", b_)
+                    m_ = re.match(r"^(\([a-z]\)\s*)?(.*?)(\s*)$", b_, re.S)
+                    pt["body"] = (m_.group(1) or "") + "$" + m_.group(2) + "$" + m_.group(3)
+                    pt["marks"] = []
+                    pt["body_md"] = pt["body"]
+        nodes[:] = out
+    rec(tree, False)
+
+
+_PUA = re.compile("[\ue000-\uf8ff]+")
+
+
+def _drop_misplaced_twins(tree):
+    """A long paragraph pinned to a label-sized box, whose words another node on its page holds,
+    is a mis-paired read. PHY11O ch12 p015: A2's `(d) Step 4 -> 1 Adiabatic compression ...` was
+    paired with the layer's lone `(b)` label (12pt square), and printed there, squeezed over item
+    (b), while the real (d) stood in the list lower down."""
+    def norm(t):
+        return re.sub(r"[^a-z0-9]", "", (t or "").lower())
+    nodes = list(_walk_nodes(tree))
+    bodies = {}
+    for n in nodes:
+        for b in n.get("boxes") or []:
+            bodies.setdefault(b.get("page_file") or n.get("page_file"), []).append(n)
+    gone = set()
+    for n in nodes:
+        if n.get("kind") != "para" or n.get("latex") or n.get("children"):
+            continue
+        bx = n.get("boxes") or []
+        body = norm(n.get("body"))
+        if len(bx) != 1 or len(body) < 60:
+            continue
+        bb = bx[0].get("bbox") or [0, 0, 0, 0]
+        if bb[3] - bb[1] > 0.02 or bb[2] - bb[0] > 0.1:
+            continue
+        pf = bx[0].get("page_file") or n.get("page_file")
+        key = body[:40]
+        twin = next((o for o in bodies.get(pf, []) if o is not n and id(o) not in gone
+                     and key in norm(" ".join([o.get("body") or ""]
+                                              + [it.get("body") or "" for it in o.get("items") or []]
+                                              + [p.get("body") or "" for p in o.get("parts") or []]))),
+                    None)
+        if twin is not None:
+            gone.add(id(n))
+    if not gone:
+        return
+
+    def prune(ns):
+        out = []
+        for n in ns:
+            if n.get("children"):
+                n["children"] = prune(n["children"])
+            if id(n) not in gone:
+                out.append(n)
+        return out
+    tree[:] = prune(tree)
+
+
+def _drop_private_glyphs(n, _p):
+    """Private-use glyphs are no text: the old Physics book's end-of-example triangle (U+F074)
+    and its bracket pieces (U+F001-F006) came through in prose -- `t' = 30 0C ± 1 0C \uf074`
+    (PHY11O ch02 p011) -- and printed as boxes. They are dropped, marks moved with the text."""
+    def strip(text, marks):
+        if not text or not _PUA.search(text):
+            return None
+        keep_idx, new = [], []
+        for k, ch in enumerate(text):
+            if not _PUA.match(ch):
+                keep_idx.append(k)
+                new.append(ch)
+        pos = {}
+        j = 0
+        for k in range(len(text) + 1):
+            pos[k] = j
+            if j < len(keep_idx) and k == keep_idx[j]:
+                j += 1
+        body = "".join(new)
+        marks = [dict(m_, **{"from": pos[m_["from"]], "to": pos[m_["to"]]})
+                 for m_ in marks or [] if m_["to"] <= len(text)]
+        marks = [m_ for m_ in marks if m_["to"] > m_["from"]]
+        strip.pos, strip.last = pos, len(text)
+        return body, marks
+
+    r = strip(n.get("body") or "", n.get("marks"))
+    if r:
+        n["body"], n["marks"] = r
+        n.pop("line_starts", None)   # its offsets were into the old text
+        n["body_md"] = ct.to_body_md(n["body"], n["marks"])
+        n["sentences"] = ct.split_sentences(n["body"])
+        for k_ in ("line_geom", "frag_line_geom"):
+            n.pop(k_, None)
+        # a paragraph in several boxes keeps its per-box ranges, moved with the text
+        if n.get("char_ranges"):
+            n["char_ranges"] = [dict(r_, **{"from": strip.pos[min(r_["from"], strip.last)],
+                                            "to": strip.pos[min(r_["to"], strip.last)]})
+                                for r_ in n["char_ranges"]]
+    for coll in ("parts", "items"):
+        for pt in n.get(coll) or []:
+            r = strip(pt.get("body") or "", pt.get("marks"))
+            if r:
+                pt["body"], pt["marks"] = r
+                pt.pop("line_starts", None)   # its offsets were into the old text
+                pt["body_md"] = pt["body"]
+
+
+_BARE_CMD = re.compile(r"\\[A-Za-z]{2,}")
+_MATHY = re.compile(r"""^[\\{}^_=+\-−–×·/()\[\]|<>≤≥≈≅∝,.;:'′0-9A-Za-zα-ωΑ-ΩµΔ∆∂∞√°]*$""")
+
+
+def _wrap_bare_latex(n, _p):
+    r"""Prose A2 wrote with LaTeX in it and no `$` -- `R = (v_o \cos \theta_o) (T_f) = ... Or,
+    \quad R = v_0^2 \sin 2\theta_0/g` (PHY11L ch03 p013), 29 paragraphs across Physics -- printed
+    its backslashes in the page and the Markdown. Each run of maths-like tokens holding a LaTeX
+    command is set as inline maths: grown from the command over single letters, numbers,
+    operators and other commands, never over a prose word; braces kept balanced."""
+    def fix(text, marks):
+        if not text or not _BARE_CMD.search(re.sub(r"\$[^$]*\$", "", text)):
+            return None
+        toks = [(m_.start(), m_.end()) for m_ in re.finditer(r"\S+", text)]
+        inside = [False] * len(text)
+        for m_ in re.finditer(r"\$[^$]*\$", text):
+            for k in range(m_.start(), m_.end()):
+                inside[k] = True
+
+        def mathy(a, b):
+            t = text[a:b]
+            # (never a token touching inline maths already set: PHY12L ch13 p016's
+            # `(${}^{2}_{1}\mathrm{H}$)` was grown over and wrapped again, `$m ($...$) =$`)
+            if inside[a] or any(inside[a:b]) or "$" in t:
+                return False
+            if _BARE_CMD.search(t) or re.search(r"[\\^_{}]", t):
+                return True
+            core = t.strip(",.;:")
+            if re.fullmatch(r"[A-Za-z]{2,}", core):        # a prose word
+                return False
+            return bool(_MATHY.match(t)) and len(core) <= 6
+        spans, k = [], 0
+        while k < len(toks):
+            a, b = toks[k]
+            if not any(inside[a:b]) and "$" not in text[a:b] and _BARE_CMD.search(text[a:b]):
+                i0 = k
+                while i0 > 0 and mathy(*toks[i0 - 1]):
+                    i0 -= 1
+                i1 = k
+                while i1 + 1 < len(toks) and mathy(*toks[i1 + 1]):
+                    i1 += 1
+                s0, s1 = toks[i0][0], toks[i1][1]
+                # trailing sentence punctuation stays prose
+                while s1 > s0 and text[s1 - 1] in ",.;:" and text[s0:s1].count("{") == text[s0:s1].count("}"):
+                    s1 -= 1
+                    break
+                if text[s0:s1].count("{") == text[s0:s1].count("}"):
+                    spans.append((s0, s1))
+                k = i1 + 1
+                continue
+            k += 1
+        if not spans:
+            return None
+        out, at, shift = [], 0, []
+        for s0, s1 in spans:
+            out.append(text[at:s0])
+            out.append("$" + text[s0:s1] + "$")
+            shift.append((s0, s1))
+            at = s1
+        out.append(text[at:])
+        new = "".join(out)
+
+        def mv(x):
+            d = 0
+            for s0, s1 in shift:
+                if x >= s1:
+                    d += 2
+                elif x > s0:
+                    d += 1
+            return x + d
+        keep = [dict(m_, **{"from": mv(m_["from"]), "to": mv(m_["to"])}) for m_ in marks or []
+                if not any(m_["to"] > s0 and m_["from"] < s1 for s0, s1 in shift)]
+        # where each formula now sits, `$`s included, so a page or box split can be kept out of it
+        fix.spans = [(mv(s0), mv(s1)) for s0, s1 in shift]
+        fix.mv = mv
+        return new, keep
+
+    if n.get("kind") in ("para", "question", "list", "box") and not n.get("latex"):
+        r = fix(n.get("body") or "", n.get("marks"))
+        if r:
+            n["body"], n["marks"] = r
+            n.pop("line_starts", None)   # its offsets were into the old text
+            # A PARAGRAPH IN SEVERAL BOXES keeps its per-box character ranges in step: left at
+            # the old offsets they cut PHY11L ch03 p014's `$\quad R = v_0^2 \sin 2\theta_0/g$`
+            # in two, and neither half typeset. A boundary inside a formula moves past it.
+            def snap(x):
+                for a_, b_ in fix.spans:
+                    if a_ < x < b_:
+                        return b_
+                return x
+            if n.get("char_ranges"):
+                n["char_ranges"] = [dict(r_, **{"from": snap(fix.mv(r_["from"])),
+                                                "to": snap(fix.mv(r_["to"]))})
+                                    for r_ in n["char_ranges"]]
+            n["body_md"] = ct.to_body_md(n["body"], n["marks"])
+            n["sentences"] = ct.split_sentences(n["body"])
+            for k_ in ("line_geom", "frag_line_geom"):
+                n.pop(k_, None)
+    for coll in ("parts", "items"):
+        for pt in n.get(coll) or []:
+            r = fix(pt.get("body") or "", pt.get("marks"))
+            if r:
+                pt["body"], pt["marks"] = r
+                pt.pop("line_starts", None)   # its offsets were into the old text
+                pt["body_md"] = pt["body"]
+
+
 _PART_LEAD = re.compile(r"^\s*\((?:[a-h]|i{1,3}|iv|v|vi{0,3}|ix|x)\)\s*")
+
+
+# A FORMULA THE BOOK SET ON A LINE OF ITS OWN inside a question. PHY11L ch10 p022's 10.3 prints
+# `according to the approximate law :` / `R = Ro [1 + α (T – To )]` (indented) / `The resistance
+# is ...`, and 10.4(c) `... on the Celsius scale by` / `tc = T – 273.15` / `Why do we ...`; the
+# question text ran them into the sentence. The line is found in the question's printed lines --
+# it holds `=`, no word of four letters or more, and the line before it stops short -- and the
+# spaces either side of it in the text become line breaks (same length: no offset moves).
+_SUBS_PLAIN = str.maketrans("₀₁₂₃₄₅₆₇₈₉ₐₑₒₓₕₖₗₘₙₚₛₜᵢᵣᵤᵥⱼ⁰¹²³⁴⁵⁶⁷⁸⁹⁻⁺",
+                            "0123456789aeoxhklmnpstiruvj0123456789-+")
+
+
+def _formula_line(line):
+    return ("=" in line and not re.search(r"[A-Za-z]{4,}", line)
+            and 4 <= len(re.sub(r"\s+", "", line)) <= 60)
+
+
+def _set_apart_formulas(nn, _p):
+    lines = [ln.strip() for ln in nn.get("print_lines") or []]
+    if nn.get("kind") != "question" or len(lines) < 3:
+        return
+    widest = max(len(ln) for ln in lines)
+    apart = [ln for k, ln in enumerate(lines)
+             if 0 < k and _formula_line(ln) and len(lines[k - 1]) < 0.8 * widest]
+    if not apart:
+        return
+
+    def fold(s):
+        idx, out = [], []
+        for i, ch in enumerate(s):
+            if ch.isspace():
+                continue
+            out.append(ch.translate(_SUBS_PLAIN))
+            idx.append(i)
+        return "".join(out), idx
+
+    def mark(text):
+        if not text:
+            return text
+        ft, idx = fold(text)
+        chars = list(text)
+        for ln in apart:
+            fl, _ = fold(ln)
+            at = ft.find(fl)
+            if at < 0 or not fl:
+                continue
+            s, e = idx[at], idx[at + len(fl) - 1] + 1
+            # a line break only where the text has a space -- never a character replaced
+            if s > 0 and chars[s - 1] == " ":
+                chars[s - 1] = "\n"
+            if e < len(chars) and chars[e] == " ":
+                chars[e] = "\n"
+        return "".join(chars)
+
+    nn["body"] = mark(nn.get("body") or "")
+    for sp in nn.get("parts") or []:
+        sp["body"] = mark(sp.get("body") or "")
+
+
+# A QUESTION'S LINES END WHERE THE BOOK'S DO. Flowed in the substitute face, PHY11L ch11's
+# exercises broke a word or two off the book's lines -- 11.2 `... (at room tempera-` / `ture) to
+# raise ...` against the book's `... (at room` / `temperature) to raise ...` -- and the user checks
+# every line end. Each printed line after the first is found in the question's text (body, then
+# its parts in order) by its opening letters and digits, and its offset kept as `line_starts`
+# on the body or part it falls in; the render starts a line there. A line not found stops the
+# search: the rest flows as before.
+_LIG = str.maketrans({'"': "fi", "ﬁ": "fi", "ﬂ": "fl"})
+
+
+def _fold_alnum(s, lig=False):
+    out, idx = [], []
+    if lig:
+        s = s.translate(_LIG)
+    for i, ch in enumerate(s):
+        c = ch.translate(_SUBS_PLAIN)
+        if len(c) == 1 and c.isalnum():
+            out.append(c.lower())
+            idx.append(i)
+    return "".join(out), idx
+
+
+def _book_line_starts(nn, _p, sheet_h=None):
+    lines = [ln.strip() for ln in nn.get("print_lines") or []]
+    if nn.get("kind") != "question" or len(lines) < 2:
+        return
+    # ITS OWN LINE PITCH, from its measured box and printed lines: the questions inherit the
+    # pitch of the block they were cut from, gaps between questions and all -- PHY11L ch11
+    # p242's 11.4 carried 13.6pt against the book's 10.8, its lines stood apart and the fit
+    # shrank the type to get them into the box.
+    bxs = nn.get("boxes") or []
+    hpt = (sheet_h or {}).get(bxs[0].get("page_file") or nn.get("page_file")) if len(bxs) == 1 else None
+    size = float(nn.get("print_size_pt") or 0)
+    if hpt and size and bxs[0].get("bbox"):
+        bb = bxs[0]["bbox"]
+        pitch = ((bb[3] - bb[1]) * hpt - 0.98 * size) / (len(lines) - 1)
+        if 0.95 * size <= pitch <= 2.0 * size and abs(pitch - float(nn.get("line_pitch_pt") or 0)) > 0.1 * pitch:
+            nn["line_pitch_pt"] = round(pitch, 2)
+    texts = [nn.get("body") or ""] + [sp.get("body") or "" for sp in nn.get("parts") or []]
+    stream, where = [], []
+    for t_i, t in enumerate(texts):
+        f, idx = _fold_alnum(t)
+        stream.append(f)
+        where += [(t_i, i) for i in idx]
+    stream = "".join(stream)
+    num = re.escape(nn.get("number") or "")
+    first = re.sub(r"^\s*%s[.)]?\s*" % num, "", lines[0]) if num else lines[0]
+    ptr, prev_len = 0, len(_fold_alnum(first, lig=True)[0])
+    starts = {}
+    for ln in lines[1:]:
+        f = _fold_alnum(ln, lig=True)[0]
+        if len(f) < 3:
+            break
+        # (16 letters, and no nearer than half the line before: 11.5's second line opens
+        # `equilibrium state B`, and `equilibriu` was found in its FIRST line's `... from an
+        # equilibrium state A`, so line 1 ended after `from an`)
+        # ...and of several matches, the one nearest where the line before should end
+        # (`equilibriumstate` opens both `... equilibrium state A` and line 2's `... state B`)
+        pre = f[:16]
+        lo, hi, want = ptr + max(0, prev_len // 2), ptr + prev_len + len(pre) + 40, ptr + prev_len
+        cands, s_ = [], stream.find(pre, lo, hi)
+        while s_ >= 0:
+            cands.append(s_)
+            s_ = stream.find(pre, s_ + 1, hi)
+        if not cands:
+            break
+        at = min(cands, key=lambda c: abs(c - want))
+        t_i, ci = where[at]
+        # a line opening on a bracket or quote starts there: `(Take 1 cal = 4.19 J)`
+        t = texts[t_i]
+        while ci > 0 and not t[ci - 1].isspace() and not t[ci - 1].isalnum():
+            ci -= 1
+        # (a part's own start -- `(a)`, its letter after the bracket -- is no line break)
+        if any(ch.isalnum() for ch in texts[t_i][:ci]):
+            starts.setdefault(t_i, []).append(ci)
+        ptr, prev_len = at + len(pre), len(f) - len(pre)
+    if not starts:
+        return
+    if starts.get(0):
+        nn["line_starts"] = sorted(set(starts[0]))
+    for k, sp in enumerate(nn.get("parts") or [], 1):
+        if starts.get(k):
+            sp["line_starts"] = sorted(set(starts[k]))
 
 
 def _mark_inline_parts(nn, _p):
@@ -1650,6 +2889,7 @@ def _mark_inline_parts(nn, _p):
     Then `print_lines` is dropped: it existed only to make this decision.
     """
     lines = nn.pop("print_lines", None)
+    nn.pop("_pl_src", None)
     if nn.get("kind") != "question" or not nn.get("parts") or not lines:
         return
     # Matched WITH ITS LABEL: question 7's options repeat the same words, so `Species Or` alone
@@ -1659,7 +2899,36 @@ def _mark_inline_parts(nn, _p):
         return re.sub(r"\s+", " ", s or "").strip()
     heads = [norm(sp.get("body"))[:12] for sp in nn["parts"]]
     heads = [h for h in heads if _PART_LEAD.match(h) and len(h) >= 6]
-    if any(sum(1 for h in heads if h in norm(line)) >= 2 for line in lines):
+    lines = [norm(line) for line in lines]
+    # RUN ON AFTER THE STEM: PHY11L ch05 p021's 5.21 prints `... sweep out a circle of area A.
+    # (a) If the wind flows at a` -- part (a) opens mid-line, after the question's own words,
+    # and (b), (c) follow in the same paragraph. Every part must be found on a printed line;
+    # the value is how many LEADING parts run on mid-line -- 5.23 runs `... 8 kW of power.
+    # (a) Direct solar ...` on, then starts `(b) Compare ...` on a line of its own.
+    # Each head is found in the printed text in order, across a line break as well: PHY11L
+    # ch07 p016's 7.7 ends a line on `(b)` and starts the next `the location ...`. A part that
+    # opens a printed line is a line of its own only when the line before it ended a sentence:
+    # PHY11L ch03 p021's 3.9 wraps `... (a) net displacement,` / `(b) average velocity, and (c)`.
+    if len(heads) == len(nn["parts"]) and heads:
+        text, pos, k, own_line = "\n".join(lines), 0, 0, False
+        for h in heads:
+            m = re.compile(r"\s+".join(re.escape(w) for w in h.split())).search(text, pos)
+            if not m:
+                k = 0
+                break
+            before = text[:m.start()]
+            # (only once a part before it ran on: 5.2's `Compute the` / `(a) work done ...`
+            # starts its parts on lines of their own)
+            if not own_line and (not before.strip() or (
+                    before.endswith("\n") and (k == 0 or re.search(r"[.?!:;]\s*$", before)))):
+                own_line = True
+            if not own_line:
+                k += 1
+            pos = m.end()
+        if k:
+            nn["parts_runon"] = k
+            return
+    if any(sum(1 for h in heads if h in line) >= 2 for line in lines):
         nn["parts_inline"] = True
 
 
@@ -1715,8 +2984,10 @@ def _absorb_table_cells(tree):
     sits on the table's page inside its columns and below its caption. It is removed and its box
     joins the table's, so the table occupies the region the book printed it in.
     """
+    # NFKC, so the grid's `H₂O` and the text layer's `H2O` are one word: BIO11O ch09's Table
+    # 9.2 kept `Water H2O` and `Compounds NaCl, CaCO3,` as loose paragraphs under the grid.
     def flat(s):
-        return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+        return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", s or "").lower())
 
     tables = [n for n in _walk_nodes(tree) if n.get("kind") == "table"
               and (n.get("table_grid") or {}).get("source") == "a2s-agent" and n.get("boxes")]
@@ -1731,7 +3002,12 @@ def _absorb_table_cells(tree):
 
 def _absorb_into(t, tree, flat):
     """One pass of `_absorb_table_cells` for table `t`; True when it absorbed a cell."""
-    soup = flat(" ".join(c for row in t["table_grid"]["cells"] for c in row if c))
+    raw_ = " ".join(c for row in t["table_grid"]["cells"] for c in row if c)
+    # ...and the grid's words as PRINTED, its LaTeX commands left out: PHY12L ch07 p022's
+    # `$X_{\mathrm{L}} = \omega L$` flattened to `xmathrmlomegal`, the layer's `Xl` and `1/C`
+    # were in no cell, and three scraps of the Reactance rows printed over the grid
+    soup = flat(raw_) + " " + flat(re.sub(r"\\[A-Za-z]+", " ", raw_))
+    soup_nd = re.sub(r"\d", "", soup)
     first_col = {flat(row[0]) for row in t["table_grid"]["cells"] if row and row[0]}
     tb = t["boxes"][0]
     # A box may record only the printed folio (`page: 11`), so the page is resolved from
@@ -1767,7 +3043,15 @@ def _absorb_into(t, tree, flat):
             return False
         words = [flat(w) for w in (n.get("body") or "").split()]
         words = [w for w in words if w]
-        return 0 < len(words) <= 25 and all(w in soup for w in words)
+        # The text layer may also set an ion's digits in the other order -- `PO34−` for the
+        # grid's `PO₄³⁻` -- so a word with digits may match on its letters alone.
+        # (up to 60 words when it lies WHOLLY inside the table's box: PHY12L ch13 p014's layer
+        # gave the first two rows of the summary table as one 31-word block, refused, and it
+        # printed over the grid)
+        inside_tb = bb[0] >= x0 - 0.005 and bb[2] <= x1 + 0.005 and bb[1] >= y0 and bb[3] <= y1 + 0.005
+        return 0 < len(words) <= (60 if inside_tb else 25) and all(
+            w in soup or (re.search(r"\d", w) and re.sub(r"\d", "", w)
+                          and re.sub(r"\d", "", w) in soup_nd) for w in words)
 
     def prune(nodes):
         out = []
@@ -2173,6 +3457,11 @@ def _drop_layer_duplicates(doc):
     for n in nodes:
         if n.get("kind") not in ("para", "box") or n.get("source") != "text_layer":
             continue
+        # (never a SIDEWAYS TAB: PHY12L ch04 p002's `HANS CHRISTIAN OERSTED (1777–1851)` runs
+        # up the panel's bar and also opens the biography beside it; dropped as its copy, the
+        # bar printed empty)
+        if n.get("rotated"):
+            continue
         t = flat(n.get("body"))
         # A LEFTOVER WITH NO WORD IN IT IS A STRAY GLYPH. BIO11L ch14 p190 set the minus of
         # `forms HCO3- and H+` on a line of its own in the layer; the agent's paragraph holds
@@ -2340,6 +3629,94 @@ def _drop_shadow_figures(doc):
     doc["tree"] = prune(doc["tree"])
 
 
+CORRECTIONS = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),
+                           "config", "node_corrections.json")
+
+
+def apply_node_corrections(doc):
+    """Misreads checked against the PDF and too one-off for a rule, from
+    `config/node_corrections.json`: `{chapter id: {node id: {field: value} | {"drop": true}}}`.
+    A `latex` without a `body` also rebuilds the body from it (`tex_text`). Every entry names
+    the page it was checked on in `"checked"`. An entry whose node is gone is reported, not
+    skipped in silence -- a rebuild that renumbered the node needs the entry moved."""
+    try:
+        with open(CORRECTIONS, encoding="utf-8") as fh:
+            table = json.load(fh)
+    except (OSError, ValueError):
+        return []
+    fixes = table.get(f"{doc['book_id']}-ch{doc['chapter']['number']:02d}") or {}
+    if not fixes:
+        return []
+    seen = set()
+
+    def prune(nodes):
+        out = []
+        for n in nodes:
+            fx = fixes.get(n.get("id"))
+            if fx:
+                seen.add(n["id"])
+                if fx.get("drop"):
+                    continue
+                for k, v in fx.items():
+                    if k != "checked":
+                        n[k] = v
+                if "latex" in fx and "body" not in fx:
+                    n["body"] = tex_text(fx["latex"])
+                if "body" in fx or "latex" in fx:
+                    n.setdefault("marks", [])
+                    if "marks" not in fx:
+                        n["marks"] = []
+                    n["body_md"] = ct.to_body_md(n["body"], n["marks"])
+                    n["sentences"] = ct.split_sentences(n["body"])
+            if n.get("children"):
+                n["children"] = prune(n["children"])
+            out.append(n)
+        return out
+    doc["tree"][:] = prune(doc["tree"])
+    missing = sorted(set(fixes) - seen)
+    for nid in missing:
+        print(f"   WARNING: node correction for {nid} found no node -- move or drop the entry")
+    return missing
+
+
+def _head_lines(p):
+    """(text, sheet bbox) of a page's running head -- every line of it, top to bottom."""
+    heads = [e for e in p["elements_in_reading_order"] if e["role"] == "running_header"]
+    if not heads:
+        return None, None
+    # (the head band's first: a foot-band line typed a head never names the page)
+    # (...and the TOPMOST: PHY12L ch10 p005's equation subscripts `2`, `1 2` were classed as
+    # running heads too, and only the order of the elements kept them out of the head)
+    heads.sort(key=lambda e: ((e.get("bbox_sheet") or e["bbox"])[1] > 0.5,
+                              (e.get("bbox_sheet") or e["bbox"])[1]))
+    first = heads[0]
+    fb = first.get("bbox_sheet") or first["bbox"]
+    # (only lines stacked under the first, in its own band: a second head-band element far
+    # along the line is not the head's continuation)
+    lines = [e for e in heads if e is first or (
+        min((e.get("bbox_sheet") or e["bbox"])[2], fb[2])
+        - max((e.get("bbox_sheet") or e["bbox"])[0], fb[0]) > 0
+        and abs((e.get("bbox_sheet") or e["bbox"])[1] - fb[1]) < 0.06)]
+    lines.sort(key=lambda e: (e.get("bbox_sheet") or e["bbox"])[1])
+    bbs = [e.get("bbox_sheet") or e["bbox"] for e in lines]
+    box = [round(min(b[0] for b in bbs), 4), round(min(b[1] for b in bbs), 4),
+           round(max(b[2] for b in bbs), 4), round(max(b[3] for b in bbs), 4)]
+
+    # ...and the lines of ONE element, where the layer kept them in one block: PHY12L ch09 sets
+    # `Ray Optics and` / `Optical Instruments` as one two-line block, which came through as one
+    # line and ran out of its tab. The element keeps each line's box and text: the head is set
+    # on those lines (when they hold exactly its words).
+    def _split(e):
+        t = e["text"].strip()
+        lb = sorted((b for b in e.get("line_boxes_pt") or []
+                     if isinstance(b, dict) and b.get("bbox_pt") and (b.get("text") or "").strip()),
+                    key=lambda b: b["bbox_pt"][1])
+        if len(lb) < 2 or " ".join(b["text"].strip() for b in lb).split() != t.split():
+            return t
+        return "\n".join(b["text"].strip() for b in lb)
+    return "\n".join(_split(e) for e in lines), box
+
+
 def _running_head_titles(doc):
     """`Animal Kingdom` at the head of a body page is its RUNNING HEAD, not a chapter title.
 
@@ -2420,11 +3797,51 @@ def _absorb_caption_tails(tree):
                     and bb[0] < cb[2] and bb[2] > cb[0]):
                 claimed[id(n)] = (n, f)
                 break
-    if not claimed:
+    # A LINE THE CAPTION ALREADY HOLDS IS THE CAPTION'S. PHY11L ch03 p006's Fig. 3.9 caption was
+    # read whole (`... (b) A vector A is resolved into its components Ax and Ay along x-, and
+    # y- axes. (c) ...`) but measured one line deep, and its second line stayed a text-layer
+    # paragraph under it -- printed twice, once over the other. Such a line goes and the
+    # caption's box takes its place.
+    import unicodedata
+
+    def _ctoks(t):
+        t = unicodedata.normalize("NFKC", t or "")
+        return [w.lower() for w in re.findall(r"[A-Za-z]{2,}|\d+", t)]
+    dupes = {}
+    for n in _walk_nodes(tree):
+        if (n.get("kind") != "para" or n.get("children") or n.get("latex")
+                or len(n.get("boxes") or []) != 1 or id(n) in claimed):
+            continue
+        b0 = n["boxes"][0]
+        bb = b0.get("bbox")
+        nt = _ctoks(n.get("body"))
+        if not bb or len(nt) < 3:
+            continue
+        for f in figs:
+            cb = f["caption_box"]["bbox"]
+            ct = _ctoks(f.get("caption"))
+            if (cb and (b0.get("page_file") or n.get("page_file"))
+                    == (f["caption_box"].get("page_file") or f.get("page_file"))
+                    and cb[3] - 0.012 <= bb[1] <= cb[3] + 0.012
+                    and bb[0] < cb[2] and bb[2] > cb[0]
+                    and sum(t in set(ct[-len(nt) - 4:]) for t in nt) >= 0.8 * len(nt)):
+                dupes[id(n)] = (n, f)
+                break
+    for n, f in dupes.values():
+        cb, bb = f["caption_box"]["bbox"], n["boxes"][0]["bbox"]
+        f["caption_box"] = {**f["caption_box"], "bbox": [
+            round(min(cb[0], bb[0]), 4), round(min(cb[1], bb[1]), 4),
+            round(max(cb[2], bb[2]), 4), round(max(cb[3], bb[3]), 4)]}
+        f["caption_line_count"] = max(f.get("caption_line_count") or 1, 1) + (n.get("line_count") or 1)
+        f["boxes"] = [b for b in f.get("boxes") or [] if b.get("bbox") != cb] + [f["caption_box"]]
+    if not claimed and not dupes:
         return
     for n, f in claimed.values():
         cap = f["caption"].rstrip()
         body = (n.get("body") or "").strip()
+        # A STRAY MARKER IS NOT CAPTION. PHY11L ch02 p008's (a)-(c) lines under Fig. 2.7 came
+        # through ending ` ⊳` -- the arrow that opens the Example box set beside them.
+        body = re.sub(r"\s*[\u22b3\u25b6\u25ba\u25b8\u25c0\u25c4\u2023]+\s*$", "", body)
         base = len(cap) + 1
         f["caption"] = f"{cap} {body}"
         # A list's marks still live on its items at this point in the build.
@@ -2439,8 +3856,15 @@ def _absorb_caption_tails(tree):
             round(min(cb[0], bb[0]), 4), round(min(cb[1], bb[1]), 4),
             round(max(cb[2], bb[2]), 4), round(max(cb[3], bb[3]), 4)]}
         f["caption_line_count"] = (f.get("caption_line_count") or 1) + (n.get("line_count") or 1)
-        # the folded line starts a printed line of its own, as the book sets it
-        f["caption_line_starts"] = list(f.get("caption_line_starts") or []) + [base]
+        # the folded line starts a printed line of its own, as the book sets it -- and so does
+        # each lettered part after it, when the block printed that many lines: Fig. 2.7 sets
+        # (a), (b) and (c) one under another, and given one start the three were run together
+        # on one line, squeezed to fit (PHY11L ch02 p008).
+        labels = [m_.start() for m_ in re.finditer(r"(?:^|(?<=\s))\(\s?[a-h]\s?\)", body)]
+        starts = [base]
+        if len(labels) > 1 and (n.get("line_count") or 1) >= len(labels):
+            starts = [base + k for k in labels]
+        f["caption_line_starts"] = list(f.get("caption_line_starts") or []) + starts
         f["boxes"] = [b for b in f.get("boxes") or [] if b.get("bbox") != cb] + [f["caption_box"]]
 
     def prune(nodes):
@@ -2448,7 +3872,7 @@ def _absorb_caption_tails(tree):
         for n in nodes:
             if n.get("children"):
                 n["children"] = prune(n["children"])
-            if id(n) not in claimed:
+            if id(n) not in claimed and id(n) not in dupes:
                 out.append(n)
         return out
 
@@ -2464,7 +3888,7 @@ def _order_lettered_siblings(tree):
     and each captioned with a single letter is reordered.
     """
     def letter(n):
-        m = re.match(r"^\s*(?:Figure|Fig\.)\s*\d+\.\d+\.?\s*\(([a-z])\)", n.get("caption") or "")
+        m = re.match(r"^\s*(?:Figure|FIGURE|Fig\.)\s*\d+\.\d+\.?\s*\(([a-z])\)", n.get("caption") or "")
         return m.group(1) if m else None
 
     def fix(nodes):
@@ -2495,7 +3919,12 @@ def _title_unnumbered_sections(tree):
         if n.get("kind") != "section" or (n.get("title") or "").strip():
             continue
         body = re.sub(r"\s+", " ", n.get("body") or "").strip()
-        if not body or len(body) > 80 or body.endswith("."):
+        # (a heading set WHOLLY BOLD is one at any length: PHY12L ch02 p018's `2. At the surface
+        # of a charged conductor, electrostatic field must be normal to the surface at every
+        # point` is 106 characters, and with no title it printed as a blank gap)
+        _bold = any(m.get("b") and m.get("from", 0) <= 0 and m.get("to", 0) >= len(body) - 1
+                    for m in n.get("marks") or [])
+        if not body or (len(body) > 80 and not (_bold and len(body) <= 220)) or body.endswith("."):
             continue
         n["title"] = body
         for k in ("body", "body_md", "marks", "sentences", "terms"):
@@ -2574,6 +4003,92 @@ def _split_label_lines(tree):
                 i += 1
 
     walk(tree)
+
+
+def _drop_exercise_echoes(tree):
+    """A block in the Exercises that only repeats a question's own text goes.
+
+    PHY11L ch05 p020: question 5.8's parts (c) and (d), printed at the head of the next page,
+    and the `(i) t^1/2 (ii) t ...` options of 5.9 and 5.10 were both parts of their questions AND
+    loose list nodes beside them, so each printed twice, one copy over the other. A list or
+    paragraph under Exercises whose words all occur, in order, in one question's body and parts
+    is that question's text and is dropped (the question keeps it)."""
+    def norm(t):
+        return re.sub(r"[^a-z0-9]+", "", (t or "").lower())
+
+    def rec(nodes, in_ex):
+        qs = [n for n in nodes if n.get("kind") == "question"]
+        texts = [norm((q.get("body") or "") + " ".join(sp.get("body") or "" for sp in q.get("parts") or []))
+                 for q in qs]
+        for n in list(nodes):
+            if n.get("children"):
+                rec(n["children"], in_ex or n.get("kind") == "exercises")
+            if not in_ex or n.get("kind") not in ("list", "para"):
+                continue
+            t = norm(n.get("body") or " ".join(it.get("body") or "" for it in n.get("items") or []))
+            if len(t) >= 6 and any(t in qt for qt in texts):
+                nodes.remove(n)
+    rec(tree, False)
+
+
+def _adopt_orphan_captions(tree):
+    """A figure's caption read as a paragraph goes back to its figure.
+
+    PHY11L ch08 p002 and ch05 p002: `Fig. 8.1 (a) A cylindrical body under tensile stress ...`
+    reached the tree as a paragraph after the text, while the figure above it on the same page
+    had no caption and no number. A paragraph opening `Fig./Figure/Table n.m` that does not go
+    on as a sentence about the figure (`... describes`, `... shows`) becomes the caption of the
+    uncaptioned figure on its page whose artwork ends nearest above it, and leaves the prose."""
+    mention = re.compile(r"^[a-z]?\s*(?:shows|depicts|indicates|illustrates|gives|represents|"
+                         r"describes|summari[sz]es|lists|compares|plots|simply|is|are)\b")
+    cap = re.compile(r"^\s*(Figure|FIGURE|Fig\.|Table)\s*(\d+\.\d+)\s*(.*)$", re.S)
+    figs = [n for n in _walk_nodes(tree) if n.get("kind") in ("figure", "table")
+            and not (n.get("caption") or "").strip() and n.get("boxes")]
+
+    def rec(nodes):
+        for n in list(nodes):
+            if n.get("children"):
+                rec(n["children"])
+            m = cap.match(n.get("body") or "") if n.get("kind") == "para" else None
+            if not m or mention.match(m.group(3)) or not n.get("boxes"):
+                continue
+            b = n["boxes"][0]
+            want = "table" if m.group(1) == "Table" else "figure"
+            cands = [f for f in figs if f["kind"] == want
+                     and (f["boxes"][0].get("page_file") or f.get("page_file"))
+                     == (b.get("page_file") or n.get("page_file"))
+                     and f["boxes"][0]["bbox"][3] <= b["bbox"][1] + 0.02]
+            if not cands:
+                continue
+            f = max(cands, key=lambda f: f["boxes"][0]["bbox"][3])
+            f["caption"] = n["body"].strip()
+            f["caption_marks"] = [{"from": 0, "to": m.end(2) - m.start(1), "b": True}]
+            f["caption_box"] = dict(b, src=b.get("src") or "measured",
+                                    page_file=b.get("page_file") or n.get("page_file"))
+            f["number"] = m.group(2)
+            figs.remove(f)
+            nodes.remove(n)
+    rec(tree)
+
+
+def _drop_caption_repeats(tree):
+    """A caption that ends by repeating its own last part says it once.
+
+    BIO11O ch22 p336: `... (a) Adrenal gland above kidney (b) Section showing two parts of
+    adrenal gland (b) Section showing two parts of adrenal gland` -- the book prints (b) once;
+    the two reads of the caption's last line were joined. Only a labelled tail of 10+ characters
+    repeated back to back is cut, so a caption that names a part twice on purpose keeps it."""
+    for n in _walk_nodes(tree):
+        cap = n.get("caption")
+        if not isinstance(cap, str):
+            continue
+        m = re.search(r"(\(\w{1,4}\)\s*\S.{9,}?)\s+\1\s*$", cap, re.S)
+        if not m:
+            continue
+        cut = m.start() + len(m.group(1))
+        n["caption"] = cap[:cut]
+        n["caption_marks"] = [{**mk, "to": min(mk["to"], cut)}
+                              for mk in n.get("caption_marks") or [] if mk["from"] < cut]
 
 
 def _squeeze_caption_spaces(tree):
@@ -2707,6 +4222,55 @@ def _title_lines_snapshot(layout):
     return snap
 
 
+def _title_sizes_from_layer(layout, snap):
+    """A chapter title is set at the size the LAYER printed its words in. PHY12L ch01's opener is
+    one layer element, `Chapter One` (30pt) over `ELECTRIC CHARGES / AND FIELDS` (48pt); A2's
+    title block took the element's first run as its face, and the title printed at 30pt in a box
+    measured for 48. Each chapter title's runs take the modal size of the layer runs whose words
+    it holds (counted by characters)."""
+    import collections
+
+    def letters(s):
+        return re.sub(r"[^a-z0-9]", "", (s or "").lower())
+    for p in layout["pages"]:
+        runs = [r for s in snap.get(p["page_file"]) or [] for r in s.get("runs") or []
+                if r.get("size") and letters(r.get("t"))]
+        if not runs:
+            continue
+        for e in p["elements_in_reading_order"]:
+            if e.get("role") != "chapter_title":
+                continue
+            lt = letters(e.get("text"))
+            sizes = collections.Counter()
+            for r in runs:
+                lr = letters(r.get("t"))
+                if lr and lr in lt:
+                    sizes[round(float(r["size"]), 1)] += len(lr)
+            # ...and where the layer gave the element ONE run at its first line's size (PHY12L
+            # ch01's whole opener is one 30pt run), each line's size is that size scaled by its
+            # height against the first line's: `ELECTRIC CHARGES` is 47pt tall to `Chapter
+            # One`'s 29, so 48pt
+            for s in snap.get(p["page_file"]) or []:
+                srs = [r for r in s.get("runs") or [] if r.get("size")]
+                lbs = [lb for lb in s.get("line_boxes_pt") or [] if lb.get("bbox_pt")]
+                if len({round(float(r["size"]), 1) for r in srs}) != 1 or len(lbs) < 2:
+                    continue
+                h0 = lbs[0]["bbox_pt"][3] - lbs[0]["bbox_pt"][1]
+                if h0 <= 0:
+                    continue
+                s0 = float(srs[0]["size"])
+                for lb in lbs:
+                    ll = letters(lb.get("text"))
+                    if ll and ll in lt:
+                        h = lb["bbox_pt"][3] - lb["bbox_pt"][1]
+                        sizes[round(s0 * h / h0 * 2) / 2] += 10 * len(ll)
+            if not sizes:
+                continue
+            big = sizes.most_common(1)[0][0]
+            if any(abs(float(r.get("size") or 0) - big) > 0.5 for r in e.get("runs") or []):
+                e["runs"] = [dict(r, size=big) for r in e.get("runs") or []]
+
+
 def _restore_title_lines(layout, snap):
     """`Chapter 2` and `Biological Classification` are two printed lines, in their own case.
 
@@ -2735,10 +4299,27 @@ def _restore_title_lines(layout, snap):
                         round(bs[0] + (b[2] - bp[0]) * sx, 4), round(bs[1] + (b[3] - bp[1]) * sy, 4)]
             run0 = dict((s.get("runs") or [{}])[0])
             lbs = s.get("line_boxes_pt") or []
-            m = re.match(r"(?is)^\s*(chapter\s*\d+)\s+(.+?)\s*$", s["text"] or "")
-            if m and len(lbs) == 2:
-                for text, lb in ((re.sub(r"\s+", " ", m.group(1)), lbs[0]), (m.group(2), lbs[1])):
-                    pieces.append((text, list(lb["bbox_pt"]), sheet(lb["bbox_pt"]), run0, {}))
+            # (the number may be a WORD and the title two lines: PHY12L ch06's `Chapter Six` (30pt)
+            # over `ELECTROMAGNETIC / INDUCTION` (48pt) is one layer element, and as one node the
+            # chapter number printed at the title's 48pt)
+            _wnum = (r"\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
+                     r"thirteen|fourteen|fifteen|sixteen")
+            m = re.match(r"(?is)^\s*(chapter\s*(?:" + _wnum + r"))\s+(.+?)\s*$", s["text"] or "")
+            lbs_ = sorted([lb for lb in lbs if lb.get("bbox_pt")], key=lambda lb: lb["bbox_pt"][1])
+            if (m and len(lbs_) >= 2
+                    and letters(lbs_[0].get("text")) == letters(m.group(1))):
+                pieces.append((re.sub(r"\s+", " ", m.group(1)), list(lbs_[0]["bbox_pt"]),
+                               sheet(lbs_[0]["bbox_pt"]), run0, {}))
+                rest = lbs_[1:]
+                rb = [min(l["bbox_pt"][0] for l in rest), min(l["bbox_pt"][1] for l in rest),
+                      max(l["bbox_pt"][2] for l in rest), max(l["bbox_pt"][3] for l in rest)]
+                h0 = lbs_[0]["bbox_pt"][3] - lbs_[0]["bbox_pt"][1]
+                h1 = rest[0]["bbox_pt"][3] - rest[0]["bbox_pt"][1]
+                own_ = ({"line_count": len(rest), "line_boxes_pt": rest} if len(rest) > 1 else {})
+                run1 = dict(run0)
+                if run0.get("size") and h0 > 0:
+                    run1["size"] = round(float(run0["size"]) * h1 / h0 * 2) / 2
+                pieces.append((re.sub(r"\s+", " ", m.group(2)).strip(), rb, sheet(rb), run1, own_))
             else:
                 # A separate layer element keeps ITS OWN size: `CHAPTER 1` is set at 26pt under a
                 # 30pt title (BIO12L ch01), and copying the merged element's size_rel gave the
@@ -2831,8 +4412,8 @@ def chapter_title_of(pages):
         titles = [e["text"].strip() for e in p["elements_in_reading_order"]
                   if e["role"] == "chapter_title"]
         for t in titles:
-            if not re.match(r"^\s*chapter\s+\d+\s*$", t, re.I):
-                return re.sub(r"(?i)^chapter\s*\d+\s*", "", t).strip()
+            if not re.match(r"^\s*chapter\s+(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\s*$", t, re.I):
+                return re.sub(r"(?i)^chapter\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\b\s*", "", t).strip()
     return ""
 
 
@@ -2862,6 +4443,7 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
         # geometry-derived table grid with the agent's transcription where one exists.
         special_stats = join_agent_special.apply_agent_special(layout, chapter, steps_dir=steps)
         _restore_title_lines(layout, title_snap)
+        _title_sizes_from_layer(layout, title_snap)
 
     subject, klass, edition = design_lib.parse_book_id(book_id)
     book_base = f"{subject}{klass}"
@@ -2883,8 +4465,11 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
                 if (_e.get("text_source") == "a2-agent"
                         and _e["role"] in ("section_heading", "chapter_title")
                         and _t and not re.match(r"^\s*\d+\.\d", _t) and len(_t) < 70):
-                    title = re.sub(r"(?i)^chapter\s*\d+\s*", "", _t).strip()
-                    break
+                    title = re.sub(r"(?i)^chapter\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\b\s*", "", _t).strip()
+                    # A bare `CHAPTER 3` strips to nothing; the name is the NEXT heading
+                    # (BIO12O ch03 came out `ch03_chapter` by stopping here).
+                    if title:
+                        break
             if title:
                 break
     if not title:
@@ -2898,10 +4483,25 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
                 t = (e.get("text") or "").strip()
                 if (e["role"] in ("section_heading", "chapter_title")
                         and t and not re.match(r"^\s*\d+\.\d", t) and len(t) < 70):
-                    title = re.sub(r"(?i)^chapter\s*\d+\s*", "", t).strip()
-                    break
+                    title = re.sub(r"(?i)^chapter\s*(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\b\s*", "", t).strip()
+                    if title:
+                        break
             if title:
                 break
+    # A HEADING HAS A WORD. Figure labels and formula glyphs set large or bold came through as
+    # section headings -- `d`, `y`, `PV`, `φ`, `2 300( ) 385` (PHY11L ch10-14, PHY11O ch06-15) --
+    # each opening a section of its own and cutting the chapter's tree. A short glyph goes; a
+    # longer one is text.
+    for _pg in chapter_pages:
+        _keep = []
+        for _e in _pg["elements_in_reading_order"]:
+            if (_e.get("role") == "section_heading"
+                    and not re.search(r"[A-Za-z]{3,}", _e.get("text") or "")):
+                if len((_e.get("text") or "").strip()) <= 4:
+                    continue
+                _e["role"] = "paragraph"
+            _keep.append(_e)
+        _pg["elements_in_reading_order"] = _keep
     blocks = collapse_lists(stitch_across_pages(collect_blocks(
         chapter_pages, two_col=not design_lib.is_measured(book_id))))
     tree = build_tree(blocks, book_base, chapter_num)
@@ -2947,7 +4547,9 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
         "chapter": {
             "id": ct.stable_id("chapter", book_base, chapter_num, "META"),
             "number": chapter_num,
-            "title": title,
+            # one line: PHY12O ch04's opener sets `MOVING CHARGES` / `AND MAGNETISM`, and the
+            # title carried the break into the folder name, the Markdown head and the rows
+            "title": re.sub(r"\s+", " ", title or "").strip(),
             "unit": unit_number(unit_pages),
             "pages": [min(folios), max(folios)] if folios else None,
         },
@@ -2956,15 +4558,14 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
             "printed": p.get("printed_page_number"),
             "page_side": p.get("page_side"),
             "size_pt": p.get("sheet_pt"),
-            "header": next((e["text"] for e in p["elements_in_reading_order"]
-                            if e["role"] == "running_header"), None),
+            # A HEAD PRINTED ON TWO LINES is both: PHY12L ch05 sets `Magnetism and` over `Matter`
+            # in its recto tab, and the page kept only the first line.
+            "header": _head_lines(p)[0],
             # Where the running head printed. Its box runs from the folio to the far end of
             # the line, so the head sits at the box's OUTER end: the right on a verso
             # (`Biology` ends at x 550.6 on p004), the left on a recto. Without it the head was
             # placed at a fixed 34% across every verso, mid-page.
-            "header_bbox": next(([round(v, 4) for v in (e.get("bbox_sheet") or e["bbox"])]
-                                 for e in p["elements_in_reading_order"]
-                                 if e["role"] == "running_header"), None),
+            "header_bbox": _head_lines(p)[1],
             "footer": p.get("imprint"),
             # ...where and in what type the imprint prints: Class 12 sets `Reprint 2026-27` in
             # Arial 8pt at y 0.971, centred; the render set it in Bookman 12mm off the foot.
@@ -3016,6 +4617,9 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
                  "items": _rail_items(e.get("text", "")),
                  "indent_pt": _rail_indent(e),
                  "style": _run_style(e),
+                 # its printed lines, for `_merge_split_rail` only (removed there)
+                 "_rows": [(ln["bbox_pt"][1], (ln.get("text") or "").strip())
+                           for ln in e.get("line_boxes_pt") or [] if ln.get("bbox_pt")],
                  # the entry's NUMBER weight when it differs from its title's (PHY11: bold `1.1`)
                  **({"num_b": e["num_b"]} if e.get("num_b") is not None else {})}
                 for e in p["elements_in_reading_order"]
@@ -3024,9 +4628,16 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
             # THE BOOK'S OWN DECORATION AND TYPE, measured off the page (see
             # `extract_page_layout.page_decor`): panels, bands, boxes, tints and rules in paint
             # order, and the running head's and folio's face, size and colour.
-            "decor": p.get("decor"),
+            "decor": _with_markers(p),
+            # (the style of the element the head's TEXT came from: the first running-head
+            # element of PHY12L ch10 p005 is an equation's stray subscript `2`, which has no
+            # style, and the head fell back to Class 11 small capitals)
             "header_style": next((_run_style(e, words=True) for e in p["elements_in_reading_order"]
-                                  if e["role"] == "running_header"), None),
+                                  if e["role"] == "running_header" and (_head_lines(p)[0] or "")
+                                  and (e.get("text") or "").strip()
+                                  and (e.get("text") or "").split()[0] in (_head_lines(p)[0] or "").split()[:1]),
+                                 next((_run_style(e, words=True) for e in p["elements_in_reading_order"]
+                                       if e["role"] == "running_header"), None)),
             "folio": next(({"bbox": [round(v, 4) for v in (e.get("bbox_sheet") or e["bbox"])],
                             "style": _run_style(e)}
                            for e in p["elements_in_reading_order"]
@@ -3154,6 +4765,15 @@ def _split_parts(nn, _p):
     # Only split a genuine run: (a)(b)(c) or (i)(ii)(iii), in order, starting at the first.
     if labels[0] not in ("(a)", "(i)"):
         return
+    # A SERIES THAT STARTS AGAIN: the first run is the stem's own words. PHY11L ch13's 13.4 asks
+    # `Which ... represent (a) simple harmonic, (b) periodic but not simple harmonic, and (c)
+    # non-periodic motion? ...` and then lists its parts (a)-(f); split at the first `(a)`, the
+    # stem became three parts and the six real ones ran together inside the third.
+    restart = [i for i in range(1, len(bits) - 1, 2) if bits[i] == labels[0]]
+    if len(restart) > 1:
+        r = restart[-1]
+        bits = [" ".join(x.strip() for x in bits[:r] if x.strip())] + bits[r:]
+        labels = [bits[i] for i in range(1, len(bits) - 1, 2)]
     stem = bits[0].strip()
     # A part starts only at the NEXT label of the first label's own series. In a match-the-
     # following question `(a) Operculum (i) Ctenophora` is ONE row -- the (i) is the second
@@ -3177,6 +4797,473 @@ def _split_parts(nn, _p):
     nn["sentences"] = ct.split_sentences(stem)
     nn["marks"] = [m for m in (nn.get("marks") or []) if m["to"] <= len(stem)]
     nn["parts"] = parts
+
+
+# AN UNLETTERED OPTION LINE IS STILL THE QUESTION'S OPTION.
+#
+# BIO11O ch01 exercise 5 prints "Identify the correctly written name." and then, indented on
+# their own lines, `Mangifera Indica` and `Mangifera indica`. With no (a)/(b) label nothing
+# claimed them: the indent made them `side` paragraphs after the question, so the JSON lost
+# which question they answer and the exact page drew them at their printed y over question 5's
+# own text, which wraps to a second line there. A short unnumbered line set directly under a
+# question, on its page and not left of it, is one of that question's options.
+_OPTION_MAX = 60
+
+def _q_add_rows(q, rows):
+    """Rows of a block absorbed into question `q` (its formula, its closing sentence), after the
+    question's own: `q_line_geom` places the whole question line by line (PHY11L ch13 p277's
+    13.17, whose period formula and `where ρ is the density of cork ...` are blocks of their
+    own). Row numbers run on from the question's."""
+    key = "_q_rows" if q.get("_q_rows") else "_print_rows"
+    have = q.get(key)
+    if not have or not rows:
+        return
+    # (never a row it already holds: a block's rows can reach a question by two paths)
+    seen_ = {tuple(round(v, 4) for v in r["bbox"]) for r in have if r.get("bbox")}
+    rows = [r for r in rows if not (r.get("bbox") and tuple(round(v, 4) for v in r["bbox"]) in seen_)]
+    if not rows:
+        return
+    r0 = 1 + max(r.get("row", 0) for r in have)
+    base = min(r.get("row", 0) for r in rows)
+    q[key] = list(have) + [dict(r, row=r.get("row", 0) - base + r0) for r in rows]
+
+
+def _absorb_option_lines(nodes):
+    for n in nodes:
+        ch = n.get("children") or []
+        i = 1
+        while i < len(ch):
+            q, p = ch[i - 1], ch[i]
+            t = (p.get("body") or "").strip()
+            qb = ((q.get("boxes") or [{}])[0]).get("bbox")
+            pb = ((p.get("boxes") or [{}])[0]).get("bbox")
+            # A LABELLED option line can come through as a `box` too: BIO11O ch05 exercise 1's
+            # `(a) Banyan tree (b) Turnip (c) Mangrove trees` was read as a tinted block, so the
+            # exact page drew it as a block of its own, after question 4 in reading order.
+            if (q.get("kind") == "question"
+                    and (p.get("kind") == "para"
+                         or (p.get("kind") == "box" and _PART_LEAD.match(t)))
+                    and p.get("page_file") == q.get("page_file")
+                    and t and len(t) <= _OPTION_MAX and "\n" not in t
+                    and not re.match(r"^\s*\d", t)
+                    and qb and pb and pb[0] >= qb[0] - 0.005 and pb[1] >= qb[1]):
+                marks = p.get("marks") or []
+                # A SCRAP OF THE QUESTION'S OWN FORMULA is no option: PHY11L ch14 p020's 14.4 prints
+                # `v = √(γP/ρ)` with the root's `ρ` under its bar, the layer kept that `ρ` as a line
+                # of its own, and it printed as a fourth part under (c). One or two symbols, no
+                # word, every one of them in the question's text, leave the page.
+                # (or a question whose formula is inline LaTeX: `\rho`, not `ρ`, in its text)
+                # (...or the NEXT question's: 14.4's `γP` numerator stood under 14.3's last line,
+                # and 14.3 took it as a part)
+                def _owns(x):
+                    b_ = (x or {}).get("body") or ""
+                    return "$" in b_ or all(c in b_ for c in t if not c.isspace())
+                nxt = ch[i + 1] if i + 1 < len(ch) and ch[i + 1].get("kind") == "question" else None
+                if (not p.get("latex") and len(t) <= 3 and not re.search(r"[A-Za-z]{2,}", t)
+                        and (_owns(q) or (nxt is not None and _owns(nxt)))):
+                    del ch[i]
+                    continue
+                # AN EQUATION KEEPS ITS LaTeX: PHY11L ch13 p019's 13.17 period `T = 2π √(hρ/ρl g)`
+                # came in as the plain body `T = 2π \sqrth\rho/\rho_1 g`, the `\sqrt{\frac..}` lost
+                # its braces, and the formula printed as nothing
+                if p.get("latex"):
+                    # (set as the book sets it, display size, on its own measured row)
+                    tex = "$\\displaystyle " + p["latex"].strip() + "$"
+                    q.setdefault("parts", []).append({"body": tex, "body_md": tex, "marks": []})
+                    # (the row's text as PRINTED, the LaTeX commands left out: as `\displaystyle
+                    # ... \mathrm{H}` it matched no letters of the question, and PHY12L ch13
+                    # p017's 13.8 lost its line placement -- flowed, its stem no longer hung)
+                    _q_add_rows(q, [{"text": re.sub(r"\\[A-Za-z]+", " ", tex), "bbox": list(pb),
+                                     "solo": True, "row": 0}])
+                    del ch[i]
+                    continue
+                run = _cut_run(t, marks)
+                if run and not q.get("parts"):
+                    q["parts_inline"] = True      # several labels on the one printed line
+                q.setdefault("parts", []).extend(
+                    [{"body": b, "body_md": ct.to_body_md(b, m), "marks": m} for b, m in run]
+                    or [{"body": t, "body_md": p.get("body_md") or t, "marks": marks}])
+                del ch[i]
+                continue                          # the next line may be another option
+            i += 1
+        _absorb_option_lines(ch)
+
+
+def _cut_run(body, marks):
+    """`(i) A (ii) B` -> [("(i) A", marks), ("(ii) B", marks)], cut at each label of the FIRST
+    label's own series; [] when `body` does not open on a label or holds only one. Any letter
+    may be a label here -- BIO11O ch22 exercise 3 runs to (l) -- since only the next label of
+    the series cuts."""
+    hits = list(re.finditer(r"\s*(\((?:[a-z]|[ivx]{1,5})\))\s*", body))
+    if not hits or hits[0].start(1) != 0:
+        return []
+    cuts, cur = [0], hits[0].group(1).strip("()")
+    for m in hits[1:]:
+        mk = m.group(1).strip("()")
+        # A letter may skip one, as printed: BIO11O ch21 exercise 12 runs (a)-(d) then (f).
+        nxt = set(_next_markers(cur))
+        if len(cur) == 1 and cur not in "ivx" and cur < "y":
+            nxt.add(chr(ord(cur) + 2))
+        if mk in nxt:
+            cuts.append(m.start(1))
+            cur = mk
+    if len(cuts) < 2:
+        return []
+    out = []
+    for a, z in zip(cuts, cuts[1:] + [len(body)]):
+        z = a + len(body[a:z].rstrip())
+        out.append((body[a:z], [{**mk, "from": max(mk["from"], a) - a,
+                                  "to": min(mk["to"], z) - a}
+                                 for mk in marks if min(mk["to"], z) > max(mk["from"], a)]))
+    return out
+
+
+def _split_run_parts(nn, _p):
+    """A sub-part that holds two labelled parts is two parts.
+
+    BIO11O ch05 exercise 2 came through as ONE part `(i) Underground parts of a plant are not
+    always roots. (ii) Flower is a modified shoot.`, which the book sets on two lines; the
+    Markdown printed both on one. A match-the-following row is left whole: its `(i)` is the
+    second column, and `(h) ... (i) ...` would read as one series.
+
+    Most such runs ARE one printed line (BIO11O ch04 exercise 8's `(a) Porifera (b) Ctenophora
+    ...`), so whether the pieces go one per line is the book's call: `_mark_inline_parts`
+    decides it from `print_lines`, which runs next. Without them the pieces stay on one line,
+    as the single part was drawn."""
+    if (nn.get("kind") != "question" or not nn.get("parts")
+            or re.search(r"\bmatch\b", nn.get("body") or "", re.I)):
+        return
+    out, cut = [], False
+    for sp in nn["parts"]:
+        run = [] if sp.get("columns") else _cut_run(sp.get("body") or "", sp.get("marks") or [])
+        if not run:
+            out.append(sp)
+            continue
+        cut = True
+        keep = {k: v for k, v in sp.items() if k not in ("body", "body_md", "marks")}
+        out += [{**keep, "body": b, "body_md": ct.to_body_md(b, m), "marks": m} for b, m in run]
+    nn["parts"] = out
+    if cut and not nn.get("print_lines"):
+        nn["parts_inline"] = True
+
+
+_TEX_SYM = {"longrightarrow": "→", "rightarrow": "→", "to": "→", "leftarrow": "←",
+            "longleftarrow": "←", "rightleftharpoons": "⇌", "leftrightarrow": "↔",
+            "equiv": "≡", "times": "×", "pm": "±", "cdot": "·", "uparrow": "↑",
+            "downarrow": "↓", "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ",
+            "Delta": "Δ", "mu": "μ", "Psi": "Ψ", "psi": "ψ", "oplus": "⊕", "%": "%",
+            "{": "{", "}": "}", "ldots": "...", "dots": "...", "circ": "°", "neq": "≠",
+            "leq": "≤", "geq": "≥", "approx": "≈", "infty": "∞"}
+_TEX_SYM.update({
+    "epsilon": "ε", "varepsilon": "ε", "zeta": "ζ", "eta": "η", "theta": "θ", "vartheta": "ϑ",
+    "iota": "ι", "kappa": "κ", "lambda": "λ", "nu": "ν", "xi": "ξ", "pi": "π", "rho": "ρ",
+    "sigma": "σ", "tau": "τ", "upsilon": "υ", "phi": "φ", "varphi": "φ", "chi": "χ",
+    "omega": "ω", "Gamma": "Γ", "Theta": "Θ", "Lambda": "Λ", "Xi": "Ξ", "Pi": "Π",
+    "Sigma": "Σ", "Phi": "Φ", "Omega": "Ω", "partial": "∂", "nabla": "∇", "int": "∫",
+    "oint": "∮", "iint": "∬", "sum": "Σ", "prod": "Π", "propto": "∝", "sim": "~",
+    "simeq": "≃", "cong": "≅", "ll": "≪", "gg": "≫", "le": "≤", "ge": "≥", "ne": "≠",
+    "lt": "<", "gt": ">", "parallel": "∥", "perp": "⊥", "angle": "∠", "prime": "′",
+    "hbar": "ℏ", "ell": "ℓ", "div": "÷", "mp": "∓", "cdots": "⋯", "vdots": "⋮",
+    "Rightarrow": "⇒", "Leftarrow": "⇐", "Leftrightarrow": "⇔", "implies": "⇒",
+    "therefore": "∴", "because": "∵", "degree": "°", "AA": "Å", "langle": "⟨",
+    "rangle": "⟩", "lvert": "|", "rvert": "|", "vert": "|", "|": "‖", "Vert": "‖",
+    "approxeq": "≊", "triangle": "△", "star": "⋆", "ast": "∗", "bullet": "•",
+    "in": "∈", "forall": "∀", "exists": "∃", "cap": "∩", "cup": "∪", "subset": "⊂",
+    "lfloor": "⌊", "rfloor": "⌋", "lceil": "⌈", "rceil": "⌉", "#": "#", "&": "&",
+    "_": "_", "$": "$"})
+_TEX_ACCENT = {"hat": "\u0302", "widehat": "\u0302", "vec": "\u20d7",
+               "overrightarrow": "\u20d7", "bar": "\u0305", "overline": "\u0305",
+               "dot": "\u0307", "ddot": "\u0308", "tilde": "\u0303",
+               "widetilde": "\u0303"}
+_TEX_FUNC = {"sin", "cos", "tan", "cot", "sec", "csc", "arcsin", "arccos", "arctan",
+             "sinh", "cosh", "tanh", "log", "ln", "lg", "exp", "lim", "max", "min", "sup",
+             "inf", "det", "deg", "arg", "dim", "gcd", "mod", "bmod"}
+
+
+def _tex_group(t):
+    """A fraction's term, bracketed only when it is more than one symbol run (`dv`, `Δx`)."""
+    t = t.strip()
+    return t if re.fullmatch(r"[\w\u0300-\u036f\u20d7Δ.′°]+", t) else f"({t})"
+
+
+_TEX_SUB = str.maketrans("0123456789+-−()=" "aehijklmnoprstuvx",
+                         "₀₁₂₃₄₅₆₇₈₉₊₋₋₍₎₌" "ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ")
+_TEX_SUP = str.maketrans("0123456789+-−()=in", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻⁽⁾⁼ⁱⁿ")
+
+
+def tex_text(tex):
+    """LaTeX as plain Unicode text, the way the clean equation bodies already read:
+    `Starch → (pH 6.8)(Salivary Amylase) Maltose`, `C₆H₁₂O₆ + 6O₂ → 6CO₂ + ...`. Rows of an
+    array or matrix become lines; a braced stack (`Proteins / Peptones / Proteoses }`)
+    becomes one comma-separated group."""
+    s, i = tex, [0]
+
+    def arg():
+        while i[0] < len(s) and s[i[0]] == " ":
+            i[0] += 1
+        if i[0] >= len(s):
+            return ""
+        if s[i[0]] == "{":
+            depth, j = 0, i[0]
+            while j < len(s):
+                depth += {"{": 1, "}": -1}.get(s[j], 0) if s[j - 1:j] != "\\" or j == 0 else 0
+                if depth == 0:
+                    break
+                j += 1
+            inner, i[0] = s[i[0] + 1:j], j + 1
+            return tex_text(inner)
+        if s[i[0]] == "\\":
+            return seq(one=True)
+        i[0] += 1
+        return s[i[0] - 1]
+
+    def script(text, table, mark):
+        # A script with no Unicode form keeps its `_` / `^`: `a_y`, `(1 - v²/c²)^(1/2)` -- as
+        # bare `(1/2)` the power read as a product.
+        if all(c.translate(table) != c or c == " " for c in text):
+            return text.translate(table)
+        return mark + (text if len(text) == 1 else f"({text})")
+
+    def seq(one=False):
+        out = []
+        while i[0] < len(s):
+            c = s[i[0]]
+            if c == "\\":
+                m = re.match(r"\\([A-Za-z]+|.)", s[i[0]:])
+                name = m.group(1)
+                i[0] += m.end()
+                if name in ("text", "mathrm", "textbf", "mathbf", "textit", "mathit",
+                            "operatorname", "overparen", "underline", "boxed", "mbox"):
+                    out.append(arg())
+                elif name in ("overset", "underset", "stackrel"):
+                    a = arg()
+                    out.append(f"{arg()} ({a})")
+                elif name in ("xrightarrow", "xleftarrow"):
+                    below = ""
+                    if s[i[0]:i[0] + 1] == "[":
+                        j = s.index("]", i[0])
+                        below, i[0] = tex_text(s[i[0] + 1:j]), j + 1
+                    above = arg()
+                    arrow = "→" if name == "xrightarrow" else "←"
+                    out.append(f"{arrow} " + "".join(f"({x})" for x in (below, above) if x))
+                elif name in ("frac", "dfrac", "tfrac"):
+                    # `dv/dt`, `Δx/Δt`, `(x(4.0) - x(2.0))/(4.0 - 2.0)`: brackets only round a
+                    # term that needs them.
+                    a = arg()
+                    b = arg()
+                    out.append(f"{_tex_group(a)}/{_tex_group(b)}")
+                elif name == "sqrt":
+                    if s[i[0]:i[0] + 1] == "[":
+                        j = s.index("]", i[0])
+                        root, i[0] = tex_text(s[i[0] + 1:j]), j + 1
+                        out.append(f"{root.translate(_TEX_SUP)}√({arg()})")
+                    else:
+                        out.append(f"√({arg()})")
+                elif name in _TEX_ACCENT:
+                    # `\hat{i}` is î, `\vec{F}` is F⃗: the accent is a combining mark on the
+                    # last letter. Dropped, PHY11L's unit vectors read as plain `i × j = k`.
+                    a = arg()
+                    out.append(a + _TEX_ACCENT[name] if a else "")
+                elif name in _TEX_FUNC:
+                    # `\cos`, `\lim`: an operator NAME, printed as its letters. Dropped, PHY11L's
+                    # `x = A\cos(\omega t + \phi)` read `x = A( t + )`.
+                    out.append(name if s[i[0]:i[0] + 1] in ("(", "_", "^", "") else name + " ")
+                elif name == "begin":
+                    env = arg()
+                    if env in ("array", "tabular") and s[i[0]:i[0] + 1] == "{":
+                        arg()
+                    end = s.find("\\end{" + env + "}", i[0])
+                    end = len(s) if end < 0 else end
+                    rows = [tex_text(re.sub(r"^\s*\[[^\]]*\]", "", r))
+                            for r in re.split(r"\\\\", s[i[0]:end])]
+                    i[0] = end + len("\\end{" + env + "}")
+                    rows = [r for r in rows if r.strip()]
+                    if env in ("vmatrix", "Vmatrix", "bmatrix", "pmatrix"):
+                        # a determinant keeps its rows apart: `|î ĵ k̂; aₓ a_y a_z; ...|`
+                        o, c = {"vmatrix": "||", "Vmatrix": "‖‖", "bmatrix": "[]",
+                                "pmatrix": "()"}[env]
+                        out.append(o + "; ".join(rows) + c)
+                    else:
+                        out.append((", " if env in ("matrix", "smallmatrix")
+                                    else "\n").join(rows))
+                elif name in ("left", "right", "big", "Big", "bigg", "Bigg"):
+                    if s[i[0]:i[0] + 1] == "\\":
+                        i[0] += 2
+                    elif i[0] < len(s):
+                        d = s[i[0]]
+                        i[0] += 1
+                        if d in "()[]|":
+                            out.append(d)
+                elif name in ("displaystyle", "textstyle", "scriptstyle", "limits", "nolimits"):
+                    pass
+                elif name in (",", ";", ":", " ", "quad", "qquad", "!", "enspace"):
+                    out.append(" ")
+                else:
+                    out.append(_TEX_SYM.get(name, ""))
+            elif c in "_^":
+                i[0] += 1
+                out.append(script(arg(), _TEX_SUB if c == "_" else _TEX_SUP, c))
+            elif c == "{":
+                out.append(arg())
+            elif c == "&":
+                out.append(" ")
+                i[0] += 1
+            elif c == "}":
+                i[0] += 1
+            else:
+                out.append(c)
+                i[0] += 1
+            if one:
+                break
+        return "".join(out)
+
+    text = seq()
+    return "\n".join(re.sub(r"[ \t]+", " ", ln).strip() for ln in text.split("\n")).strip()
+
+
+def _body_from_latex(nn, _p):
+    """An equation whose text-layer body is unreadable takes its text from its LaTeX.
+
+    The text layer sets a brace or a labelled arrow from private-use glyphs: BIO11O ch16's
+    protein digestion came through as `\\uf8fc Proteins Peptones Proteoses ... Dipeptides
+    eptidase Carboxyp`, and that body is what the Markdown printed. The node's `latex` (from
+    A2S) is right, so the body is rebuilt from it; the exact page typesets the LaTeX itself."""
+    body = nn.get("body") or ""
+    if nn.get("latex") and re.search("[-]", body):
+        nn["body"] = tex_text(nn["latex"])
+        nn["marks"] = []
+        nn["body_md"] = ct.to_body_md(nn["body"], [])
+        nn["sentences"] = ct.split_sentences(nn["body"])
+
+
+def _equation_body(nn, _p):
+    """An equation's body is its LaTeX read as plain text, never half-stripped LaTeX.
+
+    A2S's multi-line or fractional LaTeX was flattened by deleting its braces, so PHY11L's
+    bodies read `\\fracdvdt`, `\\textitAverage velocity = x(4.0) - x(2.0)/4.0 - 2.0` and
+    `\\lim_\\Delta A \\to 0 \\Delta F/\\Delta A` -- the numerator and denominator could not be
+    told apart. A body still holding a backslash is rebuilt by `tex_text`: `dv/dt`,
+    `(x(4.0) - x(2.0))/(4.0 - 2.0)`, `lim_(Δ A → 0) ΔF/ΔA`."""
+    tex, body = nn.get("latex"), nn.get("body") or ""
+    if not tex or nn.get("kind") not in ("para", "box") or "\\" not in body:
+        return
+    flat = tex_text(tex)
+    if not flat.strip():
+        return
+    nn["body"] = flat
+    nn["marks"] = []
+    nn["body_md"] = ct.to_body_md(flat, [])
+    nn["sentences"] = ct.split_sentences(flat)
+    nn.pop("terms", None)
+
+
+def _stacked_numerals(nn, _p):
+    """A number printed OVER another (`2123` over `2123`, the dental formula) is a fraction.
+
+    BIO11O ch16 p258 was read as `2123 2123` with the first number superscript and a second
+    `sup` running from just after the pair across the next sentence, so the Markdown set
+    `The hard chewing surface ...` as superscript. Two numbers of 3+ digits one space apart,
+    the first marked `sup`, become `2123/2123` (the same length, so no other mark moves) with
+    a `frac` mark the exact page stacks; any `sup` starting on or just after the pair goes."""
+    body = nn.get("body") or ""
+    marks = nn.get("marks") or []
+    if nn.get("kind") not in ("para", "box") or not marks:
+        return
+    changed = False
+    for m in list(re.finditer(r"(?<![\d/])(\d{3,}) (\d{3,})(?![\d/])", body)):
+        s, e = m.start(1), m.end(2)
+        if not any(mk.get("sup") and mk["from"] == s for mk in marks):
+            continue
+        body = body[:m.end(1)] + "/" + body[m.end(1) + 1:]
+        marks = [mk for mk in marks if not (mk.get("sup") and s <= mk["from"] <= e + 2)]
+        marks.append({"from": s, "to": e, "frac": True})
+        changed = True
+    if changed:
+        nn["body"] = body
+        nn["marks"] = sorted(marks, key=lambda mk: mk["from"])
+        nn["body_md"] = ct.to_body_md(body, nn["marks"])
+
+
+def _blank_columns(nn, _p):
+    """A fill-in-the-blanks question set as two columns is a table, like a match question.
+
+    BIO11O ch22 exercise 4 prints the heads `Hormones` and `Target gland` over rows
+    `(a) Hypothalamic hormones ______`; read as lines, the heads became one bold line
+    `Hormones Target gland` over the rows. Each row's `columns` are its text and its blank;
+    the head part gets its two `columns` -- split where the book printed two pieces
+    (`print_pieces`) -- and `header`. Without the pieces the head stays a line of its own."""
+    pieces = nn.pop("print_pieces", None)
+    sps = nn.get("parts") or []
+    if nn.get("kind") != "question" or any(sp.get("columns") for sp in sps):
+        return
+    rows = [i for i, sp in enumerate(sps)
+            if _PART_LEAD.match(sp.get("body") or "")
+            and re.search(r"\S\s*_{5,}\s*$", sp.get("body") or "")]
+    if len(rows) < 3 or rows != list(range(rows[0], rows[0] + len(rows))):
+        return
+
+    def split(sp, at, gap):
+        body, marks = sp["body"], sp.get("marks") or []
+        cols = [body[:at].rstrip(), body[gap:].strip()]
+        b = gap + len(body[gap:]) - len(body[gap:].lstrip())
+        sp["columns"] = cols
+        sp["column_marks"] = [
+            [{**m, "to": min(m["to"], len(cols[0]))} for m in marks if m["from"] < len(cols[0])],
+            [{**m, "from": max(m["from"], b) - b, "to": m["to"] - b} for m in marks
+             if m["to"] > b]]
+    for i in rows:
+        m = re.search(r"\s*(_{5,})\s*$", sps[i]["body"])
+        split(sps[i], m.start(), m.start(1))
+    h = rows[0] - 1
+    if h < 0 or _PART_LEAD.match(sps[h].get("body") or ""):
+        return
+    head = re.sub(r"\s+", " ", sps[h].get("body") or "").strip()
+    for pc in pieces or []:
+        if len(pc) == 2 and re.sub(r"\s+", " ", " ".join(pc)).strip() == head:
+            at = len(pc[0])
+            split(sps[h], at, at)
+            sps[h]["header"] = True
+            return
+
+
+def _split_part_tail(nn, _p):
+    """The question's closing line is not its last part's text.
+
+    BIO11O ch10 exercise 7 prints `(a) synapsis (b) bivalent (c) chiasmata` on one line and
+    `Draw a diagram to illustrate your answer.` on the next; read as one run, the instruction
+    became part (c), `chiasmata Draw a diagram ...`, and printed on the parts' line. When a
+    printed line of the question (`print_lines`) is exactly how its last part ENDS, and opens
+    on a capital rather than a label, it is cut off as a `tail` part, set on its own line.
+    Only where the parts share a printed line, the part stops with no punctuation and the line
+    is a whole sentence -- a long part merely wrapping onto a line that opens on a name
+    (`Drosophila ...`) is not cut."""
+    sps = nn.get("parts") or []
+    if nn.get("kind") != "question" or not sps or sps[-1].get("columns") or sps[-1].get("tail"):
+        return
+    lines = [re.sub(r"\s+", " ", ln).strip() for ln in nn.get("print_lines") or []]
+    heads = [re.sub(r"\s+", " ", sp.get("body") or "").strip()[:12] for sp in sps]
+    heads = [h for h in heads if _PART_LEAD.match(h) and len(h) >= 6]
+    if not any(sum(1 for h in heads if h in ln) >= 2 for ln in lines):
+        return
+    last = sps[-1]
+    body = last.get("body") or ""
+    for line in lines:
+        if (len(line) >= 12 and re.match(r"[A-Z]", line) and body.endswith(line)
+                and len(line.split()) >= 3 and re.search(r"[.?!]$", line)
+                and body[:-len(line)].strip()
+                and not re.search(r"[.?!:;,)]$", body[:-len(line)].rstrip())):
+            cut = len(body) - len(line)
+            head = body[:cut].rstrip()
+            marks = last.get("marks") or []
+            last["body"] = head
+            last["marks"] = [{**m, "to": min(m["to"], len(head))} for m in marks
+                             if m["from"] < len(head)]
+            last["body_md"] = ct.to_body_md(head, last["marks"])
+            tm = [{**m, "from": max(m["from"], cut) - cut, "to": m["to"] - cut}
+                  for m in marks if m["to"] > cut]
+            sps.append({"body": line, "body_md": ct.to_body_md(line, tm), "marks": tm,
+                        "tail": True})
+            return
 
 
 
@@ -3217,7 +5304,16 @@ def _fix_numbered_list(nn, _p):
             pos, cur = 0, want
             cuts = []
             while True:
-                m = re.compile(r"(?<![\d.])" + str(cur) + r"\.\s+").search(t, pos)
+                m = re.compile(r"(?<![\w.])" + str(cur) + r"\.\s+").search(t, pos)
+                # ...or the last number PRINTED AGAIN, the book's misprint kept as printed:
+                # PHY11L ch05's summary numbers its sixth point `5.` (`5. The elastic potential
+                # energy ...`), and without the 6 it was run into point 5
+                if not m and cuts:
+                    # (never a number glued to a letter: PHY11L ch07 p015's `T2 = KS R3. The constant` cut a
+                    # second `3.` out of item 3 at the cube of `R`)
+                    m = re.compile(r"(?<![\w.])" + str(cur - 1) + r"\.\s+(?=[A-Z])").search(t, pos)
+                    if m:
+                        cur -= 1
                 if not m:
                     break
                 cuts.append((cur, m.end()))
@@ -3240,7 +5336,8 @@ def _fix_numbered_list(nn, _p):
                         f0, t0 = max(m["from"], off), min(m["to"], off + len(piece))
                         if t0 > f0:
                             pm.append({**m, "from": f0 - off, "to": t0 - off})
-                    out.append({**it, "body": piece, "marks": pm,
+                    out.append({**{k: v for k, v in it.items() if k != "_print_rows"},
+                                "body": piece, "marks": pm,
                                 "body_md": ct.to_body_md(piece, pm),
                                 "sentences": ct.split_sentences(piece),
                                 "number": str(num)})
@@ -3287,7 +5384,7 @@ def _run_style(el, words=False):
     if not r:
         return None
     return {"font": r.get("font"), "size": r.get("size"), "color": r.get("color"),
-            "b": bool(r.get("b")), "i": bool(r.get("i"))}
+            "b": bool(r.get("b")), "i": bool(r.get("i")), "sc": bool(r.get("sc"))}
 
 
 # The title is optional on the number's line: BIO12L ch02 sets each number in its own column,
@@ -3368,6 +5465,43 @@ def _merge_split_rail(entries, keep_closers=False):
                     bbox=[round(min(hb[0], eb[0]), 4), round(min(hb[1], eb[1]), 4),
                           round(max(hb[2], eb[2]), 4), round(max(hb[3], eb[3]), 4)])
         out.remove(e)
+    # ...and a BARE NUMBER takes the title printed on its own row. PHY11L ch10 p001's layer gave
+    # `10.1` with `Introduction` AND `Temperature and heat` (10.2's title, a row lower), and
+    # `10.2` alone: the rail printed `10.1 Introduction Temperature and heat` and a lone 10.2
+    # over it. The lines of the entry above from the bare number's row down are its title.
+    for e in list(out):
+        its = e.get("items") or []
+        if len(its) != 1 or not its[0].get("num") or its[0].get("title") or not e.get("_rows"):
+            continue
+        y = e["_rows"][0][0]
+        k = out.index(e)
+        host = next((h for h in reversed(out[:k]) if len(h.get("items") or []) == 1
+                     and h["items"][0].get("num") and h.get("_rows")), None)
+        if host is None:
+            continue
+        rows = host["_rows"]
+        mine = [t for yy, t in rows if yy >= y - 3.0]
+        keep = [t for yy, t in rows if yy < y - 3.0]
+        if not mine or not keep:
+            continue
+        hnum = host["items"][0]["num"]
+        # the host's own number is the head of its first line; titles carry no number
+        keep_t = re.sub(r"^\s*" + re.escape(hnum) + r"\s*", "", " ".join(keep)).strip()
+        mine_t = " ".join(mine).strip()
+        if not keep_t or not mine_t:
+            continue
+        host["items"] = [{"num": hnum, "title": keep_t}]
+        host["text"] = f"{hnum} {keep_t}"
+        e["items"] = [{"num": its[0]["num"], "title": mine_t}]
+        e["text"] = f"{its[0]['num']} {mine_t}"
+        host["_rows"] = [(yy, t) for yy, t in rows if yy < y - 3.0]
+        # the boxes: the host ends above the number's row; the number's entry runs to the
+        # host's old foot
+        hb, eb = host["bbox"], e["bbox"]
+        e["bbox"] = [eb[0], eb[1], round(max(eb[2], hb[2]), 4), round(max(eb[3], hb[3]), 4)]
+        host["bbox"] = [hb[0], hb[1], hb[2], round(min(hb[3], eb[1]), 4)]
+    for e in out:
+        e.pop("_rows", None)
     return out
 
 
@@ -3429,10 +5563,10 @@ def _merge_split_captions(tree):
                 same_page = (n.get("page_file") or "") == (prev.get("page_file") or "")
                 cap = (n.get("caption") or "").strip()
                 prev_cap = (prev.get("caption") or "").strip()
-                starts_own = re.match(r"^(?:Figure|Fig\.|Table)\s*\d", cap)
+                starts_own = re.match(r"^(?:Figure|FIGURE|Fig\.|Table)\s*\d", cap)
                 if (prev.get("kind") == "figure" and same_page and cap and prev_cap
                         and not starts_own
-                        and re.match(r"^(?:Figure|Fig\.|Table)\s*\d", prev_cap)):
+                        and re.match(r"^(?:Figure|FIGURE|Fig\.|Table)\s*\d", prev_cap)):
                     # Two spaces when either half is letter-spaced: that is the word gap
                     # `_despace` keeps, so the seam does not fuse two words.
                     joiner = ("" if prev_cap.endswith("-") else
@@ -3506,6 +5640,8 @@ def _clean_text(nn, _p):
             if nn.get("char_ranges"):
                 nn["char_ranges"] = [{**r, "from": f(r["from"]), "to": f(r["to"])}
                                      for r in nn["char_ranges"]]
+            if nn.get("line_starts"):
+                nn["line_starts"] = [f(x) for x in nn["line_starts"]]
             if nn.get("sentences"):
                 nn["sentences"] = ct.split_sentences(new)
         elif key == "caption" and nn.get("caption_marks"):
@@ -3667,17 +5803,25 @@ def to_markdown(doc):
                         head = [sps[first - 1]]
                         bold = any(mk.get("b") for mk in sps[first - 1].get("marks") or [])
                         cells = [f"**{g}**" if bold else g for g in hm.groups()]
+                    # ...or ONE part split into its `columns` (`_blank_columns`, BIO11O ch22).
+                    if sps[first].get("header"):
+                        head = [sps[first]]
+                        hcm = sps[first].get("column_marks") or [[], []]
+                        cells = [cell(sps[first]["columns"][k], hcm[k]) for k in (0, 1)]
                     out.append("")
                     out.append("   | " + " | ".join(cells) + " |" if cells else "   |  |  |")
                     out.append("   |---|---|")
                     for s in sps[first:]:
-                        if s.get("columns"):
+                        if s.get("columns") and not s.get("header"):
                             cm = s.get("column_marks") or [[], []]
                             out.append(f"   | {cell(s['columns'][0], cm[0])} "
                                        f"| {cell(s['columns'][1], cm[1])} |")
                     taken = {id(s) for s in head} | {id(s) for s in sps if s.get("columns")}
                     subs = [s.get("body_md") or s.get("body", "") for s in sps
                             if id(s) not in taken]
+                # A `tail` (`_split_part_tail`) closes the question on its own line.
+                tails = [s.get("body_md") or s.get("body", "") for s in sps if s.get("tail")]
+                subs = [s for s in subs if s not in tails]
                 if subs and n.get("parts_inline"):
                     out.append("")
                     out.append("   " + "  ".join(subs))
@@ -3685,6 +5829,9 @@ def to_markdown(doc):
                     for sub in subs:
                         out.append("")
                         out.append(f"   {sub}")
+                for sub in tails:
+                    out.append("")
+                    out.append(f"   {sub}")
                 out.append("")
             elif k == "list":
                 # An ORDERED list where the book numbers its items. `- 1.` gives a bullet in
@@ -3708,8 +5855,24 @@ def to_markdown(doc):
                         != re.sub(r"[^a-z0-9]", "", (ch.get("title") or "").lower())):
                     out.append(f"## {n.get('body_md') or n.get('body', '')}")
                     out.append("")
+            elif n.get("latex") and k in ("para", "box"):
+                # AN EQUATION IS WRITTEN AS ITS LaTeX, displayed. Its plain body (`dv/dt`) is for
+                # search; printed as the Markdown it lost every fraction's structure -- external
+                # audits of PHY11L ch01-ch10 read `\fracdvdt`, `\fracm_0(1 - v^2)^1/2`. The
+                # printed number is the equation's tag, as on the page.
+                eqn = (n.get("eq_number") or "").strip()
+                nums = re.findall(r"\(?\s*(\d+\.\d+\s*[a-z]?)\s*\)?", eqn)
+                tex = n["latex"].strip()
+                if len(nums) == 1:
+                    tex += f" \\tag{{{nums[0].replace(' ', '')}}}"
+                out.extend(["$$", tex, "$$"])
+                if len(nums) > 1:
+                    out.append(eqn)
+                out.append("")
             else:
-                out.append(n.get("body_md") or n.get("body", ""))
+                # An equation's printed number (`(7.20)`) sits beside it, as on the page.
+                eqn = (n.get("eq_number") or "").strip()
+                out.append((n.get("body_md") or n.get("body", "")) + (f"  {eqn}" if eqn else ""))
                 out.append("")
     rails = {p.get("page_file"): [r.get("items") or _rail_items(r.get("text"))
                                   for r in p.get("contents_rail") or [] if r.get("text")]
@@ -3759,7 +5922,7 @@ def _md_cell(text, italics):
 #
 # This runs LAST, after every pass that creates or moves a node, so nothing can out-step it.
 
-_CAPTION_LABEL = re.compile(r"^((?:Figure|Fig\.|TABLE|Table)\s*\d+(?:\.\d+)*)")
+_CAPTION_LABEL = re.compile(r"^((?:Figure|FIGURE|Fig\.|TABLE|Table)\s*\d+(?:\.\d+)*)")
 
 
 def _box_px(bb, rect):
@@ -3775,7 +5938,15 @@ def _pdf_lines(page, area):
     """Text lines of `page` whose centre lies in `area` (points), top to bottom."""
     import pymupdf
     out = []
-    for b in page.get_text("dict", clip=pymupdf.Rect(*area))["blocks"]:
+    blocks = page.get_text("dict", clip=pymupdf.Rect(*area))["blocks"]
+    # (FAKE BOLD drawn as copies is one line, as the extractor reads it: PHY12L ch03 p015 draws
+    # `FIGURE` and `3.13` five times, and the caption read `FIGURE FIGURE FIGURE FIGURE FIGURE
+    # 3.13 3.13 3.13 3.13 3.13 Two cells ...`)
+    try:
+        blocks = extract_mod._drop_overprint(extract_mod._drop_span_copies(blocks))
+    except Exception:
+        pass
+    for b in blocks:
         for ln in b.get("lines", []):
             x0, y0, x1, y1 = ln["bbox"]
             cx, cy = (x0 + x1) / 2, (y0 + y1) / 2
@@ -4291,6 +6462,211 @@ def slugify(s):
     return s or "chapter"
 
 
+def _snap_tables_to_panels(doc):
+    """A table standing at A2's ESTIMATED box takes the panel the page draws for it.
+
+    PHY11L ch07 p014's summary table has no text-layer block; it stood at A2's box (to y 0.899),
+    while the page draws its frame -- a grey panel ruled in cyan -- to y 0.918, so the last row
+    (`... (vector)`) was cut off. A drawn panel covering most of the estimate is the table."""
+    pages = {p.get("page_file"): p for p in doc.get("pages") or []}
+    n_ = [0]
+
+    def walk(ns):
+        for n in ns or []:
+            if n.get("kind") == "table":
+                for b in n.get("boxes") or []:
+                    bb, pg = b.get("bbox"), pages.get(b.get("page_file") or n.get("page_file"))
+                    if not bb or not pg or b.get("src") not in ("a2-agent", None):
+                        continue
+                    best = None
+                    for dc in pg.get("decor") or []:
+                        q = dc.get("bbox")
+                        if dc.get("kind") != "panel" or not q:
+                            continue
+                        ix = min(bb[2], q[2]) - max(bb[0], q[0])
+                        iy = min(bb[3], q[3]) - max(bb[1], q[1])
+                        if ix <= 0 or iy <= 0:
+                            continue
+                        area_b = (bb[2] - bb[0]) * (bb[3] - bb[1])
+                        area_q = (q[2] - q[0]) * (q[3] - q[1])
+                        # most of the estimate inside the panel, and the panel not far larger
+                        if ix * iy >= 0.8 * area_b and area_q <= 1.6 * area_b:
+                            if best is None or area_q > (best[2] - best[0]) * (best[3] - best[1]):
+                                best = q
+                    if best and best != bb:
+                        b["bbox"] = [round(v, 4) for v in best]
+                        b["src"] = "drawn-panel"
+                        n_[0] += 1
+            walk(n.get("children"))
+    walk(doc.get("tree"))
+    return n_[0]
+
+
+_MARKER_GLYPH = {"▶": "▶", "⊳": "◀"}
+
+
+def _with_markers(p):
+    """The page's decor, with its MARKER GLYPHS: the ▶ that opens an Example box and the ◀ that
+    closes its answer (PHY11L, Wingdings3, in the box's cyan). They are no text -- every block
+    holding no letter or digit is dropped -- so the rendered pages lost them; kept here as decor
+    at their measured box, in their printed ink."""
+    decor = p.get("decor")
+    marks = []
+    els = p.get("elements_in_reading_order") or []
+    labels = [e["bbox_pt"] for e in els if e.get("bbox_pt")
+              and re.match(r"\s*Example\s+\d", e.get("text") or "")]
+    # ...and the markers the equation join took into its boxes (`_marker_els`, kept aside by
+    # `join_agent_special.apply_agent_special`), each once
+    def _key(e):
+        return tuple(round(v, 1) for v in (e.get("bbox_pt") or e.get("bbox") or []))
+    have = {_key(e) for e in els if (e.get("text") or "").strip() in _MARKER_GLYPH}
+    els = list(els) + [e for e in p.get("_marker_els") or [] if _key(e) not in have]
+    for e in els:
+        t = (e.get("text") or "").strip()
+        if t not in _MARKER_GLYPH or not (e.get("bbox_sheet") or e.get("bbox")):
+            continue
+        ink = next((r.get("color") for r in e.get("runs") or [] if (r.get("t") or "").strip()), None)
+        # WHICH WAY IT POINTS is where it stands: the arrow just left of an `Example N.N` label
+        # on its row opens the box (▶); any other closes an answer (◀). The glyph code alone
+        # does not say -- PHY11L ch09 p004 draws both from the same Wingdings3 character, and
+        # its Example 9.2 printed a closing ◀ at the box's corner.
+        glyph = _MARKER_GLYPH[t]
+        mb = e.get("bbox_pt")
+        if mb:
+            opens = any(-2 <= lb[0] - mb[2] <= 25
+                        and min(lb[3], mb[3]) - max(lb[1], mb[1]) > 0.3 * (mb[3] - mb[1])
+                        for lb in labels)
+            glyph = "▶" if opens else "◀"
+        marks.append({"kind": "glyph", "glyph": glyph, "z": 99,
+                      "bbox": [round(v, 4) for v in (e.get("bbox_sheet") or e["bbox"])],
+                      "fill": None, "stroke": None, "color": ink or "#00aeef"})
+    if not marks:
+        return decor
+    return list(decor or []) + marks
+
+
+def _heading_from_a2_twin(doc):
+    """A heading the layer SCRAMBLED takes A2's reading of it.
+
+    PHY12L ch12 p002 draws `12.2 ALPHA-PARTICLE SCATTERING AND RUTHERFORD'S NUCLEAR MODEL OF ATOM`
+    in fake small capitals -- each word a 16pt initial and 11.2pt rest, every piece drawn three
+    or four times over, some pieces only partly (`AR`, `TICLE`, `ARTICLE`). The layer's heading
+    came out `Alpha-parTICLE SCATTERING AND Rutherford's NUCLEAR Model OF Atom`, light, and A2's
+    clean `12.2 Alpha-particle Scattering and ...` stood beside it as a paragraph: the heading
+    printed twice. A layer section whose words switch case INSIDE a word, with an A2 paragraph
+    of the same letters on the same spot, takes that text (number off) and prints bold; the
+    paragraph goes."""
+    def letters(s):
+        return re.sub(r"[^a-z]", "", (s or "").lower())
+    dropped = [0]
+
+    allnodes = list(_walk_nodes(doc["tree"]))
+
+    def fix(ns):
+        keep = []
+        for k, n in enumerate(ns):
+            t = n.get("title") or ""
+            if (n.get("kind") == "section" and n.get("source") == "text_layer"
+                    and re.search(r"[a-z][A-Z]{2,}|[A-Z]{2,}[a-z]", t)):
+                b = ((n.get("boxes") or [{}])[0]).get("bbox")
+                # (anywhere in the tree: the paragraph copy closes the section BEFORE it)
+                for p in allnodes:
+                    pb = ((p.get("boxes") or [{}])[0]).get("bbox")
+                    body = p.get("body") or ""
+                    if (p is n or p.get("kind") != "para" or p.get("source") != "page_image"
+                            or not b or not pb or p.get("page_file") != n.get("page_file")):
+                        continue
+                    ov = (max(0.0, min(b[2], pb[2]) - max(b[0], pb[0]))
+                          * max(0.0, min(b[3], pb[3]) - max(b[1], pb[1])))
+                    if ov < 0.5 * (b[2] - b[0]) * (b[3] - b[1]):
+                        continue
+                    clean = re.sub(r"^\s*\d{1,2}(?:\.\d{1,2})*\s+", "", body).strip()
+                    if letters(clean) != letters(t):
+                        continue
+                    n["title"] = clean
+                    n.pop("title_marks", None)
+                    n["print_bold"] = True
+                    p["_drop_twin"] = True
+                    dropped[0] += 1
+                    break
+            if n.get("children"):
+                n["children"] = fix(n["children"])
+            keep.append(n)
+        return keep
+
+    def prune(ns):
+        out = []
+        for n in ns:
+            if n.pop("_drop_twin", False):
+                continue
+            if n.get("children"):
+                n["children"] = prune(n["children"])
+            out.append(n)
+        return out
+    if doc.get("subject") == "physics":
+        doc["tree"] = prune(fix(doc["tree"]))
+    return dropped[0]
+
+
+def _drop_inline_math_scraps(doc):
+    """A one- or two-glyph layer scrap hugging a paragraph that SETS its formula inline is a
+    piece of that formula, printed again.
+
+    PHY12L ch07 p003's * footnote carries `<F(t)> = 1/T int_0^T F(t) dt` as inline maths (its
+    retry2 read); the layer's pieces of that formula -- the `d` of dt just past the line's end,
+    the integral's lower `0` just under it -- belonged to no block and printed as loose glyphs
+    beside the typeset formula. Physics only, as the equation twins."""
+    if doc.get("subject") != "physics":
+        return 0
+    hosts, hosts_n = {}, []
+    for n in _walk_nodes(doc["tree"]):
+        if n.get("kind") in ("para", "list") and "$" in (n.get("body") or ""):
+            hosts_n.append(n)
+            for b in n.get("boxes") or []:
+                if b.get("bbox"):
+                    hosts.setdefault(b.get("page_file") or n.get("page_file"), []).append(b["bbox"])
+    dropped = [0]
+
+    def scrap(n):
+        body = re.sub(r"\s", "", n.get("body") or "")
+        if (n.get("kind") not in ("para", "box") or n.get("a2_block_n") is not None
+                or n.get("children") or not body):
+            return False
+        # one or two glyphs -- or a short layer copy of the formula's line with its symbol: PHY12L
+        # ch11 p015's `λ= has hysical p`, the scrambled pieces of point 6's `λ = h/p has physical`
+        # (every word of it in the host's text, give or take a dropped letter)
+        if len(body) > 2:
+            if (n.get("source") != "text_layer" or len(body) > 24
+                    or not re.search(r"[=λπθφμ∫√]", n.get("body") or "")):
+                return False
+            words = re.findall(r"[a-z]{3,}", (n.get("body") or "").lower())
+            host_txt = " ".join((x.get("body") or "").lower() for x in hosts_n)
+            if not words or not all(w in host_txt or any(w in h for h in re.findall(r"[a-z]+", host_txt)
+                                                          if len(h) == len(w) + 1) for w in words):
+                return False
+        for b in n.get("boxes") or []:
+            bb, pf = b.get("bbox"), b.get("page_file") or n.get("page_file")
+            if not bb or not any(bb[0] >= h[0] - 0.003 and bb[2] <= h[2] + 0.015
+                                 and bb[1] >= h[1] - 0.012 and bb[3] <= h[3] + 0.012
+                                 for h in hosts.get(pf, [])):
+                return False
+        return bool(n.get("boxes"))
+
+    def prune(ns):
+        keep = []
+        for n in ns:
+            if scrap(n):
+                dropped[0] += 1
+                continue
+            if n.get("children"):
+                n["children"] = prune(n["children"])
+            keep.append(n)
+        return keep
+    if hosts:
+        doc["tree"] = prune(doc["tree"])
+    return dropped[0]
+
+
 def _drop_equation_twins(doc):
     """A text-layer scrap inside an equation A2S transcribed is that equation, printed again.
 
@@ -4305,36 +6681,170 @@ def _drop_equation_twins(doc):
     eq = {}
 
     def boxes(n):
-        return [(b.get("page_file"), b["bbox"]) for b in n.get("boxes") or [] if b.get("bbox")]
+        # (a box without its own page is on its node's: this early, boxes carry none)
+        return [(b.get("page_file") or n.get("page_file"), b["bbox"])
+                for b in n.get("boxes") or [] if b.get("bbox")]
 
     def walk(ns):
         for n in ns or []:
             if n.get("latex"):
                 for pf, bb in boxes(n):
-                    eq.setdefault(pf, []).append(bb)
+                    eq.setdefault(pf, []).append((bb, re.sub(r"[\s{}^_]", "", n["latex"]
+                                                              + (n.get("eq_number") or ""))))
             walk(n.get("children"))
     walk(doc["tree"])
 
-    def inside(pf, bb):
+    def inside(pf, bb, body=""):
         a = max((bb[2] - bb[0]) * (bb[3] - bb[1]), 1e-9)
         g = 0.012                                      # about a line of slack
-        for e in eq.get(pf, []):
+        # (never a line with numbers the formula does not print: PHY11L ch07 p011's `= 6.48 ×
+        # 10²³ kg.`, the result A2S left out of (M_m)'s derivation, went as its "scrap")
+        nums = re.findall(r"\d+\.\d+|\d{3,}", re.sub(r"\s", "", body))
+        # (covered by the equations TOGETHER: PHY12L ch14 p015's layer block holds the copy of
+        # `r_fb = ΔV/ΔI = ...` and the first row of part (b), which A2S read with the next
+        # equation -- half in each box, it was in neither, and both rows printed twice)
+        got, texs = 0.0, ""
+        for e, tex in eq.get(pf, []):
             ix = min(bb[2], e[2] + g) - max(bb[0], e[0] - g)
             iy = min(bb[3], e[3] + g) - max(bb[1], e[1] - g)
-            if ix > 0 and iy > 0 and ix * iy >= 0.5 * a:
-                return True
-        return False
+            if ix > 0 and iy > 0:
+                got += ix * iy
+                texs += tex
+        # (...nor a line with a WORD the formulas do not print: PHY12L ch02 p028's `which gives`
+        # stands between (2.66) and (2.67), half in each one's slack, and was dropped as a scrap)
+        words_ = [w.lower() for w in re.findall(r"[A-Za-z]{4,}", body)]
+        if words_ and any(w not in texs.lower() for w in words_):
+            return False
+        return got >= 0.5 * a and not any(x not in texs for x in nums)
     dropped = [0]
+    import collections
+    _sizes = collections.defaultdict(collections.Counter)
+    for n in _walk_nodes(doc["tree"]):
+        if n.get("kind") == "para" and n.get("print_size_pt") and not n.get("latex"):
+            _sizes[n.get("page_file")][n["print_size_pt"]] += 1
+    page_size = {pf: c.most_common(1)[0][0] for pf, c in _sizes.items()}
 
     def prune(ns):
         keep = []
         for n in ns:
             body = (n.get("body") or "").strip()
-            if (n.get("kind") == "para" and n.get("source") == "text_layer" and not n.get("latex")
+            # (or a `box`: inside an Example's panel the layer can file an equation's copy as a
+            # side note -- PHY12L ch01 p031's `fR= ER.DS = ER DS cosq ...` stood under the typeset
+            # φ_R = E_R·ΔS ... in exactly its box, and both printed)
+            if (n.get("kind") in ("para", "box") and n.get("source") == "text_layer"
+                    and not n.get("latex")
                     and len(body) < 60 and not n.get("children") and boxes(n)
-                    and all(inside(pf, bb) for pf, bb in boxes(n))):
+                    and all(inside(pf, bb, body) for pf, bb in boxes(n))):
                 dropped[0] += 1
                 continue
+            # ...or a FORMULA ROW's copy on the equation's own row, its box run on to the
+            # column's edge: PHY12L ch01 p027's `= 2 q a E sinθ` is the second row of `Magnitude
+            # of torque = ...`, cut from the paragraph below at the paragraph's width, and printed
+            # over the typeset row. Starts inside the equation, opens on `=`, no word of prose.
+            if (n.get("kind") == "para" and n.get("source") == "text_layer" and not n.get("latex")
+                    and len(body) < 40 and re.match(r"[=≈]", body)
+                    and not re.search(r"\b(?!sin|cos|tan|log)[A-Za-z]{4,}", body)
+                    and boxes(n) and all(any(
+                        e[0] - 0.01 <= bb[0] <= e[2]
+                        and min(bb[3], e[3]) - max(bb[1], e[1]) >= 0.5 * (bb[3] - bb[1])
+                        for e, _t in eq.get(pf, [])) for pf, bb in boxes(n))):
+                dropped[0] += 1
+                continue
+            # ...and a LIST that opens on such a scrap: PHY11L ch14 p019's Summary filed the `= ∑`
+            # of `y = Σ f_i(x - vt)` as the first item of the list holding point 13, in its own
+            # box -- drawn over the typeset sum, and point 13 took the scrap's larger type. A
+            # first item of symbols only (no word of two letters), its box in an equation's, goes
+            # with its box.
+            its, bxs = n.get("items") or [], n.get("boxes") or []
+            def _on_eq_row(pf, bb):
+                # (its box may run on past the formula -- p019's ran to the column's edge -- so
+                # by its ROW and its START: a row shared with an equation, starting inside it)
+                return any(min(bb[3], e[3]) - max(bb[1], e[1]) >= 0.5 * (bb[3] - bb[1])
+                           and e[0] - 0.01 <= bb[0] <= e[2] for e, _t in eq.get(pf, []))
+            if (n.get("kind") == "list" and len(its) >= 2 and len(bxs) == len(its)
+                    and not re.search(r"[A-Za-z]{2,}", its[0].get("body") or "")
+                    and len((its[0].get("body") or "").strip()) <= 12
+                    and bxs[0].get("bbox")
+                    and _on_eq_row(bxs[0].get("page_file") or n.get("page_file"), bxs[0]["bbox"])):
+                n["items"], n["boxes"] = its[1:], bxs[1:]
+                cut = len((its[0].get("body") or "")) + 1
+                if (n.get("body") or "").startswith(its[0].get("body") or "\0"):
+                    n["body"] = n["body"][cut:].lstrip()
+                    n["marks"] = [dict(m, **{"from": m["from"] - cut, "to": m["to"] - cut})
+                                  for m in n.get("marks") or [] if m["from"] >= cut]
+                    n.pop("body_md", None)
+                # (its size was the scrap's: the page's own text size instead)
+                if page_size.get(n.get("page_file")):
+                    n["print_size_pt"] = page_size[n.get("page_file")]
+                dropped[0] += 1
+            # ...and a PARAGRAPH stitched onto such a scrap: PHY12L ch05 p007's lone `∑` of
+            # `∑ E·ΔS = q/ε0` (foot of the page) opened the next page's `where q is the electric
+            # charge ...` -- printed over the typeset Σ, and leading the paragraph's text
+            bxs_ = n.get("boxes") or []
+            m_ = re.match(r"\s*([^\w\s]{1,2})\s+", n.get("body") or "")
+            if (n.get("kind") == "para" and not n.get("latex") and m_ and len(bxs_) >= 2
+                    and bxs_[0].get("bbox")
+                    and inside(bxs_[0].get("page_file") or n.get("page_file"), bxs_[0]["bbox"])):
+                cut = m_.end()
+                n["body"] = n["body"][cut:]
+                n["marks"] = [dict(mk, **{"from": mk["from"] - cut, "to": mk["to"] - cut})
+                              for mk in n.get("marks") or [] if mk["from"] >= cut]
+                n["boxes"] = bxs_[1:]
+                n.pop("char_ranges", None)
+                n.pop("body_md", None)
+                if n["boxes"][0].get("page_file"):
+                    n["page_file"] = n["boxes"][0]["page_file"]
+                    n["pages"] = [n["boxes"][0].get("page")] if n["boxes"][0].get("page") else n.get("pages")
+                dropped[0] += 1
+            # ...a PARAGRAPH that ENDS on one, in a box of its own: PHY12L ch08 p006's `Here k is
+            # related to ... the usual equation` took the `π` of (8.8)'s `2π/λ` under it -- the
+            # glyph printed beside the typeset fraction. (Any one or two glyphs but Latin letters
+            # and digits: the π is a letter.)
+            bxs_ = n.get("boxes") or []
+            m_ = re.search(r"\s+([^\sA-Za-z0-9]{1,2})\s*$", n.get("body") or "")
+            if (n.get("kind") == "para" and not n.get("latex") and m_ and len(bxs_) >= 2
+                    and bxs_[-1].get("bbox")
+                    and inside(bxs_[-1].get("page_file") or n.get("page_file"), bxs_[-1]["bbox"])):
+                n["body"] = n["body"][:m_.start()]
+                n["marks"] = [mk for mk in n.get("marks") or [] if mk["to"] <= len(n["body"])]
+                n["boxes"] = bxs_[:-1]
+                # (and its measured row: left in, a row with no text to match sank the
+                # paragraph's line placement)
+                gb = bxs_[-1]["bbox"]
+                # (stitched on as a FRAGMENT -- the paragraph kept per-box rows -- it is one
+                # block again: its own rows are its first fragment's)
+                fr_ = n.get("_frag_rows")
+                if fr_ and len(fr_) == len(bxs_):
+                    fr_ = fr_[:-1]
+                    if len(fr_) == 1:
+                        n.pop("_frag_rows", None)
+                        if fr_[0]:
+                            n["_print_rows"] = fr_[0]
+                    else:
+                        n["_frag_rows"] = fr_
+                if n.get("_print_rows"):
+                    n["_print_rows"] = [r for r in n["_print_rows"] if not (
+                        r.get("bbox") and (max(0.0, min(gb[2], r["bbox"][2]) - max(gb[0], r["bbox"][0]))
+                                           * max(0.0, min(gb[3], r["bbox"][3]) - max(gb[1], r["bbox"][1])))
+                        >= 0.5 * max((r["bbox"][2] - r["bbox"][0]) * (r["bbox"][3] - r["bbox"][1]), 1e-9))]
+                n.pop("char_ranges", None)
+                n.pop("body_md", None)
+                dropped[0] += 1
+            # ...or ENDS on one: PHY12L ch03 p023's Summary item 11 took the `ε` numerator of
+            # `V_ext = IR = ε/(R + r) R` under it as a second item, printed over the typeset ε
+            its, bxs = n.get("items") or [], n.get("boxes") or []
+            if (n.get("kind") == "list" and len(its) >= 2 and len(bxs) == len(its)
+                    and not re.search(r"[A-Za-z]{2,}", its[-1].get("body") or "")
+                    and len((its[-1].get("body") or "").strip()) <= 12
+                    and bxs[-1].get("bbox")
+                    and _on_eq_row(bxs[-1].get("page_file") or n.get("page_file"), bxs[-1]["bbox"])):
+                tail_ = its[-1].get("body") or ""
+                n["items"], n["boxes"] = its[:-1], bxs[:-1]
+                if tail_ and (n.get("body") or "").rstrip().endswith(tail_):
+                    n["body"] = n["body"].rstrip()[:-len(tail_)].rstrip()
+                    n["marks"] = [m for m in n.get("marks") or [] if m["to"] <= len(n["body"])]
+                    n.pop("body_md", None)
+                dropped[0] += 1
             if n.get("children"):
                 n["children"] = prune(n["children"])
             keep.append(n)
@@ -4378,6 +6888,36 @@ def _attach_drawn_figures(doc, cdir, cid):
         n["image_drawn"] = f"figures/{name}"
         n["image_drawn_spec"] = f"steps/FIGP/out/{item}.{st.get('run') or 'runA'}.json"
         n["image_drawn_layout"] = st.get("layout")
+        # THE GROUND THE BOOK PRINTS BEHIND IT. The drawing is transparent, and set inside an
+        # Example's grey panel the panel showed through it (PHY12L ch01's Figs. 1.4, 1.6, 1.7, all
+        # on white in the book). The crop's border colour, where most of the border agrees, is
+        # the drawing's ground.
+        g = _crop_ground(os.path.join(cdir, n["image_local"]))
+        if g:
+            n["image_ground"] = g
+
+
+def _crop_ground(path):
+    """The colour most of a crop's one-pixel border shares (`#rrggbb`), or None."""
+    try:
+        from PIL import Image
+        import collections
+        im = Image.open(path).convert("RGB")
+    except Exception:
+        return None
+    w, h = im.size
+    if w < 4 or h < 4:
+        return None
+    px = im.load()
+    border = ([px[x, 1] for x in range(w)] + [px[x, h - 2] for x in range(w)]
+              + [px[1, y] for y in range(h)] + [px[w - 2, y] for y in range(h)])
+    c = collections.Counter(tuple(v // 8 * 8 for v in p) for p in border)
+    (col, k), = c.most_common(1)
+    if k < 0.6 * len(border):
+        return None
+    full = [p for p in border if tuple(v // 8 * 8 for v in p) == col]
+    avg = tuple(sum(p[i] for p in full) // len(full) for i in range(3))
+    return "#%02x%02x%02x" % avg
 
 
 def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
@@ -4602,6 +7142,9 @@ def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
     _opener_figures_to_art(doc, layout)
     _attach_drawn_figures(doc, cdir, f"{book_id}-ch{chapter_num:02d}")
     doc.setdefault("text_join", {})["equation_scraps_dropped"] = _drop_equation_twins(doc)
+    doc["text_join"]["inline_math_scraps_dropped"] = _drop_inline_math_scraps(doc)
+    doc["text_join"]["scrambled_headings_fixed"] = _heading_from_a2_twin(doc)
+    doc["text_join"]["tables_snapped_to_panels"] = _snap_tables_to_panels(doc)
 
     _split_exercise_questions(doc["tree"], doc["book"], doc["chapter"]["number"])
     _walk(doc["tree"], _drop_item_lines)
@@ -4612,11 +7155,26 @@ def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
     # nodes you are looking for is not an error -- it is just a no-op.
     _walk(doc["tree"], lambda n, _p: n.update(belongs=n.get("belongs") or "chapter"))
     _walk(doc["tree"], _split_parts)
+    _absorb_option_lines(doc["tree"])
+    _walk(doc["tree"], _split_run_parts)
+    _walk(doc["tree"], _split_part_tail)
+    _absorb_question_tails(doc["tree"])
+    _walk(doc["tree"], _blank_columns)
+    _walk(doc["tree"], _stacked_numerals)
+    _walk(doc["tree"], _body_from_latex)
+    _walk(doc["tree"], _set_apart_formulas)
+    if doc.get("subject") == "physics":
+        _sheet_h = {p.get("page_file"): (p.get("sheet_pt") or [0, 0])[1]
+                    for p in doc.get("pages") or []}
+        _walk(doc["tree"], lambda n_, p_: _book_line_starts(n_, p_, _sheet_h))
     _walk(doc["tree"], _mark_inline_parts)
     _walk(doc["tree"], _match_columns)
     _merge_split_captions(doc["tree"])
     _walk(doc["tree"], _fix_numbered_list)
     _walk(doc["tree"], _clean_text)
+    _walk(doc["tree"], _drop_private_glyphs)
+    _walk(doc["tree"], _wrap_bare_latex)
+    _drop_misplaced_twins(doc["tree"])
     _merge_figure_captions(doc["tree"])
     _drop_shadow_figures(doc)
     _drop_layer_duplicates(doc)
@@ -4625,16 +7183,25 @@ def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
     _stack_bullet_boxes(doc["tree"])
     _absorb_caption_tails(doc["tree"])
     _squeeze_caption_spaces(doc["tree"])
+    _drop_caption_repeats(doc["tree"])
+    _adopt_orphan_captions(doc["tree"])
+    _drop_exercise_echoes(doc["tree"])
+    _walk(doc["tree"], _equation_body)
     _order_lettered_siblings(doc["tree"])
     _title_unnumbered_sections(doc["tree"])
     _split_label_lines(doc["tree"])
     _drop_furniture_figures(doc)
     _running_head_titles(doc)
+    apply_node_corrections(doc)
     _drop_decor_inside_figures(doc)
     _borrow_furniture_decor(doc)
     _absorb_table_cells(doc["tree"])
     _inherit_table_fill(doc["tree"])
-    _apply_line_geom(doc["tree"])
+    if str(doc.get("book") or "").startswith("PHY11"):
+        _class11_label_italics(doc["tree"])
+    if doc.get("subject") == "physics":
+        _caption_label_ink(doc["tree"])
+    _apply_line_geom(doc["tree"], physics=doc.get("subject") == "physics")
     _apply_line_geom(doc.get("unit_tree") or [])
     _assign_paths(doc["tree"], doc["book"], doc["chapter"]["number"])
 
@@ -4669,6 +7236,11 @@ def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
     _fin = _finalise_for_consumers(doc, cdir)
     if _fin:
         print(f"  final     {dict(_fin)}")
+    # (again after it: the finalise re-reads a measured caption's marks from the PDF, and Fig.
+    # 13.6's label lost the ink given above)
+    if doc.get("subject") == "physics":
+        _caption_label_ink(doc["tree"])
+    _late_question_lines(doc["tree"])
 
     # A REBUILD MUST NOT DESTROY THE CDN URLS.
     #

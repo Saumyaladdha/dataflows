@@ -1,0 +1,146 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the solid, this will reduce Sₛₗ and therefore, cos θ may increase or θ may decrease. In this case θ is an acute angle. This is what happens for water on glass or on plastic and for kerosene oil on virtually anything (it just spreads). Soaps, detergents and dying substances are wetting agents. When they are added the angle of contact becomes small so that these may penetrate well and become effective. Water proofing agents on the other hand are added to create a large angle of contact between the water and fibres.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "10.6.4 Drops and Bubbles"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "One consequence of surface tension is that free liquid drops and bubbles are spherical if effects of gravity can be neglected. You must have seen this especially clearly in small drops just formed in a high-speed spray or jet, and in soap bubbles blown by most of us in childhood. Why are drops and bubbles spherical? What keeps soap bubbles stable?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "As we have been saying repeatedly, a liquid-air interface has energy, so for a given volume the surface with minimum energy is the one with the least area. The sphere has this property. Though it is out of the scope of this book, but you can check that a sphere is better than at least a cube in this respect! So, if gravity and other forces (e.g. air resistance) were ineffective, liquid drops would be spherical.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Another interesting consequence of surface tension is that the pressure inside a spherical drop Fig. 10.20(a) is more than the pressure outside. Suppose a spherical drop of radius r is in equilibrium. If its radius increase by ∆r. The extra surface energy is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [285, 1596, 887, 1641],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "If the drop is in equilibrium this energy cost is balanced by the energy gain due to expansion under the pressure difference (Pᵢ – Pₒ) between the inside of the bubble and the outside. The work done is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [279, 1836, 887, 1880],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "so that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [279, 1931, 887, 1975],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "In general, for a liquid-gas interface, the convex side has a higher pressure than the concave side. For example, an air bubble in a liquid, would have higher pressure inside it. See Fig 10.20 (b).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [960, 485, 1535, 742],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 10.20 Drop, cavity and bubble of radius r."
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "A bubble Fig 10.20 (c) differs from a drop and a cavity; in this it has two interfaces. Applying the above argument we have for a bubble",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [965, 969, 1568, 1010],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "This is probably why you have to blow hard, but not too hard, to form a soap bubble. A little extra air pressure is needed inside!",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "heading",
+      "text": "10.6.5 Capillary Rise"
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "One consequence of the pressure difference across a curved liquid-air interface is the well-known effect that water rises up in a narrow tube in spite of gravity. The word capilla means hair in Latin; if the tube were hair thin, the rise would be very large. To see this, consider a vertical capillary tube of circular cross section (radius a) inserted into an open vessel of water (Fig. 10.21). The contact angle between water",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [971, 1557, 1535, 1869],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "figure_caption",
+      "text": "Fig. 10.21 Capillary rise, (a) Schematic picture of a narrow tube immersed water.\n(b) Enlarged picture near interface."
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "268",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but the page opens mid-sentence ('the solid, this will reduce...'), so block 1 continues from page 18. The text that runs onto the next page is block 18 (paragraph ending 'The contact angle between water'); Fig. 10.21 and its caption (blocks 19-20) sit below it in the right column, so last_block_continues_on_next refers to block 18's sentence. Equations 10.25-10.28 deferred to A2S. Printed misprints kept as is ('dying substances', 'If its radius increase by', 'immersed water')."
+}

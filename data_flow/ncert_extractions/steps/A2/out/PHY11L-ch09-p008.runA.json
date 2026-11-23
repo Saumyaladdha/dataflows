@@ -1,0 +1,129 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "permanent map of fluid flow, indicating how the fluid streams. No two streamlines can cross, for if they do, an oncoming fluid particle can go either one way or the other and the flow would not be steady. Hence, in steady flow, the map of flow is stationary in time. How do we draw closely spaced streamlines ? If we intend to show streamline of every flowing particle, we would end up with a continuum of lines. Consider planes perpendicular to the direction of fluid flow e.g., at three points P, R and Q in Fig.9.7 (b). The plane pieces are so chosen that their boundaries be determined by the same set of streamlines. This means that number of fluid particles crossing the surfaces as indicated at P, R and Q is the same. If area of cross-sections at these points are $A_P$,$A_R$ and $A_Q$ and speeds of fluid particles are $v_P$, $v_R$ and $v_Q$, then mass of fluid $∆m_P$ crossing at $A_P$ in a small interval of time ∆t is $ρ_P A_P v_P$ ∆t. Similarly mass of fluid $∆m_R$ flowing or crossing at $A_R$ in a small interval of time ∆t is $ρ_R A_R v_R$ ∆t and mass of fluid $∆m_Q$ is $ρ_Q A_Q v_Q$ ∆t crossing at $A_Q$. The mass of liquid flowing out equals the mass flowing in, holds in all cases. Therefore,",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 975, 837, 1012],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "For flow of incompressible fluids",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 1054, 460, 1088],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Equation (9.9) reduces to",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 1110, 837, 1147],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "which is called the equation of continuity and it is a statement of conservation of mass in flow of incompressible fluids. In general",
+      "bold_terms": ["equation of continuity"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 1237, 837, 1272],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Av gives the volume flux or flow rate and remains constant throughout the pipe of flow. Thus, at narrower portions where the streamlines are closely spaced, velocity increases and its vice versa. From (Fig 9.7b) it is clear that $A_R$ > $A_Q$ or $v_R$ < $v_Q$, the fluid is accelerated while passing from R to Q. This is associated with a change in pressure in fluid flow in horizontal pipes.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Steady flow is achieved at low flow speeds. Beyond a limiting value, called critical speed, this flow loses steadiness and becomes turbulent. One sees this when a fast flowing stream encounters rocks, small foamy whirlpool-like regions called ‘white water rapids are formed.",
+      "bold_terms": ["turbulent"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Figure 9.8 displays streamlines for some typical flows. For example, Fig. 9.8(a) describes a laminar flow where the velocities at different points in the fluid may have different magnitudes but their directions are parallel. Figure 9.8 (b) gives a sketch of turbulent flow.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [893, 272, 1510, 530],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "Fig. 9.8 (a) Some streamlines for fluid flow.\n(b) A jet of air striking a flat plate placed perpendicular to it. This is an example of turbulent flow."
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "9.4 BERNOULLI’S PRINCIPLE"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Fluid flow is a complex phenomenon. But we can obtain some useful properties for steady or streamline flows using the conservation of energy.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Consider a fluid moving in a pipe of varying cross-sectional area. Let the pipe be at varying heights as shown in Fig. 9.9. We now suppose that an incompressible fluid is flowing through the pipe in a steady flow. Its velocity must change as a consequence of equation of continuity. A force is required to produce this acceleration, which is caused by the fluid surrounding it, the pressure must be different in different regions. Bernoulli’s equation is a general expression that relates the pressure difference between two points in a pipe to both velocity changes (kinetic energy change) and elevation (height) changes (potential energy change). The Swiss Physicist Daniel Bernoulli developed this relationship in 1738.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Consider the flow at two regions 1 (i.e., BC) and 2 (i.e., DE). Consider the fluid initially lying between B and D. In an infinitesimal time interval ∆t, this fluid would have moved. Suppose v₁ is the speed at B and v₂ at D, then fluid initially at B has moved a distance v₁∆t to C (v₁∆t is small enough to assume constant cross-section along BC). In the same interval ∆t the fluid initially at D moves to E, a distance equal to v₂∆t. Pressures P₁ and P₂ act as shown on the plane faces of areas A₁ and A₂ binding the two regions. The work done on the fluid at left end (BC) is W₁ = P₁A₁(v₁∆t) = P₁∆V. Since the same volume ∆V passes through both the regions (from the equation of continuity) the work done by the fluid at the other end (DE) is W₂ = P₂A₂(v₂∆t) = P₂∆V or,",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "187",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 8; the page visibly opens mid-sentence ('permanent map of fluid flow, ...'), so first_block_continues_from_previous is set true from the page itself. Letter subscripts P/R/Q have no Unicode subscript form, so they are written as inline LaTeX ($A_P$, $ρ_P A_P v_P$, $∆m_P$); digit subscripts use Unicode (v₁, P₂, W₁). Display equations (9.9), ρP = ρR = ρQ, (9.10) and (9.11) deferred as needs_special equation blocks. Block 11 spans the column break (left column bottom to right column top), placed before Fig. 9.8. The diagonal 'NCERT not to be republished' watermark was ignored."
+}

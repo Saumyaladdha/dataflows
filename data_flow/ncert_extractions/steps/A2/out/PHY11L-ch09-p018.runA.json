@@ -1,0 +1,138 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "glass is acute. Thus the surface of water in the capillary is concave. This means that there is a pressure difference between the two sides of the top surface. This is given by",
+      "continues_from_previous": true,
+      "bold_terms": ["the capillary is concave. This means that there is a pressure difference between the two sides of the top surface. This is given by"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 373, 837, 454],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Thus the pressure of the water inside the tube, just at the meniscus (air-water interface) is less than the atmospheric pressure. Consider the two points A and B in Fig. 9.19(a). They must be at the same pressure, namely",
+      "bold_terms": ["Thus the pressure of the water inside the tube, just at the meniscus (air-water interface) is less than the atmospheric pressure. Consider the two points A and B in Fig. 9.19(a). They must be at the same pressure, namely"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 659, 837, 697],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where ρ is the density of water and h is called the capillary rise [Fig. 9.19(a)]. Using Eq. (9.27) and (9.28) we have",
+      "bold_terms": ["where ρ is the density of water and h is called the capillary rise"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 821, 837, 864],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "The discussion here, and the Eqs. (9.24) and (9.25) make it clear that the capillary rise is due to surface tension. It is larger, for a smaller a. Typically it is of the order of a few cm for fine capillaries. For example, if a = 0.05 cm, using the value of surface tension for water (Table 9.3), we find that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [292, 1134, 837, 1323],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Notice that if the liquid meniscus is convex, as for mercury, i.e., if cos θ is negative then from Eq. (9.28) for example, it is clear that the liquid will be lower in the capillary !",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Example 9.10 The lower end of a capillary tube of diameter 2.00 mm is dipped 8.00 cm below the surface of water in a beaker. What is the pressure required in the tube in order to blow a hemispherical bubble at its end in water? The surface tension of water at temperature of the experiments is 7.30 × 10⁻² Nm⁻¹. 1 atmospheric pressure = 1.01 × 10⁵ Pa, density of water = 1000 kg/m³, g = 9.80 m s⁻². Also calculate the excess pressure.",
+      "bold_terms": ["Example 9.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Answer The excess pressure in a bubble of gas in a liquid is given by 2S/r, where S is the surface tension of the liquid-gas interface. You should note there is only one liquid surface in this case. (For a bubble of liquid in a gas, there are two liquid surfaces, so the formula for excess pressure in that case is 4S/r.) The radius of the bubble is r. Now the pressure outside the bubble Pₒ equals atmospheric pressure plus the pressure due to 8.00 cm of water column. That is",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [929, 1004, 1517, 1107],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Therefore, the pressure inside the bubble is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [896, 1139, 1512, 1274],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "where the radius of the bubble is taken to be equal to the radius of the capillary tube, since the bubble is hemispherical ! (The answer has been rounded off to three significant figures.) The excess pressure in the bubble is 146 Pa.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "1. The basic property of a fluid is that it can flow. The fluid does not have any resistance to change of its shape. Thus, the shape of a fluid is governed by the shape of its container.\n2. A liquid is incompressible and has a free surface of its own. A gas is compressible and it expands to occupy all the space available to it.\n3. If F is the normal force exerted by a fluid on an area A then the average pressure Pₐᵥ is defined as the ratio of the force to area",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [373, 1863, 464, 1928],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "197",
+    "2024-25",
+    "⊳"
+  ],
+  "note": "previous_page_last_block was null although this is page 18; continuation judged from the image: the page opens mid-sentence ('glass is acute.'). The SUMMARY box continues onto the next page (only items 1-3 here, item 3 ending with the Pav = F/A equation), so last_block_continues_on_next is true. The '⊳' entries are the decorative example start/end triangle markers. bbox values are in original-image pixels (1825x2168)."
+}

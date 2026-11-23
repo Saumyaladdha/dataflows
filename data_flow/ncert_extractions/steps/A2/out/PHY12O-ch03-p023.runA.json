@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The last two equations should be the same and hence",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 357, 946, 429],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 451, 946, 528],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "We can put these equations in a simpler way,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 594, 946, 682],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 709, 946, 792],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In Fig. (3.21), we had joined the positive terminals together and similarly the two negative ones, so that the currents I₁, I₂ flow out of positive terminals. If the negative terminal of the second is connected to positive terminal of the first, Eqs. (3.75) and (3.76) would still be valid with\nε₂ → –ε₂",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Equations (3.75) and (3.76) can be extended easily. If there are n cells of emf ε₁, . . . εₙ and of internal resistances r₁,... rₙ respectively, connected in parallel, the combination is equivalent to a single cell of emf εeq and internal resistance req, such that",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1215, 946, 1298],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1331, 946, 1414],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1062, 363, 1337, 770],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Gustav Robert Kirchhoff (1824 – 1887) German physicist, professor at Heidelberg and at Berlin. Mainly known for his development of spectroscopy, he also made many important contributions to mathe-\nmatical physics, among them, his first and second rules for circuits.",
+      "bold_terms": ["Gustav Robert Kirchhoff (1824 – 1887)"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "3.13  KIRCHHOFF’S RULES"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Electric circuits generally consist of a number of resistors and cells interconnected sometimes in a complicated way. The formulae we have derived earlier for series and parallel combinations of resistors are not always sufficient to determine all the currents and potential differences in the circuit. Two rules, called Kirchhoff’s rules, are very useful for analysis of electric circuits.",
+      "bold_terms": [],
+      "italic_terms": ["Kirchhoff’s rules"]
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Given a circuit, we start by labelling currents in each resistor by a symbol, say I, and a directed arrow to indicate that a current I flows along the resistor in the direction indicated. If ultimately I is determined to be positive, the actual current in the resistor is in the direction of the arrow. If I turns out to be negative, the current actually flows in a direction opposite to the arrow. Similarly, for each source (i.e., cell or some other source of electrical power) the positive and negative electrodes are labelled, as well as, a directed arrow with a symbol for the current flowing through the cell. This will tell us the potential difference, V = V (P) – V (N) = ε – I r",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Current Electricity",
+    "115",
+    "2022-23",
+    "GUSTAV ROBERT KIRCHHOFF (1824 – 1887)"
+  ],
+  "note": "Equations (3.73)-(3.78) deferred to A2S. Block 11 is the Kirchhoff portrait photograph in the biography sidebar; block 12 is the sidebar's biography text. The vertical sidebar banner 'GUSTAV ROBERT KIRCHHOFF (1824 – 1887)' is decorative furniture and is listed as removed. Subscript 'eq' has no Unicode subscript q, so εeq / req are kept as the text layer prints them. Last paragraph ends without a full stop after 'ε – I r' and is taken to continue on the next page."
+}

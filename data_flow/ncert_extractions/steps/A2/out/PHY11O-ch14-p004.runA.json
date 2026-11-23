@@ -1,0 +1,176 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "the value of the function remains the same. The function f (t) is then periodic and its period, T, is given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [327, 346, 871, 424],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Thus, the function f (t) is periodic with period T,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [327, 472, 500, 505],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The same result is obviously correct if we consider a sine function, f (t ) = A sin ωt. Further, a linear combination of sine and cosine functions like,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [311, 660, 871, 694],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "is also a periodic function with the same period T. Taking,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [300, 777, 694, 810],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Eq. (14.3c) can be written as,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [300, 871, 871, 905],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Here D and φ are constant given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [300, 977, 749, 1055],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The great importance of periodic sine and cosine functions is due to a remarkable result proved by the French mathematician, Jean Baptiste Joseph Fourier (1768–1830): Any periodic function can be expressed as a superposition of sine and cosine functions of different time periods with suitable coefficients.",
+      "bold_terms": ["Any periodic function can be expressed as a superposition of sine and cosine functions of different time periods with suitable coefficients"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Example 14.2 Which of the following functions of time represent (a) periodic and (b) non-periodic motion? Give the period for each case of periodic motion [ω is any positive constant].\n(i) sin ωt + cos ωt\n(ii) sin ωt + cos 2 ωt + sin 4 ωt\n(iii) e^{–ωt}\n(iv) log (ωt)",
+      "bold_terms": ["Example 14.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "heading",
+      "text": "Answer"
+    },
+    {
+      "n": 16,
+      "kind": "list",
+      "text": "(i) sin ωt + cos ωt is a periodic function, it can also be written as √2 sin (ωt + π/4).\nNow √2 sin (ωt + π/4)= √2 sin (ωt + π/4+2π)\n= √2 sin [ω (t + 2π/ω) + π/4]\nThe periodic time of the function is 2π/ω.\n(ii) This is an example of a periodic motion. It can be noted that each term represents a periodic function with a different angular frequency. Since period is the least interval of time after which a function repeats its value, sin ωt has a period T₀= 2π/ω ; cos 2 ωt has a period π/ω =T₀/2; and sin 4 ωt has a period 2π/4ω = T₀/4. The period of the first term is a multiple of the periods of the last two terms. Therefore, the smallest interval of time after which the sum of the three terms repeats is T₀, and thus, the sum is a periodic function with a period 2π/ω.\n(iii) The function e^{–ωt} is not periodic, it decreases monotonically with increasing time and tends to zero as t → ∞ and thus, never repeats its value.\n(iv) The function log(ωt) increases monotonically with time t. It, therefore, never repeats its value and is a non-periodic function. It may be noted that as t → ∞, log(ωt) diverges to ∞. It, therefore, cannot represent any kind of physical displacement.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "heading",
+      "text": "14.3 SIMPLE HARMONIC MOTION"
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Consider a particle oscillating back and forth about the origin of an x-axis between the limits +A and –A as shown in Fig. 14.3. This oscillatory motion is said to be simple harmonic if the",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1005, 1393, 1471, 1493],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "figure_caption",
+      "text": "Fig. 14.3 A particle vibrating back and forth about the origin of x-axis, between the limits +A and –A."
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "displacement x of the particle from the origin varies with time as :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [949, 1685, 1554, 1721],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "where A, ω and φ are constants.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 24,
+      "kind": "paragraph",
+      "text": "Thus, simple harmonic motion (SHM) is not any periodic motion but one in which displacement is a sinusoidal function of time. Fig. 14.4 shows the positions of a particle executing SHM at discrete value of time, each interval of time being T/4, where T is the period",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "344",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null but page 4 visibly opens mid-sentence ('the value of the function remains the same'), so first_block_continues_from_previous is true. The exponent of e (–ωt) has no Unicode superscript form for omega, so it is written e^{–ωt}. Paragraph n=18 and n=21 are one sentence interrupted by Fig. 14.3. Square roots in the Example 14.2 answer are restored from the image (the text layer drops √)."
+}

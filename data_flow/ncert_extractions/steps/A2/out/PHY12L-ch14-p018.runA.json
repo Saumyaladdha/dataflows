@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [140, 285, 1450, 615],
+      "text": "",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 14.20 (a) A full-wave rectifier with capacitor filter, (b) Input and output\nvoltage of rectifier in (a)."
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "1. Semiconductors are the basic materials used in the present solid state electronic devices like diode, transistor, ICs, etc.\n2. Lattice structure and the atomic structure of constituent elements decide whether a particular material will be insulator, metal or semiconductor.\n3. Metals have low resistivity (10⁻² to 10⁻⁸ Ωm), insulators have very high resistivity (>10⁸ Ω m⁻¹), while semiconductors have intermediate values of resistivity.\n4. Semiconductors are elemental (Si, Ge) as well as compound (GaAs, CdS, etc.).\n5. Pure semiconductors are called ‘intrinsic semiconductors’. The presence of charge carriers (electrons and holes) is an ‘intrinsic’ property of the material and these are obtained as a result of thermal excitation. The number of electrons (nₑ) is equal to the number of holes (nₕ) in intrinsic conductors. Holes are essentially electron vacancies with an effective positive charge.\n6. The number of charge carriers can be changed by ‘doping’ of a suitable impurity in pure semiconductors. Such semiconductors are known as extrinsic semiconductors. These are of two types (n-type and p-type).\n7. In n-type semiconductors, nₑ >> nₕ while in p-type semiconductors nₕ >> nₑ.\n8. n-type semiconducting Si or Ge is obtained by doping with pentavalent atoms (donors) like As, Sb, P, etc., while p-type Si or Ge can be obtained by doping with trivalent atom (acceptors) like B, Al, In etc.\n9. nₑnₕ = nᵢ² in all cases. Further, the material possesses an overall charge neutrality.\n10. There are two distinct band of energies (called valence band and conduction band) in which the electrons in a material lie. Valence band energies are low as compared to conduction band energies. All energy levels in the valence band are filled while energy levels in the conduction band may be fully empty or partially filled. The electrons in the conduction band are free to move in a solid and are responsible for the conductivity. The extent of conductivity depends upon the energy gap (Eg) between the top of valence band (EV) and the bottom of the conduction band EC. The electrons from valence band can be excited by",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["overall charge neutrality"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "340",
+    "Reprint 2025-26"
+  ],
+  "note": "Summary box items kept as one box block (summary box rule), items on separate lines; box continues on next page mid-sentence. Text layer garbles Ω as 'W' and flattens exponents/subscripts; image read for 10⁻², 10⁻⁸, 10⁸, m⁻¹, nₑ, nₕ, nᵢ². Subscripts g, V, C on E have no Unicode subscript form and are written inline as Eg, EV, EC (printed as E with subscript g, V, C). Item 9 'overall charge neutrality' is italic in the image."
+}

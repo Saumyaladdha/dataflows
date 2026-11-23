@@ -1,0 +1,32 @@
+{
+  "spec": {
+    "title": "Observer positions O1, O2 and source positions S1, S2 one period apart, separated by vo To and vs To",
+    "width": 548,
+    "height": 430,
+    "draw": [
+      {"kind": "line", "from": [40, 15], "to": [40, 395]},
+      {"kind": "line", "from": [145, 15], "to": [145, 395], "dashed": true},
+      {"kind": "line", "from": [413, 15], "to": [413, 395]},
+      {"kind": "line", "from": [518, 15], "to": [518, 395], "dashed": true},
+      {"kind": "line", "from": [40, 68], "to": [145, 68], "arrow": "both"},
+      {"kind": "line", "from": [413, 68], "to": [518, 68], "arrow": "both"},
+      {"kind": "line", "from": [55, 413], "to": [80, 413], "arrow": "end"},
+      {"kind": "line", "from": [450, 413], "to": [490, 413], "arrow": "end"},
+      {"kind": "label", "text": "υ", "sub": "o", "at": [40, 413]},
+      {"kind": "label", "text": "υ", "sub": "s", "at": [432, 413]},
+      {"kind": "label", "text": "O", "sub": "1", "at": [22, 387]},
+      {"kind": "label", "text": "O", "sub": "2", "at": [160, 387]},
+      {"kind": "label", "text": "S", "sub": "1", "at": [395, 387]},
+      {"kind": "label", "text": "S", "sub": "2", "at": [530, 387]},
+      {"kind": "label", "text": "υ", "sub": "o", "at": [80, 45]},
+      {"kind": "label", "text": "T", "sub": "o", "at": [105, 45]},
+      {"kind": "label", "text": "υ", "sub": "s", "at": [455, 45]},
+      {"kind": "label", "text": "T", "sub": "o", "at": [480, 45]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": ""
+}

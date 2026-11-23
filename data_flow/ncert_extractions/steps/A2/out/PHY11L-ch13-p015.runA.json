@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [305, 212, 1418, 641],
+      "text": "",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "POINTS TO PONDER"
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "1. The period T is the least time after which motion repeats itself. Thus, motion repeats itself after nT where n is an integer.\n2. Every periodic motion is not simple harmonic motion. Only that periodic motion governed by the force law F = – k x is simple harmonic.\n3. Circular motion can arise due to an inverse-square law force (as in planetary motion) as well as due to simple harmonic force in two dimensions equal to: –mω²r. In the latter case, the phases of motion, in two perpendicular directions (x and y) must differ by π/2. Thus, for example, a particle subject to a force –mω²r with initial position (0, A) and velocity (ωA, 0) will move uniformly in a circle of radius A.\n4. For linear simple harmonic motion with a given ω, two initial conditions are necessary and sufficient to determine the motion completely. The initial conditions may be (i) initial position and initial velocity or (ii) amplitude and phase or (iii) energy and phase.\n5. From point 4 above, given amplitude or energy, phase of motion is determined by the initial position or initial velocity.\n6. A combination of two simple harmonic motions with arbitrary amplitudes and phases is not necessarily periodic. It is periodic only if frequency of one motion is an integral multiple of the other’s frequency. However, a periodic motion can always be expressed as a sum of infinite number of harmonic motions with appropriate amplitudes.\n7. The period of SHM does not depend on amplitude or energy or the phase constant. Contrast this with the periods of planetary orbits under gravitation (Kepler’s third law).\n8. The motion of a simple pendulum is simple harmonic for small angular displacement.\n9. For motion of a particle to be simple harmonic, its displacement x must be expressible in either of the following forms :\nx = A cos ωt + B sin ωt\nx = A cos (ωt + α ), x = B sin (ωt + β )\nThe three forms are completely equivalent (any one can be expressed in terms of any other two forms).\nThus, damped simple harmonic motion is not strictly simple harmonic. It is approximately so only for time intervals much less than 2m/b where b is the damping constant.",
+      "bold_terms": [],
+      "italic_terms": ["least time"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "273",
+    "2024-25"
+  ],
+  "note": "Block 1 is the chapter-summary table of physical quantities (Period, Frequency, Angular frequency, Phase constant, Force constant); it is absent from the text layer and deferred whole. Its column-header row is printed on this page, but it may be the tail of a table begun on the previous page (previous_page_last_block was null, so this could not be judged); set continues_from_previous false. In the box, the closing paragraph 'Thus, damped simple harmonic motion...' is printed as unnumbered text under point 9, kept as printed. –mω²r restored from the image (text layer flattens it to –mω2r)."
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "table",
+  "header": [
+    "Physical quantity",
+    "Symbol",
+    "Dimensions",
+    "Unit",
+    "Remark"
+  ],
+  "rows": [
+    [
+      "Potential",
+      "ϕ or V",
+      "[M¹ L² T⁻³ A⁻¹]",
+      "V",
+      "Potential difference is physically significant"
+    ],
+    [
+      "Capacitance",
+      "C",
+      "[M⁻¹ L⁻² T⁻⁴ A²]",
+      "F",
+      ""
+    ],
+    [
+      "Polarisation",
+      "P",
+      "[L⁻² AT]",
+      "C m⁻²",
+      "Dipole moment per unit volume"
+    ],
+    [
+      "Dielectric constant",
+      "K",
+      "[Dimensionless]",
+      "",
+      ""
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Superscript exponents written as Unicode superscripts. Symbols are printed italic (ϕ, V, C, K) and bold (P, a vector). Empty cells are blank in print. Excluded content outside target_box_in_crop: the energy-density box text above the table and the 'POINTS TO PONDER' heading below. The capacitance dimensions are printed as [M⁻¹ L⁻² T⁻⁴ A²] (T with exponent -4); copied as printed, although the standard form has T⁴ -- possible misprint, not corrected."
+}

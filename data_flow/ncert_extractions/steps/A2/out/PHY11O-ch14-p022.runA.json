@@ -1,0 +1,40 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "5. From point 4 above, given amplitude or energy, phase of motion is determined by the initial position or initial velocity.\n6. A combination of two simple harmonic motions with arbitrary amplitudes and phases is not necessarily periodic. It is periodic only if frequency of one motion is an integral multiple of the other’s frequency. However, a periodic motion can always be expressed as a sum of infinite number of harmonic motions with appropriate amplitudes.\n7. The period of SHM does not depend on amplitude or energy or the phase constant. Contrast this with the periods of planetary orbits under gravitation (Kepler’s third law).\n8. The motion of a simple pendulum is simple harmonic for small angular displacement.\n9. For motion of a particle to be simple harmonic, its displacement x must be expressible in either of the following forms :\nx = A cos ωt + B sin ωt\nx = A cos (ωt + α), x = B sin (ωt + β)\nThe three forms are completely equivalent (any one can be expressed in terms of any other two forms).\nThus, damped simple harmonic motion [Eq. (14.31)] is not strictly simple harmonic. It is approximately so only for time intervals much less than 2m/b where b is the damping constant.\n10. In forced oscillations, the steady state motion of the particle (after the forced oscillations die out) is simple harmonic motion whose frequency is the frequency of the driving frequency ωd, not the natural frequency ω of the particle.\n11. In the ideal case of zero damping, the amplitude of simple harmonic motion at resonance is infinite. Since all real systems have some damping, however small, this situation is never observed.\n12. Under forced oscillation, the phase of harmonic motion of the particle differs from the phase of the driving force.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "Exercises"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "14.1 Which of the following examples represent periodic motion?\n(a) A swimmer completing one (return) trip from one bank of a river to the other and back.\n(b) A freely suspended bar magnet displaced from its N-S direction and released.\n(c) A hydrogen molecule rotating about its centre of mass.\n(d) An arrow released from a bow."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "14.2 Which of the following examples represent (nearly) simple harmonic motion and which represent periodic but not simple harmonic motion?\n(a) the rotation of earth about its axis.\n(b) motion of an oscillating mercury column in a U-tube.\n(c) motion of a ball bearing inside a smooth curved bowl, when released from a point slightly above the lower most point.\n(d) general vibrations of a polyatomic molecule about its equilibrium position."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "14.3 Fig. 14.23 depicts four x-t plots for linear motion of a particle. Which of the plots represent periodic motion? What is the period of motion (in case of periodic motion) ?"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "362",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the chapter's boxed 'Points to Ponder' list (items 5-12; items 1-4 are on the previous page), so block 1 is marked as continuing although previous_page_last_block is null. The two SHM forms in item 9 are kept inline as printed. In item 10 the page prints omega with a subscript d (no Unicode subscript d exists), written as ωd. Exercise 14.3 refers to Fig. 14.23, which is not on this page."
+}

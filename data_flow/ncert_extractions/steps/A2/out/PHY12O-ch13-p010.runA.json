@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [174, 340, 430, 400], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "Now, integrating both sides of the above equation,we get,", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [212, 452, 1177, 545], "text": ""},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [174, 567, 1177, 612], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Here N₀ is the number of radioactive nuclei in the sample at some arbitrary time t₀ and N is the number of radioactive nuclei at any subsequent time t. Setting t₀ = 0 and rearranging Eq. (13.12) gives us", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [218, 747, 1177, 834], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "which gives", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [218, 908, 1177, 956], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "Note, for example, the light bulbs follow no such exponential decay law. If we test 1000 bulbs for their life (time span before they burn out or fuse), we expect that they will ‘decay’ (that is, burn out) at more or less the same time. The decay of radionuclides follows quite a different law, the law of radioactive decay represented by Eq. (13.14).", "bold_terms": [], "italic_terms": ["law of radioactive decay"]},
+    {"n": 10, "kind": "paragraph", "text": "The total decay rate R of a sample is the number of nuclei disintegrating per unit time. Suppose in a time interval dt, the decay count measured is ∆N. Then dN = – ∆N.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "The positive quantity R is then defined as", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [218, 1324, 360, 1406], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "Differentiating Eq. (13.14), we get", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [218, 1475, 414, 1534], "text": ""},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [174, 1562, 927, 1615], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "This is equivalant to the law of radioactivity decay, since you can integrate Eq. (13.15) to get back Eq. (13.14). Clearly, R₀ = λN₀ is the decay rate at t = 0. The decay rate R at a certain time t and the number of undecayed nuclei N at the same time are related by", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [218, 1846, 921, 1899], "text": ""},
+    {"n": 18, "kind": "figure", "needs_special": true, "bbox": [937, 1281, 1499, 1722], "text": ""},
+    {"n": 19, "kind": "figure_caption", "text": "FIGURE 13.3 Exponential decay of a radioactive species. After a lapse of T₁/₂ , population of the given species drops by a factor of 2."},
+    {"n": 20, "kind": "paragraph", "text": "The decay rate of a sample, rather than the number of radioactive nuclei, is a more direct experimentally measurable quantity and is given a specific name: activity. The SI unit for activity is becquerel, named after the discoverer of radioactivity, Henry Becquerel.", "bold_terms": [], "italic_terms": ["activity"]}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Nuclei",
+    "447",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-derivation with 'or, dN/N = –λdt', so the first block is marked as continuing from the previous page. Figure 13.3 (graph) and its caption sit in the right column beside blocks 12-17; placed after them in reading order. Misspelling 'equivalant' kept as printed. Block 1-equation bbox and others in original-image pixels (1675x2183)."
+}

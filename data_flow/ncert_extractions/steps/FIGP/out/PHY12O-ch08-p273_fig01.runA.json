@@ -1,0 +1,41 @@
+{
+  "spec": {
+    "title": "Two parallel plates charged through a switch, a 2 V cell and a 1 MΩ resistor; points O and P on the mid-line",
+    "width": 500, "height": 311,
+    "draw": [
+      {"kind": "line", "from": [14, 193], "to": [236, 193]},
+      {"kind": "line", "from": [14, 154], "to": [236, 154]},
+      {"kind": "line", "from": [14, 174], "to": [236, 174], "dashed": true},
+      {"kind": "dot", "centre": [14, 174], "r": 2.5},
+      {"kind": "dot", "centre": [111, 174], "r": 2.5},
+      {"kind": "dot", "centre": [161, 174], "r": 2.5},
+      {"kind": "line", "from": [111, 193], "to": [111, 299]},
+      {"kind": "line", "from": [111, 299], "to": [498, 299]},
+      {"kind": "line", "from": [498, 299], "to": [498, 49]},
+      {"kind": "line", "from": [498, 49], "to": [408, 49]},
+      {"kind": "resistor", "id": "R", "from": [408, 49], "to": [295, 49], "zigs": 10, "amp": 8},
+      {"kind": "line", "from": [295, 49], "to": [158, 49]},
+      {"kind": "battery", "id": "E", "from": [158, 49], "to": [138, 49]},
+      {"kind": "line", "from": [138, 49], "to": [111, 49]},
+      {"kind": "line", "from": [111, 49], "to": [111, 97]},
+      {"kind": "switch", "id": "S", "from": [111, 97], "to": [111, 121], "closed": false},
+      {"kind": "terminal", "centre": [111, 97], "r": 2.5},
+      {"kind": "terminal", "centre": [111, 121], "r": 2.5},
+      {"kind": "line", "from": [111, 121], "to": [111, 154]},
+      {"kind": "label", "text": "O", "at": [98, 164], "style": "serif"},
+      {"kind": "label", "text": "P", "at": [174, 164], "style": "serif"},
+      {"kind": "label", "text": "OP = 0.5m", "at": [334, 168], "style": "serif"},
+      {"kind": "label", "text": "1MΩ", "beside": {"from": [408, 49], "to": [295, 49], "offset": 28, "side": -1}, "style": "serif"},
+      {"kind": "label", "text": "2V", "beside": {"from": [158, 49], "to": [138, 49], "offset": 31, "side": 1}, "style": "serif"}
+    ],
+    "angles_claimed": [],
+    "netlist": [
+      {"id": "R", "between": ["top", "a"]},
+      {"id": "E", "between": ["a", "b"]},
+      {"id": "S", "between": ["b", "bottom"]}
+    ]
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Plates drawn as two long lines (wide parallel plates, not a capacitor symbol), with the dotted mid-line and its three dots. printed_text is empty."
+}

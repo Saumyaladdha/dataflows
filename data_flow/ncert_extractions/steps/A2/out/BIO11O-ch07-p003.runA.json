@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [213, 289, 910, 643],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Figure 7.2 Glandular epithelium : (a) Unicellular (b) Multicellular"
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [322, 905, 839, 1161],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Figure 7.3 Compound epithelium"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Some of the columnar or cuboidal cells get specialised for secretion and are called glandular epithelium (Figure 7.2). They are mainly of two types: unicellular, consisting of isolated glandular cells (goblet cells of the alimentary canal), and multicellular, consisting of cluster of cells (salivary gland). On the basis of the mode of pouring of their secretions, glands are divided into two categories namely exocrine and endocrine glands. Exocrine glands secrete mucus, saliva, earwax, oil, milk, digestive enzymes and other cell products. These products are released through ducts or tubes. In contrast, endocrine glands do not have ducts. Their products called hormones are secreted directly into the fluid bathing the gland.",
+      "continues_from_previous": false,
+      "bold_terms": ["glandular epithelium", "exocrine", "endocrine"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Compound epithelium is made of more than one layer (multi-layered) of cells and thus has a limited role in secretion and absorption (Figure 7.3). Their main function is to provide protection against chemical and mechanical stresses. They cover the dry surface of the skin, the moist surface of buccal cavity, pharynx, inner lining of ducts of salivary glands and of pancreatic ducts.",
+      "bold_terms": ["Compound epithelium"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "All cells in epithelium are held together with little intercellular material. In nearly all animal tissues, specialised junctions provide both structural and functional links between its individual cells. Three types of cell junctions are found in the epithelium and other tissues. These are called as tight, adhering and gap junctions. Tight junctions help to stop substances from leaking across a tissue. Adhering junctions perform cementing to keep neighbouring cells together. Gap junctions facilitate the cells to communicate with each other by connecting the cytoplasm of adjoining cells, for rapid transfer of ions, small molecules and sometimes big molecules.",
+      "bold_terms": ["Tight junctions", "Adhering junctions", "Gap junctions"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "7.1.2 Connective Tissue"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Connective tissues are most abundant and widely distributed in the body of complex animals. They are named connective tissues because of their special function of linking and supporting other tissues/organs of the body. They range from soft connective tissues to specialised types, which",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "102",
+    "BIOLOGY",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 3; the page's first prose block starts a new paragraph ('Some of the columnar...') so no continuation assumed. Two-column top half: left column (Figures 7.2, 7.3 with captions) read before right column prose. Figure labels (unicellular gland, Multicelluar gland, (a), (b), Multi-layered cells) left inside deferred figure blocks."
+}

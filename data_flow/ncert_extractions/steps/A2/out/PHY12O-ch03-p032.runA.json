@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Substituting for R₁, we have a",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [555, 357, 1045, 677],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "1. Current through a given area of a conductor is the net charge passing per unit time through the area.\n2. To maintain a steady current, we must have a closed circuit in which an external agency moves electric charge from lower to higher potential energy. The work done per unit charge by the source in taking the charge from lower to higher potential energy (i.e., from one terminal of the source to the other) is called the electromotive force, or emf, of the source. Note that the emf is not a force; it is the voltage difference between the two terminals of a source in open circuit.\n3. Ohm’s law: The electric current I flowing through a substance is proportional to the voltage V across its ends, i.e., V ∝ I or V = RI, where R is called the resistance of the substance. The unit of resistance is ohm: 1Ω = 1 V A⁻¹.\n4. The resistance R of a conductor depends on its length l and cross-sectional area A through the relation,",
+      "bold_terms": [],
+      "italic_terms": ["Current", "emf", "Ohm’s law", "resistance"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [627, 1358, 715, 1430],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "list",
+      "text": "where ρ, called resistivity is a property of the material and depends on temperature and pressure.\n5. Electrical resistivity of substances varies over a very wide range. Metals have low resistivity, in the range of 10⁻⁸ Ω m to 10⁻⁶ Ω m. Insulators like glass and rubber have 10²² to 10²⁴ times greater resistivity. Semiconductors like Si and Ge lie roughly in the middle range of resistivity on a logarithmic scale.\n6. In most substances, the carriers of current are electrons; in some cases, for example, ionic crystals and electrolytic liquids, positive and negative ions carry the electric current.\n7. Current density j gives the amount of charge flowing per second per unit area normal to the flow,",
+      "bold_terms": [],
+      "italic_terms": ["resistivity", "Electrical resistivity", "Current density"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [627, 1826, 737, 1865],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "list",
+      "text": "where n is the number density (number per unit volume) of charge carriers each of charge q, and vd is the drift velocity of the charge carriers. For electrons q = – e. If j is normal to a cross-sectional area A and is constant over the area, the magnitude of the current I through the area is nevd A.",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["drift velocity"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "124",
+    "EXAMPLE 3.10",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens inside the Example 3.10 box (\"Substituting for R1, we have a\" continues the worked solution), so first block is marked as continuing. The page ends at the end of Summary item 7; the Summary box continues on the next page, so last_block_continues_on_next is true. The page prints v with a subscript d (drift velocity) in 'vd' and 'nevd A'; Unicode has no subscript d, so it is kept as 'vd' as in the text layer. Bold j and A in item 7 are vector notation, excluded from bold_terms. The three displayed equations (V1 working incl. the 'or' line, R = ρl/A, j = nq vd) are deferred as needs_special. Bboxes are in original 1700x2205 image pixels."
+}

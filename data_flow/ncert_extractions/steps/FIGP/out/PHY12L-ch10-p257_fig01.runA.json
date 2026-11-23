@@ -1,0 +1,21 @@
+{
+  "spec": {
+    "title": "A diverging spherical wave from a point source: concentric spherical wavefronts with outward rays",
+    "width": 280,
+    "height": 290,
+    "draw": [
+      {"kind": "circle", "centre": [120, 132], "r": 58, "fill": "#bfe2f4"},
+      {"kind": "circle", "centre": [120, 132], "r": 87},
+      {"kind": "circle", "centre": [120, 132], "r": 110},
+      {"kind": "line", "from": [120, 132], "to": [120, 280], "arrow": "end"},
+      {"kind": "line", "from": [120, 132], "to": [268, 132], "arrow": "end"},
+      {"kind": "line", "from": [120, 132], "to": [228.9, 240.9], "arrow": "end"}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "excluded_text": [],
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "No printed text inside the figure; caption not drawn. Inner wavefront is printed with a light blue shaded fill (decorative); three rays drawn from the centre at 0, 45 and 90 degrees, no angles labelled."
+}

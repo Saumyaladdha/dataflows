@@ -1,0 +1,27 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "then, the displacement produced by S₂ would be", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [540, 358, 800, 402], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "and the resultant displacement will be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [540, 450, 1150, 652], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "The amplitude of the resultant displacement is 2a cos (φ/2) and\ntherefore the intensity at that point will be", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [540, 738, 1497, 780], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "If φ = 0, ± 2 π, ± 4 π,… which corresponds to the condition given by\nEq. (10.10) we will have constructive interference leading to maximum\nintensity. On the other hand, if φ = ± π, ± 3π, ± 5π … [which corresponds to\nthe condition given by Eq. (10.11)] we will have destructive interference\nleading to zero intensity.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "Now if the two sources are coherent (i.e., if the two needles are going\nup and down regularly) then the phase difference φ at any point will not\nchange with time and we will have a stable interference pattern; i.e., the\npositions of maxima and minima will not change with time. However, if\nthe two needles do not maintain a constant phase difference, then the\ninterference pattern will also change with time and, if the phase difference\nchanges very rapidly with time, the positions of maxima and minima will\nalso vary rapidly with time and we will see a “time-averaged” intensity\ndistribution. When this happens, we will observe an average intensity\nthat will be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [540, 1305, 1497, 1360], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "where angular brackets represent time averaging. Indeed it is shown in\nSection 7.2 that if φ(t) varies randomly with time, the time-averaged\nquantity < cos² (φ/2) > will be 1/2. This is also intuitively obvious because\nthe function cos² (φ/2)  will randomly vary between 0 and 1 and the\naverage value will be 1/2. The resultant intensity will be given by", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [540, 1555, 1497, 1600], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "at all points.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "When the phase difference between the two vibrating sources changes\nrapidly with time, we say that the two sources are incoherent and when\nthis happens the intensities just add up. This is indeed what happens\nwhen two separate light sources illuminate a wall.", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "heading", "text": "10.5 INTERFERENCE OF LIGHT WAVES AND YOUNG’S EXPERIMENT"},
+    {"n": 15, "kind": "paragraph", "text": "We will now discuss interference using light waves. If we use two sodium\nlamps illuminating two pinholes (Fig. 10.11) we will not observe any\ninterference fringes. This is because of the fact that the light wave emitted\nfrom an ordinary source (like a sodium lamp) undergoes abrupt phase", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "362",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-sentence ('then, the displacement produced by S2 would be'), so first block is marked as continuing. Equations y2, the y = y1 + y2 derivation with the cosA + cosB identity bracket, (10.12), (10.13) and (10.14) deferred as needs_special (bboxes in original 1675x2187 pixels). Reprint stamp on this page reads '2022-23' (not 2024-25). Margin side note (rotated) 'Ripple Tank experiments on wave interference / http://phet.colorado.edu/en/simulation/legacy/wave-interference' with PHYSICS PhET logo is absent from the text layer and omitted as publisher side furniture. cos² written with real superscript where the layer shows 'cos2'."
+}

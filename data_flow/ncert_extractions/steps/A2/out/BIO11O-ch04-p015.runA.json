@@ -1,0 +1,46 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "mammals is unique in possessing hair. External ears or pinnae are present. Different types of teeth are present in the jaw. Heart is four-chambered. They are homoiothermous. Respiration is by  lungs.  Sexes are separate and fertilisation is internal. They are viviparous with few exceptions and development is direct.",
+      "continues_from_previous": true,
+      "bold_terms": ["hair", "pinnae"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Examples: Oviparous-Ornithorhynchus (Platypus); Viviparous - Macropus (Kangaroo), Pteropus (Flying fox), Camelus (Camel), Macaca (Monkey), Rattus (Rat), Canis (Dog), Felis (Cat), Elephas (Elephant), Equus (Horse), Delphinus (Common dolphin), Balaenoptera (Blue whale), Panthera tigris (Tiger), Panthera leo (Lion).",
+      "bold_terms": [],
+      "italic_terms": ["Ornithorhynchus", "Macropus", "Pteropus", "Camelus", "Macaca", "Rattus", "Canis", "Felis", "Elephas", "Equus", "Delphinus", "Balaenoptera", "Panthera tigris", "Panthera leo"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The salient distinguishing features of all phyla under animal kingdom is comprehensively given in the Table 4.2.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "TABLE 4.2  Salient Features of Different Phyla in the Animal Kingdom"
+    },
+    {
+      "n": 5,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [212, 800, 1537, 1982],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "60",
+    "BIOLOGY",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 15; the page clearly opens mid-sentence ('mammals is unique in possessing hair...'), so first_block_continues_from_previous is set true. Table 4.2 (11 phyla x 9 columns) deferred whole to A2S; its caption is given as its own block (kind figure_caption, used for the table caption by analogy with rule 3). bbox is in original 1700x2186 image pixels."
+}

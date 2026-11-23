@@ -1,0 +1,36 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "vary from one point of the body to the other. If the body is so extended that g varies from part to part of the body, then the centre of gravity and centre of mass will not coincide. Basically, the two are different concepts. The centre of mass has nothing to do with gravity. It depends only on the distribution of mass of the body.", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "In Sec. 7.2 we found out the position of the centre of mass of several regular, homogeneous objects. Obviously the method used there gives us also the centre of gravity of these bodies, if they are small enough.", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "Figure 7.25 illustrates another way of determining the CG of an irregular shaped body like a cardboard. If you suspend the body from some point like A, the vertical line through A passes through the CG. We mark the vertical AA₁. We then suspend the body through other points like B and C. The intersection of the verticals gives the CG. Explain why the method works. Since the body is small enough, the method allows us to determine also its centre of mass.", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "box", "text": "Example 7.8 A metal bar 70 cm long and 4.00 kg in mass supported on two knife-edges placed 10 cm from each end. A 6.00 kg load is suspended at 30 cm from one end. Find the reactions at the knife-edges. (Assume the bar to be of uniform cross section and homogeneous.)", "bold_terms": ["Example 7.8"], "italic_terms": []},
+    {"n": 5, "kind": "heading", "text": "Answer"},
+    {"n": 6, "kind": "figure", "needs_special": true, "bbox": [303, 1319, 937, 1540], "text": ""},
+    {"n": 7, "kind": "figure_caption", "text": "Fig. 7.26"},
+    {"n": 8, "kind": "paragraph", "text": "Figure 7.26 shows the rod AB, the positions of the knife edges K₁ and K₂ , the centre of gravity of the rod at G and the suspended load at P.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "Note the weight of the rod W acts at its centre of gravity G. The rod is uniform in cross section and homogeneous; hence G is at the centre of the rod; AB = 70 cm. AG = 35 cm, AP = 30 cm, PG = 5 cm, AK₁= BK₂ = 10 cm and K₁G = K₂G = 25 cm. Also, W= weight of the rod = 4.00 kg and W₁= suspended load = 6.00 kg; R₁ and R₂ are the normal reactions of the support at the knife edges.", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "For translational equilibrium of the rod,", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [1033, 349, 1621, 384], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "Note W₁ and W act vertically down and R₁ and R₂ act vertically up.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "For considering rotational equilibrium, we take moments of the forces. A convenient point to take moments about is G. The moments of R₂ and W₁ are anticlockwise (+ve), whereas the moment of R₁ is clockwise (-ve).", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "For rotational equilibrium,", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [1031, 647, 1621, 686], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "It is given that W = 4.00g N and W₁ = 6.00g N, where g = acceleration due to gravity. We take g = 9.8 m/s².", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "paragraph", "text": "With numerical values inserted, from (i)", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [1028, 818, 1621, 1060], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "Thus the reactions of the support are about 55 N at K₁ and 43 N at K₂.", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "box", "text": "Example 7.9 A 3m long ladder weighing 20 kg leans on a frictionless wall. Its feet rest on the floor 1 m from the wall as shown in Fig.7.27. Find the reaction forces of the wall and the floor.", "bold_terms": ["Example 7.9"], "italic_terms": []},
+    {"n": 21, "kind": "heading", "text": "Answer"},
+    {"n": 22, "kind": "figure", "needs_special": true, "bbox": [1199, 1346, 1417, 1828], "text": ""},
+    {"n": 23, "kind": "figure_caption", "text": "Fig. 7.27"},
+    {"n": 24, "kind": "paragraph", "text": "The ladder AB is 3 m long, its foot A is at distance AC = 1 m from the wall. From", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "162",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-sentence ('vary from one point of the body...'), so first block is marked as continuing. Bold g in block 1 is vector/symbol notation and is not listed in bold_terms. The worked steps for Example 7.8 (eqs (i), (ii), and the (iii)/(iv) derivation including the lines 'From (ii), ...' and 'From (iii) and (iv), R1 = 54.88 N, R2 = 43.12 N') are deferred as equation blocks. bbox values are in original image pixels (1825x2182)."
+}

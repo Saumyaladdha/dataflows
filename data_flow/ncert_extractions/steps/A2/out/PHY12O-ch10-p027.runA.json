@@ -1,0 +1,77 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 305, 1180, 352],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "where a and ω (= 2πν) represent the amplitude and the angular frequency of the wave, respectively; further,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 465, 1180, 550],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "represents the wavelength associated with the wave. We had discussed propagation of such waves in Chapter 15 of Class XI textbook. Since the displacement (which is along the y direction) is at right angles to the direction of propagation of the wave, we have what is known as a transverse wave. Also, since the displacement is in the y direction, it is often referred to as a y-polarised wave. Since each point on the string moves on a straight line, the wave is also referred to as a linearly polarised wave. Further, the string always remains confined to the x-y plane and therefore it is also referred to as a plane polarised wave.",
+      "bold_terms": [],
+      "italic_terms": ["transverse wave", "plane polarised wave"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In a similar manner we can consider the vibration of the string in the x-z plane generating a z-polarised wave whose displacement will be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 1005, 1180, 1057],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "It should be mentioned that the linearly polarised waves [described by Eqs. (10.32) and (10.34)] are all transverse waves; i.e., the displacement of each point of the string is always at right angles to the direction of propagation of the wave. Finally, if the plane of vibration of the string is changed randomly in very short intervals of time, then we have what is known as an unpolarised wave. Thus, for an unpolarised wave the displacement will be randomly changing with time though it will always be perpendicular to the direction of propagation.",
+      "bold_terms": [],
+      "italic_terms": ["unpolarised wave"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Light waves are transverse in nature; i.e., the electric field associated with a propagating light wave is always at right angles to the direction of propagation of the wave. This can be easily demonstrated using a simple polaroid. You must have seen thin plastic like sheets, which are called polaroids. A polaroid consists of long chain molecules aligned in a particular direction. The electric vectors (associated with the propagating light wave) along the direction of the aligned molecules get absorbed. Thus, if an unpolarised light wave is incident on such a polaroid then the light wave will get linearly polarised with the electric vector oscillating along a direction perpendicular to the aligned molecules; this direction is known as the pass-axis of the polaroid.",
+      "bold_terms": [],
+      "italic_terms": ["polaroids", "pass-axis"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Thus, if the light from an ordinary source (like a sodium lamp) passes through a polaroid sheet P₁, it is observed that its intensity is reduced by half. Rotating P₁ has no effect on the transmitted beam and transmitted intensity remains constant. Now, let an identical piece of polaroid P₂ be placed before P₁. As expected, the light from the lamp is reduced in intensity on passing through P₂ alone. But now rotating P₁ has a dramatic effect on the light coming from P₂. In one position, the intensity transmitted",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "377",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 27; the page opens with displayed Eq. (10.32), which completes a sentence begun on the previous page (inferred from layout), so first_block_continues_from_previous is set true. Equations (10.32), (10.33), (10.34) deferred as needs_special. Polaroid labels written with real subscripts P₁/P₂ (text layer flattens them to P1/P2)."
+}

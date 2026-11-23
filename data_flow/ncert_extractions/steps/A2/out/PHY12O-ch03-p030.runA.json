@@ -1,0 +1,30 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "heading", "text": "3.16 POTENTIOMETER"},
+    {"n": 2, "kind": "paragraph", "text": "This is a versatile instrument. It is basically a long piece of uniform wire, sometimes a few meters in length across which a standard cell (B) is connected. In actual design, the wire is sometimes cut in several pieces placed side by side and connected at the ends by thick metal strip. (Fig. 3.28). In the figure, the wires run from A to C. The small vertical portions are the thick metal strips connecting the various sections of the wire.", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "A current I flows through the wire which can be varied by a variable resistance (rheostat, R) in the circuit. Since the wire is uniform, the potential difference between A and any point at a distance l from A is", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [583, 731, 1535, 770], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "where φ is the potential drop per unit length.", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "Figure 3.28 (a) shows an application of the potentiometer to compare the emf of two cells of emf ε₁ and ε₂ . The points marked 1, 2, 3 form a two way key. Consider first a position of the key where 1 and 3 are connected so that the galvanometer is connected to ε₁. The jockey is moved along the wire till at a point N₁, at a distance l₁ from A, there is no deflection in the galvanometer. We can apply Kirchhoff’s loop rule to the closed loop AN₁G31A and get,", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "figure", "needs_special": true, "bbox": [214, 957, 732, 1705], "text": ""},
+    {"n": 8, "kind": "figure_caption", "text": "FIGURE 3.28 A potentiometer. G is a galvanometer and R a variable resistance (rheostat). 1, 2, 3 are terminals of a two way key (a) circuit for comparing emfs of two cells; (b) circuit for determining internal resistance of a cell."},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [803, 1111, 1535, 1150], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "Similarly, if another emf ε₂ is balanced against l₂ (AN₂)", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [803, 1215, 1535, 1254], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "From the last two equations", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [808, 1320, 1535, 1403], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "This simple mechanism thus allows one to compare the emf’s of any two sources (ε₁,ε₂). In practice one of the cells is chosen as a standard cell whose emf is known to a high degree of accuracy. The emf of the other cell is then easily calculated from Eq. (3.92).", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "We can also use a potentiometer to measure internal resistance of a cell [Fig. 3.28 (b)]. For this the cell (emf ε ) whose internal resistance (r) is to be determined is connected across a resistance box through a key K₂, as shown in the figure. With key K₂ open, balance is obtained at length l₁ (AN₁). Then,", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [803, 1809, 1535, 1848], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "When key K₂ is closed, the cell sends a current (I ) through the resistance box (R). If V is the terminal potential difference of the cell and balance is obtained at length l₂ (AN₂),", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [803, 2013, 1535, 2057], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "122",
+    "2022-23"
+  ],
+  "note": "Fig. 3.28 (a) and (b) sit in the left column beside the right-column text; placed after the paragraph where the figure begins. Equations (3.89)-(3.93b) deferred to the special transcriber. bbox values are in original image pixels (1700x2205)."
+}

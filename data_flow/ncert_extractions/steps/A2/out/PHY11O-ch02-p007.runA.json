@@ -1,0 +1,80 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [370, 205, 860, 815],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "2.5   MEASUREMENT OF TIME"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "To measure any time interval we need a clock. We now use an atomic standard of time, which is based on the periodic vibrations produced in a cesium atom. This is the basis of the caesium clock, sometimes called atomic clock, used in the national standards. Such standards are available in many laboratories. In the caesium atomic clock, the second is taken as the time needed for 9,192,631,770 vibrations of the radiation corresponding to the transition between the two hyperfine levels of the ground state of caesium-133 atom. The vibrations of the caesium atom regulate the rate of this caesium atomic clock just as the vibrations of a balance wheel regulate an ordinary wristwatch or the vibrations of a small quartz crystal regulate a quartz wristwatch.",
+      "continues_from_previous": false,
+      "bold_terms": ["atomic standard of time", "caesium clock", "atomic clock"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The caesium atomic clocks are very accurate. In principle they provide portable standard.  The national standard of time interval ‘second’ as well as the frequency is maintained through four cesium atomic clocks.  A caesium atomic clock is used at the National Physical Laboratory (NPL), New Delhi to  maintain the Indian standard of time.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In our country, the NPL has the responsibility of maintenance and improvement of physical standards, including that of time, frequency, etc. Note that the Indian Standard Time (IST) is linked to this set of atomic clocks. The efficient caesium atomic clocks are so accurate that they impart the uncertainty in time realisation as ± 1 × 10⁻¹⁵, i.e. 1 part in 10¹⁵.  This implies that the uncertainty gained over time by such a device is less than 1 part in 10¹⁵; they lose or gain no more than 32 µs in one year. In view of the tremendous accuracy in time measurement, the SI unit of length has been expressed in terms the path length light travels in certain interval of time (1/299, 792, 458 of a second) (Table 2.1).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The time interval of events that we come across in the universe vary over a very wide range. Table 2.5 gives the range and order of some typical time intervals.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "You may notice that there is an interesting coincidence between the numbers appearing in Tables 2.3 and 2.5. Note that the ratio of the longest and shortest lengths of objects in our universe is about 10⁴¹. Interestingly enough, the ratio of the longest and shortest time intervals associated with the events and objects in our universe is also about 10⁴¹. This number, 10⁴¹ comes up again in Table 2.4, which lists typical masses of objects. The ratio of the largest and smallest masses of the objects in our universe is about (10⁴¹)². Is this a curious coincidence between these large numbers purely accidental ?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "2.6 ACCURACY, PRECISION OF INSTRUMENTS AND ERRORS IN MEASUREMENT"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Measurement is the foundation of all experimental science and technology. The result of every measurement by any measuring instrument contains some uncertainty. This uncertainty is called error. Every calculated quantity which is based on measured values, also has an error. We shall distinguish between two terms: accuracy and precision. The accuracy of a measurement is a measure of how close the measured value is to the true value of the quantity. Precision tells us to what resolution or limit the quantity is measured.",
+      "bold_terms": ["error", "accuracy", "precision"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The accuracy in measurement may depend on several factors, including the limit or the resolution of the measuring instrument. For example, suppose the true value of a certain length is near 3.678 cm. In one experiment, using a measuring instrument of resolution 0.1 cm, the measured value is found to be 3.5 cm, while in another experiment using a measuring device of greater resolution, say 0.01 cm, the length is determined to be 3.38 cm. The first measurement has more accuracy (because it is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "PHYSICS",
+    "22",
+    "2022-23"
+  ],
+  "note": "Block 1 is Table 2.4 'Range and order of masses' with its caption, deferred whole (bbox in original 1826x2173 pixels). Page starts with the table, not mid-sentence. Reprint stamp on this page reads 2022-23 (not 2024-25). Text layer shows '10–15' and flattened exponents; image prints 10⁻¹⁵, 10¹⁵, 10⁴¹, (10⁴¹)², transcribed from the image. Misprint 'expressed in terms the path length' kept as printed."
+}

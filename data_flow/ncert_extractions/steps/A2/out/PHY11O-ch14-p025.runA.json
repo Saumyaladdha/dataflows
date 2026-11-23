@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "and the angular speed of the rotating particle. For simplicity, the sense of rotation may be fixed to be anticlockwise in every case: (x is in cm and t is in s).\n(a) x = –2 sin (3t + π/3)\n(b) x = cos (π/6 – t)\n(c) x = 3 sin (2πt + π/4)\n(d) x = 2 cos πt",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "14.13 Figure 14.26 (a) shows a spring of force constant k clamped rigidly at one end and a mass m attached to its free end. A force F applied at the free end stretches the spring. Figure 14.26 (b) shows the same spring with both ends free and attached to a mass m at either end. Each end of the spring in Fig. 14.26(b) is stretched by the same force F.\n(a) What is the maximum extension of the spring in the two cases ?\n(b) If the mass in Fig. (a) and the two masses in Fig. (b) are released, what is the period of oscillation in each case ?",
+      "bold_terms": ["14.13"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [233, 627, 1321, 905],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "Fig. 14.26"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "14.14 The piston in the cylinder head of a locomotive has a stroke (twice the amplitude) of 1.0 m. If the piston moves with simple harmonic motion with an angular frequency of 200 rad/min, what is its maximum speed ?",
+      "bold_terms": ["14.14"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "14.15 The acceleration due to gravity on the surface of moon is 1.7 m s⁻². What is the time period of a simple pendulum on the surface of moon if its time period on the surface of earth is 3.5 s ? (g on the surface of earth is 9.8 m s⁻²)",
+      "bold_terms": ["14.15"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "14.16 Answer the following questions :\n(a) Time period of a particle in SHM depends on the force constant k and mass m of the particle: T = 2π√(m/k). A simple pendulum executes SHM approximately. Why then is the time period of a pendulum independent of the mass of the pendulum?\n(b) The motion of a simple pendulum is approximately simple harmonic for small angle oscillations. For larger angles of oscillation, a more involved analysis shows that T is greater than 2π√(l/g). Think of a qualitative argument to appreciate this result.\n(c) A man with a wristwatch on his hand falls from the top of a tower. Does the watch give correct time during the free fall ?\n(d) What is the frequency of oscillation of a simple pendulum mounted in a cabin that is freely falling under gravity ?",
+      "bold_terms": ["14.16"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "14.17 A simple pendulum of length l and having a bob of mass M is suspended in a car. The car is moving on a circular track of radius R with a uniform speed v. If the pendulum makes small oscillations in a radial direction about its equilibrium position, what will be its time period ?",
+      "bold_terms": ["14.17"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "365",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although this is page 25, but the page plainly opens mid-question (the tail of exercise 14.12 with its options (a)-(d)), so block 1 is marked as continuing from the previous page. Exercise 14.13's sub-parts (a)/(b) are printed below Fig. 14.26; they are kept inside the 14.13 question block, and the figure and its caption follow that block. The radical expressions in 14.16(a) and (b) are transcribed inline as 2π√(m/k) and 2π√(l/g); the text layer scrambles them. Single-letter italic scalars and bold vector F are excluded from term lists by rule."
+}

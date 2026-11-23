@@ -1,0 +1,120 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "where Bₘ is the field contributed by the material core. It turns out that this additional field Bₘ is proportional to the magnetisation M of the material and is expressed as",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 392, 1540, 445],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "where μ₀ is the same constant (permiability of vacuum) that appears in Biot-Savart’s law.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "It is convenient to introduce another vector field H, called the magnetic intensity, which is defined by",
+      "bold_terms": [],
+      "italic_terms": ["magnetic intensity"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 600, 1540, 695],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where H has the same dimensions as M and is measured in units of A m⁻¹. Thus, the total magnetic field B is written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 780, 1540, 825],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We repeat our defining procedure. We have partitioned the contribution to the total magnetic field inside the sample into two parts: one, due to external factors such as the current in the solenoid. This is represented by H. The other is due to the specific nature of the magnetic material, namely M. The latter quantity can be influenced by external factors. This influence is mathematically expressed as",
+      "bold_terms": [],
+      "italic_terms": ["one", "other"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 1060, 1540, 1110],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where χ, a dimensionless quantity, is appropriately called the magnetic susceptibility. It is a measure of how a magnetic material responds to an external field. χ is small and positive for materials, which are called paramagnetic. It is small and negative for materials, which are termed diamagnetic. In the latter case M and H are opposite in direction. From Eqs. (5.12) and (5.13) we obtain,",
+      "bold_terms": [],
+      "italic_terms": ["magnetic susceptibility", "paramagnetic", "diamagnetic"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 1350, 1540, 1525],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "where μᵣ= 1 + χ, is a dimensionless quantity called the relative magnetic permeability of the substance. It is the analog of the dielectric constant in electrostatics. The magnetic permeability of the substance is μ and it has the same dimensions and units as μ₀;",
+      "bold_terms": [],
+      "italic_terms": ["relative magnetic permeability", "magnetic permeability"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [575, 1685, 1540, 1737],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The three quantities χ, μᵣ and μ are interrelated and only one of them is independent. Given one, the other two may be easily determined.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Example 5.5 A solenoid has a core of a material with relative permeability 400. The windings of the solenoid are insulated from the core and carry a current of 2A. If the number of turns is 1000 per metre, calculate (a) H, (b) M, (c) B and (d) the magnetising current Iₘ.",
+      "continues_on_next": true,
+      "bold_terms": ["Example 5.5"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "146",
+    "EXAMPLE 5.5",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although this is page 11; the page opens with 'where Bm is the field contributed...', which reads as the continuation of a sentence ending in a displayed equation on the previous page, so first_block_continues_from_previous is set true. Six displayed equations deferred (5.10, 5.11, 5.12, 5.13, 5.14-5.15 group, and unnumbered mu = mu0 mur = mu0(1+chi)). Text layer renders mu as 'm' and chi as 'c' (Symbol font loss); image characters μ, χ and subscripts written instead. 'permiability' is the book's own spelling, kept. Example 5.5 box ends with the question; its solution presumably continues on the next page, so last_block_continues_on_next is true. 'EXAMPLE 5.5' is the vertical side tab beside the box."
+}

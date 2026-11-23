@@ -1,0 +1,156 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "warming may cause problem for human life, plants and animals. Because of global warming, ice caps are melting faster, sea level is rising, and weather pattern is changing. Many coastal cities are at the risk of getting submerged. The enhanced Greenhouse Effect may also result in expansion of deserts. All over the world, efforts are being made to minimise the effect of global warming.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "11.10 NEWTON’S LAW OF COOLING"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "We all know that hot water or milk when left on a table begins to cool, gradually. Ultimately it attains the temperature of the surroundings. To study how slow or fast a given body can cool on exchanging heat with its surroundings, let us perform the following activity.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Take some water, say 300 mL, in a calorimeter with a stirrer and cover it with a two-holed lid. Fix the stirrer through one hole and fix a thermometer through another hole in the lid and make sure that the bulb of thermometer is immersed in the water. Note the reading of the thermometer. This reading T₁ is the temperature of the surroundings. Heat the water kept in the calorimeter till it attains a temperature, say 40 °C above room temperature (i.e., temperature of the surroundings). Then, stop heating the water by removing the heat source. Start the stop-watch and note the reading of the thermometer after a fixed interval of time, say after every one minute of stirring gently with the stirrer. Continue to note the temperature (T₂) of water till it attains a temperature about 5 °C above that of the surroundings. Then, plot a graph by taking each value of temperature ∆T = T₂ – T₁ along y-axis and the coresponding value of t along x-axis (Fig. 11.19).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [318, 1550, 770, 1860],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "Fig. 11.19 Curve showing cooling of hot water with time."
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "From the graph you can infer how the cooling of hot water depends on the difference of its temperature from that of the surroundings. You will also notice that initially the rate of cooling is higher and decreases as the temperature of the body falls.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The above activity shows that a hot body loses heat to its surroundings in the form of heat radiation. The rate of loss of heat depends on the difference in temperature between the body and its surroundings. Newton was the first to study, in a systematic manner, the relation between the heat lost by a body in a given enclosure and its temperature.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "According to Newton’s law of cooling, the rate of loss of heat, – dQ/dt of the body is directly proportional to the difference of temperature ∆T = (T₂–T₁) of the body and the surroundings. The law holds good only for small difference of temperature. Also, the loss of heat by radiation depends upon the nature of the surface of the body and the area of the exposed surface. We can write",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [935, 1000, 1550, 1080],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "where k is a positive constant depending upon the area and nature of the surface of the body. Suppose a body of mass m and specific heat capacity s is at temperature T₂. Let T₁ be the temperature of the surroundings. If the temperature falls by a small amount dT₂ in time dt, then the amount of heat lost is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 1314, 1115, 1360],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "∴ Rate of loss of heat is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 1404, 1550, 1488],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "From Eqs. (11.15) and (11.16) we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 1528, 1550, 1696],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "where K = k/m s",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "On integrating,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 1772, 1550, 1812],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [940, 1814, 1550, 1858],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "Equation 11.23 enables you to calculate the time of cooling of a body through a particular range of temperature.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "296",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 19; the page visibly opens mid-sentence ('warming may cause problem...'), so first block is marked as continuing. Displayed equations 11.19-11.23 and dQ = ms dT₂ deferred as equation blocks; Fig. 11.19 graph deferred (its axis label ∆T (°C) is the stray '∆' at the end of the text layer). 'coresponding' is the book's own spelling, kept. Eq. 11.21 text cites Eqs. (11.15) and (11.16) as printed."
+}

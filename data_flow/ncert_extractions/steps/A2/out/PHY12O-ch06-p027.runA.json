@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "6.2 Use Lenz’s law to determine the direction of induced current in the situations described by Fig. 6.19:\n(a) A wire of irregular shape turning into a circular shape;\n(b) A circular loop being deformed into a narrow straight wire.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [740, 435, 1347, 768],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.19"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "6.3 A long solenoid with 15 turns per cm has a small loop of area 2.0 cm² placed inside the solenoid normal to its axis. If the current carried by the solenoid changes steadily from 2.0 A to 4.0 A in 0.1 s, what is the induced emf in the loop while the current is changing?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "6.4 A rectangular wire loop of sides 8 cm and 2 cm with a small cut is moving out of a region of uniform magnetic field of magnitude 0.3 T directed normal to the loop. What is the emf developed across the cut if the velocity of the loop is 1 cm s⁻¹ in a direction normal to the (a) longer side, (b) shorter side of the loop? For how long does the induced voltage last in each case?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "6.5 A 1.0 m long metallic rod is rotated with an angular frequency of 400 rad s⁻¹ about an axis normal to the rod passing through its one end. The other end of the rod is in contact with a circular metallic ring. A constant and uniform magnetic field of 0.5 T parallel to the axis exists everywhere. Calculate the emf developed between the centre and the ring.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "6.6 A circular coil of radius 8.0 cm and 20 turns is rotated about its vertical diameter with an angular speed of 50 rad s⁻¹ in a uniform horizontal magnetic field of magnitude 3.0 × 10⁻² T. Obtain the maximum and average emf induced in the coil. If the coil forms a closed loop of resistance 10 Ω, calculate the maximum value of current in the coil. Calculate the average power loss due to Joule heating. Where does this power come from?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "6.7 A horizontal straight wire 10 m long extending from east to west is falling with a speed of 5.0 m s⁻¹, at right angles to the horizontal component of the earth’s magnetic field, 0.30 × 10⁻⁴ Wb m⁻².\n(a) What is the instantaneous value of the emf induced in the wire?\n(b) What is the direction of the emf?\n(c) Which end of the wire is at the higher electrical potential?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "6.8 Current in a circuit falls from 5.0 A to 0.0 A in 0.1 s. If an average emf of 200 V induced, give an estimate of  the self-inductance of the circuit.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "6.9 A pair of adjacent coils has a mutual inductance of 1.5 H. If the current in one coil changes from 0 to 20 A in 0.5 s, what is the change of flux linkage with the other coil?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "6.10 A jet plane is travelling towards west at a speed of 1800 km/h. What is the voltage difference developed between the ends of the wing",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "230",
+    "2022-23"
+  ],
+  "note": "Exercises page (6.2-6.10), one question block each with sub-parts on their own lines. Page opens on a fresh question (6.2), so no continuation from previous; 6.10 is cut mid-sentence and continues on the next page. previous_page_last_block was null although page is 27. Figure 6.19 (a)/(b) deferred to A2S. Text layer flattened exponents (cm2, s–1, 10–2, 10–4, m–2); written from the image as cm², s⁻¹, 10⁻², 10⁻⁴, m⁻². Diagonal 'not to be republished' watermark ignored."
+}

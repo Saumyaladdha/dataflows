@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Case II: In this case, as shown in Fig. 14.2(b), a large band gap Eg exists (Eg > 3 eV). There are no electrons in the conduction band, and therefore no electrical conduction is possible. Note that the energy gap is so large that electrons cannot be excited from the valence band to the conduction band by thermal excitation. This is the case of insulators.",
+      "continues_from_previous": false,
+      "bold_terms": ["Case II:"],
+      "italic_terms": ["insulators"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Case III: This situation is shown in Fig. 14.2(c). Here a finite but small band gap (Eg < 3 eV) exists. Because of the small band gap, at room temperature some electrons from valence band can acquire enough energy to cross the energy gap and enter the conduction band. These electrons (though small in numbers) can move in the conduction band. Hence, the resistance of semiconductors is not as high as that of the insulators.",
+      "bold_terms": ["Case III:"],
+      "italic_terms": ["conduction band", "semiconductors"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In this section we have made a broad classification of metals, conductors and semiconductors. In the section which follows you will learn the conduction process in semiconductors.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "14.3 INTRINSIC SEMICONDUCTOR"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We shall take the most common case of Ge and Si whose lattice structure is shown in Fig. 14.3. These structures are called the diamond-like structures. Each atom is surrounded by four nearest neighbours. We know that Si and Ge have four valence electrons. In its crystalline structure, every Si or Ge atom tends to share one of its four valence electrons with each of its four nearest neighbour atoms, and also to take share of one electron from each such neighbour. These shared electron pairs are referred to as forming a covalent bond or simply a valence bond. The two shared electrons can be assumed to shuttle back-and-forth between the associated atoms holding them together strongly. Figure 14.4 schematically shows the 2-dimensional representation of Si or Ge structure shown in Fig. 14.3 which overemphasises the covalent bond. It shows an idealised picture in which no bonds are broken (all bonds are intact). Such a situation arises at low temperatures. As the temperature increases, more thermal energy becomes available to these electrons and some of these electrons may break–away (becoming free electrons contributing to conduction). The thermal energy effectively ionises only a few atoms in the crystalline lattice and creates a vacancy in the bond as shown in Fig. 14.5(a). The neighbourhood, from which the free electron (with charge –q) has come out leaves a vacancy with an effective charge (+q). This vacancy with the effective positive electronic charge is called a hole. The hole behaves as an apparent free particle with effective positive charge.",
+      "bold_terms": [],
+      "italic_terms": ["to share", "to take share", "covalent bond", "valence bond", "free", "vacancy", "hole", "apparent free particle"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [903, 937, 1448, 1374],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 14.3 Three-dimensional diamond-like crystal structure for Carbon, Silicon or Germanium with respective lattice spacing a equal to 3.56, 5.43 and 5.66 Å."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "In intrinsic semiconductors, the number of free electrons, nₑ is equal to the number of holes, nₕ. That is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [126, 1898, 1129, 1940],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "where nᵢ is called intrinsic carrier concentration.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Semiconductors posses the unique property in which, apart from electrons, the holes also move. Suppose there is a hole at site 1 as shown",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Semiconductor Electronics:",
+    "Materials, Devices and",
+    "Simple Circuits",
+    "327",
+    "Reprint 2025-26"
+  ],
+  "note": "Page opens with a new paragraph ('Case II:'), so no continuation from the previous page. Eg is printed as E with a subscript italic g; Unicode has no subscript g, so it is written as 'Eg'. The figure 14.3 internal labels ('C,Si or Ge', 'Covalent bonds', 'a') are left to the figure transcriber. Equation (14.1) ne = nh = ni deferred as needs_special. 'posses' is the book's own spelling, kept."
+}

@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "even if the charges are stationary [and the q (v × B) term of the Lorentz force is not operative], an emf is nevertheless induced in the presence of a time-varying magnetic field. Thus, moving charges in static field and static charges in a time-varying field seem to be symmetric situation for Faraday’s law. This gives a tantalising hint on the relevance of the principle of relativity for Faraday’s law.\n4. The motion of  a copper plate is damped when it is allowed to oscillate between the magnetic pole-pieces. How is the damping force, produced by the eddy currents?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "6.1 Predict the direction of induced current in the situations described by the following Figs. 6.18(a) to (f )."
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [180, 1035, 1160, 1975],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 6.18"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "229",
+    "2022-23"
+  ],
+  "note": "Page opens mid-box: the shaded box continues the 'Points to ponder' list from the previous page (end of item 3, then item 4), so first block continues from previous although previous_page_last_block was null. Bold v and B in the box are vector notation and italic q is a scalar symbol, so neither is recorded as a term. Figure 6.18 (a)-(f) deferred whole; its in-figure labels are not in the text layer. Text layer's '(f )' and double space in 'of  a' copied as given."
+}

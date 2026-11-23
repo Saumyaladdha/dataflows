@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Thus we obtain", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [546, 360, 1510, 440], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "From the above equation, we get the important result that if r < i (i.e., if the ray bends toward the normal), the speed of the light wave in the second medium (v₂) will be less then the speed of the light wave in the first medium (v₁). This prediction is opposite to the prediction from the corpuscular model of light and as later experiments showed, the prediction of the wave theory is correct. Now, if c represents the speed of light in vacuum, then,", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [546, 710, 1510, 795], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "and", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [546, 845, 1510, 930], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "are known as the refractive indices of medium 1 and medium 2, respectively. In terms of the refractive indices, Eq. (10.3) can be written as", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [546, 1048, 1510, 1090], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "This is the Snell’s law of refraction. Further, if λ₁ and λ₂ denote the wavelengths of light in medium 1 and medium 2, respectively and if the distance BC is equal to λ₁ then the distance AE will be equal to λ₂ (because if the crest from B has reached C in time τ, then the crest from A should have also reached E in time τ); thus,", "bold_terms": [], "italic_terms": ["Snell’s law of refraction"]},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [546, 1285, 1510, 1370], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "or", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [546, 1420, 1510, 1500], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "The above equation implies that when a wave gets refracted into a denser medium (v₁ > v₂) the wavelength and the speed of propagation decrease but the frequency ν (= v/λ) remains the same.", "bold_terms": [], "italic_terms": ["frequency", "remains the same"]},
+    {"n": 14, "kind": "heading", "text": "10.3.2 Refraction at a rarer medium"},
+    {"n": 15, "kind": "paragraph", "text": "We now consider refraction of a plane wave at a rarer medium, i.e., v₂ > v₁. Proceeding in an exactly similar manner we can construct a refracted wavefront as shown in Fig. 10.5. The angle of refraction will now be greater than angle of incidence; however, we will still have n₁ sin i = n₂ sin r . We define an angle ic by the following equation", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [546, 1880, 1510, 1960], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "Thus, if i = ic then sin r = 1 and r = 90°. Obviously, for i > ic, there can not be any refracted wave. The angle ic is known as the critical angle and for all angles of incidence greater than the critical angle, we will not have", "continues_on_next": true, "bold_terms": [], "italic_terms": ["critical angle"]}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "356",
+    "Demonstration of interference, diffraction, refraction, resonance and Doppler effect",
+    "http://www.falstad.com/ripple/",
+    "2022-23"
+  ],
+  "note": "Margin note (Demonstration ... Doppler effect / falstad URL) and PHYSICS logo treated as furniture. The page prints the critical angle as i with subscript c; Unicode has no subscript c, so it is written 'ic' as in the text layer. The page prints velocity as italic upsilon; written 'v' as in the text layer. Six display equations (10.3-10.8 and the unnumbered λ1/λ2 = BC/AE = v1/v2) deferred to A2S. 'less then' is the book's own wording. previous_page_last_block was null; 'Thus we obtain' starts a new sentence."
+}

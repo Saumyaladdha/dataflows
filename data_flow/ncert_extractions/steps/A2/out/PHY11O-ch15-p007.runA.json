@@ -1,0 +1,190 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 15.2  A wave travelling along a string is described by,\ny(x, t) = 0.005 sin (80.0 x – 3.0 t),\nin which the numerical constants are in SI units (0.005 m, 80.0 rad m⁻¹, and 3.0 rad s⁻¹). Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave. Also, calculate the displacement y of the wave at a distance x = 30.0 cm and time t = 20 s ?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 15.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Answer  On comparing this displacement equation with Eq. (15.2),",
+      "continues_from_previous": false,
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [206, 735, 534, 774],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "we find\n(a) the amplitude of the wave is 0.005 m = 5 mm.\n(b) the angular wave number k and angular frequency ω are\nk = 80.0 m⁻¹ and ω = 3.0 s⁻¹",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "We, then, relate the wavelength λ to k through Eq. (15.6),",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [267, 1029, 467, 1208],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(c) Now, we relate T to ω by the relation",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [267, 1258, 434, 1453],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "and frequency, ν = 1/T = 0.48 Hz",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The displacement y at x = 30.0 cm and time t = 20 s is given by",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [206, 1592, 779, 1736],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "15.4 THE SPEED OF A TRAVELLING WAVE"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "To determine the speed of propagation of a travelling wave, we can fix our attention on any particular point on the wave (characterised by some value of the phase) and see how that point moves in time. It is convenient to look at the motion of the crest of the wave. Fig. 15.8 gives the shape of the wave at two instants of time, which differ by a small time internal ∆t. The entire wave pattern is seen to shift to the right (positive direction of x-axis) by a distance ∆x. In particular, the crest shown by a dot (• ) moves a distance ∆x in time ∆t. The speed of the wave is then ∆x/∆t. We can put the dot (• ) on a point with any other phase. It will move with the same speed v (otherwise the wave pattern will not remain fixed). The motion of a fixed phase point on the wave is given by",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [851, 445, 1436, 712],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "Fig. 15.8 Progression of a harmonic wave from time t to t + ∆t. where ∆t is a small interval. The wave pattern as a whole shifts to the right. The crest of the wave (or a point with any fixed phase) moves right by the distance ∆x in time ∆t."
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [857, 1141, 1458, 1180],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Thus, as time t changes, the position x of the fixed phase point must change so that the phase remains constant. Thus,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [857, 1308, 1202, 1347],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "or k ∆x – ω ∆t =0",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Taking ∆x, ∆t vanishingly small, this gives",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 21,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [857, 1486, 1458, 1558],
+      "text": ""
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "Relating ω to T and k to λ, we get",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 23,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [857, 1614, 1458, 1681],
+      "text": ""
+    },
+    {
+      "n": 24,
+      "kind": "paragraph",
+      "text": "Eq. (15.12), a general relation for all progressive waves, shows that in the time required for one full oscillation by any constituent of the medium, the wave pattern travels a distance equal to the wavelength of the wave. It should be noted that the speed of a mechanical wave is determined by the inertial (linear mass density for strings, mass density",
+      "continues_from_previous": false,
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WAVES",
+    "373",
+    "2022-23"
+  ],
+  "note": "Fig. 15.8 and its caption sit mid-paragraph in the right column; block 13 is one continuous paragraph across the figure, with figure and caption placed after it. The text layer's leading 'u' before 'Example 15.2' and the trailing '◁' are the box's triangle markers (decoration), not text. Frequency in block 9 is printed as Greek nu (ν); the text layer shows 'v'. Display equations (incl. the final line 'sin (97°) ≃ 5 mm', which the layer flattens to '970') deferred to A2S."
+}

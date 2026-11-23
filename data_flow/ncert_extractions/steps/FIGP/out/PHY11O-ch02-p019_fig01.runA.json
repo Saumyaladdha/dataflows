@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "title": "Isosceles triangle SAB: sides D from S to A and B, base b, angle θ at S",
+    "width": 236,
+    "height": 524,
+    "draw": [
+      {"kind": "line", "from": [112, 479], "to": [37, 86]},
+      {"kind": "line", "from": [112, 479], "to": [193, 86]},
+      {"kind": "line", "from": [37, 86], "to": [193, 86]},
+      {"kind": "angle", "vertex": [112, 479], "r": 26, "from_deg": 259.2, "to_deg": 281.65},
+      {"kind": "label", "text": "S", "style": "serif", "at": [112, 503]},
+      {"kind": "label", "text": "θ", "style": "serif", "at": [112, 395]},
+      {"kind": "label", "text": "D", "italic": true, "at": [52, 289]},
+      {"kind": "label", "text": "D", "italic": true, "at": [178, 289]},
+      {"kind": "label", "text": "A", "style": "serif", "at": [18, 78]},
+      {"kind": "label", "text": "B", "style": "serif", "at": [206, 78]},
+      {"kind": "label", "text": "b", "italic": true, "at": [115, 62]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Angle θ at S is labelled symbolically only (no numeric value printed), so no numeric angle is claimed; the arc is drawn at the vertex. printed_text was empty in the input."
+}

@@ -1,0 +1,100 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Here the modulating signal $A_m \\sin ω_m t$ is added to the carrier signal $A_c \\sin ω_c t$ to produce the signal $x(t)$. This signal $x(t) = A_m \\sin ω_m t + A_c \\sin ω_c t$ is passed through a square law device which is a non-linear device which produces an output",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 466, 1505, 508],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "where B and C are constants. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [559, 536, 1505, 640],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [559, 642, 1505, 814],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where the trigonometric relations $\\sin^2 A = (1 - \\cos 2A)/2$ and the relation for $\\sin A \\sin B$ mentioned earlier are used.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "In Eq. (15.8), there is a dc term $C/2 (A_m^2 + A_c^2)$ and sinusoids of frequencies $ω_m$, $2ω_m$, $ω_c$, $2ω_c$, $ω_c - ω_m$ and $ω_c + ω_m$. As shown in Fig. 15.10 this signal is passed through a band pass filter* which rejects dc and the sinusoids of frequencies $ω_m$, $2ω_m$ and $2ω_c$ and retains the frequencies $ω_c$, $ω_c - ω_m$ and $ω_c + ω_m$. The output of the band pass filter therefore is of the same form as Eq. (15.5) and is therefore an AM wave.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "* A band pass filter rejects low and high frequencies and allows a band of frequencies to pass through.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "It is to be mentioned that the modulated signal cannot be transmitted as such. The modulator is to be followed by a power amplifier which provides the necessary power and then the modulated signal is fed to an antenna of appropriate size for radiation as shown in Fig. 15.11.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [509, 1284, 1509, 1564],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 15.11 Block diagram of a transmitter."
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "15.10 DETECTION OF AMPLITUDE MODULATED WAVE"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "The transmitted message gets attenuated in propagating through the channel. The receiving antenna is therefore to be followed by an amplifier and a detector. In addition, to facilitate further processing, the carrier frequency is usually changed to a lower frequency by what is called an intermediate frequency (IF) stage preceding the detection. The detected signal may not be strong enough to be made use of and hence is required",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["intermediate frequency (IF) stage"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "526"
+  ],
+  "note": "No '2024-25' reprint stamp is printed on this page or present in its text layer; only the running header 'Physics' and page number '526' were removed. The page-bottom footnote (block 8, explaining the asterisk on 'band pass filter') is placed directly after the paragraph that references it so that the last block remains the main-text paragraph that continues onto the next page. Inline math uses LaTeX with Unicode omega because the subscript c has no Unicode character and the text layer garbles omega. Equations 15.6, 15.7, 15.8 and Figure 15.11 deferred to A2S. bbox coordinates are in original 1654x2339 image pixels. previous_page_last_block was null although this is page 14; the page opens with a fresh sentence, so no continuation was flagged."
+}

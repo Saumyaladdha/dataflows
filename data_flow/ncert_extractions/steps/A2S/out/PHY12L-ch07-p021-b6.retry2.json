@@ -1,0 +1,6 @@
+{
+ "kind": "equation",
+ "latex": "\\text{where}\\quad i_m = \\frac{v_m}{\\sqrt{R^2 + \\left(X_C - X_L\\right)^2}}",
+ "number": "",
+ "note": "The word 'where' printed to the left of the equation inside the target box is a lead-in word, not part of the equation, so it is left out of latex. No equation number is printed. Text above the box (item 5 lead-in, i = i_m sin(ωt + φ)) and the 'and φ = tan^-1 ...' line below it are outside the target box and excluded. | retry2: the lead word `where` kept, as b7 keeps `and`."
+}

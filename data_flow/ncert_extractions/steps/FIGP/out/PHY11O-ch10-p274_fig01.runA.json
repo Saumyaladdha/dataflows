@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "title": "Three vessels (a), (b), (c) of different shapes filled with water, each closed at the bottom by a plug 40 cm below",
+    "width": 540,
+    "height": 350,
+    "draw": [
+      {"kind": "polygon", "points": [[12, 262], [146, 262], [146, 164], [12, 164]], "fill": "#21c1f3"},
+      {"kind": "line", "from": [12, 164], "to": [12, 132]},
+      {"kind": "line", "from": [146, 164], "to": [146, 132]},
+      {"kind": "line", "from": [78, 340], "to": [78, 262]},
+      {"kind": "line", "from": [78, 164], "to": [78, 152]},
+      {"kind": "block", "centre": [78, 148.5], "w": 19, "h": 7},
+      {"kind": "label", "text": "40 cm", "at": [75, 113]},
+      {"kind": "label", "text": "(a)", "at": [62, 32]},
+
+      {"kind": "polygon", "points": [[186, 262], [320, 262], [320, 118], [186, 118]], "fill": "#21c1f3"},
+      {"kind": "line", "from": [186, 118], "to": [186, 72]},
+      {"kind": "line", "from": [320, 118], "to": [320, 72]},
+      {"kind": "line", "from": [253, 342], "to": [253, 262]},
+      {"kind": "line", "from": [253, 118], "to": [253, 106]},
+      {"kind": "block", "centre": [253, 102.5], "w": 18, "h": 7},
+      {"kind": "label", "text": "40 cm", "at": [252, 79]},
+      {"kind": "label", "text": "(b)", "at": [255, 35]},
+
+      {"kind": "polygon", "points": [[455, 276], [522, 233], [522, 137], [388, 137], [388, 233]], "fill": "#21c1f3"},
+      {"kind": "line", "from": [388, 137], "to": [388, 107]},
+      {"kind": "line", "from": [522, 137], "to": [522, 107]},
+      {"kind": "line", "from": [455, 340], "to": [455, 276]},
+      {"kind": "line", "from": [455, 137], "to": [455, 125]},
+      {"kind": "block", "centre": [455, 121.5], "w": 18, "h": 7},
+      {"kind": "label", "text": "40 cm", "at": [458, 92]},
+      {"kind": "label", "text": "(c)", "at": [455, 35]}
+    ],
+    "angles_claimed": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "excluded_text": [],
+  "note": "Three water-filled vessels hung from strings, each with the same 40 cm water depth above a bottom plug. printed_text is empty."
+}

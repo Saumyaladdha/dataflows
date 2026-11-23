@@ -1,0 +1,14 @@
+{"spec": {"title": "Stress-strain curves of two materials A and B", "width": 573, "height": 266, "draw": [
+{"kind": "line", "from": [53, 43], "to": [53, 256], "arrow": "end"},
+{"kind": "line", "from": [53, 43], "to": [280, 43], "arrow": "end"},
+{"kind": "curve", "colour": "blue", "points": [[53, 44], [56, 54], [62, 81], [68, 112], [74, 142], [80, 165], [86, 179], [92, 185], [104, 192], [122, 197], [140, 202], [158, 211], [176, 219], [188, 221], [194, 220], [200, 217], [212, 208]]},
+{"kind": "label", "text": "Stress", "at": [25, 145]},
+{"kind": "label", "text": "Strain", "at": [155, 22]},
+{"kind": "label", "text": "A", "at": [152, 152]},
+{"kind": "line", "from": [333, 46], "to": [333, 258], "arrow": "end"},
+{"kind": "line", "from": [333, 46], "to": [560, 46], "arrow": "end"},
+{"kind": "curve", "colour": "blue", "points": [[333, 46], [338, 60], [350, 96], [362, 128], [374, 160], [386, 192], [392, 210], [398, 219], [404, 220], [410, 218], [416, 215], [422, 211], [428, 211], [434, 214], [440, 216], [446, 215]]},
+{"kind": "label", "text": "Stress", "at": [305, 145]},
+{"kind": "label", "text": "Strain", "at": [435, 25]},
+{"kind": "label", "text": "B", "at": [466, 142]}
+], "angles_claimed": []}, "out_of_scope": false, "unreadable": [], "note": "printed_text is empty: Stress, Strain, A, B are outlined glyphs in the PDF, kept as labels (the check accepts them). The two Stress labels are printed rotated 90 degrees up the y-axes; label has no rotation option so they are placed horizontally at the same spot. The two curves are printed in blue (the axes in black); with black ink the checker found only about half the spec on the print, so the curves carry colour blue to match the print."}

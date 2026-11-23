@@ -1,23 +1,72 @@
 {
-  "blocks": [
-    {
-      "n": 1,
-      "kind": "heading",
-      "text": "EXERCISES"
-    },
-    {
-      "n": 2,
-      "kind": "list",
-      "text": "1.\tWhy are living organisms classified?\n2.\tWhy are the classification systems changing every now and then?\n3.\tWhat different criteria would you choose to classify people that you meet often?\n4.\tWhat do we learn from identification of individuals and populations?\n5.\tGiven below is the scientific name of Mango.  Identify the correctly written name.\nMangifera Indica\nMangifera indica\n6.\tDefine a taxon. Give some examples of taxa at different hierarchical levels.\n7.\tCan  you identify the correct sequence of taxonomical categories?\n(a)\tSpecies\tOrder\tPhylum\tKingdom\n(b)\tGenus\tSpecies\tOrder\tKingdom\n(c)\tSpecies\tGenus\tOrder\tPhylum\n8.\tTry to collect all the currently accepted meanings for the word ‘species’. Discuss\nwith your teacher the meaning of species in case of higher plants and animals\non one hand, and bacteria on the other hand.\n9.\tDefine and understand the following terms:\n(i) Phylum  (ii) Class  (iii) Family  (iv) Order  (v) Genus\n10.\tHow is a key helpful in the identification and classification of an organism?\n11.\tIllustrate the taxonomical hierarchy with suitable examples of a plant and an\nanimal.",
-      "continues_from_previous": false
-    }
-  ],
-  "first_block_continues_from_previous": false,
-  "last_block_continues_on_next": false,
-  "running_header_footer_removed": [
-    "THE LIVING WORLD",
-    "15",
-    "2022-23"
-  ],
-  "note": "Chapter's last page: the EXERCISES heading plus the eleven numbered exercise questions, kept as one list block. In question 7 the three option rows are printed with arrow glyphs between the category names; the arrows are graphics and are not in the text layer, so the names are transcribed in printed order separated by tabs, with no invented arrow characters. p014 ended with a completed sentence and this page starts with the EXERCISES heading, so no continuation at the top; the page ends the chapter, so none at the bottom. Removed: running header THE LIVING WORLD, page number 15, reprint year 2022-23."
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "text": "EXERCISES"
+  },
+  {
+   "n": 2,
+   "kind": "question",
+   "text": "1. Why are living organisms classified?"
+  },
+  {
+   "n": 3,
+   "kind": "question",
+   "text": "2. Why are the classification systems changing every now and then?"
+  },
+  {
+   "n": 4,
+   "kind": "question",
+   "text": "3. What different criteria would you choose to classify people that you meet often?"
+  },
+  {
+   "n": 5,
+   "kind": "question",
+   "text": "4. What do we learn from identification of individuals and populations?"
+  },
+  {
+   "n": 6,
+   "kind": "question",
+   "text": "5. Given below is the scientific name of Mango. Identify the correctly written name.\nMangifera Indica\nMangifera indica"
+  },
+  {
+   "n": 7,
+   "kind": "question",
+   "text": "6. Define a taxon. Give some examples of taxa at different hierarchical levels."
+  },
+  {
+   "n": 8,
+   "kind": "question",
+   "text": "7. Can you identify the correct sequence of taxonomical categories?\n(a) Species → Order → Phylum → Kingdom\n(b) Genus → Species → Order → Kingdom\n(c) Species → Genus → Order → Phylum"
+  },
+  {
+   "n": 9,
+   "kind": "question",
+   "text": "8. Try to collect all the currently accepted meanings for the word ‘species’. Discuss with your teacher the meaning of species in case of higher plants and animals on one hand, and bacteria on the other hand."
+  },
+  {
+   "n": 10,
+   "kind": "question",
+   "text": "9. Define and understand the following terms:\n(i) Phylum  (ii) Class  (iii) Family  (iv) Order  (v) Genus"
+  },
+  {
+   "n": 11,
+   "kind": "question",
+   "text": "10. How is a key helpful in the identification and classification of an organism?"
+  },
+  {
+   "n": 12,
+   "kind": "question",
+   "text": "11. Illustrate the taxonomical hierarchy with suitable examples of a plant and an animal."
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "THE LIVING WORLD",
+  "15",
+  "2022-23"
+ ],
+ "note": "Chapter's last page: the EXERCISES heading plus the eleven numbered exercise questions, kept as one list block. In question 7 the three option rows are printed with arrow glyphs between the category names; the arrows are graphics and are not in the text layer, so the names are transcribed in printed order separated by tabs, with no invented arrow characters. p014 ended with a completed sentence and this page starts with the EXERCISES heading, so no continuation at the top; the page ends the chapter, so none at the bottom. Removed: running header THE LIVING WORLD, page number 15, reprint year 2022-23. CORRECTED 2026-10-28 (audit ERR-03): question 7's three rows print arrows between the category names (Species -> Order -> Phylum -> Kingdom); the arrows are part of what the question asks the reader to compare, so they are now written as ' → ' instead of tabs. RESTRUCTURED 2026-10-28 (audit ERR-02/03): the single list block was split into one `question` block per exercise, as the brief asks; wording unchanged, option lines kept on their own lines."
 }

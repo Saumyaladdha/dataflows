@@ -1,0 +1,63 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [238, 286, 1512, 891],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.2 The field lines of (a) a bar magnet, (b) a current-carrying finite solenoid and (c) electric dipole. At large distances, the field lines are very similar. The curves labelled i and ii are closed Gaussian surfaces."
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [216, 1048, 896, 1739],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.3 Calculation of (a) The axial field of a finite solenoid in order to demonstrate its similarity to that of a bar magnet. (b) A magnetic needle in a uniform magnetic field B. The arrangement may be used to determine either B or the magnetic moment m of the needle."
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "(ii) The tangent to the field line at a given point represents the direction of the net magnetic field B at that point.\n(iii) The larger the number of field lines crossing per unit area, the stronger is the magnitude of the magnetic field B. In Fig. 5.2(a), B is larger around region ii than in region i.\n(iv) The magnetic field lines do not intersect, for if they did, the direction of the magnetic field would not be unique at the point of intersection.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "One can plot the magnetic field lines in a variety of ways. One way is to place a small magnetic compass needle at various positions and note its orientation. This gives us an idea of the magnetic field direction at various points in space.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "5.2.2 Bar magnet as an equivalent solenoid"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "In the previous chapter, we have explained how a current loop acts as a magnetic dipole (Section 4.9). We mentioned Ampere’s hypothesis that all magnetic phenomena can be explained in terms of circulating currents.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "138",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-list with item (ii) of the field-line properties (item (i) is on the previous page); previous_page_last_block was null, so the list continuation is judged from the page itself. The page prints the region labels i and ii in the Fig. 5.2 caption and in item (iii) as circled numerals; transcribed as plain i/ii as in the text layer. Bold B and m are vector notation and are not listed as bold terms. Two-column lower half read left column (Fig. 5.3 and caption) before right column."
+}

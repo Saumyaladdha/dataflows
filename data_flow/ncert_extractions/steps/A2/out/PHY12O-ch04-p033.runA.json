@@ -1,0 +1,110 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "coil galvanometer (MCG). It is a device whose principle can be understood on the basis of our discussion in Section 4.10.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["coil galvanometer"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The galvanometer consists of a coil, with many turns, free to rotate about a fixed axis (Fig. 4.24), in a uniform radial magnetic field. There is a cylindrical soft iron core which not only makes the field radial but also increases the strength of the magnetic field.  When a current flows through the coil, a torque acts on it. This torque is given by Eq. (4.26) to be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [577, 559, 715, 596],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "where the symbols have their usual meaning. Since the field is radial by design, we have taken sin θ = 1 in the above expression for the torque. The magnetic torque NIAB tends to rotate the coil. A spring Sₚ provides a counter torque kφ that balances the magnetic torque NIAB; resulting in a steady angular deflection φ. In equilibrium",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [577, 790, 732, 827],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where k is the torsional constant of the spring; i.e. the restoring torque per unit twist. The deflection φ is indicated on the scale by a pointer attached to the spring. We have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [577, 946, 1535, 1025],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [214, 1072, 759, 1733],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.24 The moving coil galvanometer. Its elements are described in the text. Depending on the requirement, this device can be used as a current detector or for measuring the value of the current (ammeter) or voltage (voltmeter)."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The quantity in brackets is a constant for a given galvanometer.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The galvanometer can be used in a number of ways. It can be used as a detector to check if a current is flowing in the circuit. We have come across this usage in the Wheatstone’s bridge arrangement. In this usage the neutral position of the pointer (when no current is flowing through the galvanometer) is in the middle of the scale and not at the left end as shown in Fig.4.24. Depending on the direction of the current, the pointer’s deflection is either to the right or the left.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The galvanometer cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called shunt resistance, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,",
+      "bold_terms": [],
+      "italic_terms": ["shunt resistance"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [836, 1883, 1392, 1933],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "If rₛ has small value, in relation to the resistance of the rest of the circuit Rc, the effect of introducing the measuring instrument is also small and negligible. This",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "164",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('coil galvanometer (MCG). ...'), so first block is marked as continuing. Two-column lower half: Fig. 4.24 and its caption (left column) are placed before the right-column paragraphs. In block 14 'Rc' is printed as R with subscript c; Unicode has no subscript small c, so it is written as plain 'Rc'. bboxes are in original 1700x2205 image pixels."
+}

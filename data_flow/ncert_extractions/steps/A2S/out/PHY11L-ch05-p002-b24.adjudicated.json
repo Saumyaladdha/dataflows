@@ -1,0 +1,6 @@
+{
+ "kind": "equation",
+ "latex": "\\begin{aligned} \\text{Answer}\\ \\mathbf{F}\\cdot\\mathbf{d} &= F_x d_x + F_y d_y + F_z d_z \\\\ &= 3\\,(5) + 4\\,(4) + (-\\,5)\\,(3) \\\\ &= 16 \\text{ unit} \\\\ \\text{Hence } \\mathbf{F}\\cdot\\mathbf{d} &= F\\,d\\,\\cos\\theta = 16 \\text{ unit} \\\\ \\text{Now } \\mathbf{F}\\cdot\\mathbf{F} &= F^2 = F_x^2 + F_y^2 + F_z^2 \\\\ &= 9 + 16 + 25 \\\\ &= 50 \\text{ unit} \\\\ \\text{and } \\mathbf{d}\\cdot\\mathbf{d} &= d^2 = d_x^2 + d_y^2 + d_z^2 \\\\ &= 25 + 16 + 9 \\\\ &= 50 \\text{ unit} \\\\ \\therefore \\cos\\theta &= \\frac{16}{\\sqrt{50}\\sqrt{50}} = \\frac{16}{50} = 0.32, \\\\ \\theta &= \\cos^{-1} 0.32 \\end{aligned}",
+ "number": "",
+ "note": "No equation number printed. This is the worked answer of Example 5.1. Excluded content outside target_box_in_crop: the Example 5.1 question box above, the left-column text fragments, line (ii) 'A·B = 0, if A and B are perpendicular.' at the top, and the final line 'θ = cos^-1 0.32' printed just below the box (belongs to the next block). | adjudicated: the last row, theta = cos^-1 0.32, was not read"
+}

@@ -1,0 +1,125 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 7.6 A resistor of 200 Ω and a capacitor of 15.0 µF are connected in series to a 220 V, 50 Hz ac source. (a) Calculate the current in the circuit; (b) Calculate the voltage (rms) across the resistor and the capacitor. Is the algebraic sum of these voltages more than the source voltage? If yes, resolve the paradox.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 7.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Solution\nGiven",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 572, 1058, 653],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "(a) In order to calculate the current, we need the impedance of the circuit. It is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [664, 740, 1242, 994],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Therefore, the current in the circuit is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [734, 1048, 1069, 1118],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "(b) Since the current is the same throughout the circuit, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [664, 1172, 1183, 1258],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "The algebraic sum of the two voltages, VR and VC is 311.3 V which is more than the source voltage of 220 V. How to resolve this paradox? As you have learnt in the text, the two voltages are not in the same phase. Therefore, they cannot be added like ordinary numbers. The two voltages are out of phase by ninety degrees. Therefore, the total of these voltages must be obtained using the Pythagorean theorem:",
+      "bold_terms": [],
+      "italic_terms": ["they cannot be added like ordinary numbers"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1501, 794, 1588],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "Thus, if the phase difference between two voltages is properly taken into account, the total voltage across the resistor and the capacitor is equal to the voltage of the source.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "7.7 POWER IN AC CIRCUIT: THE POWER FACTOR"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "We have seen that a voltage v = vₘ sinωt applied to a series RLC circuit drives a current in the circuit given by i = iₘ sin(ωt + φ) where",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1906, 1058, 1987],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Therefore, the instantaneous power p supplied by the source is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "190",
+    "EXAMPLE 7.6",
+    "Reprint 2026-27"
+  ],
+  "note": "Example 7.6 box split into box text blocks with its display equations deferred. Text layer renders Ω as 'W', µF as 'mF', ω as 'w' and φ as 'f' (symbol-font loss); image values written. In block 10 the page prints V with subscripts R and C (no Unicode capital subscript exists), kept as 'VR'/'VC' as in the layer. The vertical 'EXAMPLE 7.6' side tab is furniture. Page ends with 'is' before a display equation on the next page."
+}

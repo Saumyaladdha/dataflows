@@ -1,0 +1,33 @@
+{
+  "spec": {
+    "title": "A straight rod of length l carrying current I in a horizontal plane, weight mg downward, field B into the page",
+    "width": 500,
+    "height": 150,
+    "draw": [
+      {"kind": "line", "from": [128, 145], "to": [497, 145]},
+      {"kind": "line", "from": [497, 145], "to": [372, 3]},
+      {"kind": "line", "from": [372, 3], "to": [2, 3]},
+      {"kind": "line", "from": [2, 3], "to": [128, 145]},
+      {"kind": "block", "centre": [238, 79], "w": 280, "h": 10},
+      {"kind": "line", "from": [268, 87], "to": [282, 79]},
+      {"kind": "line", "from": [282, 79], "to": [268, 71]},
+      {"kind": "label", "text": "I", "italic": true, "at": [282, 102]},
+      {"kind": "line", "from": [228, 74], "to": [228, 50], "dashed": true, "arrow": "end"},
+      {"kind": "label", "text": "mg", "italic": true, "at": [233, 37]},
+      {"kind": "circle", "centre": [321, 56], "r": 7},
+      {"kind": "line", "from": [316, 61], "to": [326, 51]},
+      {"kind": "line", "from": [316, 51], "to": [326, 61]},
+      {"kind": "label", "text": "B", "at": [341, 56]},
+      {"kind": "line", "from": [98, 25], "to": [98, 9]},
+      {"kind": "line", "from": [378, 25], "to": [378, 9]},
+      {"kind": "line", "from": [226, 17], "to": [98, 17], "arrow": "end"},
+      {"kind": "line", "from": [247, 17], "to": [378, 17], "arrow": "end"},
+      {"kind": "label", "text": "l", "italic": true, "at": [236, 19]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Rod drawn as an outlined box; the printed blue-to-white gradient fill is decorative and not reproduced."
+}

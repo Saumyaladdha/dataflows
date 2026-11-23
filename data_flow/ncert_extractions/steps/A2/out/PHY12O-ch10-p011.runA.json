@@ -1,0 +1,182 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "interfere constructively and we have what is referred to as constructive interference. We next consider a point Q [Fig. 10.9(a)] for which",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["constructive interference"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 432, 437, 472],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The waves emanating from S₁ will arrive exactly two cycles earlier than the waves from S₂ and will again be in phase [Fig. 10.9(a)]. Thus, if the displacement produced by S₁ is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 601, 416, 640],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "then the displacement produced by S₂ will be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 689, 656, 730],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where we have used the fact that a path difference of 2λ corresponds to a phase difference of 4π. The two displacements are once again in phase and the intensity will again be 4 I₀ giving rise to constructive interference. In the above analysis we have assumed that the distances S₁Q and S₂Q are much greater than d (which represents the distance between S₁ and S₂) so that although S₁Q and S₂Q are not equal, the amplitudes of the displacement produced by each wave are very nearly the same.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "We next consider a point R [Fig. 10.9(b)] for which",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 1028, 481, 1069],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1203, 312, 1498, 1001],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.9 (a) Constructive interference at a point Q for which the path difference is 2λ. (b) Destructive interference at a point R for which the path difference is 2.5 λ.",
+      "bold_terms": ["FIGURE 10.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The waves emanating from S₁ will arrive exactly two and a half cycles later than the waves from S₂ [Fig. 10.10(b)]. Thus if the displacement produced by S₁ is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 1194, 416, 1233],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "then the displacement produced by S₂ will be given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 1285, 667, 1326],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "where we have used the fact that a path difference of 2.5λ corresponds to a phase difference of 5π. The two displacements are now out of phase and the two displacements will cancel out to give zero intensity. This is referred to as destructive interference.",
+      "bold_terms": [],
+      "italic_terms": ["destructive interference"]
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "To summarise: If we have two coherent sources S₁ and S₂ vibrating in phase, then for an arbitrary point P whenever the path difference,",
+      "bold_terms": [],
+      "italic_terms": ["To summarise:"]
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 1564, 1181, 1607],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "we will have constructive interference and the resultant intensity will be 4I₀; the sign ~ between S₁P and S₂ P represents the difference between S₁P and S₂ P. On the other hand, if the point P is such that the path difference,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 1777, 1181, 1859],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "we will have destructive interference and the resultant intensity will be zero. Now, for any other arbitrary point G (Fig. 10.10) let the phase difference between the two displacements be φ. Thus, if the displacement produced by S₁ is given by",
+      "bold_terms": [],
+      "italic_terms": ["destructive interference"]
+    },
+    {
+      "n": 22,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1197, 1624, 1498, 1826],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.10 Locus of points for which S₁P – S₂P is equal to zero, ±λ, ± 2λ, ± 3λ.",
+      "bold_terms": ["FIGURE 10.10"],
+      "italic_terms": []
+    },
+    {
+      "n": 24,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [219, 2023, 416, 2067],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Wave Optics",
+    "361",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence (previous_page_last_block is null but the text 'interfere constructively...' clearly continues a sentence). All nine displayed equations deferred to A2S, including (10.10) and (10.11). Figure 10.9 (a)/(b) and Figure 10.10 sit in the right margin column; each is placed after the main-text passage it sits beside. Page ends on the displayed equation y1 = a cos ωt, mid-sentence. Reprint stamp on this page is 2022-23. Paragraph 12 prints '[Fig. 10.10(b)]' as on the page (likely a book misprint for Fig. 10.9(b)); kept as printed."
+}

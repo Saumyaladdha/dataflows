@@ -1,0 +1,150 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Equation (7.49b) applies to any rolling body: a disc, a cylinder, a ring or a sphere.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "Example 7.16 Three bodies, a ring, a solid cylinder and a solid sphere roll down the same inclined plane without slipping. They start from rest. The radii of the bodies are identical. Which of the bodies reaches the ground with maximum velocity?",
+      "bold_terms": ["Example 7.16"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Answer We assume conservation of energy of the rolling body, i.e. there is no loss of energy due to friction etc. The potential energy lost by the body in rolling down the inclined plane (= mgh) must, therefore, be equal to kinetic energy gained. (See Fig.7.38) Since the bodies start from rest the kinetic energy gained is equal to the final kinetic energy of the bodies. From Eq. (7.49b),",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [376, 834, 621, 916],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where v is the final velocity of (the centre of mass of) the body. Equating K and mgh,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [202, 1030, 839, 1357],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig.7.38"
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [937, 234, 1215, 316],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [932, 343, 1190, 425],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Note  is independent of the mass of the rolling body;",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "For a ring, k² = R²",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [937, 550, 1112, 698],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "For a solid cylinder k² = R²/2",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [937, 752, 1117, 940],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "For a solid sphere k² = 2R²/5",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [937, 997, 1161, 1183],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "From the results obtained it is clear that among the three bodies the sphere has the greatest and the ring has the least velocity of the centre of mass at the bottom of the inclined plane.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "Suppose the bodies have the same mass. Which body has the greatest rotational kinetic energy while reaching the bottom of the inclined plane?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "heading",
+      "text": "SUMMARY"
+    },
+    {
+      "n": 20,
+      "kind": "box",
+      "text": "1. Ideally, a rigid body is one for which the distances between different particles of the body do not change, even though there are forces on them.\n2. A rigid body fixed at one point or along a line can have only rotational motion. A rigid body not fixed in some way can have either pure translational motion or a combination of translational and rotational motions.\n3. In rotation about a fixed axis, every particle of the rigid body moves in a circle which lies in a plane perpendicular to the axis and has its centre on the axis. Every Point in the rotating rigid body has the same angular velocity at any instant of time.\n4. In pure translation, every particle of the body moves with the same velocity at any instant of time.\n5. Angular velocity is a vector. Its magnitude is ω = dθ/dt and it is directed along the axis of rotation. For rotation about a fixed axis, this vector ω has a fixed direction.",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+    "175",
+    "2022-23"
+  ],
+  "note": "Example 7.16 and its Answer span both columns (left column read first, then the right-column equations and conclusion). The inline equation K = ½mv²(1+k²/R²) in the Answer is deferred as block 4. 'Note  is independent...' is printed with the symbol missing in the book itself (blank after 'Note'); copied as printed. SUMMARY box ends after item 5 and is assumed to continue on the next page. Reprint stamp on this page is 2022-23."
+}

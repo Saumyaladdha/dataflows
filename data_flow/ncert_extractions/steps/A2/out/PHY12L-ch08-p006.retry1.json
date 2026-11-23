@@ -1,0 +1,104 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "wave had to come in the low frequency region (the radio wave region), as in the Hertz’s experiment (1887).",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Hertz’s successful experimental test of Maxwell’s theory created a sensation and sparked off other important works in this field. Two important achievements in this connection deserve mention. Seven years after Hertz, Jagdish Chandra Bose, working at Calcutta (now Kolkata), succeeded in producing and observing electromagnetic waves of much shorter wavelength (25 mm to 5 mm). His experiment, like that of Hertz’s, was confined to the laboratory.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "At around the same time, Guglielmo Marconi in Italy followed Hertz’s work and succeeded in transmitting electromagnetic waves over distances of many kilometres. Marconi’s experiment marks the beginning of the field of communication using electromagnetic waves.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "8.3.2 Nature of electromagnetic waves"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "It can be shown from Maxwell’s equations that electric and magnetic fields in an electromagnetic wave are perpendicular to each other, and to the direction of propagation. It appears reasonable, say from our discussion of the displacement current. Consider Fig. 8.2. The electric field inside the plates of the capacitor is directed perpendicular to the plates. The magnetic field this gives rise to via the displacement current is along the perimeter of a circle parallel to the capacitor plates. So B and E are perpendicular in this case. This is a general feature.",
+      "bold_terms": [],
+      "italic_terms": ["and"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "In Fig. 8.3, we show a typical example of a plane electromagnetic wave propagating along the z direction (the fields are shown as a function of the z coordinate, at a given time t). The electric field $E_x$ is along the x-axis, and varies sinusoidally with z, at a given time. The magnetic field $B_y$ is along the y-axis, and again varies sinusoidally with z. The electric and magnetic fields $E_x$ and $B_y$ are perpendicular to each other, and to the direction z of propagation. We can write $E_x$ and $B_y$ as follows:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1123, 1738, 1534, 1782],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1123, 1785, 1534, 1832],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Here k is related to the wave length λ of the wave by the usual equation",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1123, 1938, 1534, 2020],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Heinrich Rudolf Hertz (1857 – 1894) German physicist who was the first to broadcast and receive radio waves. He produced electro-magnetic waves, sent them through space, and measured their wave-length and speed. He showed that the nature of their vibration, reflection and refraction was the same as that of light and heat waves, establishing their identity for the first time. He also pioneered research on discharge of electricity through gases, and discovered the photoelectric effect.",
+      "bold_terms": ["Heinrich Rudolf Hertz (1857 – 1894)"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [210, 1582, 1053, 1858],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "figure_caption",
+      "text": "FIGURE 8.3 A linearly polarised electromagnetic wave, propagating in the z-direction with the oscillating electric field E along the x-direction and the oscillating magnetic field B along the y-direction.",
+      "bold_terms": ["FIGURE 8.3"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "206",
+    "Reprint 2026-27",
+    "HEINRICH RUDOLF HERTZ (1857–1894)",
+    "EXAMPLE 8.1"
+  ],
+  "note": "Retry for A2_TEXT_MISMATCH on the Hertz biography box: the box prints line-end hyphens in 'electro-/magnetic' and 'wave-/length' (the text layer splits them the same way); these are kept as 'electro-magnetic' and 'wave-length' so the sentence matches the layer word for word. The vertical sidebar label 'HEINRICH RUDOLF HERTZ (1857–1894)' is decorative furniture duplicating the box's own lead-in and is listed as removed. 'EXAMPLE 8.1' appears in the text layer but is not printed anywhere on the visible page (stray layer artifact), so it is listed as removed. Main column is given first (it continues from the previous page); the Hertz sidebar box, Figure 8.3 and its caption follow. Subscripted field components are written as $E_x$/$B_y$ because Unicode has no subscript y. Bold B and E in block 5 and the caption are vector notation and are excluded from bold_terms; italic single-letter symbols (z, t, x, y, k) are excluded from italic_terms. Hertz's portrait photo is part of the biography sidebar and is not given a figure block."
+}

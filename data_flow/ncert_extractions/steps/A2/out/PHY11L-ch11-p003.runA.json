@@ -1,0 +1,72 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "adiabatic wall – an insulating wall (can be movable) that does not allow flow of energy (heat) from one to another. The systems are insulated from the rest of the surroundings also by similar adiabatic walls. The situation is shown schematically in Fig. 11.1 (a). In this case, it is found that any possible pair of values (PA, VA) will be in equilibrium with any possible pair of values (PB, VB). Next, suppose that the adiabatic wall is replaced by a diathermic wall – a conducting wall that allows energy flow (heat) from one to another. It is then found that the macroscopic variables of the systems A and B change spontaneously until both the systems attain equilibrium states. After that there is no change in their states. The situation is shown in Fig. 11.1(b). The pressure and volume variables of the two gases change to (PB ′, VB ′) and (PA ′, VA ′) such that the new states of A and B are in equilibrium with each other*. There is no more energy flow from one to another. We then say that the system A is in thermal equilibrium with the system B.",
+      "continues_from_previous": true,
+      "bold_terms": ["adiabatic wall", "diathermic wall"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "What characterises the situation of thermal equilibrium between two systems ? You can guess the answer from your experience. In thermal equilibrium, the temperatures of the two systems are equal. We shall see how does one arrive at the concept of temperature in thermodynamics? The Zeroth law of thermodynamics provides the clue.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "11.3 ZEROTH LAW OF THERMODYNAMICS"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Imagine two systems A and B, separated by an adiabatic wall, while each is in contact with a third system C, via a conducting wall [Fig. 11.2(a)]. The states of the systems (i.e., their macroscopic variables) will change until both A and B come to thermal equilibrium with C. After this is achieved, suppose that the adiabatic wall between A and B is replaced by a conducting wall and C is insulated from A and B by an adiabatic wall [Fig.11.2(b)]. It is found that the states of A and B change no further i.e. they are found to be in thermal equilibrium with each other. This observation forms the basis of the Zeroth Law of Thermodynamics, which states that ‘two systems in thermal equilibrium with a third system separately are in thermal equilibrium with each other’. R.H. Fowler formulated this law in 1931 long after the first and second Laws of thermodynamics were stated and so numbered.",
+      "bold_terms": ["to be in thermal equilibrium with each other", "Zeroth Law of Thermodynamics", "‘two systems in thermal equilibrium with a third system separately are in thermal equilibrium with each other’"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The Zeroth Law clearly suggests that when two systems A and B, are in thermal equilibrium, there must be a physical quantity that has the same value for both. This thermodynamic variable whose value is equal for two systems in thermal equilibrium is called temperature (T ). Thus, if A and B are separately in equilibrium with C, TA = TC and TB = TC. This implies that TA = TB i.e. the systems A and B are also in thermal equilibrium.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "We have arrived at the concept of temperature formally via the Zeroth Law. The next question is : how to assign numerical values to temperatures of different bodies ? In other words, how do we construct a scale of temperature ? Thermometry deals with this basic question to which we turn in the next section.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1085, 869, 1523, 1568],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig. 11.2 (a) Systems A and B are separated by an adiabatic wall, while each is in contact with a third system C via a conducting wall. (b) The adiabatic wall between A and B is replaced by a conducting wall, while C is insulated from A and B by an adiabatic wall."
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "* Both the variables need not change. It depends on the constraints. For instance, if the gases are in containers of fixed volume, only the pressures of the gases would change to achieve thermal equilibrium.",
+      "bold_terms": [],
+      "italic_terms": ["Both the variables need not change. It depends on the constraints. For instance, if the gases are in containers of fixed volume, only the pressures of the gases would change to achieve thermal equilibrium."]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "228",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null although this is page 3; the page clearly opens mid-sentence ('adiabatic wall – an insulating wall ...', lowercase start continuing the previous page's sentence), so first block is marked as continuing. Variable subscripts on capital letters (P_A, V_A, P_B, V_B, T_A, T_B, T_C) have no Unicode subscript form and are written inline as in the text layer (e.g. PA, TA); primes kept as printed (PB ′ etc.). Block 9 is the page footnote referenced by the asterisk in block 1. Figure 11.2 (panels (a) and (b), with their panel labels) deferred to the special transcriber."
+}

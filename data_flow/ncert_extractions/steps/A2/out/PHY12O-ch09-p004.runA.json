@@ -1,0 +1,23 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [178, 297, 1404, 956], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "FIGURE 9.3  Focus of a concave and convex mirror."},
+    {"n": 3, "kind": "paragraph", "text": "The distance between the focus F and the pole P of the mirror is called the focal length of the mirror, denoted by f. We now show that f = R/2, where R is the radius of curvature of the mirror. The geometry of reflection of an incident ray is shown in Fig. 9.4.", "continues_from_previous": false, "bold_terms": [], "italic_terms": ["focal length"]},
+    {"n": 4, "kind": "figure", "needs_special": true, "bbox": [178, 1129, 621, 1717], "text": ""},
+    {"n": 5, "kind": "figure_caption", "text": "FIGURE 9.4 Geometry of reflection of an incident ray on (a) concave spherical mirror, and (b) convex spherical mirror."},
+    {"n": 6, "kind": "paragraph", "text": "Let C be the centre of curvature of the mirror. Consider a ray parallel to the principal axis striking the mirror at M. Then CM will be perpendicular to the mirror at M. Let θ be the angle of incidence, and MD be the perpendicular from M on the principal axis. Then,", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [697, 1366, 1080, 1404], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "Now,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [697, 1442, 1345, 1523], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "For small θ, which is true for paraxial rays, tanθ ≈ θ, tan 2θ ≈ 2θ. Therefore, Eq. (9.1) gives", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [697, 1598, 1345, 1760], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "Now, for small θ, the point D is very close to the point P. Therefore, FD = f and CD = R. Equation (9.2) then gives", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [691, 1831, 1345, 1874], "text": ""},
+    {"n": 14, "kind": "heading", "text": "9.2.3  The mirror equation"},
+    {"n": 15, "kind": "paragraph", "text": "If rays emanating from a point actually meet at another point after reflection and/or refraction, that point is called the image of the first point. The image is real if the rays actually converge to the point; it is", "continues_on_next": true, "bold_terms": [], "italic_terms": ["image", "real"]}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": ["Physics", "312", "2022-23"],
+  "note": "Equations (∠MCP line, 9.1, 9.2 with its preceding MD/FD relation, 9.3) deferred as needs_special because of fractions/display layout. bbox values are in original image pixels (1675x2165)."
+}

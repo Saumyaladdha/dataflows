@@ -1,0 +1,41 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "box", "text": "Example 2.9 The resistance R = V/I where V = (100 ± 5)V and I = (10 ± 0.2)A. Find the percentage error in R.", "continues_from_previous": false, "bold_terms": ["Example 2.9"], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "Answer The percentage error in V is 5% and in I it is 2%. The total error in R would therefore be 5% + 2% = 7%.", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 3, "kind": "box", "text": "Example 2.10 Two resistors of resistances R₁ = 100 ±3 ohm and R₂ = 200 ± 4 ohm are connected (a) in series, (b) in parallel. Find the equivalent resistance of the (a) series combination, (b) parallel combination. Use for (a) the relation R = R₁ + R₂, and for (b)", "bold_terms": ["Example 2.10"], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [234, 701, 696, 777], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "Answer (a) The equivalent resistance of series combination\nR = R₁ + R₂ = (100 ± 3) ohm + (200 ± 4) ohm\n= 300 ± 7 ohm.", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "(b) The equivalent resistance of parallel combination", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [234, 1071, 647, 1152], "text": ""},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [234, 1179, 560, 1255], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "we get,", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [234, 1315, 620, 1647], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "Then, R′ = 66.7 ±1.8 ohm", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "paragraph", "text": "(Here, ∆R is expresed as 1.8 instead of 2 to keep in confirmity with the rules of significant figures.)", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "heading", "text": "(c) Error in case of a measured quantity raised to a power"},
+    {"n": 14, "kind": "paragraph", "text": "Suppose Z = A²,\nThen,\n∆Z/Z = (∆A/A) + (∆A/A) = 2 (∆A/A).\nHence, the relative error in A² is two times the error in A.", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "In general, if", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [1082, 359, 1245, 391], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "Then,\n∆Z/Z = p (∆A/A) + q (∆B/B) + r (∆C/C).", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "paragraph", "text": "Hence the rule : The relative error in a physical quantity raised to the power k is the k times the relative error in the individual quantity.", "bold_terms": ["Hence the rule : The relative error in a physical quantity raised to the power k is the k times the relative error in the individual quantity"], "italic_terms": []},
+    {"n": 19, "kind": "box", "text": "Example 2.11 Find the relative error in Z, if", "bold_terms": ["Example 2.11"], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [956, 696, 1212, 728], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "Answer The relative error in Z is ∆Z/Z = 4(∆A/A) +(1/3) (∆B/B) + (∆C/C) + (3/2) (∆D/D).", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 22, "kind": "box", "text": "Example 2.12 The period of oscillation of a simple pendulum is T = 2π√(L/g). Measured value of L is 20.0 cm known to 1 mm accuracy and time for 100 oscillations of the pendulum is found to be 90 s using a wrist watch of 1 s resolution. What is the accuracy in the determination of g ?", "bold_terms": ["Example 2.12"], "italic_terms": []},
+    {"n": 23, "kind": "paragraph", "text": "Answer g = 4π²L/T²", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 24, "kind": "equation", "needs_special": true, "bbox": [886, 1239, 1522, 1310], "text": ""},
+    {"n": 25, "kind": "paragraph", "text": "The errors in both L and t are the least count errors. Therefore,\n(∆g/g) = (∆L/L) + 2(∆T/T )", "bold_terms": [], "italic_terms": []},
+    {"n": 26, "kind": "equation", "needs_special": true, "bbox": [978, 1429, 1294, 1506], "text": ""},
+    {"n": 27, "kind": "paragraph", "text": "Thus, the percentage error in g is\n100 (∆g/g) = 100(∆L/L) + 2 × 100 (∆T/T )\n= 3%", "bold_terms": [], "italic_terms": []},
+    {"n": 28, "kind": "heading", "text": "2.7 SIGNIFICANT FIGURES"},
+    {"n": 29, "kind": "paragraph", "text": "As discussed above, every measurement involves errors. Thus, the result of measurement should be reported in a way that indicates the precision of measurement. Normally, the reported result of measurement is a number that includes all digits in the number that are known reliably plus the first digit that is uncertain. The reliable digits plus", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "UNITS AND MEASUREMENT",
+    "27",
+    "2022-23"
+  ],
+  "note": "Two-column page; left column read first. Display (2-D fraction) equations deferred as needs_special: the two relations ending Example 2.10's box, R' = R1R2/(R1+R2) = 200/3 = 66.7 ohm, 'Then, from 1/R' = 1/R1 + 1/R2' (bbox includes the words 'Then, from'), the Delta R' derivation through '= 1.8', Z = A^p B^q/C^r (superscript q has no Unicode form), Example 2.11's Z = A^4 B^(1/3)/CD^(3/2) (fractional exponents), 'Here, T = t/n and DeltaT = Deltat/n. Therefore, DeltaT/T = Deltat/t.', and '= 0.1/20.0 + 2(1/90) = 0.027'. Misprints 'expresed' and 'confirmity' kept as printed. The reprint stamp on this page reads 2022-23 (not 2024-25). Page starts with a new Example box, so no continuation from the previous page; it ends mid-sentence in section 2.7."
+}

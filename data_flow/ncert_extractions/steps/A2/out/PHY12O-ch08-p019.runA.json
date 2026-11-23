@@ -1,0 +1,48 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(a) What is the wavelength of the wave?\n(b) What is the amplitude of the oscillating magnetic field?\n(c) Show that the average energy density of the E field equals the average energy density of the B field. [c = 3 × 10⁸ m s⁻¹.]",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "8.11 Suppose that the electric field part of an electromagnetic wave in vacuum is E = {(3.1 N/C) cos [(1.8 rad/m) y + (5.4 × 10⁶ rad/s)t]} î .\n(a) What is the direction of propagation?\n(b) What is the wavelength λ ?\n(c) What is the frequency ν ?\n(d) What is the amplitude of the magnetic field part of the wave?\n(e) Write an expression for the magnetic field part of the wave."
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "8.12 About 5% of the power of a 100 W light bulb is converted to visible radiation. What is the average intensity of visible radiation\n(a) at a distance of 1m from the bulb?\n(b) at a distance of 10 m?\nAssume that the radiation is emitted isotropically and neglect reflection."
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "8.13 Use the formula λₘ T = 0.29 cm K to obtain the characteristic temperature ranges for different parts of the electromagnetic spectrum. What do the numbers that you obtain tell you?"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "8.14 Given below are some famous numbers associated with electromagnetic radiations in different contexts in physics. State the part of the electromagnetic spectrum to which each belongs.\n(a) 21 cm (wavelength emitted by atomic hydrogen in interstellar space).\n(b) 1057 MHz (frequency of radiation arising from two close energy levels in hydrogen; known as Lamb shift).\n(c) 2.7 K [temperature associated with the isotropic radiation filling all space-thought to be a relic of the ‘big-bang’ origin of the universe].\n(d) 5890 Å - 5896 Å [double lines of sodium]\n(e) 14.4 keV [energy of a particular transition in ⁵⁷Fe nucleus associated with a famous high resolution spectroscopic method (Mössbauer spectroscopy)]."
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "8.15 Answer the following questions:\n(a) Long distance radio broadcasts use short-wave bands. Why?\n(b) It is necessary to use satellites for long distance TV transmission. Why?\n(c) Optical and radiotelescopes are built on the ground but X-ray astronomy is possible only from satellites orbiting the earth. Why?\n(d) The small ozone layer on top of the stratosphere is crucial for human survival. Why?\n(e) If the earth did not have an atmosphere, would its average surface temperature be higher or lower than what it is now?\n(f) Some scientists have predicted that a global nuclear war on the earth would be followed by a severe ‘nuclear winter’ with a devastating effect on life on earth. What might be the basis of this prediction?"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Waves",
+    "287",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null, but the page visibly opens mid-exercise: sub-parts (a)-(c) belong to the exercise question begun on the previous page (8.10), so block 1 is marked as continuing. Running header 'Electromagnetic Waves' is printed on two lines in the side tab. Reprint stamp on this page is '2022-23'."
+}

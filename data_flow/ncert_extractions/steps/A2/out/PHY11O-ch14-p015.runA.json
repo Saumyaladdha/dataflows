@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "of the function sin θ . From this table it can be seen that for θ as large as 20 degrees, sin θ is nearly the same as θ expressed in radians.", "continues_from_previous": true, "bold_terms": ["expressed in radians"], "italic_terms": []},
+    {"n": 2, "kind": "figure_caption", "text": "Table 14.1  sin θ as a function of angle θ"},
+    {"n": 3, "kind": "table", "needs_special": true, "bbox": [189, 414, 723, 675], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "Equation (14.27) is mathematically, identical to Eq. (14.11) except that the variable is angular displacement. Hence we have proved that for small θ, the motion of the bob is simple harmonic. From Eqs. (14.27) and (14.11),", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [200, 917, 345, 1006], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "and", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [211, 1095, 770, 1179], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "Now since the string of the simple pendulum is massless, the moment of inertia I is simply mL². Eq. (14.28) then gives the well-known formula for time period of a simple pendulum.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [200, 1348, 770, 1429], "text": ""},
+    {"n": 10, "kind": "box", "text": "Example 14.9 What is the length of a simple pendulum, which ticks seconds ?", "bold_terms": ["Example 14.9"], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "Answer From Eq. (14.29), the time period of a simple pendulum is given by,", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [206, 1615, 367, 1696], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "From this relation one gets,", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [200, 1774, 334, 1855], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "The time period of a simple pendulum, which ticks seconds, is 2 s. Therefore, for g = 9.8 m s⁻² and T  = 2 s, L is", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [862, 261, 1162, 373], "text": ""},
+    {"n": 17, "kind": "heading", "text": "14.9  DAMPED SIMPLE HARMONIC MOTION"},
+    {"n": 18, "kind": "paragraph", "text": "We know that the motion of a simple pendulum, swinging in air, dies out eventually. Why does it happen ? This is because the air drag and the friction at the support oppose the motion of the pendulum and dissipate its energy gradually. The pendulum is said to execute damped oscillations. In dampled oscillations, the energy of the system is dissipated continuously; but, for small damping, the oscillations remain approximately periodic. The dissipating forces are generally the frictional forces. To understand the effect of such external forces on the motion of an oscillator, let us consider a system as shown in Fig. 14.19. Here a block of mass m connected to an elastic spring of spring constant k oscillates vertically. If the block is pushed down a little and released, its angular frequency of oscillation is ω = √(k/m) , as seen in Eq. (14.20).", "bold_terms": ["damped oscillations"], "italic_terms": []},
+    {"n": 19, "kind": "paragraph", "text": "However, in practice, the surrounding medium (air) will exert a damping force on the motion of the block and the mechanical energy of the block-spring system will decrease. The energy loss will appear as heat of the surrounding medium (and the block also) [Fig. 14.19].", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "figure", "needs_special": true, "bbox": [884, 1340, 1390, 1851], "text": ""},
+    {"n": 21, "kind": "figure_caption", "text": "Fig. 14.19 The viscous surrounding medium exerts a damping force on an oscillating spring, eventually bringing it to rest."}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "355",
+    "2022-23"
+  ],
+  "note": "Page opens mid-sentence ('of the function sin θ') continuing from page 14 (previous_page_last_block was null). The ▶ marker before Example 14.9 (text layer 'u') and the ◁ end-of-example marker are omitted as glyphs. Inline ω = √(k/m) in block 18 transcribed from the image; misprint 'dampled' kept as printed. Bboxes are in original-image pixels (1690x2223)."
+}

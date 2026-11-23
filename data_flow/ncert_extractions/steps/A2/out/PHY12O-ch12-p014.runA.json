@@ -1,0 +1,67 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Here m = 10 kg and rₙ = 8 × 10⁶ m. We have the time period T of the circling satellite as 2 h. That is T = 7200 s.\nThus the velocity vₙ = 2π rₙ/T.\nThe quantum number of the orbit of satellite\nn = (2π rₙ)² × m/(T × h).\nSubstituting the values,\nn = (2π × 8 × 10⁶ m)² × 10/(7200 s × 6.64 × 10⁻³⁴ J s)\n= 5.3 × 10⁴⁵\nNote that the quantum number for the satellite motion is extremely large! In fact for such large quantum numbers the results of quantisation conditions tend to those of classical physics.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "12.4.1 Energy levels"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The energy of an atom is the least (largest negative value) when its electron is revolving in an orbit closest to the nucleus i.e., the one for which n = 1. For n = 2, 3, ... the absolute value of the energy E is smaller, hence the energy is progressively larger in the outer orbits. The lowest state of the atom, called the ground state, is that of the lowest energy, with the electron revolving in the orbit of smallest radius, the Bohr radius, a₀. The energy of this state (n = 1), E₁ is –13.6 eV. Therefore, the minimum energy required to free the electron from the ground state of the hydrogen atom is 13.6 eV. It is called the ionisation energy of the hydrogen atom. This prediction of the Bohr’s model is in excellent agreement with the experimental value of ionisation energy.",
+      "bold_terms": [],
+      "italic_terms": ["least", "lowest", "ground state", "ionisation energy"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "At room temperature, most of the hydrogen atoms are in ground state. When a hydrogen atom receives energy by processes such as electron collisions, the atom may acquire sufficient energy to raise the electron to higher energy states. The atom is then said to be in an excited state. From Eq. (12.19), for n = 2; the energy E₂ is –3.40 eV. It means that the energy required to excite an electron in hydrogen atom to its first excited state, is an energy equal to E₂ – E₁ = –3.40 eV – (–13.6) eV = 10.2 eV. Similarly, E₃ = –1.51 eV and E₃ – E₁ = 12.09 eV, or to excite the hydrogen atom from its ground state (n = 1) to second excited state (n = 3), 12.09 eV energy is required, and so on. From these excited states the electron can then fall back to a state of lower energy, emitting a photon in the process. Thus, as the excitation of hydrogen atom increases (that is as n increases) the value of minimum energy required to free the electron from the excited atom decreases.",
+      "bold_terms": [],
+      "italic_terms": ["ground state", "excited state"]
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1000, 745, 1502, 1505],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 12.8 The energy level diagram for the hydrogen atom. The electron in a hydrogen atom at room temperature spends most of its time in the ground state. To ionise a hydrogen atom an electron from the ground state, 13.6 eV of energy must be supplied. (The horizontal lines specify the presence of allowed energy states.)"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "* An electron can have any total energy above E = 0 eV. In such situations the electron is free. Thus there is a continuum of energy states above E = 0 eV, as shown in Fig. 12.8.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "The energy level diagram* for the stationary states of a hydrogen atom, computed from Eq. (12.19), is given in",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Atoms",
+    "EXAMPLE 12.5",
+    "427",
+    "2022-23"
+  ],
+  "note": "Page opens mid-way through the solution of Example 12.5 (the example's statement is on the previous page; previous_page_last_block was null, so continuation judged from the page itself). The vertical 'EXAMPLE 12.5' side tab is removed as furniture. Floats (Fig. 12.8 in the right column, its caption, and the bottom footnote marked *) are placed before the final left-column paragraph so that the paragraph cut off mid-sentence ('...is given in') is the page's last block for the cross-page join. Watermark 'not to be republished' ignored."
+}

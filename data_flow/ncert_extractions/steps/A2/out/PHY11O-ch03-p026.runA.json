@@ -1,0 +1,27 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [695, 215, 1325, 540],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "This introduction to differential and integral calculus is not rigorous and is intended to convey to you the basic notions of calculus.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "64",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page is the tail of the calculus appendix: a group of standard integrals (x^n, 1/x, sin x, cos x, e^x) deferred whole as one equation block, followed by a closing sentence; rest of page blank. previous_page_last_block was null, so the integral list is treated as starting a new block on this page; it likely continues a list of integrals from the previous page."
+}

@@ -1,0 +1,89 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "with the normal of the coil. Calculate the magnitude of the counter torque that must be applied to prevent the coil from turning.\n(b) Would your answer change, if the circular coil in (a) were replaced by a planar coil of some irregular shape that encloses the same area? (All other particulars are also unaltered.)",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "ADDITIONAL EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "4.14 Two concentric circular coils X and Y of radii 16 cm and 10 cm, respectively, lie in the same vertical plane containing the north to south direction. Coil X has 20 turns and carries a current of 16 A; coil Y has 25 turns and carries a current of 18 A. The sense of the current in X is anticlockwise, and clockwise in Y, for an observer looking at the coils facing west. Give the magnitude and direction of the net magnetic field due to the coils at their centre.",
+      "bold_terms": ["4.14"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "4.15 A magnetic field of 100 G (1 G = 10⁻⁴ T) is required which is uniform in a region of linear dimension about 10 cm and area of cross-section about 10⁻³ m². The maximum current-carrying capacity of a given coil of wire is 15 A and the number of turns per unit length that can be wound round a core is at most 1000 turns m⁻¹. Suggest some appropriate design particulars of a solenoid for the required purpose. Assume the core is not  ferromagnetic.",
+      "bold_terms": ["4.15"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "4.16 For a circular coil of radius R and N turns carrying current I, the magnitude of the magnetic field at a point on its axis at a distance x from its centre is given by,",
+      "bold_terms": ["4.16"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [622, 1262, 870, 1362],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "(a) Show that this reduces to the familiar result for field at the centre of  the coil.\n(b) Consider two parallel co-axial circular coils of equal radius R, and number of turns N, carrying equal currents in the same direction, and separated by a distance R. Show that the field on the axis around the mid-point between the coils is uniform over a distance that is small as compared to R, and is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [672, 1614, 1100, 1692],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "[Such an arrangement to produce a nearly uniform magnetic field over a small region is known as Helmholtz coils.]",
+      "bold_terms": [],
+      "italic_terms": ["Helmholtz coils"]
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "4.17 A toroid has a core (non-ferromagnetic) of inner radius 25 cm and outer radius 26 cm, around which 3500 turns of a wire are wound. If the current in the wire is 11 A, what is the magnetic field (a) outside the toroid, (b) inside the core of the toroid, and (c) in the empty space surrounded by the toroid.",
+      "bold_terms": ["4.17"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "4.18 Answer the following questions:\n(a) A magnetic field that varies in magnitude from point to point but has a constant direction (east to west) is set up in a chamber. A charged particle enters the chamber and travels undeflected",
+      "continues_on_next": true,
+      "bold_terms": ["4.18"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "170",
+    "2022-23"
+  ],
+  "note": "Page starts mid-way through exercise 4.13(a) (previous_page_last_block was null; judged from the page starting mid-sentence). Exercise 4.16's two displayed equations deferred as needs_special; the second equation's trailing ', approximately.' is inside equation bbox n=8. Italic single-letter scalars (R, N, I, x) not listed in italic_terms."
+}

@@ -1,0 +1,25 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [570, 300, 1540, 345], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "If the interior of the solenoid is filled with a material with non-zero magnetisation, the field inside the solenoid will be greater than B₀. The net B field in the interior of the solenoid may be expressed as", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [570, 475, 1540, 518], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "where Bₘ is the field contributed by the material core. It turns out that this additional field Bₘ is proportional to the magnetisation M of the material and is expressed as", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [570, 640, 1540, 682], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "where µ₀ is the same constant (permittivity of vacuum) that appears in Biot-Savart’s law.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "It is convenient to introduce another vector field H, called the magnetic intensity, which is defined by", "bold_terms": [], "italic_terms": ["magnetic intensity"]},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [570, 840, 1540, 932], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "where H has the same dimensions as M and is measured in units of A m⁻¹. Thus, the total magnetic field B is written as", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [570, 1022, 1540, 1065], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "We repeat our defining procedure. We have partitioned the contribution to the total magnetic field inside the sample into two parts: one, due to external factors such as the current in the solenoid. This is represented by H. The other is due to the specific nature of the magnetic material, namely M. The latter quantity can be influenced by external factors. This influence is mathematically expressed as", "bold_terms": [], "italic_terms": ["one", "other"]},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [570, 1305, 1540, 1352], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "where χ , a dimensionless quantity, is appropriately called the magnetic susceptibility. It is a measure of how a magnetic material responds to an external field. Table 5.2 lists χ for some elements. It is small and positive for materials, which are called paramagnetic. It is small and negative for materials, which are termed diamagnetic. In the latter case M and H are opposite in direction. From Eqs. (5.16) and (5.17) we obtain,", "bold_terms": [], "italic_terms": ["magnetic susceptibility", "paramagnetic", "diamagnetic"]},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [570, 1600, 1540, 1768], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "where µᵣ= 1 + χ, is a dimensionless quantity called the relative magnetic permeability of the substance. It is the analog of the dielectric constant in electrostatics. The magnetic permeability of the substance is µ and it has the same dimensions and units as µ₀;", "bold_terms": [], "italic_terms": ["relative magnetic permeability", "magnetic permeability"]},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [570, 1930, 1540, 1982], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "The three quantities χ, µᵣ and µ are interrelated and only one of them is independent. Given one, the other two may be easily determined.", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["Physics", "190", "2022-23"],
+  "note": "previous_page_last_block is null; the page opens with the displayed equation (5.12) with no lead-in sentence, so it is judged to complete a sentence begun on the previous page. Block 6 prints 'permittivity of vacuum' (book's own wording for µ0), copied as printed. Equations (5.12)-(5.19) and the unnumbered 'µ = µ0µr = µ0 (1+χ).' are deferred; block 14 covers (5.18), the '= µ0 µr H' line and (5.19) together. Bold symbols (B, H, M, B0, Bm) are vector notation and are not listed as bold terms."
+}

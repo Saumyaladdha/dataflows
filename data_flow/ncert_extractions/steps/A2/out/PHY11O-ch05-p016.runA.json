@@ -1,0 +1,228 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "5.10  CIRCULAR MOTION",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We have seen in Chapter 4 that acceleration of a body moving in a circle of radius R  with uniform speed v is v²/R directed towards the centre. According to the second law, the force fc providing this acceleration is :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        420,
+        441,
+        937,
+        518
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "where m is the mass of the body.  This force directed forwards the centre is called the centripetal force. For a stone rotated in a circle by a string, the centripetal force is provided by the tension in the string.  The centripetal force for motion of a planet around the sun is the gravitational force on the planet due to the sun. For a car taking a circular turn on a horizontal road, the centripetal force is the force of friction.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The circular motion of a car on a flat and banked road give interesting application of the laws of motion.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "Motion of a car on a level road"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Three forces act on the car (Fig. 5.14(a):",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "list",
+      "text": "(i) The weight of the car, mg\n(ii) Normal reaction, N\n(iii) Frictional force, f",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "As there is no acceleration in the vertical direction",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        303,
+        1687,
+        935,
+        1757
+      ],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The centripetal force required for circular motion is along the surface of the road, and is provided by the component of the contact force between road and the car tyres along the surface. This by definition is the frictional force. Note that it",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "is the static friction that provides the centripetal acceleration. Static friction opposes the impending motion of the car moving away from the circle. Using equation (5.14) & (5.16) we get the result",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        986,
+        398,
+        1619,
+        567
+      ],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "which is independent of the mass of the car. This shows that for a given value of µₛ and R, there is a maximum speed of circular motion of the car possible, namely",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        986,
+        708,
+        1619,
+        758
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        365,
+        774,
+        1591,
+        1106
+      ],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "figure_caption",
+      "text": "Fig. 5.14  Circular motion of a car on (a) a level road, (b) a banked road."
+    },
+    {
+      "n": 18,
+      "kind": "heading",
+      "text": "Motion of a car on a banked road"
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "We can reduce the contribution of friction to the circular motion of the car if the road is banked (Fig. 5.14(b)). Since there is no acceleration along the vertical direction, the net force along this direction must be zero. Hence,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        986,
+        1466,
+        1619,
+        1504
+      ],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "The centripetal force is provided by the horizontal components of N and f.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        986,
+        1597,
+        1619,
+        1679
+      ],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "But f ≤ µₛN",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 24,
+      "kind": "paragraph",
+      "text": "Thus to obtain vₘₐₓ  we put f = µₛN .",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 25,
+      "kind": "paragraph",
+      "text": "Then Eqs. (5.19a) and (5.19b) become",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 26,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        986,
+        1880,
+        1624,
+        1924
+      ],
+      "text": "",
+      "continues_on_next": false
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "104",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Two-column page; paragraph n=4 runs across the full-width Fig. 5.14 (left column 'for motion of a planet around the sun is the' continues below the figure with 'gravitational force on the planet due to the sun.') which is kept as one block in true reading order. The paragraph that runs from the bottom of the left column ('...Note that it') to the top of the right column ('is the static friction...') is split at the column break into n=11 and n=12 because the text layer stores the right-column top before the left-column bottom; n=12 continues n=11. The subscript c in 'fc' (n=2) has no Unicode subscript form and is written as plain 'fc'. Misprints kept as printed: 'directed forwards the centre', 'give interesting application', unbalanced '(Fig. 5.14(a):'. Page ends with Eq. (5.20a), the first of the two equations introduced by 'Then Eqs. (5.19a) and (5.19b) become'; Eq. (5.20b) is expected on the next page, but the equation itself is complete, so last_block_continues_on_next is false. bbox values are in original image pixels (1825x2182)."
+}

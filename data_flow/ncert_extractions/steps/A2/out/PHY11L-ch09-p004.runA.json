@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [292, 205, 745, 745],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig.9.3 Fluid under gravity. The effect of gravity is illustrated through pressure on a vertical cylindrical column."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Pressure difference depends on the vertical distance h between the points (1 and 2), mass density of the fluid ρ and acceleration due to gravity g. If the point 1 under discussion is shifted to the top of the  fluid (say, water), which is open to the atmosphere, P₁ may be replaced by atmospheric pressure (Pₐ) and we replace P₂ by P. Then Eq. (9.6) gives",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [232, 1183, 837, 1226],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Thus, the pressure P, at depth below the surface of a liquid open to the atmosphere is greater than atmospheric pressure by an amount ρgh. The excess of pressure, P − Pₐ, at depth h is called a gauge pressure at that point.",
+      "bold_terms": ["gauge pressure"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The area of the cylinder is not appearing in the expression of absolute pressure in Eq. (9.7). Thus, the height of the fluid column is important and not cross-sectional or base area or the shape of the container. The liquid pressure is the same at all points at the same horizontal level (same depth).  The result is appreciated through the example of hydrostatic paradox. Consider three vessels A, B and C  [Fig.9.4] of different shapes. They are connected at the bottom by a horizontal pipe. On filling with water, the level in the three vessels is the same, though they hold different amounts of water. This is so because water at the bottom has the same pressure below each section of the vessel.",
+      "bold_terms": ["hydrostatic paradox"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [950, 205, 1474, 475],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "Fig 9.4 Illustration of hydrostatic paradox. The three vessels A, B and C contain different amounts of liquids, all upto the same height."
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 9.2 What is the pressure on a swimmer 10 m below the surface of a lake?\nAnswer Here\nh = 10 m and ρ = 1000 kg m⁻³. Take g = 10 m s⁻²\nFrom Eq. (9.7)\nP = Pₐ + ρgh\n= 1.01 × 10⁵ Pa + 1000 kg m⁻³ × 10 m s⁻² × 10 m\n= 2.01 × 10⁵ Pa\n≈ 2 atm\nThis is a 100% increase in pressure from surface level. At a depth of 1 km, the increase in pressure is 100 atm! Submarines are designed to withstand such enormous pressures.",
+      "bold_terms": ["Example 9.2", "Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "9.2.3 Atmospheric Pressure and Gauge Pressure"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The pressure of the atmosphere at any point is equal to the weight of a column of air of unit cross-sectional area extending from that point to the top of the atmosphere. At sea level, it is 1.013 × 10⁵ Pa (1 atm). Italian scientist Evangelista Torricelli (1608–1647) devised for the first time a method for measuring atmospheric pressure. A long glass tube closed at one end and filled with mercury is inverted into a trough of mercury as shown in Fig.9.5 (a). This device is known as ‘mercury barometer’. The space above the mercury column in the tube contains only mercury vapour whose pressure P is so small  that it may be neglected. Thus, the pressure at Point A=0. The pressure inside the coloumn at Point B must be the same as the pressure at Point C, which is atmospheric pressure, Pₐ.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [913, 1820, 1517, 1863],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "where ρ is the density of mercury and h is the height of the mercury column in the tube.",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MECHANICAL PROPERTIES OF FLUIDS",
+    "183",
+    "2024-25"
+  ],
+  "note": "Two-column page; left column read first. Example 9.2 (question box plus its worked answer, ending at the end-of-example marker) kept as one box block with the answer lines transcribed inline; superscripts and the subscript a in Pa written as printed (m⁻³, s⁻², 10⁵, Pₐ). Equations (9.7) and (9.8) deferred as needs_special. The example-start/end triangle markers (⊳) in the text layer are decorative and omitted. In the answer line 'h = 10 m and ρ', the word 'and' is set italic as part of the math line; not listed as an italic term."
+}

@@ -1,0 +1,108 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution\n(a) In the given network, C₁, C₂ and C₃ are connected in series. The effective capacitance C′ of these three capacitors is given by",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 425, 800, 505],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "For C₁ = C₂ = C₃ = 10 µF, C′ = (10/3) µF. The network has C′ and C₄ connected in parallel. Thus, the equivalent capacitance C of the network is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 615, 1030, 690],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "(b) Clearly, from the figure, the charge on each of the capacitors, C₁, C₂ and C₃ is the same, say Q. Let the charge on C₄ be Q′. Now, since the potential difference across AB is Q/C₁, across BC is Q/C₂, across CD is Q/C₃ , we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 825, 840, 900],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Also, Q′/C₄ = 500 V.\nThis gives for the given value of the capacitances,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [560, 985, 1045, 1090],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "heading",
+      "text": "2.15 ENERGY STORED IN A CAPACITOR"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "A capacitor, as we have seen above, is a system of two conductors with charge Q and –Q. To determine the energy stored in this configuration, consider initially two uncharged conductors 1 and 2. Imagine next a process of transferring charge from conductor 2 to conductor 1 bit by bit, so that at the end, conductor 1 gets charge Q. By charge conservation, conductor 2 has charge –Q at the end (Fig 2.30 ).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [210, 1400, 775, 1785],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 2.30 (a) Work done in a small step of building charge on conductor 1 from Q′ to Q′ + δ Q′. (b) Total work done in charging the capacitor may be viewed as stored in the energy of electric field between the plates."
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "In transferring positive charge from conductor 2 to conductor 1, work will be done externally, since at any stage conductor 1 is at a higher potential than conductor 2. To calculate the total work done, we first calculate the work done in a small step involving transfer of an infinitesimal (i.e., vanishingly small) amount of charge. Consider the intermediate situation when the conductors 1 and 2 have charges Q′ and –Q′ respectively. At this stage, the potential difference V′ between conductors 1 to 2 is Q′/C, where C is the capacitance of the system. Next imagine that a small charge δ Q′ is transferred from conductor 2 to 1. Work done in this step (δ W), resulting in charge Q′ on conductor 1 increasing to Q′+ δ Q′, is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [845, 1990, 1540, 2075],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "80",
+    "EXAMPLE 2.9",
+    "2022-23"
+  ],
+  "note": "Page opens inside the Example 2.9 box (its 'Solution' part; the problem statement is on the previous page), so the first block continues from the previous page although previous_page_last_block was null. 'EXAMPLE 2.9' is the box's vertical side-tab label, listed as removed furniture. The diagonal '© NCERT not to be republished' watermark is ignored. All display equations, including the two-line Q / Q′ result, are deferred to the special transcriber."
+}

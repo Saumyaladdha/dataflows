@@ -1,0 +1,36 @@
+{
+  "kind": "table",
+  "caption": "Table 12.1 Predicted values of specific heat capacities of gases (ignoring vibrational modes)",
+  "header": [
+    "Nature of Gas",
+    "$C_v$ (J mol$^{-1}$ K$^{-1}$)",
+    "$C_p$ (J mol$^{-1}$ K$^{-1}$)",
+    "$C_p - C_v$ (J mol$^{-1}$ K$^{-1}$)",
+    "$\\gamma$"
+  ],
+  "rows": [
+    [
+      "Monatomic",
+      "12.5",
+      "20.8",
+      "8.31",
+      "1.67"
+    ],
+    [
+      "Diatomic",
+      "20.8",
+      "29.1",
+      "8.31",
+      "1.40"
+    ],
+    [
+      "Triatomic",
+      "24.93",
+      "33.24",
+      "8.31",
+      "1.33"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Header symbols written as inline LaTeX ($C_v$, $C_p$, $\\gamma$, mol$^{-1}$ K$^{-1}$) since they are printed with subscripts/superscripts. Caption 'Table 12.1 ...' is inside the target box and is given in `caption`. Body text above the table and the adjacent right column (outside the target box) were excluded."
+}

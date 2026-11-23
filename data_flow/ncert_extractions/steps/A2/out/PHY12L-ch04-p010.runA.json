@@ -1,0 +1,97 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The direction of dB is shown in Fig. 4.9. It is perpendicular to the plane formed by dl and r. It has an x-component dBₓ and a component perpendicular to x-axis, dB⊥. When the components perpendicular to the x-axis are summed over, they cancel out and we obtain a null result. For example, the dB⊥ component due to dl is cancelled by the contribution due to the diametrically opposite dl element, shown in Fig. 4.9. Thus, only the x-component survives. The net contribution along x-direction can be obtained by integrating dBₓ = dB cos θ over the loop. For Fig. 4.9,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 610, 1534, 691],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "From Eqs. (4.9) and (4.10),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 756, 929, 848],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The summation of elements dl over the loop yields 2πR, the circumference of the loop. Thus, the magnetic field at P due to entire circular loop is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 988, 1534, 1080],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "As a special case of the above result, we may obtain the field at the centre of the loop. Here x = 0, and we obtain,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [583, 1166, 1534, 1237],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "The magnetic field lines due to a circular wire form closed loops and are shown in Fig. 4.10. The direction of the magnetic field is given by (another) right-hand thumb rule stated below:",
+      "bold_terms": [],
+      "italic_terms": ["right-hand thumb rule"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Curl the palm of your right hand around the circular wire with the fingers pointing in the direction of the current. The right-hand thumb gives the direction of the magnetic field.",
+      "bold_terms": [],
+      "italic_terms": ["Curl the palm of your right hand around the circular wire with the fingers pointing in the direction of the current. The right-hand thumb gives the direction of the magnetic field."]
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [864, 1485, 1210, 1879],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.10 The magnetic field lines for a current loop. The direction of the field is given by the right-hand thumb rule described in the text. The upper side of the loop may be thought of as the north pole and the lower side as the south pole of a magnet.",
+      "bold_terms": ["FIGURE 4.10"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "116",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although page is 10; page opens with an indented new paragraph, so no continuation. Equations 4.10, dBx (unnumbered), 4.11 and 4.12 deferred to A2S. bbox values in original 1700x2160 image pixels. Vectors dl, r, B set in bold are not recorded as bold_terms (vector notation)."
+}

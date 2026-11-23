@@ -1,0 +1,22 @@
+{"spec": {"title": "Energy level diagram of the beta decay of 198Au to 198Hg followed by gamma emission", "width": 457, "height": 545, "draw": [
+{"kind": "line", "from": [16.1, 493.7], "to": [143.7, 493.7], "width": 2},
+{"kind": "line", "from": [272.1, 362.8], "to": [457, 362.8], "width": 2},
+{"kind": "line", "from": [272.1, 160.4], "to": [457, 160.4], "width": 2},
+{"kind": "line", "from": [272.1, 61.5], "to": [457, 61.5], "width": 2},
+{"kind": "line", "from": [123.6, 493.7], "to": [307.8, 364.2], "arrow": "end"},
+{"kind": "line", "from": [38.1, 493.7], "to": [289.7, 157.3], "arrow": "end"},
+{"kind": "line", "from": [300.8, 363.1], "to": [300.8, 61.5], "arrow": "end"},
+{"kind": "line", "from": [424.5, 362.0], "to": [424.5, 160.4], "arrow": "end"},
+{"kind": "line", "from": [359.3, 159.8], "to": [359.3, 61.5], "arrow": "end"},
+{"kind": "label", "text": "198", "at": [31, 528], "size": 11},
+{"kind": "label", "text": "79", "at": [26, 507], "size": 11},
+{"kind": "label", "text": "Au", "at": [56, 515]},
+{"kind": "label", "text": "198", "at": [318, 37], "size": 11},
+{"kind": "label", "text": "80", "at": [316, 17], "size": 11},
+{"kind": "label", "text": "Hg", "at": [350, 23]},
+{"kind": "label", "text": "β", "sub": "1", "sup": "−", "italic": true, "at": [245, 439]},
+{"kind": "label", "text": "β", "sub": "2", "sup": "−", "italic": true, "at": [127, 415]},
+{"kind": "label", "text": "γ", "sub": "1", "at": [282, 263]},
+{"kind": "label", "text": "γ", "sub": "3", "at": [439, 263]},
+{"kind": "label", "text": "γ", "sub": "2", "at": [370, 110]}
+], "angles_claimed": [], "netlist": []}, "excluded_text": [], "out_of_scope": false, "unreadable": [], "note": "Energy level diagram: 198/79 Au level, two 198/80 Hg excited levels and the ground level; beta1-, beta2- decay arrows and gamma1, gamma2, gamma3 transitions. Arrows are printed in cyan; drawn in default ink. The three Hg level lines run past the right edge of the cut image in the PDF; drawn to the crop edge. Nuclide mass and atomic numbers are pre-scripts, drawn as separate small labels. All labels are outlined art in the PDF (printed_text is empty). Coordinates were computed from the PDF vector paths (level lines at page y 541.0/588.0/660.7/696.2, arrows from their stroked paths), but the check still reports only ~30% overlap, invariant to translation and uniform scale of the spec; the mismatch looks like it is on the checker side (possibly the level lines running past the bbox edge or cyan strokes), needs a human look."}

@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "where ∆l and ∆V denote the change in length l and volume V for a change of temperature ∆T. The relation between them is :", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [900, 300, 1035, 337], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "7. The specific heat capacity of a substance is defined by", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [894, 395, 1035, 471], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "where m is the mass of the substance and ∆Q is the heat required to change its temperature by ∆T. The molar specific heat capacity of a substance is defined by", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [898, 558, 1035, 638], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "where µ is the number of moles of the substance.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "paragraph", "text": "8. The latent heat of fusion (Lf) is the heat per unit mass required to change a substance from solid into liquid at the same temperature and pressure. The latent heat of vaporisation (Lv) is the heat per unit mass required to change a substance from liquid to the vapour state without change in the temperature and pressure.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "9. The three modes of heat transfer are conduction, convection and radiation.", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "10. In conduction, heat is transferred between neighbouring parts of a body through molecular collisions, without any flow of matter. For a bar of length L and uniform cross section A with its ends maintained at temperatures TC and TD, the rate of flow of heat H is :", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [508, 1030, 733, 1119], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "where K is the thermal conductivity of the material of the bar.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "11. Newton’s Law of Cooling says that the rate of cooling of a body is proportional to the excess temperature of the body over the surroundings :", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [506, 1264, 742, 1341], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "Where T₁ is the temperature of the surrounding medium and T₂ is the temperature of the body.", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "table", "needs_special": true, "bbox": [373, 1434, 1558, 1957], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["222", "PHYSICS", "2024-25"],
+  "note": "Page is inside the chapter's end-of-chapter summary box: it opens mid-item 6 (\"where ∆l and ∆V denote...\"), so first block continues from the previous page even though previous_page_last_block was null in the input (page 21, not page 1). Subscripts in (Lf), (Lv), TC and TD are printed as subscripts f, v, C, D in the image; Unicode has no subscript f/C/D, so they are written as plain letters. The summary table (Quantity/Symbol/Dimensions/Unit/Remark) at the bottom is absent from the text layer and is deferred whole as needs_special. Five display equations deferred."
+}

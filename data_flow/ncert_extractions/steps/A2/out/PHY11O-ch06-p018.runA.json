@@ -1,0 +1,166 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "to 10³ m s⁻¹ so that it can have a high probability of interacting with isotope ²³⁵₉₂U and causing it to fission. Show that a neutron can lose most of its kinetic energy in an elastic collision with a light nuclei like deuterium or carbon which has a mass of only a few times the neutron mass. The material making up the light nuclei, usually heavy water (D₂O) or graphite, is called a moderator.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Answer The initial kinetic energy of the neutron is",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 680, 470, 770],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "while its final kinetic energy from Eq. (6.27)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [228, 812, 730, 925],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The fractional kinetic energy lost is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [276, 1005, 590, 1112],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "while the fractional kinetic energy gained by the moderating nuclei $K_{2f}/K_{1i}$ is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [222, 1180, 595, 1330],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "One can also verify this result by substituting from Eq. (6.28).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "For deuterium m₂ = 2m₁ and we obtain f₁ = 1/9 while f₂ = 8/9. Almost 90% of the neutron’s energy is transferred to deuterium. For carbon f₁ = 71.6% and f₂ = 28.4%. In practice, however, this number is smaller since head-on collisions are rare.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "If the initial velocities and final velocities of both the bodies are along the same straight line, then it is called a one-dimensional collision, or head-on collision. In the case of small spherical bodies, this is possible if the direction of travel of body 1 passes through the centre of body 2 which is at rest. In general, the collision is two-dimensional, where the initial velocities and the final velocities lie in a plane.",
+      "bold_terms": ["head-on collision"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "6.12.3 Collisions in Two Dimensions"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Fig. 6.10 also depicts the collision of a moving mass m₁ with the stationary mass m₂. Linear momentum is conserved in such a collision. Since momentum is a vector this implies three equations for the three directions {x, y, z}. Consider the plane determined by the final velocity directions of m₁ and m₂ and choose it to be the x-y plane. The conservation of the z-component of the linear momentum implies that the entire collision is in the x-y plane. The x- and y-component equations are",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [962, 636, 1525, 752],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "One knows {m₁, m₂, v₁ᵢ} in most situations. There are thus four unknowns {$v_{1f}$, $v_{2f}$, θ₁ and θ₂}, and only two equations. If θ₁ = θ₂ = 0, we regain Eq. (6.24) for one dimensional collision.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "If, further the collision is elastic,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [958, 940, 1525, 1025],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "We obtain an additional equation. That still leaves us one equation short. At least one of the four unknowns, say θ₁, must be made known for the problem to be solvable. For example, θ₁ can be determined by moving a detector in an angular fashion from the x to the y axis. Given {m₁, m₂, v₁ᵢ, θ₁} we can determine {$v_{1f}$, $v_{2f}$, θ₂} from Eqs. (6.29)-(6.31).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "box",
+      "text": "Example 6.13 Consider the collision depicted in Fig. 6.10 to be between two billiard balls with equal masses m₁ = m₂. The first ball is called the cue while the second ball is called the target. The billiard player wants to ‘sink’ the target ball in a corner pocket, which is at an angle θ₂ = 37°. Assume that the collision is elastic and that friction and rotational motion are not important. Obtain θ₁.",
+      "bold_terms": ["Example 6.13"],
+      "italic_terms": []
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "Answer From momentum conservation, since the masses are equal",
+      "bold_terms": ["Answer"],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [888, 1752, 1345, 1945],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "131",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-box (the question text of Example 6.12 continues from the previous page: 'to 10³ m s⁻¹ ...'), so first block continues. The answer to Example 6.13 continues onto the next page (no end marker; the equation chain v₁ᵢ² = ... is unfinished). Inline symbols with an 'f' subscript (no Unicode subscript f exists) are written as inline LaTeX ($K_{2f}/K_{1i}$, $v_{1f}$, $v_{2f}$) rather than flattened; other subscripts use real Unicode. The display equations including the 'or' label beside the v₁ᵢ² line are deferred as equation blocks."
+}

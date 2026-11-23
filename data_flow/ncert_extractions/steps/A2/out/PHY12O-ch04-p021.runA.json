@@ -1,0 +1,116 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Consider a rectangular Amperian loop abcd. Along cd the field is zero as argued above. Along transverse sections bc and ad, the field component is zero. Thus, these two sections make no contribution. Let the field along ab be B. Thus, the relevant length of the Amperian loop is, L = h.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Let n be the number of turns per unit length, then the total number of turns is nh. The enclosed current is, Iₑ = I (n h), where I is the current in the solenoid. From Ampere’s circuital law [Eq. 4.17 (b)]",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [579, 557, 1533, 645],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The direction of the field is given by the right-hand rule. The solenoid is commonly used to obtain a uniform magnetic field. We shall see in the next chapter that a large field is possible by inserting a soft iron core inside the solenoid.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "4.8.2 The toroid"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The toroid is a hollow circular ring on which a large number of turns of a wire are closely wound. It can be viewed as a solenoid which has been bent into a circular shape to close on itself. It is shown in Fig. 4.19(a) carrying a current I. We shall see that the magnetic field in the open space inside (point P) and exterior to the toroid (point Q) is zero. The field B inside the toroid is constant in magnitude for the ideal toroid of closely wound turns.",
+      "bold_terms": [],
+      "italic_terms": ["ideal"]
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [215, 728, 690, 1610],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.19 (a) A toroid carrying a current I. (b) A sectional view of the toroid. The magnetic field can be obtained at an arbitrary distance r from the centre O of the toroid by Ampere’s circuital law. The dashed lines labelled 1, 2 and 3 are three circular Amperian loops.",
+      "bold_terms": ["FIGURE 4.19"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Figure 4.19(b) shows a sectional view of the toroid. The direction of the magnetic field inside is clockwise as per the right-hand thumb rule for circular loops. Three circular Amperian loops 1, 2 and 3 are shown by dashed lines. By symmetry, the magnetic field should be tangential to each of them and constant in magnitude for a given loop. The circular areas bounded by loops 2 and 3 both cut the toroid: so that each turn of current carrying wire is cut once by the loop 2 and twice by the loop 3.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Let the magnetic field along loop 1 be B₁ in magnitude. Then in Ampere’s circuital law [Eq. 4.17(a)], L = 2π r₁. However, the loop encloses no current, so Iₑ = 0. Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [772, 1580, 1140, 1628],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Thus, the magnetic field at any point P in the open space inside the toroid is zero.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "We shall now show that magnetic field at Q is likewise zero. Let the magnetic field along loop 3 be B₃. Once again from Ampere’s law L = 2 π r₃. However, from the sectional cut, we see that the current coming out of the plane of the paper is cancelled exactly by the current going into it. Thus, Iₑ= 0, and B₃ = 0. Let the magnetic field inside the solenoid be B. We shall now consider the magnetic field at S. Once again we employ Ampere’s law in the form of Eq. [4.17 (a)]. We find, L = 2π r.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "The current enclosed Iₑ is (for N turns of toroidal coil) N I.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 2020, 775, 2065],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "152",
+    "2022-23"
+  ],
+  "note": "Subscript e on I (Ie in the text layer) written as Iₑ as printed. Figure 4.19 (a) and (b) deferred as one figure block in the left column; its caption is block 8. Bold B in block 6 is vector notation, so it is excluded from bold_terms."
+}

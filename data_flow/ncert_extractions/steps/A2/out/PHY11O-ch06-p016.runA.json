@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Answer The downward force on the elevator is", "continues_from_previous": false, "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [229, 250, 839, 305], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "The motor must supply enough power to balance this force. Hence,", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [196, 381, 839, 425], "text": ""},
+    {"n": 5, "kind": "heading", "text": "6.12 COLLISIONS"},
+    {"n": 6, "kind": "paragraph", "text": "In physics we study motion (change in position). At the same time, we try to discover physical quantities, which do not change in a physical process. The laws of momentum and energy conservation are typical examples. In this section we shall apply these laws to a commonly encountered phenomena, namely collisions. Several games such as billiards, marbles or carrom involve collisions.We shall study the collision of two masses in an idealised form.", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "Consider two masses m₁ and m₂. The particle m₁ is moving with speed v₁ᵢ , the subscript ‘i’ implying initial. We can cosider m₂ to be at rest. No loss of generality is involved in making such a selection. In this situation the mass m₁ collides with the stationary mass m₂ and this is depicted in Fig. 6.10.", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "figure", "needs_special": true, "bbox": [207, 1062, 839, 1345], "text": ""},
+    {"n": 9, "kind": "figure_caption", "text": "Fig. 6.10 Collision of mass m₁, with a stationary mass m₂.", "bold_terms": ["Fig. 6.10"], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "The masses m₁ and m₂ fly-off in different directions. We shall see that there are relationships, which connect the masses, the velocities and the angles.", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "heading", "text": "6.12.1 Elastic and Inelastic Collisions"},
+    {"n": 12, "kind": "paragraph", "text": "In all collisions the total linear momentum is conserved; the initial momentum of the system is equal to the final momentum of the system. One can argue this as follows. When two objects collide, the mutual impulsive forces acting over the collision time ∆t cause a change in their respective momenta :", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [278, 1835, 447, 1917], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "where F₁₂ is the force exerted on the first particle by the second particle. F₂₁ is likewise the force exerted on the second particle by the first particle. Now from Newton’s third law, F₁₂ = − F₂₁. This implies", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [958, 354, 1154, 394], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "The above conclusion is true even though the forces vary in a complex fashion during the collision time ∆t. Since the third law is true at every instant, the total impulse on the first object is equal and opposite to that on the second.", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "paragraph", "text": "On the other hand, the total kinetic energy of the system is not necessarily conserved. The impact and deformation during collision may generate heat and sound. Part of the initial kinetic energy is transformed into other forms of energy. A useful way to visualise the deformation during collision is in terms of a ‘compressed spring’. If the ‘spring’ connecting the two masses regains its original shape without loss in energy, then the initial kinetic energy is equal to the final kinetic energy but the kinetic energy during the collision time ∆t is not constant. Such a collision is called an elastic collision. On the other hand the deformation may not be relieved and the two bodies could move together after the collision. A collision in which the two particles move together after the collision is called a completely inelastic collision. The intermediate case where the deformation is partly relieved and some of the initial kinetic energy is lost is more common and is appropriately called an inelastic collision.", "bold_terms": ["elastic collision", "completely inelastic collision", "inelastic collision"], "italic_terms": []},
+    {"n": 18, "kind": "heading", "text": "6.12.2 Collisions in One Dimension"},
+    {"n": 19, "kind": "paragraph", "text": "Consider first a completely inelastic collision in one dimension. Then, in Fig. 6.10,", "bold_terms": ["completely inelastic collision"], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [920, 1405, 1525, 1595], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "The loss in kinetic energy on collision is", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [909, 1655, 1525, 1949], "text": "", "continues_on_next": true}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "WORK, ENERGY AND POWER",
+    "129",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block was null although page is 16; page opens with the 'Answer' of a worked example begun on the previous page, which starts a new sentence, so first_block_continues_from_previous=false. The final ΔK derivation ends on a '= ... [1 − m₁/(m₁+m₂)]' line with no closing equation number, so it is judged to continue on the next page. Equations (elevator force, power, Δp rows, Δp₁+Δp₂=0, θ/momentum/(6.23) group, ΔK derivation) and Fig. 6.10 deferred to the special transcriber. bbox values are in original-image pixels (1825x2178)."
+}

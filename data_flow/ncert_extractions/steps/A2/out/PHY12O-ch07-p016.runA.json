@@ -1,0 +1,143 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "Thus, the analytical solution for the amplitude and phase of the current in the circuit agrees with that obtained by the technique of phasors.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "7.6.3 Resonance"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "An interesting characteristic of the series RLC circuit is the phenomenon of resonance. The phenomenon of resonance is common among systems that have a tendency to oscillate at a particular frequency. This frequency is called the system’s natural frequency. If such a system is driven by an energy source at a frequency that is near the natural frequency, the amplitude of oscillation is found to be large. A familiar example of this phenomenon is a child on a swing. The swing has a natural frequency for swinging back and forth like a pendulum. If the child pulls on the rope at regular intervals and the frequency of the pulls is almost the same as the frequency of swinging, the amplitude of the swinging will be large (Chapter 14, Class XI).",
+      "bold_terms": [],
+      "italic_terms": [
+        "natural frequency"
+      ]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "For an RLC circuit driven with voltage of amplitude vₘ and frequency ω, we found that the current amplitude is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        576,
+        905,
+        970,
+        998
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "with Xc = 1/ωC and XL = ωL. So if ω is varied, then at a particular frequency ω₀, Xc = XL, and the impedance is minimum",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1186,
+        1058,
+        1455,
+        1117
+      ],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": ". This frequency is called the resonant frequency:",
+      "bold_terms": [],
+      "italic_terms": [
+        "resonant frequency"
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        527,
+        1180,
+        1536,
+        1362
+      ],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "At resonant frequency, the current amplitude is maximum; iₘ = vₘ/R.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        218,
+        1405,
+        828,
+        1840
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.16 Variation of iₘ with ω for two cases: (i) R = 100 Ω, (ii) R = 200 Ω, L = 1.00 mH.",
+      "bold_terms": [
+        "FIGURE 7.16"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Figure 7.16 shows the variation of iₘ with ω in a RLC series circuit with L = 1.00 mH, C = 1.00 nF for two values of R: (i) R = 100 Ω and (ii) R = 200 Ω. For the source applied vₘ = 100 V. ω₀ for this case is 1/√LC = 1.00×10⁶ rad/s.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "We see that the current amplitude is maximum at the resonant frequency. Since iₘ = vₘ / R at resonance, the current amplitude for case (i) is twice to that for case (ii).",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "Resonant circuits have a variety of applications, for example, in the tuning mechanism of a radio or a TV set. The antenna of a radio accepts signals from many broadcasting stations. The signals picked up in the antenna acts as a source in the tuning circuit of the radio, so the circuit can be driven at many frequencies.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "248",
+    "2022-23"
+  ],
+  "note": "Two-column lower half: Figure 7.16 (graph, block 11) and its caption (block 12) sit in the left margin beside blocks 13-15. Subscripts c and L on X (Xc, XL) have no Unicode subscript form and are written inline as printed letters; m and 0 subscripts use real Unicode subscripts. Inline expression (Z = √(R² + 0²) = R) after 'minimum' is scrambled in the text layer and deferred as its own equation block (block 7) so the radical and squares are not lost; blocks 6-8 are one sentence. Displayed equation for i_m (block 5) and the resonant-frequency equations with label (7.35) (block 9) deferred to A2S. Watermark '© NCERT not to be republished' ignored."
+}

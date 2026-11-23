@@ -1,0 +1,131 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [300, 212, 1630, 708],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "Fig. 4.19 Velocity and acceleration of an object in uniform circular motion.  The time interval ∆t decreases from (a) to (c) where it is zero.  The acceleration is directed, at each point of the path, towards the centre of the circle."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "Let r and r′ be the position vectors and v and v′ the velocities of the object when it is at point P and P′ as shown in Fig. 4.19(a).  By definition, velocity at a point is along the tangent at that point in the direction of motion. The velocity vectors v and v′ are as shown in Fig. 4.19(a1). ∆v is obtained in Fig. 4.19 (a2) using the triangle law of vector addition. Since the path is circular, v is perpendicular to r and so is v′ to r′. Therefore, ∆v is perpendicular to ∆r. Since average acceleration is along ∆v (ā = ∆v/∆t), the average acceleration ā is perpendicular to ∆r. If we place ∆v on the line that bisects the angle between r and r′, we see that it is directed towards the centre of the circle. Figure 4.19(b) shows the same quantities for smaller time interval. ∆v and hence ā is again directed towards the centre. In Fig. 4.19(c), ∆t→ 0 and the average acceleration becomes the instantaneous acceleration. It is directed towards the centre*. Thus, we find that the acceleration of an object in uniform circular motion is always directed towards the centre of the circle. Let us now find the magnitude of the acceleration.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The magnitude of a is, by definition, given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [400, 1712, 625, 1802],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Let the angle between position vectors r and r′ be ∆θ.   Since the velocity vectors v and v′ are always perpendicular to the position vectors, the angle between them is also ∆θ . Therefore, the triangle CPP′ formed by the position vectors and the triangle GHI formed by the velocity vectors v, v′ and ∆v are similar (Fig. 4.19a).  Therefore, the ratio of the base-length to side-length for one of the triangles is equal to that of the other triangle. That is :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1128, 1140, 1308, 1242],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Or,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1135, 1262, 1292, 1350],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Therefore,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [995, 1392, 1568, 1480],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "If ∆t is small, ∆θ will also be small and then arc PP′ can be approximately taken to be|∆r|:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1058, 1548, 1198, 1682],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Or,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1080, 1686, 1272, 1775],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "Therefore, the centripetal acceleration a_c is :",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "* In the limit ∆t→0, ∆r becomes perpendicular to r. In this limit ∆v→ 0 and is consequently also perpendicular to  V. Therefore, the acceleration is directed towards the centre, at each point of the circular path.",
+      "bold_terms": [],
+      "italic_terms": ["In the limit ∆t→0,", "becomes perpendicular to", "In this limit", "and is consequently also perpendicular", "Therefore, the acceleration is directed towards the centre, at each point of the circular path."]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "80",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Fig. 4.19 sits at the top of the page above the two-column text; its caption is block 2. Block 17 is the page footnote (marked * from 'centre*' in block 3), placed last in reading order. The inline average-acceleration expression in block 3 is transcribed as (ā = ∆v/∆t) from the image (printed as a stacked fraction with a bar over a); the text layer drops the bar. The text layer also drops the arrow in '∆t→ 0' (shows '∆t0'), restored from the image. In block 16 the symbol 'a' carries a subscript c (centripetal acceleration); Unicode has no subscript c so it is written a_c. The page ends at 'a_c is :', introducing an equation printed on the next page, so last_block_continues_on_next is true. Displayed equations (|a| = lim, |∆v|/v = |∆r|/R, |∆v| = v|∆r|/R, the three-part limit, |∆r| ≅ v∆t and |∆r|/∆t ≅ v, lim |∆r|/∆t = v) are deferred as needs_special."
+}

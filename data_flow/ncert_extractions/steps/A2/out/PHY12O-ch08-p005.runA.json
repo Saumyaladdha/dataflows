@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "a consequence of the displacement current being a source of a magnetic field. Thus, time- dependent electric and magnetic fields give rise to each other! Faraday’s law of electromagnetic induction and Ampere-Maxwell law give a quantitative expression of this statement, with the current being the total current, as in Eq. (8.5). One very important consequence of this symmetry is the existence of electromagnetic waves, which we discuss qualitatively in the next section.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "MAXWELL’S EQUATIONS IN VACUUM"
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [213, 643, 1123, 954],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 8.1 A parallel plate capacitor with circular plates of radius 1 m has a capacitance of 1 nF. At t = 0, it is connected for charging in series with a resistor R = 1 MΩ across a 2V battery (Fig. 8.3). Calculate the magnetic field at a point P, halfway between the centre and the periphery of the plates, after t = 10⁻³ s. (The charge on the capacitor at time t is q (t) = CV [1 – exp (–t/τ)], where the time constant τ is equal to CR.)",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 8.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [420, 1297, 905, 1602],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 8.3"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Solution The time constant of the CR circuit is τ = CR = 10⁻³ s. Then, we have\nq(t) = CV [1 – exp (–t/τ)]\n= 2 × 10⁻⁹ [1– exp (–t/10⁻³)]\nThe electric field in between the plates at time t is",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1864, 850, 1946],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Consider now a circular loop of radius (1/2) m parallel to the plates passing through P. The magnetic field B at all points on the loop is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Electromagnetic Waves",
+    "EXAMPLE 8.1",
+    "273",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 5; the page plainly opens mid-sentence ('a consequence of the displacement current...'), so the first block is marked as continuing. Running header 'Electromagnetic Waves' is printed over two lines. The Example 8.1 box runs on to the next page (ends 'The magnetic field B at all points on the loop is'). Block 3 is the boxed set of four Maxwell's equations with their law labels; block 8 is the displayed E = q(t)/ε0A = q/πε0 ; A = π (1)² m² = area of the plates line."
+}

@@ -1,0 +1,94 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "particle would be a helical one (Fig. 4.6). The distance moved along the magnetic field  in one rotation is called pitch p.  Using Eq. [4.6 (a)], we have",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [205, 389, 1172, 432],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The radius of the circular component of motion is called the radius of the helix.",
+      "bold_terms": [],
+      "italic_terms": ["radius", "helix"]
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example  4.3   What is the radius of the path of an electron (mass 9 × 10⁻³¹ kg and charge 1.6 × 10⁻¹⁹ C) moving at a speed of 3 ×10⁷ m/s in a magnetic field of 6 × 10⁻⁴ T perpendicular to it?  What is its frequency?  Calculate its energy in  keV. ( 1 eV = 1.6 × 10⁻¹⁹ J).\nSolution Using Eq. (4.5) we find",
+      "bold_terms": ["Example  4.3", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 753, 1134, 913],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "4.4 MAGNETIC FIELD DUE TO A CURRENT ELEMENT, BIOT-SAVART LAW"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "All magnetic fields that we know are due to currents (or moving charges) and due to intrinsic magnetic moments of particles. Here, we shall study the relation between current and the magnetic field it produces. It is given by the Biot-Savart’s  law. Fig. 4.7 shows a finite conductor XY carrying current I. Consider an infinitesimal element dl of the conductor. The magnetic field dB due to this element is to be determined at a point P which is at a distance r from it. Let θ be the angle between dl and the displacement vector r. According to Biot-Savart’s law, the magnitude of the magnetic field dB is proportional to the current I, the element length |dl|, and inversely proportional to the square of the distance r. Its direction* is perpendicular to the plane containing dl and r . Thus, in vector notation,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1604, 1102, 1787],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where μ₀/4π is a constant of proportionality. The above expression holds when the medium is vacuum.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1080, 1177, 1485, 1582],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.7 Illustration of the Biot-Savart law. The current element I dl produces a field dB at a distance r. The ⊗ sign indicates that the field is perpendicular to the plane of this page and directed into it."
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "* The sense of  dl × r is also given by the Right Hand Screw rule : Look at the plane containing vectors dl and r. Imagine moving from the first vector towards second vector. If the movement is anticlockwise, the resultant is towards you. If it is clockwise, the resultant is away from you.",
+      "bold_terms": [],
+      "italic_terms": ["Right Hand Screw rule"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Moving Charges and Magnetism",
+    "113",
+    "EXAMPLE 4.3",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-sentence ('particle would be a helical one'), continuing from the previous page although previous_page_last_block is null. The text layer stores Example 4.3 before the opening paragraph; blocks follow the visual reading order. Equation [4.6(b)], the Example 4.3 solution working lines, and equation [4.7(a)] are deferred as equations. Block 12 is the page footnote for 'direction*'. The text layer's 'q', 'm0/4p' and 'Ä' are the image's θ, μ₀/4π and ⊗. The diagonal '© NCERT not to be republished' watermark is not in the text layer and was ignored."
+}

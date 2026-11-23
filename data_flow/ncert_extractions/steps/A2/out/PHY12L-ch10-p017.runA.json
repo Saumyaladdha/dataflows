@@ -1,0 +1,75 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [373, 282, 863, 778],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.18 (a) Passage of light through two polaroids P₂ and P₁. The transmitted fraction falls from 1 to 0 as the angle between them varies from 0° to 90°. Notice that the light seen through a single polaroid P₁ does not vary with angle. (b) Behaviour of the electric vector when light passes through two polaroids. The transmitted polarisation is the component parallel to the polaroid axis. The double arrows show the oscillations of the electric vector."
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "intensity coming out of a single polaroid is half of the incident intensity. By putting a second polaroid, the intensity can be further controlled from 50% to zero of the incident intensity by adjusting the angle between the pass-axes of two polaroids.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Polaroids can be used to control the intensity, in sunglasses, windowpanes, etc. Polaroids are also used in photographic cameras and 3D movie cameras.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "Example 10.2 Discuss the intensity of transmitted light when a polaroid sheet is rotated between two crossed polaroids?\nSolution Let I₀ be the intensity of polarised light after passing through the first polariser P₁. Then the intensity of light after passing through second polariser P₂ will be",
+      "bold_terms": ["Example 10.2", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [176, 1571, 352, 1608],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "where θ is the angle between pass axes of P₁ and P₂. Since P₁ and P₃ are crossed the angle between the pass axes of P₂ and P₃ will be (π/2–θ). Hence the intensity of light emerging from P₃ will be",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [176, 1763, 597, 1885],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Therefore, the transmitted intensity will be maximum when θ = π/4.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "271",
+    "Wave Optics",
+    "EXAMPLE 10.2",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although this is page 17; the page visibly opens mid-sentence ('intensity coming out of a single polaroid...'), so the first text block is flagged as continuing. Blocks 5-9 are the one Example 10.2 box, split around its two deferred display equations (I = I₀cos²θ, and I = I₀cos²θ cos²(π/2 – θ) = I₀ cos²θ sin²θ = (I₀/4) sin²2θ). The vertical 'EXAMPLE 10.2' side tab is furniture."
+}

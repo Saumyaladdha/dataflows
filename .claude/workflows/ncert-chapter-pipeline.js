@@ -1,7 +1,7 @@
 export const meta = {
   name: 'ncert-chapter-pipeline',
   description: 'Build one NCERT chapter end to end: every agent step (A2, A2S, A2L, FIGP, A3, A4) with checks and one retry, then the exact HTML + JSON + MD, CDN links and the page-by-page compare',
-  whenToUse: 'Build or rebuild data/new_ncert/class_NN/<subject>/chNN_*/ for one NCERT chapter with no manual steps. args: {chapter_id: "PHY11L-ch01", pdf?: "C:/Users/vitth/Downloads/Chapter_1.pdf"}',
+  whenToUse: 'Build or rebuild data/new_ncert/class_NN/<subject>/chNN_*/ for one NCERT chapter with no manual steps. args: {chapter_id: "PHY11L-ch01", pdf?: "C:/Users/ATM/Downloads/Chapter_1.pdf"}',
   phases: [
     { title: 'Prepare', detail: 'copy the PDF into source_pdfs, refuse a printed copy, build page inputs' },
     { title: 'Read', detail: 'A2 page reads' },
@@ -16,11 +16,11 @@ export const meta = {
 // agent that executes exact commands and reports their output; it decides nothing. All listing and
 // checking is code/chapter_steps.py, scoped to this one chapter.
 
-const ROOT = args.root || 'C:/Users/vitth/OneDrive/Desktop/NCERT extraction and NEET PYQ mapping/data_flow/ncert_extractions'
+const ROOT = args.root || 'C:/Users/ATM/Desktop/NCERT_Pipeline/data_flow/ncert_extractions'
 const CID = args.chapter_id
 const PDF = args.pdf || null
 const MAX_RETRIES = 1
-const PY = 'python -X utf8'
+const PY = '../.venv/Scripts/python.exe -X utf8'
 
 // How each agent checks its own output before it reports (the same checks chapter_steps runs).
 const SELF_CHECK = {
@@ -114,7 +114,7 @@ async function step(name, phaseName) {
   }
 }
 
-if (!CID) throw new Error('pass args.chapter_id, e.g. {"chapter_id": "PHY11L-ch01", "pdf": "C:/Users/vitth/Downloads/Chapter_1.pdf"}')
+if (!CID) throw new Error('pass args.chapter_id, e.g. {"chapter_id": "PHY11L-ch01", "pdf": "C:/Users/ATM/Downloads/Chapter_1.pdf"}')
 const report = []
 // Physics and chemistry designs are not yet in book_design.MEASURED_KEYS; their builds run on the
 // provisional design and say so.
@@ -141,7 +141,7 @@ report.push(await step('A4', 'Structure'))
 
 phase('Publish')
 const publish = await runner('final build', [
-  `powershell -NoProfile -Command "$env:ARIVIHAN_TOKEN=[Environment]::GetEnvironmentVariable('ARIVIHAN_TOKEN','User'); $env:ARIVIHAN_USER_ID=[Environment]::GetEnvironmentVariable('ARIVIHAN_USER_ID','User'); python -X utf8 code/run_chapter.py ${CID} --allow-unmeasured"`,
+  `set -a && . <(tr -d "\\r" < ../.venv/arivihan.env) && set +a && ${PY} code/run_chapter.py ${CID} --allow-unmeasured`,
   `${PY} code/chapter_steps.py status ${CID}`,
 ], 'Publish')
 

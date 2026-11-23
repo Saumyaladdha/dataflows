@@ -1,0 +1,27 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(a) What is the magnetic moment associated with the solenoid?\n(b) What is the force and torque on the solenoid if a uniform horizontal magnetic field of 7.5 × 10⁻² T is set up at an angle of 30° with the axis of the solenoid?",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "5.7 A short bar magnet has a magnetic moment of 0.48 J T⁻¹. Give the direction and magnitude of the magnetic field produced by the magnet at a distance of 10 cm from the centre of the magnet on (a) the axis,\n(b) the equatorial lines (normal bisector) of the magnet.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Magnetism and Matter",
+    "153",
+    "Reprint 2026-27"
+  ],
+  "note": "Exercises page. Block 1 is the (a)/(b) sub-parts of exercise 5.6, whose stem is on the previous page, so it continues from previous even though previous_page_last_block is null. Rest of the page below 5.7 is blank (watermark only)."
+}

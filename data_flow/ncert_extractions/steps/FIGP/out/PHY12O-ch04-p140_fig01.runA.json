@@ -1,0 +1,31 @@
+{
+  "spec": {
+    "title": "Mutually perpendicular E, B and v with forces F_E and F_B on x, y, z axes",
+    "width": 385,
+    "height": 420,
+    "draw": [
+      {"kind": "line", "from": [119, 226], "to": [119, 408], "arrow": "end"},
+      {"kind": "line", "from": [119, 226], "to": [370, 226], "arrow": "end"},
+      {"kind": "line", "from": [119, 226], "to": [30, 118], "arrow": "end"},
+      {"kind": "line", "from": [119, 226], "to": [198, 226], "arrow": "end"},
+      {"kind": "line", "from": [119, 226], "to": [119, 302], "arrow": "end"},
+      {"kind": "line", "from": [119, 226], "to": [119, 148], "arrow": "end"},
+      {"kind": "line", "from": [143, 228], "to": [143, 325], "arrow": "end"},
+      {"kind": "line", "from": [95, 220], "to": [55, 175], "arrow": "end"},
+      {"kind": "dot", "centre": [119, 226], "r": 4},
+      {"kind": "label", "text": "y", "italic": true, "at": [136, 402]},
+      {"kind": "label", "text": "x", "italic": true, "at": [366, 212]},
+      {"kind": "label", "text": "z", "italic": true, "at": [18, 95]},
+      {"kind": "label", "text": "v", "at": [188, 200]},
+      {"kind": "label", "text": "E", "at": [167, 305]},
+      {"kind": "label", "text": "F", "sub": "E", "at": [80, 287]},
+      {"kind": "label", "text": "F", "sub": "B", "at": [80, 150]},
+      {"kind": "label", "text": "B", "at": [36, 165]}
+    ],
+    "angles_claimed": [],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "printed_text is empty; labels copied from the image (vectors E, B, v, F_E, F_B printed bold upright; axis letters x, y, z italic)."
+}

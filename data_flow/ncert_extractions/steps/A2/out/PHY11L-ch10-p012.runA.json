@@ -1,0 +1,84 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure_caption",
+      "text": "Table 10.5 Temperatures of the change of state and latent heats for various substances at 1 atm pressure"
+    },
+    {
+      "n": 2,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [203, 299, 1521, 655],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "The heat required during a change of state depends upon the heat of transformation and the mass of the substance undergoing a change of state. Thus, if mass m of a substance undergoes a change from one state to the other, then the quantity of heat required is given by",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [203, 918, 839, 989],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "where L is known as latent heat and is a characteristic of the substance. Its SI unit is J kg⁻¹. The value of L also depends on the pressure. Its value is usually quoted at standard atmospheric pressure. The latent heat for a solid-liquid state change is called the latent heat of fusion (Lf), and that for a liquid-gas state change is called the latent heat of vaporisation (Lv). These are often referred to as the heat of fusion and the heat of vaporisation. A plot of temperature versus heat for a quantity of water is shown in Fig. 10.12. The latent heats of some substances, their freezing and boiling points, are given in Table 10.5.",
+      "bold_terms": ["latent heat of fusion", "latent heat of vaporisation"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [203, 1526, 842, 1841],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "Fig. 10.12 Temperature versus heat for water at 1 atm pressure (not to scale)."
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Note that when heat is added (or removed) during a change of state, the temperature remains constant. Note in Fig. 10.12 that the slopes of the phase lines are not all the same, which indicate that specific heats of the various states are not equal. For water, the latent heat of fusion and vaporisation are Lf = 3.33 × 10⁵ J kg⁻¹ and Lv = 22.6 × 10⁵ J kg⁻¹, respectively. That is, 3.33 × 10⁵ J of heat is needed to melt 1 kg ice at 0 °C, and 22.6 × 10⁵ J of heat is needed to convert 1 kg water into steam at 100 °C. So, steam at 100 °C carries 22.6 × 10⁵ J kg⁻¹ more heat than water at 100 °C. This is why burns from steam are usually more serious than those from boiling water.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 10.4 When 0.15 kg of ice at 0 °C is mixed with 0.30 kg of water at 50 °C in a container, the resulting temperature is 6.7 °C. Calculate the heat of fusion of ice.\n(swater = 4186 J kg⁻¹ K⁻¹)",
+      "bold_terms": ["Example 10.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "Answer"
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [888, 1532, 1521, 1944],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "213",
+    "2024-25"
+  ],
+  "note": "Subscripts on letter symbols (L_f, L_v, s_water) have no Unicode subscript form and are written as in the text layer (Lf, Lv, swater); superscript exponents and kg⁻¹ restored from the image. The worked Answer (subscripted θ_f, θ_i, m_I s_w, and the printed 'Lf = 3.34 10⁵ J kg⁻¹.' which lacks a × sign in the image) is deferred whole as an equation block. Equation (10.13) Q = m L / L = Q/m deferred. previous_page_last_block was null although page is 12; page begins with a fresh table so no continuation."
+}

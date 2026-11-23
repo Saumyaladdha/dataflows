@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "box", "text": "Solution", "continues_from_previous": true, "bold_terms": ["Solution"], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [216, 335, 713, 410], "text": ""},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [216, 427, 994, 605], "text": ""},
+    {"n": 4, "kind": "box", "text": "The direction of the field is in the +z-direction. This is so since,", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [216, 664, 691, 713], "text": ""},
+    {"n": 6, "kind": "box", "text": "We remind you of the following cyclic property of cross-products,", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [216, 756, 562, 799], "text": ""},
+    {"n": 8, "kind": "box", "text": "Note that the field is small in magnitude.", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "In the next section, we shall use the Biot-Savart law to calculate the magnetic field due to a circular loop.", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "heading", "text": "4.5 MAGNETIC FIELD ON THE AXIS OF A CIRCULAR CURRENT LOOP"},
+    {"n": 11, "kind": "paragraph", "text": "In this section, we shall evaluate the magnetic field due to a circular coil along its axis. The evaluation entails summing up the effect of infinitesimal current elements (I dl) mentioned in the previous section. We assume that the current I is steady and that the evaluation is carried out in free space (i.e., vacuum).", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "paragraph", "text": "Fig. 4.9 depicts a circular loop carrying a steady current I. The loop is placed in the y-z plane with its centre at the origin O and has a radius R. The x-axis is the axis of the loop. We wish to calculate the magnetic field at the point P on this axis. Let x be the distance of P from the centre O of the loop.", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "Consider a conducting element dl of the loop. This is shown in Fig. 4.9. The magnitude dB of the magnetic field due to dl is given by the Biot-Savart law [Eq. 4.7(a)],", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [216, 1685, 929, 1755], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "Now r² = x² + R² . Further, any element of the loop will be perpendicular to the displacement vector from the element to the axial point. For example, the element dl in Fig. 4.9 is in the y-z plane, whereas, the displacement vector r from dl to the axial point P is in the x-y plane. Hence |dl × r|=r dl. Thus,", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [216, 1955, 929, 2047], "text": ""},
+    {"n": 17, "kind": "figure", "needs_special": true, "bbox": [967, 1112, 1490, 1555], "text": ""},
+    {"n": 18, "kind": "figure_caption", "text": "FIGURE 4.9 Magnetic field on the axis of a current carrying circular loop of radius R. Shown are the magnetic field dB (due to a line element dl ) and its components along and perpendicular to the axis.", "bold_terms": ["FIGURE 4.9"], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "115",
+    "Moving Charges and",
+    "Magnetism",
+    "EXAMPLE 4.4",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens with the Solution of Example 4.4 (the example box started on the previous page), so first block continues from previous even though previous_page_last_block is null. Equations in the solution and Eqs. (4.8), (4.9) deferred as needs_special. The y-z and x-y plane labels are missing from the text layer and were read from the image. Figure 4.9 and its caption sit in the right margin column and are placed after the main column. The reprint stamp on this page reads 'Reprint 2026-27'."
+}

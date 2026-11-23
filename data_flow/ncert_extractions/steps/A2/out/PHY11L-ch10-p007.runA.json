@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "10.6 SPECIFIC HEAT CAPACITY",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Take some water in a vessel and start heating it on a burner. Soon you will notice that bubbles begin to move upward. As the temperature is raised the motion of water particles increases till it becomes turbulent as water starts boiling. What are the factors on which the quantity of heat required to raise the temperature of a substance depend? In order to answer this question in the first step, heat a given quantity of water to raise its temperature by, say 20 °C and note the time taken. Again take the same amount of water and raise its temperature by 40 °C using the same source of heat. Note the time taken by using a stopwatch. You will find it takes about twice the time and therefore, double the quantity of heat required raising twice the temperature of same amount of water.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "In the second step, now suppose you take double the amount of water and heat it, using the same heating arrangement, to raise the temperature by 20 °C, you will find the time taken is again twice that required in the first step.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "In the third step, in place of water, now heat the same quantity of some oil, say mustard oil, and raise the temperature again by 20 °C. Now note the time by the same stopwatch. You will find the time taken will be shorter and therefore, the quantity of heat required would be less than that required by the same amount of water for the same rise in temperature.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The above observations show that the quantity of heat required to warm a given substance depends on its mass, m, the change in temperature, ∆T and the nature of substance. The change in temperature of a substance, when a given quantity of heat is absorbed or rejected by it, is characterised by a quantity called the heat capacity of that substance. We define heat capacity, S of a substance as",
+      "bold_terms": ["heat capacity"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [349, 1580, 948, 1660],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "where ∆Q is the amount of heat supplied to the substance to change its temperature from T to T + ∆T.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "You have observed that if equal amount of heat is added to equal masses of different substances, the resulting temperature changes will not be the same. It implies that every substance has a unique value for the amount of heat absorbed or given off to change the temperature of unit mass of it by one unit. This quantity is referred to as the specific heat capacity of the substance.",
+      "bold_terms": ["specific heat capacity"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "If ∆Q stands for the amount of heat absorbed or given off by a substance of mass m when it undergoes a temperature change ∆T, then the specific heat capacity, of that substance is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1025, 520, 1632, 602],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The specific heat capacity is the property of the substance which determines the change in the temperature of the substance (undergoing no phase change) when a given quantity of heat is absorbed (or given off) by it. It is defined as the amount of heat per unit mass absorbed or given off by the substance to change its temperature by one unit. It depends on the nature of the substance and its temperature. The SI unit of specific heat capacity is J kg⁻¹ K⁻¹.",
+      "bold_terms": ["specific heat capacity"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "If the amount of substance is specified in terms of moles µ, instead of mass m in kg, we can define heat capacity per mole of the substance by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [1035, 1072, 1632, 1158],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "where C is known as molar specific heat capacity of the substance. Like S, C also depends on the nature of the substance and its temperature. The SI unit of molar specific heat capacity is J mol⁻¹ K⁻¹.",
+      "bold_terms": ["molar specific heat capacity"],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "However, in connection with specific heat capacity of gases, additional conditions may be needed to define C. In this case, heat transfer can be achieved by keeping either pressure or volume constant. If the gas is held under constant pressure during the heat transfer, then it is called the molar specific heat capacity at constant pressure and is denoted by Cₚ. On the other hand, if the volume of the gas is maintained during the heat transfer, then the corresponding molar specific heat capacity is called molar specific heat capacity at constant volume and is denoted by Cᵥ. For details see Chapter 11. Table 10.3 lists measured specific heat capacity of some substances at atmospheric pressure and ordinary temperature while Table 10.4 lists molar specific heat capacities of some gases. From Table 10.3 you can note that water",
+      "continues_on_next": true,
+      "bold_terms": ["molar specific heat capacity at constant pressure", "molar specific heat capacity at constant volume"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "208",
+    "PHYSICS",
+    "2024-25"
+  ],
+  "note": "Two-column page; left column read first. Equations (10.10), (10.11), (10.12) deferred to A2S; the text layer has no content for (10.12) beyond its number. Unit exponents written as real superscripts (kg⁻¹ K⁻¹, mol⁻¹ K⁻¹) and subscripts Cₚ, Cᵥ as printed; the text layer flattens them to 'kg–1 K–1' and 'Cp'/'Cv'."
+}

@@ -1,0 +1,57 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(c) What is the height of the final image of the tower if it is formed at 25cm?",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "9.30 A Cassegrain telescope uses two mirrors as shown in Fig. 9.30. Such a telescope is built with the mirrors 20mm apart. If the radius of curvature of the large mirror is 220mm and the small mirror is 140mm, where will the final image of an object at infinity be?"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "9.31 Light incident normally on a plane mirror attached to a galvanometer coil retraces backwards as shown in Fig. 9.33. A current in the coil produces a deflection of 3.5° of the mirror. What is the displacement of the reflected spot of light on a screen placed 1.5 m away?"
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [690, 712, 1265, 990],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.33"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "9.32 Figure 9.34 shows an equiconvex lens (of refractive index 1.50) in contact with a liquid layer on top of a plane mirror. A small needle with its tip on the principal axis is moved along the axis until its inverted image is found at the position of the needle. The distance of the needle from the lens is measured to be 45.0cm. The liquid is removed and the experiment is repeated. The new distance is measured to be 30.0cm. What is the refractive index of the liquid?"
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [729, 1301, 1237, 1745],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.34"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "348",
+    "2022-23"
+  ],
+  "note": "Exercises page. Block 1 is sub-part (c) of exercise 9.29, whose stem and parts (a)-(b) are on the previous page; previous_page_last_block was null, so the continuation is judged from the page itself (it opens with '(c)'). Text layer '3.5o' written as '3.5°' per the image. Fig. 9.30 (Cassegrain telescope) referenced in 9.30 is not printed on this page."
+}

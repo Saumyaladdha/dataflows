@@ -1,0 +1,182 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "much as order(s) of magnitude larger than the coefficient of volume expansion of typical liquids.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "There is a simple relation between the coefficient of volume expansion (αᵥ) and coefficient of linear expansion (αₗ). Imagine a cube of length, l, that expands equally in all directions, when its temperature increases by ∆T. We have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [233, 478, 842, 545],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "In Equation (10.7), terms in (∆l)² and (∆l)³ have been neglected since ∆l is small compared to l. So",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [233, 652, 842, 730],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "which gives",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [233, 782, 842, 822],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "What happens by preventing the thermal expansion of a rod by fixing its ends rigidly? Clearly, the rod acquires a compressive strain due to the external forces provided by the rigid support at the ends. The corresponding stress set up in the rod is called thermal stress. For example, consider a steel rail of length 5 m and area of cross-section 40 cm² that is prevented from expanding while the temperature rises by 10 °C. The coefficient of linear expansion of steel is αₗ₍ₛₜₑₑₗ₎ = 1.2 × 10⁻⁵ K⁻¹. Thus, the compressive strain is",
+      "bold_terms": ["thermal stress"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [270, 1216, 840, 1287],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Youngs modulus of steel is Y₍ₛₜₑₑₗ₎ = 2 × 10¹¹ N m⁻². Therefore, the thermal stress developed is",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [204, 1374, 760, 1455],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "which corresponds to an external force of",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [204, 1504, 815, 1591],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "If two such steel rails, fixed at their outer ends, are in contact at their inner ends, a force of this magnitude can easily bend the rails.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Example 10.1 Show that the coefficient of area expansion, (∆A/A)/∆T, of a rectangular sheet of the solid is twice its linear expansivity, αₗ.",
+      "bold_terms": ["Example 10.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "heading",
+      "text": "Answer"
+    },
+    {
+      "n": 17,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [885, 244, 1528, 635],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "figure_caption",
+      "text": "Fig. 10.8"
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "Consider a rectangular sheet of the solid material of length a and breadth b (Fig. 10.8 ). When the temperature increases by ∆T, a increases by  ∆a = αₗ a∆T and b increases by ∆b = αₗb ∆T. From Fig. 10.8,  the increase in area",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [934, 885, 1522, 1012],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "Since αₗ ≃ 10⁻⁵ K⁻¹, from Table 10.1, the product αₗ ∆T for fractional temperature is small in comparision with 2 and may be neglected. Hence,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [912, 1160, 1522, 1240],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "box",
+      "text": "Example 10.2 A blacksmith fixes iron ring on the rim of the wooden wheel of a horse cart. The diameter of the rim and the iron ring are 5.243 m and 5.231 m, respectively at 27 °C. To what temperature should the ring be heated so as to fit the rim of the wheel?",
+      "bold_terms": ["Example 10.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 24,
+      "kind": "heading",
+      "text": "Answer"
+    },
+    {
+      "n": 25,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [885, 1605, 1522, 1915],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "THERMAL PROPERTIES OF MATTER",
+    "207",
+    "2024-25"
+  ],
+  "note": "previous_page_last_block is null, but the page plainly opens mid-sentence ('much as order(s) of magnitude larger than the...'), so first_block_continues_from_previous is true. Bboxes are in original image pixels (1825x2172). The Example 10.2 worked answer (Given, T1 = 27 °C, L_T1/L_T2 values, So, L_T2 = L_T1[1+αl(T2–T1)], 5.243 m = 5.231 m [1 + 1.20 10⁻⁵ K⁻¹ (T2–27 °C)], or T2 = 218 °C.) is deferred whole as one equation block (n=25) because its subscripted symbols (L with subscript T1/T2) cannot be written faithfully inline. Inline-fraction strain/stress/force lines are deferred as equations n=9, 11, 13. The image prints '1.20 10⁻⁵' without a × sign in Example 10.2 where the text layer shows '1.20×10–5'; left to the transcriber."
+}

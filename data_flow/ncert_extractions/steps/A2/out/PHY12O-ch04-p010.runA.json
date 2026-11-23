@@ -1,0 +1,99 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "increases, the radius of the circular path increases. So the path is a spiral one.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The whole assembly is evacuated to minimise collisions between the ions and the air molecules. A high frequency alternating voltage is applied to the dees. In the sketch shown in Fig. 4.8, positive ions or positively charged particles (e.g., protons) are released at the centre P. They move in a semi-circular path in one of the dees and arrive in the gap between the dees in a time interval T/2; where T, the period of revolution, is given by Eq. (4.6),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 638, 1166, 822],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "This frequency is called the cyclotron frequency for obvious reasons and is denoted by νc .",
+      "bold_terms": [],
+      "italic_terms": ["cyclotron frequency"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The frequency νₐ of the applied voltage is adjusted so that the polarity of the dees is reversed in the same time that it takes the ions to complete one half of the revolution. The requirement νₐ = νc is called the resonance condition. The phase of the supply is adjusted so that when the positive ions arrive at the edge of D₁, D₂ is at a lower potential and the ions are accelerated across the gap. Inside the dees the particles travel in a region free of the electric field. The increase in their kinetic energy is qV each time they cross from one dee to another (V refers to the voltage across the dees at that time). From Eq. (4.5), it is clear that the radius of their path goes on increasing each time their kinetic energy increases. The ions are repeatedly accelerated across the dees until they have the required energy to have a radius approximately that of the dees. They are then deflected by a magnetic field and leave the system via an exit slit. From Eq. (4.5) we have,",
+      "bold_terms": [],
+      "italic_terms": ["resonance condition"]
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [863, 1094, 1480, 1711],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.8 A schematic sketch of the cyclotron. There is a source of charged particles or ions at P which move in a circular fashion in the dees, D₁ and D₂, on account of a uniform perpendicular magnetic field B. An alternating voltage source accelerates these ions to high speeds. The ions are eventually ‘extracted’ at the exit port.",
+      "bold_terms": ["FIGURE 4.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1556, 836, 1642],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "where R is the radius of the trajectory at exit, and equals the radius of a dee.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "Hence, the kinetic energy of the ions is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [214, 1776, 836, 1862],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "The operation of the cyclotron is based on the fact that the time for one revolution of an ion is independent of its speed or radius of its orbit. The cyclotron is used to bombard nuclei with energetic particles, so accelerated by it, and study",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "141",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page visibly opens mid-sentence ('increases, the radius ...'), so first block is marked as continuing. Fig. 4.8 and its caption sit in the right column beside block 5; they are placed after block 5 so the page's final block is the left-column paragraph that runs onto the next page. Subscript a written as 'ₐ'; subscript c in 'νc' has no Unicode subscript form and is left as plain 'c'. Bbox values are in original 1700x2205 image pixels."
+}

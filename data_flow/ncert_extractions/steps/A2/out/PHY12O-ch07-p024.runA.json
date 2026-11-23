@@ -1,0 +1,96 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 288, 1540, 337],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The current i (= −dq/dt) is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [576, 442, 1540, 488],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "where iₘ = ω₀qₘ",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Let us now try to visualise how this oscillation takes place in the circuit.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Figure 7.19(a) shows a capacitor with initial charge qₘ connected to an ideal inductor. The electrical energy stored in the charged capacitor is",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [533, 698, 682, 780],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": ". Since, there is no current in the circuit, energy in the inductor is zero. Thus, the total energy of LC circuit is,",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [580, 830, 792, 916],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [212, 984, 1517, 1404],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 7.19 The oscillations in an LC circuit are analogous to the oscillation of a block at the end of a spring. The figure depicts one-half of a cycle."
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "At t = 0, the switch is closed and the capacitor starts to discharge [Fig. 7.19(b)]. As  the current increases, it sets up a magnetic field in the inductor and thereby, some energy gets stored in the inductor in the form of magnetic energy: U_B = (1/2) Li². As the current reaches its maximum value iₘ, (at t = T/4) as in Fig. 7.19(c), all the energy is stored in the magnetic field: U_B = (1/2) Liₘ². You can easily check that the maximum electrical energy equals the maximum magnetic energy. The capacitor now has no charge and hence no energy. The current now starts charging the  capacitor, as in Fig. 7.19(d). This process continues till the capacitor is fully charged (at t = T/2) [Fig. 7.19(e)]. But it is charged with a polarity opposite to its initial state in Fig. 7.19(a). The whole process just described will now repeat itself till the system reverts to its original state. Thus, the energy in the system oscillates between the capacitor and the inductor.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "256",
+    "2022-23"
+  ],
+  "note": "Page opens with display equation (7.43); previous_page_last_block is null so continuation from page 23 cannot be judged (likely continues a sentence ending before the equation). The inline fraction U_E = (1/2) q_m^2/C inside the 'Figure 7.19(a)...' sentence is deferred as equation block n=7, splitting that sentence into blocks n=6 and n=8. U_B written with underscore because Unicode has no subscript B. Figure 7.19 bold label 'FIGURE 7.19' and italic 'LC' are in the caption."
+}

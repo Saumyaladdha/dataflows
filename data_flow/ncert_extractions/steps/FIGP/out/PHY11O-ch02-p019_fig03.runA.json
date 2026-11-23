@@ -1,0 +1,34 @@
+{
+  "spec": {
+    "title": "Parallax: distant object O seen from A and B, 100 m apart, with angle theta at C and B",
+    "width": 245,
+    "height": 490,
+    "draw": [
+      {"kind": "line", "from": [32, 32], "to": [230, 32]},
+      {"kind": "line", "from": [32, 32], "to": [32, 328]},
+      {"kind": "line", "from": [32, 328], "to": [230, 32]},
+      {"kind": "line", "from": [32, 328], "to": [32, 480], "dashed": true, "arrow": "end"},
+      {"kind": "line", "from": [230, 32], "to": [230, 480], "dashed": true, "arrow": "end"},
+      {"kind": "angle", "vertex": [32, 328], "r": 18, "from_deg": 270, "to_deg": 303.78},
+      {"kind": "angle", "vertex": [230, 32], "r": 18, "from_deg": 90, "to_deg": 123.78},
+      {"kind": "line", "from": [100, 14], "to": [40, 14], "arrow": "end"},
+      {"kind": "line", "from": [162, 14], "to": [222, 14], "arrow": "end"},
+      {"kind": "label", "text": "Distant object", "at": [135, 470]},
+      {"kind": "label", "text": "O", "at": [135, 446]},
+      {"kind": "label", "text": "C", "at": [14, 322]},
+      {"kind": "label", "text": "θ", "at": [42, 290]},
+      {"kind": "label", "text": "θ", "at": [218, 78]},
+      {"kind": "label", "text": "A", "at": [32, 14]},
+      {"kind": "label", "text": "B", "at": [230, 14]},
+      {"kind": "label", "text": "100 m", "at": [131, 14]}
+    ],
+    "angles_claimed": [
+      {"degrees": 33.78, "vertex": [32, 328], "ray_to": [230, 32], "measured_from": [32, 32]},
+      {"degrees": 33.78, "vertex": [230, 32], "ray_to": [32, 328], "measured_from": [230, 480]}
+    ],
+    "netlist": []
+  },
+  "out_of_scope": false,
+  "unreadable": [],
+  "note": "Geometry follows the printed figure (AB 198 units, AC 296 units), so the angle drawn at C and at B is about 33.8 degrees. The worked answer below the figure gives theta = 40 degrees, which the print does not draw to scale. printed_text was empty; all labels are copied from the image."
+}

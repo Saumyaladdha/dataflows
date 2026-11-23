@@ -1,0 +1,97 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "magnetic poles repel and unlike ones attract; and cutting a bar magnet in two leads to two smaller magnets. Magnetic poles cannot be isolated.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "2. When a bar magnet of dipole moment m is placed in a uniform magnetic field B,\n(a) the force on it is zero,\n(b) the torque on it is m × B,\n(c) its potential energy is –m·B, where we choose the zero of energy at the orientation when m is perpendicular to B.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "3. Consider a bar magnet of size l and magnetic moment m, at a distance r from its mid-point, where r >>l, the magnetic field B due to this bar is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [630, 655, 1000, 820],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "4. Gauss’s law for magnetism states that the net magnetic flux through any closed surface is zero",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [630, 905, 940, 1000],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "5. Consider a material placed in an external magnetic field B₀. The magnetic intensity is defined as,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [630, 1065, 740, 1145],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "The magnetisation M of the material is its dipole moment per unit volume.\nThe magnetic field B in the material is,\nB = μ₀ (H + M)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "6. For a linear material M = χ H. So that B = μ H and χ is called the magnetic susceptibility of the material. The three quantities, χ, the relative magnetic permeability μᵣ, and the magnetic permeability μ are related as follows:\nμ = μ₀ μᵣ\nμᵣ = 1+ χ",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "7. Magnetic materials are broadly classified as: diamagnetic, paramagnetic, and ferromagnetic. For diamagnetic materials χ is negative and small and for paramagnetic materials it is positive and small. Ferromagnetic materials have large χ.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "8. Substances, which at room temperature, retain their ferromagnetic property for a long period of time are called permanent magnets.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "150",
+    "Reprint 2026-27"
+  ],
+  "note": "Page is the continuation of the chapter Summary box (items 1 tail to 8); it opens mid-sentence of item 1, so first block continues although previous_page_last_block was null. Each summary item is its own box block; the displayed equations (B along axis/equator, Gauss's law sum, H = B0/mu0) are deferred as needs_special. Text layer renders mu/chi as m/c and m·B as m.B; image symbols were used. Bold single letters (m, B, H, M, S) are vector notation and italic r, l are scalars, so no bold/italic terms recorded."
+}

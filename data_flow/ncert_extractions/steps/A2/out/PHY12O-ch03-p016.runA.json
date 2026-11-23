@@ -1,0 +1,36 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "Consider two resistors R₁ and R₂ in series. The charge which leaves R₁ must be entering R₂. Since current measures the rate of flow of charge, this means that the same current I flows through R₁ and R₂. By Ohm’s law:", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "Potential difference across R₁ = V₁ = I R₁, and\nPotential difference across R₂ = V₂ = I R₂.", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "The potential difference V across the combination is V₁+V₂. Hence,", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [578, 555, 1535, 592], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "This is as if the combination had an equivalent resistance Req, which by Ohm’s law is", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [578, 680, 1535, 760], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "If we had three resistors connected in series, then similarly", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [578, 805, 1535, 847], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "This obviously can be extended to a series combination of any number n of resistors R₁, R₂ ....., Rₙ. The equivalent resistance Req is", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [578, 928, 1535, 972], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "Consider now the parallel combination of two resistors (Fig. 3.15). The charge that flows in at A from the left flows out partly through R₁ and partly through R₂. The currents I, I₁, I₂ shown in the figure are the rates of flow of charge at the points indicated. Hence,", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [578, 1120, 1535, 1164], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "The potential difference between A and B is given by the Ohm’s law applied to R₁", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [578, 1236, 1535, 1280], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "Also, Ohm’s law applied to R₂ gives", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [578, 1316, 1535, 1362], "text": ""},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [578, 1380, 1535, 1472], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "If the combination was replaced by an equivalent resistance Req, we would have, by Ohm’s law", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [578, 1560, 1535, 1648], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "Hence,", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [578, 1692, 1535, 1780], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "We can easily see how this extends to three resistors in parallel (Fig. 3.16).", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "figure", "needs_special": true, "bbox": [748, 1835, 1262, 2004], "text": ""},
+    {"n": 24, "kind": "figure_caption", "text": "FIGURE 3.16 Parallel combination of three resistors R₁, R₂ and R₃.", "continues_on_next": false}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "108",
+    "2022-23"
+  ],
+  "note": "Equations (3.36)-(3.45) deferred to the special transcriber. R_eq is printed with an italic subscript 'eq'; Unicode has no subscript q, so it is written as 'Req' (as in the text layer). previous_page_last_block was null although this is page 16; the page opens with a fresh indented paragraph, so no continuation."
+}

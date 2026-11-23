@@ -1,0 +1,59 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 10.1\n(a) When monochromatic light is incident on a surface separating two media, the reflected and refracted light both have the same frequency as the incident frequency. Explain why?\n(b) When light travels from a rarer to a denser medium, the speed decreases. Does the reduction in speed imply a reduction in the energy carried by the light wave?\n(c) In the wave picture of light, intensity of light is determined by the square of the amplitude of the wave. What determines the intensity of light in the photon picture of light.\nSolution\n(a) Reflection and refraction arise through interaction of incident light with the atomic constituents of matter. Atoms may be viewed as oscillators, which take up the frequency of the external agency (light) causing forced oscillations. The frequency of light emitted by a charged oscillator equals its frequency of oscillation. Thus, the frequency of scattered light equals the frequency of incident light.\n(b) No. Energy carried by a wave depends on the amplitude of the wave, not on the speed of wave propagation.\n(c) For a given frequency, intensity of light in the photon picture is determined by the number of photons crossing an unit area per unit time.",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 10.1", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [133, 1124, 788, 1539],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 10.8 (a) Two needles oscillating in phase in water represent two coherent sources. (b) The pattern of displacement of water molecules at an instant on the surface of water showing nodal N (no displacement) and antinodal A (maximum displacement) lines."
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "10.4 COHERENT AND INCOHERENT ADDITION OF WAVES"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "In this section we will discuss the interference pattern produced by the superposition of two waves. You may recall that we had discussed the superposition principle in Chapter 14 of your Class XI textbook. Indeed the entire field of interference is based on the superposition principle according to which at a particular point in the medium, the resultant displacement produced by a number of waves is the vector sum of the displacements produced by each of the waves.",
+      "bold_terms": [],
+      "italic_terms": ["superposition principle", "at a particular point in the medium, the resultant displacement produced by a number of waves is the vector sum of the displacements produced by each of the waves"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Consider two needles S₁ and S₂ moving periodically up and down in an identical fashion in a trough of water [Fig. 10.8(a)]. They produce two water waves, and at a particular point, the phase difference between the displacements produced by each of the waves does not change with time; when this happens the two sources are said to be coherent. Figure 10.8(b) shows the position of crests (solid circles) and troughs (dashed circles) at a given instant of time. Consider a point P for which",
+      "bold_terms": [],
+      "italic_terms": ["coherent"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 2005, 660, 2052],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "262",
+    "EXAMPLE 10.1",
+    "Reprint 2026-27"
+  ],
+  "note": "Example 10.1 box (question and solution) kept as one box block; the vertical side tab 'EXAMPLE 10.1' is furniture and listed as removed. Figure 10.8 panel labels (a)/(b) and the N/A/d labels belong to the deferred figure. The page ends with the displayed equation S₁ P = S₂ P (deferred), which completes the sentence 'Consider a point P for which'; its equation number, if any, is not printed on this page. The line-break hyphen in 'displace-ments' was joined to 'displacements'."
+}

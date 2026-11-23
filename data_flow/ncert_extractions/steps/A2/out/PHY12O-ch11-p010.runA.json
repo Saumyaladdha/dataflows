@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "• In Einstein’s picture, the basic elementary process involved in photoelectric effect is the absorption of a light quantum by an electron. This process is instantaneous. Thus, whatever may be the intensity i.e., the number of quanta of radiation per unit area per unit time, photoelectric emission is instantaneous. Low intensity does not mean delay in emission, since the basic elementary process is the same. Intensity only determines how many electrons are able to participate in the elementary process (absorption of a light quantum by a single electron) and, therefore, the photoelectric current.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Using Eq. (11.1), the photoelectric equation, Eq. (11.2), can be written as",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [218, 698, 1183, 840],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "This is an important result. It predicts that the V₀ versus ν curve is a straight line with slope = (h/e), independent of the nature of the material. During 1906-1916, Millikan performed a series of experiments on photoelectric effect, aimed at disproving Einstein’s photoelectric equation. He measured the slope of the straight line obtained for sodium, similar to that shown in Fig. 11.5. Using the known value of e, he determined the value of Planck’s constant h. This value was close to the value of Planck’s contant (= 6.626 × 10⁻³⁴J s) determined in an entirely different context. In this way, in 1916, Millikan proved the validity of Einstein’s photoelectric equation, instead of disproving it.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The successful explanation of photoelectric effect using the hypothesis of light quanta and the experimental determination of values of h and φ₀, in agreement with values obtained from other experiments, led to the acceptance of Einstein’s picture of photoelectric effect. Millikan verified photoelectric equation with great precision, for a number of alkali metals over a wide range of radiation frequencies.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "11.7 PARTICLE NATURE OF LIGHT: THE PHOTON"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Photoelectric effect thus gave evidence to the strange fact that light in interaction with matter behaved as if it was made of quanta or packets of energy, each of energy h ν.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Is the light quantum of energy to be associated with a particle? Einstein arrived at the important result, that the light quantum can also be associated with momentum (h ν/c). A definite value of energy as well as momentum is a strong sign that the light quantum can be associated with a particle. This particle was later named photon. The particle-like behaviour of light was further confirmed, in 1924, by the experiment of A.H. Compton (1892-1962) on scattering of X-rays from electrons. In 1921, Einstein was awarded the Nobel Prize in Physics for his contribution to theoretical physics and the photoelectric effect. In 1923, Millikan was awarded the Nobel Prize in physics for his work on the elementary charge of electricity and on the photoelectric effect.",
+      "bold_terms": [],
+      "italic_terms": ["photon"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "We can summarise the photon picture of electromagnetic radiation as follows:",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Dual Nature of Radiation",
+    "and Matter",
+    "395",
+    "2022-23"
+  ],
+  "note": "Page opens with a bullet item that is likely a further point of a bulleted list begun on the previous page (previous_page_last_block was null), but the item itself starts a fresh sentence, so no mid-sentence continuation. Page ends with a complete sentence 'We can summarise ... as follows:' introducing a list that begins on the next page. Displayed equation (11.4) pair (e V₀ = h ν – φ₀; for ν ≥ ν₀ / V₀ = (h/e)ν – φ₀/e) deferred to A2S. Text layer '10–34' restored as superscript 10⁻³⁴ per image; 'contant' is the page's own misprint, kept. Reprint stamp on this page is 2022-23."
+}

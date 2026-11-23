@@ -1,0 +1,87 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The summation of elements dl over the loop yields 2πR, the circumference of the loop. Thus, the magnetic field at P due to entire circular loop is",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [584, 430, 1533, 518],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "As a special case of the above result, we may obtain the field at the centre of the loop. Here x = 0, and we obtain,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [584, 606, 1533, 675],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The magnetic field lines due to a circular wire form closed loops and are shown in Fig. 4.12. The direction of the magnetic field is given by (another) right-hand thumb rule stated below:",
+      "bold_terms": [],
+      "italic_terms": ["right-hand thumb rule"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Curl the palm of your right hand around the circular wire with the fingers pointing in the direction of the current. The right-hand thumb gives the direction of the magnetic field.",
+      "bold_terms": [],
+      "italic_terms": ["Curl the palm of your right hand around the circular wire with the fingers pointing in the direction of the current. The right-hand thumb gives the direction of the magnetic field."]
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [871, 898, 1207, 1295],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.12 The magnetic field lines for a current loop. The direction of the field is given by the right-hand thumb rule described in the text. The upper side of the loop may be thought of as the north pole and the lower side as the south pole of a magnet."
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "Example 4.6 A straight wire carrying a current of 12 A is bent into a semi-circular arc of radius 2.0 cm as shown in Fig. 4.13(a). Consider the magnetic field B at the centre of the arc. (a) What is the magnetic field due to the straight segments? (b) In what way the contribution to B from the semicircle differs from that of a circular loop and in what way does it resemble? (c) Would your answer be different if the wire were bent into a semi-circular arc of the same radius but in the opposite way as shown in Fig. 4.13(b)?",
+      "bold_terms": ["Example 4.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [673, 1764, 1411, 2010],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.13"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "146",
+    "EXAMPLE 4.6",
+    "2022-23"
+  ],
+  "note": "Equations (4.15) and (4.16) and Figures 4.12 and 4.13 deferred to the special transcriber. Figure 4.13 (two semicircular wire arcs, panels (a) and (b)) sits inside the Example 4.6 box; its label is given as its own caption block. The vertical 'EXAMPLE 4.6' side tab is running furniture."
+}

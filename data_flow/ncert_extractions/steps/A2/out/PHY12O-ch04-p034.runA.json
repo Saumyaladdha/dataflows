@@ -1,0 +1,131 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "arrangement is schematically shown in Fig. 4.25. The scale of this ammeter is calibrated and then graduated to read off the current value with ease. We define the current sensitivity of the galvanometer as the deflection per unit current. From Eq. (4.38) this current sensitivity is,",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["current sensitivity of the galvanometer as the deflection per unit current"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 457, 1169, 535],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "A convenient way for the manufacturer  to increase the sensitivity is to increase the number of turns N. We choose galvanometers having sensitivities of value, required by our experiment.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1186, 314, 1472, 651],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.25 Conversion of a galvanometer (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel."
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The galvanometer can also be used as a voltmeter to measure the voltage across a given section of the circuit. For this it must be connected in parallel with that section of the circuit. Further, it must draw a very small current, otherwise the voltage measurement will disturb the original set up by an amount which is very large. Usually we like to keep the disturbance due to the measuring device below one per cent.  To ensure this, a large resistance R is connected in series with the galvanometer. This arrangement is schematically depicted in Fig.4.26. Note that the resistance of the voltmeter is now,",
+      "bold_terms": [],
+      "italic_terms": ["in parallel", "in series"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 975, 474, 1020],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1158, 998, 1483, 1290],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.26 Conversion of a galvanometer (G) to a voltmeter by the introduction of a resistance R of large value in series."
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "The scale of the voltmeter is calibrated to read off the voltage value with ease. We define the voltage sensitivity as the deflection per unit voltage. From Eq. (4.38),",
+      "bold_terms": [],
+      "italic_terms": ["voltage sensitivity as the deflection per unit voltage"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1146, 1169, 1224],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "An interesting point to note is that increasing the current sensitivity may not necessarily increase the voltage sensitivity. Let us take Eq. (4.39) which provides a measure of current sensitivity. If N → 2N, i.e., we double the number of turns, then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1391, 353, 1461],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Thus, the current sensitivity doubles. However, the resistance of the galvanometer is also likely to double, since it is proportional to the length of the wire. In Eq. (4.40), N →2N, and R →2R, thus the voltage sensitivity,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [209, 1599, 342, 1665],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "remains unchanged. So in general, the modification needed for conversion of a galvanometer to an ammeter  will be different from what is needed for converting it into a voltmeter.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "Example 4.13 In the circuit (Fig. 4.27) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance RG = 60.00 Ω; (b) is a galvanometer described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?",
+      "continues_on_next": true,
+      "bold_terms": ["Example 4.13"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Moving Charges and",
+    "Magnetism",
+    "165",
+    "EXAMPLE 4.13",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although this is page 34 of the chapter; the page plainly opens mid-sentence ('arrangement is schematically shown in Fig. 4.25'), so first block is marked as continuing. In the Example 4.13 box, 'RG' is printed as R with subscript G; Unicode has no subscript capital G, so it is kept as 'RG' from the text layer. The box ends with the question only; its Solution is expected on the next page, so it is marked as continuing. The inline relation 'R_G + R ≃ R : large' is deferred as an equation because the text layer garbles '≃' as ';'. The vertical 'EXAMPLE 4.13' side tab is removed as margin furniture."
+}

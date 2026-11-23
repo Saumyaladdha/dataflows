@@ -1,0 +1,319 @@
+{
+ "spec": {
+  "title": "Torricelli's law: open tank with a side spout at depth h below the free surface",
+  "width": 440,
+  "height": 535,
+  "draw": [
+   {
+    "kind": "label",
+    "text": "v",
+    "sub": "2",
+    "italic": true,
+    "at": [
+     167,
+     490
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "=",
+    "at": [
+     197,
+     490
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "A",
+    "sub": "1",
+    "italic": true,
+    "at": [
+     240,
+     505
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     220,
+     489
+    ],
+    "to": [
+     265,
+     489
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "A",
+    "sub": "2",
+    "italic": true,
+    "at": [
+     240,
+     470
+    ]
+   },
+   {
+    "kind": "label",
+    "text": "v",
+    "sub": "1",
+    "italic": true,
+    "at": [
+     287,
+     489
+    ]
+   },
+   {
+    "kind": "polygon",
+    "points": [
+     [
+      10,
+      8
+     ],
+     [
+      10,
+      425
+     ],
+     [
+      295,
+      425
+     ],
+     [
+      295,
+      209
+     ],
+     [
+      335,
+      209
+     ],
+     [
+      335,
+      198
+     ],
+     [
+      280,
+      198
+     ],
+     [
+      280,
+      411
+     ],
+     [
+      24,
+      411
+     ],
+     [
+      24,
+      28
+     ],
+     [
+      280,
+      28
+     ],
+     [
+      280,
+      185
+     ],
+     [
+      335,
+      185
+     ],
+     [
+      335,
+      175
+     ],
+     [
+      295,
+      175
+     ],
+     [
+      295,
+      8
+     ]
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     24,
+     365
+    ],
+    "to": [
+     280,
+     365
+    ]
+   },
+   {
+    "kind": "circle",
+    "centre": [
+     48,
+     383
+    ],
+    "r": 13
+   },
+   {
+    "kind": "label",
+    "text": "A",
+    "sub": "2",
+    "italic": true,
+    "at": [
+     332,
+     392
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     318,
+     387
+    ],
+    "to": [
+     255,
+     364
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     152,
+     363
+    ],
+    "to": [
+     152,
+     220
+    ],
+    "arrow": "start"
+   },
+   {
+    "kind": "line",
+    "from": [
+     152,
+     170
+    ],
+    "to": [
+     152,
+     35
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     215,
+     363
+    ],
+    "to": [
+     215,
+     292
+    ],
+    "arrow": "start"
+   },
+   {
+    "kind": "line",
+    "from": [
+     215,
+     250
+    ],
+    "to": [
+     215,
+     191
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     200,
+     190
+    ],
+    "to": [
+     232,
+     190
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     215,
+     189
+    ],
+    "to": [
+     215,
+     125
+    ],
+    "arrow": "start"
+   },
+   {
+    "kind": "line",
+    "from": [
+     215,
+     82
+    ],
+    "to": [
+     215,
+     35
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "circle",
+    "centre": [
+     255,
+     215
+    ],
+    "r": 13
+   },
+   {
+    "kind": "label",
+    "text": "A",
+    "sub": "1",
+    "italic": true,
+    "at": [
+     370,
+     240
+    ]
+   },
+   {
+    "kind": "line",
+    "from": [
+     360,
+     233
+    ],
+    "to": [
+     318,
+     200
+    ],
+    "arrow": "end"
+   },
+   {
+    "kind": "line",
+    "from": [
+     340,
+     188
+    ],
+    "to": [
+     395,
+     188
+    ],
+    "arrow": "end",
+    "width": 3
+   },
+   {
+    "kind": "label",
+    "text": "v",
+    "sub": "1",
+    "italic": true,
+    "at": [
+     415,
+     188
+    ]
+   }
+  ],
+  "angles_claimed": [],
+  "netlist": []
+ },
+ "out_of_scope": false,
+ "unreadable": [],
+ "note": "Labels P2 = P, Pa, h, y1, y2 and the circled digits 1 and 2 are outlined art in the PDF (not in the text layer; check reported 'labels the print does not have: P2, P, y2, h, y1, Pa'), so they are dropped as labels; the print's own geometry carries them. Container walls drawn as one outline polygon (grey wall fill and blue water wash not reproduced). Equation v2 = (A1/A2) v1 above the tank drawn as labels."
+}

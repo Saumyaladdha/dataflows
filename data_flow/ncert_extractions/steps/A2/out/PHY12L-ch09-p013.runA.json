@@ -1,0 +1,172 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        292,
+        421,
+        469
+      ],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        122,
+        490,
+        820,
+        565
+      ],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        580,
+        820,
+        655
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "Similarly,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        690,
+        820,
+        740
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        122,
+        745,
+        820,
+        826
+      ],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        852,
+        292,
+        1443,
+        618
+      ],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.15 Refraction at a spherical surface separating two media."
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Now, by Snell’s law\nn₁ sin i = n₂ sin r\nor for small angles\nn₁i = n₂r\nSubstituting i and r from Eqs. (9.13) and (9.14), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        1012,
+        1129,
+        1081
+      ],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Here, OM, MI and MC represent magnitudes of distances. Applying the Cartesian sign convention,\nOM = –u, MI = +v, MC = +R\nSubstituting these in Eq. (9.15), we get",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        1251,
+        1129,
+        1326
+      ],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Equation (9.16) gives us a relation between object and image distance in terms of refractive index of the medium and the radius of curvature of the curved spherical surface. It holds for any curved spherical surface.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "Example 9.5 Light from a point source in air falls on a spherical glass surface (n = 1.5 and radius of curvature = 20 cm). The distance of the light source from the glass surface is 100 cm. At what position the image is formed?\nSolution\nWe use the relation given by Eq. (9.16). Here\nu = – 100 cm, v = ?, R = + 20 cm, n₁ = 1, and n₂ = 1.5.\nWe then have",
+      "bold_terms": [
+        "Example 9.5",
+        "Solution"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        1816,
+        367,
+        1880
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "box",
+      "text": "or v = +100 cm\nThe image is formed at a distance of 100 cm from the glass surface, in the direction of incident light.",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "233",
+    "EXAMPLE 9.5",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block was null although this is page 13; the page opens with a display equation (tan ∠NCM = MN/MC) mid-derivation, judged not a mid-sentence continuation. The text layer garbles ∠ as 'Ð' and Δ as 'D'. The sentence line 'Now, for ΔNOC, i is the exterior angle. Therefore, i = ∠NOM + ∠NCM' is deferred whole as an equation block (n=2) so the Δ/∠ symbols are transcribed faithfully rather than copied as D/Ð; likewise r = ∠NCM – ∠NIM (n=5). Example 9.5 box split around its display equation (n=14, n=16). The vertical 'EXAMPLE 9.5' side tab is removed as furniture."
+}

@@ -1,0 +1,76 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "11. In a refrigerator or a heat pump, the system extracts heat Q₂ from the cold reservoir and releases Q₁ amount of heat to the hot reservoir, with work W done on the system.  The co-efficient of performance of a refrigerator is given by",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [777, 370, 996, 446],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "list",
+      "text": "12. The second law of thermodynamics disallows some processes consistent with the First Law of Thermodynamics. It states\nKelvin-Planck statement\nNo process is possible whose sole result is the absorption of heat from a reservoir and complete conversion of the heat into work.\nClausius statement\nNo process is possible whose sole result is the transfer of heat from a colder object to a hotter object.\nPut simply, the Second Law implies that no heat engine can have efficiency η equal to 1 or no refrigerator can have co-efficient of performance α equal to infinity.",
+      "bold_terms": [],
+      "italic_terms": ["Kelvin-Planck statement", "Clausius statement"]
+    },
+    {
+      "n": 4,
+      "kind": "list",
+      "text": "13. A process is reversible if it can be reversed such that both the system and the surroundings return to their original states, with no other change anywhere else in the universe. Spontaneous processes of nature are irreversible. The idealised reversible process is a quasi-static process with no dissipative factors such as friction, viscosity, etc.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "list",
+      "text": "14. Carnot engine is a reversible engine operating between two temperatures T₁ (source) and T₂ (sink). The Carnot cycle consists of two isothermal processes connected by two adiabatic processes. The efficiency of a Carnot engine is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [427, 1136, 925, 1212],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "No engine operating between two temperatures can have efficiency greater than that of the Carnot engine.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "list",
+      "text": "15. If Q > 0, heat is added to the system\nIf Q < 0, heat is removed to the system\nIf W > 0, Work is done by the system\nIf W < 0, Work is done on the system",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [302, 1561, 1460, 1978],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "320",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Page is the continuation of the chapter's shaded Summary box (points 11-15), so the page starts mid-box even though previous_page_last_block was not supplied; point 11 itself starts a new numbered item. The summary-quantities table at the bottom (Quantity/Symbol/Dimensions/Unit/Remark) appears to continue on the next page, hence last_block_continues_on_next true. Two display equations (alpha = Q2/W = Q2/(Q1-Q2); eta = 1 - T2/T1 (Carnot engine)) and the table are deferred to the special transcriber. Printed misprints kept as-is ('heat is removed to the system')."
+}

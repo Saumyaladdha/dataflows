@@ -1,0 +1,32 @@
+{
+  "kind": "table",
+  "header": [],
+  "rows": [
+    [
+      "$e = 1.6\\times10^{-19}$C",
+      "$N = 6.023\\times10^{23}$ per mole"
+    ],
+    [
+      "$1/(4\\pi\\varepsilon_0) = 9\\times10^{9}$ N m$^{2}$/C$^{2}$",
+      "$k = 1.381\\times10^{-23}$J K$^{-1}$"
+    ],
+    [
+      "1 MeV = $1.6\\times10^{-13}$J",
+      "1 u = 931.5 MeV/$c^{2}$"
+    ],
+    [
+      "1 year = $3.154\\times10^{7}$ s",
+      ""
+    ],
+    [
+      "$m_{\\mathrm{H}}$ = 1.007825 u",
+      "$m_{\\mathrm{n}}$ = 1.008665 u"
+    ],
+    [
+      "$m({}^{4}_{2}\\mathrm{He})$ = 4.002603 u",
+      "$m_{\\mathrm{e}}$ = 0.000548 u"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Data-constants table printed without a header row, so header is empty; laid out as two columns of 'quantity = value' entries, each cell copied whole with the '=' as printed and math in inline LaTeX. Row 4 right cell is empty (nothing printed there). The intro line 'You may find the following data useful in solving the exercises:', the EXERCISES heading, the running header and exercise 13.1 lie outside target_box_in_crop and were excluded."
+}

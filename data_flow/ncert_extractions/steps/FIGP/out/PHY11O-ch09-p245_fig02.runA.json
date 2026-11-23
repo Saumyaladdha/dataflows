@@ -1,0 +1,23 @@
+{"spec": {"title": "A beam of length l bent by a load W hung from its middle, depth d, sag delta", "width": 540, "height": 300, "draw": [
+{"kind": "line", "from": [42, 288], "to": [42, 248]},
+{"kind": "line", "from": [468, 288], "to": [468, 248]},
+{"kind": "line", "from": [42, 265], "to": [240, 265], "arrow": "start"},
+{"kind": "line", "from": [270, 265], "to": [468, 265], "arrow": "end"},
+{"kind": "label", "text": "ℓ", "italic": true, "at": [255, 265]},
+{"kind": "line", "from": [12, 250], "to": [500, 250], "dashed": true},
+{"kind": "line", "from": [12, 192], "to": [500, 192], "dashed": true},
+{"kind": "line", "from": [12, 250], "to": [12, 192], "dashed": true},
+{"kind": "line", "from": [500, 250], "to": [500, 192], "dashed": true},
+{"kind": "curve", "points": [[42, 248], [150, 207], [255, 186], [360, 207], [468, 248]]},
+{"kind": "curve", "points": [[12, 205], [130, 140], [255, 105], [380, 140], [500, 205]]},
+{"kind": "line", "from": [42, 248], "to": [12, 205]},
+{"kind": "line", "from": [468, 248], "to": [500, 205]},
+{"kind": "dot", "centre": [255, 222], "r": 3},
+{"kind": "dot", "centre": [255, 155], "r": 3},
+{"kind": "line", "from": [255, 162], "to": [255, 215], "arrow": "both"},
+{"kind": "label", "text": "δ", "italic": true, "at": [272, 200]},
+{"kind": "label", "text": "d", "at": [522, 218]},
+{"kind": "line", "from": [255, 105], "to": [255, 70]},
+{"kind": "block", "centre": [255, 40], "w": 78, "h": 60},
+{"kind": "label", "text": "W", "at": [320, 30]}
+], "angles_claimed": [], "netlist": []}, "out_of_scope": false, "unreadable": [], "note": "printed_text is empty (no text layer in the box); labels l, delta, d, W are drawn as seen in the image. The weight block is tinted light blue in print; drawn as a plain outlined block since colour carries no meaning."}

@@ -1,0 +1,56 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "5. There exists a perfect diamagnet, namely, a superconductor. This is a metal at very low temperatures. In this case χ = –1, µᵣ = 0, µ = 0. The external magnetic field is totally expelled. Interestingly, this material is also a perfect conductor. However, there exists no classical theory which ties these two properties together. A quantum-mechanical theory by Bardeen, Cooper, and Schrieffer (BCS theory) explains these effects. The BCS theory was proposed in1957 and was eventually recognised by a Nobel Prize in physics in 1970.\n6. Diamagnetism is universal. It is present in all materials. But it is weak and hard to detect if the substance is para- or ferromagnetic.\n7. We have classified materials as diamagnetic, paramagnetic, and ferromagnetic. However, there exist additional types of magnetic material such as ferrimagnetic, anti-ferromagnetic, spin glass, etc. with properties which are exotic and mysterious.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["a perfect diamagnet"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "EXERCISES"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "5.1 A short bar magnet placed with its axis at 30° with a uniform external magnetic field of 0.25 T experiences a torque of magnitude equal to 4.5 × 10⁻² J. What is the magnitude of magnetic moment of the magnet?"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "5.2 A short bar magnet of magnetic moment m = 0.32 JT⁻¹ is placed in a uniform magnetic field of 0.15 T. If the bar is free to rotate in the plane of the field, which orientation would correspond to its (a) stable, and (b) unstable equilibrium? What is the potential energy of the magnet in each case?"
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "5.3 A closely wound solenoid of 800 turns and area of cross section 2.5 × 10⁻⁴ m² carries a current of 3.0 A. Explain the sense in which the solenoid acts like a bar magnet. What is its associated magnetic moment?"
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "5.4 If the solenoid in Exercise 5.5 is free to turn about the vertical direction and a uniform horizontal magnetic field of 0.25 T is applied, what is the magnitude of torque on the solenoid when its axis makes an angle of 30° with the direction of applied field?"
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "5.5 A bar magnet of magnetic moment 1.5 J T⁻¹ lies aligned with the direction of a uniform magnetic field of 0.22 T.\n(a) What is the amount of work required by an external torque to turn the magnet so as to align its magnetic moment: (i) normal to the field direction, (ii) opposite to the field direction?\n(b) What is the torque on the magnet in cases (i) and (ii)?"
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "5.6 A closely wound solenoid of 2000 turns and area of cross-section 1.6 × 10⁻⁴ m², carrying a current of 4.0 A, is suspended through its centre allowing it to turn in a horizontal plane.",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "152",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-box: items 5-7 of the shaded points box begun on the previous page (previous_page_last_block is null, so continuation judged from the item numbering starting at 5). 'in1957' kept without space as printed. Exercise 5.6 states only the setup with no question on this page, so it is marked as continuing on the next page. Exercise 5.4 refers to 'Exercise 5.5' as printed. Watermark '(c) NCERT not to be republished' ignored."
+}

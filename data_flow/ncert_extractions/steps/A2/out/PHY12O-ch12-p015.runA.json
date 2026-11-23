@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure_caption",
+      "text": "Fig. 12.8. The principal quantum number n labels the stationary states in the ascending order of energy. In this diagram, the highest energy state corresponds to n =∞ in Eq, (12.19) and has an energy of 0 eV. This is the energy of the atom when the electron is completely removed (r = ∞) from the nucleus and is at rest. Observe how the energies of the excited states come closer and closer together as n increases.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "box",
+      "text": "FRANCK – HERTZ EXPERIMENT\nThe existence of discrete energy levels in an atom was directly verified in 1914 by James Franck and Gustav Hertz. They studied the spectrum of mercury vapour when electrons having different kinetic energies passed through the vapour. The electron energy was varied by subjecting the electrons to electric fields of varying strength. The electrons collide with the mercury atoms and can transfer energy to the mercury atoms. This can only happen when the energy of the electron is higher than the energy difference between an energy level of Hg occupied by an electron and a higher unoccupied level (see Figure). For instance, the difference between an occupied energy level of Hg and a higher unoccupied level is 4.9 eV. If an electron of having an energy of 4.9 eV or more passes through mercury, an electron in mercury atom can absorb energy from the bombarding electron and get excited to the higher level [Fig (a)]. The colliding electron’s kinetic energy would reduce by this amount.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [262, 1139, 1357, 1412],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "The excited electron would subsequently fall back to the ground state by emission of radiation [Fig. (b)]. The wavelength of emitted radiation is:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [278, 1500, 848, 1595],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "By direct measurement, Franck and Hertz found that the emission spectrum of mercury has a line corresponding to this wavelength. For this experimental verification of Bohr’s basic ideas of discrete energy levels in atoms and the process of photon emission, Frank and Hertz were awarded the Nobel prize in 1925.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "12.5 THE LINE SPECTRA OF THE HYDROGEN ATOM"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "According to the third postulate of Bohr’s model, when an atom makes a transition from the higher energy state with quantum number nᵢ to the lower energy state with quantum number n_f (n_f < nᵢ), the difference of energy is carried away by a photon of frequency ν_if such that",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "428",
+    "2022-23"
+  ],
+  "note": "Block 1 is the caption of Fig. 12.8 (the figure itself is on the previous page). Blocks 2-6 are the FRANCK – HERTZ EXPERIMENT box, split around its two-panel energy-level figure (n=3) and its wavelength equation (n=5, lambda = hc/E = 6.625x10^-34 x 3x10^8 / (4.9x1.6x10^-19) = 253 nm), both deferred. Unicode has no subscript f, so the italic subscripts n_f and nu_if are written with an underscore; n_i uses the real subscript ᵢ. 'Frank' in the box's last sentence and 'Eq,' / 'an electron of having' are as printed. Page ends mid-sentence before the displayed equation."
+}

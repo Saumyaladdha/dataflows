@@ -1,0 +1,71 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [498, 308, 1499, 814],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "list",
+      "text": "(i) Thermionic emission: By suitably heating, sufficient thermal energy can be imparted to the free electrons to enable them to come out of the metal.\n(ii) Field emission: By applying a very strong electric field (of the order of 10⁸ V m⁻¹) to a metal, electrons can be pulled out of the metal, as in a spark plug.\n(iii) Photoelectric emission: When light of suitable frequency illuminates a metal surface, electrons are emitted from the metal surface. These photo(light)-generated electrons are called photoelectrons.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["Thermionic emission", "Field emission", "Photoelectric emission", "photoelectrons"]
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "11.3 PHOTOELECTRIC EFFECT"
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "11.3.1 Hertz’s observations"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "The phenomenon of photoelectric emission was discovered in 1887 by Heinrich Hertz (1857-1894), during his electromagnetic wave experiments. In his experimental investigation on the production of electromagnetic waves by means of a spark discharge, Hertz observed that high voltage sparks across the detector loop were enhanced when the emitter plate was illuminated by ultraviolet light from an arc lamp.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "Light shining on the metal surface somehow facilitated the escape of free, charged particles which we now know as electrons. When light falls on a metal surface, some electrons near the surface absorb enough energy from the incident radiation to overcome the attraction of the positive ions in the material of the surface. After gaining sufficient energy from the incident light, the electrons escape from the surface of the metal into the surrounding space.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "11.3.2 Hallwachs’ and Lenard’s observations"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Wilhelm Hallwachs and Philipp Lenard investigated the phenomenon of photoelectric emission in detail during 1886-1902.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Lenard (1862-1947) observed that when ultraviolet radiations were allowed to fall on the emitter plate of an evacuated glass tube enclosing two electrodes (metal plates), current flows in the circuit (Fig. 11.1). As soon as the ultraviolet radiations were stopped, the current flow also",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "388",
+    "2022-23"
+  ],
+  "note": "Table 11.1 (Work functions of some metals) is printed at the top of the page and deferred whole to the special transcriber. The list (i)-(iii) begins at item (i), so it starts a new block rather than continuing mid-sentence; previous_page_last_block was null. The reprint stamp on this page reads 2022-23 (not 2024-25)."
+}

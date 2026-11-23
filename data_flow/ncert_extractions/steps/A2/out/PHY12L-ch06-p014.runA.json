@@ -1,0 +1,154 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "We explained the above example with air as the medium within the solenoids. Instead, if a medium of relative permeability µᵣ had been present, the mutual inductance would be",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 394, 476, 434],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "It is also important to know that the mutual inductance of a pair of coils, solenoids, etc., depends on their separation as well as their relative orientation.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 6.8 Two concentric circular coils, one of small radius r₁ and the other of large radius r₂, such that r₁ << r₂, are placed co-axially with centres coinciding. Obtain the mutual inductance of the arrangement.",
+      "bold_terms": ["Example 6.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "Solution Let a current I₂ flow through the outer circular coil. The field at the centre of the coil is B₂ = µ₀I₂ / 2r₂. Since the other co-axially placed coil has a very small radius, B₂ may be considered constant over its cross-sectional area. Hence,",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 880, 389, 1045],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "Thus,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1085, 373, 1161],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "From Eq. (6.12)",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1215, 459, 1291],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Note that we calculated M₁₂ from an approximate value of Φ₁, assuming the magnetic field B₂ to be uniform over the area π r₁². However, we can accept this value because r₁ << r₂.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "Now, let us recollect Experiment 6.3 in Section 6.2. In that experiment, emf is induced in coil C₁ wherever there was any change in current through coil C₂. Let Φ₁ be the flux through coil C₁ (say of N₁ turns) when current in coil C₂ is I₂.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "Then, from Eq. (6.7), we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1636, 367, 1674],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "For currents varrying with time,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1717, 464, 1793],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Since induced emf in coil C₁ is given by",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1841, 413, 1917],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "We get,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [216, 1966, 378, 2036],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Electromagnetic Induction",
+    "EXAMPLE 6.8",
+    "167",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null although page is 14; page opens with a new indented paragraph, so no continuation assumed. 'varrying' is a misprint on the page, kept as printed. The 'EXAMPLE 6.8' side tab is removed as furniture. Example 6.8 is split into a box block (question) plus solution paragraphs and deferred equations. bbox values are in original image pixels (1700x2160)."
+}

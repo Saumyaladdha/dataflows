@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "statement requires use of calculus. We can, however, see that it is true for the simple case of an object moving with constant velocity u. Its velocity-time graph is as shown in Fig. 3.11.", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "figure", "needs_special": true, "bbox": [316, 371, 714, 610], "text": ""},
+    {"n": 3, "kind": "figure_caption", "text": "Fig. 3.11 Area under v–t curve equals displacement of the object over a given time interval."},
+    {"n": 4, "kind": "paragraph", "text": "The v-t curve is a straight line parallel to the time axis and the area under it between t = 0 and t = T is the area of the rectangle of height u and base T. Therefore, area = u × T = uT which is the displacement in this time interval. How come in this case an area is equal to a distance? Think! Note the dimensions of quantities on the two coordinate axes, and you will arrive at the answer.", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "paragraph", "text": "Note that the x-t, v-t, and a-t graphs shown in several figures in this chapter have sharp kinks at some points implying that the functions are not differentiable at these points. In any realistic situation, the functions will be differentiable at all points and the graphs will be smooth.", "bold_terms": ["Note that the x-t, v-t, and a-t graphs shown in several figures in this chapter have sharp kinks at some points implying that the functions are not differentiable at these points. In any realistic situation, the functions will be differentiable at all points and the graphs will be smooth"], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "What this means physically is that acceleration and velocity cannot change values abruptly at an instant. Changes are always continuous.", "bold_terms": ["What this means physically is that acceleration and velocity cannot change values abruptly at an instant. Changes are always continuous"], "italic_terms": []},
+    {"n": 7, "kind": "heading", "text": "3.6 KINEMATIC EQUATIONS FOR UNIFORMLY ACCELERATED MOTION"},
+    {"n": 8, "kind": "paragraph", "text": "For uniformly accelerated motion, we can derive some simple equations that relate displacement (x), time taken (t), initial velocity (v₀), final velocity (v) and acceleration (a). Equation (3.6) already obtained gives a relation between final and initial velocities v and v₀ of an object moving with uniform acceleration a :", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [360, 1739, 839, 1777], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "This relation is graphically represented in Fig. 3.12. The area under this curve is : Area between instants 0 and t = Area of triangle ABC + Area of rectangle OACD", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [1052, 223, 1275, 300], "text": ""},
+    {"n": 12, "kind": "figure", "needs_special": true, "bbox": [981, 327, 1433, 747], "text": ""},
+    {"n": 13, "kind": "figure_caption", "text": "Fig. 3.12 Area under v-t curve for an object with uniform acceleration."},
+    {"n": 14, "kind": "paragraph", "text": "As explained in the previous section, the area under v-t curve represents the displacement. Therefore, the displacement x of the object is :", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [1025, 959, 1521, 1030], "text": ""},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [883, 1030, 1166, 1074], "text": ""},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [883, 1085, 1237, 1150], "text": ""},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [883, 1161, 1521, 1232], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "Equation (3.7) can also be written as", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [1025, 1281, 1521, 1352], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "where,", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [976, 1433, 1521, 1531], "text": ""},
+    {"n": 23, "kind": "paragraph", "text": "Equations (3.9a) and (3.9b) mean that the object has undergone displacement x with an average velocity equal to the arithmetic average of the initial and final velocities.", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "paragraph", "text": "From Eq. (3.6), t = (v – v₀)/a. Substituting this in Eq. (3.9a), we get", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [976, 1760, 1439, 1848], "text": ""},
+    {"n": 26, "kind": "equation", "needs_special": true, "bbox": [959, 1875, 1521, 1924], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "MOTION IN A STRAIGHT LINE",
+    "47",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence ('statement requires use of calculus.'), so first block is marked as continuing from the previous page. Block 16 includes the lead word 'But', block 17 'Therefore,', block 18 'or,' and block 22 the bold '(constant acceleration only)' inside their equation regions. Bboxes are in original image pixels (1825x2182)."
+}

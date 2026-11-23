@@ -1,0 +1,26 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [302, 200, 940, 513], "text": ""},
+    {"n": 2, "kind": "paragraph", "text": "It can be easily verified that the derivative of Eq. (3.34a), i.e. dr/dt gives Eq.(3.33a) and it also satisfies the condition that at t=0, r = rₒ. Equation (3.34a) can be written in component form as", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [367, 756, 940, 918], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "One immediate interpretation of Eq.(3.34b) is that the motions in x- and y-directions can be treated independently of each other. That is, motion in a plane (two-dimensions) can be treated as two separate simultaneous one-dimensional motions with constant acceleration along two perpendicular directions. This is an important result and is useful in analysing motion of objects in two dimensions. A similar result holds for three dimensions. The choice of perpendicular directions is convenient in many physical situations, as we shall see in section 3.9 for projectile motion.", "bold_terms": ["motion in a plane (two-dimensions) can be treated as two separate simultaneous one-dimensional motions with constant acceleration along two perpendicular directions"], "italic_terms": []},
+    {"n": 5, "kind": "box", "text": "Example 3.5 A particle starts from origin at t = 0 with a velocity 5.0 î m/s and moves in x-y plane under action of a force which produces a constant acceleration of (3.0î+2.0ĵ) m/s². (a) What is the y-coordinate of the particle at the instant its x-coordinate is 84 m ? (b) What is the speed of the particle at this time ?", "bold_terms": ["Example 3.5"], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "Answer From Eq. (3.34a) for r₀ = 0, the position of the particle is given by", "bold_terms": ["Answer"], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [497, 1825, 896, 1944], "text": ""},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [1183, 205, 1523, 265], "text": ""},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [983, 275, 1436, 378], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "Given x (t) = 84 m, t = ?\n5.0 t + 1.5 t² = 84 ⇒ t = 6 s\nAt t = 6 s, y = 1.0 (6)² = 36.0 m", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [988, 508, 1620, 697], "text": ""},
+    {"n": 12, "kind": "heading", "text": "3.9 PROJECTILE MOTION"},
+    {"n": 13, "kind": "paragraph", "text": "As an application of the ideas developed in the previous sections, we consider the motion of a projectile. An object that is in flight after being thrown or projected is called a projectile. Such a projectile might be a football, a cricket ball, a baseball or any other object. The motion of a projectile may be thought of as the result of two separate, simultaneously occurring components of motions. One component is along a horizontal direction without any acceleration and the other along the vertical direction with constant acceleration due to the force of gravity. It was Galileo who first stated this independency of the horizontal and the vertical components of projectile motion in his Dialogue on the great world systems (1632).", "bold_terms": ["projectile", "Dialogue on the great world systems"], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "In our discussion, we shall assume that the air resistance has negligible effect on the motion of the projectile. Suppose that the projectile is launched with velocity vₒ that makes an angle θₒ with the x-axis as shown in Fig. 3.16.", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "After the object has been projected, the acceleration acting on it is that due to gravity which is directed vertically downward:", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [983, 1647, 1615, 1728], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "The components of initial velocity vₒ are :", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [1080, 1831, 1615, 1933], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["38", "PHYSICS", "2024-25"],
+  "note": "Two-column page. previous_page_last_block is null, so the opening display equation (derivation of Eq. 3.34a) is not flagged as a continuation although it continues the previous page's derivation. Example 3.5's worked answer runs from the bottom of the left column to the top of the right column (blocks 6-11). The 'NCERT not to be republished' watermark and decorative arrow markers were ignored."
+}

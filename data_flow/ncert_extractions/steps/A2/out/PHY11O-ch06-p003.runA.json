@@ -1,0 +1,274 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "6.2 NOTIONS OF WORK AND KINETIC ENERGY: THE WORK-ENERGY THEOREM"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "The following relation for rectilinear motion under constant acceleration a has been encountered in Chapter 3,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        375,
+        395,
+        937,
+        435
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "where u and v  are the initial and final speeds and s the distance traversed.  Multiplying both sides by m/2, we have",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        381,
+        560,
+        937,
+        640
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "where the last step follows from Newton’s Second Law. We can generalise Eq. (6.2) to three dimensions by employing vectors",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        397,
+        766,
+        590,
+        808
+      ],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Here a and d are acceleration and displacement vectors of the object respectively.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "Once again multiplying both sides by m/2 , we obtain",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        403,
+        925,
+        937,
+        1001
+      ],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "The above equation provides a motivation for the definitions of work and kinetic energy. The left side of the equation is the difference in the quantity ‘half the mass times the square of the speed’ from its initial value to its final value. We call each of these quantities the ‘kinetic energy’, denoted by K. The right side is a product of the displacement and the component of the force along the displacement.  This quantity is called ‘work’ and is denoted by W.  Eq. (6.2b) is then",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        397,
+        1358,
+        937,
+        1401
+      ],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "where Kᵢ  and K_f  are respectively the initial and final kinetic energies of the object. Work refers to the force and the displacement over which it acts. Work is done by a force on the body over a certain displacement.",
+      "bold_terms": [
+        "Work is done by a force on the body over a certain displacement"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "Equation (6.2) is also a special case of the work-energy (WE) theorem : The change in kinetic energy of a particle is equal to the work done on it by the net force. We shall generalise the above derivation to a varying force in a later section.",
+      "bold_terms": [
+        "The change in kinetic energy of a particle is equal to the work done on it by the net force"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "Example 6.2  It is well known that a raindrop falls under the influence of the downward gravitational force and the opposing resistive force.  The latter is known",
+      "bold_terms": [
+        "Example 6.2"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "box",
+      "text": "to be proportional to the speed of the drop but is otherwise undetermined.  Consider a drop of mass 1.00 g falling from a height 1.00 km.  It hits the ground with a speed of 50.0 m s⁻¹.  (a) What is the work done by the gravitational force ? What is the work done by the unknown resistive force?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "Answer (a) The change in kinetic energy of the drop is",
+      "bold_terms": [
+        "Answer"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1143,
+        566,
+        1405,
+        758
+      ],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "where we have assumed that the drop is initially at rest.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "Assuming that g is a constant with a value 10 m/s², the work done by the gravitational force is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 21,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1083,
+        936,
+        1340,
+        1036
+      ],
+      "text": ""
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "(b) From the work-energy theorem",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 23,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1067,
+        1094,
+        1269,
+        1134
+      ],
+      "text": ""
+    },
+    {
+      "n": 24,
+      "kind": "paragraph",
+      "text": "where Wᵣ  is the work done by the resistive force on the raindrop.  Thus",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 25,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1083,
+        1203,
+        1285,
+        1313
+      ],
+      "text": ""
+    },
+    {
+      "n": 26,
+      "kind": "paragraph",
+      "text": "is negative.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 27,
+      "kind": "heading",
+      "text": "6.3 WORK"
+    },
+    {
+      "n": 28,
+      "kind": "paragraph",
+      "text": "As seen earlier, work is related to force and the displacement over which it acts.  Consider a constant force F acting on an object of mass m. The object undergoes a displacement d in the positive x-direction as shown in Fig. 6.2.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 29,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        1007,
+        1633,
+        1563,
+        1830
+      ],
+      "text": ""
+    },
+    {
+      "n": 30,
+      "kind": "figure_caption",
+      "text": "Fig. 6.2 An object undergoes a displacement d under the influence of the force F."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "116",
+    "PHYSICS",
+    "2022-23"
+  ],
+  "note": "Example 6.2 box starts at the bottom of the left column and continues at the top of the right column; transcribed as two box blocks (n=15 left-column part, n=16 right-column part) in reading order. Block n=26 'is negative.' is printed as-is on the page after the Wr equation (the sentence appears truncated in the book itself); copied verbatim. K_f in n=13: subscript f has no Unicode subscript character, so written with an underscore; Kᵢ uses a real subscript i. Bboxes are in original image pixels (1825x2178)."
+}

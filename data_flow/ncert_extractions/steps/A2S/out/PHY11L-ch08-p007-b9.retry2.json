@@ -1,0 +1,47 @@
+{
+  "kind": "table",
+  "header": [
+    "Type of stress",
+    "Stress",
+    "Strain",
+    "Change in shape",
+    "Change in volume",
+    "Elastic Modulus",
+    "Name of Modulus",
+    "State of Matter"
+  ],
+  "rows": [
+    [
+      "Tensile or compressive (σ = F/A)",
+      "Two equal and opposite forces perpendicular to opposite faces",
+      "Elongation or compression parallel to force direction (ΔL/L) (longitudinal strain)",
+      "Yes",
+      "No",
+      "Y = (F L)/(A ΔL)",
+      "Young's modulus",
+      "Solid"
+    ],
+    [
+      "Shearing (σ_s = F/A)",
+      "Two equal and opposite forces parallel to oppoiste surfaces forces in each case such that total force and total torque on the body vanishes",
+      "Pure shear, θ",
+      "Yes",
+      "No",
+      "G = F/(A θ)",
+      "Shear modulus or modulus of rigidity",
+      "Solid"
+    ],
+    [
+      "Hydraulic",
+      "Forces perpendicular everywhere to the surface, force per unit area (pressure) same everywhere.",
+      "Volume change (compression or elongation) (ΔV/V)",
+      "No",
+      "Yes",
+      "B = −p/(ΔV/V)",
+      "Bulk modulus",
+      "Solid, liquid and gas"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "Two-level header: the merged cell 'Change in' spans the sub-columns 'shape' and 'volume'; flattened to 'Change in shape' and 'Change in volume'. All 8 columns and all 3 rows are inside the target box and complete; the first column is no longer cut off. 'oppoiste' in the Shearing row is a misprint kept as printed. Subscript written with underscore (σ_s). The Elastic Modulus cell 'Y = (F L)/' wraps to '(A ΔL)' and is joined. The minus in B = −p/(ΔV/V) is printed as a dash. The table title 'Table 8.4 Stress, strain and various elastic moduli' is printed just above the target box (outside it) and is not part of the grid; the prose fragment at the top edge and the '2024-25' footer below were excluded."
+}

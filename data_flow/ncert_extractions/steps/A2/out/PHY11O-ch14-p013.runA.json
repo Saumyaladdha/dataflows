@@ -1,0 +1,178 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 14.8 A 5 kg collar is attached to a spring of spring constant 500 N m⁻¹. It slides without friction over a horizontal rod. The collar is displaced from its equilibrium position by 10.0 cm and released. Calculate\n(a) the period of oscillation,\n(b) the maximum speed and\n(c) maximum acceleration of the collar.",
+      "continues_from_previous": false,
+      "bold_terms": [
+        "Example 14.8"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Answer (a) The period of oscillation as given by Eq. (14.21) is,",
+      "bold_terms": [
+        "Answer"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        211,
+        644,
+        588,
+        810
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "(b) The velocity of the collar executing SHM is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        233,
+        877,
+        511,
+        910
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "The maximum speed is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        233,
+        943,
+        522,
+        1249
+      ],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "and it occurs at x = 0",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "(c) The acceleration of the collar at the displacement x (t) from the equilibrium is given by,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        233,
+        1388,
+        422,
+        1510
+      ],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Therefore, the maximum acceleration is,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        266,
+        1543,
+        577,
+        1732
+      ],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "and it occurs at the extremities.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "14.8.2 The Simple Pendulum"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "It is said that Galileo measured the periods of a swinging chandelier in a church by his pulse beats. He observed that the motion of the chandelier was periodic. The system is a kind",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "of pendulum. You can also make your own pendulum by tying a piece of stone to a long unstretchable thread, approximately 100 cm long.  Suspend your pendulum from a suitable support so that it is free to oscillate. Displace the stone to one side by a small distance and let it go. The stone executes a to and fro motion, it is periodic with a period of about two seconds.",
+      "bold_terms": [],
+      "italic_terms": [],
+      "continues_from_previous": true
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "We shall show that this periodic motion is simple harmonic for small displacements from the mean position. Consider simple pendulum — a small bob of mass m tied to an inextensible massless string of length L. The other end of the string is fixed to a rigid support. The bob oscillates in a plane about the vertical line through the support. Fig. 14.18(a) shows this system. Fig. 14.18(b) is a kind of ‘free-body’ diagram of the simple pendulum showing the forces acting on the bob.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        888,
+        944,
+        1376,
+        1804
+      ],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "figure_caption",
+      "text": "Fig. 14.18 (a) A bob oscillating about its mean position. (b) The radial force T-mg cosθ provides centripetal force but no torque about the support. The tangential force mg sinθ provides the restoring torque."
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "OSCILLATIONS",
+    "353",
+    "2022-23"
+  ],
+  "note": "The 14.8.2 paragraph runs from the foot of the left column ('The system is a kind') to the top of the right column ('of pendulum. ...'); it is split at the column break into n=15 (continues_on_next) and n=16 (continues_from_previous) because the text layer stores the right column before the left. The worked-example equations are deferred as needs_special. The text layer's 'u' before 'Example 14.8' and the closing '◁' are the box's triangle marker glyphs, not text. bbox values are in original image pixels (1691x2222)."
+}

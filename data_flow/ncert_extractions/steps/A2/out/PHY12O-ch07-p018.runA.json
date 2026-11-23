@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [525, 295, 1030, 410], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [525, 425, 1000, 535], "text": ""},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [630, 545, 855, 640], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "which may be written as,", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [630, 685, 1030, 775], "text": ""},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [630, 800, 1100, 935], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "Using ω₀² = 1/(LC) in the second term on the left hand side, we get", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [630, 1065, 1000, 1210], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "We can approximate (1 + Δω/ω₀)⁻¹ as (1 − Δω/ω₀) since Δω/ω₀ <<1. Therefore,", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [630, 1350, 1085, 1455], "text": ""},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [525, 1460, 825, 1560], "text": ""},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [630, 1570, 1540, 1655], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "The sharpness of resonance is given by,", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [630, 1695, 1540, 1780], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "The ratio ω₀L/R is also called the quality factor, Q of the circuit.", "bold_terms": [], "italic_terms": ["quality factor"]},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [630, 1875, 1540, 1965], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "From Eqs. [7.36 (b)] and [7.36 (c)], we see that 2Δω = ω₀/Q. So, larger the", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "250",
+    "2022-23"
+  ],
+  "note": "Page opens mid-derivation (half-power frequency for series LCR resonance) with an 'or' equation, so it continues from the previous page; previous_page_last_block was null. Display equations deferred to A2S. Inline fractions in blocks 7, 9, 15 and 17 are linearised (1/(LC), Δω/ω₀, ω₀L/R, ω₀/Q); the page prints them as stacked fractions. Last sentence runs onto the next page."
+}

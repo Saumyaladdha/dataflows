@@ -1,0 +1,83 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "this case is to be taken as normal to the tangent to surface at the point of incidence. That is, the normal is along the radius, the line joining the centre of curvature of the mirror to the point of incidence.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "We have already studied that the geometric centre of a spherical mirror is called its pole while that of a spherical lens is called its optical centre. The line joining the pole and the centre of curvature of the spherical mirror is known as the principal axis. In the case of spherical lenses, the principal axis is the line joining the optical centre with its principal focus as you will see later.",
+      "bold_terms": [],
+      "italic_terms": ["principal axis"]
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [880, 300, 1496, 618],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.1 The incident ray, reflected ray and the normal to the reflecting surface lie in the same plane."
+    },
+    {
+      "n": 5,
+      "kind": "heading",
+      "text": "9.2.1 Sign convention"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "To derive the relevant formulae for reflection by spherical mirrors and refraction by spherical lenses, we must first adopt a sign convention for measuring distances. In this book, we shall follow the Cartesian sign convention. According to this convention, all distances are measured from the pole of the mirror or the optical centre of the lens. The distances measured in the same direction as the incident light are taken as positive and those measured in the direction opposite to the direction of incident light are taken as negative (Fig. 9.2). The heights measured upwards with respect to x-axis and normal to the principal axis (x-axis) of the mirror/ lens are taken as positive (Fig. 9.2). The heights measured downwards are taken as negative.",
+      "bold_terms": [],
+      "italic_terms": ["Cartesian sign convention"]
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [734, 980, 1496, 1384],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "FIGURE 9.2 The Cartesian Sign Convention."
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "With a common accepted convention, it turns out that a single formula for spherical mirrors and a single formula for spherical lenses can handle all different cases.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "9.2.2 Focal length of spherical mirrors"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "Figure 9.3 shows what happens when a parallel beam of light is incident on (a) a concave mirror, and (b) a convex mirror. We assume that the rays are paraxial, i.e., they are incident at points close to the pole P of the mirror and make small angles with the principal axis. The reflected rays converge at a point F on the principal axis of a concave mirror [Fig. 9.3(a)]. For a convex mirror, the reflected rays appear to diverge from a point F on its principal axis [Fig. 9.3(b)]. The point F is called the principal focus of the mirror. If the parallel paraxial beam of light were incident, making some angle with the principal axis, the reflected rays would converge (or appear to diverge) from a point in a plane through F normal to the principal axis. This is called the focal plane of the mirror [Fig. 9.3(c)].",
+      "bold_terms": [],
+      "italic_terms": ["paraxial", "principal focus", "focal plane"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Ray Optics and",
+    "Optical Instruments",
+    "311",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence in lowercase ('this case is to be taken as normal...'), so the first block is marked as continuing from the previous page. The x in 'x-axis' is an italic scalar symbol and is not listed in italic_terms. The '© NCERT not to be republished' diagonal watermark is not part of the text and was ignored."
+}

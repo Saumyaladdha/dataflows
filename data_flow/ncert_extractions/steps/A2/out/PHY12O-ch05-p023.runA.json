@@ -1,0 +1,68 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Solution The volume of the cubic domain is\nV = (10⁻⁶ m)³ = 10⁻¹⁸ m³ = 10⁻¹² cm³\nIts mass is volume × density  = 7.9 g cm⁻³ × 10⁻¹² cm³= 7.9 × 10⁻¹² g\nIt is given that Avagadro number (6.023 × 10²³) of iron atoms have a mass of 55 g. Hence, the number of atoms in the domain is",
+      "continues_from_previous": true,
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [210, 495, 595, 580],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "= 8.65 × 10¹⁰ atoms\nThe maximum possible dipole moment mₘₐₓ is achieved for the (unrealistic) case when all the atomic moments are perfectly aligned. Thus,\nmₘₐₓ = (8.65 × 10¹⁰) × (9.27 × 10⁻²⁴)\n= 8.0 × 10⁻¹³ A m²\nThe consequent magnetisation is\nMₘₐₓ = mₘₐₓ/Domain volume\n= 8.0 × 10⁻¹³ Am²/10⁻¹⁸ m³\n= 8.0 × 10⁵ Am⁻¹",
+      "bold_terms": [],
+      "italic_terms": ["Domain volume"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "The relation between B and H in ferromagnetic materials is complex. It is often not linear and it depends on the magnetic history of the sample. Figure 5.14 depicts the behaviour of the material as we take it through one cycle of magnetisation. Let the material be unmagnetised initially. We place it in a solenoid and increase the current through the solenoid. The magnetic field B in the material rises and saturates as depicted in the curve Oa. This behaviour represents the alignment and merger of domains until no further enhancement is possible. It is pointless to increase the current (and hence the magnetic intensity H) beyond this. Next, we decrease H and reduce it to zero. At H = 0, B ≠ 0. This is represented by the curve ab. The value of B at H = 0 is called retentivity or remanence. In Fig. 5.14, BR ~ 1.2 T, where the subscript R denotes retentivity. The domains are not completely randomised even though the external driving field has been removed. Next, the current in the solenoid is reversed and slowly increased. Certain domains are flipped until the net field inside stands nullified. This is represented by the curve bc. The value of H at c is called coercivity. In Fig. 5.14 Hc ~ –90 A m⁻¹. As the reversed current is increased in magnitude, we once again obtain saturation. The curve cd depicts this. The saturated magnetic field Bₛ ~ 1.5 T. Next, the current is reduced (curve de) and reversed (curve ea). The cycle repeats itself. Note that the curve Oa does not retrace itself as H is reduced. For a given value of H, B is not unique but depends on previous history of the sample. This phenomenon is called hysterisis. The word hysterisis means lagging behind (and not ‘history’).",
+      "bold_terms": [],
+      "italic_terms": ["retentivity", "remanence", "coercivity", "hysterisis", "lagging behind"]
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [995, 1180, 1490, 1605],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "FIGURE 5.14 The magnetic hysteresis loop is the B-H curve for ferromagnetic materials."
+    },
+    {
+      "n": 7,
+      "kind": "heading",
+      "text": "5.7 PERMANENT MAGNETS AND ELECTROMAGNETS"
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "Substances which at room temperature retain their ferromagnetic property for a long period of time are called permanent magnets. Permanent",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["permanent magnets"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Magnetism and",
+    "Matter",
+    "195",
+    "EXAMPLE 5.11",
+    "2022-23"
+  ],
+  "note": "Page opens with the Solution of Example 5.11, whose question is on the previous page (previous_page_last_block was null, but the page starts mid-box), so block 1 is marked as continuing. The fraction N = (7.9×10⁻¹² × 6.023×10²³)/55 is scrambled in the text layer and deferred as equation block 2. The subscripts in B_R (retentivity) and H_c (coercivity) have no Unicode subscript capital R / subscript c, so they are kept as 'BR' and 'Hc' as in the text layer; the image prints R and c as subscripts. The 'EXAMPLE 5.11' side tab is furniture. Bold B and H in block 4 are vector notation and excluded from bold_terms."
+}

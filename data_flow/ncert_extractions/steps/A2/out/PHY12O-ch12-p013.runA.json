@@ -1,0 +1,49 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "The derivation of Eqs. (12.17) – (12.19) involves the assumption that the electronic orbits are circular, though orbits under inverse square force are, in general elliptical. (Planets move in elliptical orbits under the inverse square gravitational force of the sun.)  However, it was shown by the German physicist Arnold Sommerfeld (1868 – 1951) that, when the restriction of circular orbit is relaxed, these equations continue to hold even for elliptic orbits.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "ORBIT VS STATE (ORBITAL PICTURE) OF ELECTRON IN ATOM"
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "We are introduced to the Bohr Model of atom one time or the other in the course of physics. This model has its place in the history of quantum mechanics and particularly in explaining the structure of an atom. It has become a milestone since Bohr introduced the revolutionary idea of definite energy orbits for the electrons, contrary to the classical picture requiring an accelerating particle to radiate. Bohr also introduced the idea of quantisation of angular momentum of electrons moving in definite orbits. Thus it was a semi-classical picture of the structure of atom.\nNow with the development of quantum mechanics, we have a better understanding of the structure of atom. Solutions of the Schrödinger wave equation assign a wave-like description to the electrons bound in an atom due to attractive forces of the protons.\nAn orbit of the electron in the Bohr model is the circular path of motion of an electron around the nucleus. But according to quantum mechanics, we cannot associate a definite path with the motion of the electrons in an atom. We can only talk about the probability of finding an electron in a certain region of space around the nucleus. This probability can be inferred from the one-electron wave function called the orbital. This function depends only on the coordinates of the electron.\nIt is therefore essential that we understand the subtle differences that exist in the two models:\n• Bohr model is valid for only one-electron atoms/ions; an energy value, assigned to each orbit, depends on the principal quantum number n in this model. We know that energy associated with a stationary state of an electron depends on n only, for one-electron atoms/ions. For a multi-electron atom/ion, this is not true.\n• The solution of the Schrödinger wave equation, obtained for hydrogen-like atoms/ions, called the wave function, gives information about the probability of finding an electron in various regions around the nucleus. This orbital has no resemblance whatsoever with the orbit defined for an electron in the Bohr model.",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["orbital", "orbit"]
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Example 12.5 A 10 kg satellite circles earth once every 2 h in an orbit having a radius of 8000 km. Assuming that Bohr’s angular momentum postulate applies to satellites just as it does to an electron in the hydrogen atom, find the quantum number of the orbit of the satellite.\nSolution\nFrom Eq. (12.13), we have",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 12.5", "Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [528, 2010, 735, 2058],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "Physics",
+    "426",
+    "EXAMPLE 12.5",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null though page is 13; first paragraph begins with an indent as a new paragraph, so no continuation. Box heading is printed in small caps. The vertical 'EXAMPLE 12.5' margin label is furniture; the worked example continues on the next page after the equation m vₙ rₙ = nh/2π (deferred as equation). Watermark text ignored."
+}

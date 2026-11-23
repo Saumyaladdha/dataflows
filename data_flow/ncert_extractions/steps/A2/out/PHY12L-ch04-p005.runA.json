@@ -1,0 +1,90 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "Example 4.1 A straight wire of mass 200 g and length 1.5 m carries a current of 2 A. It is suspended in mid-air by a uniform horizontal magnetic field B (Fig. 4.3). What is the magnitude of the magnetic field?",
+      "continues_from_previous": false,
+      "bold_terms": ["Example 4.1"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [427, 473, 905, 643],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.3"
+    },
+    {
+      "n": 4,
+      "kind": "box",
+      "text": "Solution  From Eq. (4.4), we find that there is an upward force F, of magnitude IlB,. For mid-air suspension, this must be balanced by the force due to gravity:",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [243, 837, 567, 1042],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "Note that it would have been sufficient to specify m/l, the mass per unit length of the wire. The earth’s magnetic field is approximately 4 × 10⁻⁵ T and we have ignored it.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "box",
+      "text": "Example 4.2 If the magnetic field is parallel to the positive y-axis and the charged particle is moving along the positive x-axis (Fig. 4.4), which way would the Lorentz force be for (a) an electron (negative charge), (b) a proton (positive charge).",
+      "bold_terms": ["Example 4.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [464, 1361, 826, 1723],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "FIGURE 4.4"
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "Solution   The velocity v of particle is along the x-axis, while B, the magnetic field is along the y-axis, so v × B is along the z-axis (screw rule or right-hand thumb rule). So, (a) for electron it will be along –z axis. (b) for a positive charge (proton) the force is along +z axis.",
+      "bold_terms": ["Solution"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "box",
+      "text": "Charged particles moving in a magnetic field.\nInteractive demonstration:\nhttp://www.phys.hawaii.edu/~teb/optics/java/partmagn/index.html",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "111",
+    "Moving Charges and",
+    "Magnetism",
+    "EXAMPLE 4.1",
+    "EXAMPLE 4.2",
+    "Reprint 2026-27"
+  ],
+  "note": "Page is two shaded worked-example boxes (Example 4.1, Example 4.2) plus a margin web-link box. Example 4.1's solution equations (m g = I lB; B = m g / I l = 0.2×9.8 / 2×1.5 = 0.65 T) deferred as one equation block. Bold vector symbols (B, F, v) excluded from bold_terms and italic scalar symbols (I, l, x, y, z) from italic_terms per brief. The reprint stamp on this page reads 'Reprint 2026-27' (no '2024-25' stamp is printed). PHYSICS logo in margin is decorative and omitted."
+}
