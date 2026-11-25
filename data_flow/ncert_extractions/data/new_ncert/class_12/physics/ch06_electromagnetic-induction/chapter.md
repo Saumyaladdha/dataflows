@@ -2,7 +2,7 @@
 
 *Physics · Class 12 · new NCERT · chapter 6 · reprint 2026-27*
 
-*Printed pages 154–176*
+*Printed pages 155–176*
 
 ## Chapter Six
 

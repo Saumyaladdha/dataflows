@@ -18073,7 +18073,8 @@
    }
   ],
   "source": "page_image",
-  "qa": "auto"
+  "qa": "auto",
+  "line_pitch_pt": 7.0
  },
  {
   "PK": "CH#PHY12-09#EN",
@@ -29965,9 +29966,9 @@
     "panels": 2
    },
    "cross_column": {
-    "blocks_split": 26,
-    "lines_moved": 31,
-    "rejoined": 13
+    "blocks_split": 27,
+    "lines_moved": 32,
+    "rejoined": 14
    },
    "inline_math_scraps_dropped": 0,
    "scrambled_headings_fixed": 0,

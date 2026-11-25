@@ -6,6 +6,8 @@
 
 ## Chapter One
 
+## Chapter One
+
 ## 1.1 Introduction
 
 All of us have the experience of seeing a spark or hearing a crackle when we take off our synthetic clothes or sweater, particularly in dry weather. Have you ever tried to find any explanation for this phenomenon? Another common example of electric discharge is the lightning that we see in the sky during thunderstorms. We also experience a sensation of an electric shock either while opening the door of a car or holding the iron bar of a bus after sliding from our seat. The reason for these experiences is discharge of electric charges through our body, which were accumulated due to rubbing of insulating surfaces. You might have also heard that this is due to generation of static electricity. This is precisely the topic we are going to discuss in this and the next chapter. Static means anything that does not move or change with time. *Electrostatics deals with the study of forces, fields and potentials arising from static charges*.
@@ -70,7 +72,7 @@ $$
 q = ne
 $$
 
-where *n* is any integer, positiv*e* or negative. This basic unit of charge is the charge that an electron or proton carries. By convention, the charge on an electron is taken to be negative; therefore charge on an electron is written as –e and that on a proton as *+e*.
+where *n* is any integer, positive or negative. This basic unit of charge is the charge that an electron or proton carries. By convention, the charge on an electron is taken to be negative; therefore charge on an electron is written as –*e* and that on a proton as *+e*.
 
 The fact that electric charge is always an integral multiple of *e* is termed as *quantisation of charge*. There are a large number of situations in physics where certain physical quantities are quantised. The quantisation of charge was first suggested by the experimental laws of electrolysis discovered by English experimentalist Faraday. It was experimentally demonstrated by Millikan in 1912.
 
@@ -172,7 +174,7 @@ $$
 
 Some remarks on Eq. (1.3) are relevant:
 
-- Equation (1.3) is valid for any sign of *q*<sub>1</sub> and *q*<sub>2</sub> whether positive or negative. If *q*<sub>1</sub> and *q*<sub>2</sub> are of the same sign (either both positive or both negative), **F**<sub>21</sub> is along $\hat{\mathbf{r}}_{<sub>21</sub>}$, which denotes repulsion, as it should be for like charges. If *q*<sub>1</sub> and *q*<sub>2</sub> are of opposite signs, **F**<sub>21</sub> is along – ɵ**r** <sub>21</sub>(= ɵ**r** <sub>12</sub>), which denotes attraction, as expected for unlike charges. Thus, we do not have to write separate equations for the cases of like and unlike charges. Equation (1.3) takes care of both cases correctly [Fig. 1.3(b)].
+- Equation (1.3) is valid for any sign of *q*<sub>1</sub> and *q*<sub>2</sub> whether positive or negative. If *q*<sub>1</sub> and *q*<sub>2</sub> are of the same sign (either both positive or both negative), **F**<sub>21</sub> is along $\hat{\mathbf{r}}_{21}$, which denotes repulsion, as it should be for like charges. If *q*<sub>1</sub> and *q*<sub>2</sub> are of opposite signs, **F**<sub>21</sub> is along – ɵ**r** <sub>21</sub>(= ɵ**r** <sub>12</sub>), which denotes attraction, as expected for unlike charges. Thus, we do not have to write separate equations for the cases of like and unlike charges. Equation (1.3) takes care of both cases correctly [Fig. 1.3(b)].
 
 - The force **F**<sub>12</sub> on charge *q*<sub>1</sub> due to charge *q*<sub>2</sub>, is obtained from Eq. (1.3), by simply interchanging 1 and 2, i.e.,
 
@@ -188,9 +190,7 @@ Thus, Coulomb’s law agrees with the Newton’s third law.
 
 ### Solution
 
-(a) (i) The electric force between an electron and a proton at a distance
-
-*r* apart is:
+(a) (i) The electric force between an electron and a proton at a distance *r* apart is:
 
 $$
 F_e = -\frac{1}{4\pi\varepsilon_0}\frac{e^2}{r^2}
@@ -350,13 +350,13 @@ It is clear also by symmetry that the three forces will sum to zero. Suppose tha
 
 **Solution** The forces acting on charge *q* at A due to charges *q* at B and –*q* at C are **F**<sub>12</sub> along BA and **F**<sub>13</sub> along AC respectively, as shown in Fig. 1.7. By the parallelogram law, the total force **F**<sub>1</sub> on the charge *q* at A is given by
 
-**F**<sub>1</sub> = *F* $\hat{\mathbf{r}}_<sub>1</sub>$ where $\hat{\mathbf{r}}_<sub>1</sub>$ is a unit vector along BC.
+**F**<sub>1</sub> = *F* $\hat{\mathbf{r}}_1$ where $\hat{\mathbf{r}}_1$ is a unit vector along BC.
 
-The force of attraction or repulsion for each pair of charges has the same magnitude $\footnotesize *F* = \dfrac{q^2}{4\pi\varepsilon_0 l^2}$
+The force of attraction or repulsion for each pair of charges has the same magnitude $\footnotesize F = \dfrac{q^2}{4\pi\varepsilon_0 l^2}$
 
  **Example 1.6**
 
-The total force **F**<sub>2</sub> on charge *q* at B is thus **F<sub>2</sub>** = *F* $\hat{\mathbf{r}}_<sub>2</sub>$, where $\hat{\mathbf{r}}_<sub>2</sub>$ is a unit vector along AC. Similarly the total force on charge –*q* at C is **F**<sub>3</sub> = $\sqrt{3}\,*F*\,\hat{\mathbf{n}}$, where $\hat{\mathbf{n}}$ is the unit vector along the direction bisecting the ∠BCA. It is interesting to see that the sum of the forces on the three charges is zero, i.e., **F**<sub>1</sub> + **F**<sub>2</sub> + **F**<sub>3</sub> = 0 The result is not at all surprising. It follows straight from the fact that Coulomb’s law is consistent with Newton’s third law. The proof is left to you as an exercise.
+The total force **F**<sub>2</sub> on charge *q* at B is thus **F<sub>2</sub>** = *F* $\hat{\mathbf{r}}_2$, where $\hat{\mathbf{r}}_2$ is a unit vector along AC. Similarly the total force on charge –*q* at C is **F**<sub>3</sub> = $\sqrt{3}\,F\,\hat{\mathbf{n}}$, where $\hat{\mathbf{n}}$ is the unit vector along the direction bisecting the ∠BCA. It is interesting to see that the sum of the forces on the three charges is zero, i.e., **F**<sub>1</sub> + **F**<sub>2</sub> + **F**<sub>3</sub> = 0 The result is not at all surprising. It follows straight from the fact that Coulomb’s law is consistent with Newton’s third law. The proof is left to you as an exercise.
 
  **Example 1.6**
 
@@ -364,9 +364,9 @@ The total force **F**<sub>2</sub> on charge *q* at B is thus **F<sub>2</sub>** =
 
 Let us consider a point charge *Q* placed in vacuum, at the origin O. If we place another point charge *q* at a point P, where **OP** = **r**, then the charge *Q* will exert a force on *q* as per Coulomb’s law. We may ask the question: If charge *q* is removed, then what is left in the surrounding? Is there nothing? If there is nothing at the point P, then how does a force act when we place the charge *q* at P. In order to answer such questions, the early scientists introduced the concept of *field*. According to this, we say that the charge *Q* produces an electric field everywhere in the surrounding. When another charge *q* is brought at some point P, the field there acts on it and produces a force. The electric field produced by the charge *Q* at a point **r** is given as
 
-![FIGURE 1.8 Electric](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch01/PHY12L-ch01-p014_fig01_14112026.svg)
+![FIGURE 1.8 Electric field (a) due to a charge Q, (b) due to a charge –Q.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch01/PHY12L-ch01-p014_fig01_14112026.svg)
 
-**FIGURE 1.8** Electric
+**FIGURE 1.8** Electric field (a) due to a charge *Q*, (b) due to a charge *–Q*.
 
 $$
 \mathbf{E}(\mathbf{r}) = \frac{1}{4\pi\varepsilon_0} \frac{Q}{r^2} \hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0} \frac{Q}{r^2} \hat{\mathbf{r}} \tag{1.6}
@@ -389,10 +389,6 @@ Equation (1.8) defines the SI unit of electric field as N/C*****.
 Some important remarks may be made here:
 
 - (i) From Eq. (1.8), we can infer that if *q* is unity, the electric field due to a charge *Q* is numerically equal to the force exerted by it. Thus, the *electric field due to a charge Q at a point in space may be defined as the force that a unit positive charge would experience if placed*
-
-field (a) due to a charge *Q*, (b) due to a
-
-charge *–Q*.
 
 **\*** An alternate unit V/m will be introduced in the next chapter. *at that point*. The charge *Q*, which is producing the electric field, is called a *source charge* and the charge *q*, which tests the effect of a source charge, is called a *test charge*. Note that the source charge *Q* must remain at its original location. However, if a charge *q* is brought at any point around *Q, Q* itself is bound to experience an electrical force due to *q* and will tend to move. A way out of this difficulty is to make *q* negligibly small. The force **F** is then negligibly small but the ratio **F**/*q* is finite and defines the electric field:
 
@@ -556,17 +552,13 @@ We have studied electric field in the last section. It is a vector quantity and 
 
 Another person may draw more lines. But the number of lines is not important. In fact, an infinite number of lines can be drawn in any region. It is the relative density of lines in different regions which is important.
 
-![FIGURE 1.13 Dependence of](https://d30lmobgrc5gb8.cloudfront.net/general/17112026/ncert/2026-27/PHY12L/ch01/p020_fig01-ac99546b_17112026.png)
+![FIGURE 1.13 Dependence of electric field strength on the distance and its relation to the number of field lines.](https://d30lmobgrc5gb8.cloudfront.net/general/17112026/ncert/2026-27/PHY12L/ch01/p020_fig01-ac99546b_17112026.png)
 
-**FIGURE 1.13** Dependence of
+**FIGURE 1.13** Dependence of electric field strength on the distance and its relation to the number of field lines.
 
 We draw the figure on the plane of paper, *i.e*., in two-dimensions but we live in three-dimensions. So if one wishes to estimate the density of field lines, one has to consider the number of lines per unit cross-sectional area, perpendicular to the lines. Since the electric field decreases as the square of the distance from a point charge and the area enclosing the charge increases as the square of the distance, the number of field lines crossing the enclosing area remains constant, whatever may be the distance of the area from the charge.
 
 We started by saying that the field lines carry information about the direction of electric field at different points in space. Having drawn a certain set of field lines, the relative density (i.e., closeness) of the field lines at different points indicates the relative strength of electric field at those points. The field lines crowd where the field is strong and are spaced apart where it is weak. Figure 1.13 shows a set of field lines. We can imagine two equal and small elements of area placed at points R and S normal to the field lines there. The number of field lines in our picture cutting the area elements is proportional to the magnitude of field at these points. The picture shows that the field at R is stronger than at S.
-
-electric field strength on the distance and its relation to the
-
-number of field lines.
 
 To understand the dependence of the field lines on the area, or rather the *solid angle* subtended by an area element, let us try to relate the area with the solid angle, a generalisation of angle to three dimensions. Recall how a (plane) angle is defined in two-dimensions. Let a small transverse line element Δ*l* be placed at a distance *r* from a point O. Then the angle subtended by Δ*l* at O can be approximated as Δθ = Δ*l*/*r*. Likewise, in three-dimensions the solid angle***** subtended by a small perpendicular plane area Δ*S*, at a distance *r*, can be written as ΔΩ = Δ*S*/*r*<sup>2</sup>. We know that in a given solid angle the number of radial field lines is the same. In Fig. 1.13, for two points P<sub>1</sub> and P<sub>2</sub> at distances *r*<sub>1</sub> and *r*<sub>2</sub> from the charge, the element of area subtending the solid angle ΔΩ is 2 <sub>1</sub>*r* ΔΩ at P<sub>1</sub> and an element of area <sup>2</sup> <sub>2</sub>*r* ΔΩ at P<sub>2</sub>, respectively. The number of lines (say *n*) cutting these area elements are the same. The number of field lines, cutting unit area element is therefore *n*/( 2 <sub>1</sub>*r* ΔΩ) at P<sub>1</sub> and *n*/( <sub>2</sub> 2*r* ΔΩ) at P<sub>2</sub>, respectively. Since *n* and ΔΩ are common, the strength of the field clearly has a 1/*r* <sup>2</sup> dependence.
 
@@ -591,7 +583,7 @@ Figure 1.14 shows the field lines around some simple charge configurations. As m
 
 Consider flow of a liquid with velocity **v**, through a small flat surface d*S*, in a direction normal to the surface. The rate of flow of liquid is given by the volume crossing the area per unit time *v* d*S* and represents the flux of liquid flowing across the plane. If the normal to the surface is not parallel to the direction of flow of liquid, *i.e*., to **v**, but makes an angle θ with it, the projected area in a plane perpendicular to **v** is δ d*S* cos θ. Therefore, the flux going out of the surface d*S* is **v**. $\hat{\mathbf{n}}$ d*S*. For the case of the electric field, we define an analogous quantity and call it *electric flux*. We should, however, note that there is no *flow* of a physically observable quantity unlike the case of liquid flow.
 
-In the picture of electric field lines described above, we saw that the number of field lines crossing a unit area, placed normal to the field at a point is a measure of the strength of electric field at that point. This means that if we place a small planar element of area DS normal to E at a point, the number of field lines crossing it is proportional* to E Δ*S*. Now suppose we tilt the area element by angle θ. Clearly, the number of field lines crossing the area element will be smaller. The projection of the area element normal to **E** is DS cosθ. Thus, the number of field lines crossing DS is proportional to *E* DS cosθ. When θ = 90°, field lines will be parallel to DS and will not cross it at all (Fig. 1.15).
+In the picture of electric field lines described above, we saw that the number of field lines crossing a unit area, placed normal to the field at a point is a measure of the strength of electric field at that point. This means that if we place a small planar element of area Δ*S* normal to **E** at a point, the number of field lines crossing it is proportional***** to *E* Δ*S*. Now suppose we tilt the area element by angle θ. Clearly, the number of field lines crossing the area element will be smaller. The projection of the area element normal to *E* is Δ*S* cosθ. Thus, the number of field lines crossing Δ*S* is proportional to *E* Δ*S* cosθ. When θ = 90°, field lines will be parallel to Δ*S* and will not cross it at all (Fig. 1.15).
 
 ![FIGURE 1.15 Dependence of flux on the inclination θ between E and ˆn .](https://d30lmobgrc5gb8.cloudfront.net/general/17112026/ncert/2026-27/PHY12L/ch01/p022_fig01-0732c0bd_17112026.png)
 
@@ -605,15 +597,15 @@ The orientation of area element and not merely its magnitude is important in man
 
 How to associate a vector to the area of a curved surface? We imagine dividing the surface into a large number of very small area elements. Each small area element may be treated as planar and a vector associated with it, as explained before.
 
-Notice one ambiguity here. The direction of an area element is along its normal. But a normal can point in two directions. Which direction do we choose as the direction of the vector associated with the area element? This problem is resolved by some convention appropriate to the given context. For the case of a closed surface, this convention is very simple. The vector associated with every area element of a closed surface is taken to be in the direction of the *outward* normal. This is the convention used in Fig. 1.16. Thus, the area element vector DS at a point on a closed surface equals DS $\hat{\mathbf{n}}$ where DS is the magnitude of the area element and $\hat{\mathbf{n}}$ is a unit vector in the direction of outward normal at that point.
+Notice one ambiguity here. The direction of an area element is along its normal. But a normal can point in two directions. Which direction do we choose as the direction of the vector associated with the area element? This problem is resolved by some convention appropriate to the given context. For the case of a closed surface, this convention is very simple. The vector associated with every area element of a closed surface is taken to be in the direction of the *outward* normal. This is the convention used in Fig. 1.16. Thus, the area element vector Δ**S** at a point on a closed surface equals Δ*S* $\hat{\mathbf{n}}$ where Δ*S* is the magnitude of the area element and $\hat{\mathbf{n}}$ is a unit vector in the direction of outward normal at that point.
 
-We now come to the definition of electric flux. Electric flux Df through an area element DS is defined by
+We now come to the definition of electric flux. Electric flux Δφ through an area element Δ**S** is defined by
 
 $$
 \Delta \phi = \mathbf{E} \cdot \Delta \mathbf{S} = E \, \Delta S \, \cos\theta \tag{1.11}
 $$
 
-which, as seen before, is proportional to the number of field lines cutting the area element. The angle θ here is the angle between **E** and Δ**S**. For a closed surface, with the convention stated already, θ is the angle between **E** and the outward normal to the area element. Notice we could look at the expression *E* DS cosq in two ways: E (Δ*S* cosq ) i.e., *E* times the
+which, as seen before, is proportional to the number of field lines cutting the area element. The angle θ here is the angle between **E** and Δ**S**. For a closed surface, with the convention stated already, θ is the angle between **E** and the outward normal to the area element. Notice we could look at the expression *E* Δ*S* cosθ in two ways: E (Δ*S* cosθ ) i.e., *E* times the
 
 **\*** It will not be proper to say that the number of field lines is equal to *E*Δ*S*. The number of field lines is after all, a matter of how many field lines we choose to draw. What is physically significant is the relative number of field lines crossing a given area at different points. projection of area normal to **E**, or *E*<sub>^</sub> Δ*S*, i.e., component of **E** along the normal to the area element times the magnitude of the area element. The unit of electric flux is N C<sup>–1</sup> m<sup>2</sup>.
 
@@ -721,7 +713,7 @@ In most molecules, the centres of positive charges and of negative charges***** 
 
 **Example 1.9** Two charges ±10 μC are placed 5.0 mm apart. Determine the electric field at (a) a point P on the axis of the dipole 15 cm away from its centre O on the side of the positive charge, as shown in Fig. 1.18(a), and (b) a point Q, 15 cm away from O on a line passing through O and normal to the axis of the dipole, as shown in Fig. 1.18(b).
 
-![FIGURE 1.18](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch01/p025_fig01_14112026.png)
+![FIGURE 1.18](figures/p025_fig01.png)
 
 **FIGURE 1.18**
 
@@ -895,9 +887,9 @@ since the magnitude of a unit vector is 1.
 
 The total flux through the sphere is obtained by adding up flux through all the different area elements:
 
-![FIGURE 1.23 Calculation of the](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch01/p030_fig01_14112026.png)
+![FIGURE 1.23 Calculation of the flux of uniform electric field through the surface of a cylinder.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch01/p030_fig01_14112026.png)
 
-**FIGURE 1.23** Calculation of the
+**FIGURE 1.23** Calculation of the flux of uniform electric field through the surface of a cylinder.
 
 $$
 \phi = \sum_{all\ \Delta S} \frac{q}{4 \pi \varepsilon_0 r^2} \Delta S
@@ -908,8 +900,6 @@ Since each area element of the sphere is at the same distance *r* from the charg
 $$
 \phi = \frac{q}{4\pi\varepsilon_o r^2} \sum_{all\ \Delta S} \Delta S = \frac{q}{4\pi\varepsilon_0 r^2} S
 $$
-
-flux of uniform electric field through the surface of a cylinder.
 
 Now *S*, the total area of the sphere, equals 4pr 2. Thus,
 
@@ -991,9 +981,9 @@ $$
 
 **Example 1.11** An electric field is uniform, and in the positive *x* direction for positive *x*, and uniform with the same magnitude but in the negative *x* direction for negative *x*. It is given that **E** = 200 $\hat{\mathbf{i}}$ N/C for *x* > 0 and **E** = –200 $\hat{\mathbf{i}}$ N/C for *x* < 0. A right circular cylinder of length 20 cm and radius 5 cm has its centre at the origin and its axis along the *x-*axis so that one face is at *x* = +10 cm and the other is at *x* = –10 cm (Fig. 1.25). (a) What is the net outward flux through each flat face? (b) What is the flux through the side of the cylinder? (c) What is the net outward flux through the cylinder? (d) What is the net charge inside the cylinder?
 
-![FIGURE 1.25 (d) The net charge within the cylinder can be found by using Gauss’s](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch01/p032_fig01_14112026.png)
+![FIGURE 1.25 (d) The net charge within the cylinder can be found by using Gauss’s law which gives](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch01/p032_fig01_14112026.png)
 
-**FIGURE 1.25** (d) The net charge within the cylinder can be found by using Gauss’s
+**FIGURE 1.25** (d) The net charge within the cylinder can be found by using Gauss’s law which gives
 
 ### Solution
 
@@ -1018,8 +1008,6 @@ $$
 $$
 
  **Example 1.11**
-
-law which gives
 
 $$
 \begin{aligned} q &= \varepsilon_0 \phi \\ &= 3.14 \times 8.854 \times 10^{-12} \ \mathrm{C} \\ &= 2.78 \times 10^{-11} \ \mathrm{C} \end{aligned}
@@ -1149,6 +1137,8 @@ To find the electric field **E**(**r**) at a point P which is a distance *r* awa
 
  **Example 1.12**
 
+- (i) *r* < *R* : The electric flux φ enclosed by the spherical surface is
+
 $$
 \phi = E(r) \times 4 \pi r^{2}
 $$
@@ -1196,7 +1186,7 @@ $$
 \mathbf{F}_{21} = \text{force on } q_2 \text{ due to } q_1 = \frac{k \ (q_1 q_2)}{r_{21}^2} \hat{\mathbf{r}}_{21}
 $$
 
-where $\hat{\mathbf{r}}_{21}$ is a unit vector in the direction from *q*<sub>1</sub> to *q*<sub>2</sub> and $*k* = \dfrac{1}{4\pi\varepsilon_0}$ is the constant of proportionality.
+where $\hat{\mathbf{r}}_{21}$ is a unit vector in the direction from *q*<sub>1</sub> to *q*<sub>2</sub> and $k = \dfrac{1}{4\pi\varepsilon_0}$ is the constant of proportionality.
 
 In SI units, the unit of charge is coulomb. The experimental value of the constant ε<sub>0</sub> is
 
@@ -1269,7 +1259,8 @@ where Δ*S* is the magnitude of the area element and n̂ is normal to the area e
 For an area element of a closed surface, n̂ is taken to be the direction of *outward* normal, by convention.
 
 15. *Gauss’s law*: The flux of electric field through any closed surface *S* is 1/ε<sub>0</sub> times the total charge enclosed by *S*. The law is especially useful in determining electric field **E**, when the source distribution has simple symmetry:
-   (i) *Thin infinitely long straight wire of uniform linear charge density* λ
+
+- (i) *Thin infinitely long straight wire of uniform linear charge density* λ
 
 $$
 \mathbf{E} = \frac{\lambda}{2 \pi \varepsilon_0 r} \hat{\mathbf{n}}

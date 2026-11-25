@@ -422,7 +422,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -800,7 +800,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -1148,7 +1148,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -1631,7 +1631,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -2005,7 +2005,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -2473,7 +2473,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -2821,7 +2821,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -3199,7 +3199,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -3635,7 +3635,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -4133,7 +4133,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -4616,7 +4616,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -5144,7 +5144,7 @@
     612.0,
     777.6
    ],
-   "header": "Current Electricity",
+   "header": "Current\nElectricity",
    "header_bbox": [
     0.6552,
     0.0692,
@@ -5512,7 +5512,7 @@
      "bbox": [
       0.098,
       0.1406,
-      0.543,
+      0.4387,
       0.177
      ],
      "page_file": "001"
@@ -5540,7 +5540,7 @@
    "ink": "#231f20",
    "print_font": "CenturyGothic",
    "print_size_pt": 30.0,
-   "a2_block_n": 2,
+   "a2_block_n": 3,
    "path": "001",
    "belongs": "chapter",
    "page_files": [
@@ -11770,7 +11770,128 @@
      "path": "007.008",
      "belongs": "chapter",
      "frag_line_geom": [
-      null,
+      [
+       {
+        "from": 0,
+        "row": 0,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.7872,
+         0.5503,
+         0.8004
+        ]
+       },
+       {
+        "from": 58,
+        "row": 1,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.8037,
+         0.5503,
+         0.8169
+        ]
+       },
+       {
+        "from": 116,
+        "row": 2,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.8203,
+         0.5501,
+         0.8366
+        ]
+       },
+       {
+        "from": 175,
+        "row": 3,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.8366,
+         0.5503,
+         0.853
+        ]
+       },
+       {
+        "from": 237,
+        "row": 4,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.853,
+         0.5503,
+         0.8663
+        ]
+       },
+       {
+        "from": 294,
+        "row": 5,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.8696,
+         0.5503,
+         0.8828
+        ]
+       },
+       {
+        "from": 353,
+        "row": 6,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.886,
+         0.5503,
+         0.8992
+        ]
+       },
+       {
+        "from": 409,
+        "row": 7,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.9024,
+         0.5503,
+         0.9157
+        ]
+       },
+       {
+        "from": 465,
+        "row": 8,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.919,
+         0.5501,
+         0.9321
+        ]
+       },
+       {
+        "from": 521,
+        "row": 9,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.098,
+         0.9354,
+         0.5503,
+         0.9486
+        ]
+       }
+      ],
       [
        {
         "from": 0,
@@ -14383,18 +14504,6 @@
            "hyphen": false,
            "bbox": [
             0.1569,
-            0.7345,
-            0.3595,
-            0.7465
-           ]
-          },
-          {
-           "from": 157,
-           "row": 2,
-           "solo": false,
-           "hyphen": false,
-           "bbox": [
-            0.3746,
             0.7326,
             0.6664,
             0.7492
@@ -17853,6 +17962,56 @@
      "a2_block_n": 5,
      "path": "010.003",
      "belongs": "chapter",
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.3137,
+        0.4174,
+        0.902,
+        0.4339
+       ]
+      },
+      {
+       "from": 71,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.3137,
+        0.4337,
+        0.9018,
+        0.4505
+       ]
+      },
+      {
+       "from": 141,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.3137,
+        0.4477,
+        0.9017,
+        0.4634
+       ]
+      },
+      {
+       "from": 214,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.3137,
+        0.4668,
+        0.5207,
+        0.4799
+       ]
+      }
+     ],
      "page_files": [
       "010"
      ]
@@ -27448,6 +27607,44 @@
      "image_sha256": "f211c2d83dded92a3adc37c6efbf83c02259b00d242c51c9fedc80bf284e1b11"
     },
     {
+     "kind": "figure",
+     "boxes": [
+      {
+       "page": 97,
+       "src": "measured",
+       "bbox": [
+        0.6271,
+        0.1586,
+        0.7891,
+        0.3398
+       ],
+       "page_file": "017"
+      }
+     ],
+     "pages": [
+      97
+     ],
+     "page_file": "017",
+     "caption": "",
+     "id": "f_JHmZgM",
+     "source": "text_layer",
+     "qa": "auto",
+     "column": "body",
+     "size_rel": 1.0,
+     "path": "013.040",
+     "belongs": "chapter",
+     "image_local": "figures/p097_fig02.png",
+     "image_bbox": [
+      0.6206,
+      0.1535,
+      0.7956,
+      0.3449
+     ],
+     "page_files": [
+      "017"
+     ]
+    },
+    {
      "kind": "para",
      "boxes": [
       {
@@ -27478,7 +27675,7 @@
        "to": 33
       }
      ],
-     "id": "p_JHmZgM",
+     "id": "p_fKBHmd",
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
@@ -27490,7 +27687,7 @@
      "print_font": "Symbol",
      "print_size_pt": 10.4,
      "a2_block_n": 2,
-     "path": "013.040",
+     "path": "013.041",
      "belongs": "chapter",
      "marks": [],
      "page_files": [
@@ -27526,7 +27723,7 @@
        "to": 31
       }
      ],
-     "id": "b_fKBHmd",
+     "id": "b_13Nrko",
      "source": "page_image",
      "qa": "auto",
      "column": "body",
@@ -27538,7 +27735,7 @@
      "print_size_pt": 13.0,
      "a2_block_n": 7,
      "rotated": "down",
-     "path": "013.041",
+     "path": "013.042",
      "belongs": "chapter",
      "page_files": [
       "017"
@@ -27615,7 +27812,7 @@
        "to": 304
       }
      ],
-     "id": "p_13Nrko",
+     "id": "p_mVpsjC",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -27627,8 +27824,82 @@
      "print_size_pt": 10.5,
      "first_indent_pt": 18.0,
      "a2_block_n": 3,
-     "path": "013.042",
+     "path": "013.043",
      "belongs": "chapter",
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1274,
+        0.2299,
+        0.558,
+        0.243
+       ]
+      },
+      {
+       "from": 53,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.098,
+        0.2465,
+        0.558,
+        0.2598
+       ]
+      },
+      {
+       "from": 111,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.098,
+        0.263,
+        0.5577,
+        0.2796
+       ]
+      },
+      {
+       "from": 175,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.098,
+        0.2793,
+        0.558,
+        0.2924
+       ]
+      },
+      {
+       "from": 232,
+       "row": 4,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.098,
+        0.2959,
+        0.558,
+        0.3092
+       ]
+      },
+      {
+       "from": 295,
+       "row": 5,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.098,
+        0.3124,
+        0.1665,
+        0.329
+       ]
+      }
+     ],
      "page_files": [
       "017"
      ],
@@ -27716,7 +27987,7 @@
        "to": 264
       }
      ],
-     "id": "p_mVpsjC",
+     "id": "p_Zi5p06",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -27728,7 +27999,7 @@
      "print_size_pt": 10.5,
      "first_indent_pt": 18.0,
      "a2_block_n": 4,
-     "path": "013.043",
+     "path": "013.044",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -27839,7 +28110,7 @@
      "terms": [
       "Gustav Robert Kirchhoff (1824 – 1887)"
      ],
-     "id": "p_Zi5p06",
+     "id": "p_R44vto",
      "source": "page_image",
      "qa": "auto",
      "column": "body",
@@ -27851,7 +28122,7 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 9.5,
      "a2_block_n": 9,
-     "path": "013.044",
+     "path": "013.045",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -28083,7 +28354,7 @@
        "to": 30
       }
      ],
-     "id": "p_R44vto",
+     "id": "p_1HuObI",
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
@@ -28095,7 +28366,7 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 10.7,
      "a2_block_n": 5,
-     "path": "013.045",
+     "path": "013.046",
      "belongs": "chapter",
      "marks": [],
      "page_files": [
@@ -28134,7 +28405,7 @@
        "to": 39
       }
      ],
-     "id": "p_1HuObI",
+     "id": "p_YX4bvr",
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
@@ -28146,7 +28417,7 @@
      "print_font": "Symbol-Italic",
      "print_size_pt": 10.6,
      "a2_block_n": 6,
-     "path": "013.046",
+     "path": "013.047",
      "belongs": "chapter",
      "page_files": [
       "017"
@@ -40766,6 +41037,8 @@
    "lines_moved": 32,
    "rejoined": 16
   },
+  "inline_math_scraps_dropped": 0,
+  "scrambled_headings_fixed": 0,
   "tables_snapped_to_panels": 0
  },
  "layout_join": {
@@ -43000,7 +43273,7 @@
    "node_ids": [
     "p_r4fgIl",
     "p_eQlVOX",
-    "p_JHmZgM"
+    "p_fKBHmd"
    ],
    "kinds": [
     "para",
@@ -43051,8 +43324,8 @@
     45
    ],
    "node_ids": [
-    "b_fKBHmd",
-    "p_Zi5p06"
+    "b_13Nrko",
+    "p_R44vto"
    ],
    "kinds": [
     "box",
@@ -43076,7 +43349,7 @@
     43
    ],
    "node_ids": [
-    "p_13Nrko"
+    "p_mVpsjC"
    ],
    "kinds": [
     "para"
@@ -43102,7 +43375,7 @@
    ],
    "node_ids": [
     "p_eQlVOX",
-    "p_JHmZgM"
+    "p_fKBHmd"
    ],
    "kinds": [
     "para",

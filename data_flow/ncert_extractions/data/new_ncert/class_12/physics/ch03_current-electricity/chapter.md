@@ -597,6 +597,8 @@ $$
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch03/p097_fig01_14112026.png)
 
+![](figures/p097_fig02.png)
+
 $$
 \frac{\varepsilon_{eq}}{r_{eq}} = \frac{\varepsilon_1}{r_1} + \frac{\varepsilon_2}{r_2} \tag{3.57}
 $$

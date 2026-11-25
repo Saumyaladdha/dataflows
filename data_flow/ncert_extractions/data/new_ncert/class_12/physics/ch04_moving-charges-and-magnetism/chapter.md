@@ -215,7 +215,7 @@ The Biot-Savart law for the magnetic field has certain similarities, as well as,
 
 - (i) Both are long range, since both depend inversely on the square of distance from the source to the point of interest. The principle of superposition applies to both fields. [In this connection, note that the magnetic field is *linear* in the *source I* d***l*** just as the electrostatic field is linear in its source: the electric charge.]
 - (ii) The electrostatic field is produced by a scalar source, namely, the electric charge. The magnetic field is produced by a vector source *I* d***l***.
-- (iii) The electrostatic field is along the displacement vecto**r** joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector r and the current element *I* d***l***.
+- (iii) The electrostatic field is along the displacement vector joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector **r** and the current element *I* d***l***.
 - (iv) There is an angle dependence in the Biot-Savart law which is not present in the electrostatic case. In Fig. 4.7, the magnetic field at any point in the direction of d***l*** (the dashed line) is zero. Along this line, θ = 0, sin θ = 0 and from Eq. [4.7(a)], |d**B**| = 0.
 
 There is an interesting relation between ε₀, the permittivity of free space; µ₀, the permeability of free space; and *c*, the speed of light in vacuum:
@@ -441,7 +441,7 @@ It should be noted that while Ampere’s circuital law holds for any loop, it ma
 
 ## 4.7 The Solenoid
 
-We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other. solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis.
+We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other.
 
 ![FIGURE 4.15 (a) The magnetic field due to a section of the solenoid which has been stretched out for clarity. Only the exterior semi-circular part is shown. Notice how the circular loops between neighbouring turns tend to cancel.
 (b) The magnetic field of a finite solenoid.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch04/p121_fig01_14112026.png)
@@ -449,11 +449,9 @@ We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s
 **FIGURE 4.15** (a) The magnetic field due to a section of the solenoid which has been stretched out for clarity. Only the exterior semi-circular part is shown. Notice how the circular loops between neighbouring turns tend to cancel.
 (b) The magnetic field of a finite solenoid.
 
-![Figure 4.15 displays the magnetic field lines for a finite solenoid. We show a section of this solenoid in an enlarged manner in Fig. 4.15(a). Figure 4.15(b) shows the entire finite solenoid with its magnetic field. In Fig. 4.15(a), it is clear from the circular loops that the field between two neighbouring turns vanishes. In Fig. 4.15(b), we see that the field at the interior mid-point P is uniform, strong and along the axis of the solenoid. The field at the exterior mid-point Q is weak and moreover is along the axis of the solenoid with no perpendicular or normal component. As the](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch04/p121_fig02_14112026.png)
+Figure 4.15 displays the magnetic field lines for a finite solenoid. We show a section of this solenoid in an enlarged manner in Fig. 4.15(a). Figure 4.15(b) shows the entire finite solenoid with its magnetic field. In Fig. 4.15(a), it is clear from the circular loops that the field between two neighbouring turns vanishes. In Fig. 4.15(b), we see that the field at the interior mid-point P is uniform, strong and along the axis of the solenoid. The field at the exterior mid-point Q is weak and moreover is along the axis of the solenoid with no perpendicular or normal component. As the solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis.
 
-**Figure 4.15** displays the magnetic field lines for a finite solenoid. We show a section of this solenoid in an enlarged manner in Fig. 4.15(a). Figure 4.15(b) shows the entire finite solenoid with its magnetic field. In Fig. 4.15(a), it is clear from the circular loops that the field between two neighbouring turns vanishes. In Fig. 4.15(b), we see that the field at the interior mid-point P is uniform, strong and along the axis of the solenoid. The field at the exterior mid-point Q is weak and moreover is along the axis of the solenoid with no perpendicular or normal component. As the
-
-![FIGURE 4.16 The magnetic field of a very long solenoid. We consider a rectangular Amperian loop abcd to determine the field.](https://d30lmobgrc5gb8.cloudfront.net/general/19112026/ncert/2026-27/PHY12L/ch04/015_vec01-9d032555_19112026.png)
+![FIGURE 4.16 The magnetic field of a very long solenoid. We consider a rectangular Amperian loop abcd to determine the field.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch04/p121_fig02_14112026.png)
 
 **FIGURE 4.16** The magnetic field of a very long solenoid. We consider a rectangular Amperian loop abcd to determine the field.
 
@@ -777,17 +775,17 @@ The quantity in brackets is a constant for a given galvanometer.
 
 The galvanometer can be used in a number of ways. It can be used as a detector to check if a current is flowing in the circuit. We have come across this usage in the Wheatstone’s bridge arrangement. In this usage the neutral position of the pointer (when no current is flowing through the galvanometer) is in the middle of the scale and not at the left end as shown in Fig.4.20. Depending on the direction of the current, the pointer’s deflection is either to the right or the left.
 
-The galvanomete*r* cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called *shunt resistance*, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,
+The galvanometer cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called *shunt resistance*, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,
 
 ![FIGURE 4.21 Conversion of a galvanometer (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.](https://d30lmobgrc5gb8.cloudfront.net/general/19112026/ncert/2026-27/PHY12L/ch04/p130_fig02-06cee88a_19112026.png)
 
-**FIGURE 4.21** Conversion of a galvanomete*r* (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.
+**FIGURE 4.21** Conversion of a galvanometer (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.
 
 $$
 R_G r_s / (R_G + r_s) \simeq r_s \quad \text{if} \quad R_G >> r_s
 $$
 
-If rₛ has small value, in relation to the resistance of the rest of the circuit Rc, the effect of introducing the measuring instrument is also small and negligible. This arrangement is schematically shown in Fig. 4.21. The scale of this ammete*r* is calibrated and then graduated to read off the current value with ease. We define the *current sensitivity of the galvanometer as the deflection per unit current*. From Eq. (4.26) this current sensitivity is,
+If rₛ has small value, in relation to the resistance of the rest of the circuit *R*<sub>c</sub>, the effect of introducing the measuring instrument is also small and negligible. This arrangement is schematically shown in Fig. 4.21. The scale of this ammeter is calibrated and then graduated to read off the current value with ease. We define the *current sensitivity of the galvanometer as the deflection per unit current*. From Eq. (4.26) this current sensitivity is,
 
 $$
 \frac{\phi}{I} = \frac{NAB}{k} \tag{4.27}
@@ -825,7 +823,7 @@ $$
 
 remains unchanged. So in general, the modification needed for conversion of a galvanometer to an ammeter will be different from what is needed for converting it into a voltmeter.
 
-**Example 4.12** In the circuit (Fig. 4.23) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance *R<sub>G</sub>* = 60.00 Ω; (b) is a galvanomete*r* described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?
+**Example 4.12** In the circuit (Fig. 4.23) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance *R<sub>G</sub>* = 60.00 Ω; (b) is a galvanometer described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?
 
 ![FIGURE 4.23](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch04/p131_fig02_14112026.png)
 
@@ -890,7 +888,7 @@ $$
 8. The magnitude of the field *B* inside a *long solenoid* carrying a current *I* is *B* = µ₀*nI* where *n* is the number of turns per unit length.
 9. Parallel currents attract and anti-parallel currents repel.
 10. A planar loop carrying a current *I*, having *N* closely wound turns, and an area *A* possesses a magnetic moment **m** where, **m** = N *I* **A** and the direction of **m** is given by the right-hand thumb rule : curl the palm of your right hand along the loop with the fingers pointing in the direction of the current. The thumb sticking out gives the direction of **m** (and **A**) When this loop is placed in a uniform magnetic field **B**, the force **F** on it is: *F = 0* And the torque on it is, τ **= m × B** In a moving coil galvanometer, this torque is balanced by a counter-torque due to a spring, yielding *k*φ *= NI AB* where φ is the equilibrium deflection and *k* the torsion constant of the spring.
-11. A moving coil galvanomete*r* can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.
+11. A moving coil galvanometer can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.
 
 | Physical Quantity | Symbol | Nature | Dimensions | Units | Remarks |
 | --- | --- | --- | --- | --- | --- |

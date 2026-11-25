@@ -6,6 +6,8 @@
 
 ## Chapter Two
 
+## Chapter Two
+
 ## 2.1 INTRODUCTION
 
 In Chapters 5 and 7 (Class XI), the notion of potential energy was introduced. When an external force does work in taking a body from a point to another against a force like spring force or gravitational force, that work gets stored as potential energy of the body. When the external force is removed, the body moves, gaining kinetic energy and losing an equal amount of potential energy. The sum of kinetic and potential energies is thus conserved. Forces of this kind are called conservative forces. Spring force and gravitational force are examples of conservative forces.
@@ -47,6 +49,8 @@ Two important comments may be made at this stage:
 (ii) Equation (2.2) defines *potential energy difference* in terms of the physically meaningful quantity *work*. Clearly, potential energy so defined is undetermined to within an additive constant. What this means is that the actual value of potential energy is not physically significant; it is only the difference of potential energy that is significant. We can always add an arbitrary constant α to potential energy at every point, since this will not change the potential energy difference:
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch02/p047_fig01_14112026.png)
+
+![](figures/p047_fig02.png)
 
 $$
 (U_P + \alpha) - (U_R + \alpha) = U_P - U_R
@@ -928,7 +932,7 @@ $$
 
 Figure 2.28 (a) shows two capacitors arranged in parallel. In this case, the same potential difference is applied across both the capacitors. But the plate charges (±*Q*<sub>1</sub>) on capacitor 1 and the plate charges (±*Q*<sub>2</sub>) on the capacitor 2 are not necessarily the same:
 
-![FIGURE 2.28 Parallel combination of (a) two capacitors, (b) n capacitors.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch02/p072_fig01_14112026.png)
+![FIGURE 2.28 Parallel combination of (a) two capacitors, (b) n capacitors.](figures/p072_fig01.png)
 
 **FIGURE 2.28** Parallel combination of (a) two capacitors, (b) n capacitors.
 
@@ -1130,7 +1134,7 @@ where *r*<sub>12</sub> is distance between *q*<sub>1</sub> and *q*<sub>2</sub>.
 7. The potential energy of a charge *q* in an external potential *V*(**r**) is *qV*(**r**). The potential energy of a dipole moment **p** in a uniform electric field **E** is –**p.E**.
 8. Electrostatics field **E** is zero in the interior of a conductor; just outside the surface of a charged conductor, **E** is normal to the surface given by
 
-where $\hat{\mathbf{**n**}}$ is the unit vector along the outward normal to the surface and σ is the surface charge density. Charges in a conductor can reside only at its surface. Potential is constant within and on the surface of a conductor. In a cavity within a conductor (with no charges), the electric field is zero.
+where $\hat{\mathbf{n}}$ is the unit vector along the outward normal to the surface and σ is the surface charge density. Charges in a conductor can reside only at its surface. Potential is constant within and on the surface of a conductor. In a cavity within a conductor (with no charges), the electric field is zero.
 
 $$
 \mathbf{E} = \frac{\sigma}{\varepsilon_0} \hat{\mathbf{n}}

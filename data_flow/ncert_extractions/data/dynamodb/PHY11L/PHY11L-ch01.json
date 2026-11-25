@@ -570,7 +570,7 @@
      0.6376,
      0.0965,
      0.8305,
-     0.2945
+     0.2906
     ],
     "page_file": "002"
    },
@@ -586,7 +586,7 @@
     "page_file": "002"
    }
   ],
-  "caption": "Fig. 1.1 Description of (a) plane angle dθ and (b) solid angle dΩ .",
+  "caption": "Fig. 1.1 Description of (a) plane angle dθ and (b) solid angle dΩ.",
   "image": "https://d30lmobgrc5gb8.cloudfront.net/general/29102026/ncert/2024-25/PHY11L/ch01/p002_fig01_29102026.png",
   "image_sha256": "444a23360767b2c7981b67397d0ce7dceb802668640af8eb2720c66cda987a27",
   "source": "text_layer",
@@ -717,8 +717,7 @@
   ],
   "caption": "Table 1.1 SI Base Quantities and Units*",
   "table_text": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency Δνcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and Δνcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency Δνcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of Δνcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and Δνcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and Δνcs.",
-  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/29102026/ncert/2024-25/PHY11L/ch01/p002_table02_29102026.png",
-  "image_sha256": "d7e523d7617128f911b0f9134199aca62ef66e489b74967fdfb19ff6818868f6",
+  "image_local": "figures/p002_table02.png",
   "source": "text_layer",
   "qa": "auto",
   "list_key": "PHY11#EN#table"
@@ -726,7 +725,49 @@
  {
   "PK": "CH#PHY11-01#EN",
   "SK": "N#004.008",
-  "id": "p_CXDO8p",
+  "id": "t_CXDO8p",
+  "kind": "table",
+  "book": "PHY11",
+  "book_id": "PHY11L",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "latest",
+  "lang": "EN",
+  "reprint": "2024-25",
+  "chapter_no": 1,
+  "chapter_title": "Units and Measurement",
+  "topic_no": "1.2",
+  "topic_title": "THE INTERNATIONAL SYSTEM OF UNITS",
+  "topic_id": "s_2b6BVZ",
+  "address": "Phy 11 › Ch 1 › 1.2 THE INTERNATIONAL SYSTEM OF UNITS",
+  "body": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency ∆νcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 × 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and ∆νcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ∆νcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 × 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.",
+  "body_md": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency ∆νcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 × 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and ∆νcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ∆νcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 × 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.",
+  "pages": [
+   2
+  ],
+  "boxes": [
+   {
+    "page": 2,
+    "src": "a2-agent",
+    "bbox": [
+     0.1676,
+     0.3851,
+     0.8872,
+     0.8623
+    ],
+    "page_file": "002"
+   }
+  ],
+  "table_text": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency ∆νcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 × 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and ∆νcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ∆νcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 × 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.",
+  "image_local": "figures/p002_table03.png",
+  "source": "page_image",
+  "qa": "auto",
+  "list_key": "PHY11#EN#table"
+ },
+ {
+  "PK": "CH#PHY11-01#EN",
+  "SK": "N#004.009",
+  "id": "p_C40vMl",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -795,8 +836,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#004.009",
-  "id": "t_C40vMl",
+  "SK": "N#004.010",
+  "id": "t_y5mstk",
   "kind": "table",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -840,8 +881,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#004.010",
-  "id": "p_y5mstk",
+  "SK": "N#004.011",
+  "id": "p_YlnFkE",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -893,8 +934,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#004.011",
-  "id": "p_YlnFkE",
+  "SK": "N#004.012",
+  "id": "p_rtm0tN",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -961,8 +1002,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#004.012",
-  "id": "p_rtm0tN",
+  "SK": "N#004.013",
+  "id": "p_n7pnVy",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -1231,8 +1272,8 @@
  {
   "PK": "CH#PHY11-01#EN",
   "SK": "N#005.003",
-  "id": "p_AYVJGj",
-  "kind": "para",
+  "id": "l_AYVJGj",
+  "kind": "list",
   "book": "PHY11",
   "book_id": "PHY11L",
   "grade": 11,
@@ -1245,22 +1286,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶3",
-  "para_no": 3,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES",
   "body": "(1) For example, the length 2.308 cm has four significant figures. But in different units, the same value can be written as 0.02308 m or 23.08 mm or 23080 µm.",
-  "body_md": "(1) For example, the length 2.308 cm has four significant figures. But in different units, the same value can be written as 0.02308 m or 23.08 mm or 23080 µm.",
-  "sentences": [
-   {
-    "n": 1,
-    "from": 0,
-    "to": 66
-   },
-   {
-    "n": 2,
-    "from": 67,
-    "to": 158
-   }
-  ],
   "pages": [
    3
   ],
@@ -1275,6 +1302,76 @@
      0.8577
     ],
     "page_file": "003"
+   }
+  ],
+  "items": [
+   {
+    "body": "(1) For example, the length 2.308 cm has four significant figures. But in different units, the same value can be written as 0.02308 m or 23.08 mm or 23080 µm.",
+    "marks": [],
+    "body_md": "(1) For example, the length 2.308 cm has four significant figures. But in different units, the same value can be written as 0.02308 m or 23.08 mm or 23080 µm.",
+    "sentences": [
+     {
+      "n": 1,
+      "from": 0,
+      "to": 66
+     },
+     {
+      "n": 2,
+      "from": 67,
+      "to": 158
+     }
+    ],
+    "number": null,
+    "line_geom": [
+     {
+      "from": 0,
+      "row": 0,
+      "solo": true,
+      "hyphen": false,
+      "bbox": [
+       0.4871,
+       0.7965,
+       0.8329,
+       0.8092
+      ]
+     },
+     {
+      "from": 46,
+      "row": 1,
+      "solo": true,
+      "hyphen": false,
+      "bbox": [
+       0.4871,
+       0.8119,
+       0.8329,
+       0.8247
+      ]
+     },
+     {
+      "from": 95,
+      "row": 2,
+      "solo": true,
+      "hyphen": false,
+      "bbox": [
+       0.4871,
+       0.8274,
+       0.8329,
+       0.8401
+      ]
+     },
+     {
+      "from": 143,
+      "row": 3,
+      "solo": true,
+      "hyphen": false,
+      "bbox": [
+       0.4871,
+       0.8447,
+       0.6185,
+       0.8577
+      ]
+     }
+    ]
    }
   ],
   "source": "page_image",
@@ -1298,8 +1395,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶4",
-  "para_no": 4,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶3",
+  "para_no": 3,
   "body": "All these numbers have the same number of significant figures (digits 2, 3, 0, 8), namely four.",
   "body_md": "All these numbers have the same number of significant figures (digits 2, 3, 0, 8), namely four.",
   "sentences": [
@@ -1346,8 +1443,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶5",
-  "para_no": 5,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶4",
+  "para_no": 4,
   "body": "This shows that the location of decimal point is of no consequence in determining the number of significant figures.",
   "body_md": "This shows that the location of decimal point is of no consequence in determining the number of significant figures.",
   "sentences": [
@@ -1394,8 +1491,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶6",
-  "para_no": 6,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶5",
+  "para_no": 5,
   "body": "The example gives the following rules :",
   "body_md": "The example gives the following rules :",
   "sentences": [
@@ -1643,8 +1740,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶7",
-  "para_no": 7,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶6",
+  "para_no": 6,
   "body": "(2) There can be some confusion regarding the trailing zero(s). Suppose a length is reported to be 4.700 m. It is evident that the zeroes here are meant to convey the precision of measurement and are, therefore, significant. [If these were not, it would be superfluous to write them explicitly, the reported measurement would have been simply 4.7 m]. Now suppose we change units, then",
   "body_md": "(2) There can be some confusion regarding the trailing zero(s). Suppose a length is reported to be 4.700 m. It is evident that the zeroes here are meant to convey the precision of measurement and are, therefore, significant. [If these were not, it would be superfluous to write them explicitly, the reported measurement would have been simply 4.7 m]. Now suppose we change units, then",
   "sentences": [
@@ -1706,8 +1803,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶8",
-  "para_no": 8,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶7",
+  "para_no": 7,
   "body": "4.700 m = 470.0 cm = 4700 mm = 0.004700 km",
   "body_md": "4.700 m = 470.0 cm = 4700 mm = 0.004700 km",
   "sentences": [
@@ -1753,8 +1850,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶9",
-  "para_no": 9,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶8",
+  "para_no": 8,
   "body": "Since the last number has trailing zero(s) in a number with no decimal, we would conclude erroneously from observation (1) above that the number has two significant figures, while in fact, it has four significant figures and a mere change of units cannot change the number of significant figures.",
   "body_md": "Since the last number has trailing zero(s) in a number with no decimal, we would conclude erroneously from observation (1) above that the number has *two* significant figures, while in fact, it has four significant figures and a mere change of units cannot change the number of significant figures.",
   "marks": [
@@ -1808,10 +1905,10 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶10",
-  "para_no": 10,
-  "body": "(3) To remove such ambiguities in determining the number of significant figures, the best way is to report every measurement in scientific notation (in the power of 10). In this notation, every number is expressed as a × 10b, where a is a number between 1 and 10, and b is any positive or negative exponent (or power) of 10. In order to get an approximate idea of the number, we may round off the number a to 1 (for a ≤5) and to 10 (for 5<a ≤10). Then the number can be expressed approximately as 10b in which the exponent (or power) b of 10 is called order of magnitude of the physical quantity. When only an estimate is required, the quantity is of the order of 10b. For example, the diameter of the earth (1.28×107m) is of the order of 107m with the order of magnitude 7. The diameter of hydrogen atom (1.06 ×10–10m) is of the order of 10–10m, with the order of magnitude –10. Thus, the diameter of the earth is 17 orders of magnitude larger than the hydrogen atom.",
-  "body_md": "(3) **To remove such ambiguities in determining the number of significant figures, the best way is to report every measurement in scientific notation (in the power of 10)**. In this notation, every number is expressed as *a* × 10*<sup>b</sup>*, where *a* is a number between 1 and 10, and *b* is any positive or negative exponent (or power) of 10. In order to get an approximate idea of the number, we may round off the number *a* to 1 (for *a* ≤5) and to 10 (for 5<*a* ≤10). Then the number can be expressed approximately as 10<sup>b</sup> in which the exponent (or power) b of 10 is called **order of magnitude** of the physical quantity. When only an estimate is required, the quantity is of the order of 10<sup>b</sup>. For example, the diameter of the earth (1.28×10<sup>7</sup>m) is of the order of 10<sup>7</sup>m with the order of magnitude 7. The diameter of hydrogen atom (1.06 *×*10<sup>–10</sup>m) is of the order of 10<sup>–10</sup>m, with the order of magnitude –10. Thus, the diameter of the earth is 17 orders of magnitude larger than the hydrogen atom.",
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶9",
+  "para_no": 9,
+  "body": "(3) To remove such ambiguities in determining the number of significant figures, the best way is to report every measurement in scientific notation (in the power of 10). In this notation, every number is expressed as a × 10ᵇ, where a is a number between 1 and 10, and b is any positive or negative exponent (or power) of 10. In order to get an approximate idea of the number, we may round off the number a to 1 (for a ≤5) and to 10 (for 5<a ≤10). Then the number can be expressed approximately as 10ᵇ in which the exponent (or power) b of 10 is called order of magnitude of the physical quantity. When only an estimate is required, the quantity is of the order of 10ᵇ. For example, the diameter of the earth (1.28×10⁷m) is of the order of 10⁷m with the order of magnitude 7. The diameter of hydrogen atom (1.06 ×10⁻¹⁰m) is of the order of 10⁻¹⁰m, with the order of magnitude –10. Thus, the diameter of the earth is 17 orders of magnitude larger than the hydrogen atom.",
+  "body_md": "(3) **To remove such ambiguities in determining the number of significant figures, the best way is to report every measurement in scientific notation (in the power of 10)**. In this notation, every number is expressed as *a* × 10ᵇ, where *a* is a number between 1 and 10, and *b* is any positive or negative exponent (or power) of 10. In order to get an approximate idea of the number, we may round off the number *a* to 1 (for *a* ≤5) and to 10 (for 5<*a* ≤10). Then the number can be expressed approximately as 10ᵇ in which the exponent (or power) b of 10 is called **order of magnitude** of the physical quantity. When only an estimate is required, the quantity is of the order of 10ᵇ. For example, the diameter of the earth (1.28×10⁷m) is of the order of 10⁷m with the order of magnitude 7. The diameter of hydrogen atom (1.06 *×*10⁻¹⁰m) is of the order of 10⁻¹⁰m, with the order of magnitude –10. Thus, the diameter of the earth is 17 orders of magnitude larger than the hydrogen atom.",
   "marks": [
    {
     "from": 4,
@@ -1822,12 +1919,6 @@
     "from": 217,
     "to": 218,
     "i": true
-   },
-   {
-    "from": 223,
-    "to": 224,
-    "i": true,
-    "sup": true
    },
    {
     "from": 232,
@@ -1855,44 +1946,14 @@
     "i": true
    },
    {
-    "from": 499,
-    "to": 500,
-    "sup": true
-   },
-   {
     "from": 552,
     "to": 570,
     "b": true
    },
    {
-    "from": 666,
-    "to": 667,
-    "sup": true
-   },
-   {
-    "from": 716,
-    "to": 717,
-    "sup": true
-   },
-   {
-    "from": 741,
-    "to": 742,
-    "sup": true
-   },
-   {
     "from": 811,
     "to": 812,
     "i": true
-   },
-   {
-    "from": 814,
-    "to": 817,
-    "sup": true
-   },
-   {
-    "from": 841,
-    "to": 844,
-    "sup": true
    }
   ],
   "sentences": [
@@ -1988,8 +2049,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶11",
-  "para_no": 11,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶10",
+  "para_no": 10,
   "body": "It is often customary to write the decimal after the first digit. Now the confusion mentioned in (a) above disappears :",
   "body_md": "It is often customary to write the decimal after the first digit. Now the confusion mentioned in (a) above disappears :",
   "sentences": [
@@ -2041,8 +2102,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶12",
-  "para_no": 12,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶11",
+  "para_no": 11,
   "body": "4.700 m = 4.700 × 10^2 cm = 4.700 × 10^3 mm = 4.700 × 10^-3 km",
   "body_md": "4.700 m = 4.700 × 10^2 cm = 4.700 × 10^3 mm = 4.700 × 10^-3 km",
   "sentences": [
@@ -2069,8 +2130,7 @@
    }
   ],
   "source": "page_image",
-  "qa": "auto",
-  "line_pitch_pt": 13.0
+  "qa": "auto"
  },
  {
   "PK": "CH#PHY11-01#EN",
@@ -2089,8 +2149,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶13",
-  "para_no": 13,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶12",
+  "para_no": 12,
   "body": "The power of 10 is irrelevant to the determination of significant figures. However, all zeroes appearing in the base number in the scientific notation are significant. Each number in this case has four significant figures.",
   "body_md": "The power of 10 is irrelevant to the determination of significant figures. However, all zeroes appearing in the base number in the scientific notation are significant. Each number in this case has *four* significant figures.",
   "marks": [
@@ -2154,8 +2214,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶14",
-  "para_no": 14,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶13",
+  "para_no": 13,
   "body": "Thus, in the scientific notation, no confusion arises about the trailing zero(s) in the base number a. They are always significant.",
   "body_md": "Thus, in the scientific notation, no confusion arises about the trailing zero(s) in the base number *a*. They are always significant.",
   "marks": [
@@ -2214,8 +2274,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶15",
-  "para_no": 15,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶14",
+  "para_no": 14,
   "body": "(4) The scientific notation is ideal for reporting measurement. But if this is not adopted, we use the rules adopted in the preceding example :",
   "body_md": "(4) The scientific notation is ideal for reporting measurement. But if this is not adopted, we use the rules adopted in the preceding example :",
   "sentences": [
@@ -2359,8 +2419,8 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶16",
-  "para_no": 16,
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶15",
+  "para_no": 15,
   "body": "(5) The digit 0 conventionally put on the left of a decimal for a number less than 1 (like 0.1250) is never significant. However, the zeroes at the end of such number are significant in a measurement.",
   "body_md": "(5) The digit 0 conventionally put on the left of a decimal for a number less than 1 (like 0.1250) is never significant. However, the zeroes at the end of such number are significant in a measurement.",
   "sentences": [
@@ -2412,10 +2472,10 @@
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
   "topic_id": "s_Q0aNKU",
-  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶17",
-  "para_no": 17,
-  "body": "(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00 or 2.0000 as required. Similarly, in T = t/n, n is an exact number.",
-  "body_md": "(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00 or 2.0000 as required. Similarly, in T = t/n, n is an exact number.",
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶16",
+  "para_no": 16,
+  "body": "(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00",
+  "body_md": "(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00",
   "sentences": [
    {
     "n": 1,
@@ -2425,17 +2485,11 @@
    {
     "n": 2,
     "from": 173,
-    "to": 297
-   },
-   {
-    "n": 3,
-    "from": 298,
-    "to": 342
+    "to": 274
    }
   ],
   "pages": [
-   4,
-   5
+   4
   ],
   "boxes": [
    {
@@ -2445,20 +2499,9 @@
      0.5422,
      0.7764,
      0.888,
-     0.8353
+     0.8914
     ],
     "page_file": "004"
-   },
-   {
-    "page": 5,
-    "page_file": "005",
-    "bbox": [
-     0.1121,
-     0.1011,
-     0.4582,
-     0.1476
-    ],
-    "src": "measured"
    }
   ],
   "source": "page_image",
@@ -2468,7 +2511,88 @@
  {
   "PK": "CH#PHY11-01#EN",
   "SK": "N#005.020",
-  "id": "s_GGOkHB",
+  "id": "p_GGOkHB",
+  "kind": "para",
+  "book": "PHY11",
+  "book_id": "PHY11L",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "latest",
+  "lang": "EN",
+  "reprint": "2024-25",
+  "chapter_no": 1,
+  "chapter_title": "Units and Measurement",
+  "topic_no": "1.3",
+  "topic_title": "SIGNIFICANT FIGURES",
+  "topic_id": "s_Q0aNKU",
+  "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › ¶17",
+  "para_no": 17,
+  "body": "t T = , n is n or 2.0000 as required. Similarly, in T = t/n , n is an exact number.",
+  "body_md": "*t T* = , *n* is *n* or 2.0000 as required. Similarly, in T = t/n , n is an exact number.",
+  "marks": [
+   {
+    "from": 0,
+    "to": 3,
+    "i": true
+   },
+   {
+    "from": 8,
+    "to": 9,
+    "i": true
+   },
+   {
+    "from": 13,
+    "to": 14,
+    "i": true
+   }
+  ],
+  "sentences": [
+   {
+    "n": 1,
+    "from": 0,
+    "to": 37
+   },
+   {
+    "n": 2,
+    "from": 38,
+    "to": 83
+   }
+  ],
+  "pages": [
+   5
+  ],
+  "boxes": [
+   {
+    "page": 5,
+    "src": "measured",
+    "bbox": [
+     0.3812,
+     0.1011,
+     0.4582,
+     0.1318
+    ],
+    "page_file": "005"
+   },
+   {
+    "page": 5,
+    "page_file": "005",
+    "bbox": [
+     0.1121,
+     0.1118,
+     0.3794,
+     0.1476
+    ],
+    "src": "measured"
+   }
+  ],
+  "source": "text_layer",
+  "qa": "auto",
+  "line_pitch_pt": 5.7
+ },
+ {
+  "PK": "CH#PHY11-01#EN",
+  "SK": "N#005.021",
+  "id": "s_eC1fMZ",
   "kind": "section",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2506,8 +2630,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.001",
-  "id": "p_fHIcDb",
+  "SK": "N#005.021.001",
+  "id": "p_ExkB19",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2523,23 +2647,11 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶1",
   "para_no": 1,
-  "body": "The result of a calculation involving approximate measured values of quantities (i.e. values with limited number of significant figures) must reflect the uncertainties in the original measured values. It cannot be more accurate than the original measured values themselves on which the result is based. In general, the final result should not have more significant figures than the original data from which it was obtained. Thus, if mass of an object is measured to be, say, 4.237 g (four significant figures) and its volume is measured to be 2.51 cm3, then its density, by mere arithmetic division, is 1.68804780876 g/cm3 upto 11 decimal places. It would be clearly absurd and irrelevant to record the calculated value of density to such a precision when the measurements on which the value is based, have much less precision. The following rules for arithmetic operations with significant figures ensure that the final result of a calculation is shown with the precision that is consistent with the precision of the input measured values :",
-  "body_md": "The result of a calculation involving approximate measured values of quantities (i.e. values with limited number of significant figures) must reflect the uncertainties in the original measured values. It cannot be more accurate than the original measured values themselves on which the result is based. In general, the final result should not have more significant figures than the original data from which it was obtained. Thus, if mass of an object is measured to be, say, 4.237 g (four significant figures) and its volume is measured to be 2.51 cm<sup>3</sup>, then its density, by mere arithmetic division, is 1.68804780876 g/cm<sup>3</sup> upto 11 decimal places. It would be clearly absurd and irrelevant to record the calculated value of density to such a precision when the measurements on which the value is based, have much less precision. The following rules for arithmetic operations with significant figures ensure that the final result of a calculation is shown with the precision that is consistent with the precision of the input measured values :",
-  "marks": [
-   {
-    "from": 550,
-    "to": 551,
-    "sup": true
-   },
-   {
-    "from": 621,
-    "to": 622,
-    "sup": true
-   }
-  ],
+  "body": "The result of a calculation involving approximate measured values of quantities (i.e. values with limited number of significant figures) must reflect the uncertainties in the original measured values. It cannot be more accurate than the original measured values themselves on which the result is based. In general, the final result should not have more significant figures than the original data from which it was obtained. Thus, if mass of an object is measured to be, say, 4.237 g (four significant figures) and its volume is measured to be 2.51 cm³, then its density, by mere arithmetic division, is 1.68804780876 g/cm³ upto 11 decimal places. It would be clearly absurd and irrelevant to record the calculated value of density to such a precision when the measurements on which the value is based, have much less precision. The following rules for arithmetic operations with significant figures ensure that the final result of a calculation is shown with the precision that is consistent with the precision of the input measured values :",
+  "body_md": "The result of a calculation involving approximate measured values of quantities (i.e. values with limited number of significant figures) must reflect the uncertainties in the original measured values. It cannot be more accurate than the original measured values themselves on which the result is based. In general, the final result should not have more significant figures than the original data from which it was obtained. Thus, if mass of an object is measured to be, say, 4.237 g (four significant figures) and its volume is measured to be 2.51 cm³, then its density, by mere arithmetic division, is 1.68804780876 g/cm³ upto 11 decimal places. It would be clearly absurd and irrelevant to record the calculated value of density to such a precision when the measurements on which the value is based, have much less precision. The following rules for arithmetic operations with significant figures ensure that the final result of a calculation is shown with the precision that is consistent with the precision of the input measured values :",
   "sentences": [
    {
     "n": 1,
@@ -2594,8 +2706,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.002",
-  "id": "p_qGpO69",
+  "SK": "N#005.021.002",
+  "id": "p_b9m8ZM",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2611,7 +2723,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶2",
   "para_no": 2,
   "body": "(1) In multiplication or division, the final result should retain as many significant figures as are there in the original number with the least significant figures.",
@@ -2652,8 +2764,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.003",
-  "id": "p_iSWuuN",
+  "SK": "N#005.021.003",
+  "id": "p_JhOs5n",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2669,7 +2781,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶3",
   "para_no": 3,
   "body": "Thus, in the example above, density should be reported to three significant figures.",
@@ -2710,8 +2822,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.004",
-  "id": "p_1hcecT",
+  "SK": "N#005.021.004",
+  "id": "p_Zofm6j",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2727,7 +2839,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶4",
   "para_no": 4,
   "body": "Density = 4.237g/(2.51 cm³) = 1.69 g cm⁻³",
@@ -2760,8 +2872,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.005",
-  "id": "p_wPvPxM",
+  "SK": "N#005.021.005",
+  "id": "p_4MbaeH",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2777,36 +2889,16 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶5",
   "para_no": 5,
-  "body": "Similarly, if the speed of light is given as 3.00 × 108 m s-1 (three significant figure) and one year (1y = 365.25 d) has 3.1557 × 107 s (five significant figures), the light year is 9.47 × 1015 m (three significant figures).",
-  "body_md": "Similarly, if the speed of light is given as 3.00 × 10<sup>8</sup> m s<sup>-1</sup> (three significant figure) and one year (1y = 365.25 d) has 3.1557 × 10<sup>7</sup> s (*five* significant figures), the light year is 9.47 × 10<sup>15</sup> m (*three* significant figures).",
+  "body": "Similarly, if the speed of light is given as 3.00 × 10⁸ m s⁻¹ (three significant figure) and one year (1y = 365.25 d) has 3.1557 × 10⁷ s (five significant figures), the light year is 9.47 × 10¹⁵ m (three significant figures).",
+  "body_md": "Similarly, if the speed of light is given as 3.00 × 10⁸ m s⁻¹ (three significant figure) and one year (1y = 365.25 d) has 3.1557 × 10⁷ s (*five* significant figures), the light year is 9.47 × 10¹⁵ m (*three* significant figures).",
   "marks": [
-   {
-    "from": 54,
-    "to": 55,
-    "sup": true
-   },
-   {
-    "from": 59,
-    "to": 61,
-    "sup": true
-   },
-   {
-    "from": 133,
-    "to": 134,
-    "sup": true
-   },
    {
     "from": 138,
     "to": 142,
     "i": true
-   },
-   {
-    "from": 192,
-    "to": 194,
-    "sup": true
    },
    {
     "from": 198,
@@ -2843,8 +2935,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.006",
-  "id": "p_dcKV2i",
+  "SK": "N#005.021.006",
+  "id": "p_l5NfvY",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2860,7 +2952,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶6",
   "para_no": 6,
   "body": "(2) In addition or subtraction, the final result should retain as many decimal places as are there in the number with the least decimal places.",
@@ -2901,8 +2993,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.007",
-  "id": "p_hmqiKc",
+  "SK": "N#005.021.007",
+  "id": "p_2YLj2q",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2918,7 +3010,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶7",
   "para_no": 7,
   "body": "For example, the sum of the numbers 436.32 g, 227.2 g and 0.301 g by mere arithmetic addition, is 663.821 g. But the least precise measurement (227.2 g) is correct to only one decimal place. The final result should, therefore, be rounded off to 663.8 g.",
@@ -2973,8 +3065,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.008",
-  "id": "p_SXk6Oq",
+  "SK": "N#005.021.008",
+  "id": "p_1K6XUi",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -2990,7 +3082,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶8",
   "para_no": 8,
   "body": "Similarly, the difference in length can be expressed as :",
@@ -3024,8 +3116,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.009",
-  "id": "p_t8DTka",
+  "SK": "N#005.021.009",
+  "id": "p_swJ2ro",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3041,7 +3133,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶9",
   "para_no": 9,
   "body": "0.307 m - 0.304 m = 0.003 m = 3 × 10⁻³ m.",
@@ -3074,8 +3166,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.020.010",
-  "id": "p_bdhp3y",
+  "SK": "N#005.021.010",
+  "id": "p_ZeehoY",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3091,11 +3183,11 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.1",
   "subtopic_title": "Rules for Arithmetic Operations with Significant Figures",
-  "subtopic_id": "s_GGOkHB",
+  "subtopic_id": "s_eC1fMZ",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.1 Rules for Arithmetic Operations with Significant Figures › ¶10",
   "para_no": 10,
-  "body": "Note that we should not use the rule (1) applicable for multiplication and division and write 664 g as the result in the example of addition and 3.00 × 10–3 m in the example of subtraction. They do not convey the precision of measurement properly. For addition and subtraction, the rule is in terms of decimal places.",
-  "body_md": "Note that we should not use the *rule* (1) applicable for multiplication and division and write 664 g as the result in the example of **addition** and 3.00 × 10<sup>–3</sup> m in the example of **subtraction**. They do not convey the precision of measurement properly. For addition and subtraction, the rule is in terms of decimal places.",
+  "body": "Note that we should not use the rule (1) applicable for multiplication and division and write 664 g as the result in the example of addition and 3.00 × 10⁻³ m in the example of subtraction. They do not convey the precision of measurement properly. For addition and subtraction, the rule is in terms of decimal places.",
+  "body_md": "Note that we should not use the *rule* (1) applicable for multiplication and division and write 664 g as the result in the example of **addition** and 3.00 × 10⁻³ m in the example of **subtraction**. They do not convey the precision of measurement properly. For addition and subtraction, the rule is in terms of decimal places.",
   "marks": [
    {
     "from": 32,
@@ -3106,11 +3198,6 @@
     "from": 132,
     "to": 140,
     "b": true
-   },
-   {
-    "from": 154,
-    "to": 156,
-    "sup": true
    },
    {
     "from": 177,
@@ -3161,8 +3248,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021",
-  "id": "s_eC1fMZ",
+  "SK": "N#005.022",
+  "id": "s_upvqjl",
   "kind": "section",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3200,8 +3287,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.001",
-  "id": "p_ExkB19",
+  "SK": "N#005.022.001",
+  "id": "p_maGOIV",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3217,7 +3304,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶1",
   "para_no": 1,
   "body": "The result of computation with approximate numbers, which contain more than one uncertain digit, should be rounded off. The rules for rounding off numbers to the appropriate significant figures are obvious in most cases. A number 2.746 rounded off to three significant figures is 1.75, while the number 1.743 would be 1.74. The rule by convention is that the preceding digit is raised by 1 if the insignificant digit to be dropped (the underlined digit in this case) is more than 5, and is left unchanged if the latter is less than 5. But what if the number is 2.745 in which the insignificant digit is 5. Here, the convention is that if the preceding digit is even, the insignificant digit is simply dropped and, if it is odd, the preceding digit is raised by 1. Then, the number 2.745 rounded off to three significant figures becomes 1.74. On the other hand, the number 2.735 rounded off to three significant figures becomes 1.74 since the preceding digit is odd.",
@@ -3303,8 +3390,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.002",
-  "id": "p_b9m8ZM",
+  "SK": "N#005.022.002",
+  "id": "p_9qJVOk",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3320,22 +3407,12 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶2",
   "para_no": 2,
-  "body": "In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 108 m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 108 m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in T = 2π√(L/g), have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.",
-  "body_md": "In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 10<sup>8</sup> m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10<sup>8</sup> m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in *T* = 2π√(L/g), have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.",
+  "body": "In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 10⁸ m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10⁸ m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in T = 2π√(L/g), have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.",
+  "body_md": "In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 10⁸ m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10⁸ m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in *T* = 2π√(L/g), have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.",
   "marks": [
-   {
-    "from": 302,
-    "to": 303,
-    "sup": true
-   },
-   {
-    "from": 387,
-    "to": 388,
-    "sup": true
-   },
    {
     "from": 509,
     "to": 510,
@@ -3381,7 +3458,7 @@
      0.4871,
      0.6748,
      0.8332,
-     0.8829
+     0.8937
     ],
     "page_file": "005"
    },
@@ -3403,8 +3480,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.003",
-  "id": "p_JhOs5n",
+  "SK": "N#005.022.003",
+  "id": "p_EDKyXy",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3420,7 +3497,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶3",
   "para_no": 3,
   "body": "Example 1.1 Each side of a cube is measured to be 7.203 m. What are the total surface area and the volume of the cube to appropriate significant figures?",
@@ -3430,6 +3507,11 @@
     "from": 0,
     "to": 11,
     "b": true
+   },
+   {
+    "from": 0,
+    "to": 11,
+    "i": true
    }
   ],
   "sentences": [
@@ -3469,8 +3551,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.004",
-  "id": "p_Zofm6j",
+  "SK": "N#005.022.004",
+  "id": "p_WKjtqO",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3486,7 +3568,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶4",
   "para_no": 4,
   "body": "Answer The number of significant figures in the measured length is 4. The calculated area and the volume should therefore be rounded off to 4 significant figures.",
@@ -3497,6 +3579,11 @@
     "to": 6,
     "b": true,
     "color": "#00aeef"
+   },
+   {
+    "from": 0,
+    "to": 6,
+    "i": true
    }
   ],
   "sentences": [
@@ -3536,8 +3623,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.005",
-  "id": "p_4MbaeH",
+  "SK": "N#005.022.005",
+  "id": "p_6DuQqi",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3553,7 +3640,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶5",
   "para_no": 5,
   "body": "Surface area of the cube = 6(7.203)^2 m^2 = 311.299254 m^2 = 311.3 m^2 Volume of the cube = (7.203)^3 m^3 = 373.714754 m^3 = 373.7 m^3",
@@ -3575,7 +3662,7 @@
     "bbox": [
      0.1669,
      0.3501,
-     0.5136,
+     0.4794,
      0.4623
     ],
     "page_file": "006"
@@ -3586,8 +3673,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.006",
-  "id": "p_l5NfvY",
+  "SK": "N#005.022.006",
+  "id": "p_Ggsysy",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3603,11 +3690,11 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶6",
   "para_no": 6,
-  "body": "Example 1.2 5.74 g of a substance occupies 1.2 cm3. Express its density by keeping the significant figures in view.",
-  "body_md": "**Example 1.2** 5.74 g of a substance occupies 1.2 cm<sup>3</sup>. Express its density by keeping the significant figures in view.",
+  "body": "Example 1.2 5.74 g of a substance occupies 1.2 cm³. Express its density by keeping the significant figures in view.",
+  "body_md": "**Example 1.2** 5.74 g of a substance occupies 1.2 cm³. Express its density by keeping the significant figures in view.",
   "marks": [
    {
     "from": 0,
@@ -3615,9 +3702,9 @@
     "b": true
    },
    {
-    "from": 49,
-    "to": 50,
-    "sup": true
+    "from": 0,
+    "to": 11,
+    "i": true
    }
   ],
   "sentences": [
@@ -3657,8 +3744,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.007",
-  "id": "p_2YLj2q",
+  "SK": "N#005.022.007",
+  "id": "p_xfgRy6",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3674,7 +3761,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶7",
   "para_no": 7,
   "body": "Answer There are 3 significant figures in the measured mass whereas there are only 2 significant figures in the measured volume. Hence the density should be expressed to only 2 significant figures.",
@@ -3685,6 +3772,11 @@
     "to": 6,
     "b": true,
     "color": "#00aeef"
+   },
+   {
+    "from": 0,
+    "to": 6,
+    "i": true
    }
   ],
   "sentences": [
@@ -3724,8 +3816,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.021.008",
-  "id": "p_1K6XUi",
+  "SK": "N#005.022.008",
+  "id": "p_3AzBXU",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3741,7 +3833,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.2",
   "subtopic_title": "Rounding off the Uncertain Digits",
-  "subtopic_id": "s_eC1fMZ",
+  "subtopic_id": "s_upvqjl",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.2 Rounding off the Uncertain Digits › ¶8",
   "para_no": 8,
   "body": "Density = 5.74/1.2 g cm^-3 = 4.8 g cm^-3.",
@@ -3775,8 +3867,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022",
-  "id": "s_upvqjl",
+  "SK": "N#005.023",
+  "id": "s_ZIaO0W",
   "kind": "section",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3814,8 +3906,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.001",
-  "id": "p_maGOIV",
+  "SK": "N#005.023.001",
+  "id": "p_Oxg8Wz",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3831,7 +3923,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶1",
   "para_no": 1,
   "body": "The rules for determining the uncertainty or error in the number/measured quantity in arithmetic operations can be understood from the following examples.",
@@ -3865,8 +3957,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.002",
-  "id": "p_9qJVOk",
+  "SK": "N#005.023.002",
+  "id": "p_p39NnA",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3882,7 +3974,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶2",
   "para_no": 2,
   "body": "(1) If the length and breadth of a thin rectangular sheet are measured, using a metre scale as 16.2 cm and, 10.1 cm respectively, there are three significant figures in each measurement. It means that the length l may be written as",
@@ -3928,8 +4020,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.003",
-  "id": "p_EDKyXy",
+  "SK": "N#005.023.003",
+  "id": "p_jlY3e3",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3945,7 +4037,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶3",
   "para_no": 3,
   "body": "l = 16.2 ± 0.1 cm",
@@ -3965,10 +4057,10 @@
     "page": 6,
     "src": "measured",
     "bbox": [
-     0.2574,
-     0.9636,
-     0.4053,
-     0.9798
+     0.2709,
+     0.8848,
+     0.4009,
+     0.8975
     ],
     "page_file": "006"
    }
@@ -3978,8 +4070,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.004",
-  "id": "p_WKjtqO",
+  "SK": "N#005.023.004",
+  "id": "p_NHuv4t",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -3995,7 +4087,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶4",
   "para_no": 4,
   "body": "= 16.2 cm ± 0.6 %.",
@@ -4028,8 +4120,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.005",
-  "id": "p_6DuQqi",
+  "SK": "N#005.023.005",
+  "id": "p_vJ5xck",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4045,7 +4137,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶5",
   "para_no": 5,
   "body": "Similarly, the breadth b may be written as",
@@ -4081,12 +4173,13 @@
    }
   ],
   "source": "page_image",
-  "qa": "auto"
+  "qa": "auto",
+  "line_pitch_pt": 15.6
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.006",
-  "id": "p_Ggsysy",
+  "SK": "N#005.023.006",
+  "id": "p_dczwKj",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4102,18 +4195,11 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶6",
   "para_no": 6,
   "body": "b = 10.1 ± 0.1 cm = 10.1 cm ± 1 %",
-  "body_md": "*b = 10.1 ± 0.1 cm = 10.1 cm ± 1 %*",
-  "marks": [
-   {
-    "from": 0,
-    "to": 33,
-    "i": true
-   }
-  ],
+  "body_md": "b = 10.1 ± 0.1 cm = 10.1 cm ± 1 %",
   "sentences": [
    {
     "n": 1,
@@ -4142,8 +4228,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.007",
-  "id": "p_xfgRy6",
+  "SK": "N#005.023.007",
+  "id": "p_gwbP0w",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4159,7 +4245,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶7",
   "para_no": 7,
   "body": "Then, the error of the product of two (or more) experimental values, using the combination of errors rule, will be",
@@ -4193,8 +4279,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.008",
-  "id": "p_3AzBXU",
+  "SK": "N#005.023.008",
+  "id": "p_J4SQah",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4210,7 +4296,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶8",
   "para_no": 8,
   "body": "l b = 163.62 cm^2 ± 1.6% = 163.62 ± 2.6 cm^2",
@@ -4250,8 +4336,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.009",
-  "id": "p_UowspA",
+  "SK": "N#005.023.009",
+  "id": "p_ULEkoq",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4267,7 +4353,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶9",
   "para_no": 9,
   "body": "This leads us to quote the final result as",
@@ -4300,8 +4386,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.010",
-  "id": "p_6oGEaO",
+  "SK": "N#005.023.010",
+  "id": "p_ruYlzL",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4317,7 +4403,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶10",
   "para_no": 10,
   "body": "l b = 164 ± 3 cm²",
@@ -4350,8 +4436,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.011",
-  "id": "p_gWgqbd",
+  "SK": "N#005.023.011",
+  "id": "p_YZqeGn",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4367,18 +4453,11 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶11",
   "para_no": 11,
-  "body": "Here 3 cm2 is the uncertainty or error in the estimation of area of rectangular sheet.",
-  "body_md": "Here 3 cm<sup>2</sup> is the uncertainty or error in the estimation of area of rectangular sheet.",
-  "marks": [
-   {
-    "from": 9,
-    "to": 10,
-    "sup": true
-   }
-  ],
+  "body": "Here 3 cm² is the uncertainty or error in the estimation of area of rectangular sheet.",
+  "body_md": "Here 3 cm² is the uncertainty or error in the estimation of area of rectangular sheet.",
   "sentences": [
    {
     "n": 1,
@@ -4408,8 +4487,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.012",
-  "id": "p_25l7zX",
+  "SK": "N#005.023.012",
+  "id": "p_AQ7WVC",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4425,7 +4504,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶12",
   "para_no": 12,
   "body": "(2) If a set of experimental data is specified to n significant figures, a result obtained by combining the data will also be valid to n significant figures.",
@@ -4466,8 +4545,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.013",
-  "id": "p_sVwF31",
+  "SK": "N#005.023.013",
+  "id": "p_IBZDn9",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4483,7 +4562,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶13",
   "para_no": 13,
   "body": "However, if data are subtracted, the number of significant figures can be reduced.",
@@ -4517,8 +4596,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.014",
-  "id": "p_WIC6dA",
+  "SK": "N#005.023.014",
+  "id": "p_orXGJ4",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4534,7 +4613,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶14",
   "para_no": 14,
   "body": "For example, 12.9 g – 7.06 g, both specified to three significant figures, cannot properly be evaluated as 5.84 g but only as 5.8 g, as uncertainties in subtraction or addition combine in a different fashion (smallest number of decimal places rather than the number of significant figures in any of the number added or subtracted).",
@@ -4568,8 +4647,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.015",
-  "id": "p_M4q4XC",
+  "SK": "N#005.023.015",
+  "id": "p_bVu7sr",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4585,7 +4664,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶15",
   "para_no": 15,
   "body": "(3) The relative error of a value of number specified to significant figures depends not only on n but also on the number itself.",
@@ -4626,8 +4705,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.016",
-  "id": "p_dOXHqU",
+  "SK": "N#005.023.016",
+  "id": "p_HO0BiI",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4643,7 +4722,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶16",
   "para_no": 16,
   "body": "For example, the accuracy in measurement of mass 1.02 g is ± 0.01 g whereas another measurement 9.89 g is also accurate to ± 0.01 g. The relative error in 1.02 g is",
@@ -4682,8 +4761,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.017",
-  "id": "p_bqcX6y",
+  "SK": "N#005.023.017",
+  "id": "p_9kgZtX",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4699,7 +4778,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶17",
   "para_no": 17,
   "body": "= (± 0.01/1.02) × 100 % = ± 1%",
@@ -4732,8 +4811,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.018",
-  "id": "p_OynMFy",
+  "SK": "N#005.023.018",
+  "id": "p_1kaG3R",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4749,7 +4828,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶18",
   "para_no": 18,
   "body": "Similarly, the relative error in 9.89 g is",
@@ -4783,8 +4862,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.019",
-  "id": "p_9nWcOj",
+  "SK": "N#005.023.019",
+  "id": "p_1z4jkR",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4800,7 +4879,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶19",
   "para_no": 19,
   "body": "= (± 0.01/9.89) × 100 % = ± 0.1 %",
@@ -4833,8 +4912,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.020",
-  "id": "p_OrWKCY",
+  "SK": "N#005.023.020",
+  "id": "p_HMCupf",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4850,7 +4929,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶20",
   "para_no": 20,
   "body": "Finally, remember that intermediate results in a multi-step computation should be calculated to one more significant figure in every measurement than the number of digits in the least precise measurement. These should be justified by the data and then the arithmetic operations may be carried out; otherwise rounding errors can build up. For example, the reciprocal of 9.58, calculated (after rounding off) to the same number of significant figures (three) is 0.104, but the reciprocal of 0.104 calculated to three significant figures is 9.62. However, if we had written 1/9.58 = 0.1044 and then taken the reciprocal to three significant figures, we would have retrieved the original value of 9.58.",
@@ -4918,8 +4997,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#005.022.021",
-  "id": "p_5vgVlv",
+  "SK": "N#005.023.021",
+  "id": "p_AUtoYc",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -4935,7 +5014,7 @@
   "topic_id": "s_Q0aNKU",
   "subtopic_no": "1.3.3",
   "subtopic_title": "Rules for Determining the Uncertainty in the Results of Arithmetic Calculations",
-  "subtopic_id": "s_upvqjl",
+  "subtopic_id": "s_ZIaO0W",
   "address": "Phy 11 › Ch 1 › 1.3 SIGNIFICANT FIGURES › 1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations › ¶21",
   "para_no": 21,
   "body": "This example justifies the idea to retain one more extra digit (than the number of digits in the least precise measurement) in intermediate steps of the complex multi-step calculations in order to avoid additional errors in the process of rounding off the numbers.",
@@ -5193,7 +5272,7 @@
      0.1121,
      0.7971,
      0.4579,
-     0.8405
+     0.825
     ],
     "page_file": "007"
    }
@@ -5238,9 +5317,9 @@
     "page": 7,
     "src": "measured",
     "bbox": [
-     0.1112,
-     0.8418,
-     0.345,
+     0.1121,
+     0.828,
+     0.3399,
      0.856
     ],
     "page_file": "007"
@@ -5848,18 +5927,13 @@
   "subtopic_id": "s_6BusxD",
   "address": "Phy 11 › Ch 1 › 1.6 DIMENSIONAL ANALYSIS AND ITS APPLICATIONS › 1.6.1 Checking the Dimensional Consistency of Equations › ¶1",
   "para_no": 1,
-  "body": "The magnitudes of physical quantities may be added together or subtracted from one another only if they have the same dimensions. In other words, we can add or subtract similar physical quantities. Thus, velocity cannot be added to force, or an electric current cannot be subtracted from the thermodynamic temperature. This simple principle called the principle of homogeneity of dimensions in an equation is extremely useful in checking the correctness of an equation. If the dimensions of all the terms are not same, the equation is wrong. Hence, if we derive an expression for the length (or distance) of an object, regardless of the symbols appearing in the original mathematical relation, when all the individual dimensions are simplified, the remaining dimension must be that of length. Similarly, if we derive an equation of speed, the dimensions on both the sides of equation, when simplified, must be of length/time, or [L T–1].",
-  "body_md": "The magnitudes of physical quantities may be added together or subtracted from one another only if they have the same dimensions. In other words, we can add or subtract similar physical quantities. Thus, velocity cannot be added to force, or an electric current cannot be subtracted from the thermodynamic temperature. This simple principle called **the principle of homogeneity of dimensions** in an equation is extremely useful in checking the correctness of an equation. If the dimensions of all the terms are not same, the equation is wrong. Hence, if we derive an expression for the length (or distance) of an object, regardless of the symbols appearing in the original mathematical relation, when all the individual dimensions are simplified, the remaining dimension must be that of length. Similarly, if we derive an equation of speed, the dimensions on both the sides of equation, when simplified, must be of length/time, or [L T<sup>–1</sup>].",
+  "body": "The magnitudes of physical quantities may be added together or subtracted from one another only if they have the same dimensions. In other words, we can add or subtract similar physical quantities. Thus, velocity cannot be added to force, or an electric current cannot be subtracted from the thermodynamic temperature. This simple principle called the principle of homogeneity of dimensions in an equation is extremely useful in checking the correctness of an equation. If the dimensions of all the terms are not same, the equation is wrong. Hence, if we derive an expression for the length (or distance) of an object, regardless of the symbols appearing in the original mathematical relation, when all the individual dimensions are simplified, the remaining dimension must be that of length. Similarly, if we derive an equation of speed, the dimensions on both the sides of equation, when simplified, must be of length/time, or [L T⁻¹].",
+  "body_md": "The magnitudes of physical quantities may be added together or subtracted from one another only if they have the same dimensions. In other words, we can add or subtract similar physical quantities. Thus, velocity cannot be added to force, or an electric current cannot be subtracted from the thermodynamic temperature. This simple principle called **the principle of homogeneity of dimensions** in an equation is extremely useful in checking the correctness of an equation. If the dimensions of all the terms are not same, the equation is wrong. Hence, if we derive an expression for the length (or distance) of an object, regardless of the symbols appearing in the original mathematical relation, when all the individual dimensions are simplified, the remaining dimension must be that of length. Similarly, if we derive an equation of speed, the dimensions on both the sides of equation, when simplified, must be of length/time, or [L T⁻¹].",
   "marks": [
    {
     "from": 348,
     "to": 390,
     "b": true
-   },
-   {
-    "from": 933,
-    "to": 935,
-    "sup": true
    }
   ],
   "sentences": [
@@ -6127,8 +6201,8 @@
   "subtopic_id": "s_6BusxD",
   "address": "Phy 11 › Ch 1 › 1.6 DIMENSIONAL ANALYSIS AND ITS APPLICATIONS › 1.6.1 Checking the Dimensional Consistency of Equations › ¶5",
   "para_no": 5,
-  "body": "for the distance x travelled by a particle or body in time t which starts from the position x0 with an initial velocity v0 at time t = 0 and has uniform acceleration a along the direction of motion.",
-  "body_md": "for the distance *x* travelled by a particle or body in time *t* which starts from the position *x<sub>0</sub>* with an initial velocity *v<sub>0</sub>* at time *t* = 0 and has uniform acceleration *a* along the direction of motion.",
+  "body": "for the distance x travelled by a particle or body in time t which starts from the position x₀ with an initial velocity v₀ at time t = 0 and has uniform acceleration a along the direction of motion.",
+  "body_md": "for the distance *x* travelled by a particle or body in time *t* which starts from the position *x*₀ with an initial velocity *v*₀ at time *t* = 0 and has uniform acceleration *a* along the direction of motion.",
   "marks": [
    {
     "from": 17,
@@ -6146,21 +6220,9 @@
     "i": true
    },
    {
-    "from": 93,
-    "to": 94,
-    "i": true,
-    "sub": true
-   },
-   {
     "from": 120,
     "to": 121,
     "i": true
-   },
-   {
-    "from": 121,
-    "to": 122,
-    "i": true,
-    "sub": true
    },
    {
     "from": 131,
@@ -6239,7 +6301,7 @@
     "page": 8,
     "src": "measured",
     "bbox": [
-     0.5422,
+     0.5604,
      0.2791,
      0.888,
      0.2917
@@ -6442,21 +6504,14 @@
   "subtopic_id": "s_6BusxD",
   "address": "Phy 11 › Ch 1 › 1.6 DIMENSIONAL ANALYSIS AND ITS APPLICATIONS › 1.6.1 Checking the Dimensional Consistency of Equations › ¶10",
   "para_no": 10,
-  "body": "Example 1.3 Let us consider an equation (1/2) m v2 = m g h where m is the mass of the body, v its velocity, g is the acceleration due to gravity and h is the height. Check whether this equation is dimensionally correct.",
-  "body_md": "***Example 1.3*** Let us consider an equation (1/*<sup>2</sup>*) m v2 = *m g h* where *m* is the mass of the body, *v* its velocity, *g* is the acceleration due to gravity and *h* is the height. Check whether this equation is dimensionally correct.",
+  "body": "Example 1.3 Let us consider an equation (1/2) m v² = m g h where m is the mass of the body, v its velocity, g is the acceleration due to gravity and h is the height. Check whether this equation is dimensionally correct.",
+  "body_md": "***Example 1.3*** Let us consider an equation (1/2) m v² = *m g h* where *m* is the mass of the body, *v* its velocity, *g* is the acceleration due to gravity and *h* is the height. Check whether this equation is dimensionally correct.",
   "marks": [
    {
     "from": 0,
     "to": 11,
     "b": true,
     "i": true,
-    "color": "#00aeef"
-   },
-   {
-    "from": 43,
-    "to": 44,
-    "i": true,
-    "sup": true,
     "color": "#00aeef"
    },
    {
@@ -6674,7 +6729,7 @@
     "bbox": [
      0.1121,
      0.0964,
-     0.3459,
+     0.3129,
      0.1089
     ],
     "page_file": "009"
@@ -6807,8 +6862,8 @@
   "subtopic_id": "s_6BusxD",
   "address": "Phy 11 › Ch 1 › 1.6 DIMENSIONAL ANALYSIS AND ITS APPLICATIONS › 1.6.1 Checking the Dimensional Consistency of Equations › ¶16",
   "para_no": 16,
-  "body": "Example 1.4 The SI unit of energy is J = kg m2 s–2; that of speed v is m s–1 and of acceleration a is m s–2. Which of the formulae for kinetic energy (K) given below can you rule out on the basis of dimensional arguments (m stands for the mass of the body) : (a) K = m2 v3 (b) K = (1/2)mv2 (c) K = ma (d) K = (3/16)mv2 (e) K = (1/2)mv2 + ma",
-  "body_md": "**Example 1.4** The SI unit of energy is J = kg m<sup>2</sup> s<sup>–2</sup>; that of speed *v* is m s<sup>–1</sup> and of acceleration *a* is m s<sup>–2</sup>. Which of the formulae for kinetic energy (*K*) given below can you rule out on the basis of dimensional arguments (*m* stands for the mass of the body) : (a) *K = m<sup>2</sup>* *v<sup>3</sup>* (b) *K = (1/2)mv<sup>2</sup>* (c) *K = ma* (d) *K = (3/16)mv<sup>2</sup>* (e) *K = (1/2)mv<sup>2</sup>* *+ ma*",
+  "body": "Example 1.4 The SI unit of energy is J = kg m² s⁻²; that of speed v is m s⁻¹ and of acceleration a is m s⁻². Which of the formulae for kinetic energy (K) given below can you rule out on the basis of dimensional arguments (m stands for the mass of the body) : (a) K = m² v³ (b) K = (1/2)mv² (c) K = ma (d) K = (3/16)mv² (e) K = (1/2)mv² + ma",
+  "body_md": "**Example 1.4** The SI unit of energy is J = kg m² s⁻²; that of speed *v* is m s⁻¹ and of acceleration *a* is m s⁻². Which of the formulae for kinetic energy (*K*) given below can you rule out on the basis of dimensional arguments (*m* stands for the mass of the body) : (a) *K = m*² *v*³ (b) *K = (1/2)mv*² (c) *K = ma* (d) *K = (3/16)mv*² (e) *K = (1/2)mv*² *+ ma*",
   "marks": [
    {
     "from": 0,
@@ -6816,34 +6871,14 @@
     "b": true
    },
    {
-    "from": 45,
-    "to": 46,
-    "sup": true
-   },
-   {
-    "from": 48,
-    "to": 50,
-    "sup": true
-   },
-   {
     "from": 66,
     "to": 67,
     "i": true
    },
    {
-    "from": 74,
-    "to": 76,
-    "sup": true
-   },
-   {
     "from": 97,
     "to": 98,
     "i": true
-   },
-   {
-    "from": 105,
-    "to": 107,
-    "sup": true
    },
    {
     "from": 151,
@@ -6861,32 +6896,14 @@
     "i": true
    },
    {
-    "from": 268,
-    "to": 269,
-    "i": true,
-    "sup": true
-   },
-   {
     "from": 270,
     "to": 271,
     "i": true
    },
    {
-    "from": 271,
-    "to": 272,
-    "i": true,
-    "sup": true
-   },
-   {
     "from": 277,
     "to": 288,
     "i": true
-   },
-   {
-    "from": 288,
-    "to": 289,
-    "i": true,
-    "sup": true
    },
    {
     "from": 294,
@@ -6899,25 +6916,18 @@
     "i": true
    },
    {
-    "from": 317,
-    "to": 318,
-    "i": true,
-    "sup": true
-   },
-   {
     "from": 323,
     "to": 334,
     "i": true
    },
    {
-    "from": 334,
-    "to": 335,
-    "i": true,
-    "sup": true
-   },
-   {
     "from": 336,
     "to": 340,
+    "i": true
+   },
+   {
+    "from": 0,
+    "to": 11,
     "i": true
    }
   ],
@@ -6978,8 +6988,8 @@
   "subtopic_id": "s_6BusxD",
   "address": "Phy 11 › Ch 1 › 1.6 DIMENSIONAL ANALYSIS AND ITS APPLICATIONS › 1.6.1 Checking the Dimensional Consistency of Equations › ¶17",
   "para_no": 17,
-  "body": "Answer Every correct formula or equation must have the same dimensions on both sides of the equation. Also, only quantities with the same physical dimensions can be added or subtracted. The dimensions of the quantity on the right side are [M2 L3 T–3] for (a); [M L2 T–2] for (b) and (d); [M L T–2] for (c). The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been added. Since the kinetic energy K has the dimensions of [M L2 T–2], formulas (a), (c) and (e) are ruled out. Note that dimensional arguments cannot tell which of the two, (b) or (d), is the correct formula. For this, one must turn to the actual definition of kinetic energy (see Chapter 5). The correct formula for kinetic energy is given by (b).",
-  "body_md": "**Answer** Every correct formula or equation must have the same dimensions on both sides of the equation. Also, only quantities with the same physical dimensions can be added or subtracted. The dimensions of the quantity on the right side are [M<sup>2</sup> L<sup>3</sup> T<sup>–3</sup>] for (a); [M L<sup>2</sup> T<sup>–2</sup>] for (b) and (d); [M L T<sup>–2</sup>] for (c). The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been added. Since the kinetic energy *K* has the dimensions of [M L<sup>2</sup> T<sup>–2</sup>], formulas (a), (c) and (e) are ruled out. Note that dimensional arguments cannot tell which of the two, (b) or (d), is the correct formula. For this, one must turn to the actual definition of kinetic energy (see Chapter 5). The correct formula for kinetic energy is given by (b).",
+  "body": "Answer Every correct formula or equation must have the same dimensions on both sides of the equation. Also, only quantities with the same physical dimensions can be added or subtracted. The dimensions of the quantity on the right side are [M² L³ T⁻³] for (a); [M L² T⁻²] for (b) and (d); [M L T⁻²] for (c). The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been added. Since the kinetic energy K has the dimensions of [M L² T⁻²], formulas (a), (c) and (e) are ruled out. Note that dimensional arguments cannot tell which of the two, (b) or (d), is the correct formula. For this, one must turn to the actual definition of kinetic energy (see Chapter 5). The correct formula for kinetic energy is given by (b).",
+  "body_md": "**Answer** Every correct formula or equation must have the same dimensions on both sides of the equation. Also, only quantities with the same physical dimensions can be added or subtracted. The dimensions of the quantity on the right side are [M² L³ T⁻³] for (a); [M L² T⁻²] for (b) and (d); [M L T⁻²] for (c). The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been added. Since the kinetic energy *K* has the dimensions of [M L² T⁻²], formulas (a), (c) and (e) are ruled out. Note that dimensional arguments cannot tell which of the two, (b) or (d), is the correct formula. For this, one must turn to the actual definition of kinetic energy (see Chapter 5). The correct formula for kinetic energy is given by (b).",
   "marks": [
    {
     "from": 0,
@@ -6988,49 +6998,14 @@
     "color": "#00aeef"
    },
    {
-    "from": 241,
-    "to": 242,
-    "sup": true
-   },
-   {
-    "from": 244,
-    "to": 245,
-    "sup": true
-   },
-   {
-    "from": 247,
-    "to": 249,
-    "sup": true
-   },
-   {
-    "from": 264,
-    "to": 265,
-    "sup": true
-   },
-   {
-    "from": 267,
-    "to": 269,
-    "sup": true
-   },
-   {
-    "from": 294,
-    "to": 296,
-    "sup": true
-   },
-   {
     "from": 457,
     "to": 458,
     "i": true
    },
    {
-    "from": 485,
-    "to": 486,
-    "sup": true
-   },
-   {
-    "from": 488,
-    "to": 490,
-    "sup": true
+    "from": 0,
+    "to": 6,
+    "i": true
    }
   ],
   "sentences": [
@@ -7142,6 +7117,11 @@
    {
     "from": 66,
     "to": 67,
+    "i": true
+   },
+   {
+    "from": 0,
+    "to": 6,
     "i": true
    }
   ],
@@ -7639,7 +7619,7 @@
     "bbox": [
      0.487,
      0.5257,
-     0.5705,
+     0.5718,
      0.5565
     ],
     "page_file": "009"
@@ -7746,7 +7726,7 @@
     "bbox": [
      0.4454,
      0.6492,
-     0.734,
+     0.7353,
      0.6893
     ],
     "page_file": "009"
@@ -7899,6 +7879,11 @@
    {
     "from": 275,
     "to": 276,
+    "i": true
+   },
+   {
+    "from": 0,
+    "to": 11,
     "i": true
    }
   ],
@@ -8072,8 +8057,43 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#008.003.005",
-  "id": "l_kWR4bA",
+  "SK": "N#009",
+  "id": "s_hMknlq",
+  "kind": "summary",
+  "book": "PHY11",
+  "book_id": "PHY11L",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "latest",
+  "lang": "EN",
+  "reprint": "2024-25",
+  "chapter_no": 1,
+  "chapter_title": "Units and Measurement",
+  "address": "Phy 11 › Ch 1",
+  "title": "Summary",
+  "pages": [
+   10
+  ],
+  "boxes": [
+   {
+    "page": 10,
+    "page_file": "010",
+    "src": "measured",
+    "bbox": [
+     0.4895,
+     0.1093,
+     0.5648,
+     0.1207
+    ]
+   }
+  ],
+  "source": "page_image",
+  "qa": "auto"
+ },
+ {
+  "PK": "CH#PHY11-01#EN",
+  "SK": "N#009.001",
+  "id": "l_i4QDMs",
   "kind": "list",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8084,22 +8104,11 @@
   "reprint": "2024-25",
   "chapter_no": 1,
   "chapter_title": "Units and Measurement",
-  "topic_no": "1.6",
-  "topic_title": "DIMENSIONAL ANALYSIS AND ITS APPLICATIONS",
-  "topic_id": "s_ZwpdVb",
-  "subtopic_no": "1.6.2",
-  "subtopic_title": "Deducing Relation among the Physical Quantities",
-  "subtopic_id": "s_O56gAU",
-  "address": "Phy 11 › Ch 1 › 1.6 DIMENSIONAL ANALYSIS AND ITS APPLICATIONS › 1.6.2 Deducing Relation among the Physical Quantities",
-  "body": "SUMMARY 1. Physics is a quantitative science, based on measurement of physical quantities. Certain physical quantities have been chosen as fundamental or base quantities (such as length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity). 2. Each base quantity is defined in terms of a certain basic, arbitrarily chosen but properly standardised reference standard called unit (such as metre, kilogram, second, ampere, kelvin, mole and candela). The units for the fundamental or base quantities are called fundamental or base units. 3. Other physical quantities, derived from the base quantities, can be expressed as a combination of the base units and are called derived units. A complete set of units, both fundamental and derived, is called a system of units. 4. The International System of Units (SI) based on seven base units is at present internationally accepted unit system and is widely used throughout the world. 5. The SI units are used in all physical measurements, for both the base quantities and the derived quantities obtained from them. Certain derived units are expressed by means of SI units with special names (such as joule, newton, watt, etc). 6. The SI units have well defined and internationally accepted unit symbols (such as m for metre, kg for kilogram, s for second, A for ampere, N for newton etc.). 7. Physical measurements are usually expressed for small and large quantities in scientific notation, with powers of 10. Scientific notation and the prefixes are used to simplify measurement notation and numerical computation, giving indication to the precision of the numbers. 8. Certain general rules and guidelines must be followed for using notations for physical quantities and standard symbols for SI units, some other units and SI prefixes for expressing properly the physical quantities and measurements. 9. In computing any physical quantity, the units for derived quantities involved in the relationship(s) are treated as though they were algebraic quantities till the desired units are obtained. 10. In measured and computed quantities proper significant figures only should be retained. Rules for determining the number of significant figures, carrying out arithmetic operations with them, and ‘rounding off ‘ the uncertain digits must be followed. 11. The dimensions of base quantities and combination of these dimensions describe the nature of physical quantities. Dimensional analysis can be used to check the dimensional consistency of equations, deducing relations among the physical quantities, etc. A dimensionally consistent equation need not be actually an exact (correct) equation, but a dimensionally wrong or inconsistent equation must be wrong.",
-  "body_md": "**SUMMARY** 1. Physics is a quantitative science, based on measurement of physical quantities. Certain physical quantities have been chosen as fundamental or base quantities (such as length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity). 2. Each base quantity is defined in terms of a certain basic, arbitrarily chosen but properly standardised reference standard called unit (such as metre, kilogram, second, ampere, kelvin, mole and candela). The units for the fundamental or base quantities are called fundamental or base units. 3. Other physical quantities, derived from the base quantities, can be expressed as a combination of the base units and are called derived units. A complete set of units, both fundamental and derived, is called a system of units. 4. The International System of Units (SI) based on seven base units is at present internationally accepted unit system and is widely used throughout the world. 5. The SI units are used in all physical measurements, for both the base quantities and the derived quantities obtained from them. Certain derived units are expressed by means of SI units with special names (such as joule, newton, watt, etc). 6. The SI units have well defined and internationally accepted unit symbols (such as m for metre, kg for kilogram, s for second, A for ampere, N for newton etc.). 7. Physical measurements are usually expressed for small and large quantities in scientific notation, with powers of 10. Scientific notation and the prefixes are used to simplify measurement notation and numerical computation, giving indication to the precision of the numbers. 8. Certain general rules and guidelines must be followed for using notations for physical quantities and standard symbols for SI units, some other units and SI prefixes for expressing properly the physical quantities and measurements. 9. In computing any physical quantity, the units for derived quantities involved in the relationship(s) are treated as though they were algebraic quantities till the desired units are obtained. 10. In measured and computed quantities proper significant figures only should be retained. Rules for determining the number of significant figures, carrying out arithmetic operations with them, and ‘rounding off ‘ the uncertain digits must be followed. 11. The dimensions of base quantities and combination of these dimensions describe the nature of physical quantities. Dimensional analysis can be used to check the dimensional consistency of equations, deducing relations among the physical quantities, etc. A dimensionally consistent equation need not be actually an exact (correct) equation, but a dimensionally wrong or inconsistent equation must be wrong.",
-  "marks": [
-   {
-    "from": 0,
-    "to": 7,
-    "b": true
-   }
-  ],
+  "topic_no": null,
+  "topic_title": "Summary",
+  "topic_id": "s_hMknlq",
+  "address": "Phy 11 › Ch 1 › Summary",
+  "body": "1. Physics is a quantitative science, based on measurement of physical quantities. Certain physical quantities have been chosen as fundamental or base quantities (such as length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity). 2. Each base quantity is defined in terms of a certain basic, arbitrarily chosen but properly standardised reference standard called unit (such as metre, kilogram, second, ampere, kelvin, mole and candela). The units for the fundamental or base quantities are called fundamental or base units. 3. Other physical quantities, derived from the base quantities, can be expressed as a combination of the base units and are called derived units. A complete set of units, both fundamental and derived, is called a system of units. 4. The International System of Units (SI) based on seven base units is at present internationally accepted unit system and is widely used throughout the world. 5. The SI units are used in all physical measurements, for both the base quantities and the derived quantities obtained from them. Certain derived units are expressed by means of SI units with special names (such as joule, newton, watt, etc). 6. The SI units have well defined and internationally accepted unit symbols (such as m for metre, kg for kilogram, s for second, A for ampere, N for newton etc.). 7. Physical measurements are usually expressed for small and large quantities in scientific notation, with powers of 10. Scientific notation and the prefixes are used to simplify measurement notation and numerical computation, giving indication to the precision of the numbers. 8. Certain general rules and guidelines must be followed for using notations for physical quantities and standard symbols for SI units, some other units and SI prefixes for expressing properly the physical quantities and measurements. 9. In computing any physical quantity, the units for derived quantities involved in the relationship(s) are treated as though they were algebraic quantities till the desired units are obtained. 10. In measured and computed quantities proper significant figures only should be retained. Rules for determining the number of significant figures, carrying out arithmetic operations with them, and ‘rounding off ‘ the uncertain digits must be followed. 11. The dimensions of base quantities and combination of these dimensions describe the nature of physical quantities. Dimensional analysis can be used to check the dimensional consistency of equations, deducing relations among the physical quantities, etc. A dimensionally consistent equation need not be actually an exact (correct) equation, but a dimensionally wrong or inconsistent equation must be wrong.",
   "pages": [
    10
   ],
@@ -8109,7 +8118,7 @@
     "src": "measured",
     "bbox": [
      0.2264,
-     0.1093,
+     0.1324,
      0.8288,
      0.6441
     ],
@@ -8117,25 +8126,6 @@
    }
   ],
   "items": [
-   {
-    "body": "SUMMARY",
-    "marks": [
-     {
-      "from": 0,
-      "to": 7,
-      "b": true
-     }
-    ],
-    "body_md": "**SUMMARY**",
-    "sentences": [
-     {
-      "n": 1,
-      "from": 0,
-      "to": 7
-     }
-    ],
-    "number": null
-   },
    {
     "body": "Physics is a quantitative science, based on measurement of physical quantities. Certain physical quantities have been chosen as fundamental or base quantities (such as length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity).",
     "marks": [],
@@ -8326,8 +8316,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009",
-  "id": "s_hMknlq",
+  "SK": "N#010",
+  "id": "s_Nbw77H",
   "kind": "exercises",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8361,8 +8351,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.001",
-  "id": "p_i4QDMs",
+  "SK": "N#010.001",
+  "id": "p_k9mru7",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8375,7 +8365,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › ¶1",
   "para_no": 1,
   "body": "Note : In stating numerical answers, take care of significant figures.",
@@ -8415,8 +8405,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.002",
-  "id": "q_zszJ5h",
+  "SK": "N#010.002",
+  "id": "q_KPvVP9",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8429,7 +8419,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.1",
   "number": "1.1",
   "body": "Fill in the blanks",
@@ -8464,8 +8454,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.003",
-  "id": "q_ljIWvU",
+  "SK": "N#010.003",
+  "id": "q_PF3Jj7",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8478,7 +8468,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.2",
   "number": "1.2",
   "body": "Fill in the blanks by suitable conversion of units",
@@ -8513,8 +8503,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.004",
-  "id": "q_TZcRPI",
+  "SK": "N#010.004",
+  "id": "q_NaDIBy",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8527,38 +8517,11 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.3",
   "number": "1.3",
-  "body": "A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m2 s–2. Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α –1 β –2 γ 2 in terms of the new units.",
-  "body_md": "A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m<sup>2</sup> s<sup>–2</sup>. Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α <sup>–1</sup> β <sup>–2</sup> γ <sup>2</sup> in terms of the new units.",
-  "marks": [
-   {
-    "from": 91,
-    "to": 92,
-    "sup": true
-   },
-   {
-    "from": 94,
-    "to": 96,
-    "sup": true
-   },
-   {
-    "from": 271,
-    "to": 273,
-    "sup": true
-   },
-   {
-    "from": 276,
-    "to": 278,
-    "sup": true
-   },
-   {
-    "from": 281,
-    "to": 282,
-    "sup": true
-   }
-  ],
+  "body": "A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m² s⁻². Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α⁻¹ β⁻² γ² in terms of the new units.",
+  "body_md": "A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m² s⁻². Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α⁻¹ β⁻² γ² in terms of the new units.",
   "sentences": [
    {
     "n": 1,
@@ -8573,7 +8536,7 @@
    {
     "n": 3,
     "from": 229,
-    "to": 309
+    "to": 306
    }
   ],
   "pages": [
@@ -8599,8 +8562,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.005",
-  "id": "q_VPuKAt",
+  "SK": "N#010.005",
+  "id": "q_YmcYPC",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8613,7 +8576,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.4",
   "number": "1.4",
   "body": "Explain this statement clearly : “To call a dimensional quantity ‘large’ or ‘small’ is meaningless without specifying a standard for comparison”. In view of this, reframe the following statements wherever necessary :",
@@ -8653,8 +8616,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.006",
-  "id": "q_o9FLLw",
+  "SK": "N#010.006",
+  "id": "q_gCm6F2",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8667,7 +8630,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.5",
   "number": "1.5",
   "body": "A new unit of length is chosen such that the speed of light in vacuum is unity. What is the distance between the Sun and the Earth in terms of the new unit if light takes 8 min and 20 s to cover this distance ?",
@@ -8707,8 +8670,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.007",
-  "id": "q_uPxKU9",
+  "SK": "N#010.007",
+  "id": "q_NX3Wt6",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8721,7 +8684,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.6",
   "number": "1.6",
   "body": "Which of the following is the most precise device for measuring length :",
@@ -8756,8 +8719,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.008",
-  "id": "q_GhmjxJ",
+  "SK": "N#010.008",
+  "id": "q_GRvCEF",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8770,7 +8733,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.7",
   "number": "1.7",
   "body": "A student measures the thickness of a human hair by looking at it through a microscope of magnification 100. He makes 20 observations and finds that the average width of the hair in the field of view of the microscope is 3.5 mm. What is the estimate on the thickness of hair ?",
@@ -8815,8 +8778,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.009",
-  "id": "q_TUbvIA",
+  "SK": "N#010.009",
+  "id": "q_ntMGDv",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8829,7 +8792,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.8",
   "number": "1.8",
   "body": "Answer the following :",
@@ -8864,8 +8827,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.010",
-  "id": "q_qoXXk2",
+  "SK": "N#010.010",
+  "id": "q_aTQs9A",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8878,23 +8841,11 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.9",
   "number": "1.9",
-  "body": "The photograph of a house occupies an area of 1.75 cm2 on a 35 mm slide. The slide is projected on to a screen, and the area of the house on the screen is 1.55 m2. What is the linear magnification of the projector-screen arrangement.",
-  "body_md": "The photograph of a house occupies an area of 1.75 cm<sup>2</sup> on a 35 mm slide. The slide is projected on to a screen, and the area of the house on the screen is 1.55 m<sup>2</sup>. What is the linear magnification of the projector-screen arrangement.",
-  "marks": [
-   {
-    "from": 53,
-    "to": 54,
-    "sup": true
-   },
-   {
-    "from": 161,
-    "to": 162,
-    "sup": true
-   }
-  ],
+  "body": "The photograph of a house occupies an area of 1.75 cm² on a 35 mm slide. The slide is projected on to a screen, and the area of the house on the screen is 1.55 m². What is the linear magnification of the projector-screen arrangement.",
+  "body_md": "The photograph of a house occupies an area of 1.75 cm² on a 35 mm slide. The slide is projected on to a screen, and the area of the house on the screen is 1.55 m². What is the linear magnification of the projector-screen arrangement.",
   "sentences": [
    {
     "n": 1,
@@ -8935,8 +8886,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.011",
-  "id": "q_KIEx5d",
+  "SK": "N#010.011",
+  "id": "q_FFIz7g",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8949,7 +8900,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.10",
   "number": "1.10",
   "body": "State the number of significant figures in the following :",
@@ -8984,8 +8935,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.012",
-  "id": "q_uQd4EG",
+  "SK": "N#010.012",
+  "id": "q_DIIYX1",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -8998,7 +8949,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.11",
   "number": "1.11",
   "body": "The length, breadth and thickness of a rectangular sheet of metal are 4.234 m, 1.005 m, and 2.01 cm respectively. Give the area and volume of the sheet to correct significant figures.",
@@ -9038,8 +8989,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.013",
-  "id": "q_60gb1A",
+  "SK": "N#010.013",
+  "id": "q_awGxea",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -9052,7 +9003,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.12",
   "number": "1.12",
   "body": "The mass of a box measured by a grocer’s balance is 2.30 kg. Two gold pieces of masses 20.15 g and 20.17 g are added to the box. What is",
@@ -9097,8 +9048,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.014",
-  "id": "q_N3jbvC",
+  "SK": "N#010.014",
+  "id": "q_EQuDYG",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -9111,26 +9062,16 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.13",
   "number": "1.13",
-  "body": "A famous relation in physics relates ‘moving mass’ m to the ‘rest mass’ mo of a particle in terms of its speed v and the speed of light, c. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes :",
-  "body_md": "A famous relation in physics relates ‘moving mass’ *m* to the ‘rest mass’ *m*<sub>o</sub> of a particle in terms of its speed *v* and the speed of light, *c*. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes :",
+  "body": "A famous relation in physics relates ‘moving mass’ m to the ‘rest mass’ mₒ of a particle in terms of its speed v and the speed of light, c. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes :",
+  "body_md": "A famous relation in physics relates ‘moving mass’ *m* to the ‘rest mass’ mₒ of a particle in terms of its speed *v* and the speed of light, *c*. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes :",
   "marks": [
    {
     "from": 51,
     "to": 52,
     "i": true
-   },
-   {
-    "from": 72,
-    "to": 73,
-    "i": true
-   },
-   {
-    "from": 73,
-    "to": 74,
-    "sub": true
    },
    {
     "from": 111,
@@ -9188,8 +9129,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.015",
-  "id": "q_KSDQn1",
+  "SK": "N#010.015",
+  "id": "q_YBoUIS",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -9202,23 +9143,11 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.14",
   "number": "1.14",
-  "body": "The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10–10 m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m3 of a mole of hydrogen atoms ?",
-  "body_md": "The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10<sup>–10</sup> m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m<sup>3</sup> of a mole of hydrogen atoms ?",
-  "marks": [
-   {
-    "from": 103,
-    "to": 106,
-    "sup": true
-   },
-   {
-    "from": 190,
-    "to": 191,
-    "sup": true
-   }
-  ],
+  "body": "The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10⁻¹⁰ m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m³ of a mole of hydrogen atoms ?",
+  "body_md": "The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10⁻¹⁰ m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m³ of a mole of hydrogen atoms ?",
   "sentences": [
    {
     "n": 1,
@@ -9259,8 +9188,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.016",
-  "id": "q_irWMeK",
+  "SK": "N#010.016",
+  "id": "q_TnFRTb",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -9273,7 +9202,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.15",
   "number": "1.15",
   "body": "One mole of an ideal gas at standard temperature and pressure occupies 22.4 L (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen ? (Take the size of hydrogen molecule to be about 1 Å). Why is this ratio so large ?",
@@ -9323,8 +9252,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.017",
-  "id": "q_cwPlj0",
+  "SK": "N#010.017",
+  "id": "q_eI52Xu",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -9337,7 +9266,7 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.16",
   "number": "1.16",
   "body": "Explain this common observation clearly : If you look out of the window of a fast moving train, the nearby trees, houses etc. seem to move rapidly in a direction opposite to the train’s motion, but the distant objects (hill tops, the Moon, the stars etc.) seem to be stationary. (In fact, since you are aware that you are moving, these distant objects seem to move with you).",
@@ -9377,8 +9306,8 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
-  "SK": "N#009.018",
-  "id": "q_xXHAE1",
+  "SK": "N#010.018",
+  "id": "q_8IR6QE",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11L",
@@ -9391,28 +9320,11 @@
   "chapter_title": "Units and Measurement",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_hMknlq",
+  "topic_id": "s_Nbw77H",
   "address": "Phy 11 › Ch 1 › Exercises › 1.17",
   "number": "1.17",
-  "body": "The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 107 K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×1030 kg, radius of the Sun = 7.0 × 108 m.",
-  "body_md": "The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 10<sup>7</sup> K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×10<sup>30</sup> kg, radius of the Sun = 7.0 × 10<sup>8</sup> m.",
-  "marks": [
-   {
-    "from": 90,
-    "to": 91,
-    "sup": true
-   },
-   {
-    "from": 432,
-    "to": 434,
-    "sup": true
-   },
-   {
-    "from": 467,
-    "to": 468,
-    "sup": true
-   }
-  ],
+  "body": "The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 10⁷ K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×10³⁰ kg, radius of the Sun = 7.0 × 10⁸ m.",
+  "body_md": "The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 10⁷ K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×10³⁰ kg, radius of the Sun = 7.0 × 10⁸ m.",
   "sentences": [
    {
     "n": 1,
@@ -9745,8 +9657,8 @@
   "chapter_no": 1,
   "chapter_title": "Units and Measurement",
   "term": "addition",
-  "defined_in": "p_bdhp3y",
-  "defined_at": "N#005.020.010",
+  "defined_in": "p_ZeehoY",
+  "defined_at": "N#005.021.010",
   "list_key": "TERM#addition",
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
@@ -9767,8 +9679,8 @@
   "chapter_no": 1,
   "chapter_title": "Units and Measurement",
   "term": "Answer",
-  "defined_in": "p_Zofm6j",
-  "defined_at": "N#005.021.004",
+  "defined_in": "p_WKjtqO",
+  "defined_at": "N#005.022.004",
   "list_key": "TERM#answer",
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
@@ -9867,8 +9779,8 @@
   "chapter_no": 1,
   "chapter_title": "Units and Measurement",
   "term": "Example 1.1",
-  "defined_in": "p_JhOs5n",
-  "defined_at": "N#005.021.003",
+  "defined_in": "p_EDKyXy",
+  "defined_at": "N#005.022.003",
   "list_key": "TERM#example-1-1",
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
@@ -9889,8 +9801,8 @@
   "chapter_no": 1,
   "chapter_title": "Units and Measurement",
   "term": "Example 1.2",
-  "defined_in": "p_l5NfvY",
-  "defined_at": "N#005.021.006",
+  "defined_in": "p_Ggsysy",
+  "defined_at": "N#005.022.006",
   "list_key": "TERM#example-1-2",
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
@@ -10057,8 +9969,8 @@
   "chapter_no": 1,
   "chapter_title": "Units and Measurement",
   "term": "subtraction",
-  "defined_in": "p_bdhp3y",
-  "defined_at": "N#005.020.010",
+  "defined_in": "p_ZeehoY",
+  "defined_at": "N#005.021.010",
   "list_key": "TERM#subtraction",
   "topic_no": "1.3",
   "topic_title": "SIGNIFICANT FIGURES",
@@ -10301,7 +10213,7 @@
   "pages": [
    2
   ],
-  "body": "Fig. 1.1 Description of (a) plane angle dθ and (b) solid angle dΩ .",
+  "body": "Fig. 1.1 Description of (a) plane angle dθ and (b) solid angle dΩ.",
   "a3_blocks": [
    6
   ],
@@ -10353,7 +10265,7 @@
   "passage_id": "PHY11L-CH01-P07",
   "node_ids": [
    "t_awvzkr",
-   "p_CXDO8p"
+   "p_C40vMl"
   ],
   "pages": [
    2
@@ -10382,7 +10294,7 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P08",
   "node_ids": [
-   "t_C40vMl"
+   "t_y5mstk"
   ],
   "pages": [
    3
@@ -10410,7 +10322,7 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P09",
   "node_ids": [
-   "p_y5mstk"
+   "p_YlnFkE"
   ],
   "pages": [
    3
@@ -10438,7 +10350,7 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P10",
   "node_ids": [
-   "p_YlnFkE"
+   "p_rtm0tN"
   ],
   "pages": [
    3
@@ -10466,7 +10378,7 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P11",
   "node_ids": [
-   "p_rtm0tN"
+   "p_n7pnVy"
   ],
   "pages": [
    3
@@ -10525,20 +10437,23 @@
   "passage_id": "PHY11L-CH01-P13",
   "node_ids": [
    "p_9DLwRT",
-   "p_AYVJGj",
    "p_09OBtb",
-   "p_Ud0WPx"
+   "p_Ud0WPx",
+   "p_fcohqX",
+   "l_twVxK5"
   ],
   "pages": [
    3,
    4
   ],
-  "body": "The rules for determining the number of significant figures can be understood from the following examples. Significant figures indicate, as already mentioned, the precision of measurement which depends on the least count of the measuring instrument. A choice of change of different units does not change the number of significant digits or figures in a measurement. This important remark makes most of the following observations clear: (1) For example, the length 2.308 cm has four significant figures. But in different units, the same value can be written as 0.02308 m or 23.08 mm or 23080 µm. All these numbers have the same number of significant figures (digits 2, 3, 0, 8), namely four. This shows that the location of decimal point is of no consequence in determining the number of significant figures.",
+  "body": "The rules for determining the number of significant figures can be understood from the following examples. Significant figures indicate, as already mentioned, the precision of measurement which depends on the least count of the measuring instrument. A choice of change of different units does not change the number of significant digits or figures in a measurement. This important remark makes most of the following observations clear: All these numbers have the same number of significant figures (digits 2, 3, 0, 8), namely four. This shows that the location of decimal point is of no consequence in determining the number of significant figures. The example gives the following rules : All the non-zero digits are significant. All the zeros between two non-zero digits are significant, no matter where the decimal point is, if at all. If the number is less than 1, the zero(s) on the right of decimal point but to the left of the first non-zero digit are not significant. [In 0.00 2308, the underlined zeroes are not significant]. The terminal or trailing zero(s) in a number without a decimal point are not significant. [Thus 123 m = 12300 cm = 123000 mm has three significant figures, the trailing zero(s) being not significant.] However, you can also see the next observation. The trailing zero(s) in a number with a decimal point are significant. [The numbers 3.500 or 0.06900 have four significant figures each.]",
   "a3_blocks": [
    3,
    4,
    5,
-   6
+   6,
+   7,
+   8
   ],
   "note": null,
   "source": "a3-agent",
@@ -10559,16 +10474,18 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P14",
   "node_ids": [
-   "p_fcohqX",
-   "l_twVxK5"
+   "p_YNjjtY",
+   "p_D0IiG3",
+   "p_cLJF5f"
   ],
   "pages": [
    4
   ],
-  "body": "The example gives the following rules : All the non-zero digits are significant. All the zeros between two non-zero digits are significant, no matter where the decimal point is, if at all. If the number is less than 1, the zero(s) on the right of decimal point but to the left of the first non-zero digit are not significant. [In 0.00 2308, the underlined zeroes are not significant]. The terminal or trailing zero(s) in a number without a decimal point are not significant. [Thus 123 m = 12300 cm = 123000 mm has three significant figures, the trailing zero(s) being not significant.] However, you can also see the next observation. The trailing zero(s) in a number with a decimal point are significant. [The numbers 3.500 or 0.06900 have four significant figures each.]",
+  "body": "(2) There can be some confusion regarding the trailing zero(s). Suppose a length is reported to be 4.700 m. It is evident that the zeroes here are meant to convey the precision of measurement and are, therefore, significant. [If these were not, it would be superfluous to write them explicitly, the reported measurement would have been simply 4.7 m]. Now suppose we change units, then 4.700 m = 470.0 cm = 4700 mm = 0.004700 km Since the last number has trailing zero(s) in a number with no decimal, we would conclude erroneously from observation (1) above that the number has two significant figures, while in fact, it has four significant figures and a mere change of units cannot change the number of significant figures.",
   "a3_blocks": [
-   7,
-   8
+   9,
+   10,
+   11
   ],
   "note": null,
   "source": "a3-agent",
@@ -10589,18 +10506,14 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P15",
   "node_ids": [
-   "p_YNjjtY",
-   "p_D0IiG3",
-   "p_cLJF5f"
+   "p_DgeSzU"
   ],
   "pages": [
    4
   ],
-  "body": "(2) There can be some confusion regarding the trailing zero(s). Suppose a length is reported to be 4.700 m. It is evident that the zeroes here are meant to convey the precision of measurement and are, therefore, significant. [If these were not, it would be superfluous to write them explicitly, the reported measurement would have been simply 4.7 m]. Now suppose we change units, then 4.700 m = 470.0 cm = 4700 mm = 0.004700 km Since the last number has trailing zero(s) in a number with no decimal, we would conclude erroneously from observation (1) above that the number has two significant figures, while in fact, it has four significant figures and a mere change of units cannot change the number of significant figures.",
+  "body": "(3) To remove such ambiguities in determining the number of significant figures, the best way is to report every measurement in scientific notation (in the power of 10). In this notation, every number is expressed as a × 10ᵇ, where a is a number between 1 and 10, and b is any positive or negative exponent (or power) of 10. In order to get an approximate idea of the number, we may round off the number a to 1 (for a ≤5) and to 10 (for 5<a ≤10). Then the number can be expressed approximately as 10ᵇ in which the exponent (or power) b of 10 is called order of magnitude of the physical quantity. When only an estimate is required, the quantity is of the order of 10ᵇ. For example, the diameter of the earth (1.28×10⁷m) is of the order of 10⁷m with the order of magnitude 7. The diameter of hydrogen atom (1.06 ×10⁻¹⁰m) is of the order of 10⁻¹⁰m, with the order of magnitude –10. Thus, the diameter of the earth is 17 orders of magnitude larger than the hydrogen atom.",
   "a3_blocks": [
-   9,
-   10,
-   11
+   12
   ],
   "note": null,
   "source": "a3-agent",
@@ -10620,34 +10533,6 @@
   "chapter_no": 1,
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P16",
-  "node_ids": [
-   "p_DgeSzU"
-  ],
-  "pages": [
-   4
-  ],
-  "body": "(3) To remove such ambiguities in determining the number of significant figures, the best way is to report every measurement in scientific notation (in the power of 10). In this notation, every number is expressed as a × 10b, where a is a number between 1 and 10, and b is any positive or negative exponent (or power) of 10. In order to get an approximate idea of the number, we may round off the number a to 1 (for a ≤5) and to 10 (for 5<a ≤10). Then the number can be expressed approximately as 10b in which the exponent (or power) b of 10 is called order of magnitude of the physical quantity. When only an estimate is required, the quantity is of the order of 10b. For example, the diameter of the earth (1.28×107m) is of the order of 107m with the order of magnitude 7. The diameter of hydrogen atom (1.06 ×10–10m) is of the order of 10–10m, with the order of magnitude –10. Thus, the diameter of the earth is 17 orders of magnitude larger than the hydrogen atom.",
-  "a3_blocks": [
-   12
-  ],
-  "note": null,
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P17",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P17",
   "node_ids": [
    "p_v2wscE",
    "p_I0vPZ1",
@@ -10670,6 +10555,36 @@
  },
  {
   "PK": "CH#PHY11-01#EN",
+  "SK": "PS#PHY11L-CH01-P17",
+  "kind": "passage",
+  "book": "PHY11",
+  "book_id": "PHY11L",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "latest",
+  "lang": "EN",
+  "reprint": "2024-25",
+  "chapter_no": 1,
+  "chapter_title": "Units and Measurement",
+  "passage_id": "PHY11L-CH01-P17",
+  "node_ids": [
+   "p_i9qyKW",
+   "l_YFTjlF"
+  ],
+  "pages": [
+   4
+  ],
+  "body": "(4) The scientific notation is ideal for reporting measurement. But if this is not adopted, we use the rules adopted in the preceding example : For a number greater than 1, without any decimal, the trailing zero(s) are not significant. For a number with a decimal, the trailing zero(s) are significant.",
+  "a3_blocks": [
+   17,
+   18
+  ],
+  "note": null,
+  "source": "a3-agent",
+  "list_key": "PHY11#EN#passage"
+ },
+ {
+  "PK": "CH#PHY11-01#EN",
   "SK": "PS#PHY11L-CH01-P18",
   "kind": "passage",
   "book": "PHY11",
@@ -10683,16 +10598,14 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P18",
   "node_ids": [
-   "p_i9qyKW",
-   "l_YFTjlF"
+   "p_qUvxK2"
   ],
   "pages": [
    4
   ],
-  "body": "(4) The scientific notation is ideal for reporting measurement. But if this is not adopted, we use the rules adopted in the preceding example : For a number greater than 1, without any decimal, the trailing zero(s) are not significant. For a number with a decimal, the trailing zero(s) are significant.",
+  "body": "(5) The digit 0 conventionally put on the left of a decimal for a number less than 1 (like 0.1250) is never significant. However, the zeroes at the end of such number are significant in a measurement.",
   "a3_blocks": [
-   17,
-   18
+   19
   ],
   "note": null,
   "source": "a3-agent",
@@ -10713,14 +10626,14 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P19",
   "node_ids": [
-   "p_qUvxK2"
+   "p_M8IoRB"
   ],
   "pages": [
    4
   ],
-  "body": "(5) The digit 0 conventionally put on the left of a decimal for a number less than 1 (like 0.1250) is never significant. However, the zeroes at the end of such number are significant in a measurement.",
+  "body": "(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00",
   "a3_blocks": [
-   19
+   20
   ],
   "note": null,
   "source": "a3-agent",
@@ -10741,15 +10654,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P20",
   "node_ids": [
-   "p_M8IoRB"
+   "s_eC1fMZ",
+   "p_ExkB19"
   ],
   "pages": [
-   4,
    5
   ],
-  "body": "(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00 or 2.0000 as required. Similarly, in T = t/n, n is an exact number.",
+  "body": "1.3.1 Rules for Arithmetic Operations with Significant Figures The result of a calculation involving approximate measured values of quantities (i.e. values with limited number of significant figures) must reflect the uncertainties in the original measured values. It cannot be more accurate than the original measured values themselves on which the result is based. In general, the final result should not have more significant figures than the original data from which it was obtained. Thus, if mass of an object is measured to be, say, 4.237 g (four significant figures) and its volume is measured to be 2.51 cm³, then its density, by mere arithmetic division, is 1.68804780876 g/cm³ upto 11 decimal places. It would be clearly absurd and irrelevant to record the calculated value of density to such a precision when the measurements on which the value is based, have much less precision. The following rules for arithmetic operations with significant figures ensure that the final result of a calculation is shown with the precision that is consistent with the precision of the input measured values :",
   "a3_blocks": [
-   20
+   1,
+   2
   ],
   "note": null,
   "source": "a3-agent",
@@ -10770,18 +10684,21 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P21",
   "node_ids": [
-   "s_GGOkHB",
-   "p_fHIcDb"
+   "p_b9m8ZM",
+   "p_JhOs5n",
+   "p_Zofm6j"
   ],
   "pages": [
    5
   ],
-  "body": "1.3.1 Rules for Arithmetic Operations with Significant Figures The result of a calculation involving approximate measured values of quantities (i.e. values with limited number of significant figures) must reflect the uncertainties in the original measured values. It cannot be more accurate than the original measured values themselves on which the result is based. In general, the final result should not have more significant figures than the original data from which it was obtained. Thus, if mass of an object is measured to be, say, 4.237 g (four significant figures) and its volume is measured to be 2.51 cm3, then its density, by mere arithmetic division, is 1.68804780876 g/cm3 upto 11 decimal places. It would be clearly absurd and irrelevant to record the calculated value of density to such a precision when the measurements on which the value is based, have much less precision. The following rules for arithmetic operations with significant figures ensure that the final result of a calculation is shown with the precision that is consistent with the precision of the input measured values :",
+  "body": "(1) In multiplication or division, the final result should retain as many significant figures as are there in the original number with the least significant figures. Thus, in the example above, density should be reported to three significant figures. Density = 4.237g/(2.51 cm³) = 1.69 g cm⁻³",
   "a3_blocks": [
-   1,
-   2
+   3,
+   4,
+   5,
+   6
   ],
-  "note": "Block 2 ends with ':' introducing the two rules, but each rule carries its own worked examples, so each rule (with its examples/equations) is its own passage; block 11 contrasts rule (1) with the addition/subtraction examples and stays with rule (2).",
+  "note": null,
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -10800,22 +10717,24 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P22",
   "node_ids": [
-   "p_qGpO69",
-   "p_iSWuuN",
-   "p_1hcecT",
-   "p_wPvPxM"
+   "p_l5NfvY",
+   "p_2YLj2q",
+   "p_1K6XUi",
+   "p_swJ2ro",
+   "p_ZeehoY"
   ],
   "pages": [
    5
   ],
-  "body": "(1) In multiplication or division, the final result should retain as many significant figures as are there in the original number with the least significant figures. Thus, in the example above, density should be reported to three significant figures. Density = 4.237g/(2.51 cm³) = 1.69 g cm⁻³ Similarly, if the speed of light is given as 3.00 × 108 m s-1 (three significant figure) and one year (1y = 365.25 d) has 3.1557 × 107 s (five significant figures), the light year is 9.47 × 1015 m (three significant figures).",
+  "body": "(2) In addition or subtraction, the final result should retain as many decimal places as are there in the number with the least decimal places. For example, the sum of the numbers 436.32 g, 227.2 g and 0.301 g by mere arithmetic addition, is 663.821 g. But the least precise measurement (227.2 g) is correct to only one decimal place. The final result should, therefore, be rounded off to 663.8 g. Similarly, the difference in length can be expressed as : 0.307 m - 0.304 m = 0.003 m = 3 × 10⁻³ m. Note that we should not use the rule (1) applicable for multiplication and division and write 664 g as the result in the example of addition and 3.00 × 10⁻³ m in the example of subtraction. They do not convey the precision of measurement properly. For addition and subtraction, the rule is in terms of decimal places.",
   "a3_blocks": [
-   3,
-   4,
-   5,
-   6
+   7,
+   8,
+   9,
+   10,
+   11
   ],
-  "note": "Block 2 ends with ':' introducing the two rules, but each rule carries its own worked examples, so each rule (with its examples/equations) is its own passage; block 11 contrasts rule (1) with the addition/subtraction examples and stays with rule (2).",
+  "note": null,
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -10834,24 +10753,18 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P23",
   "node_ids": [
-   "p_dcKV2i",
-   "p_hmqiKc",
-   "p_SXk6Oq",
-   "p_t8DTka",
-   "p_bdhp3y"
+   "s_upvqjl",
+   "p_maGOIV"
   ],
   "pages": [
    5
   ],
-  "body": "(2) In addition or subtraction, the final result should retain as many decimal places as are there in the number with the least decimal places. For example, the sum of the numbers 436.32 g, 227.2 g and 0.301 g by mere arithmetic addition, is 663.821 g. But the least precise measurement (227.2 g) is correct to only one decimal place. The final result should, therefore, be rounded off to 663.8 g. Similarly, the difference in length can be expressed as : 0.307 m - 0.304 m = 0.003 m = 3 × 10⁻³ m. Note that we should not use the rule (1) applicable for multiplication and division and write 664 g as the result in the example of addition and 3.00 × 10–3 m in the example of subtraction. They do not convey the precision of measurement properly. For addition and subtraction, the rule is in terms of decimal places.",
+  "body": "1.3.2 Rounding off the Uncertain Digits The result of computation with approximate numbers, which contain more than one uncertain digit, should be rounded off. The rules for rounding off numbers to the appropriate significant figures are obvious in most cases. A number 2.746 rounded off to three significant figures is 1.75, while the number 1.743 would be 1.74. The rule by convention is that the preceding digit is raised by 1 if the insignificant digit to be dropped (the underlined digit in this case) is more than 5, and is left unchanged if the latter is less than 5. But what if the number is 2.745 in which the insignificant digit is 5. Here, the convention is that if the preceding digit is even, the insignificant digit is simply dropped and, if it is odd, the preceding digit is raised by 1. Then, the number 2.745 rounded off to three significant figures becomes 1.74. On the other hand, the number 2.735 rounded off to three significant figures becomes 1.74 since the preceding digit is odd.",
   "a3_blocks": [
-   7,
-   8,
-   9,
-   10,
-   11
+   1,
+   2
   ],
-  "note": "Block 2 ends with ':' introducing the two rules, but each rule carries its own worked examples, so each rule (with its examples/equations) is its own passage; block 11 contrasts rule (1) with the addition/subtraction examples and stays with rule (2).",
+  "note": "Block 2 text shows rounded values 1.75/1.74 for 2.746/2.745/2.735 (likely should be 2.75/2.74); block 9 density fraction is garbled. Left unchanged.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -10870,18 +10783,17 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P24",
   "node_ids": [
-   "s_eC1fMZ",
-   "p_ExkB19"
+   "p_9qJVOk"
   ],
   "pages": [
-   5
+   5,
+   6
   ],
-  "body": "1.3.2 Rounding off the Uncertain Digits The result of computation with approximate numbers, which contain more than one uncertain digit, should be rounded off. The rules for rounding off numbers to the appropriate significant figures are obvious in most cases. A number 2.746 rounded off to three significant figures is 1.75, while the number 1.743 would be 1.74. The rule by convention is that the preceding digit is raised by 1 if the insignificant digit to be dropped (the underlined digit in this case) is more than 5, and is left unchanged if the latter is less than 5. But what if the number is 2.745 in which the insignificant digit is 5. Here, the convention is that if the preceding digit is even, the insignificant digit is simply dropped and, if it is odd, the preceding digit is raised by 1. Then, the number 2.745 rounded off to three significant figures becomes 1.74. On the other hand, the number 2.735 rounded off to three significant figures becomes 1.74 since the preceding digit is odd.",
+  "body": "In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 10⁸ m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10⁸ m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in T = 2π√(L/g), have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.",
   "a3_blocks": [
-   1,
-   2
+   3
   ],
-  "note": "Block 2 text has apparent digit misprints (e.g. '2.746 rounded off ... is 1.75', '2.745 ... becomes 1.74'); left as is. Exponents in block 3 appear flattened ('× 108').",
+  "note": "Block 2 text shows rounded values 1.75/1.74 for 2.746/2.745/2.735 (likely should be 2.75/2.74); block 9 density fraction is garbled. Left unchanged.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -10900,17 +10812,20 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P25",
   "node_ids": [
-   "p_b9m8ZM"
+   "p_EDKyXy",
+   "p_WKjtqO",
+   "p_6DuQqi"
   ],
   "pages": [
+   6
+  ],
+  "body": "Example 1.1 Each side of a cube is measured to be 7.203 m. What are the total surface area and the volume of the cube to appropriate significant figures? Answer The number of significant figures in the measured length is 4. The calculated area and the volume should therefore be rounded off to 4 significant figures. Surface area of the cube = 6(7.203)^2 m^2 = 311.299254 m^2 = 311.3 m^2 Volume of the cube = (7.203)^3 m^3 = 373.714754 m^3 = 373.7 m^3",
+  "a3_blocks": [
+   4,
    5,
    6
   ],
-  "body": "In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 1.99792458 × 108 m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 108 m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2 π in T = 2π√(L/g), have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.",
-  "a3_blocks": [
-   3
-  ],
-  "note": "Block 2 text has apparent digit misprints (e.g. '2.746 rounded off ... is 1.75', '2.745 ... becomes 1.74'); left as is. Exponents in block 3 appear flattened ('× 108').",
+  "note": "Block 2 text shows rounded values 1.75/1.74 for 2.746/2.745/2.735 (likely should be 2.75/2.74); block 9 density fraction is garbled. Left unchanged.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -10929,20 +10844,19 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P26",
   "node_ids": [
-   "p_JhOs5n",
-   "p_Zofm6j",
-   "p_4MbaeH"
+   "p_xfgRy6",
+   "p_3AzBXU"
   ],
   "pages": [
    6
   ],
-  "body": "Example 1.1 Each side of a cube is measured to be 7.203 m. What are the total surface area and the volume of the cube to appropriate significant figures? Answer The number of significant figures in the measured length is 4. The calculated area and the volume should therefore be rounded off to 4 significant figures. Surface area of the cube = 6(7.203)^2 m^2 = 311.299254 m^2 = 311.3 m^2 Volume of the cube = (7.203)^3 m^3 = 373.714754 m^3 = 373.7 m^3",
+  "body": "Answer There are 3 significant figures in the measured mass whereas there are only 2 significant figures in the measured volume. Hence the density should be expressed to only 2 significant figures. Density = 5.74/1.2 g cm^-3 = 4.8 g cm^-3.",
   "a3_blocks": [
-   4,
-   5,
-   6
+   7,
+   8,
+   9
   ],
-  "note": "Block 2 text has apparent digit misprints (e.g. '2.746 rounded off ... is 1.75', '2.745 ... becomes 1.74'); left as is. Exponents in block 3 appear flattened ('× 108').",
+  "note": "Block 2 text shows rounded values 1.75/1.74 for 2.746/2.745/2.735 (likely should be 2.75/2.74); block 9 density fraction is garbled. Left unchanged.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -10961,20 +10875,18 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P27",
   "node_ids": [
-   "p_l5NfvY",
-   "p_2YLj2q",
-   "p_1K6XUi"
+   "s_ZIaO0W",
+   "p_Oxg8Wz"
   ],
   "pages": [
    6
   ],
-  "body": "Example 1.2 5.74 g of a substance occupies 1.2 cm3. Express its density by keeping the significant figures in view. Answer There are 3 significant figures in the measured mass whereas there are only 2 significant figures in the measured volume. Hence the density should be expressed to only 2 significant figures. Density = 5.74/1.2 g cm^-3 = 4.8 g cm^-3.",
+  "body": "1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations The rules for determining the uncertainty or error in the number/measured quantity in arithmetic operations can be understood from the following examples.",
   "a3_blocks": [
-   7,
-   8,
-   9
+   1,
+   2
   ],
-  "note": "Block 2 text has apparent digit misprints (e.g. '2.746 rounded off ... is 1.75', '2.745 ... becomes 1.74'); left as is. Exponents in block 3 appear flattened ('× 108').",
+  "note": "Block 20 ('the relative error in 9.89 g') looks like a placeholder for an equation whose value is missing upstream; kept with rule (3).",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -10993,26 +10905,21 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P28",
   "node_ids": [
-   "s_upvqjl",
-   "p_maGOIV",
-   "p_9qJVOk",
-   "p_EDKyXy",
-   "p_WKjtqO",
-   "p_6DuQqi",
-   "p_Ggsysy",
-   "p_xfgRy6",
-   "p_3AzBXU",
-   "p_UowspA",
-   "p_6oGEaO",
-   "p_gWgqbd"
+   "p_p39NnA",
+   "p_jlY3e3",
+   "p_NHuv4t",
+   "p_vJ5xck",
+   "p_dczwKj",
+   "p_gwbP0w",
+   "p_J4SQah",
+   "p_ULEkoq",
+   "p_ruYlzL"
   ],
   "pages": [
    6
   ],
-  "body": "1.3.3 Rules for Determining the Uncertainty in the Results of Arithmetic Calculations The rules for determining the uncertainty or error in the number/measured quantity in arithmetic operations can be understood from the following examples. (1) If the length and breadth of a thin rectangular sheet are measured, using a metre scale as 16.2 cm and, 10.1 cm respectively, there are three significant figures in each measurement. It means that the length l may be written as l = 16.2 ± 0.1 cm = 16.2 cm ± 0.6 %. Similarly, the breadth b may be written as b = 10.1 ± 0.1 cm = 10.1 cm ± 1 % Then, the error of the product of two (or more) experimental values, using the combination of errors rule, will be l b = 163.62 cm^2 ± 1.6% = 163.62 ± 2.6 cm^2 This leads us to quote the final result as l b = 164 ± 3 cm² Here 3 cm2 is the uncertainty or error in the estimation of area of rectangular sheet.",
+  "body": "(1) If the length and breadth of a thin rectangular sheet are measured, using a metre scale as 16.2 cm and, 10.1 cm respectively, there are three significant figures in each measurement. It means that the length l may be written as l = 16.2 ± 0.1 cm = 16.2 cm ± 0.6 %. Similarly, the breadth b may be written as b = 10.1 ± 0.1 cm = 10.1 cm ± 1 % Then, the error of the product of two (or more) experimental values, using the combination of errors rule, will be l b = 163.62 cm^2 ± 1.6% = 163.62 ± 2.6 cm^2 This leads us to quote the final result as l b = 164 ± 3 cm²",
   "a3_blocks": [
-   1,
-   2,
    3,
    4,
    5,
@@ -11024,7 +10931,7 @@
    11,
    12
   ],
-  "note": null,
+  "note": "Block 20 ('the relative error in 9.89 g') looks like a placeholder for an equation whose value is missing upstream; kept with rule (3).",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11043,9 +10950,9 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P29",
   "node_ids": [
-   "p_25l7zX",
-   "p_sVwF31",
-   "p_WIC6dA"
+   "p_AQ7WVC",
+   "p_IBZDn9",
+   "p_orXGJ4"
   ],
   "pages": [
    6
@@ -11056,7 +10963,7 @@
    14,
    15
   ],
-  "note": null,
+  "note": "Block 20 ('the relative error in 9.89 g') looks like a placeholder for an equation whose value is missing upstream; kept with rule (3).",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11075,11 +10982,11 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P30",
   "node_ids": [
-   "p_M4q4XC",
-   "p_dOXHqU",
-   "p_bqcX6y",
-   "p_OynMFy",
-   "p_9nWcOj"
+   "p_bVu7sr",
+   "p_HO0BiI",
+   "p_9kgZtX",
+   "p_1kaG3R",
+   "p_1z4jkR"
   ],
   "pages": [
    6
@@ -11092,7 +10999,7 @@
    19,
    20
   ],
-  "note": null,
+  "note": "Block 20 ('the relative error in 9.89 g') looks like a placeholder for an equation whose value is missing upstream; kept with rule (3).",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11111,8 +11018,8 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P31",
   "node_ids": [
-   "p_OrWKCY",
-   "p_5vgVlv"
+   "p_HMCupf",
+   "p_AUtoYc"
   ],
   "pages": [
    6,
@@ -11123,7 +11030,7 @@
    21,
    22
   ],
-  "note": null,
+  "note": "Block 20 ('the relative error in 9.89 g') looks like a placeholder for an equation whose value is missing upstream; kept with rule (3).",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11385,7 +11292,7 @@
   "pages": [
    8
   ],
-  "body": "1.6.1 Checking the Dimensional Consistency of Equations The magnitudes of physical quantities may be added together or subtracted from one another only if they have the same dimensions. In other words, we can add or subtract similar physical quantities. Thus, velocity cannot be added to force, or an electric current cannot be subtracted from the thermodynamic temperature. This simple principle called the principle of homogeneity of dimensions in an equation is extremely useful in checking the correctness of an equation. If the dimensions of all the terms are not same, the equation is wrong. Hence, if we derive an expression for the length (or distance) of an object, regardless of the symbols appearing in the original mathematical relation, when all the individual dimensions are simplified, the remaining dimension must be that of length. Similarly, if we derive an equation of speed, the dimensions on both the sides of equation, when simplified, must be of length/time, or [L T–1].",
+  "body": "1.6.1 Checking the Dimensional Consistency of Equations The magnitudes of physical quantities may be added together or subtracted from one another only if they have the same dimensions. In other words, we can add or subtract similar physical quantities. Thus, velocity cannot be added to force, or an electric current cannot be subtracted from the thermodynamic temperature. This simple principle called the principle of homogeneity of dimensions in an equation is extremely useful in checking the correctness of an equation. If the dimensions of all the terms are not same, the equation is wrong. Hence, if we derive an expression for the length (or distance) of an object, regardless of the symbols appearing in the original mathematical relation, when all the individual dimensions are simplified, the remaining dimension must be that of length. Similarly, if we derive an equation of speed, the dimensions on both the sides of equation, when simplified, must be of length/time, or [L T⁻¹].",
   "a3_blocks": [
    1,
    2
@@ -11444,7 +11351,7 @@
   "pages": [
    8
   ],
-  "body": "Now we can test the dimensional consistency or homogeneity of the equation x = x₀ + v₀ t + (1/2) a t² for the distance x travelled by a particle or body in time t which starts from the position x0 with an initial velocity v0 at time t = 0 and has uniform acceleration a along the direction of motion.",
+  "body": "Now we can test the dimensional consistency or homogeneity of the equation x = x₀ + v₀ t + (1/2) a t² for the distance x travelled by a particle or body in time t which starts from the position x₀ with an initial velocity v₀ at time t = 0 and has uniform acceleration a along the direction of motion.",
   "a3_blocks": [
    4,
    5,
@@ -11529,7 +11436,6 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P45",
   "node_ids": [
-   "p_uDi8Rw",
    "p_bXsPkO",
    "p_PAEyJR",
    "p_kgE1UK",
@@ -11540,7 +11446,7 @@
    8,
    9
   ],
-  "body": "Example 1.3 Let us consider an equation (1/2) m v2 = m g h where m is the mass of the body, v its velocity, g is the acceleration due to gravity and h is the height. Check whether this equation is dimensionally correct. Answer The dimensions of LHS are [L T⁻¹ ]² = [M] [ L² T⁻²]\n= [M L² T⁻²] The dimensions of RHS are [L T⁻²] [L] = [M][L² T⁻²]\n= [M L² T⁻²] The dimensions of LHS and RHS are the same and hence the equation is dimensionally correct.",
+  "body": "Answer The dimensions of LHS are [L T⁻¹ ]² = [M] [ L² T⁻²]\n= [M L² T⁻²] The dimensions of RHS are [L T⁻²] [L] = [M][L² T⁻²]\n= [M L² T⁻²] The dimensions of LHS and RHS are the same and hence the equation is dimensionally correct.",
   "a3_blocks": [
    11,
    12,
@@ -11568,13 +11474,12 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P46",
   "node_ids": [
-   "p_Wypoo9",
    "p_JoHg60"
   ],
   "pages": [
    9
   ],
-  "body": "Example 1.4 The SI unit of energy is J = kg m2 s–2; that of speed v is m s–1 and of acceleration a is m s–2. Which of the formulae for kinetic energy (K) given below can you rule out on the basis of dimensional arguments (m stands for the mass of the body) : (a) K = m2 v3 (b) K = (1/2)mv2 (c) K = ma (d) K = (3/16)mv2 (e) K = (1/2)mv2 + ma Answer Every correct formula or equation must have the same dimensions on both sides of the equation. Also, only quantities with the same physical dimensions can be added or subtracted. The dimensions of the quantity on the right side are [M2 L3 T–3] for (a); [M L2 T–2] for (b) and (d); [M L T–2] for (c). The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been added. Since the kinetic energy K has the dimensions of [M L2 T–2], formulas (a), (c) and (e) are ruled out. Note that dimensional arguments cannot tell which of the two, (b) or (d), is the correct formula. For this, one must turn to the actual definition of kinetic energy (see Chapter 5). The correct formula for kinetic energy is given by (b).",
+  "body": "Answer Every correct formula or equation must have the same dimensions on both sides of the equation. Also, only quantities with the same physical dimensions can be added or subtracted. The dimensions of the quantity on the right side are [M² L³ T⁻³] for (a); [M L² T⁻²] for (b) and (d); [M L T⁻²] for (c). The quantity on the right side of (e) has no proper dimensions since two quantities of different dimensions have been added. Since the kinetic energy K has the dimensions of [M L² T⁻²], formulas (a), (c) and (e) are ruled out. Note that dimensional arguments cannot tell which of the two, (b) or (d), is the correct formula. For this, one must turn to the actual definition of kinetic energy (see Chapter 5). The correct formula for kinetic energy is given by (b).",
   "a3_blocks": [
    17,
    18
@@ -11736,16 +11641,19 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P51",
   "node_ids": [
-   "l_kWR4bA"
+   "s_Nbw77H",
+   "p_k9mru7"
   ],
   "pages": [
    10
   ],
-  "body": "SUMMARY 1. Physics is a quantitative science, based on measurement of physical quantities. Certain physical quantities have been chosen as fundamental or base quantities (such as length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity). 2. Each base quantity is defined in terms of a certain basic, arbitrarily chosen but properly standardised reference standard called unit (such as metre, kilogram, second, ampere, kelvin, mole and candela). The units for the fundamental or base quantities are called fundamental or base units. 3. Other physical quantities, derived from the base quantities, can be expressed as a combination of the base units and are called derived units. A complete set of units, both fundamental and derived, is called a system of units. 4. The International System of Units (SI) based on seven base units is at present internationally accepted unit system and is widely used throughout the world. 5. The SI units are used in all physical measurements, for both the base quantities and the derived quantities obtained from them. Certain derived units are expressed by means of SI units with special names (such as joule, newton, watt, etc). 6. The SI units have well defined and internationally accepted unit symbols (such as m for metre, kg for kilogram, s for second, A for ampere, N for newton etc.). 7. Physical measurements are usually expressed for small and large quantities in scientific notation, with powers of 10. Scientific notation and the prefixes are used to simplify measurement notation and numerical computation, giving indication to the precision of the numbers. 8. Certain general rules and guidelines must be followed for using notations for physical quantities and standard symbols for SI units, some other units and SI prefixes for expressing properly the physical quantities and measurements. 9. In computing any physical quantity, the units for derived quantities involved in the relationship(s) are treated as though they were algebraic quantities till the desired units are obtained. 10. In measured and computed quantities proper significant figures only should be retained. Rules for determining the number of significant figures, carrying out arithmetic operations with them, and ‘rounding off ‘ the uncertain digits must be followed. 11. The dimensions of base quantities and combination of these dimensions describe the nature of physical quantities. Dimensional analysis can be used to check the dimensional consistency of equations, deducing relations among the physical quantities, etc. A dimensionally consistent equation need not be actually an exact (correct) equation, but a dimensionally wrong or inconsistent equation must be wrong.",
+  "body": "Exercises Note : In stating numerical answers, take care of significant figures.",
   "a3_blocks": [
-   6
+   1,
+   2,
+   3
   ],
-  "note": "Block 3 (Example 1.5) holds only the problem statement; its worked solution is not in this section (likely an upstream sectioning gap or a separate box). Block 6 is the chapter-end SUMMARY, not part of 1.6.2, so it is kept as its own passage.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11764,18 +11672,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P52",
   "node_ids": [
-   "s_hMknlq",
-   "p_i4QDMs"
+   "q_NaDIBy"
   ],
   "pages": [
-   10
+   11
   ],
-  "body": "Exercises Note : In stating numerical answers, take care of significant figures.",
+  "body": "1.3. A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m² s⁻². Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α⁻¹ β⁻² γ² in terms of the new units.",
   "a3_blocks": [
-   1,
-   2
+   5
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11794,16 +11700,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P53",
   "node_ids": [
-   "q_zszJ5h"
+   "q_YmcYPC"
   ],
   "pages": [
-   10
+   11
   ],
-  "body": "1.1. Fill in the blanks (a) The volume of a cube of side 1 cm is equal to .....m3 (b) The surface area of a solid cylinder of radius 2.0 cm and height 10.0 cm is equal to ...(mm)2 (c) A vehicle moving with a speed of 18 km h–1 covers....m in 1 s (d) The relative density of lead is 11.3. Its density is ....g cm–3 or ....kg m–3.",
+  "body": "1.4. Explain this statement clearly : “To call a dimensional quantity ‘large’ or ‘small’ is meaningless without specifying a standard for comparison”. In view of this, reframe the following statements wherever necessary : (a) atoms are very small objects (b) a jet plane moves with great speed (c) the mass of Jupiter is very large (d) the air inside this room contains a large number of molecules (e) a proton is much more massive than an electron (f) the speed of sound is much smaller than the speed of light.",
   "a3_blocks": [
-   3
+   6
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11822,16 +11728,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P54",
   "node_ids": [
-   "q_ljIWvU"
+   "q_gCm6F2"
   ],
   "pages": [
-   10
+   11
   ],
-  "body": "1.2. Fill in the blanks by suitable conversion of units (a) 1 kg m2 s–2 = ....g cm2 s–2 (b) 1 m = ..... ly (c) 3.0 m s–2 = .... km h–2 (d) G = 6.67 × 10–11 N m2 (kg)–2 = .... (cm)3 s–2 g–1.",
+  "body": "1.5. A new unit of length is chosen such that the speed of light in vacuum is unity. What is the distance between the Sun and the Earth in terms of the new unit if light takes 8 min and 20 s to cover this distance ?",
   "a3_blocks": [
-   4
+   7
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11850,16 +11756,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P55",
   "node_ids": [
-   "q_TZcRPI"
+   "q_NX3Wt6"
   ],
   "pages": [
    11
   ],
-  "body": "1.3. A calorie is a unit of heat (energy in transit) and it equals about 4.2 J where 1J = 1 kg m2 s–2. Suppose we employ a system of units in which the unit of mass equals α kg, the unit of length equals β m, the unit of time is γ s. Show that a calorie has a magnitude 4.2 α –1 β –2 γ 2 in terms of the new units.",
+  "body": "1.6. Which of the following is the most precise device for measuring length : (a) a vernier callipers with 20 divisions on the sliding scale (b) a screw gauge of pitch 1 mm and 100 divisions on the circular scale (c) an optical instrument that can measure length to within a wavelength of light ?",
   "a3_blocks": [
-   5
+   8
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11878,16 +11784,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P56",
   "node_ids": [
-   "q_VPuKAt"
+   "q_GRvCEF"
   ],
   "pages": [
    11
   ],
-  "body": "1.4. Explain this statement clearly : “To call a dimensional quantity ‘large’ or ‘small’ is meaningless without specifying a standard for comparison”. In view of this, reframe the following statements wherever necessary : (a) atoms are very small objects (b) a jet plane moves with great speed (c) the mass of Jupiter is very large (d) the air inside this room contains a large number of molecules (e) a proton is much more massive than an electron (f) the speed of sound is much smaller than the speed of light.",
+  "body": "1.7. A student measures the thickness of a human hair by looking at it through a microscope of magnification 100. He makes 20 observations and finds that the average width of the hair in the field of view of the microscope is 3.5 mm. What is the estimate on the thickness of hair ?",
   "a3_blocks": [
-   6
+   9
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11906,16 +11812,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P57",
   "node_ids": [
-   "q_o9FLLw"
+   "q_ntMGDv"
   ],
   "pages": [
    11
   ],
-  "body": "1.5. A new unit of length is chosen such that the speed of light in vacuum is unity. What is the distance between the Sun and the Earth in terms of the new unit if light takes 8 min and 20 s to cover this distance ?",
+  "body": "1.8. Answer the following : (a) You are given a thread and a metre scale. How will you estimate the diameter of the thread ? (b) A screw gauge has a pitch of 1.0 mm and 200 divisions on the circular scale. Do you think it is possible to increase the accuracy of the screw gauge arbitrarily by increasing the number of divisions on the circular scale ? (c) The mean diameter of a thin brass rod is to be measured by vernier callipers. Why is a set of 100 measurements of the diameter expected to yield a more reliable estimate than a set of 5 measurements only ?",
   "a3_blocks": [
-   7
+   10
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11934,16 +11840,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P58",
   "node_ids": [
-   "q_uPxKU9"
+   "q_DIIYX1"
   ],
   "pages": [
    11
   ],
-  "body": "1.6. Which of the following is the most precise device for measuring length : (a) a vernier callipers with 20 divisions on the sliding scale (b) a screw gauge of pitch 1 mm and 100 divisions on the circular scale (c) an optical instrument that can measure length to within a wavelength of light ?",
+  "body": "1.11. The length, breadth and thickness of a rectangular sheet of metal are 4.234 m, 1.005 m, and 2.01 cm respectively. Give the area and volume of the sheet to correct significant figures.",
   "a3_blocks": [
-   8
+   13
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11962,16 +11868,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P59",
   "node_ids": [
-   "q_GhmjxJ"
+   "q_awGxea"
   ],
   "pages": [
    11
   ],
-  "body": "1.7. A student measures the thickness of a human hair by looking at it through a microscope of magnification 100. He makes 20 observations and finds that the average width of the hair in the field of view of the microscope is 3.5 mm. What is the estimate on the thickness of hair ?",
+  "body": "1.12. The mass of a box measured by a grocer’s balance is 2.30 kg. Two gold pieces of masses 20.15 g and 20.17 g are added to the box. What is (a) the total mass of the box, (b) the difference in the masses of the pieces to correct significant figures ?",
   "a3_blocks": [
-   9
+   14
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -11990,16 +11896,19 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P60",
   "node_ids": [
-   "q_TUbvIA"
+   "q_YBoUIS",
+   "q_TnFRTb"
   ],
   "pages": [
-   11
+   12
   ],
-  "body": "1.8. Answer the following : (a) You are given a thread and a metre scale. How will you estimate the diameter of the thread ? (b) A screw gauge has a pitch of 1.0 mm and 200 divisions on the circular scale. Do you think it is possible to increase the accuracy of the screw gauge arbitrarily by increasing the number of divisions on the circular scale ? (c) The mean diameter of a thin brass rod is to be measured by vernier callipers. Why is a set of 100 measurements of the diameter expected to yield a more reliable estimate than a set of 5 measurements only ?",
+  "body": "1.14. The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10⁻¹⁰ m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m³ of a mole of hydrogen atoms ? 1.15. One mole of an ideal gas at standard temperature and pressure occupies 22.4 L (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen ? (Take the size of hydrogen molecule to be about 1 Å). Why is this ratio so large ?",
   "a3_blocks": [
-   10
+   15,
+   16,
+   17
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -12018,16 +11927,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P61",
   "node_ids": [
-   "q_qoXXk2"
+   "q_eI52Xu"
   ],
   "pages": [
-   11
+   12
   ],
-  "body": "1.9. The photograph of a house occupies an area of 1.75 cm2 on a 35 mm slide. The slide is projected on to a screen, and the area of the house on the screen is 1.55 m2. What is the linear magnification of the projector-screen arrangement.",
+  "body": "1.16. Explain this common observation clearly : If you look out of the window of a fast moving train, the nearby trees, houses etc. seem to move rapidly in a direction opposite to the train’s motion, but the distant objects (hill tops, the Moon, the stars etc.) seem to be stationary. (In fact, since you are aware that you are moving, these distant objects seem to move with you).",
   "a3_blocks": [
-   11
+   18
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -12046,212 +11955,16 @@
   "chapter_title": "Units and Measurement",
   "passage_id": "PHY11L-CH01-P62",
   "node_ids": [
-   "q_KIEx5d"
-  ],
-  "pages": [
-   11
-  ],
-  "body": "1.10. State the number of significant figures in the following : (a) 0.007 m2 (b) 2.64 × 1024 kg (c) 0.2370 g cm–3 (d) 6.320 J (e) 6.032 N m–2 (f) 0.0006032 m2",
-  "a3_blocks": [
-   12
-  ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P63",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P63",
-  "node_ids": [
-   "q_uQd4EG"
-  ],
-  "pages": [
-   11
-  ],
-  "body": "1.11. The length, breadth and thickness of a rectangular sheet of metal are 4.234 m, 1.005 m, and 2.01 cm respectively. Give the area and volume of the sheet to correct significant figures.",
-  "a3_blocks": [
-   13
-  ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P64",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P64",
-  "node_ids": [
-   "q_60gb1A"
-  ],
-  "pages": [
-   11
-  ],
-  "body": "1.12. The mass of a box measured by a grocer’s balance is 2.30 kg. Two gold pieces of masses 20.15 g and 20.17 g are added to the box. What is (a) the total mass of the box, (b) the difference in the masses of the pieces to correct significant figures ?",
-  "a3_blocks": [
-   14
-  ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P65",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P65",
-  "node_ids": [
-   "q_N3jbvC"
-  ],
-  "pages": [
-   11
-  ],
-  "body": "1.13. A famous relation in physics relates ‘moving mass’ m to the ‘rest mass’ mo of a particle in terms of its speed v and the speed of light, c. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes : $m = \\fracm_0(1 - v^2)^1/2$ Guess where to put the missing c.",
-  "a3_blocks": [
-   15
-  ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P66",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P66",
-  "node_ids": [
-   "q_KSDQn1"
+   "q_8IR6QE"
   ],
   "pages": [
    12
   ],
-  "body": "1.14. The unit of length convenient on the atomic scale is known as an angstrom and is denoted by Å: 1 Å = 10–10 m. The size of a hydrogen atom is about 0.5 Å. What is the total atomic volume in m3 of a mole of hydrogen atoms ?",
-  "a3_blocks": [
-   16
-  ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P67",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P67",
-  "node_ids": [
-   "q_irWMeK"
-  ],
-  "pages": [
-   12
-  ],
-  "body": "1.15. One mole of an ideal gas at standard temperature and pressure occupies 22.4 L (molar volume). What is the ratio of molar volume to the atomic volume of a mole of hydrogen ? (Take the size of hydrogen molecule to be about 1 Å). Why is this ratio so large ?",
-  "a3_blocks": [
-   17
-  ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P68",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P68",
-  "node_ids": [
-   "q_cwPlj0"
-  ],
-  "pages": [
-   12
-  ],
-  "body": "1.16. Explain this common observation clearly : If you look out of the window of a fast moving train, the nearby trees, houses etc. seem to move rapidly in a direction opposite to the train’s motion, but the distant objects (hill tops, the Moon, the stars etc.) seem to be stationary. (In fact, since you are aware that you are moving, these distant objects seem to move with you).",
-  "a3_blocks": [
-   18
-  ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
-  "source": "a3-agent",
-  "list_key": "PHY11#EN#passage"
- },
- {
-  "PK": "CH#PHY11-01#EN",
-  "SK": "PS#PHY11L-CH01-P69",
-  "kind": "passage",
-  "book": "PHY11",
-  "book_id": "PHY11L",
-  "grade": 11,
-  "subject": "physics",
-  "edition": "latest",
-  "lang": "EN",
-  "reprint": "2024-25",
-  "chapter_no": 1,
-  "chapter_title": "Units and Measurement",
-  "passage_id": "PHY11L-CH01-P69",
-  "node_ids": [
-   "q_xXHAE1"
-  ],
-  "pages": [
-   12
-  ],
-  "body": "1.17. The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 107 K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×1030 kg, radius of the Sun = 7.0 × 108 m.",
+  "body": "1.17. The Sun is a hot plasma (ionized matter) with its inner core at a temperature exceeding 10⁷ K, and its outer surface at a temperature of about 6000 K. At these high temperatures, no substance remains in a solid or liquid phase. In what range do you expect the mass density of the Sun to be, in the range of densities of solids and liquids or gases ? Check if your guess is correct from the following data : mass of the Sun = 2.0 ×10³⁰ kg, radius of the Sun = 7.0 × 10⁸ m.",
   "a3_blocks": [
    19
   ],
-  "note": "Exercises section: heading kept with the general note; each exercise question is its own passage. Block 15 equation text appears garbled upstream (m = \\fracm_0(1 - v^2)^1/2) but was not changed.",
+  "note": "Block 16 equation text appears garbled upstream (m = 0 − m  2 1/2 .); kept with question 1.13.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -12276,8 +11989,7 @@
    "PHY11L-CH01-P02",
    "PHY11L-CH01-P03",
    "PHY11L-CH01-P57",
-   "PHY11L-CH01-P59",
-   "PHY11L-CH01-P67"
+   "PHY11L-CH01-P59"
   ],
   "node_ids": [
    "p_ywpg1I",
@@ -12288,9 +12000,8 @@
    "p_kdSIeW",
    "p_iiq7HR",
    "l_MV0wVw",
-   "q_o9FLLw",
-   "q_GhmjxJ",
-   "q_irWMeK"
+   "q_ntMGDv",
+   "q_awGxea"
   ],
   "from_heading": "1.1",
   "source": "a4-agent",
@@ -12350,10 +12061,10 @@
   ],
   "node_ids": [
    "t_awvzkr",
-   "p_CXDO8p",
-   "t_C40vMl",
-   "p_y5mstk",
-   "p_rtm0tN"
+   "p_C40vMl",
+   "t_y5mstk",
+   "p_YlnFkE",
+   "p_n7pnVy"
   ],
   "from_heading": "1.2",
   "source": "a4-agent",
@@ -12381,25 +12092,19 @@
    "PHY11L-CH01-P14",
    "PHY11L-CH01-P58",
    "PHY11L-CH01-P60",
-   "PHY11L-CH01-P61",
-   "PHY11L-CH01-P65",
-   "PHY11L-CH01-P66",
-   "PHY11L-CH01-P68",
-   "PHY11L-CH01-P69"
+   "PHY11L-CH01-P61"
   ],
   "node_ids": [
-   "p_YlnFkE",
+   "p_rtm0tN",
    "s_Q0aNKU",
    "p_Nz4lQZ",
-   "p_fcohqX",
-   "l_twVxK5",
-   "q_uPxKU9",
-   "q_TUbvIA",
-   "q_qoXXk2",
-   "q_N3jbvC",
-   "q_KSDQn1",
-   "q_cwPlj0",
-   "q_xXHAE1"
+   "p_YNjjtY",
+   "p_D0IiG3",
+   "p_cLJF5f",
+   "q_DIIYX1",
+   "q_YBoUIS",
+   "q_TnFRTb",
+   "q_eI52Xu"
   ],
   "from_heading": "1.2",
   "source": "a4-agent",
@@ -12433,12 +12138,10 @@
   ],
   "node_ids": [
    "p_9DLwRT",
-   "p_AYVJGj",
    "p_09OBtb",
    "p_Ud0WPx",
-   "p_YNjjtY",
-   "p_D0IiG3",
-   "p_cLJF5f",
+   "p_fcohqX",
+   "l_twVxK5",
    "p_DgeSzU",
    "p_v2wscE",
    "p_I0vPZ1",
@@ -12448,8 +12151,11 @@
    "l_YFTjlF",
    "p_qUvxK2",
    "p_M8IoRB",
-   "s_GGOkHB",
-   "p_fHIcDb"
+   "s_eC1fMZ",
+   "p_ExkB19",
+   "p_b9m8ZM",
+   "p_JhOs5n",
+   "p_Zofm6j"
   ],
   "from_heading": "1.3",
   "source": "a4-agent",
@@ -12478,30 +12184,27 @@
    "PHY11L-CH01-P27",
    "PHY11L-CH01-P29",
    "PHY11L-CH01-P31",
-   "PHY11L-CH01-P62",
-   "PHY11L-CH01-P63"
+   "PHY11L-CH01-P62"
   ],
   "node_ids": [
-   "p_qGpO69",
-   "p_iSWuuN",
-   "p_1hcecT",
-   "p_wPvPxM",
-   "p_dcKV2i",
-   "p_hmqiKc",
-   "p_SXk6Oq",
-   "p_t8DTka",
-   "p_bdhp3y",
-   "p_b9m8ZM",
    "p_l5NfvY",
    "p_2YLj2q",
    "p_1K6XUi",
-   "p_25l7zX",
-   "p_sVwF31",
-   "p_WIC6dA",
-   "p_OrWKCY",
-   "p_5vgVlv",
-   "q_KIEx5d",
-   "q_uQd4EG"
+   "p_swJ2ro",
+   "p_ZeehoY",
+   "s_upvqjl",
+   "p_maGOIV",
+   "p_EDKyXy",
+   "p_WKjtqO",
+   "p_6DuQqi",
+   "s_ZIaO0W",
+   "p_Oxg8Wz",
+   "p_AQ7WVC",
+   "p_IBZDn9",
+   "p_orXGJ4",
+   "p_HMCupf",
+   "p_AUtoYc",
+   "q_8IR6QE"
   ],
   "from_heading": "1.3.1",
   "source": "a4-agent",
@@ -12529,11 +12232,9 @@
    "PHY11L-CH01-P35"
   ],
   "node_ids": [
-   "s_eC1fMZ",
-   "p_ExkB19",
-   "p_JhOs5n",
-   "p_Zofm6j",
-   "p_4MbaeH",
+   "p_9qJVOk",
+   "p_xfgRy6",
+   "p_3AzBXU",
    "p_eVWGUw"
   ],
   "from_heading": "1.3.2",
@@ -12565,23 +12266,20 @@
    "PHY11L-CH01-P36"
   ],
   "node_ids": [
-   "s_upvqjl",
-   "p_maGOIV",
-   "p_9qJVOk",
-   "p_EDKyXy",
-   "p_WKjtqO",
-   "p_6DuQqi",
-   "p_Ggsysy",
-   "p_xfgRy6",
-   "p_3AzBXU",
-   "p_UowspA",
-   "p_6oGEaO",
-   "p_gWgqbd",
-   "p_M4q4XC",
-   "p_dOXHqU",
-   "p_bqcX6y",
-   "p_OynMFy",
-   "p_9nWcOj",
+   "p_p39NnA",
+   "p_jlY3e3",
+   "p_NHuv4t",
+   "p_vJ5xck",
+   "p_dczwKj",
+   "p_gwbP0w",
+   "p_J4SQah",
+   "p_ULEkoq",
+   "p_ruYlzL",
+   "p_bVu7sr",
+   "p_HO0BiI",
+   "p_9kgZtX",
+   "p_1kaG3R",
+   "p_1z4jkR",
    "s_Nok9rL",
    "p_iMYPFa",
    "p_qDaxDp",
@@ -12627,7 +12325,6 @@
    "p_pQBPuR",
    "p_tYor2j",
    "p_HAIQUN",
-   "p_uDi8Rw",
    "p_bXsPkO",
    "p_PAEyJR",
    "p_kgE1UK",
@@ -12696,12 +12393,10 @@
    "PHY11L-CH01-P50",
    "PHY11L-CH01-P51",
    "PHY11L-CH01-P52",
-   "PHY11L-CH01-P53",
-   "PHY11L-CH01-P64"
+   "PHY11L-CH01-P53"
   ],
   "node_ids": [
    "p_ErQ4D0",
-   "p_Wypoo9",
    "p_JoHg60",
    "p_fEIDpy",
    "p_5NCQ79",
@@ -12720,11 +12415,10 @@
    "p_LpC4G8",
    "p_1OQBPw",
    "p_km48pF",
-   "l_kWR4bA",
-   "s_hMknlq",
-   "p_i4QDMs",
-   "q_zszJ5h",
-   "q_60gb1A"
+   "s_Nbw77H",
+   "p_k9mru7",
+   "q_NaDIBy",
+   "q_YmcYPC"
   ],
   "from_heading": "1.6.1",
   "source": "a4-agent",
@@ -12752,9 +12446,9 @@
    "PHY11L-CH01-P56"
   ],
   "node_ids": [
-   "q_ljIWvU",
-   "q_TZcRPI",
-   "q_VPuKAt"
+   "q_gCm6F2",
+   "q_NX3Wt6",
+   "q_GRvCEF"
   ],
   "from_heading": "1.6.2",
   "source": "a4-agent",
@@ -12784,9 +12478,10 @@
    "para": 111,
    "chapter_title": 1,
    "section": 11,
-   "list": 4,
+   "list": 5,
    "figure": 1,
-   "table": 2,
+   "table": 3,
+   "summary": 1,
    "exercises": 1,
    "question": 17
   },
@@ -12800,16 +12495,15 @@
   "text_join": {
    "pages": 12,
    "pages_with_agent": 12,
-   "blocks_replaced": 124,
-   "blocks_unmatched_agent": 2,
-   "blocks_kept_pdf": 43,
+   "blocks_replaced": 125,
+   "blocks_unmatched_agent": 3,
+   "blocks_kept_pdf": 44,
    "pages_missing": [],
+   "blocks_absorbed": 18,
    "column_continuations": 6,
-   "blocks_absorbed": 21,
-   "inline_math_scraps": 5,
-   "equation_twins_dropped": 3,
-   "line_scraps_absorbed": 1,
-   "equation_scraps_dropped": 4,
+   "inline_math_scraps": 3,
+   "equation_twins_dropped": 5,
+   "line_runs_rescued": 1,
    "lines_joined_to_agent": 1,
    "figures": {
     "figures_merged": 0,
@@ -12818,13 +12512,17 @@
     "vector_figures_built": 0,
     "equations_gathered": 27,
     "figures_dropped": 0,
+    "photos_unlisted": 1,
     "tables_drawn": 1
    },
    "cross_column": {
-    "blocks_split": 8,
-    "lines_moved": 9,
-    "rejoined": 6
+    "blocks_split": 7,
+    "lines_moved": 8,
+    "rejoined": 5
    },
+   "equation_scraps_dropped": 1,
+   "inline_math_scraps_dropped": 0,
+   "scrambled_headings_fixed": 0,
    "tables_snapped_to_panels": 0
   },
   "layout_join": {
@@ -12832,24 +12530,25 @@
    "skipped": "a2l_join off for this book"
   },
   "special_join": {
-   "files": 30,
-   "tables": 2,
+   "files": 31,
+   "tables": 3,
    "equations": 27,
    "figures": 1,
    "unmatched": 0,
+   "equations_without_text": 1,
    "equation_letters_dropped": 2,
-   "equations_measured": 26,
+   "equations_measured": 27,
    "equation_layer_copies_dropped": 3,
-   "prose_boxes_off_equations": 3
+   "prose_boxes_off_equations": 2
   },
   "structure_join": {
-   "passages": 69,
-   "passage_nodes": 148,
+   "passages": 62,
+   "passage_nodes": 136,
    "subtopics": 12,
-   "subtopic_links": 148,
+   "subtopic_links": 136,
    "source": "tree"
   },
-  "passages": 69,
+  "passages": 62,
   "subtopics": 12
  },
  {

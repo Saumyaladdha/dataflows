@@ -30,7 +30,7 @@
     "bbox": [
      0.1268,
      0.1393,
-     0.8609,
+     0.4395,
      0.1762
     ],
     "page_file": "001"
@@ -5673,7 +5673,7 @@
   "topic_id": "s_OvfOKB",
   "address": "Phy 12 › Ch 4 › 4.4 Magnetic Field due to a Current Element, Biot-Savart Law",
   "body": "(i) Both are long range, since both depend inversely on the square of distance from the source to the point of interest. The principle of superposition applies to both fields. [In this connection, note that the magnetic field is linear in the source I dl just as the electrostatic field is linear in its source: the electric charge.] (ii) The electrostatic field is produced by a scalar source, namely, the electric charge. The magnetic field is produced by a vector source I dl. (iii) The electrostatic field is along the displacement vector joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector r and the current element I dl. (iv) There is an angle dependence in the Biot-Savart law which is not present in the electrostatic case. In Fig. 4.7, the magnetic field at any point in the direction of dl (the dashed line) is zero. Along this line, θ = 0, sin θ = 0 and from Eq. [4.7(a)], |dB| = 0.",
-  "body_md": "(i) Both are long range, since both depend inversely on the square of distance from the source to the point of interest. The principle of superposition applies to both fields. [In this connection, note that the magnetic field is *linear* in the *source I* d***l*** just as the electrostatic field is linear in its source: the electric charge.] (ii) The electrostatic field is produced by a scalar source, namely, the electric charge. The magnetic field is produced by a vector source *I* d***l***. (iii) The electrostatic field is along the displacement vecto**r** joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector r and the current element *I* d***l***. (iv) There is an angle dependence in the Biot-Savart law which is not present in the electrostatic case. In Fig. 4.7, the magnetic field at any point in the direction of d***l*** (the dashed line) is zero. Along this line, θ = 0, sin θ = 0 and from Eq. [4.7(a)], |d**B**| = 0.",
+  "body_md": "(i) Both are long range, since both depend inversely on the square of distance from the source to the point of interest. The principle of superposition applies to both fields. [In this connection, note that the magnetic field is *linear* in the *source I* d***l*** just as the electrostatic field is linear in its source: the electric charge.] (ii) The electrostatic field is produced by a scalar source, namely, the electric charge. The magnetic field is produced by a vector source *I* d***l***. (iii) The electrostatic field is along the displacement vector joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector **r** and the current element *I* d***l***. (iv) There is an angle dependence in the Biot-Savart law which is not present in the electrostatic case. In Fig. 4.7, the magnetic field at any point in the direction of d***l*** (the dashed line) is zero. Along this line, θ = 0, sin θ = 0 and from Eq. [4.7(a)], |d**B**| = 0.",
   "marks": [
    {
     "from": 229,
@@ -5703,8 +5703,8 @@
     "i": true
    },
    {
-    "from": 541,
-    "to": 542,
+    "from": 667,
+    "to": 668,
     "b": true
    },
    {
@@ -5816,8 +5816,8 @@
     "body": "(iii) The electrostatic field is along the displacement vector joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector r and the current element I dl.",
     "marks": [
      {
-      "from": 61,
-      "to": 62,
+      "from": 187,
+      "to": 188,
       "b": true
      },
      {
@@ -5832,7 +5832,7 @@
       "i": true
      }
     ],
-    "body_md": "(iii) The electrostatic field is along the displacement vecto**r** joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector r and the current element *I* d***l***.",
+    "body_md": "(iii) The electrostatic field is along the displacement vector joining the source and the field point. The magnetic field is perpendicular to the plane containing the displacement vector **r** and the current element *I* d***l***.",
     "sentences": [
      {
       "n": 1,
@@ -11277,8 +11277,8 @@
   "topic_id": "s_VTT8w5",
   "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶1",
   "para_no": 1,
-  "body": "We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other. solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis.",
-  "body_md": "We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other. solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis.",
+  "body": "We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other.",
+  "body_md": "We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other.",
   "sentences": [
    {
     "n": 1,
@@ -11308,32 +11308,11 @@
    {
     "n": 6,
     "from": 350,
-    "to": 503
-   },
-   {
-    "n": 7,
-    "from": 504,
-    "to": 550
-   },
-   {
-    "n": 8,
-    "from": 551,
-    "to": 598
-   },
-   {
-    "n": 9,
-    "from": 599,
-    "to": 646
-   },
-   {
-    "n": 10,
-    "from": 647,
-    "to": 704
+    "to": 431
    }
   ],
   "pages": [
-   121,
-   122
+   121
   ],
   "boxes": [
    {
@@ -11346,17 +11325,6 @@
      0.3021
     ],
     "page_file": "015"
-   },
-   {
-    "page": 122,
-    "page_file": "016",
-    "bbox": [
-     0.3137,
-     0.1308,
-     0.902,
-     0.191
-    ],
-    "src": "measured"
    }
   ],
   "source": "page_image",
@@ -11419,8 +11387,8 @@
  {
   "PK": "CH#PHY12-04#EN",
   "SK": "N#009.003",
-  "id": "f_w20TfL",
-  "kind": "figure",
+  "id": "p_w20TfL",
+  "kind": "para",
   "book": "PHY12",
   "book_id": "PHY12L",
   "grade": 12,
@@ -11433,23 +11401,72 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › 4.15",
-  "number": "4.15",
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶2",
+  "para_no": 2,
+  "body": "Figure 4.15 displays the magnetic field lines for a finite solenoid. We show a section of this solenoid in an enlarged manner in Fig. 4.15(a). Figure 4.15(b) shows the entire finite solenoid with its magnetic field. In Fig. 4.15(a), it is clear from the circular loops that the field between two neighbouring turns vanishes. In Fig. 4.15(b), we see that the field at the interior mid-point P is uniform, strong and along the axis of the solenoid. The field at the exterior mid-point Q is weak and moreover is along the axis of the solenoid with no perpendicular or normal component. As the solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis.",
+  "body_md": "Figure 4.15 displays the magnetic field lines for a finite solenoid. We show a section of this solenoid in an enlarged manner in Fig. 4.15(a). Figure 4.15(b) shows the entire finite solenoid with its magnetic field. In Fig. 4.15(a), it is clear from the circular loops that the field between two neighbouring turns vanishes. In Fig. 4.15(b), we see that the field at the interior mid-point P is uniform, strong and along the axis of the solenoid. The field at the exterior mid-point Q is weak and moreover is along the axis of the solenoid with no perpendicular or normal component. As the solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis.",
+  "sentences": [
+   {
+    "n": 1,
+    "from": 0,
+    "to": 68
+   },
+   {
+    "n": 2,
+    "from": 69,
+    "to": 142
+   },
+   {
+    "n": 3,
+    "from": 143,
+    "to": 215
+   },
+   {
+    "n": 4,
+    "from": 216,
+    "to": 324
+   },
+   {
+    "n": 5,
+    "from": 325,
+    "to": 446
+   },
+   {
+    "n": 6,
+    "from": 447,
+    "to": 582
+   },
+   {
+    "n": 7,
+    "from": 583,
+    "to": 661
+   },
+   {
+    "n": 8,
+    "from": 662,
+    "to": 708
+   },
+   {
+    "n": 9,
+    "from": 709,
+    "to": 756
+   },
+   {
+    "n": 10,
+    "from": 757,
+    "to": 804
+   },
+   {
+    "n": 11,
+    "from": 805,
+    "to": 862
+   }
+  ],
   "pages": [
-   121
+   121,
+   122
   ],
   "boxes": [
-   {
-    "page": 121,
-    "src": "measured",
-    "bbox": [
-     0.1742,
-     0.7582,
-     0.609,
-     0.9002
-    ],
-    "page_file": "015"
-   },
    {
     "page": 121,
     "src": "measured",
@@ -11460,14 +11477,22 @@
      0.7463
     ],
     "page_file": "015"
+   },
+   {
+    "page": 122,
+    "page_file": "016",
+    "bbox": [
+     0.3137,
+     0.1308,
+     0.902,
+     0.191
+    ],
+    "src": "measured"
    }
   ],
-  "caption": "Figure 4.15 displays the magnetic field lines for a finite solenoid. We show a section of this solenoid in an enlarged manner in Fig. 4.15(a). Figure 4.15(b) shows the entire finite solenoid with its magnetic field. In Fig. 4.15(a), it is clear from the circular loops that the field between two neighbouring turns vanishes. In Fig. 4.15(b), we see that the field at the interior mid-point P is uniform, strong and along the axis of the solenoid. The field at the exterior mid-point Q is weak and moreover is along the axis of the solenoid with no perpendicular or normal component. As the",
-  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch04/p121_fig02_14112026.png",
-  "image_sha256": "e07e04f51f53aeed50661598f1b696bf1e2f462826d1864049849ee6c3ed3dff",
-  "source": "text_layer",
+  "source": "page_image",
   "qa": "auto",
-  "list_key": "PHY12#EN#figure"
+  "line_pitch_pt": 12.0
  },
  {
   "PK": "CH#PHY12-04#EN",
@@ -11494,22 +11519,32 @@
   "boxes": [
    {
     "page": 121,
-    "src": "a2-agent",
+    "src": "measured",
     "bbox": [
-     0.1718,
-     0.7551,
-     0.6129,
-     0.9023
+     0.1742,
+     0.7582,
+     0.609,
+     0.9002
+    ],
+    "page_file": "015"
+   },
+   {
+    "page": 121,
+    "src": "measured",
+    "bbox": [
+     0.1121,
+     0.9151,
+     0.6722,
+     0.9416
     ],
     "page_file": "015"
    }
   ],
   "caption": "FIGURE 4.16 The magnetic field of a very long solenoid. We consider a rectangular Amperian loop abcd to determine the field.",
-  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/19112026/ncert/2026-27/PHY12L/ch04/015_vec01-9d032555_19112026.png",
-  "image_sha256": "9d0325551702dedb6feed5d68371184403f1071ccc51f7d2d48654799fd48569",
-  "source": "page_image",
+  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch04/p121_fig02_14112026.png",
+  "image_sha256": "e07e04f51f53aeed50661598f1b696bf1e2f462826d1864049849ee6c3ed3dff",
+  "source": "text_layer",
   "qa": "auto",
-  "line_pitch_pt": 11.0,
   "list_key": "PHY12#EN#figure"
  },
  {
@@ -11529,8 +11564,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶2",
-  "para_no": 2,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶3",
+  "para_no": 3,
   "body": "Consider a rectangular Amperian loop abcd. Along cd the field is zero as argued above. Along transverse sections bc and ad, the field component is zero. Thus, these two sections make no contribution. Let the field along ab be B. Thus, the relevant length of the Amperian loop is, L = h.",
   "body_md": "Consider a rectangular Amperian loop abcd. Along cd the field is zero as argued above. Along transverse sections bc and ad, the field component is zero. Thus, these two sections make no contribution. Let the field along ab be *B*. Thus, the relevant length of the Amperian loop is, *L* = *h*.",
   "marks": [
@@ -11619,8 +11654,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶3",
-  "para_no": 3,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶4",
+  "para_no": 4,
   "body": "Let n be the number of turns per unit length, then the total number of turns is nh. The enclosed current is, Iₑ = I (n h), where I is the current in the solenoid. From Ampere’s circuital law [Eq. 4.13 (b)]",
   "body_md": "Let *n* be the number of turns per unit length, then the total number of turns is *nh*. The enclosed current is, Iₑ = I (n *h*), where *I* is the current in the solenoid. From Ampere’s circuital law [Eq. 4.13 (b)]",
   "marks": [
@@ -11699,8 +11734,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶4",
-  "para_no": 4,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶5",
+  "para_no": 5,
   "body": "BL = μ₀ Iₑ, B h = μ₀ I (n h) B = μ₀ n I",
   "body_md": "BL = μ₀ Iₑ, B h = μ₀ I (n h) B = μ₀ n I",
   "sentences": [
@@ -11746,8 +11781,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶5",
-  "para_no": 5,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶6",
+  "para_no": 6,
   "body": "The direction of the field is given by the right-hand rule. The solenoid is commonly used to obtain a uniform magnetic field. We shall see in the next chapter that a large field is possible by inserting a soft iron core inside the solenoid.",
   "body_md": "The direction of the field is given by the right-hand rule. The solenoid is commonly used to obtain a uniform magnetic field. We shall see in the next chapter that a large field is possible by inserting a soft iron core inside the solenoid.",
   "sentences": [
@@ -11804,8 +11839,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶6",
-  "para_no": 6,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶7",
+  "para_no": 7,
   "body": "Example 4.8 A solenoid of length 0.5 m has a radius of 1 cm and is made up of 500 turns. It carries a current of 5 A. What is the magnitude of the magnetic field inside the solenoid? Solution The number of turns per unit length is,",
   "body_md": "**Example 4.8** A solenoid of length 0.5 m has a radius of 1 cm and is made up of 500 turns. It carries a current of 5 A. What is the magnitude of the magnetic field inside the solenoid? **Solution** The number of turns per unit length is,",
   "marks": [
@@ -11883,8 +11918,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶7",
-  "para_no": 7,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶8",
+  "para_no": 8,
   "body": "n = 500/0.5 = 1000 turns/m",
   "body_md": "n = 500/0.5 = 1000 turns/m",
   "sentences": [
@@ -11987,8 +12022,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶8",
-  "para_no": 8,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶9",
+  "para_no": 9,
   "body": "The length l = 0.5 m and radius r = 0.01 m. Thus, l/a = 50 i.e., l >> a. Hence, we can use the long solenoid formula, namely, Eq. (4.20)",
   "body_md": "The length *l* = 0.5 m and radius *r* = 0.01 m. Thus, *l*/a = 50 i.e., *l* >> a. Hence, we can use the *long* solenoid formula, namely, Eq. (4.20)",
   "marks": [
@@ -12077,8 +12112,8 @@
   "topic_no": "4.7",
   "topic_title": "The Solenoid",
   "topic_id": "s_VTT8w5",
-  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶9",
-  "para_no": 9,
+  "address": "Phy 12 › Ch 4 › 4.7 The Solenoid › ¶10",
+  "para_no": 10,
   "body": "B = μ₀ n I = 4π × 10⁻⁷ × 10³ × 5 = 6.28 × 10⁻³ T",
   "body_md": "B = μ₀ n I = 4π × 10⁻⁷ × 10³ × 5 = 6.28 × 10⁻³ T",
   "sentences": [
@@ -19074,13 +19109,8 @@
   "address": "Phy 12 › Ch 4 › 4.10 The Moving Coil Galvanometer › ¶10",
   "para_no": 10,
   "body": "The galvanometer cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called shunt resistance, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,",
-  "body_md": "The galvanomete*r* cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called *shunt resistance*, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,",
+  "body_md": "The galvanometer cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called *shunt resistance*, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,",
   "marks": [
-   {
-    "from": 15,
-    "to": 16,
-    "i": true
-   },
    {
     "from": 491,
     "to": 507,
@@ -19254,12 +19284,17 @@
   "address": "Phy 12 › Ch 4 › 4.10 The Moving Coil Galvanometer › ¶12",
   "para_no": 12,
   "body": "If rₛ has small value, in relation to the resistance of the rest of the circuit Rc, the effect of introducing the measuring instrument is also small and negligible. This arrangement is schematically shown in Fig. 4.21. The scale of this ammeter is calibrated and then graduated to read off the current value with ease. We define the current sensitivity of the galvanometer as the deflection per unit current. From Eq. (4.26) this current sensitivity is,",
-  "body_md": "If rₛ has small value, in relation to the resistance of the rest of the circuit Rc, the effect of introducing the measuring instrument is also small and negligible. This arrangement is schematically shown in Fig. 4.21. The scale of this ammete*r* is calibrated and then graduated to read off the current value with ease. We define the *current sensitivity of the galvanometer as the deflection per unit current*. From Eq. (4.26) this current sensitivity is,",
+  "body_md": "If rₛ has small value, in relation to the resistance of the rest of the circuit *R*<sub>c</sub>, the effect of introducing the measuring instrument is also small and negligible. This arrangement is schematically shown in Fig. 4.21. The scale of this ammeter is calibrated and then graduated to read off the current value with ease. We define the *current sensitivity of the galvanometer as the deflection per unit current*. From Eq. (4.26) this current sensitivity is,",
   "marks": [
    {
-    "from": 243,
-    "to": 244,
+    "from": 80,
+    "to": 81,
     "i": true
+   },
+   {
+    "from": 81,
+    "to": 82,
+    "sub": true
    },
    {
     "from": 333,
@@ -20067,7 +20102,7 @@
   "address": "Phy 12 › Ch 4 › 4.10 The Moving Coil Galvanometer › ¶24",
   "para_no": 24,
   "body": "Example 4.12 In the circuit (Fig. 4.23) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance RG = 60.00 Ω; (b) is a galvanometer described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?",
-  "body_md": "**Example 4.12** In the circuit (Fig. 4.23) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance *R<sub>G</sub>* = 60.00 Ω; (b) is a galvanomete*r* described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?",
+  "body_md": "**Example 4.12** In the circuit (Fig. 4.23) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance *R<sub>G</sub>* = 60.00 Ω; (b) is a galvanometer described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?",
   "marks": [
    {
     "from": 0,
@@ -20084,11 +20119,6 @@
     "to": 167,
     "i": true,
     "sub": true
-   },
-   {
-    "from": 199,
-    "to": 200,
-    "i": true
    }
   ],
   "sentences": [
@@ -21923,7 +21953,7 @@
   "topic_id": "s_y3gxrH",
   "address": "Phy 12 › Ch 4 › Summary",
   "body": "The field lines are circles concentric with the wire. 8. The magnitude of the field B inside a long solenoid carrying a current I is B = µ₀nI where n is the number of turns per unit length. 9. Parallel currents attract and anti-parallel currents repel. 10. A planar loop carrying a current I, having N closely wound turns, and an area A possesses a magnetic moment m where, m = N I A and the direction of m is given by the right-hand thumb rule : curl the palm of your right hand along the loop with the fingers pointing in the direction of the current. The thumb sticking out gives the direction of m (and A) When this loop is placed in a uniform magnetic field B, the force F on it is: F = 0 And the torque on it is, τ = m × B In a moving coil galvanometer, this torque is balanced by a counter-torque due to a spring, yielding kφ = NI AB where φ is the equilibrium deflection and k the torsion constant of the spring. 11. A moving coil galvanometer can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.",
-  "body_md": "The field lines are circles concentric with the wire. 8. The magnitude of the field *B* inside a *long solenoid* carrying a current *I* is *B* = µ₀*nI* where *n* is the number of turns per unit length. 9. Parallel currents attract and anti-parallel currents repel. 10. A planar loop carrying a current *I*, having *N* closely wound turns, and an area *A* possesses a magnetic moment **m** where, **m** = N *I* **A** and the direction of **m** is given by the right-hand thumb rule : curl the palm of your right hand along the loop with the fingers pointing in the direction of the current. The thumb sticking out gives the direction of **m** (and **A**) When this loop is placed in a uniform magnetic field **B**, the force **F** on it is: *F = 0* And the torque on it is, τ **= m × B** In a moving coil galvanometer, this torque is balanced by a counter-torque due to a spring, yielding *k*φ *= NI AB* where φ is the equilibrium deflection and *k* the torsion constant of the spring. 11. A moving coil galvanomete*r* can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.",
+  "body_md": "The field lines are circles concentric with the wire. 8. The magnitude of the field *B* inside a *long solenoid* carrying a current *I* is *B* = µ₀*nI* where *n* is the number of turns per unit length. 9. Parallel currents attract and anti-parallel currents repel. 10. A planar loop carrying a current *I*, having *N* closely wound turns, and an area *A* possesses a magnetic moment **m** where, **m** = N *I* **A** and the direction of **m** is given by the right-hand thumb rule : curl the palm of your right hand along the loop with the fingers pointing in the direction of the current. The thumb sticking out gives the direction of **m** (and **A**) When this loop is placed in a uniform magnetic field **B**, the force **F** on it is: *F = 0* And the torque on it is, τ **= m × B** In a moving coil galvanometer, this torque is balanced by a counter-torque due to a spring, yielding *k*φ *= NI AB* where φ is the equilibrium deflection and *k* the torsion constant of the spring. 11. A moving coil galvanometer can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.",
   "marks": [
    {
     "from": 84,
@@ -22038,11 +22068,6 @@
    {
     "from": 883,
     "to": 884,
-    "i": true
-   },
-   {
-    "from": 950,
-    "to": 951,
     "i": true
    }
   ],
@@ -22276,14 +22301,8 @@
    },
    {
     "body": "A moving coil galvanometer can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.",
-    "marks": [
-     {
-      "from": 25,
-      "to": 26,
-      "i": true
-     }
-    ],
-    "body_md": "A moving coil galvanomete*r* can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.",
+    "marks": [],
+    "body_md": "A moving coil galvanometer can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.",
     "sentences": [
      {
       "n": 1,
@@ -26898,14 +26917,12 @@
   "passage_id": "PHY12L-CH04-P70",
   "node_ids": [
    "s_VTT8w5",
-   "p_jXWq1Z",
-   "f_w20TfL"
+   "p_jXWq1Z"
   ],
   "pages": [
-   121,
-   122
+   121
   ],
-  "body": "4.7 The Solenoid We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other. solenoid is made longer it appears like a long cylindrical metal sheet. Figure 4.16 represents this idealised picture. The field outside the solenoid approaches zero. We shall assume that the field outside is zero. The field inside becomes everywhere parallel to the axis. Figure 4.15 displays the magnetic field lines for a finite solenoid. We show a section of this solenoid in an enlarged manner in Fig. 4.15(a). Figure 4.15(b) shows the entire finite solenoid with its magnetic field. In Fig. 4.15(a), it is clear from the circular loops that the field between two neighbouring turns vanishes. In Fig. 4.15(b), we see that the field at the interior mid-point P is uniform, strong and along the axis of the solenoid. The field at the exterior mid-point Q is weak and moreover is along the axis of the solenoid with no perpendicular or normal component. As the",
+  "body": "4.7 The Solenoid We shall discuss a long solenoid. By long solenoid we mean that the solenoid’s length is large compared to its radius. It consists of a long wire wound in the form of a helix where the neighbouring turns are closely spaced. So each turn can be regarded as a circular loop. The net magnetic field is the vector sum of the fields due to all the turns. Enamelled wires are used for winding so that turns are insulated from each other.",
   "a3_blocks": [
    1,
    2,
@@ -29469,7 +29486,6 @@
   "node_ids": [
    "s_VTT8w5",
    "p_jXWq1Z",
-   "f_w20TfL",
    "f_HV4hfZ",
    "f_LUTzw3",
    "p_5lmQJq",
@@ -29816,8 +29832,8 @@
   "counts": {
    "chapter_title": 2,
    "section": 16,
-   "para": 244,
-   "figure": 29,
+   "para": 245,
+   "figure": 28,
    "box": 25,
    "list": 13,
    "summary": 1,
@@ -29853,16 +29869,19 @@
     "vector_figures_built": 10,
     "equations_gathered": 83,
     "figures_dropped": 8,
+    "photos_unlisted": 1,
     "sides_extended": 3,
     "figures_grown_to_drawn_labels": 9,
     "tops_extended": 2,
     "undersized_regrown": 2
    },
    "cross_column": {
-    "blocks_split": 43,
-    "lines_moved": 54,
+    "blocks_split": 42,
+    "lines_moved": 52,
     "rejoined": 24
    },
+   "inline_math_scraps_dropped": 0,
+   "scrambled_headings_fixed": 0,
    "tables_snapped_to_panels": 0
   },
   "layout_join": {
@@ -29886,9 +29905,9 @@
   },
   "structure_join": {
    "passages": 135,
-   "passage_nodes": 336,
+   "passage_nodes": 335,
    "subtopics": 15,
-   "subtopic_links": 336,
+   "subtopic_links": 335,
    "source": "tree"
   },
   "passages": 135,

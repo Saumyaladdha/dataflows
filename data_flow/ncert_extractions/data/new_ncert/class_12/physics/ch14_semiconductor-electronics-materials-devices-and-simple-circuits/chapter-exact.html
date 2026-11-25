@@ -60,6 +60,11 @@ sup,sub{line-height:0}
 .furn.folio{z-index:3;display:flex;align-items:center;justify-content:center;
             font-weight:700;font-size:13pt;border-radius:2mm 2mm 0 0}
 .furn.imprint{z-index:2;text-align:center;font-size:8pt;color:#333}
+/* THE RAIL'S NUMBER IS BOLD; ITS TITLE IS NOT. `style` is read off the entry's FIRST run,
+   which is the bold numeral, so the whole entry inherited Bookman-Demi and every title in the
+   contents printed bold -- wider than the book sets it, which is half of why they wrapped. */
+.blk.railx{font-weight:400}
+.blk.railx .rn{font-weight:700;display:inline-block}
 /* A question's sub-parts: their own lines, indented past the number. */
 .qn{font-weight:400}
 .qsub{margin:.6mm 0 0 7mm;text-align:left}
@@ -121,11 +126,11 @@ table.grid.plain th,table.grid.plain td{border:none;background:none;padding:.4mm
 table.grid.plain{width:auto} .tcap{font-weight:700;font-size:9.5pt;text-align:center;margin:0 0 2.2mm}
 /* The caption prints on the page, above the tinted table -- not on the table's ground. */
 .tbl .tcap{background:#fff;margin:0;padding:0 0 2.2mm}
-table.grid th,table.grid td{border:.4pt solid #f0c89a;padding:.5mm 1.2mm;
+table.grid th,table.grid td{border:.4pt solid var(--tline,#f0c89a);padding:.5mm 1.2mm;
                             text-align:left;vertical-align:top}
-table.grid th{font-weight:700;background:#fdd9b0}
+table.grid th{font-weight:700;background:var(--thfill,#fdd9b0)}
 table.grid td.nw{white-space:nowrap}
-table.grid td{background:#fef1e1}
+table.grid td{background:var(--tfill,#fef1e1)}
 .bar{position:sticky;top:0;z-index:9;background:#111;color:#eee;font:12px ui-monospace,
       monospace;padding:7px 12px;display:flex;gap:10px;flex-wrap:wrap}
 .tag{background:#2a2a2a;padding:2px 7px;border-radius:3px}

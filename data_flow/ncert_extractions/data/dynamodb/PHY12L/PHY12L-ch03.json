@@ -30,7 +30,7 @@
     "bbox": [
      0.098,
      0.1406,
-     0.543,
+     0.4387,
      0.177
     ],
     "page_file": "001"
@@ -5754,18 +5754,6 @@
       "hyphen": false,
       "bbox": [
        0.1569,
-       0.7345,
-       0.3595,
-       0.7465
-      ]
-     },
-     {
-      "from": 157,
-      "row": 2,
-      "solo": false,
-      "hyphen": false,
-      "bbox": [
-       0.3746,
        0.7326,
        0.6664,
        0.7492
@@ -14376,7 +14364,46 @@
  {
   "PK": "CH#PHY12-03#EN",
   "SK": "N#013.040",
-  "id": "p_JHmZgM",
+  "id": "f_JHmZgM",
+  "kind": "figure",
+  "book": "PHY12",
+  "book_id": "PHY12L",
+  "grade": 12,
+  "subject": "physics",
+  "edition": "latest",
+  "lang": "EN",
+  "reprint": "2026-27",
+  "chapter_no": 3,
+  "chapter_title": "CURRENT ELECTRICITY",
+  "topic_no": "3.11",
+  "topic_title": "Cells In Series And In Parallel",
+  "topic_id": "s_ImzFck",
+  "address": "Phy 12 › Ch 3 › 3.11 Cells In Series And In Parallel",
+  "pages": [
+   97
+  ],
+  "boxes": [
+   {
+    "page": 97,
+    "src": "measured",
+    "bbox": [
+     0.6271,
+     0.1586,
+     0.7891,
+     0.3398
+    ],
+    "page_file": "017"
+   }
+  ],
+  "image_local": "figures/p097_fig02.png",
+  "source": "text_layer",
+  "qa": "auto",
+  "list_key": "PHY12#EN#figure"
+ },
+ {
+  "PK": "CH#PHY12-03#EN",
+  "SK": "N#013.041",
+  "id": "p_fKBHmd",
   "kind": "para",
   "book": "PHY12",
   "book_id": "PHY12L",
@@ -14423,8 +14450,8 @@
  },
  {
   "PK": "CH#PHY12-03#EN",
-  "SK": "N#013.041",
-  "id": "b_fKBHmd",
+  "SK": "N#013.042",
+  "id": "b_13Nrko",
   "kind": "box",
   "book": "PHY12",
   "book_id": "PHY12L",
@@ -14469,8 +14496,8 @@
  },
  {
   "PK": "CH#PHY12-03#EN",
-  "SK": "N#013.042",
-  "id": "p_13Nrko",
+  "SK": "N#013.043",
+  "id": "p_mVpsjC",
   "kind": "para",
   "book": "PHY12",
   "book_id": "PHY12L",
@@ -14559,8 +14586,8 @@
  },
  {
   "PK": "CH#PHY12-03#EN",
-  "SK": "N#013.043",
-  "id": "p_mVpsjC",
+  "SK": "N#013.044",
+  "id": "p_Zi5p06",
   "kind": "para",
   "book": "PHY12",
   "book_id": "PHY12L",
@@ -14661,8 +14688,8 @@
  },
  {
   "PK": "CH#PHY12-03#EN",
-  "SK": "N#013.044",
-  "id": "p_Zi5p06",
+  "SK": "N#013.045",
+  "id": "p_R44vto",
   "kind": "para",
   "book": "PHY12",
   "book_id": "PHY12L",
@@ -14724,8 +14751,8 @@
  },
  {
   "PK": "CH#PHY12-03#EN",
-  "SK": "N#013.045",
-  "id": "p_R44vto",
+  "SK": "N#013.046",
+  "id": "p_1HuObI",
   "kind": "para",
   "book": "PHY12",
   "book_id": "PHY12L",
@@ -14771,8 +14798,8 @@
  },
  {
   "PK": "CH#PHY12-03#EN",
-  "SK": "N#013.046",
-  "id": "p_1HuObI",
+  "SK": "N#013.047",
+  "id": "p_YX4bvr",
   "kind": "para",
   "book": "PHY12",
   "book_id": "PHY12L",
@@ -23693,7 +23720,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -23743,7 +23770,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -23793,7 +23820,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -23843,7 +23870,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -23893,7 +23920,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -23943,7 +23970,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -23993,7 +24020,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -24043,7 +24070,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -24093,7 +24120,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -24143,7 +24170,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -24193,7 +24220,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -24243,7 +24270,7 @@
    612.0,
    777.6
   ],
-  "header": "Current Electricity",
+  "header": "Current\nElectricity",
   "footer": "Reprint 2026-27",
   "has_text_layer": true,
   "source": "page_image"
@@ -24449,8 +24476,8 @@
   "chapter_no": 3,
   "chapter_title": "CURRENT ELECTRICITY",
   "term": "Gustav Robert Kirchhoff (1824 – 1887)",
-  "defined_in": "p_Zi5p06",
-  "defined_at": "N#013.044",
+  "defined_in": "p_R44vto",
+  "defined_at": "N#013.045",
   "list_key": "TERM#gustav-robert-kirchhoff-1824-1887",
   "topic_no": "3.11",
   "topic_title": "Cells In Series And In Parallel"
@@ -27051,7 +27078,7 @@
   "node_ids": [
    "p_r4fgIl",
    "p_eQlVOX",
-   "p_JHmZgM"
+   "p_fKBHmd"
   ],
   "pages": [
    96,
@@ -27110,8 +27137,8 @@
   "chapter_title": "CURRENT ELECTRICITY",
   "passage_id": "PHY12L-CH03-P83",
   "node_ids": [
-   "b_fKBHmd",
-   "p_Zi5p06"
+   "b_13Nrko",
+   "p_R44vto"
   ],
   "pages": [
    97
@@ -27140,7 +27167,7 @@
   "chapter_title": "CURRENT ELECTRICITY",
   "passage_id": "PHY12L-CH03-P84",
   "node_ids": [
-   "p_13Nrko"
+   "p_mVpsjC"
   ],
   "pages": [
    97
@@ -27169,7 +27196,7 @@
   "passage_id": "PHY12L-CH03-P85",
   "node_ids": [
    "p_eQlVOX",
-   "p_JHmZgM"
+   "p_fKBHmd"
   ],
   "pages": [
    97
@@ -28866,7 +28893,7 @@
    "chapter_title": 2,
    "section": 16,
    "para": 264,
-   "figure": 23,
+   "figure": 24,
    "box": 16,
    "list": 17,
    "summary": 1,
@@ -28915,6 +28942,8 @@
     "lines_moved": 32,
     "rejoined": 16
    },
+   "inline_math_scraps_dropped": 0,
+   "scrambled_headings_fixed": 0,
    "tables_snapped_to_panels": 0
   },
   "layout_join": {

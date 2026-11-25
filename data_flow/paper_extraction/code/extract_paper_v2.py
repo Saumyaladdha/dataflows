@@ -532,6 +532,34 @@ def coverage_profile(lines, page_width, bin_pt=10.0):
     return cover, bin_pt
 
 
+def number_columns(lines, page_width):
+    """columns()' answer read off the QUESTION NUMBERS, for a page whose profile found no gutter.
+
+    2017 Code-S (Vedantu) page 3 prints q11-15 at x0=41 and q16-21 at x0=303, but a line crossing
+    the middle fills the valley, so columns() saw one column; read top to bottom the two columns
+    interleaved and q16-21 were dropped. Two tight stacks of numbers, the right one continuing the
+    left one's numbering, is two columns -- an option grid never numbers on like that."""
+    numbered = []
+    for line in lines:
+        match = Q_ALONE.match(line["text"]) or Q_INLINE.match(line["text"])
+        if match:
+            numbered.append((line["x0"], line["y0"], int(match.group(1))))
+    left = sorted((y, n, x) for x, y, n in numbered if x < page_width * 0.3)
+    right = sorted((y, n, x) for x, y, n in numbered if page_width * 0.4 < x < page_width * 0.7)
+    if len(left) < 2 or len(right) < 2:
+        return None
+    if max(r[2] for r in right) - min(r[2] for r in right) > 12 or \
+            max(l[2] for l in left) - min(l[2] for l in left) > 12:
+        return None
+    left_n, right_n = [n for _y, n, _x in left], [n for _y, n, _x in right]
+    if left_n != list(range(left_n[0], left_n[0] + len(left_n))) or \
+            right_n != list(range(left_n[-1] + 1, left_n[-1] + 1 + len(right_n))):
+        return None
+    gutter = min(r[2] for r in right) - 2.0
+    return (gutter, (min(l["x0"] for l in lines), gutter),
+            (min(r[2] for r in right), max(l["x1"] for l in lines)))
+
+
 def columns(lines, page_width):
     """(gutter_x, left_bounds, right_bounds) for a two-column page, or None for one column.
 
@@ -939,6 +967,7 @@ def read_text_draft(lines, option_style="digits"):
     stem, options, answer, starred = [], {}, None, False
     current, solution_at, answer_at = None, None, None
     answers, answer_line, bonus, hindi_at = [], None, False, None
+    no_valid_option = False
     # "Ans." and its "(4)" set apart on one row (2016 Code-Y) are ONE answer line
     texts, joined = {}, set()
     for position, line in enumerate(lines):
@@ -991,6 +1020,13 @@ def read_text_draft(lines, option_style="digits"):
                 starred, current = bool(several.group(2)), None
                 answer_at, answer_line = position, text
                 continue
+            # NO OPTION IS CORRECT AS PRINTED: `Answer (NA)` (2022 Code-Q1 q093, q128). The question
+            # ends here like any answer line; the record says the publisher keyed NO option, which is
+            # different from "no printed answer" (a parse gap) and from a bonus (NTA's decision).
+            if several and several.group(1).strip().upper().replace(".", "") in ("NA", "N/A"):
+                no_valid_option, current = True, None
+                answer_at, answer_line = position, text
+                continue
         if solution_at is not None:
             continue
         if OPTIONS_LABEL.match(text):
@@ -1009,6 +1045,7 @@ def read_text_draft(lines, option_style="digits"):
     return {"stem": re.sub(r"^\d{1,3}\s*[.)]\s*", "", draft), "options": options,
             "official_answer": answer, "answer_starred": starred,
             "official_answers": answers, "answer_line": answer_line, "answer_bonus": bonus,
+            "answer_no_valid_option": no_valid_option,
             "hindi_at": hindi_at,
             "solution_at": solution_at, "answer_at": answer_at,
             "solution_lines": solution_lines(lines, solution_at),
@@ -1128,11 +1165,26 @@ def analyse(doc):
         # not interleaved by y, which is what sorting by y alone would do and which would splice two
         # unrelated questions together. A line belongs to the column its MIDPOINT falls in, so a
         # wide figure caption does not jump columns.
-        split = columns(lines, page.rect.width)
+        split = columns(lines, page.rect.width) or number_columns(lines, page.rect.width)
         if split:
             gutter = split[0]
             for line in lines:
                 line["column"] = ("left" if (line["x0"] + line["x1"]) / 2.0 < gutter else "right")
+                # ...except a QUESTION NUMBER hung out into the gutter. 2017 Code-S (Vedantu) sets
+                # the right column's `5.` at x0=296 with its stem at 317 and the gutter measured at
+                # 315, so by midpoint every right-column number went LEFT, landed between q1-q4 in
+                # reading order and was dropped: 60 of 180 questions, in runs (5-10, 16-21, ...).
+                # A number line starting nearer the right column's text than the left's is right.
+                # ...and only a number hung INTO THE GUTTER, within the edge slack of the right
+                # column: 2026 Code-70 q022's formula left a "10 )" fragment at x0=233 (right column
+                # 340), which this moved right and which then set the right column's number edge,
+                # so q023-q025's real `23.` `24.` `25.` at 312 were rejected as off the edge.
+                (lx0, _lx1), (rx0, _rx1) = split[1], split[2]
+                if (line["column"] == "left" and abs(line["x0"] - rx0) < abs(line["x0"] - lx0)
+                        and rx0 - line["x0"] <= NUMBER_EDGE_SLACK_PT
+                        and (Q_ALONE.match(line["text"]) or Q_INLINE.match(line["text"])
+                             or Q_BARE.match(line["text"]))):
+                    line["column"] = "right"
         else:
             for line in lines:
                 line["column"] = "full"

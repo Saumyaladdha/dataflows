@@ -2,11 +2,9 @@
 
 *Physics · Class 12 · new NCERT · chapter 5 · reprint 2026-27*
 
-*Printed pages 136–153*
+*Printed pages 137–153*
 
 ## Chapter Five
-MAGNETISM AND
-MATTER
 
 ## 5.1 Introduction
 
@@ -218,7 +216,7 @@ Thus, Gauss’s law for magnetism is:
 
  **Example 5.4**
 
-- (d) Magnetic field arises due to charges in motion. Can a system have magnetic moments even though its net charge is zero? **Solution** (a) *No*. The magnetic force is always normal to **B** (remember magnetic force = *q***v × B**). It is misleading to call *magnetic field lines* as *lines of force*. (b) Gauss’s law of magnetism states that the flux of **B** through any closed surface is always zero $\int_S \mathbf{B}.\Delta\mathbf{s} = 0$ . If monopoles existed, the right hand side would be equal to the monopole (magnetic charge) $*q*_m$ enclosed by S. [Analogous to Gauss’s law of electrostatics, $\int_S \mathbf{B}.\Delta\mathbf{s} = \mu_0 *q*_m$ where $q_m$ is the (monopole) magnetic charge enclosed by *S*.] (c) *No*. There is no force or torque on an element due to the field produced by that element itself. But there is a force (or torque) on an element of the same wire. (For the special case of a straight wire, this force is zero.)
+- (d) Magnetic field arises due to charges in motion. Can a system have magnetic moments even though its net charge is zero? **Solution** (a) *No*. The magnetic force is always normal to **B** (remember magnetic force = *q***v × B**). It is misleading to call *magnetic field lines* as *lines of force*. (b) Gauss’s law of magnetism states that the flux of **B** through any closed surface is always zero $\int_S \mathbf{B}.\Delta\mathbf{s} = 0$ . If monopoles existed, the right hand side would be equal to the monopole (magnetic charge) $q_m$ enclosed by S. [Analogous to Gauss’s law of electrostatics, $\int_S \mathbf{B}.\Delta\mathbf{s} = \mu_0 q_m$ where $q_m$ is the (monopole) magnetic charge enclosed by *S*.] (c) *No*. There is no force or torque on an element due to the field produced by that element itself. But there is a force (or torque) on an element of the same wire. (For the special case of a straight wire, this force is zero.)
 - (d) *Yes*. The average of the charge in the system may be zero. Yet, the mean of the magnetic moments due to various current loops may not be zero. We will come across such examples in connection with paramagnetic material where atoms have net dipole moment through their net charge is zero.
 
  **Example 5.4**

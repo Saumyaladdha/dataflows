@@ -68,6 +68,30 @@ def option_words(text, species_count, has_picture):
         return ""
     return rest
 
+
+def formula_picture_option(text, species, drawn_status, others_plain):
+    """True when an option's picture is a structure its printed words already spell out in full.
+
+    2015_A q001 option (3): the booklet prints "(CH3)2CH-CH(CH3)-CH=CH2" as a picture (the CH3
+    branch hangs below the line) among three options printed as text. The reader wrote the whole
+    formula out and a picture-printed figure is not redrawn, so the option showed its crop, a SMILES
+    line and the same formula again -- unlike the other three. User, 2026-10-29: "make it consistent
+    options". Such an option is shown as text like its neighbours; its crop and SMILES stay in the
+    record. 2018_AA q090's orbital boxes are not a structure, so they stay a picture.
+    """
+    text = (text or "").strip()
+    return bool(text and species and others_plain and drawn_status == "not_on_print"
+                and not DRAWING_NOTE.search(text)
+                and not re.fullmatch(r"\[[^\]]*(structure|figure|image)[^\]]*\]", text, re.I))
+
+
+def options_shown_as_text(options):
+    """The keys of v3 `options` whose picture is shown as their text (formula_picture_option)."""
+    return {o["key"] for o in options
+            if o["figure"] and formula_picture_option(
+                o["text"], o["chemistry"], (o["figure"].get("drawn") or {}).get("status"),
+                all(not p["figure"] for p in options if p is not o))}
+
 #: The stylesheet every `html` field assumes, carried once in the document's meta.
 RENDER_CSS = texhtml.CSS + """
 .q-stem,.s-step{line-height:1.6}
@@ -238,6 +262,15 @@ def _chem_text(species):
     return "; ".join("%s [SMILES: %s]" % (s["name"] or "structure", s["smiles"]) for s in species)
 
 
+def _field_status(value, subject, owner):
+    """Why `stream`/`branch` holds what it holds: `assigned`, `not_applicable` (the subject has no
+    such field -- Physics has no stream) or `unassigned` (it applies, but the chapter is unmapped).
+    A bare null cannot tell those apart (2022_Q1 audit: 150 null streams, 100 null branches)."""
+    if value:
+        return "assigned"
+    return "unassigned" if (subject or "").lower() == owner else "not_applicable"
+
+
 def build(q, flat, read):
     """The v3 record for one question, from the v2 record `flat` (whose helpers stay the single
     source of every value) and the paper JSON entry `q` (figures, drawings, CDN links)."""
@@ -303,9 +336,12 @@ def build(q, flat, read):
                                             for i in flat["list_i"]))
         lines.append("List-II: " + "; ".join("(%s) %s" % (i.get("label"), i.get("text"))
                                              for i in flat["list_ii"]))
+    as_text = options_shown_as_text(options)
     for opt in options:
         parts = [opt["text"]] if opt["text"] else []
-        if opt["chemistry"]:
+        if opt["key"] in as_text:
+            pass
+        elif opt["chemistry"]:
             parts.insert(0, _chem_text(opt["chemistry"]))
         if opt["figure"] and opt["figure"]["text"] and not opt["chemistry"]:
             parts.insert(0, "[Figure: %s]" % opt["figure"]["text"])
@@ -337,9 +373,11 @@ def build(q, flat, read):
     opts = []
     for opt in options:
         body = []
-        if opt["figure"] and not opt["chemistry"]:
+        if opt["key"] in as_text:
+            pass
+        elif opt["figure"] and not opt["chemistry"]:
             body.append(_img(opt["figure"], "option %s" % opt["key"]))
-        if opt["chemistry"]:
+        elif opt["chemistry"]:
             body.append(_chem_html(opt["chemistry"]))
         if opt["text"]:
             body.append(texhtml.to_html(opt["text"]))
@@ -417,7 +455,10 @@ def build(q, flat, read):
         ("classification", collections.OrderedDict([
             ("subject", flat["subject"]), ("subject_from", flat["subject_from"]),
             ("subject_why", flat["subject_why"]), ("subject_confidence", flat["subject_confidence"]),
-            ("stream", flat["stream"]), ("branch", flat["branch"]),
+            ("stream", flat["stream"]),
+            ("stream_status", _field_status(flat["stream"], flat["subject"], "chemistry")),
+            ("branch", flat["branch"]),
+            ("branch_status", _field_status(flat["branch"], flat["subject"], "biology")),
             ("chapter", collections.OrderedDict([
                 ("code", flat["chapter_code"]), ("name", flat["chapter_name"]),
                 ("why", flat["chapter_why"]), ("confidence", flat["chapter_confidence"])])),

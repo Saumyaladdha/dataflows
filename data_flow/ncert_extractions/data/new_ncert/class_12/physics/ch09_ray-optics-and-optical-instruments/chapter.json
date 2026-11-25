@@ -34489,7 +34489,6 @@
        ],
        "page_file": "024",
        "body": "m ≈ β/α ≈ h/fₑ . fₒ/h = fₒ/fₑ",
-       "marks": [],
        "latex": "m \\approx \\frac{\\beta}{\\alpha} \\approx \\frac{h}{f_e} . \\frac{f_o}{h} = \\frac{f_o}{f_e}",
        "eq_number": "(9.46)",
        "body_md": "m ≈ β/α ≈ h/fₑ . fₒ/h = fₒ/fₑ",
@@ -34505,14 +34504,16 @@
        "qa": "auto",
        "layout_source": "measured",
        "column": "body",
-       "size_rel": 0.6,
+       "size_rel": 1.0,
+       "line_pitch_pt": 7.0,
        "line_count": 1,
        "ink": "#000000",
-       "print_font": "Bookman-LightItalic",
-       "print_size_pt": 6.3,
+       "print_font": "SymbolPS",
+       "print_size_pt": 10.5,
        "a2_block_n": 13,
        "path": "009.003.002",
        "belongs": "chapter",
+       "marks": [],
        "page_files": [
         "024"
        ],
@@ -44190,9 +44191,9 @@
    "panels": 2
   },
   "cross_column": {
-   "blocks_split": 26,
-   "lines_moved": 31,
-   "rejoined": 13
+   "blocks_split": 27,
+   "lines_moved": 32,
+   "rejoined": 14
   },
   "inline_math_scraps_dropped": 0,
   "scrambled_headings_fixed": 0,
