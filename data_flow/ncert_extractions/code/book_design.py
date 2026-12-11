@@ -327,6 +327,36 @@ _PROVISIONAL = {
     ("CHE", "11"): dict(
         _BIO_COMMON, name="NCERT Chemistry, Class XI",
         text_top_pt=104.0, text_foot_pt=714.0,
+        # Measured CHE11L-ch01 (2026-11-06): running head y0 0.0604, bottom 0.0741; the first
+        # body line starts at 0.0915, a 12pt heading's box at 0.0899 (p014 `Solution`) -- the
+        # 0.11 Biology band ate the first line of every page.
+        head_cut_frac=0.08,
+        # ...measured from the page BOTTOM when a chapter's sheet is taller: ch02/ch03 print on
+        # 784.5pt pages with the extra height at the TOP (head bottom 707.5-708pt above the page
+        # bottom in ch01-ch03, first body line at most 696pt above it), so 0.08 let ch02's
+        # `structure of atom 37` head into the text and lost every folio (2026-11-07).
+        head_cut_from_bottom_pt=702.0,
+        # Two columns either side of the page's middle (79-310pt | 324-555pt); split there when
+        # display-maths fragments hide the gutter from the left-edge clustering (p014).
+        gutter_split=True,
+        # `1.2 NATURE OF MATTER`, `SUMMARY`, running heads: InDesign All Caps, absent from the
+        # text layer (`Nature of Matter`, `chemistry`); measured CHE11L-ch01 p004/p006.
+        caps_topic_headings=True,
+        # `EXERCISES` on a green tab drawn as a vector rectangle (CHE11L-ch01 p025).
+        tab_headings=True,
+        # Exercises (CHE11L-ch01 p025-p028): `1.6` in Bookman #231f20 at x 103pt, the question
+        # hung at 142pt.
+        question_ink="#231f20", question_hang_pt=39.0,
+        # chapter-exact.html is set from the print (`render_print`): ground + live text at the
+        # printed positions. The InDesign PDF's text layer is exact (CHE11L-ch01, 2026-11-07).
+        print_render=True,
+        # its QR code is on the opener only; a square margin portrait is a figure (p015)
+        qr_opener_only=True,
+        # A caption's `Fig. 1.6` label is set bold-italic; a body line opening with `Fig. 1.6
+        # helps to visualise these relations.` (p009, plain Bookman) is prose, not a caption.
+        # A picture inside a display equation (p010's `SI unit of mass / SI unit of volume`,
+        # placed as an image) is part of that equation, not a figure (user, 2026-11-07).
+        caption_label_set=True, equation_art_inline=True,
         header_band=None, header_strip=None, header_corner=None, header_motif=None,
         footer_bar=None,
         folio=dict(style="plain", fill=None, ink="#231f20", w_pt=30.0, h_pt=14.0,
@@ -334,7 +364,7 @@ _PROVISIONAL = {
                    size_pt=10.0, weight=700, radius_pt=0.0, radius_corners=None, align="inner",
                    pad_pt=0.0),
         running_head=dict(y_pt=62.0, size_pt=9.0, smallcaps=True, ink="#231f20",
-                          font="body", verso="subject", recto="chapter_title", inset_pt=60.0),
+                          font="body", verso="subject", recto="chapter_title", inset_pt=60.0, caps=True),
         imprint=dict(y_pt=752.0, size_pt=9.0, font="sans", ink="#000000"),
         opener=None, accent="#00adef", heading_ink="#00adef", heading_size_rel=1.2,
         body_columns=2,
@@ -342,15 +372,38 @@ _PROVISIONAL = {
     ),
     ("CHE", "12"): dict(
         _BIO_COMMON, name="NCERT Chemistry, Class XII",
-        text_top_pt=96.0, text_foot_pt=714.0,
+        # Measured CHE12L-ch01 (Reprint 2026-27, Bullzip print, 576 x 784.8pt; 2026-11-12): body
+        # lines from y 65.3 to 700; NO running head at the top -- the head and folio are set at
+        # the FOOT (`Chemistry  2` at y 708.3, x 60/125.5; `3  Solutions` at x 448/470 on a
+        # recto) over a yellow #ffcb04 tab, the imprint at 762.
+        text_top_pt=64.0, text_foot_pt=701.0,
+        head_cut_frac=0.075, foot_cut_frac=0.897,
+        # The PDF's text layer holds every glyph at its printed place (Symbol/MTExtra pieces
+        # decoded by render_print), so chapter-exact.html is set from the print.
+        print_render=True,
+        # Script headings (BallroomTango: `Expressing`, `Summary`, `Exercises`, `Objectives`,
+        # `Unit`) are printed as five offset copies -- lib/shadow_text.
+        shadow_copies=True,
+        # the opener's `Unit 4` badge is not the title; a two-line title joins (ch04)
+        title_lines_join=True,
+        # display faces kept as printed ink in the print-rendered page (render_print)
+        ground_fonts=("BallroomTango", "Crazy1", "Garamond"),
+        # panel letters `(a)` `(b)` print at the TOP-LEFT of each panel (Fig. 2.2, ch02 p002)
+        panel_letters_above=True,
+        qr_opener_only=True,
+        # `Fig. 1.1:` is set Bookman-DemiItalic, the caption Bookman-LightItalic 9.5pt.
+        caption_label_set=True, equation_art_inline=True,
+        # Exercises (p027-p030): `1.1` Bookman-Demi at x 64.6, the question hung at 93.8.
+        question_ink="#231f20", question_hang_pt=29.2,
         header_band=None, header_strip=None, header_corner=None, header_motif=None,
         footer_bar=None,
-        folio=dict(style="underline", fill=None, ink="#666666", w_pt=145.0, h_pt=14.0,
-                   y0_pt=640.0, x_recto_pt=467.0, x_verso_pt=0.0, font="body",
-                   size_pt=10.0, weight=400, rule="#f5c437", radius_pt=0.0,
+        folio=dict(style="underline", fill=None, ink="#231f20", w_pt=24.0, h_pt=10.0,
+                   y0_pt=708.0, x_recto_pt=448.0, x_verso_pt=118.0, font="body",
+                   size_pt=9.5, weight=400, rule="#ffcb04", radius_pt=0.0,
                    radius_corners=None, align="inner", pad_pt=0.0),
-        running_head=None,
-        imprint=dict(y_pt=748.0, size_pt=9.0, font="sans", ink="#000000"),
+        running_head=dict(y_pt=708.0, size_pt=9.5, smallcaps=False, ink="#231f20",
+                          font="body", verso="subject", recto="chapter_title", inset_pt=60.0),
+        imprint=dict(y_pt=762.0, size_pt=8.0, font="sans", ink="#000000"),
         opener=dict(kind="badge-hero",
                     hero=dict(fill="#c5a9c4", y0_pt=64.0, y1_pt=252.0,
                               rule_fill="#b592b6", rule_h_pt=14.0),
@@ -396,6 +449,9 @@ _PROVISIONAL = {
         opener=None, accent="#00adef", heading_ink="#6d6e71", heading_size_rel=1.2,
         body_columns=1,
         imprint_by_edition={"O": "2022-23", "L": "2024-25"},
+        # Exercises (PHY12L ch01 p042-p044): `1.21` in Bookman-Demi #231f20 at x 192pt, the
+        # question hung at 220pt -- not the accent cyan Class 11 prints its numbers in.
+        question_ink="#231f20", question_hang_pt=28.0,
     ),
 }
 for _k, _v in list(_PROVISIONAL.items()):
@@ -403,6 +459,136 @@ for _k, _v in list(_PROVISIONAL.items()):
 
 # Only these two have been measured page by page against their own source PDFs.
 MEASURED_KEYS = {("BIO", "11"), ("BIO", "12")}
+
+
+# --------------------------------------------------------------------------------------------
+# PER-EDITION OVERRIDES.
+#
+# The (SUBJECT, CLASS) design stays the base. An entry here is merged over it for that EXACT
+# book (subject, class, edition) and no other; L/O/M books have no entry and come out exactly
+# as before. The merge is shallow, so a nested dict (folio, running_head, opener) is given
+# whole -- built from the base's own dict, so every key it does not name stays the base's.
+# --------------------------------------------------------------------------------------------
+_B11 = _DESIGNS[("BIO", "11")]
+# The book is set in Walkman-Chanakya905 (Norma/Bold/BoldI), a LEGACY font: its glyphs sit on
+# Latin code points, so naming it in CSS would draw `CO2` as Devanagari. The Latin bits
+# (`CO2`, `ECG`, folios) are Bookman, as in the English book, so Bookman leads and the Unicode
+# Devanagari falls through to a Devanagari serif.
+_HINDI_FONT = ('"Bookman Old Style", Bookman, "TeX Gyre Bonum", "Noto Serif Devanagari", '
+               'Kokila, Mangal, Georgia, serif')
+
+_EDITION_OVERRIDES = {
+    # --------------------------------------------------------------------------------------
+    # CLASS 11 BIOLOGY, HINDI (BIO11H) -- the green band book, set in Hindi.
+    # Measured on source_pdfs/new/class_11/biology_hindi/Chapter_15.pdf (PageMaker 7.0 ->
+    # Ghostscript, folios 193-204, Reprint 2026-27) against the English
+    # source_pdfs/new/class_11/biology/Chapter_15.pdf (same folios, 2024-25), page by page.
+    #
+    # SAME SHEET, OTHER WINDOW. Both PDFs carry a 612 x 820.8pt MediaBox and the furniture
+    # sits on it identically (band #e1ecb6 to 82.0, strip #d1d3d4 to 92.2, foot #cbdf7f from
+    # 769.3, folio tab x 78/498 -- MediaBox y from the top). The English CropBox is
+    # (0, 19.1, 612, 801.7); the Hindi one is (18, 18, 594, 802.8): 576 x 784.8pt, 18pt off
+    # each side. So every Hindi page coordinate = English - 18 in x and + 1.1 in y, and the
+    # pipeline works in the page's own points ("own sheet" in extract_page_layout), which is
+    # why the absolute numbers below move while the design does not. The opener gradient
+    # samples identically at the same MediaBox point (#cde083 at 20pt ... #ffffff by 360pt).
+    # Where the Hindi print really differs from the English: type (Chanakya 14pt), the head's
+    # inset, the folio size, the QR's height, the imprint's height, and heading sizes.
+    # --------------------------------------------------------------------------------------
+    ("BIO", "11", "H"): dict(
+        name="NCERT Biology, Class XI (Hindi)",
+        # PyMuPDF page rect on all 12 pages (CropBox 18,18 -> 594,802.8).
+        trim_pt=(576.0, 784.8),
+        # Body lines: recto x 42.0 -> 402.0 (p003/p005/p007/p009), verso 174.0 -> 534.0
+        # (p002/p004/p006/p008) -- the English 60/192 grid less the 18pt crop; measure 360.
+        inner_margin_pt=42.0,
+        # Text grid: the English block (88 -> 729) moved +1.1pt onto this window. This
+        # chapter's body lines fall inside it: tops 101.0-104.2 (95.0 on p010, a figure
+        # label), deepest bottom 718.0 (p009).
+        text_top_pt=89.1,
+        text_foot_pt=730.1,
+        # Body type: 14.0pt on 20,864 of the 26,158 characters between head and foot (20,303 of
+        # them Walkman-Chanakya905Norma); Latin runs in Bookman-Light 10pt inside it. Baseline pitch 16.1pt (130 line pairs; 15.8 on
+        # 64) => 16.1 / 14 = 1.15.
+        body_pt=14.0,
+        leading=1.15,
+        body_font=_HINDI_FONT,
+        # No display (gothic) face anywhere in the chapter: titles, heads and headings are
+        # all Chanakya Bold.
+        display_font=_HINDI_FONT,
+        # --- header band and strip: same fills, MediaBox band 82.0 / strip 92.2 ----------------
+        # get_drawings, every page: #e1ecb6 y -18.0 -> 64.0 ; #d1d3d4 -6.6 -> 74.2.
+        header_band=dict(fill="#e1ecb6", y0_pt=0.0, y1_pt=64.0),
+        header_strip=dict(fill="#d1d3d4", y0_pt=64.0, y1_pt=74.2),
+        # --- folio: the same white tab --------------------------------------------------------
+        # #ffffff 35 x 36pt, y 51.0 -> 87.0; x recto 480.0 (p001/p003...), verso 60.0
+        # (p002/p004...). The number is Bookman-Demi 10.0pt #231f20 (`193` x 487.9-507.6,
+        # y 63.6-73.6 on p001) -- the English ch15 sets it 11pt. Body face, not display.
+        # (p008's `200` is printed as five offset Bookman copies -- faux bold, that page only.)
+        folio=dict(_B11["folio"], y0_pt=51.0, x_recto_pt=480.0, x_verso_pt=60.0,
+                   size_pt=10.0, font="body"),
+        # --- running head: Chanakya Bold on the strip, at the TEXT BLOCK's edge ---------------
+        # recto chapter title `शरीर द्रव तथा परिसंचरण` 11.0pt at x 43.7, y 62.5 -> 74.0
+        # (p001/p003/.../p011); verso subject `जीव विज्ञान` 10.0pt ending x 533.5, y 63.3 -> 73.8
+        # (p002/.../p012), i.e. 42.5pt in from the trim. English ch15 starts its recto head
+        # at 66.0 in these coordinates -- the Hindi head is set 22pt further out. No small
+        # caps (Devanagari has no case); the face is the Bold.
+        running_head=dict(_B11["running_head"], y_pt=62.5, size_pt=11.0, size_verso_pt=10.0,
+                          smallcaps=False, weight=700, inset_pt=43.0),
+        # --- foot: the same green bar; the imprint sits ON it, lower than in English ----------
+        # #cbdf7f x -17.5 -> 593.5, y 751.3 -> 802.3 (bleeds off the foot), every page.
+        footer_bar=dict(fill="#cbdf7f", y0_pt=751.3),
+        # `Reprint 2026-27` Arial 8.0pt #000000, x 259.3 -> 316.7 (centred on 288), y 762.0 ->
+        # 772.9 on all 12 pages (the English 2024-25 line is at 745.7, i.e. 746.8 here).
+        imprint=dict(y_pt=762.0, size_pt=8.0, font="sans", ink="#000000"),
+        # --- the chapter-opening page (p001) --------------------------------------------------
+        opener=dict(
+            _B11["opener"],
+            # same full-bleed gradient image (1275 x 750px), bbox -16,-18 -> 596,342: the
+            # English stops moved +1.1pt onto this window
+            gradient_stops_pt=(0.0, 151.1, 286.1, 346.1),
+            # QR 85 x 85pt at 431.0,117.0 -> 516.0,202.0: 30pt LOWER than the English
+            # (449,85.9 = 431,87.0 here). x_verso is the English 78 less the 18pt crop --
+            # this chapter opens on a recto, so the verso value is derived, not seen.
+            qr=dict(x_recto_pt=431.0, x_verso_pt=60.0, y_pt=117.0, size_pt=85.0),
+            # `अध्याय 15` Chanakya Bold 26.0pt #0074bd at x 178.1, y 250.7; the title 30.0pt at
+            # y 289.4, one line. No small caps.
+            title=dict(_B11["opener"]["title"], x_pt=178.1, y_pt=250.7, chapter_size_pt=26.0,
+                       title_size_pt=30.0, ink="#0074bd", smallcaps=False),
+            # Contents rail: Chanakya 13.0pt #00aeef from x 42.0, first entry y 351.5; one-line
+            # entries 20.4-20.7pt apart (351.5/372.2, 407.9/428.3/449.0). The entry text is
+            # slanted (span flags 6), its number `15.1` upright (flags 4).
+            contents=dict(_B11["opener"]["contents"], x_pt=42.0, y_pt=351.5, size_pt=13.0,
+                          ink="#00aeef", pitch_pt=20.6),
+            # opening prose x 155.5 -> 515.6 from y 351.6
+            body_x_pt=155.5, body_top_pt=351.6,
+        ),
+        # Opener title #0074bd (p001); section headings `15.1 रुधिर` Chanakya Bold 18.0pt
+        # #00aeef (p001, `सारांश` p011, `अभ्यास` p012), `15.1.1` 16.0pt #00aeef. 18 / 14 = 1.29.
+        # (English ch15 prints the same two colours; the base's #1b75bb/#00a9d4 are ch3's.)
+        accent="#0074bd",
+        heading_ink="#00aeef",
+        heading_size_rel=1.29,
+        # The print reads `Reprint 2026-27`; the build strips `Reprint ` off a read imprint, so
+        # the fallback is the bare years.
+        imprint_by_edition={"O": "2022-23", "L": "2024-25", "H": "2026-27"},
+        # chapter-exact.html is set from the print (`render_print`): the text layer, through
+        # lib/hindi_layer, holds every line at its printed place.
+        print_render=True,
+        # the Chanakya faces stay printed ink in the print-rendered page; render_print matches
+        # by prefix, which takes Walkman-Chanakya905Norma, -Bold and -BoldI
+        ground_fonts=("Walkman-Chanakya",),
+        # The QR is on the opener only: p001 is the one page with a square 60-120pt image.
+        qr_opener_only=True,
+        # A caption's label is SET: `चित्र 15.1` / `15.2` / `15.4` Chanakya Bold 13pt before the
+        # caption in Norma 13pt (p002, p006, p010; p008's `चित्र 15.3` the same in #6d6f71),
+        # `तालिका 15.1` Bold (p003); a sentence citing one -- `(चित्र 15.2)` p007, `(चित्र
+        # 15.3)` p008/p009 -- is plain Norma 14pt.
+        caption_label_set=True,
+    ),
+}
+# Books in `_EDITION_OVERRIDES` measured page by page against their own PDFs.
+MEASURED_EDITIONS = {("BIO", "11", "H")}
 
 
 def parse_book_id(book_id):
@@ -413,9 +599,14 @@ def parse_book_id(book_id):
     guessing the edition fetches a different chapter's text and presents it as this one's
     (CLAUDE.md records the case -- Principles of Inheritance is ch4 of the latest Class XII and
     ch5 of the older).
+
+    `H` is the HINDI print of the latest edition (BIO11H). Same chapter numbers and the same
+    printed folios as `L`, but a different book: other text, its own PDFs, and its pages cut
+    from the sheet through a different window (see `_EDITION_OVERRIDES`). Never fall back
+    from H to L or the other way -- that puts the English chapter's text in the Hindi chapter.
     """
     head = (book_id or "").split("-")[0].upper()
-    if len(head) != 6 or not head[3:5].isdigit() or head[5] not in "LOM":
+    if len(head) != 6 or not head[3:5].isdigit() or head[5] not in "LOMH":
         raise ValueError(
             f"book id {book_id!r} is not <SUBJ><CLASS><EDITION> (e.g. BIO11L, BIO12O)")
     return head[:3], head[3:5], head[5]
@@ -423,7 +614,7 @@ def parse_book_id(book_id):
 
 def design_for(book_id):
     """The Design for a book id. Raises for a book whose design is not in the table."""
-    subject, klass, _edition = parse_book_id(book_id)
+    subject, klass, edition = parse_book_id(book_id)
     try:
         spec = _DESIGNS[(subject, klass)]
     except KeyError:
@@ -431,11 +622,19 @@ def design_for(book_id):
             f"no measured design for {subject} class {klass}. Designs are keyed by "
             f"(subject, class) -- add one by measuring that book's own pages, never by "
             f"copying another class's numbers.") from None
-    return Design(f"{subject}{klass}", **spec)
+    over = _EDITION_OVERRIDES.get((subject, klass, edition))
+    if over is None:
+        return Design(f"{subject}{klass}", **spec)
+    # Its own key: export_rows writes one STYLE row per design key from the first book id in
+    # sorted order, and `BIO11H` sorts before `BIO11L` -- a shared key would publish the Hindi
+    # page as the English book's style.
+    return Design(f"{subject}{klass}{edition}", **dict(spec, **over))
 
 
 def is_measured(book_id):
-    subject, klass, _ = parse_book_id(book_id)
+    subject, klass, edition = parse_book_id(book_id)
+    if (subject, klass, edition) in _EDITION_OVERRIDES:
+        return (subject, klass, edition) in MEASURED_EDITIONS
     return (subject, klass) in MEASURED_KEYS
 
 
@@ -447,8 +646,12 @@ def a2l_join(book_id):
     became a page-wide box (the same text twice), Table 1.1 was boxed over its own text, the
     running head lost its rule and the folio its type, and two uncaptioned table crops were cut
     from A2L's boxes (PHY11L ch01, 2026-10-28; every defect gone with the join off)."""
-    subject, _klass, _ = parse_book_id(book_id)
-    return subject != "PHY"
+    subject, klass, _ = parse_book_id(book_id)
+    # CHE11 too: an InDesign PDF with an exact text layer, and the A2L join set a column-
+    # continued paragraph whole in its first column, boxed the `Balancing a chemical equation`
+    # panel off its own text, and doubled box titles (CHE11L-ch01, 2026-11-06).
+    # CHE12 likewise: its Bullzip print carries the full layer (CHE12L, 2026-11-12).
+    return subject != "PHY" and (subject, klass) not in (("CHE", "11"), ("CHE", "12"))
 
 
 # --------------------------------------------------------------------------------------------

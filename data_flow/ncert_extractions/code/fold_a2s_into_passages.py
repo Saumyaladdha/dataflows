@@ -56,7 +56,7 @@ A2S_OUT = ("steps", "A2S", "out")
 #: Only these passage kinds are art. A paragraph with empty text is a different fault and is left
 #: alone so it stays visible as one.
 ART_KINDS = {"table", "equation", "figure", "box"}
-ITEM = re.compile(r"^([A-Z]{3}\d{2}[LO])-ch(\d+)-p(\d+)-b(\d+)$")
+ITEM = re.compile(r"^([A-Z]{3}\d{2}[LOH])-ch(\d+)-p(\d+)-b(\d+)$")
 
 
 def a2s_index():

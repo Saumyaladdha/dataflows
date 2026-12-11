@@ -4,6 +4,7 @@
     export ARIVIHAN_TOKEN=...  ARIVIHAN_USER_ID=...
     python code/cdn_publish.py BIO11L-ch02
     python code/cdn_publish.py BIO11L-ch02 --dry-run
+    python code/cdn_publish.py BIO11L-ch02 --verify     # after: fetch every link, compare sha256
 
 Run it LAST, after `run_chapter.py` (or after any rebuild). It
 
@@ -56,13 +57,14 @@ def chapter_dir(cid):
     """The chapter's output folder, from the id (`BIO11L-ch02`)."""
     import book_design as design_lib
     import build_chapter_json as bcj
-    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", cid)
+    m = re.fullmatch(r"([A-Z]{3}\d{2}[LOH])-ch(\d+)", cid)
     if not m:
         raise SystemExit(f"bad chapter id {cid!r}; expected like BIO11L-ch02")
     book_id, num = m.group(1), int(m.group(2))
     subject, klass, edition = design_lib.parse_book_id(book_id)
-    base = os.path.join(ROOT, "data", "new_ncert" if edition == "L" else "old_ncert",
-                        f"class_{klass}", bcj.SUBJECT_WORD[subject])
+    # H (the Hindi latest edition) lives under new_ncert/<subject>_hindi/
+    base = os.path.join(ROOT, "data", "new_ncert" if edition in ("L", "H") else "old_ncert",
+                        f"class_{klass}", bcj.subject_folder(subject, edition))
     hits = [d for d in os.listdir(base) if d.startswith(f"ch{num:02d}_")] if os.path.isdir(base) else []
     if len(hits) != 1:
         raise SystemExit(f"{cid}: expected one ch{num:02d}_* folder under {base}, found {hits}")
@@ -81,6 +83,18 @@ def publish(cid, dry_run=False):
     mpath = os.path.join(cdir, "figures", MAP_NAME)
     with open(jpath, encoding="utf-8") as fh:
         doc = json.load(fh)
+    # THE HINDI CHAPTER SHARES EVERYTHING BUT `book_id` WITH ITS ENGLISH TWIN: BIO11H-ch15 and
+    # BIO11L-ch15 have the same chapter number, the same crop names (p194_fig01.png) and the same
+    # node ids, so the only thing keeping their CDN keys apart is the book id in `folder`. A
+    # JSON that is not the chapter asked for -- an English copy in the Hindi folder, or the other
+    # way round -- would upload under the other edition's keys (same name, same day = the API
+    # hands back the other book's URL). Refused here; every chapter on disk passed (2026-12-10).
+    _edition = cid.split("-")[0][-1:].upper()
+    if (f"{doc.get('book_id')}-ch{doc['chapter']['number']:02d}" != cid
+            or (_edition == "H") != (doc.get("lang") == "HI")):
+        raise SystemExit(f"{cid}: {jpath} is {doc.get('book_id')}-ch"
+                         f"{doc['chapter']['number']:02d} lang={doc.get('lang')} -- not this "
+                         f"chapter; nothing uploaded")
     cmap = {}
     if os.path.exists(mpath):
         with open(mpath, encoding="utf-8") as fh:
@@ -154,6 +168,16 @@ def publish(cid, dry_run=False):
             if url and not dry_run:
                 n["image_drawn"] = url
                 n["image_drawn_sha256"] = cmap.get(os.path.basename(local), {}).get("sha256")
+        # A structure drawn from its checked SMILES (step FIGC), and each species' own drawing.
+        stc = n.get("structure")
+        if stc:
+            for holder in [stc] + list(stc.get("species") or []):
+                d = holder.get("drawn")
+                if d and not d.startswith("http"):
+                    url = link(d, None, None)
+                    if url and not dry_run:
+                        holder["drawn"] = url
+                        holder["drawn_sha256"] = cmap.get(os.path.basename(d), {}).get("sha256")
         if not n.get("image_local"):
             continue
         url = link(n["image_local"], n.get("image"), n.get("image_sha256"))
@@ -205,11 +229,67 @@ def local_refs(cdir):
     return out
 
 
+def verify(cid, timeout=60):
+    """AFTER a real upload: fetch every CDN link and compare the served bytes with the crop.
+
+    Checks, per chapter: no `figures/...` path left in a deliverable; every CDN link written in
+    chapter.json / chapter.md / chapter-exact.html is one the map knows (so it was uploaded for
+    THIS chapter -- a BIO11H file carries no BIO11L link); each map entry's local file still has
+    the recorded sha256; and the URL serves exactly those bytes (HTTP 200, same sha256).
+    Returns (n_checked, problems); no problems means verified. Read-only: writes nothing."""
+    import urllib.request
+    cdir = chapter_dir(cid)
+    mpath = os.path.join(cdir, "figures", MAP_NAME)
+    if not os.path.exists(mpath):
+        return 0, [f"no {MAP_NAME}: chapter never published"]
+    with open(mpath, encoding="utf-8") as fh:
+        cmap = json.load(fh)
+    problems = [f"local path left in {k}: {v}" for k, v in local_refs(cdir).items() if v]
+    known = {v["url"]: k for k, v in cmap.items()}
+    hosts = {re.match(r"https?://[^/]+", u).group(0) for u in known}
+    for name in ("chapter.json", "chapter.md", "chapter-exact.html"):
+        p = os.path.join(cdir, name)
+        if not os.path.exists(p):
+            problems.append(f"{name} missing")
+            continue
+        with open(p, encoding="utf-8") as fh:
+            text = fh.read()
+        for u in sorted(set(re.findall(r"https?://[^\s\"'()<>\\]+", text))):
+            if any(u.startswith(h + "/") for h in hosts) and u not in known:
+                problems.append(f"{name}: CDN link not in this chapter's map: {u}")
+    for fname, ent in sorted(cmap.items()):
+        local = os.path.join(cdir, "figures", fname)
+        if not os.path.exists(local):
+            problems.append(f"{fname}: local file gone")
+        elif _sha(local) != ent["sha256"]:
+            problems.append(f"{fname}: local file changed since upload (re-run cdn_publish)")
+        try:
+            req = urllib.request.Request(ent["url"], headers={"User-Agent": "cdn-verify"})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                status, body = r.status, r.read()
+        except Exception as exc:                                  # noqa: BLE001
+            problems.append(f"{fname}: fetch failed {ent['url']} ({exc})")
+            continue
+        got = hashlib.sha256(body).hexdigest()
+        if status != 200 or got != ent["sha256"]:
+            problems.append(f"{fname}: served {len(body)} B sha {got[:12]} (HTTP {status}), "
+                            f"expected sha {ent['sha256'][:12]} -- {ent['url']}")
+    return len(cmap), problems
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("chapter_id")
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--verify", action="store_true",
+                    help="after the upload: fetch every link and compare sha256; writes nothing")
     a = ap.parse_args()
+    if a.verify:
+        n, problems = verify(a.chapter_id)
+        print(f"{a.chapter_id}: {n} CDN files checked, {len(problems)} problem(s)")
+        for p in problems:
+            print("   PROBLEM", p)
+        raise SystemExit(1 if problems or not n else 0)
     cdir, st = publish(a.chapter_id, dry_run=a.dry_run)
     print(f"{os.path.relpath(cdir, ROOT)}: {st['uploaded']} uploaded, {st['reused']} reused "
           f"from map, {st['already']} already linked, {len(st['failed'])} failed")

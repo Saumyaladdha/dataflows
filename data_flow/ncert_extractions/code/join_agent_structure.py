@@ -82,7 +82,8 @@ def a3_passages(chapter, steps_dir="steps"):
 
 
 def a4_subtopics(book_base, chapter_num, steps_dir="steps"):
-    """A4's subtopics for this chapter, keyed WITHOUT the edition letter."""
+    """A4's subtopics for this chapter, keyed WITHOUT the edition letter (L/O share one list;
+    the Hindi H edition passes `BIO11H`, see `structure_inputs.a4_book`)."""
     key = f"{book_base}-CH{chapter_num:02d}"
     paths = glob.glob(os.path.join(steps_dir, "A4", "out", f"{key}.*.json"))
     path = _best(paths)
@@ -106,8 +107,12 @@ TREE_RUN = "tree"
 
 
 def _tree_inputs(chapter, steps_dir="steps"):
-    return sorted(glob.glob(os.path.join(steps_dir, "A3", "work",
-                                         f"{chapter}-s*.{TREE_RUN}.input.json")))
+    paths = glob.glob(os.path.join(steps_dir, "A3", "work", f"{chapter}-s*.{TREE_RUN}.input.json"))
+
+    def sec(p):                                    # numeric: s100 after s99, not after s10
+        m = re.search(r"-s(\d+)\.", os.path.basename(p))
+        return (int(m.group(1)) if m else 10 ** 9, p)
+    return sorted(paths, key=sec)
 
 
 def tree_passages(doc, chapter, steps_dir="steps"):
@@ -115,10 +120,33 @@ def tree_passages(doc, chapter, steps_dir="steps"):
     (`structure_inputs.py`). Each block is matched back to a node by its FINGERPRINT, so a
     rebuild that renumbers ids cannot detach a passage."""
     import structure_inputs as si
+    from lib import chanakya
+
+    # HINDI: the colon is no longer the visarga glyph (`हैंः` -> `हैं:`, `lib/chanakya`), and the
+    # fingerprint drops a colon but kept the glyph, so every A3 input cut before that change
+    # (BIO11H ch14-ch19) stopped matching its block: ch17 lost 5 exercise passages. A Devanagari
+    # fingerprint is compared with the glyph read as a colon, on its first 70 characters (the
+    # stored one was cut at 80 counting the glyph). Latin fingerprints are compared as before.
+    def fpk(fp):
+        kind, _, t = (fp or "").partition("|")
+        if not re.search(r"[ऀ-ॿ]", t):
+            return fp
+        t = re.sub(r"\s+", " ", chanakya.visarga_colons(t).replace(":", " ")).strip()
+        return f"{kind}|{t[:70]}"
     by_fp = {}
     for n in _walk(doc["tree"]):
-        by_fp.setdefault(si.fingerprint(n), []).append(n)
+        by_fp.setdefault(fpk(si.fingerprint(n)), []).append(n)
+        # a node text_layer_residue trimmed after the A3 inputs were cut (its page-turn repeat
+        # gone) answers to its old fingerprint as well
+        if n.get("fingerprint_was") and n["fingerprint_was"] != si.fingerprint(n):
+            by_fp.setdefault(fpk(n["fingerprint_was"]), []).append(n)
     out, k = [], 0
+    # USED ONCE IN THE WHOLE CHAPTER, taken in section order. Blocks with the same fingerprint --
+    # every `Example` / `Solution` heading, every uncaptioned table -- all matched the FIRST such
+    # node, because `used` was per passage: CHE11L-ch01's Solutions to Problems 1.2-1.3 and the
+    # tables of Exercises 1.9/1.15/1.21/1.32 all pointed at one node each (2026-11-07). Sections
+    # follow the tree's order, so the next unused node is the one this section printed.
+    used = set()
     for ipath in _tree_inputs(chapter, steps_dir):
         m = re.search(r"-s(\d+)\.", os.path.basename(ipath))
         opath = os.path.join(steps_dir, "A3", "out",
@@ -133,10 +161,11 @@ def tree_passages(doc, chapter, steps_dir="steps"):
         for grp in res.get("passages") or []:
             members = []
             for b in grp:
-                cand = by_fp.get(fps.get(str(b)), [])
-                hit = next((c for c in cand if c not in members), None)
+                cand = by_fp.get(fpk(fps.get(str(b))), [])
+                hit = next((c for c in cand if id(c) not in used), None)
                 if hit is not None:
                     members.append(hit)
+                    used.add(id(hit))
             if not members:
                 continue
             k += 1
@@ -186,7 +215,8 @@ def apply_tree_structure(doc, chapter, steps_dir="steps"):
     doc["passages"] = passages
     stats = {"passages": len(passages), "passage_nodes": sum(len(p["node_ids"]) for p in passages),
              "subtopics": 0, "subtopic_links": 0, "source": "tree"}
-    key = f"{doc['book']}-CH{doc['chapter']['number']:02d}"
+    import structure_inputs as si
+    key = f"{si.a4_book(doc)}-CH{doc['chapter']['number']:02d}"   # BIO11H keeps its H
     sub_path = os.path.join(steps_dir, "A4", "out", f"{key}.{TREE_RUN}.json")
     by_pid = {p["passage_id"]: p for p in passages}
     by_id = {n["id"]: n for n in _walk(doc["tree"])}
@@ -212,7 +242,9 @@ def apply_tree_structure(doc, chapter, steps_dir="steps"):
 
 def apply_agent_structure(doc, layout, chapter, steps_dir="steps"):
     """Attach passages and subtopics to `doc` (the chapter tree), in place."""
-    book_base = doc["book"]
+    import structure_inputs as si
+    # `BIO11` for L and O; the Hindi BIO11H keeps its letter, or it reads the English list
+    book_base = si.a4_book(doc)
     chn = doc["chapter"]["number"]
     stats = {"passages": 0, "passage_nodes": 0, "subtopics": 0, "subtopic_links": 0,
              "a3_found": False, "a4_found": False}

@@ -50,6 +50,13 @@ import json
 import os
 import re
 
+from lib import symbol_font
+from lib import chanakya
+import book_design as _book_design
+
+# Set per chapter by `apply_agent_text`: decode Symbol-font letters (unmeasured books only).
+_DECODE_SYMBOL = False
+
 # Most settled run wins, matching build_html_layout_data.py's own ordering.
 _RUN_PRIORITY = {"adjudicated": 0, "retry2": 1, "retry1": 2, "runB": 3, "runA": 4}
 
@@ -70,6 +77,21 @@ _A2_KIND_TO_ROLE = {
     "figure_caption": "figure_caption",
     "table": "table",
 }
+# THE HINDI READS TYPE EACH EXERCISE AS `question` (BIO11H ch15 p012), where the English reads
+# type the run as `list`. Unmapped, the block kept the layer's one-line text, the 14 exercises
+# stayed one list item and no question node was ever made. Devanagari blocks only: English and
+# Chemistry reads use `question` too, and their roles are approved as they are.
+_A2_KIND_TO_ROLE_HI = {"question": "list"}
+_DEVANAGARI = re.compile(r"[ऀ-ॿ]")
+
+
+def _a2_role(blk, default=None):
+    """The element role for an A2 block's kind (`_A2_KIND_TO_ROLE`, plus the Hindi kinds)."""
+    kind = (blk.get("kind") or "").lower()
+    role = _A2_KIND_TO_ROLE.get(kind)
+    if role is None and kind in _A2_KIND_TO_ROLE_HI and _DEVANAGARI.search(blk.get("text") or ""):
+        role = _A2_KIND_TO_ROLE_HI[kind]
+    return role if role is not None else default
 
 
 _SCRIPT_DIGITS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉", "01234567890123456789")
@@ -81,7 +103,35 @@ def _norm(s):
     # and the block went unclaimed -- its sentence printed twice (BIO12L ch05 p105).
     s = re.sub(r"[⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉]+",
                lambda m: " " + m.group().translate(_SCRIPT_DIGITS) + " ", s or "")
-    return re.sub(r"[^a-z0-9]+", " ", s.lower()).strip()
+    # DEVANAGARI IS PART OF THE KEY (U+0900-097F). Keeping only [a-z0-9] reduced every Hindi
+    # block to its digits (`15.1 रुधिर` and `चित्र 15.1 ...` both keyed `15 1`), so the A2 <->
+    # layer join ran purely by position and the follower logic never fired: BIO11H ch15 p009's
+    # second paragraph, which the layer prints in the same block as the first, was dropped.
+    # Latin text holds no Devanagari, so its key is unchanged.
+    return re.sub(r"[^a-z0-9ऀ-ॿ]+", " ", s.lower()).strip()
+
+
+def load_a2(path):
+    """One A2 page read, with the Hindi colon normalised as the layer has it.
+
+    The page readers copy the converted layer, whose colon was the visarga glyph (`हैंः`,
+    `कीजिएः`); `lib/chanakya.convert` now writes `:` there. Left as read, the agent's `ः` no
+    longer matched the layer's `:`, so a bold `रीनल केलकलाई:` lost its mark and BIO11H-ch16/17's
+    exercise runs (`कीजिएः`, `लिखेंः`, `बताएंः`) no longer joined to their layer lines. Every
+    string gets `chanakya.visarga_colons`, which only touches a `ः` after a Devanagari vowel
+    sign/letter or anusvara, so a read without one -- every Latin book -- is returned as is."""
+    with open(path, encoding="utf-8") as fh:
+        a2 = json.load(fh)
+
+    def fix(x):
+        if isinstance(x, str):
+            return chanakya.visarga_colons(x) if "\u0903" in x else x
+        if isinstance(x, list):
+            return [fix(v) for v in x]
+        if isinstance(x, dict):
+            return {k: fix(v) for k, v in x.items()}
+        return x
+    return fix(a2)
 
 
 def best_a2_path(chapter, page_num, steps_dir="steps"):
@@ -96,7 +146,7 @@ def best_a2_path(chapter, page_num, steps_dir="steps"):
     return sorted(cands, key=rank)[0]
 
 
-def _align(agent_texts, pdf_texts):
+def _align(agent_texts, pdf_texts, agent_kinds=None):
     """[(agent_index | None, pdf_index | None)] aligning two block sequences.
 
     Alignment, not lookup: the agent legitimately merges a paragraph that the PDF splits across
@@ -114,10 +164,32 @@ def _align(agent_texts, pdf_texts):
     # matches nothing.
     keys = set(b)
     for i, t in enumerate(agent_texts):
-        if a[i] not in keys and "\n" in (t or "") and re.match(r"\s*\d+\.\s", t or ""):
+        # Chemistry's worked-problem boxes too: A2 reads `Problem 2.6\nCalculate energy ...
+        # \nSolution ...` as ONE box block while the layer sets `Problem 2.6`, the question and
+        # each solution line apart -- keyed on 60 letters, CHE11L-ch02 p015's boxes matched
+        # nothing and the page shipped on layer text: `Problem 2.6`/`2.7` and three solution
+        # lines lost, 2.8's solution ahead of its question (2026-11-07).
+        if a[i] not in keys and "\n" in (t or "") and (
+                re.match(r"\s*\d+\.\s", t or "")
+                # ...and any chemistry BOX whose first line the layer set as a block of its own
+                # (`The energy of one mole of photons\n= 6.626 ...`, the same page). Boxes only:
+                # widened to questions it fused Exercise 3.31's (a)-(f) into one line (ch03).
+                or (_CHEM and agent_kinds and (agent_kinds[i] or "").lower() == "box")):
             first = _norm(t.split("\n", 1)[0])[:60]
             if first in keys:
                 a[i] = first
+    # CHE12 (`_LETTER_ABOVE`, its design switch here): A PANEL LABEL IS NOT THE BLOCK'S OPENING.
+    # A2 reads `Example 5.3 Write the IUPAC names ...` as one block; the layer sets the
+    # script-face `Example 5.3` apart, so the keys never matched, the pairing ran one block
+    # off, and 5.3's text landed on 5.2's question (CHE12L-ch05 p007). A key that matches
+    # nothing is tried without its leading label.
+    if _LETTER_ABOVE:
+        for i, t in enumerate(agent_texts):
+            if a[i] in keys:
+                continue
+            s = re.sub(r"^\s*(example\s+\d+\s+\d+|solution)\s+", "", _norm(t))[:60]
+            if s != a[i] and s in keys:
+                a[i] = s
     sm = difflib.SequenceMatcher(None, a, b, autojunk=False)
     pairs = []
     for tag, i1, i2, j1, j2 in sm.get_opcodes():
@@ -188,6 +260,11 @@ def _pair_out_of_order(pairs, agent_texts, pdf_texts, min_ratio=0.6):
     return out
 
 
+_CHEM = False
+_CHE11 = False
+_OLD11 = False
+
+
 def apply_agent_text(layout, chapter, steps_dir="steps"):
     """Replace measured-layout text with the A2 agent's text, in place.
 
@@ -200,6 +277,18 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
     import book_design
     # column continuations are a physics rule; measured (biology) books keep their join
     new_rules = not book_design.is_measured(chapter.split("-ch")[0])
+    global _DECODE_SYMBOL
+    _DECODE_SYMBOL = new_rules
+    global _CHEM, _OLD11, _CHE11
+    _CHEM = chapter.startswith("CHE")
+    _CHE11 = chapter.startswith("CHE11")
+    _OLD11 = chapter.startswith("CHE11O")
+    # Each page's ORIGINAL layer runs, before any join rewrites them: a block split across
+    # elements, or re-run by `_take_runs`, has lost the `Symbol` face its letters came in.
+    a2n_fix = {}
+    page_sym = ({pi_: [dict(r) for e in pg_["elements_in_reading_order"]
+                       for r in (e.get("runs") or [])]
+                 for pi_, pg_ in enumerate(layout["pages"], 1)} if new_rules else {})
     for pi, page in enumerate(layout["pages"], 1):
         stats["pages"] += 1
         path = best_a2_path(chapter, pi, steps_dir)
@@ -212,11 +301,22 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             stats["blocks_kept_pdf"] += len(els)
             continue
         try:
-            with open(path, encoding="utf-8") as fh:
-                a2 = json.load(fh)
+            a2 = load_a2(path)
         except (OSError, json.JSONDecodeError):
             page["text_source"] = "pdf-text-layer (agent file unreadable)"
             continue
+        # A2N's NOTATION, over A2's text: the page reader copied inline maths from the layer,
+        # which flattens it (`9 × 109 Nm2 C2` for 9 × 10⁹ N m²/C², `( 3 /2) l` for (√3/2) l --
+        # PHY12L ch01). A2N re-reads each block against the image and restores exponents,
+        # roots, bars and hats, words untouched (checks/A2N.py). Unmeasured books only; the A2
+        # file itself is never edited.
+        if new_rules:
+            # ...AFTER the match, not before: `q₁` normalises to `q 1` against the layer's `q1`,
+            # and laid over first it shifted p012's pairing by one block -- `which again is the
+            # Coulomb force ...` lost its element and left the chapter.
+            a2n_fix[pi] = {b.get("n"): (b.get("text") or "", b["_a2n"])
+                           for b in _with_a2n(a2, chapter, pi, steps_dir).get("blocks") or []
+                           if b.get("_a2n")}
         blocks = [b for b in (a2.get("blocks") or []) if (b.get("text") or "").strip()]
         # A PAGE THE AGENT FOUND EMPTY keeps none of the layer's text it listed as furniture.
         # The blank notes page closing BIO11L ch19 prints only `NOTE`; it survived as a
@@ -252,7 +352,7 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
                 if not text:
                     continue
                 kind = (blk.get("kind") or "paragraph").lower()
-                role = _A2_KIND_TO_ROLE.get(kind, "paragraph")
+                role = _a2_role(blk, "paragraph")
                 y0 = top + i * step
                 page["elements_in_reading_order"].append({
                     "role": role,
@@ -287,10 +387,11 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             els = [e for e in page["elements_in_reading_order"] if e["role"] in _TEXT_ROLES]
         if new_rules and _split_at_equations(a2.get("blocks") or [], page):
             els = [e for e in page["elements_in_reading_order"] if e["role"] in _TEXT_ROLES]
-        pairs = _align([b.get("text", "") for b in blocks], [e.get("text", "") for e in els])
+        pairs = _align([b.get("text", "") for b in blocks], [e.get("text", "") for e in els],
+                       [b.get("kind") for b in blocks])
         followers = _claim_followers(pairs, blocks, els)
         claimed = {ai for tail in followers.values() for ai in tail}
-        absorbed = _claim_absorbed(pairs, blocks, els)
+        absorbed = _claim_absorbed(pairs, blocks, els, cross_column=_CHEM)
         if new_rules:
             # An equation's own line is never absorbed into prose: A2S's LaTeX lands on it
             # (PHY11L ch01 p006 lost both relative-error equations into the sentence above).
@@ -319,10 +420,15 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
                 head = (els[j].get("text") or "").strip()
                 # A real heading has a word: a bare `(i)` the layer typed a heading is the
                 # list item's marker (BIO12L ch01 `(i) Autogamy`), never kept apart.
+                # A HINDI HEADING (`सारांश`, BIO11H-ch15) is a Devanagari word, and `\b` fails
+                # after its closing vowel sign, so its end is "no letter follows". Latin heads
+                # are tested exactly as before.
+                _hi = bool(_DEVANAGARI.search(head))
+                _end = r"(?![\wऀ-ॿ])" if _hi else r"\b"
                 if els[j].get("role") == "section_heading" and re.search(
-                        r"[A-Za-z]{4,}", head) and re.match(
-                        r"\s*" + re.escape(head) + r"\b", el.get("text") or "", re.I):
-                    el["text"] = re.sub(r"^\s*" + re.escape(head) + r"\b[\s:.]*", "",
+                        r"[ऀ-ॿ]{3,}" if _hi else r"[A-Za-z]{4,}", head) and re.match(
+                        r"\s*" + re.escape(head) + _end, el.get("text") or "", re.I):
+                    el["text"] = re.sub(r"^\s*" + re.escape(head) + _end + r"[\s:.]*", "",
                                         el["text"], count=1, flags=re.I)
                     absorbed[bj].remove(j)
                     matched_pdf.add(j)
@@ -335,7 +441,10 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             # keeps its own box and takes the agent's words from its own first words on, marked
             # as continuing -- the build joins the two into one node with a box per piece.
             for j in list(absorbed.get(bj) or []) if new_rules else []:
-                cut = _column_continuation_cut(src, els[j], el.get("text") or "")
+                if j not in absorbed.get(bj, []):
+                    continue                     # already moved into a continuation (below)
+                cut = _column_continuation_cut(src, els[j], el.get("text") or "",
+                                               scripts=chapter.startswith("CHE"))
                 if cut is None:
                     continue
                 absorbed[bj].remove(j)
@@ -350,6 +459,28 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
                 els[j]["col_cont_of"] = el["col_key"]
                 matched_pdf.add(j)
                 stats["column_continuations"] = stats.get("column_continuations", 0) + 1
+                # CHEMISTRY: the continuation may reach the layer as SEVERAL pieces in its
+                # column -- CHE11O-ch02 p027 `For example in the first shell ...` and, below it,
+                # `azimuthal quantum number (l) ... Value for l ... sub-shell`. Only the first
+                # gets a cut; the rest stayed with the left-column host, whose box then spanned
+                # both columns and sorted to the top of the page (2026-11-17). They belong to
+                # the continuation: same column, below it. CHE11O only for now: it also fires in
+                # published CHE11L ch03/04/05, which change only with the user's go-ahead.
+                if chapter.startswith("CHE11"):
+                    cb = els[j]["bbox_pt"]
+                    for k in list(absorbed.get(bj) or []):
+                        kb = els[k].get("bbox_pt")
+                        if not kb:
+                            continue
+                        wide = min(cb[2], kb[2]) - max(cb[0], kb[0])
+                        if wide >= 0.7 * min(cb[2] - cb[0], kb[2] - kb[0]) and kb[1] >= cb[1]:
+                            absorbed[bj].remove(k)
+                            # geometry only: re-mapping the joined layer runs onto the agent's
+                            # text set `x – 10⁻¹⁴` as `x <sup>–</sup>` (CHE11O-ch07 p028)
+                            _set_union_geometry(els[j], [dict(els[j]), els[k]], page)
+                            stats["continuation_pieces"] = stats.get("continuation_pieces", 0) + 1
+                            matched_pdf.add(k)
+                            dropped.append(els[k])
             if absorbed.get(bj):
                 # SEVERAL LAYER BLOCKS, ONE AGENT BLOCK -- the agent's text already holds them,
                 # so they leave the page and the element takes their measured boxes.
@@ -442,8 +573,126 @@ def apply_agent_text(layout, chapter, steps_dir="steps"):
             page["elements_in_reading_order"] = [e for e in order
                                                  if not any(e is t for t in twins)]
             stats["equation_twins_dropped"] = stats.get("equation_twins_dropped", 0) + len(twins)
+        if new_rules:
+            _drop_covered_layer_leftovers(page, stats)
+            _strip_side_label_lines(page, stats)
+        if _CHEM:
+            _rescue_lost_blocks(page, blocks, stats)
+    # A2N's corrected notation onto the elements A2's blocks were matched to. An element holds a
+    # whole block or a piece of one; the piece's span in A2's text is mapped onto the corrected
+    # text by aligning the two, so a block split over a column break gets each half corrected.
+    for pi_, fixes in a2n_fix.items():
+        for e in layout["pages"][pi_ - 1]["elements_in_reading_order"]:
+            fx = fixes.get(e.get("a2_block_n"))
+            if not fx or e.get("text_source") != "a2-agent" or not e.get("text"):
+                continue
+            orig = re.sub(r"\n{2,}", "\n", re.sub(r"[ \t]+", " ", fx[0])).strip()
+            corr = re.sub(r"\n{2,}", "\n", re.sub(r"[ \t]+", " ", fx[1])).strip()
+            at, end = orig.find(e["text"]), None
+            if at >= 0:
+                end = at + len(e["text"])
+            else:
+                # the element's text has had its Symbol letters decoded (`Ð` -> `∠`, p014), so
+                # it is located by alignment, not by an exact search
+                mb = [m for m in difflib.SequenceMatcher(None, orig, e["text"], autojunk=False)
+                      .get_matching_blocks() if m.size]
+                if not mb or sum(m.size for m in mb) < 0.9 * len(e["text"]):
+                    continue
+                at, end = mb[0].a - mb[0].b, mb[-1].a + mb[-1].size + (
+                    len(e["text"]) - mb[-1].b - mb[-1].size)
+                at, end = max(0, at), min(len(orig), end)
+            new = _map_span(orig, corr, at, end).strip()
+            if new and new != e["text"]:
+                e["text"] = new
+                _take_runs(e, dict(e))
+                stats["a2n_blocks_applied"] = stats.get("a2n_blocks_applied", 0) + 1
+    # AGENT TEXT, against the page's original runs: PHY12L ch01 p031's `... between E and DS
+    # is ± p/2 ... the flux f = E.DS` was the tail of a block split over two elements, and
+    # kept `DS`, `p` and `f` -- the element's own runs no longer said Symbol.
+    if new_rules:
+        for pi_, pg_ in enumerate(layout["pages"], 1):
+            runs_ = page_sym.get(pi_) or []
+            if not any(symbol_font._symbol_run(r) for r in runs_):
+                continue
+            for e in pg_["elements_in_reading_order"]:
+                if e.get("text_source") != "a2-agent" or not e.get("text"):
+                    continue
+                # a block put back by `_rescue_lost_blocks` has no layer copy left to align
+                # with: against the whole page, `½ mv²` paired with Symbol letters elsewhere and
+                # printed `½ μϖ²` (CHE11L-ch02 p022)
+                if e.get("rescued_a2_block"):
+                    continue
+                new, n = symbol_font.fix_copied_text(e["text"], runs_)
+                if n:
+                    _swap_chars(e, new)
+                    stats["symbol_chars_decoded"] = stats.get("symbol_chars_decoded", 0) + n
+    # TEXT THE AGENT DID NOT REPLACE still holds the Symbol face's Latin keys (`DS` for ΔS).
+    if new_rules:
+        for page in layout["pages"]:
+            for e in page["elements_in_reading_order"]:
+                if e.get("text_source") != "a2-agent" and e.get("runs"):
+                    e["text"], n = symbol_font.fix_copied_text(e.get("text") or "", e["runs"])
+                    symbol_font.decode_runs(e["runs"])
+                    stats["symbol_chars_decoded"] = stats.get("symbol_chars_decoded", 0) + n
     layout["text_join"] = stats
     return stats
+
+
+def _map_span(orig, corr, a, b):
+    """The span of `corr` that corresponds to `orig[a:b]` (character alignment)."""
+    if a == 0 and b >= len(orig):
+        return corr
+    sm = difflib.SequenceMatcher(None, orig, corr, autojunk=False)
+
+    def at(i):
+        for tag, i1, i2, j1, j2 in sm.get_opcodes():
+            if i1 <= i < i2 or (i == i2 == len(orig)):
+                return j1 + (min(i - i1, j2 - j1) if tag == "equal" else (0 if i == i1 else j2 - j1))
+        return len(corr)
+    return corr[at(a):at(b) if b < len(orig) else len(corr)]
+
+
+def _with_a2n(a2, chapter, page_num, steps_dir="steps"):
+    """A copy of the A2 page output with A2N's `corrected_text` laid over its blocks by `n`."""
+    best = None
+    for path in glob.glob(os.path.join(steps_dir, "A2N", "out", f"{chapter}-p{page_num:03d}.*.json")):
+        run = os.path.basename(path).split(".")[-2]
+        rank = _RUN_PRIORITY.get(run, 9)
+        if best is None or rank < best[0]:
+            best = (rank, path)
+    if best is None:
+        return a2
+    try:
+        fixes = json.load(open(best[1], encoding="utf-8")).get("blocks") or []
+    except (OSError, ValueError):
+        return a2
+    # NFC: the agent may write a compatibility twin to get past its word check -- the OHM SIGN
+    # for Ω (PHY12L ch01 p020) -- and NFC returns it to the Greek letter.
+    import unicodedata
+    corr = {f.get("n"): unicodedata.normalize("NFC", f["corrected_text"]) for f in fixes
+            if isinstance(f, dict) and f.get("corrected_text") and not f.get("no_change")}
+    if not corr:
+        return a2
+    return dict(a2, blocks=[dict(b, _a2n=corr[b.get("n")]) if b.get("n") in corr else b
+                            for b in a2.get("blocks") or []])
+
+
+def _swap_chars(el, new):
+    """Set `el`'s text to `new` -- the same length, letters swapped one for one -- and carry the
+    swaps into its runs, which are what the body is built from."""
+    old = el.get("text") or ""
+    el["text"] = new
+    if len(new) != len(old):
+        return
+    swaps = {i: c for i, (a, c) in enumerate(zip(old, new)) if a != c}
+    at = 0
+    for r in el.get("runs") or []:
+        t = r.get("t") or ""
+        k = old.find(t, at) if t else -1
+        if k < 0:
+            continue
+        r["t"] = "".join(swaps.get(k + j, ch) for j, ch in enumerate(t))
+        at = k + len(t)
 
 
 def _split_leading_tails(blocks, els, page):
@@ -464,6 +713,8 @@ def _split_leading_tails(blocks, els, page):
     starts = [_norm(b.get("text"))[:25] for b in blocks
               if (b.get("kind") or "paragraph").lower() in ("paragraph", "list", "box", "question")]
     starts = [s for s in starts if len(s) >= 15]
+    heads = {_norm(b.get("text")) for b in blocks if _a2_role(b) == "section_heading"}
+    heads.discard("")
     cut_any = False
     for el in list(els):
         lines = sorted(el.get("line_boxes_pt") or [], key=lambda ln: ln["bbox_pt"][3])
@@ -493,6 +744,22 @@ def _split_leading_tails(blocks, els, page):
             if pieces:
                 part.pop("continues_from_previous", None)
             _set_part_geometry(part, src, lines[k0:k1], page)
+            # A HEADING CUT OFF THE TOP OF A LAYER BLOCK is as wide as its own printed line, not
+            # the block's. BIO11H-ch15 p004: the layer ran `15.1.3.2  Rh समूह` (x 174-265 pt) and
+            # the next paragraph's first line (174-534) into one block; cut apart, the heading
+            # kept the block's x-extent and its box spanned the whole column (0.30-0.93 for a
+            # heading printed 0.30-0.46). Only a piece whose text IS an A2 heading, and only when
+            # its lines are clearly narrower than the block, is narrowed; nothing else moves.
+            # HINDI HEADINGS ONLY (Devanagari in the heading): the same cut also fires on
+            # published CHE11L ch01 (`DEVELOPMENT OF CHEMISTRY`, `Example`, `Solution` ...),
+            # which changes only with the user's go-ahead; English/Latin output is unchanged.
+            seg = lines[k0:k1]
+            if seg and _DEVANAGARI.search(part["text"]) and _norm(part["text"]) in heads:
+                lx0 = min(ln["bbox_pt"][0] for ln in seg)
+                lx1 = max(ln["bbox_pt"][2] for ln in seg)
+                bx0, bx1 = src["bbox_pt"][0], src["bbox_pt"][2]
+                if lx1 > lx0 and (lx1 - lx0) < 0.8 * (bx1 - bx0):
+                    _set_part_geometry(part, {"bbox_pt": [lx0, 0.0, lx1, 0.0]}, seg, page)
             pieces.append(part)
         order = page["elements_in_reading_order"]
         at_el = next(i for i, e in enumerate(order) if e is el)
@@ -501,7 +768,24 @@ def _split_leading_tails(blocks, els, page):
     return cut_any
 
 
-def _claim_absorbed(pairs, blocks, els):
+def _continues_at(flat, host_text, probe):
+    """True when `probe` (a continuation's opening letters, spaces removed) follows the end of
+    the host's own text inside the agent block's `flat` text -- within a few letters of it."""
+    host = _norm(host_text).replace(" ", "")
+    if not host:
+        return probe in flat
+    tail = host[-24:]
+    i = flat.find(tail)
+    if i >= 0:
+        k = flat.find(probe, i + len(tail) - 2)
+        return 0 <= k - (i + len(tail)) <= 4
+    # the host's tail is not verbatim in the read (notation the agent fixed): the continuation
+    # must at least come after most of the host's length
+    k = flat.find(probe)
+    return k >= 0 and k >= 0.8 * len(host) - 5
+
+
+def _claim_absorbed(pairs, blocks, els, cross_column=False):
     """{layer index: [layer indices]} -- layer blocks the alignment left unmatched whose text is
     already INSIDE the agent block matched to their neighbour.
 
@@ -540,9 +824,89 @@ def _claim_absorbed(pairs, blocks, els):
                 claim += blanks + [j]
                 blanks = []
                 j += step
+        # THE PIECE AT THE TOP OF THE OTHER COLUMN. Between a paragraph's foot in one column
+        # and its continuation in the next, reading order puts the foot stamp, the folio, a
+        # figure and its caption, or a whole boxed panel -- all matched to other blocks, so the
+        # scan above stopped at them. The continuation stayed unclaimed, `_drop_covered_layer_
+        # leftovers` then dropped it as a duplicate, and the whole paragraph was set squeezed
+        # into its first column with the other column's head left empty (CHE11L-ch01 p005
+        # `completely mix with each other ...` behind Fig. 1.2; p007 `governmental treaty
+        # organisation ...` behind the `Maintaining the National Standards` box). Unmeasured
+        # books only: one unclaimed block in ANOTHER column whose opening words the agent's
+        # block holds; `_column_continuation_cut` then gives it its own box.
+        if cross_column:
+            hb = els[bj].get("bbox_pt")
+            for j in range(bj + 1, min(len(els), bj + 12)):
+                if j not in unmatched or j in claim:
+                    continue
+                if els[j].get("role") not in ("paragraph", "list"):
+                    continue                  # a caption the agent does not read as prose
+                mb = els[j].get("bbox_pt")
+                if not hb or not mb:
+                    break
+                ov = min(hb[2], mb[2]) - max(hb[0], mb[0])
+                if ov > 0.3 * min(hb[2] - hb[0], mb[2] - mb[0]):
+                    continue                  # same column: not a column continuation
+                probe = _norm(els[j].get("text"))[:25].replace(" ", "")
+                # ...found WHERE THE HOST'S OWN TEXT ENDS, not anywhere in the block: `From Fig.
+                # 3.6(a), you will also notice that the first ionization enthalpy of boron`
+                # (CHE11L-ch03 p016) holds the 25 letters opening Problem 3.6's `The first
+                # ionization enthalpy (∆ᵢH) values ...` in the other column; claimed as the
+                # paragraph's continuation, the box's question left it and the paragraph's
+                # box spanned both columns (2026-11-07).
+                # (where the LAST piece of this column claimed so far ends: the layer sets a list's
+                # `(i)` and `(ii)` apart and `(iii)` heads the next column -- CHE11L-ch02 p003)
+                last = max([bj] + [c for c in claim if c < j])
+                if len(probe) >= 12 and _continues_at(flat, els[last].get("text"), probe):
+                    claim.append(j)
+                    break                     # one continuation per paragraph
+                # else: another block over there (a panel's own title, p007) -- look past it
         if claim:
             out[bj] = sorted(claim)
             unmatched -= set(claim)
+    return out
+
+
+def _hi_paragraph_groups(group):
+    """[pseudo layer blocks] -- a Hindi passage's layer blocks regrouped by printed paragraph.
+
+    The layer does not cut a Hindi summary at its paragraphs: BIO11H-ch14 p011 gives
+    `श्वसन का पहला चरण ...` (indented) as a 3-line block and its own next 8 lines (from `O2 और
+    CO2 ...`, flush left) as another, and ch16 p011 holds the one-line paragraph `मूत्र निर्माण
+    में 3 मुख्य प्रक्रियाएं ...` and the indented `निस्यंदन, गुच्छ ...` in ONE block. The every-block
+    -indented test then kept each summary whole. Here every measured LINE that opens 8-30pt in
+    from the passage's left edge starts a paragraph and every other line continues the one
+    before; each block's runs are cut at its lines. None when a line cannot be found in its
+    block's runs (the passage then stays as the layer gave it)."""
+    left = min(ln["bbox_pt"][0] for g in group for ln in g["line_boxes_pt"])
+    out = []
+    for gi, g in enumerate(group):
+        runs = g.get("runs") or []
+        rtext = "".join(r.get("t") or "" for r in runs)
+        lines = sorted(g["line_boxes_pt"], key=lambda ln: ln["bbox_pt"][1])
+        cuts, pos = [], 0
+        for ln in lines:
+            probe = (ln.get("text") or "").strip()[:8]
+            at = rtext.find(probe, pos) if probe else -1
+            if at < 0:
+                return None
+            cuts.append(at)
+            pos = at + len(probe)
+        cuts[0] = 0
+        for k, ln in enumerate(lines):
+            new = (gi == 0 and k == 0) or 8.0 <= ln["bbox_pt"][0] - left <= 30.0
+            piece = _slice_runs(runs, cuts[k], cuts[k + 1] if k + 1 < len(lines) else len(rtext))
+            if new or not out:
+                out.append({**g, "line_boxes_pt": [ln], "runs": piece,
+                            "text": (ln.get("text") or "").strip()})
+            else:
+                cur = out[-1]
+                if cur["runs"] and piece and not (cur["runs"][-1].get("t") or "").endswith(" ") \
+                        and not (piece[0].get("t") or "").startswith(" "):
+                    piece = [dict(piece[0], t=" " + (piece[0].get("t") or ""))] + piece[1:]
+                cur["line_boxes_pt"] = cur["line_boxes_pt"] + [ln]
+                cur["runs"] = cur["runs"] + piece
+                cur["text"] = (cur["text"] + " " + (ln.get("text") or "").strip()).strip()
     return out
 
 
@@ -557,7 +921,10 @@ def _split_absorbed_paragraphs(el, group, page):
     joined -- and its opening words must be found in the agent's text in order. Otherwise the
     passage stays whole. `el` keeps the first paragraph; the rest are returned.
     """
-    if el.get("role") != "paragraph" or len(group) < 2:
+    if (el.get("role") == "paragraph" and not _OLD11 and _DEVANAGARI.search(el.get("text") or "")
+            and group and all(g.get("line_boxes_pt") for g in group)):
+        group = _hi_paragraph_groups(group)
+    if el.get("role") != "paragraph" or not group or len(group) < 2:
         return None
     lines = [ln for g in group for ln in (g.get("line_boxes_pt") or [])]
     if not lines or any(not g.get("line_boxes_pt") for g in group):
@@ -574,6 +941,16 @@ def _split_absorbed_paragraphs(el, group, page):
             return None
         at, _ = _find_flex(text, " ".join(words), cuts[-1] + 1, boundary=True)
         if at <= cuts[-1]:
+            return None
+        # CHEMISTRY: a paragraph never breaks mid-sentence. A list item's HANGING indent passes
+        # the 8-30pt test: CHE11L-ch09 p007 `ii) Kolbe's electrolytic method: An aqueous` |
+        # `solution of sodium ...` (18pt in) split there, and the right-column `alkane
+        # containing ...` then joined the first half (2026-11-18).
+        # A word on BOTH sides: a display set on its own line after `is represented by,` /
+        # `atomic mass of chlorine` (`Reactants → Products`, `= 23.0 u + ...`) is still its own
+        # paragraph (CHE11L ch05 p011, ch01 p018).
+        before = text[:at].rstrip()
+        if _CHE11 and before and before[-1].islower() and text[at:at + 1].islower():
             return None
         cuts.append(at)
     cuts.append(len(text))
@@ -617,10 +994,11 @@ def _split_at_equations(blocks, page):
     land on and the 9.89 g one landed on the sentence, replacing it. The block's lines that lie
     in an equation's box become elements of their own -- the place A2S's LaTeX lands -- and the
     rest stays prose. Returns True when the page changed."""
+    # equations only: a FIGURE's box holds its caption's first line, and cut there `FIGURE 2.28
+    # Parallel combination of` lost `(a) two capacitors, (b) n capacitors.` (PHY12L ch02 p072)
     special = [[v * 72.0 / 200.0 for v in b["bbox"]] for b in blocks
-               if b.get("needs_special") and len(b.get("bbox") or []) == 4]
-    if not special:
-        return False
+               if b.get("needs_special") and len(b.get("bbox") or []) == 4
+               and (b.get("kind") or "equation") == "equation"]
 
     def in_eq(lb):
         # most of the line's height inside the box: `Similarly, ... 9.89 g is` sits with its
@@ -628,33 +1006,145 @@ def _split_at_equations(blocks, page):
         cx, h = (lb[0] + lb[2]) / 2, max(lb[3] - lb[1], 1e-6)
         return any(s[0] - 4 <= cx <= s[2] + 4
                    and (min(lb[3], s[3]) - max(lb[1], s[1])) >= 0.6 * h for s in special)
+
+    def numbered(ln):
+        # A DISPLAY LINE CARRIES ITS NUMBER. A2's boxes are estimates, a line high on PHY12L
+        # ch02 p072, so beside Fig. 2.28 the layer's `The equivalent capacitor is one with
+        # charge` + `Q = Q1 + Q2 (2.62)` block was never cut and (2.62) and (2.64) left the
+        # chapter. A line ending in `(2.62)` / `[4.6(a)]`, with an `=` or a relation in it and
+        # no `Eq.` before the number, is an equation's own line.
+        # The layer keeps the number as a line of its own beside the display (`Q1 = C1V, Q2 =
+        # C2V` | `(2.61)`), so this reads a whole printed ROW. A bare `(2.67)` row is one too.
+        t = (ln if isinstance(ln, str) else ln.get("text") or "").strip()
+        if re.fullmatch(r"\(\d+\.\d+\s*(\([a-z]\))?\)|\[\d+\.\d+\s*\([a-z]\)\]", t):
+            return True
+        m = re.search(r"(\(\d+\.\d+\s*(\([a-z]\))?\)|\[\d+\.\d+\s*\([a-z]\)\])$", t)
+        return bool(m and re.search(r"[=<>≈≃∝→]", t[:m.start()])
+                    and not re.search(r"Eqs?\.\s*$", t[:m.start()]))
+
+    def rows_of(lines):
+        """Lines sharing a printed row (half the shorter height in common), left to right."""
+        rows = []
+        for ln in sorted(lines, key=lambda ln: ln["bbox_pt"][1]):
+            b = ln["bbox_pt"]
+            if rows:
+                r = rows[-1]
+                top, bot = min(x["bbox_pt"][1] for x in r), max(x["bbox_pt"][3] for x in r)
+                if min(b[3], bot) - max(b[1], top) >= 0.5 * min(b[3] - b[1], bot - top):
+                    r.append(ln)
+                    continue
+            rows.append([ln])
+        return [sorted(r, key=lambda ln: ln["bbox_pt"][0]) for r in rows]
+
+    def row_text(r):
+        return " ".join((ln.get("text") or "").strip() for ln in r).strip()
+
+    def row_box(r):
+        return [min(x["bbox_pt"][0] for x in r), min(x["bbox_pt"][1] for x in r),
+                max(x["bbox_pt"][2] for x in r), max(x["bbox_pt"][3] for x in r)]
     changed, out = False, []
     for e in page["elements_in_reading_order"]:
-        lines = sorted(e.get("line_boxes_pt") or [], key=lambda ln: ln["bbox_pt"][1])
-        flags = [in_eq(ln["bbox_pt"]) for ln in lines]
-        if e.get("role") not in _TEXT_ROLES or len(lines) < 2 or all(flags) or not any(flags):
+        rows = rows_of(e.get("line_boxes_pt") or [])
+        nums = [numbered(row_text(r)) for r in rows]
+        flags = [in_eq(row_box(r)) or n for r, n in zip(rows, nums)]
+        if any(nums):
+            # the printed numbers outrank A2's estimated boxes, which sat a line high and took
+            # `The effective capacitance C is, from Eq. (2.63),` for (2.64): a box hit counts
+            # only on a row with hardly a word in it
+            flags = [n or (f and len(re.findall(r"[A-Za-z]{4,}", row_text(r))) < 2)
+                     for r, n, f in zip(rows, nums, flags)]
+        # PROSE AND A DISPLAY ON ONE PRINTED ROW. CHE11 sets `numbers.   12.11` -- the last
+        # word of `The result cannot have more digits ...` beside the first row of the sum --
+        # and the flagged row took `numbers.` into the display, leaving the paragraph one line
+        # in a one-line box (CHE11L-ch01 p013, 2026-11-06). A piece of a flagged row lying
+        # outside every display box across, with a real word in it, stays prose. Chemistry only.
+        if _CHEM and any(flags):
+            # A FULL-MEASURE LINE OF WORDS IS PROSE. A2's box for the sum sat a line high
+            # (629pt against the 645pt print), so `of the decimal point than either of the
+            # original` -- its centre on the narrow box's edge -- was flagged a display row.
+            eb = e.get("bbox_pt") or [0, 0, 1, 0]
+            ew = max(eb[2] - eb[0], 1e-6)
+            flags = [f and not (not n_ and (row_box(r)[2] - row_box(r)[0]) >= 0.9 * ew
+                                and len(re.findall(r"[A-Za-z]{3,}", row_text(r))) >= 3)
+                     for r, n_, f in zip(rows, nums, flags)]
+        if _CHEM:
+            # ...and a row is on a display by its INKED pieces: the layer pads the sum's rows
+            # with empty glyphs at x 79-118pt, which moved `numbers. 12.11`'s centre off the
+            # narrow box. A wordless row right under a flagged one (`31.122`, just below
+            # A2's estimated box) is that display's last row.
+            def _inked(r):
+                return [ln for ln in r if (ln.get("text") or "").strip()]
+            flags = [f or (not n_ and any(in_eq(ln["bbox_pt"]) for ln in _inked(r)
+                                          if not re.search(r"[A-Za-z]{3,}", ln.get("text") or "")))
+                     for r, n_, f in zip(rows, nums, flags)]
+            for k in range(1, len(rows)):
+                if (flags[k - 1] and not flags[k] and _inked(rows[k])
+                        and not re.search(r"[A-Za-z]{2,}", row_text(rows[k]))):
+                    flags[k] = True
+        if _CHEM and any(flags):
+            rows2, nums2, flags2 = [], [], []
+            for r, n_, f in zip(rows, nums, flags):
+                prose = [ln for ln in r if f and not n_ and len(r) > 1
+                         and re.search(r"[A-Za-z]{3,}", ln.get("text") or "")
+                         and not any(sp[0] - 4 <= (ln["bbox_pt"][0] + ln["bbox_pt"][2]) / 2
+                                     <= sp[2] + 4 for sp in special)]
+                if prose and len(prose) < len(r):
+                    rows2 += [prose, [ln for ln in r if not any(ln is p_ for p_ in prose)]]
+                    nums2 += [False, n_]
+                    flags2 += [False, True]
+                else:
+                    rows2.append(r); nums2.append(n_); flags2.append(f)
+            rows, nums, flags = rows2, nums2, flags2
+        if (e.get("role") not in _TEXT_ROLES or e.get("role") == "figure_caption"
+                or len(rows) < 2 or not any(flags)
+                or (all(flags) and sum(nums) < 2)):
             out.append(e)
             continue
         groups = []
-        for ln, f in zip(lines, flags):
-            if groups and groups[-1][0] == f:
-                groups[-1][1].append(ln)
+        for k, (r, f) in enumerate(zip(rows, flags)):
+            # one numbered display per element: two in one would leave A2S's second nowhere
+            if groups and groups[-1][0] == f and not (f and k and nums[k - 1]):
+                groups[-1][1].extend(r)
+                groups[-1][2].append(r)
             else:
-                groups.append((f, [ln]))
+                groups.append((f, list(r), [r]))
         text, pieces, at = e.get("text") or "", [], 0
-        for f, g in groups:
-            piece = " ".join((ln.get("text") or "").strip() for ln in g).strip()
-            k = text.find(piece, at)
-            if not piece or k < 0:
+        for f, g, rs in groups:
+            piece = " ".join(row_text(r) for r in rs).strip()
+            # spacing differs between the element's text and its lines': match word by word
+            m = re.compile(r"\s*".join(map(re.escape, piece.split())), re.I).search(text, at) \
+                if piece else None
+            if not m and piece:
+                # ...and the layer may hold a row's pieces in its own order -- `(6.1)` before
+                # `F B = B . A = BA cos q` (PHY12L ch06 p157): left to right failed to match and
+                # the display stayed glued to `where θ ...`
+                alt = " ".join((ln.get("text") or "").strip() for r in rs
+                               for ln in sorted(r, key=lambda ln: (ln["bbox_pt"][1], ln["bbox_pt"][0])))
+                m = re.compile(r"\s*".join(map(re.escape, alt.split())), re.I).search(text, at)
+            if not m:
+                # CHEMISTRY: the row's own measured lines say what it prints, even when the
+                # block's text holds them out of order -- `or 1 day 24 24 1 h day = = 1 then, 1h
+                # = 60 min h` keeps the display's `h` after the next line, the split failed, and
+                # A2S's `or 1 day/24 h = 1 = 24 h/1 day` had no line to land on and left the
+                # chapter (CHE11L-ch01 p014, 2026-11-07). The piece takes its rows' text; a
+                # display's text is replaced by its LaTeX and a prose piece by A2's words.
+                if _CHEM and piece:
+                    pieces.append((f, g, None, None, piece))
+                    continue
                 pieces = None
                 break
-            pieces.append((f, g, k, k + len(piece), piece))
-            at = k + len(piece)
+            pieces.append((f, g, m.start(), m.end(), text[m.start():m.end()]))
+            at = m.end()
         if not pieces:
             out.append(e)
             continue
         for f, g, a, z, piece in pieces:
-            part = {**e, "text": piece, "runs": _slice_runs(e.get("runs"), a, z) or [],
+            if a is None:
+                r0 = dict((e.get("runs") or [{}])[0] or {})
+                runs_ = [dict(r0, t=piece, script=None)] if r0 else []
+            else:
+                runs_ = _slice_runs(e.get("runs"), a, z) or []
+            part = {**e, "text": piece, "runs": runs_,
                     "split_at_equation": f}
             _set_union_geometry(part, [{"bbox_pt": ln["bbox_pt"]} for ln in g], page)
             part["line_count"] = len(g)
@@ -667,6 +1157,193 @@ def _split_at_equations(blocks, page):
 
 def _words(text):
     return re.findall(r"\w+", (text or "").lower())
+
+
+def _strip_side_label_lines(page, stats):
+    """A2 reads the sideways strip beside a biography box as the box's first line.
+
+    PHY12L ch02 p047: the blue strip `COUNT ALESSANDRO VOLTA (1745 –1827)` (kept as rotated page
+    furniture) opened A2's box text too, so the box printed the name twice and the bold run-in
+    `Count Alessandro Volta (1745 – 1827)` lost its place. A leading LINE that is, letter for
+    letter and case for case, a side label of the same page is that label -- `Example 2.1`
+    opening an example box is not the strip's `EXAMPLE 2.1` and stays."""
+    order = page["elements_in_reading_order"]
+    sq = lambda s: re.sub(r"[\s–—-]+", "", s or "")
+    labels = {sq(e.get("text")) for e in order
+              if e.get("furniture") == "side label" and len(sq(e.get("text"))) >= 6}
+    if not labels:
+        return
+    for e in order:
+        t = e.get("text") or ""
+        if e.get("text_source") != "a2-agent" or "\n" not in t:
+            continue
+        first, rest = t.split("\n", 1)
+        if sq(first) in labels and rest.strip():
+            e["text"] = rest.lstrip()
+            stats["side_label_lines_stripped"] = stats.get("side_label_lines_stripped", 0) + 1
+
+
+def _rescue_lost_blocks(page, blocks, stats):
+    """An A2 block attached to NO element whose words the page no longer holds is put back.
+
+    The join pairs A2's blocks with the layer's; a block it cannot pair keeps the layer's text --
+    unless those layer lines were absorbed into a neighbour or dropped as covered. Then the read
+    is lost outright: CHE11L-ch02 p022's `Solution / Since K.E. = ½ mv²` (Problem 2.13) and p027's
+    `Value for l : 0 1 2 3 4 5 / notation for sub-shell s p d f g h` printed nowhere (2026-11-07).
+    Such a block (half or more of its words absent from every element of the page) becomes an
+    element of its own, after the element of the A2 block before it. Its box is ESTIMATED -- the
+    strip under that element -- and says so."""
+    order = page["elements_in_reading_order"]
+    words = lambda s: re.findall(r"[a-z]{3,}", (s or "").lower())
+    have_words = collections.Counter(w for e in order for w in words(e.get("text")))
+    attached = {e.get("a2_block_n") for e in order if e.get("a2_block_n") is not None}
+    for blk in blocks:
+        n = blk.get("n")
+        text = (blk.get("text") or "").strip()
+        if n is None or n in attached or blk.get("needs_special") or not text:
+            continue
+        if (blk.get("kind") or "").lower() in ("table", "figure", "figure_caption", "caption",
+                                                "equation"):
+            continue                    # tables and figures are joined by their own steps
+        ws = words(text)
+        if len(ws) < 2:
+            continue
+        lost = sum(1 for w, k in collections.Counter(ws).items() if have_words[w] < k)
+        # ...or its OPENING is printed nowhere on the page: p027's chart shares its words
+        # (`value`, `notation`, `sub-shell`) with Table 2.4 beside it
+        head = re.sub(r"[^a-z0-9]", "", text.lower())[:18]
+        page_flat = re.sub(r"[^a-z0-9]", "", " ".join(e.get("text") or "" for e in order).lower())
+        if lost < 0.5 * len(set(ws)) and (len(head) < 12 or head in page_flat):
+            continue
+        # The layer's own mangled copy of it, if any survives (p035 kept `pbdc ...... notation`
+        # and `(ii) Orbital diagram s p d` on layer text): unattached leftovers whose words are
+        # (nearly) all the block's are replaced by it, and give it their place and box.
+        bw = collections.Counter(ws)
+        mine = []
+        for e in order:
+            if e.get("text_source") == "a2-agent" or e.get("a2_block_n") is not None:
+                continue
+            ew = words(e.get("text"))
+            if ew and e.get("bbox_pt") and sum(1 for w in ew if bw[w]) >= 0.8 * len(ew):
+                mine.append(e)
+        prev = max((e for e in order if e.get("a2_block_n") is not None and e["a2_block_n"] < n
+                    and e.get("bbox_pt")), key=lambda e: e["a2_block_n"], default=None)
+        at = (next(i for i, e in enumerate(order) if e is prev) + 1) if prev else 0
+        if mine:
+            at = min(i for i, e in enumerate(order) if any(e is m for m in mine))
+        kind = (blk.get("kind") or "paragraph").lower()
+        role = _a2_role(blk, "paragraph")
+        # its own spacing (tabs as wide gaps): p027's chart `0   1  2   3` closed up to
+        # `012345` when its wide gaps were collapsed and `_despace` then took it as tracking
+        flat = text.replace("\t", "  ")
+        el = {"role": role, "text": flat,
+              "runs": [{"t": flat, "b": False, "i": False, "sc": False, "script": None,
+                        "color": (prev or {}).get("runs", [{}])[0].get("color", "#231f20")
+                        if prev and prev.get("runs") else "#231f20",
+                        "size": page.get("body_text_size_pt"), "font": None}],
+              "text_source": "a2-agent", "a2_block_n": n, "bbox_estimated": True,
+              "rescued_a2_block": True,
+              "layout_source": "estimated", "column": (prev or {}).get("column", "full"),
+              "size_rel": 1.0}
+        if mine:
+            for key in ("bbox", "bbox_sheet", "bbox_pt"):
+                bs = [m[key] for m in mine if m.get(key)]
+                if bs:
+                    el[key] = [min(b[0] for b in bs), min(b[1] for b in bs),
+                               max(b[2] for b in bs), max(b[3] for b in bs)]
+            el.pop("bbox_estimated")
+            el["layout_source"] = "measured (layer lines it replaces)"
+            el["column"] = mine[0].get("column", el["column"])
+        elif prev:
+            for key in ("bbox", "bbox_sheet", "bbox_pt"):
+                b = prev.get(key)
+                if b:
+                    h = (b[3] - b[1]) * 0.25 or 0.01
+                    el[key] = [b[0], b[3], b[2], b[3] + h]
+        # no neighbour to borrow a box from (the page's first block, CHE11L-ch08): a strip just
+        # above the element it is inserted before -- every element must carry `bbox`
+        if not el.get("bbox"):
+            nxt = next((e for e in order[at:] if e.get("bbox")), None)
+            y = (nxt["bbox"][1] - 0.012) if nxt else 0.10
+            el["bbox"] = el["bbox_sheet"] = [0.10, max(0.0, y), 0.90, max(0.0, y) + 0.01]
+            if nxt and nxt.get("bbox_pt") and not el.get("bbox_pt"):
+                nb = nxt["bbox_pt"]
+                el["bbox_pt"] = [nb[0], max(0.0, nb[1] - 10), nb[2], max(0.0, nb[1] - 1)]
+        if blk.get("continues_from_previous"):
+            el["continues_from_previous"] = True
+        order.insert(at, el)
+        if mine:
+            order[:] = [e for e in order if not any(e is m for m in mine)]
+            stats["layer_copies_replaced"] = stats.get("layer_copies_replaced", 0) + len(mine)
+        attached.add(n)
+        have_words.update(ws)
+        stats["agent_blocks_rescued"] = stats.get("agent_blocks_rescued", 0) + 1
+
+
+def _drop_covered_layer_leftovers(page, stats):
+    """A layer block the alignment could not pair, whose every word and number the page already
+    holds in A2's blocks and equations, lying ON those elements, is a second copy of them.
+
+    In a narrow column beside a figure the layer merges a prose line with the display under it
+    (PHY12L ch02 p072 `The equivalent capacitor is one with charge Q = Q1 + Q2 (2.62)`; `Q = Q1 +
+    ... (2.65) i.e., CV = ... (2.66) which gives`). A2 reads the prose and A2S the displays, so the
+    merged block matches neither, stayed as layer text and was printed across both -- words twice,
+    equation numbers twice. Only a block wholly covered, in words AND in place, goes: a layer
+    block saying anything A2 missed is kept."""
+    order = page["elements_in_reading_order"]
+    tok = lambda s: collections.Counter(re.findall(r"[A-Za-z]+|\d+", s or ""))
+    agent = [e for e in order if e.get("text_source") != "pdf-text-layer" and e.get("bbox_pt")]
+    if not agent:
+        return
+    have = collections.Counter()
+    for e in agent:
+        have += tok(e.get("text"))
+
+    def overlap(a, b):
+        w = min(a[2], b[2]) - max(a[0], b[0])
+        h = min(a[3], b[3]) - max(a[1], b[1])
+        return max(w, 0) * max(h, 0)
+
+    gone = []
+    # A PARAGRAPH'S LAST LINE LEFT BEHIND. `follows similarly,` closes A2's `The general formula
+    # ... [Fig. 2.28 (b)]` block (PHY12L ch02 p072) but stayed a layer element under it, printed
+    # twice. A leftover the element before it ends with, on the next line down, joins it.
+    sq = lambda s: re.sub(r"\W+", "", (s or "").lower())
+    # (the host need not come just before it in reading order: an equation piece split off the
+    # same layer block may sit between -- `Starting from rest, ... distance h is given by`,
+    # PHY12L ch01 p017)
+    for e in order:
+        if (e.get("text_source") != "pdf-text-layer" or e.get("a2_block_n") is not None
+                or not e.get("bbox_pt") or len(sq(e.get("text"))) < 6):
+            continue
+        eb = e["bbox_pt"]
+        for prev in order:
+            pb = prev.get("bbox_pt")
+            if (prev is e or prev.get("text_source") != "a2-agent" or not pb
+                    or min(pb[2], eb[2]) <= max(pb[0], eb[0])):
+                continue
+            if (sq(prev.get("text")).endswith(sq(e.get("text")))
+                    and -2 <= eb[1] - pb[3] <= 2.5 * (eb[3] - eb[1])):  # a row beside a tall display sits lower (ch01 p017)
+                _set_union_geometry(prev, [dict(prev), e], page)
+                gone.append(e)
+                break
+    for e in order:
+        if any(e is g for g in gone):
+            continue
+        if (e.get("text_source") != "pdf-text-layer" or e.get("a2_block_n") is not None
+                or e.get("role") not in ("paragraph", None) or not e.get("bbox_pt")):
+            continue
+        need = tok(e.get("text"))
+        if sum(need.values()) < 3 or need - have:
+            continue
+        bb = e["bbox_pt"]
+        area = max((bb[2] - bb[0]) * (bb[3] - bb[1]), 1e-6)
+        if sum(overlap(bb, a["bbox_pt"]) for a in agent) >= 0.5 * area:
+            gone.append(e)
+    if gone:
+        page["elements_in_reading_order"] = [e for e in order if not any(e is g for g in gone)]
+        stats["covered_layer_leftovers_dropped"] = (stats.get("covered_layer_leftovers_dropped", 0)
+                                                    + len(gone))
 
 
 def _rescue_inline_math_pairs(blocks, els, pairs, claimed, matched_pdf, dropped, stats,
@@ -733,7 +1410,10 @@ def _rescue_inline_math_pairs(blocks, els, pairs, claimed, matched_pdf, dropped,
                 break
 
 
-def _column_continuation_cut(host, member, agent_text):
+_SCRIPT_DIGITS = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉", "01234567890123456789")
+
+
+def _column_continuation_cut(host, member, agent_text, scripts=False):
     """Where in the agent's text `member` -- an absorbed layer block in ANOTHER column -- begins,
     or None. Another column: the two boxes barely overlap across. The cut is found by the
     member's own opening words (layer text), so the agent's words are divided exactly where the
@@ -749,9 +1429,30 @@ def _column_continuation_cut(host, member, agent_text):
         return None
     pat = r"\b" + r"\W+".join(re.escape(w) for w in words)
     m = re.search(pat, agent_text)
+    # CHEMISTRY (`scripts`): the layer's `1/r 6, where` is the agent's `1/r⁶, where` -- a raised
+    # digit touching its letter -- so the opening words never matched, the right-column piece of
+    # 5.1.2's paragraph stayed absorbed, the union box read as full-width and sorted to the top
+    # of the page, and the page-break rule glued 5.1.2's text into 5.1.1 (CHE11O-ch05 p003,
+    # 2026-11-17). Script digits read as digits (one char for one, so offsets hold) and the
+    # words may touch.
+    if m is None and scripts:
+        pat = r"\b" + r"\W*".join(re.escape(w) for w in words)
+        found = list(re.finditer(pat, agent_text.translate(_SCRIPT_DIGITS)))
+        # looser match, so only an UNAMBIGUOUS one: `-8 M solution` or `H3O+ (aq) + OH` may
+        # occur twice in one block, and a cut at the wrong one would reorder the text
+        m = found[0] if len(found) == 1 else None
+        # ...and at a word's start: Problem 7.17's raised `-8` of `10⁻⁸` is its own layer piece
+        # (CHE11O-ch07 p028), and a cut there split `10⁻ | ⁸ M solution`
+        if m is not None and m.start() > 0 and not agent_text[m.start() - 1].isspace():
+            m = None
     if not m or m.start() < 20:
         return None
-    return m.start()
+    # an opening bracket or quote set against the first word goes with it: cut after it,
+    # CHE11L-ch02 p003 printed `(ii) ... deflection. (` and then `iii) the strength ...`
+    cut = m.start()
+    while cut > 0 and agent_text[cut - 1] in "([{‘“\"'":
+        cut -= 1
+    return cut
 
 
 def _set_union_geometry(el, members, page):
@@ -769,6 +1470,19 @@ def _set_union_geometry(el, members, page):
     el["line_count"] = sum(m.get("line_count") or 0 for m in members) or el.get("line_count")
     el["line_boxes_pt"] = sorted((ln for m in members for ln in (m.get("line_boxes_pt") or [])),
                                  key=lambda ln: ln["bbox_pt"][3])
+
+
+def _hi_probe_in(probe, text, blk_text):
+    """`probe in text`, blind to spaces for a DEVANAGARI agent block.
+
+    `_norm` spreads a raised or lowered digit (`CO₂` -> `co 2`), but the Hindi layer sets the
+    Bookman `CO` and its subscript `2` as one word (`co2`): A2's `4. CO₂ के परिवहन ...` was never
+    found in the layer block holding questions 3 and 4, so questions 4 and 8 of BIO11H-ch14's
+    exercises (p012) left the chapter and 5-14 became parts of 3. Latin blocks are tested exactly
+    as before."""
+    if not _DEVANAGARI.search(blk_text or ""):
+        return probe in text
+    return probe.replace(" ", "") in text.replace(" ", "")
 
 
 def _claim_followers(pairs, blocks, els):
@@ -791,7 +1505,7 @@ def _claim_followers(pairs, blocks, els):
             host = None
             continue
         probe = _norm(blocks[ai].get("text"))[:25]
-        if probe and probe in _norm(els[host].get("text")):
+        if probe and _hi_probe_in(probe, _norm(els[host].get("text")), blocks[ai].get("text")):
             followers[host].append(ai)
             nxt = ai + 1
         else:
@@ -810,7 +1524,8 @@ def _claim_followers(pairs, blocks, els):
         if (blocks[ai].get("kind") or "paragraph").lower() not in ("paragraph", "list", "box"):
             continue
         probe = _norm(blocks[ai].get("text"))[:25]
-        hosts = [h for a, h in matched if a < ai and probe and probe in _norm(els[h].get("text"))]
+        hosts = [h for a, h in matched if a < ai and probe
+                 and _hi_probe_in(probe, _norm(els[h].get("text")), blocks[ai].get("text"))]
         if hosts:
             followers.setdefault(hosts[-1], []).append(ai)
             followers[hosts[-1]].sort()
@@ -827,8 +1542,23 @@ def _split_points(src, parts):
     starts = [0]
     for blk in parts[1:]:
         probe = _norm(blk.get("text"))[:25]
-        hit = next((k for k in range(starts[-1] + 1, len(lines))
-                    if probe and " ".join(norms[k:k + 3]).startswith(probe)), None)
+        hit = None
+        # A ONE-LINE HEADING STARTS ON ITS OWN LINE, not on the first line that happens to begin
+        # with its word: `Example` split CHE11L-ch01 p014's paragraph at `example that units can
+        # be handled ...` (its 2nd line), giving the paragraph one line and the heading four,
+        # when the layer block's 6th line is `Example` itself. Unmeasured books only.
+        whole = _norm(blk.get("text"))
+        if (_CHEM and whole and len(whole.split()) <= 5
+                and not re.search(r"[.;:,?]\s*$", (blk.get("text") or "").strip())):
+            hit = next((k for k in range(starts[-1] + 1, len(lines)) if norms[k] == whole), None)
+        if hit is None:
+            hit = next((k for k in range(starts[-1] + 1, len(lines))
+                        if probe and " ".join(norms[k:k + 3]).startswith(probe)), None)
+        # ...a Devanagari part blind to spaces, like `_hi_probe_in` (`co 2` vs the layer's `co2`)
+        if hit is None and probe and _DEVANAGARI.search(blk.get("text") or ""):
+            sp = probe.replace(" ", "")
+            hit = next((k for k in range(starts[-1] + 1, len(lines))
+                        if "".join(norms[k:k + 3]).replace(" ", "").startswith(sp)), None)
         if hit is None:
             return None
         starts.append(hit)
@@ -869,6 +1599,31 @@ def _take_agent_block(el, blk):
     # answer and then trying to reconstruct it.
     text = re.sub(r"[ \t]+", " ", text)
     text = re.sub(r"\n{2,}", "\n", text).strip()
+    # A LIST THE PAGE READER RAN TOGETHER. CHE11's Objectives panel prints `Objectives` on its
+    # own line and every `•` objective on a line of its own; `i. Philosopher's stone ...` /
+    # `ii. 'Elixir of life' ...` likewise. A2 returned each as one line, so all three outputs
+    # ran them together (CHE11L-ch01 p001, 2026-11-06). The book's own markers say where its
+    # lines break; a short first layer line the text opens with (the panel's title) is its own
+    # line. Chemistry only.
+    if _CHEM and "\n" not in text:
+        marked_ = re.sub(r"\s+•\s*", "\n• ", text)
+        if re.match(r"\s*i\.\s", marked_) and re.search(r"\sii\.\s", marked_):
+            marked_ = re.sub(r"\s+((?:i{1,3}|iv|v|vi{0,3})\.)\s", r"\n\1 ", marked_)
+        lbs = el.get("line_boxes_pt") or []
+        first = (lbs[0].get("text") or "").strip() if lbs else ""
+        if (first and len(first.split()) <= 3 and len(lbs) > 1
+                and marked_.startswith(first + " ")):
+            marked_ = first + "\n" + marked_[len(first) + 1:]
+        if marked_ != text:
+            text = marked_
+    # A2's own line breaks -- a display on a line of its own, a new paragraph inside a box --
+    # kept for the build's `hard_breaks` (unmeasured books; the body loses its newlines)
+    if _DECODE_SYMBOL and "\n" in text:
+        el["a2_lines"] = [ln.strip() for ln in text.split("\n") if ln.strip()]
+    # A2 copies the layer's characters, so it copied the Symbol face's Latin keys too: `1 mC`
+    # for 1 μC, `DS` for ΔS (PHY12L ch01). The layer runs still on `el` say which those were.
+    if _DECODE_SYMBOL:
+        text, _n = symbol_font.fix_copied_text(text, el.get("runs"))
     el["text"] = text
     el.pop("agent_terms", None)
     _add_agent_terms(el, blk)
@@ -882,11 +1637,15 @@ def _take_agent_block(el, blk):
     # sentence and "types of organisms present on earth..." opens page 4.
     if blk.get("continues_from_previous"):
         el["continues_from_previous"] = True
-    kind = _A2_KIND_TO_ROLE.get((blk.get("kind") or "").lower())
+    kind = _a2_role(blk)
     # The agent's KIND is a judgement about what the block is, which is the thing an
     # agent is for; the text layer's role is inferred from size and position. Where the
     # agent says `heading` and the heuristic said `paragraph`, the agent is right.
-    if kind and kind != el["role"] and el["role"] in ("paragraph", "list"):
+    # ...except a CHE12 box label (`Example 1.13`, `Solution`, `extract_page_layout`), which A2
+    # often calls a heading: it is a run-in label, and as a heading it opened a section over
+    # the rest of the Example (CHE12L-ch01 p026).
+    if (kind and kind != el["role"] and el["role"] in ("paragraph", "list")
+            and not (el.get("box_label") and kind == "section_heading")):
         el["role"] = kind
     # A caption set in a narrow column extracts as `side_note`, and a side_note becomes a `box`
     # node: Figure 5.12's caption on BIO11L ch05 p011 did. The agent saw a caption.
@@ -945,6 +1704,107 @@ class _Shift:
         return self._m.end(g) + self._by
 
 
+# A HINDI MARK GOES WHERE THE LAYER PRINTED IT, NOT ON THE FIRST COPY OF ITS TEXT.
+#
+# `_take_runs` places a layer run by searching the agent's text for it, helped by the words
+# printed before it. Hindi repeats its sentence endings: BIO11H-ch15 p002 sets only the `।` of
+# `(बाईकोनकेव) होती है।` (line 6) in Chanakya Bold, and the search -- the `है` it is glued to --
+# found `अधिक होती है।` on line 2, so the JSON, the MD and the page bolded the wrong danda. The
+# context-word test cannot help either: it compares `[a-z0-9]` only, which a Devanagari word
+# reduces to nothing. So for a Devanagari block the layer's own text is aligned onto the
+# agent's (difflib), and a run placed far from where its layer offset maps is moved to the
+# copy of the same text that sits there. Latin blocks never enter this (`_DEVANAGARI` gate).
+def _hi_layer_map(src_runs, text):
+    """Alignment of the layer's run text onto `text`, or None when they barely agree."""
+    lt = "".join(r.get("t") or "" for r in src_runs)
+    if not lt.strip() or not text:
+        return None
+    blocks = [b for b in difflib.SequenceMatcher(None, lt, text, autojunk=False)
+              .get_matching_blocks() if b.size]
+    if sum(b.size for b in blocks) < 0.6 * len(lt.strip()):
+        return None
+    flags = []
+    for r in src_runs:
+        flags += [{k for k in ("b", "i") if r.get(k)}] * len(r.get("t") or "")
+    t2l = {b.b + k: b.a + k for b in blocks for k in range(b.size)}
+    return {"blocks": blocks, "flags": flags, "t2l": t2l}
+
+
+def _hi_text_pos(lm, off):
+    """Where layer offset `off` falls in the agent's text (carried on from the last match)."""
+    at = None
+    for b in lm["blocks"]:
+        if b.a <= off < b.a + b.size:
+            return b.b + off - b.a
+        if b.a + b.size <= off:
+            at = b.b + b.size + (off - b.a - b.size)
+    return at
+
+
+def _hi_wordish(c):
+    return bool(c) and (c.isalnum() or "ऀ" <= c <= "ॿ")
+
+
+def _hi_relocate(found, text, lm, off, tol=15):
+    """Move `found[-1]` to the copy of its text nearest the layer's position. New end or None."""
+    at, end, flags = found[-1]
+    want = _hi_text_pos(lm, off)
+    if want is None or abs(at - want) <= tol:
+        return None
+    seg = text[at:end]
+    side = (_hi_wordish(text[at - 1:at]), _hi_wordish(text[end:end + 1]))
+    best, p = None, text.find(seg)
+    while p >= 0:
+        q = p + len(seg)
+        if (abs(p - want) <= tol and (best is None or abs(p - want) < abs(best - want))
+                and (_hi_wordish(text[p - 1:p]), _hi_wordish(text[q:q + 1])) == side
+                and not any(p < e and a < q for a, e, _f in found[:-1])):
+            best = p
+        p = text.find(seg, p + 1)
+    if best is None:
+        return None
+    found[-1] = (best, best + len(seg), flags)
+    return best + len(seg)
+
+
+def _hi_layer_plain(lm, text, at, end, key):
+    """True when the layer printed text[at:end] here (mostly aligned) and not in style `key`."""
+    pos = [lm["t2l"][k] for k in range(at, end) if k in lm["t2l"] and not text[k].isspace()]
+    want = sum(1 for ch in text[at:end] if not ch.isspace())
+    return bool(pos) and len(pos) >= 0.8 * want and not any(
+        key in lm["flags"][p] for p in pos if p < len(lm["flags"]))
+
+
+# A HINDI SCRIPT IS A PLAIN CHARACTER WITH A MARK, AS IN THE ENGLISH BOOKS. A2 reads the Hindi
+# page's `Na⁺, Ca⁺⁺, Mg⁺⁺,HCO₃,Cl⁻` and `(CO₂)` in Unicode script characters, where the English
+# A2 writes `Na+ ... HCO3–` and the layer's raised/lowered runs become sup/sub marks (BIO11L
+# p_vihQgt). The layer's runs (`+, ` sup, `3` sub, `–` sup) found nothing to land on, so
+# BIO11H-ch15 kept `⁺ ₂` in its body with no marks. `_take_runs` now places them on a plain view
+# of the agent's text (`_HI_PLAIN`, one character for one; the minus is the printed `–`), and
+# `chapter_tree.runs_to_body_marks` sets every remaining script character plain with its mark.
+# Devanagari blocks only: Latin text never enters.
+_HI_SCRIPT = {"sup": "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻", "sub": "₀₁₂₃₄₅₆₇₈₉₊₋"}
+_HI_PLAIN = str.maketrans({c: "0123456789+–"[i] for k in ("sup", "sub")
+                           for i, c in enumerate(_HI_SCRIPT[k])})
+
+
+# ...and a script run that swallowed the baseline text after it is cut back to its script. The
+# layer reads the subscript `3` of `HCO3` and the lowered `,Cl` that follows it (BIO11H-ch15
+# p002) as one sub run `3,Cl`, which marked the comma and `Cl` as subscript; the print lowers
+# only the `3`, and a comma is never inside a script mark. The digits/signs stay scripted, the
+# rest (a separator, then a letter) becomes a plain run.
+def _hi_script_runs(src_runs):
+    out = []
+    for r in src_runs:
+        m = (re.fullmatch(r"(\s*[0-9+\-–−]+)([,;]\s*[A-Za-z].*)", r.get("t") or "", re.S)
+             if r.get("script") in _HI_SCRIPT else None)
+        if m:
+            out += [dict(r, t=m.group(1)), dict(r, t=m.group(2), script=None)]
+        else:
+            out.append(r)
+    return out
+
+
 def _take_runs(el, src):
     """Rebuild `el["runs"]` over `el["text"]`, carrying `src`'s formatted runs into it.
 
@@ -964,6 +1824,17 @@ def _take_runs(el, src):
     text = el["text"]
     src_runs = src.get("runs") or [{}]
     base = src_runs[0]
+    # HINDI: `Na⁺`/`CO₂`. The layer's script runs are placed on a PLAIN view of the agent's
+    # text (`₂` read as `2`, one character for one, so every offset holds), and the runs are cut
+    # from the agent's own text; `chapter_tree.runs_to_body_marks` then sets every Unicode script
+    # character plain with its mark. `_hi_plain_scripts` matched the layer's scripts to the
+    # agent's in order and, when the agent had one the layer prints flat (BIO11H-ch14 p008
+    # `pO2`), gave `pCO₂` the next layer `2` -- `pCO2` came out plain, with no mark anywhere.
+    hi_text = None
+    if not _OLD11 and _DEVANAGARI.search(text or ""):
+        src_runs = _hi_script_runs(src_runs)
+        hi_text = text
+        text = text.translate(_HI_PLAIN)
     # THE PLAIN TEXT'S FACE IS THE ONE THE PLAIN TEXT WAS PRINTED IN, NOT THE FIRST RUN'S.
     # Every rebuilt run used to take `base`'s font, and on a paragraph that opens with a bold
     # term `base` is that term: the Genus paragraph's 474 plain characters all came back
@@ -978,7 +1849,7 @@ def _take_runs(el, src):
     plain = dict(zip(("font", "size", "color"),
                      face.most_common(1)[0][0] if face else
                      (base.get("font"), base.get("size"), base.get("color"))))
-    spans = []
+    spans, span_off = [], []
     for k, r in enumerate(src_runs):
         frag = re.sub(r"\s+", " ", r.get("t", "")).strip()
         flags = {k: True for k in ("b", "i", "sc") if r.get(k)}
@@ -1009,8 +1880,67 @@ def _take_runs(el, src):
             glued_after = (after.split()[0][:3] if after.strip() and not after[:1].isspace()
                            and not r.get("t", "")[-1:].isspace() else None)
             spans.append((frag, flags, ctx, (glued, glued_after)))
+            # where the run sits in the layer's own text (Hindi relocation, `_hi_relocate`)
+            span_off.append(len(before) + max(0, (r.get("t") or "").find(frag[:1])))
     found, cursor = [], 0      # (start, end, flags) of each formatted range in `text`
-    for frag, flags, ctx, (glued, glued_after) in spans:
+    # Devanagari blocks only: the layer aligned onto the agent's text (`_hi_layer_map`)
+    hi_map = (_hi_layer_map(src_runs, text)
+              if not _OLD11 and _DEVANAGARI.search(text) else None)
+    # CHE11O: the layer may carry `mₗ` as TWO italic runs, `m` and `l` (ch02 p028); joined,
+    # the subscript-letter rule below places them on the agent's `mₗ`
+    if _OLD11 and len(spans) > 1:
+        merged = []
+        for sp in spans:
+            if (merged and len(sp[0].strip()) == 1 and len(merged[-1][0].strip()) == 1
+                    and sp[0].strip().isalpha() and merged[-1][0].strip().isalpha()
+                    and merged[-1][1].get("i") and sp[1].get("i")
+                    # `l` only: the one case seen (mₗ); `Kₚ`, `Cₘ`, `Tₜ` in ch04-07 are
+                    # already right and must not move
+                    and (merged[-1][0].strip() + {"l": "ₗ"}.get(sp[0].strip(), "\0")) in text):
+                prev = merged[-1]
+                merged[-1] = (prev[0].strip() + sp[0].strip(), prev[1], prev[2], prev[3])
+            else:
+                merged.append(sp)
+        spans = merged
+    n_placed = 0
+    for si, (frag, flags, ctx, (glued, glued_after)) in enumerate(spans):
+        # HINDI: the run placed last time round goes where the layer printed it (`_hi_relocate`)
+        if hi_map is not None and len(found) > n_placed:
+            cursor = _hi_relocate(found, text, hi_map, span_off[si - 1]) or cursor
+        n_placed = len(found)
+        # CHE11O: A RAISED OR LOWERED SIGN IS A CHARGE, set against the character before it.
+        # The layer's `+` of `NH4+` (Problem 7.22, ch07 p031) was searched for as a lone `+`
+        # and landed on `NH₃ + H₂O`, whose `+` the agent had already written as `⁺` elsewhere
+        # (2026-11-17). Such a sign is placed only directly after a non-space; else dropped.
+        # CHE11O: AN ITALIC SYMBOL WITH A LOWERED LETTER -- the layer's `m` + `l` (sub) of `mₗ`
+        # reads `m l`, which matched the `m l` of `derived from l` (ch02 p028, 2026-11-17) and
+        # left `mₗ` upright. The agent writes the subscript letter, so `mₗ` is tried first.
+        _SUBL = {"a": "ₐ", "e": "ₑ", "h": "ₕ", "i": "ᵢ", "j": "ⱼ", "k": "ₖ", "l": "ₗ", "m": "ₘ",
+                 "n": "ₙ", "o": "ₒ", "p": "ₚ", "r": "ᵣ", "s": "ₛ", "t": "ₜ", "u": "ᵤ", "v": "ᵥ",
+                 "x": "ₓ"}
+        mm = re.fullmatch(r"([A-Za-z])\s?([a-z])", frag.strip()) if _OLD11 else None
+        if mm and mm.group(2) in _SUBL:
+            at = text.find(mm.group(1) + _SUBL[mm.group(2)], cursor)
+            if at >= 0:
+                found.append((at, at + 2, flags))
+                cursor = at + 2
+                continue
+        if _OLD11 and flags.get("script") and frag.strip() in ("+", "–", "-", "−"):
+            sign = frag.strip()
+            # ...after a letter, digit, script digit or closing bracket, and never before a
+            # digit: `(–788 kJ mol⁻¹)` is a negative number, not a charge (ch04 p007)
+            def _charge_at(i):
+                prev = text[i - 1] if i > 0 else " "
+                nxt = text[i + 1] if i + 1 < len(text) else " "
+                return ((prev.isalnum() or prev in ")]}" or prev in "₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹")
+                        and not nxt.isdigit())
+            at = text.find(sign, cursor)
+            while at >= 0 and not _charge_at(at):
+                at = text.find(sign, at + 1)
+            if at >= 0:
+                found.append((at, at + 1, flags))
+                cursor = at + 1
+            continue
         if len(frag) <= 3 and glued:
             tail = (r"(?=" + re.escape(glued_after) + ")" if glued_after and glued_after[:1].isalpha()
                     else r"(?![A-Za-z])")
@@ -1024,8 +1954,9 @@ def _take_runs(el, src):
             # `4` is glued to `NH`, which the isotope number touches.
             # A digit also matches its raised or lowered form: the layer's `10` + `9` is `10⁹`
             # in the agent's text (BIO12L ch05 p105), and ` bp` after it lost its italic.
-            gpat = "".join((f"[{c}{_SUP_DIGITS[int(c)]}{_SUB_DIGITS[int(c)]}]" if c.isdigit()
-                            else re.escape(c)) + (r"\s*" if (c.isalnum() != nx.isalnum()) else "")
+            # (`₂`.isdigit() is True but int('₂') fails -- CHE11O-ch04, 2026-11-16: ascii only)
+            gpat = "".join((f"[{c}{_SUP_DIGITS[int(c)]}{_SUB_DIGITS[int(c)]}]"
+                            if c.isdigit() and c.isascii() else re.escape(c)) + (r"\s*" if (c.isalnum() != nx.isalnum()) else "")
                            for c, nx in zip(glued, glued[1:] + glued[-1]))
             lead = r"(?<![A-Za-z])" if glued[:1].isalpha() else r"(?<![A-Za-z0-9])"
             m = next((x for x in re.finditer(
@@ -1145,7 +2076,12 @@ def _take_runs(el, src):
             def pat(w):
                 return "".join(f"[{c}{_SUB_DIGITS[int(c)]}{'⁰¹²³⁴⁵⁶⁷⁸⁹'[int(c)]}]"
                                if c.isdigit() and c.isascii() else re.escape(c) for c in w)
-            m = re.compile(r"\s+".join(pat(w) for w in frag.split()), re.I).search(text, cursor)
+            sc_pat = r"\s+".join(pat(w) for w in frag.split())
+            # A SHORT small-caps run is a word of its own: PHY12L ch01 p031's `EL` (E sub L)
+            # matched the `el` of `separately`, and the copied case printed `separatEly`.
+            if _DECODE_SYMBOL and len(frag.replace(" ", "")) <= 3:
+                sc_pat = r"(?<![A-Za-z])" + sc_pat + r"(?![A-Za-z])"
+            m = re.compile(sc_pat, re.I).search(text, cursor)
             # ...and an EARLIER case-blind match beats a later exact one: the Unit 2 biography
             # opens `KATHERINE ESAU was born` (small caps) and names `Katherine Esau` again in
             # plain text near its end. The exact search took the late one, the cursor jumped
@@ -1162,6 +2098,8 @@ def _take_runs(el, src):
             continue
         found.append((at, end, flags))
         cursor = end
+    if hi_map is not None and len(found) > n_placed:
+        _hi_relocate(found, text, hi_map, span_off[-1])
     # THE AGENT'S OWN TERMS FILL WHAT THE LAYER COULD NOT PLACE.
     #
     # The layer's runs cover only the measured element the agent block was paired with. A2
@@ -1192,11 +2130,18 @@ def _take_runs(el, src):
                 at, end = _find_flex(text, term, probe, boundary=True)
                 if at < 0:
                     break
-                if not any(at < e and a < end for a, e, _ in found):
+                # HINDI: not on a copy the layer printed right here in the plain face. A2 gives
+                # one box's terms to every paragraph cut from it, so the `सारांश` box's first
+                # paragraph got the summary's bold `ऊतक द्रव` on its plain `लसीका ऊतक द्रव`
+                # (BIO11H-ch15 p011); the bold copy is in the paragraph after.
+                if not any(at < e and a < end for a, e, _ in found) and not (
+                        hi_map is not None and _hi_layer_plain(hi_map, text, at, end, key)):
                     found.append((at, end, {key: True}))
                     break
                 probe = at + 1
     found.sort(key=lambda x: x[0])
+    if hi_text is not None and len(hi_text) == len(text):
+        text = hi_text                          # the agent's characters (see `hi_text` above)
     runs, cursor = [], 0
     for at, end, flags in found:
         if at > cursor:
@@ -1344,6 +2289,54 @@ def _named_panels_from_pdf(pdf_page, area, pw, ph):
         if not under:
             return []
         _y, t, b = max(under)
+        if _LETTER_ABOVE:
+            # CHE12: the NAME BLOCK under a structure, whole and in reading order. `(pK`, `a`,
+            # `= 4.46)` are separate pieces (italic K, subscript a), and the lowest alone named
+            # the panel `(p` (CHE12L-ch08 p025); `4-Methoxy benzoic acid` is the name's first
+            # line. A bare `(i)` / `(v)` is a marker set BESIDE a structure, not a name: such a
+            # figure (the answers to Intext 8.1, p031) stays one picture.
+            if _PANEL_LETTER.match(t.strip()) or re.fullmatch(r"\(\s*[ivx]+\s*\)", t.strip()):
+                return []
+            # a substituent printed under the ring (`OCH3`, `NO2`) is the drawing's, not the name
+            _subst = re.compile(r"(?=\S*\d|[A-Z]{2})[A-Z][A-Za-z0-9₀-₉]{0,6}")
+            blk_ = [(bb[1], bb[0], tt, bb) for tt, bb in lines
+                    if c[0] - 10 <= (bb[0] + bb[2]) / 2 <= c[2] + 10 and bb[1] >= c[3] - 2
+                    and bb[1] <= b[3] and not _subst.fullmatch(tt.strip())]
+            # ...plus the small pieces set on a name's line just beside it (`(p` before `Ka`)
+            for tt, bb in lines:
+                if any(z[3] is bb for z in blk_) or _subst.fullmatch(tt.strip()):
+                    continue
+                if any(min(bb[3], z[3][3]) - max(bb[1], z[3][1]) > 2
+                       and (abs(bb[2] - z[3][0]) < 3 or abs(z[3][2] - bb[0]) < 3) for z in blk_):
+                    blk_.append((bb[1], bb[0], tt, bb))
+            blk_.sort(key=lambda z: (z[0], z[1]))
+            rows_ = []
+            for y0, x0, tt, bb in blk_:
+                row = next((r for r in rows_ if min(bb[3], r[1]) - max(bb[1], r[0]) > 2), None)
+                if row is None:
+                    rows_.append([bb[1], bb[3], [(x0, bb[2], tt)]])
+                else:
+                    row[2].append((x0, bb[2], tt))
+                    row[0], row[1] = min(row[0], bb[1]), max(row[1], bb[3])
+            parts_ = []
+            for r in sorted(rows_, key=lambda r: r[0]):
+                seg, last = "", None
+                for x0, x1, tt in sorted(r[2]):
+                    seg += ("" if last is not None and x0 - last < 1.5 else " ") + tt
+                    last = x1
+                parts_.append(seg.strip())
+            full = re.sub(r"\s+", " ", " ".join(parts_)).strip()
+            # ROWS WITH ROW HEADERS are a table of names, not one name: `Common name` /
+            # `IUPAC name` set left of all the drawings (CHE12L-ch07 p005) -- the last row names
+            # the panel, as before
+            left = min(cl[0] for cl in clusters) - 5
+            if any(hb[2] < left and min(hb[3], b[3]) - max(hb[1], b[1]) > 2 for _ht, hb in lines):
+                full = ""
+            if blk_ and full and len(full) <= 80:
+                for _y0, _x0, _tt, bb in blk_:
+                    b = _union(b, bb)
+                names[i] = (full, b)
+                continue
         if len(t.split()) > 3 or len(t) > 30 or t.endswith("."):
             return []
         names[i] = (t, b)
@@ -1399,6 +2392,27 @@ def _panels_from_pdf(pdf_page, box, pw, ph):
     from extract_page_layout import visible_drawings
     pad = 2.0
     area = [box[0] - pad, box[1] - pad, box[2] + pad, box[3] + pad]
+    # A PANEL THAT RUNS PAST THE CAPTION. CHE12's Fig. 2.2 sets its caption at the lower left
+    # and panel (c) beside it, down to the foot; the measured box stops at the caption's top,
+    # so (c)'s beakers fell outside it, (c) took (b)'s, and the split was refused (CHE12L-ch02
+    # p002). With letters above the panels, the box grows down along the vector drawings that
+    # continue out of it; a text line below the old foot counts only beside those drawings,
+    # so the caption at the left stays out.
+    old_foot, ext_x = area[3], None
+    if _LETTER_ABOVE:
+        from extract_page_layout import visible_drawings as _vd
+        _rects = [d["rect"] for d in _vd(pdf_page)]   # read once: the loop re-scans them
+        grew = True
+        while grew:
+            grew = False
+            for r in _rects:
+                if (r.x1 - r.x0) >= 0.9 * pw or r.y1 <= area[3] or r.y0 > area[3] + 3:
+                    continue
+                if r.x1 < area[0] or r.x0 > area[2] or r.y1 - old_foot > 150:
+                    continue  # never more than 150pt past the measured foot
+                area[3] = r.y1 + pad
+                ext_x = [min(ext_x[0], r.x0), max(ext_x[1], r.x1)] if ext_x else [r.x0, r.x1]
+                grew = True
     letters = []
     # The bottom row's letters are printed UNDER its pictures and can fall just past the measured
     # box: Figure 1.9's `(c)` (BIO12L ch01 p012) sits 4pt below it, so (b) took the Commelina
@@ -1447,6 +2461,10 @@ def _panels_from_pdf(pdf_page, box, pw, ph):
             t = "".join(sp["text"] for sp in ln["spans"]).strip()
             b = list(ln["bbox"])
             if t and not _PANEL_LETTER.match(t) and _centre_in(b, area) and _inside(b, area, 0.6):
+                if _LETTER_ABOVE and re.match(r"(Fig\.|Fig(?=\s*\d+\.\d+\s*:)|Figure|Table)\s*\d", t):
+                    continue  # the caption's own line is not a panel's
+                if b[1] > old_foot and not (ext_x and b[0] >= ext_x[0] - 20):
+                    continue
                 pieces.append(b)
     # ONE EMBEDDED PICTURE PER PRINTED LETTER: each picture is its own panel. Clustering fused
     # Figure 2.4's (b) Euglena and (c) slime mould (BIO11L ch02 p015), whose image rectangles
@@ -1488,10 +2506,22 @@ def _find_panels(groups, letter_boxes):
         letters.setdefault(letter, box)
     if len(letters) < 2 or len(groups) < len(letters):
         return []
+    # CHE12: a lettered run starts at (a). `(i)` and `(v)` are roman markers set beside answer
+    # structures, and they cut Intext 8.1's six answers into two panels (CHE12L-ch08 p031).
+    if _LETTER_ABOVE and "a" not in letters:
+        return []
 
     # "Just beneath" means within 40pt: Figure 3.3's `(d)` (BIO11L ch03 p009) lies 224pt under
     # the Equisetum and, scored as "beneath" it, took (b)'s picture before (b) could.
     def under(g, lb):
+        # CHE12 (`panel_letters_above`) prints `(a)` `(b)` `(c)` at the TOP-LEFT of each panel:
+        # under-scoring gave Fig. 2.2's `(c)` the beakers of (b), which it sits beneath, and
+        # (b) was cut as a strip of wire (CHE12L-ch02 p002). There a letter claims the picture
+        # whose top-left it heads.
+        if _LETTER_ABOVE:
+            if g[0] - 45 <= lb[0] <= g[0] + 0.5 * (g[2] - g[0]) and g[1] - 25 <= lb[1] <= g[1] + 25:
+                return abs(lb[1] - g[1]) + 0.2 * abs(lb[0] - g[0])
+            return 1000 + _box_gap(g, lb)
         cx = (lb[0] + lb[2]) / 2
         if g[0] - 10 <= cx <= g[2] + 10 and g[3] - 6 <= lb[1] <= g[3] + 40:
             return abs(lb[1] - g[3])
@@ -1528,6 +2558,17 @@ def _find_panels(groups, letter_boxes):
     seeds = dict(owner)
     for i, (g, _ls) in enumerate(groups):
         if i not in owner:
+            if _LETTER_ABOVE:
+                # CHE12: a piece belongs to the letter heading its panel -- the nearest row of
+                # letters above it, the rightmost of those to its left. Nearest-seed gave (b)'s
+                # beakers to (c), whose wire sits 10pt under them (CHE12L-ch02 Fig. 2.2).
+                up = [(l, lb) for l, lb in letters.items()
+                      if lb[1] <= g[1] + 5 and lb[0] <= g[0] + 20]
+                if up:
+                    top = max(lb[1] for _l, lb in up)
+                    row = [(lb[0], l) for l, lb in up if lb[1] >= top - 30]
+                    owner[i] = max(row)[1]
+                    continue
             near = [(_box_gap(g, groups[j][0]), seeds[j]) for j in seeds]
             near += [(_box_gap(g, letters[l]), l) for l in letters]
             owner[i] = min(near)[1]
@@ -1702,11 +2743,20 @@ def raster_panel_image(doc, raster):
 
 def _vector_ink(pdf_page, area, pw, ph):
     """Boxes of the PDF's own vector drawings standing inside `area` -- measured ink."""
-    from extract_page_layout import path_rects
+    from extract_page_layout import path_rects, visible_drawings
+    from lib import hindi_layer
     out = []
     # The page's shared read (see `extract_page_layout.visible_drawings`): a second walk of
     # BIO12L ch01 p014's 1.83 million paths cost four more minutes.
-    for r in path_rects(pdf_page):
+    rects = path_rects(pdf_page)
+    # HINDI PAGES: THE PATH AS IT PRINTS, CUT BY ITS CLIP. BIO11H-ch16 p003's kidney (Figure
+    # 16.2) is a radial gradient drawn as ~100 concentric rings clipped to the kidney's outline;
+    # the outer rings' own rects ran to y 8pt and x 206pt, so the figure box took in the head
+    # band, the folio `207` and the prose column's edge, and the crop printed them. Pages with a
+    # Chanakya font only (every English book keeps the raw path rects).
+    if hindi_layer._page_has_chanakya(pdf_page):
+        rects = [d["rect"] for d in visible_drawings(pdf_page, hairlines=True)]
+    for r in rects:
         if r.width > 0.9 * pw or r.height > 0.9 * ph:
             continue
         b = [r.x0, r.y0, r.x1, r.y1]
@@ -1984,7 +3034,7 @@ def _merge_panel_runs(blocks):
         text = (nxt.get("text") or "").strip()
         letters = set(re.findall(r"\(([a-h])\)", text))
         run = blocks[i:j + 1]
-        if (j > i and re.match(r"(Figure|Fig\.)\s*\d+\.\d+", text)
+        if (j > i and re.match(r"(Figure|Fig\.|Fig(?=\s*\d+\.\d+\s*:))\s*\d+\.\d+", text)
                 and len(letters) == len(run) and all(len(b.get("bbox") or []) == 4 for b in run)):
             bs = [b["bbox"] for b in run]
             out.append({**run[0], "bbox": [min(b[0] for b in bs), min(b[1] for b in bs),
@@ -1994,6 +3044,9 @@ def _merge_panel_runs(blocks):
             out.extend(run)
         i = j + 1
     return out
+
+
+_LETTER_ABOVE = False
 
 
 def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
@@ -2027,6 +3080,13 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
     Each figure and equation element is also stamped with A2's block number, which is what
     `join_agent_special` matches A2S on; without it a page with two figures matched none.
     """
+    global _LETTER_ABOVE
+    try:
+        import book_design
+        _LETTER_ABOVE = bool(getattr(book_design.design_for(chapter.split("-ch")[0]),
+                                     "panel_letters_above", False))
+    except (KeyError, ValueError):
+        _LETTER_ABOVE = False
     stats = {"figures_merged": 0, "fragments_absorbed": 0, "labels_absorbed": 0,
              "vector_figures_built": 0, "equations_gathered": 0, "figures_dropped": 0}
     pdf = None
@@ -2036,8 +3096,7 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
         if not path:
             continue
         try:
-            with open(path, encoding="utf-8") as fh:
-                a2 = json.load(fh)
+            a2 = load_a2(path)
         except (OSError, json.JSONDecodeError):
             continue
         k = 72.0 / _A2_DPI
@@ -2066,7 +3125,10 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
         def short_text(i, area):
             e = els[i]
             t = (e.get("text") or "").strip()
+            # (a CHE12 panel label -- `Solution` beside Example 1.3's display -- is the
+            # Example's, never the equation's: gathered, it vanished, CHE12L-ch01 p005)
             if not (i not in gone and e["role"] not in _NOT_LABEL and e["role"] != "figure"
+                    and not e.get("box_label")
                     and e.get("a2_block_n") is None and t
                     and _norm(t) not in kept_text and _centre_in(e["bbox_pt"], area)):
                 return False
@@ -2082,6 +3144,14 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
             area = [raw[0] - 4, raw[1] - 4, raw[2] + 4, raw[3] + 4]
             if kind == "equation":
                 parts = [i for i in range(len(els)) if short_text(i, area)]
+                # A LINE OF PROSE IS NOT PART OF THE EQUATION under it: A2's box for PHY12L ch01
+                # p031's `E_R = ax^1/2` reached up over `at the right face is`, which was
+                # absorbed -- the display's box rose onto that line and the words left the
+                # paragraph. Three words and no `=` read as prose (unmeasured books only).
+                if not _book_design.is_measured(chapter.split("-ch")[0]):
+                    parts = [i for i in parts if not (
+                        len(re.findall(r"\b[A-Za-z]{2,}\b", els[i].get("text") or "")) >= 3
+                        and "=" not in (els[i].get("text") or ""))]
                 # A STACKED FRACTION'S GLYPHS ARE BIG, NOT HEADINGS. `rate = δP/δt` (BIO11L ch09
                 # p113) sets `P`, `t` and `δ` large, so the extractor typed them section headings
                 # and `short_text` skipped them: they became three empty sections and a loose
@@ -2286,6 +3356,44 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
                             fig, [{"bbox_pt": [fb[0], max(area[1], min(top)), fb[2], fb[3]]}],
                             page)
                         stats["tops_extended"] = stats.get("tops_extended", 0) + 1
+            # HINDI PAGES: THE DRAWING UNDER ITS OWN LABELS. BIO11H-ch19 p002's Figure 19.1 is a
+            # body silhouette (one filled path, y 120-452pt) with the gland labels set over it.
+            # The extractor's fragment stopped at 414pt and `own_ink` refuses every path that
+            # crosses a text line -- the labels included -- so the crop cut off the legs. A
+            # visible path inside A2's box that crosses only short lines inside that box (its
+            # labels), never a longer line (prose), widens the box, held inside A2's box.
+            # Chanakya pages only.
+            if pg is not None:
+                from lib import hindi_layer as _hl
+                if _hl._page_has_chanakya(pg):
+                    fb = fig["bbox_pt"]
+                    _lines = [(ln["bbox"], "".join(s["text"] for s in ln["spans"]).strip())
+                              for blk in _page_read(pg, "dict")["blocks"]
+                              for ln in blk.get("lines", [])]
+                    _hard = [bb for bb, t in _lines if t and not (
+                        len(t) <= _LABEL_MAX and _centre_in(list(bb), area))]
+                    _others = [e["bbox_pt"] for j, e in enumerate(els)
+                               if e["role"] == "figure" and e is not fig and j not in gone
+                               and j not in members]
+
+                    def _hits(b, o):
+                        return (min(b[2], o[2]) - max(b[0], o[0]) > 0.5
+                                and min(b[3], o[3]) - max(b[1], o[1]) > 0.5)
+                    grow = [b for b in _vector_ink(pg, area, pw, ph)
+                            if b[0] > 2 and b[1] > 2 and b[2] < pw - 2 and b[3] < ph - 2
+                            and not book_design.is_watermark(
+                                (b[0] / pw, b[1] / ph, b[2] / pw, b[3] / ph))
+                            and not any(_hits(b, o) for o in _hard)
+                            and not any(_centre_in(b, o) for o in _others)]
+                    if grow:
+                        # the box only grows, and never past A2's box
+                        nb = [min(fb[0], max(area[0], min(b[0] for b in grow))),
+                              min(fb[1], max(area[1], min(b[1] for b in grow))),
+                              max(fb[2], min(area[2], max(b[2] for b in grow))),
+                              max(fb[3], min(area[3], max(b[3] for b in grow)))]
+                        if any(abs(nb[k] - fb[k]) > 0.5 for k in range(4)):
+                            _set_union_geometry(fig, [{"bbox_pt": nb}], page)
+                            stats["hindi_ink_grown"] = stats.get("hindi_ink_grown", 0) + 1
             fig.pop("line_count", None)
             fig.pop("line_boxes_pt", None)
             # A label that A2 kept as a block of its own is running text, not a label -- the

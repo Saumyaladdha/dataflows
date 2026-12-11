@@ -765,3 +765,403 @@ relative-error lines (p06) drawn beside their typeset twins; equations inside Ex
 never deferred to A2S; running head without the 6pt cyan rule, folio black and bold; ◀ end
 marker shown as `⊳`; exercises 1.11-1.17 typed as headings; PAGE_OVERFLOW on 6 pages. Not
 CDN-published.
+
+## 25 · PHY12L ch01 (Electric Charges and Fields): first Class 12 Physics build (2026-10-29)
+
+The official PDF (`lephy101`, a Bullzip print of the .pmd, 44 pages, no unit pages) has a full
+text layer. The Oct 12-22 A2 reads in `steps/` line up with it page for page and all 44 pass
+`checks/A2.py` against freshly built inputs, so they were kept; the old A3 reads (block-number
+era) and work inputs are archived in `steps/_archive/PHY12L-ch01-pre20261029/`. The workflow
+then ran A2S (153), FIGP (2), A3 (33 sections), A4 with no failures. What the first build got
+wrong, and the fixes (all gated to books NOT in MEASURED_KEYS):
+
+- **Folio read off an equation.** p023 prints `q / 4πε0(r-a)^2` low beside its folio `23`; the
+  `4` (x 0.18, inside classify's margin band) won, so the page claimed to be page 4 and every
+  node of the real page 4 was filed onto sheet 023 -- the render showed p004 with only its
+  first paragraph. p011 read `1` off `1/4πε0`. `extract_page_layout`: with several bare-number
+  candidates, the folio is the one in the head/foot band nearest the outer edge.
+- **Symbol-font letters.** Greek and math signs are set in Adobe `Symbol`, whose text layer
+  stores the Latin key: `D`=Δ, `W`=Ω, `p`=π, `m`=μ, `¢`=′, `®`=→, `Ð`=∠, `^`=⊥. A2 copies the
+  layer, so the chapter said `1 mC (micro coulomb)` and Exercise 1.2 `0.4 mC` -- a value 1000x
+  wrong. `lib/symbol_font.py` + `join_agent_text`: the agent's text is aligned with the block's
+  layer runs and only characters it copied from a Symbol run are decoded (matches >= 3 chars).
+- **Running head typed as chapter title.** PHY12 sets `Physics` (20pt) and `Electric Charges` /
+  `and Fields` (15pt) Century Gothic in the grey head tab at y 0.07-0.09, over classify's
+  1.2x-body head limit: 61 `chapter_title` nodes. Each made its page a "title page", so
+  `_late_opener_art` turned every captionless figure into background art -- 33 of 35 figures
+  left the tree, and the Example-box fill painted over them. A head-band chapter title after
+  page 1 is now a running header; the two head lines join into one `header` and render as set
+  (centred, no small caps).
+
+Second round (2026-10-29/30), after the user's screenshots -- which turned out to be of a STALE
+browser download (`chapter-exact (1).html` dropped into `source_pdfs/`; now archived), but the
+live build had the same classes of defect. All gated to unmeasured books:
+
+- **Equations glued into prose.** `stitch_across_pages`' "a page ending mid-sentence continues"
+  rule took Eq. (1.1) at the top of p007 for the rest of `... is given by` -- LaTeX and number
+  lost. `collect_blocks` (physics path) marks equation blocks; they never stitch, as member or
+  host. A2S's `number` is now carried (`equation_number` -> node `eq_number`), drawn flush right
+  (`.eqno`), and written `$$ ... 	ag{1.1} $$` in the Markdown (36 numbered displays).
+- **Displays at 6pt.** Their `print_size_pt` was the layer's smallest span (a subscript); physics
+  displays are set at 9.5pt in an Example panel, 10.5pt in running text.
+- **Layer twins and crumbs of equations** (`F = 9 x 109 N` under the typeset line; `0 4` from
+  `4πε0`, whose tint covered a fraction and which opened the `(ii)` list as an item):
+  `_drop_equation_layer_twins` after the special join. NB it first shipped under the name of
+  the existing tree-level `_drop_equation_twins`, was shadowed, and never ran -- check names.
+- **Equation text in the JSON** was half-flattened LaTeX (`1/4 π arepsilon_0 racq_1...`):
+  `lib/latex_plain.py` turns a display into runs (`F = k |q₁ q₂|/r²`, real sub/sup runs).
+- **Symbol decode false hit**: a prose run labelled Symbol by an upstream merge decoded `Net flux
+  through the cube` to Greek; a Symbol run with three Latin letters in a row is prose.
+- **EXAMPLE side labels** are sideways lines (`dir` (0,±1)); read as text, p006's two became one
+  11pt-wide paragraph. Extracted as `page_furniture` `side label` (text, rotate, style) and drawn
+  rotated on the strip.
+- **Bullets**: the remarks' Symbol `·` hangs outside the block; an unordered list with no marker
+  of its own gets `marker: •` (exactly the 3 PDF bullets).
+- **Points to Ponder rows 6mm / 2.96mm apart**: list pitch from box/line_count is replaced by the
+  measured `line_pitch_pt` when it strays >20-25%.
+- **Summary displays printed flat**: the grouped-box path now typesets members with LaTeX.
+- **p040 table cut short**: the layer table box stopped at 436pt, the print runs to 494pt; its
+  last rows stayed loose and the Ponder list (holding a stray `positive charge` cell) was drawn
+  over it. `_fit_tables_to_agent_box` takes A2's table box (px x 0.36), drops layer rows inside
+  it and trims other blocks' lines inside it.
+- **Opener**: `Chapter One` (spelled) + a 2-line title in one layer element; `_restore_title_lines`
+  splits spelled labels too, each piece at its own printed size (30pt / 48pt), no panel fill;
+  `chapter_title_of` skips spelled labels (else the folder would be renamed `chapter-one`).
+
+Biology regression: BIO12L-ch01 built with and without these changes (scratch, outside data/):
+tree, pages and Markdown identical.
+
+Still open: figures carry no `Figure 1.N` number/caption (FIGURE_UNNAMED, 32); the opener's two
+small squares; Coulomb's vertical name strip (p007); hats/primes in A2 prose (`ˆr 21`); p020's
+inline `r₁²ΔΩ`; exercise numbers cyan and run-in; PAGE_OVERFLOW (estimate) on 6 pages.
+
+Third round (2026-10-30), after the user's "the numbers, symbols and mathematical expressions are
+inconsistent" review. ROOT CAUSE: A2 copies inline maths from the text layer, which flattens it
+(`9 × 109 Nm2 C2` for 9 × 10⁹ N m²/C², `( 3 /2) l` for (√3/2) l, Example 1.5's force lines
+scrambled). Code cannot recover what was never read, so the existing step **A2N (notation fixer)**
+was run on all 44 pages (`run_step.py A2N --list --chapters <ID>` builds the inputs; 11 agents x 4
+pages) and `join_agent_text._with_a2n` now lays A2N's `corrected_text` over A2's blocks by `n`
+(unmeasured books; NFC-normalised, since an agent wrote the OHM SIGN for Ω to pass its check).
+**Run A2N on every physics chapter, after A2, before the build.** Known check limits: `checks/A2N`
+reads ρ as "rho" and Ω as "omega", and tokens like `cosq`/`EDS`/`2prl` as words, so those Greek
+restorations are refused -- the Symbol decode (`lib/symbol_font`) repairs them in the build.
+Unicode has no subscript capitals: E_A, F_G, q_A, r_1P stay flat.
+
+Also this round: displays flush left; the p040 units table drawn from its CDN crop (physics tables
+with or without a caption); exercise numbers bold black in a 28pt hanging column
+(`question_ink`/`question_hang_pt` in the PHY12 design); sub-parts run on where the PDF prints the
+first `(a)` after other words on its line (`_mark_runin_from_pdf`); a figure between questions
+splits the exercise group (p043); short small-caps runs land on word boundaries (`separatEly`);
+a page-level Symbol decode for agent text split across elements; prose-like lines no longer
+gathered into equations; prose boxes clipped at displays; displays sitting on a prose line moved
+under it; display rows at a paragraph's ends skipped in line matching; Greek folded to its Symbol
+key in line matching (161 -> 182 of 219 paragraphs placed at the book's line breaks).
+A2N follow-up: the overlay must be applied AFTER A2's blocks are matched to layer elements (laid
+over first, `q₁` vs the layer's `q1` shifted p012's pairing and dropped a whole sentence), and
+mapped by character alignment onto split elements (`_map_span`). A2S read p018-b10 one line low
+(retry1 restored E_A = E₁A + E₂A = 7.2 × 10⁴ N C⁻¹). Figure crops are trimmed off prose lines
+the figure's box was grown over (p043, `cut_figures`, unmeasured books). Equation numbers sit at
+the column's right edge, not the gathered formula's (p022: (1.11) was printed over `ΔS cos θ`).
+Biology BIO12L-ch01 rebuilt with/without all of this: JSON, MD, exact HTML and 65 crops identical.
+p013 (Example 1.5/1.6): lines of words with stacked fractions (`Force F₁ on Q ... = 3/(4πε₀) Qq/l²
+along AO`) must be A2 `equation` blocks (needs_special) so A2S transcribes the whole line as LaTeX
+with \text{}; read as prose they were scrambled. A2 retry1 also cleared a wrong
+first_block_continues_from_previous (only the Example BOX continued; the paragraph did not), which
+had glued `Thus,` and the F₂ line onto p012's paragraph. A retry renumbers blocks: archive that
+page's A2N/A2S outputs and re-run them, and write the A2 status with run `retry1`. Multi-line
+displays that are mostly words are set flush left (`\begin{array}{l}`), not aligned on `=`.
+JSON vs exact HTML (2026-10-30): every JSON word/number/image/equation is on the page it names, and
+the page shows nothing the JSON lacks (furniture and numbering fields counted) -- 44/44 both ways;
+checker mutation-tested.
+
+## 26 · CHE11L ch01 (Some Basic Concepts of Chemistry): first chemistry build (2026-11-06/07)
+
+The user reviewed the first build by screenshot (17 pages) and asked that none of these mismatches recur in later chapters.
+
+- **chapter-exact.html is set from the print** (`code/render_print.py`, design flag `print_render`, CHE11). Rebuilding the page from the tree kept producing pages that were not the book: crushed or overflowing displays, Table 1.2 as fragments, exercise parts at guessed indents, the vector-outlined `Objectives` heading and the gradient grounds missing. Now each page is its **ground** (the page with text removed and watermark stripped, `render_print.grounds`, page art with a CDN link) plus **live SVG text**, every glyph at its printed x and baseline, in its size, face and colour. Two text-layer traps are handled. InDesign **All Caps** is read from the embedded font's cmap (the layer stores `chemistry` for CHEMISTRY). The **fi ligature** is split across its glyph (the layer gives `i` gid -1). MathType's built-up bracket pieces stay in the ground. Symbol and MathC private-use codes are decoded, but a glyph PyMuPDF already mapped is kept (`×`, not `⋅`).
+- **JSON/MD are checked word by word against the print**: `code/check_words_vs_print.py <chapter_dir>`. What is left after a clean build is tokenizer noise (letter-spaced lines, exponents, the imprint). Read the missing list for real words.
+- Chemistry-only build rules added. All are gated (CHE book id, `_CHEM`, or design attributes `head_cut_frac`, `gutter_split`, `caps_topic_headings`, `tab_headings`, `qr_opener_only`, `print_render`), so Biology and Physics outputs cannot move:
+  - The head band is 0.08, not 0.11. The book's gutter splits the columns when MathType fragments hide it.
+  - Column continuations are claimed across a figure or panel. A box break never falls inside a word, and a page break is re-anchored on the next page's A2 opening words.
+  - The `EXERCISES` tab and the green side bars are decor. A run of exercises that opens with the previous question's tail is split. A part printed overleaf is its own part, and question numbers merge with their text.
+  - A display's layer fragments in its A2 box join it. When the equation split can't re-match the text, row text comes from the measured lines (p014's `or 1 day/24 h` was lost). Prose repeated by the display beneath it is dropped.
+  - Caption fixes: a caption cut short is completed from A2S, and a caption's raised ⁺/⁻ are restored.
+  - Table fixes:
+    - A table read by A2 row by row takes those rows as its grid (Table 1.2).
+    - A spanning header the grid lost becomes the first row (`Measurements/g`).
+    - Mass-number superscripts (¹²C) and Symbol glyphs A2 dropped (ΔV) are restored.
+  - In `latex_plain`, with `tables=True`, the array spec and rules, `\[4pt]`, and reaction arrows (`⇌ (heat / cool)`) are plain text.
+  - A QR code exists only on the opener: a square margin portrait (Gay Lussac) is a figure.
+- **Agent re-reads that were needed** (now traps in `.claude/workflows/ncert-chapter-pipeline-a2n.js`):
+  - A2S: transcribe every row of a multi-row display; p019 stopped before the 34.73% row.
+  - A2S: transcribe a whole scheme line; p020 gave only `mass`.
+  - A2N: rewrite a scrambled inline stacked fraction with its tokens reordered (`( 2 54 1 . cm in` → `(2.54 cm / 1 in`).
+- Headless Edge 156 prints nothing on this machine. `compare_render.print_html` tries each browser with a private profile, and Chrome works.
+- **Pictures must be draggable in the print-rendered HTML** (user, 2026-11-07). On a print-rendered sheet every picture is part of the ground, which ignores the mouse, so nothing could be dragged or copied. `render_print._pictures` now lays each figure's own CDN crop (panels one by one, plus the QR code) over its `image_bbox` as an invisible `img.pic`. The sheet stays pixel-identical; drag, "Copy image" and "Open image in new tab" give that one picture. Tables, ornaments and nodes without `image_bbox` are not overlaid, and the overlays are hidden in print.
+
+## 27 · CHE11L ch02 (Structure of Atom) and ch03 (Classification of Elements): the second and third chemistry builds (2026-11-07)
+All rules are gated to chemistry (`_CHEM`, the CHE book id, or CHE11 design attributes) unless noted.
+- **Sheet height varies by chapter.** ch01 is 746.7/764.7pt, ch02 and ch03 are 784.5pt, and the extra height sits at the TOP. The head cut is `head_cut_from_bottom_pt=702` (`extract_page_layout._head_cut`). With the 0.08 fraction, ch02's `structure of atom 37` went into paragraphs at 12 page joins and no page got a folio.
+- **Ch01 user fixes.** A plain-face `Fig. 1.6 helps to visualise...` is prose; a caption's label is set bold or italic (`caption_label_set`). A picture inside a display equation is part of it (`equation_art_inline`, `_drop_equation_art`).
+- **Passages break when the tree changes after A3.** Fingerprints move and passages silently detach. Two causes:
+  - `tree_passages` matched identical fingerprints (`Solution`, uncaptioned tables) to the first node in the chapter. It now uses each node once, chapter-wide, in numeric section order.
+  - `chapter_steps.py check/list A3` regenerates every A3 input, and `check` renames failing outputs to `.failed`. Never run them by hand mid-chapter. Re-run the workflow instead.
+  Also, `_structure_status` wrote the invalid status `pending`; it now writes `stale`.
+- **Problem boxes.** A2 reads `Problem 2.6\n...\nSolution ...` as one box, while the layer splits every line. `_align` now keys a CHE box by its first line, as numbered questions are. The first version applied to every CHE block and fused Exercise 3.31's (a)–(f), so it is limited to boxes.
+- **Cross-column continuations** (`_claim_absorbed`) must start where the last claimed piece's text ends (`_continues_at`). Matching anywhere in the block let `From Fig. 3.6(a) ... the first ionization enthalpy` claim Problem 3.6's question. A continuation cut keeps an opening `(` with its word (`(iii)`).
+- **Lost blocks.** An A2 block attached to no element, whose words or opening the page no longer holds, is put back by `_rescue_lost_blocks`:
+  - It replaces the layer's mangled copy, if one survives.
+  - It keeps its own spacing, so a chart such as p027's `0   1  2` does not close up.
+  - It is skipped by the Symbol decoder, which turned `½ mv²` into `½ μϖ²`.
+  Examples: ch02 p022 `Solution / Since K.E. = ½ mv²`, p027's l-value chart, p035's `(i) sᵃ pᵇdᶜ ...... notation`.
+- **`unsure` is never printed.** An A2S read whose latex or text is `unsure` is skipped (`join_agent_special`). Five Oct-22 ch02 reads printed the word `unsure` into the MD.
+- **Displays read from a misplaced box.** A2's box for (2.11) sat on blank space. A wordless layer piece near a display, in its column, whose every letter and digit the display (with its number) holds, is dropped (`_drop_equation_layer_twins`).
+- **Headings.** A tracked heading (`A N D T Y P E S`) loses its word gaps. `_titles_from_a2` takes the spacing from the A2 or A2S read when every character matches, and title marks are remapped (the mismatch was the ch03 to_markdown crash).
+- **Table cells.** Inline LaTeX in a cell (`$\Delta H_1$`) becomes `∆H₁` (`cell_math`), using U+2206 as the book prints it.
+- **A2N check.** Restoring script letters (`sa pbdc` → `sᵃ pᵇdᶜ`) is not a dropped word; the check compares again with the scripts unmapped.
+- **Agent retries needed** (each one `retry1` with `previous_attempt_failed`):
+  - A2S p015-b12: the display's last row `= 517 nm` was missing.
+  - A2S p013-b6, p018-b12, p020-b10: misplaced boxes, answered `unsure`.
+  - A2 p042 and p043: inline-formula prose (`H₂⁺, H₂ and O₂⁺`, Exercise 2.41's nuclides) was deferred as an equation. A2S rightly found no display.
+  - A2N p035: `sa pbdc` was left unfixed.
+- **Resuming a workflow replays cached build results.** Bump the `-jN` job suffix, or start a fresh run.
+
+## 28 · CHE11L ch04–ch09 (2026-11-07)
+- **Source PDFs differ.** ncert.nic.in's kech104/106/108 have broken Identity-H ToUnicode maps (ch08 51% garbled: `VWXG\LQJ` = studying, a code-minus-29 glyph order). The user's attached copies of ch06–09 are clean; use them. For ch04, `code/fix_pdf_tounicode.py` rebuilds the maps from other embedded copies of the same font (23% down to 0.1%).
+- **Duplicate pictures from the layer** (`_drop_layer_dupe_figures`). An uncaptioned figure that no page read listed goes when either:
+  - 80% of the whole words inside its box are already in the chapter text; or
+  - it holds no words, and a page read covers 40% of it, or it is a one-to-two-line strip.
+  All 19 such crops across ch02–ch09, each looked at, were displays, tables or text set as images, the EXERCISES tab, tint bands, or second crops of a listed figure.
+- **Stacked LaTeX** (`\underset`, `\overset`, `\stackrel`) leaked as `overset+1H` (ch07's oxidation numbers, ch08/09 structures). `latex_plain` now gives `H (+1)`. Inline `$…$` in CHE bodies and captions goes through `cell_math` (letters plus script marks).
+- **A caption cut off mid-line** (Table 7.1's subtitle) is completed from the A2 block it stops inside (`_caption_from_a2`, sub- and superscript digits folded).
+- **A restored A2 block always gets a box.** A page's first block had none, and ch08's build crashed on KeyError 'bbox'.
+- **Acceptance checks now also scan the MD** for leaked LaTeX command names, `$…$`, `unsure` lines and stray `![](…)` pictures, and inspect every uncaptioned layer figure by eye.
+- **A long running head with its folio** (`organic chemistry – some basic principles and techniques 257`, 60 characters) was over classify's 60-character head limit, so it was typed a paragraph. Its title split off as a side note into the text 19 times, and every recto lost its folio. With `caption_label_set`, a head-band line that is a title plus a folio is the running head.
+- **A caption in the next column, delivered as the tail of a paragraph block** (ch08 p025 `Fig.8.7 Different types of fractionating columns.` inside the left column's block, because the rows share baselines) is split off as a `figure_caption` (`_split_column_tail_captions`). The condition: its lines lie wholly right of the block's others, they are the text's tail, and they open with a bold `Fig. N.M`.
+- **A caption-only node belongs to the picture over it** (`_fix_chem_figure_captions` rule 3). A2S left the caption line out of its read of ch08's apparatus figures (8.5, 8.8, 8.11, 8.12, 8.15, 8.17) and the named structures on p010/p020. The caption became its own "figure", cropped from the caption's own lines, and the real picture went out uncaptioned: each figure twice in the MD.
+- **An unnumbered caption only A2 read** (ch09 p025, the Kekulé portrait's name and dates, which the layer took into the figure box as labels) goes to the uncaptioned figure A2 listed next to it (`_captions_from_a2_blocks`).
+- **A table's sideways labels are the table's.** Table 7.1's `Increasing strength of oxidising/reducing agent` was only page furniture. They are now `side_labels` on the table node and lines under the grid in the MD (`_attach_table_side_labels`).
+- **A crop edge never slices a text line** (cut_figures, `caption_label_set`). A line straddling the top or bottom edge with its centre outside the box moves the edge clear of it. The prose-band rule, a line running past the box's sides along its top or bottom, now applies to CHE11 too. Seen on ch09 p025/p026 and ch08 p003/p020/p021.
+- **More LaTeX.**
+  - `\substack{a\b}` becomes `a b`.
+  - `\downarrow`, `\longleftrightarrow` and friends become arrows (Chemistry only).
+  - `\diagup`/`\diagdown` and rows of bond lines only (`; | | ;`) are drawing and are dropped.
+  - A branch under its bond, `\underset{\substack{|\ Br}}{C}`, is `C (Br)`; a double bond `||` to O is `C (=O)`.
+- **Any tree-text change detaches A3 passages** (ch09: 7 equation paragraphs after the `\substack` change). Re-run the workflow so A3 re-dispatches.
+- **An estimated box is measured** (`_measure_estimated_boxes`). A restored A2 block's box is a strip under the element before it. ch04 p026's `(ii) Formation of SF6` came after a 20-line paragraph, so its box ran off the page (y 0.90–1.01). The text-layer line that opens the node's text gives the real box.
+- **Crops, final CHE11 rules** (`cut_figures`, gated by `caption_label_set`):
+  1. An edge moved off a text line goes back out to the figure's own vector strokes, which start inside its box. ch08 p020's `I`/`II` labels are strokes down to y 695.4, under a prose line whose box starts at 694.
+  2. Short lines (`butane are:`) are cut off like prose.
+  3. A narrow margin bar running well past the box (the exercises' green bar, ch09 p032 and ch08 p038) moves that side edge clear.
+  4. Text rows the box opens with, which the page's text already holds (`Problem 8.10 / Write the structural formula of: …`, ch09 Problems 9.1 and 9.7), are trimmed off the top. Trimming stops after a `Solution` row, and at a row with drawn ink beside it (ch08 p015's `NH2`).
+  Each changed crop was checked by eye, live against new (`<scratchpad>/crop_diff.py`).
+- **More LaTeX:** `\curvearrowright` → ↷; `\ddot{Y}` → Ÿ (a lone pair). Chemistry only.
+- **Crop rules, tightened after the live-vs-new review** (2026-11-08):
+  - Only a PROSE line moves a crop's SIDE edge. ch04 p005's own `O:` stood right of A2S's narrow box, and the side cut halved [O N O]⁻.
+  - An edge follows the figure's strokes at most 3pt. A tall stroke pulled ch07 Fig 7.1's top back over `Reaction (7.15) may be rewritten as :`.
+- **Tried and reverted: snapping table crops to their ruled grid.** It lost header rows (Tables 2.3, 2.4, 3.1, 3.4, 3.5, 3.9), because the header fill isn't connected to the body rules. Two table pictures are still wrong from A2S's boxes:
+  - ch03 Table 3.6(b): cut at the right.
+  - ch06 Table 6.5: shows eq. (6.13) and one header row.
+  Both grids are complete in JSON/MD. Fix those boxes with an A2S retry, not a geometry rule.
+- **More crop refinements:**
+  - A margin bar must run ALONG the box (overlapping half its height). A stroke elsewhere in the column cut ch04 p005's [O N O]⁻.
+  - The slice rules apply to pictures only. A table's crop holds its own text, and ch03 Table 3.6(b) lost its header row.
+  - A body sentence (5+ words that the page's text holds) inside a figure box is made transparent rather than cut. ch07 Fig 7.1's box takes in `Reaction (7.15) may be rewritten as :` on the row of a figure label.
+- **Open:** ch06 Table 6.4's picture is also a wrong region from A2S (it carries a pink box and the 6.4 heading). Same remedy as Tables 3.6(b) and 6.5: an A2S retry.
+- **A table stands in A2's box** (`join_agent_special._che_table_at`, CHE only). A2's table boxes match the good tables at IoU 0.8–0.96. The layer element the cover vote picked did not, and gave these:
+  - a caption strip as the table's picture (Tables 4.1, 5.2, 6.9, 9.1);
+  - a box over two tables (3.6(a), 3.8(a), 8.2);
+  - a box across both columns (6.5, whose grid was garbage from eq. (6.13));
+  - a left-column paragraph merged into Table 6.2 by the cell-word fallback;
+  - no table at all for 6 reads (Table 4.7, the ICE tables on ch06 p013/p016, ch09 p004/p013).
+
+  Now, when the matched element's IoU with A2's box is below 0.6, the table is placed as follows:
+  1. The caption element printed just over the box carries the grid. Its line joins the box when it is the grid's width.
+  2. Otherwise a new element is set in A2's box.
+  3. The layer's lines of the grid inside the box are absorbed: either every word is a cell word (script digits folded, `H₂O` = `H2O`), or it is a fragment of 4 words or fewer lying wholly inside.
+
+  Prose is never absorbed. ch06 p016's block held `Let x mol per litre of PCl5 be dissociated`, and the first version dropped it.
+- **Reading order around a full-width table (CHE11).** A2's block numbers read column by column past a full-width table or figure at 5 of 6 such places in ch02–ch09. `_two_column_order` cut the page into bands instead. On ch03 p002 that glued `relationship, referred to as the Law of Triads …`, left column below Table 3.1, to the right column's `The Periodic Law …`. For Chemistry, the order whose text keeps A2's numbering (fewest inversions) now wins.
+- **Removed duplicates are not losses.** When a grid's layer lines are absorbed, sentences printed in a table cell are no longer also printed as paragraphs. Table 4.8's `Reason for the shape acquired` column printed twice before. The lost-word check reports them as missing; check that they are in the grid.
+- **A caption element that took the header's first words** (`Table 3.1 Dobereiner's Triads Element Atomic`) drops a tail of 2+ words that opens the header.
+- **A caption that ran into the header** loses the header's words (`_strip_header_tail`, every CHE table): `… Atomic Hydrogen Series`, `… of Elements Digit`, `… (at 298K) Ionization Constant, Ka`, `… at 298 K Base Kb`. Trailing words made only of header words (2+ letters, or a whole squashed cell such as `Kb`) are cut, and 4 words always stay.
+  Still open:
+  - Table 3.5's fused header text (`IUPAC nomenclatureName according to …`).
+  - Table 8.1's caption, merged with the body line `… can also be classified on the basis of functional groups …`. Trimming it would drop that text.
+- **Moved figures keep their order** (`_move_figures_to_first_mention`, CHE). `… shown in Table 4.2. … given in Table 4.3.` moved both tables behind one paragraph, each straight after it, so 4.3 came before 4.2. Figs 4.10/4.11 and 4.13/4.14 swapped the same way. A moved item now follows the items already moved there. Check: every chapter's `**Table N.M` / `***Fig. N.M` sequence is ascending.
+- **A drawing's own label is kept** (cut_figures `_own_label`, CHE11). ch06 p033's `Acid strength increases` straddled A2S's box bottom. The slice rule dropped it, so the diagram lost its label. A short line (5 words or fewer) within the drawing's width that the page's text does not hold, and that A2 does not list as a caption, widens the edge to take it in, up to 20pt. Kekulé's name is an A2 caption, so it stays out.
+- **Table caption header tails:** script letters are folded (`Kₐ` = `Ka`), and each piece of a header cell is matched squashed (Table 6.6's `Ionization Constant, Ka`).
+- **Own-label rule, final form:** "held by page text" means the same whole LINE printed elsewhere, outside every figure. A phrase inside a sentence (`… the acid strength increases. For example,`) does not count, and neither does the label's own element. A line that is part of a longer paragraph block standing on it is prose, not a label (`the reaction (Fig. 6.7) :`). `_page_text` itself stays the page's full text: removing text inside figure boxes from it brought back the Problem 8.10/9.1/9.7 question text and Fig 7.1's sentence.
+- **crop_diff pairs nodes by id.** The book's two tables numbered 9.2 trade ids between builds. Their "swapped" crops are identical pictures.
+- **What a crop may leave out as "already printed"** is text A2 READ, standing AT that row (`_a2_holds`). It is not any text on the page. ch06 p033's second diagram label `Electronegativity of A increases` is a layer fragment that echoes the paragraph beside it. Trimmed as text, it was lost from every output. The Problem 8.10/9.1/9.7 question rows and Fig 7.1's `Reaction (7.15) …` are A2 paragraphs at their own rows, and stay trimmed or blanked.
+- **A caption that runs past A2's stops where A2's does** (`_caption_cut_to_a2`, CHE), when the rest is printed elsewhere:
+  - Table 8.1 took the paragraph beside it (`Organic compounds can also be classified …`). That sentence is printed as its own paragraph, so nothing is lost.
+  - Table 3.5 took its own header fused (`IUPAC nomenclatureName according to …`). Split at the fusions, every tail word is a header word.
+
+  Dry-run over ch02–ch09: only Tables 3.1, 3.5 and 8.1 change.
+- **JSON vs exact HTML** (`code/check_json_vs_html.py <cdir> [--detail]`, every chapter). The exact HTML is the print; the JSON is the tree. Per page the check compares:
+  - words printed (outside figures, head and foot) against the JSON nodes nearby, by word and by squashed text;
+  - the overlaid figure pictures against the JSON's figures;
+  - each caption's words against the page.
+
+  Found 2026-11-10:
+  - **ch04's HTML text had no word spaces.** kech104 positions words without space glyphs, so the selected text read `forexample`. `render_print._segments` now puts an invisible space at a word-sized gap (> 0.2 × size) between inked glyphs.
+  - **LaTeX names left as words in the JSON:** `ominus` (ΔfH⊖, 92 times in ch05), `oplus`, `rparen`, `triangle` (the heat Δ over an arrow), `bigcirc`, `multicolumn`, `chemfig`. `latex_plain` maps them for Chemistry (⊖ ⊕ ) Δ ⌬, the cell text, ⌬ for a six-ring). `code/check_latex_leaks.py` scans every chapter.
+
+  Expected differences, not defects:
+  - the QR code (HTML-only picture);
+  - tables printed as pictures (their JSON grid words are not live text in the HTML).
+- **An unread crop over a read picture gives it its caption** (`_fix_chem_figure_captions` rule 4). Found by the JSON-vs-HTML picture check: ch04 Fig 4.8's caption sat on a layer crop spanning both columns (half of Fig 4.7 plus the curve). A2's crop of the curve was uncaptioned, and the exact HTML could not overlay it, one picture per place. Dry-run over ch02–ch09: only this figure changes.
+- **Bracket pieces in mixed runs** (`render_print.grounds` / `_runs`, 2026-11-11, user report on ch02 eq. 2.13–2.21). MathType sets a tall bracket's pieces (⎛⎜⎝ ⎞⎟⎠) in the same Symbol run as `=`, `−`, `×`. Only all-piece runs were kept in the ground. Mixed runs were removed whole, and their pieces were then drawn as live text in a substitute face, as thin stretched strokes cutting the fraction.
+  - The live text now never sets a piece.
+  - The ground puts each piece back from the printed render. The window is widened 1.5–2pt, because the curve runs past the glyph box, and other glyphs' boxes in it are excluded.
+
+  Affected: ch02 p019–023, ch05 p026, ch06 p010/p039. ch01, ch03, ch04, ch07, ch08 and ch09 have none.
+- **Fonts' own private codes, read from the print** (2026-11-12, user: "its H power ⊖ and not 0").
+  - **HTML** (`render_print._FONT_PRIV`): MathB 0x30/0x56 is ⊖ (207 times; it printed `0`), Webdings 0x79 is ⊖, MathB 0x78/0x79 are `|`/`‖` bonds, MathB 0xC4 is ≃, EuclidMathOne 0xC7, MathC 0x6C and WP-MathA 0x20 are ⇌, Wingdings 0xE0 and Wingdings3 0x67 are →. Adobe's private piece codes U+F8E5–F8FE are pieces, so they stay in the ground (ch05's `vaporisation` arrow, ch06's square brackets, ch08's bonds). Bookman glyphs 308/311 are α/σ (ch04's MO lines printed `�`).
+  - **JSON** (`_decode_layer_glyphs`): layer text carried Symbol and MathB codes. They are decoded, with bracket pieces read as one bracket, extenders as bond `–`/`|` or dropped as an arrow's shaft, and marks remapped.
+  - **Scrambled layer formulas** (`_repair_scrambled_layer_formulas`): an empty `( )` beside a loose `g` is taken from A2's line, formula span only. Fixed `Cl(g) + e⁻¹(g) → Cl⁻(g)` (ch05), `H₂(g) → 2H(g)` (ch05) and the Fig. 6.4 caption (ch06).
+- **Pure piece runs are put back too.** A run of only pieces was kept in the ground, but a neighbouring run's redaction box overlapped it and took it out: ch06 p020's [CH4(g)][H2O(g)] square brackets printed as `▯` (user, 2026-11-12). Every piece, in a pure or a mixed run, is copied back from the printed render.
+- **Check every font mapping by ink.** WP-MathA's 0x20 (taken for ⇌) has no ink: it is a real space, and the ⇌ beside it is drawn art. Mapped, it would draw ⇌ twice. A mapped code must show ink in its own box that goes away when the text is removed.
+- **A chapter-wide glyph map** (`render_print._doc_glyph_maps`, user report on ch08, 2026-11-12). On ch08 p021 and nine other pages the text layer named capital glyphs by lower-case letters: `r esonance e ffect`, `s olution` and `structural` for STRUCTURAL. Those pages' font subsets had no cmap, so the page map was empty. The lower-case letter is also narrower than the printed capital and left a gap. The same font's gids are mapped on other pages (InDesign keeps the original glyph ids), so a page without its own map uses the chapter's. Only ch08 changes (10 pages, all checked against the print). The JSON was already right (A2 read `Resonance Effect`, `Solution`).
+
+## 29 · Hindi books (edition H) (2026-12-10)
+First chapter: BIO11H-ch15 (शरीर द्रव तथा परिसंचरण), twin of BIO11L-ch15. **Every Hindi rule is gated on Devanagari text or a Chanakya font**, so English, Chemistry and Physics books stay byte-identical. Keep new rules gated the same way, and regression-check BIO11L only against copies built outside `data/`. Line numbers drift; the pointers below are function names.
+
+### Identity
+- **Book id `BIO11H-chNN`.** The edition letter `H` (`book_design.parse_book_id` takes L/O/M/H) means the latest edition, in Hindi. `build_chapter_json.py` sets `EDITION_WORD["H"]="new"`, `EDITION_NAME["H"]="latest"` and `BOOK_LANG["H"]="HI"`; `run_chapter.py --lang` defaults from `BOOK_LANG`. Never fall back from H to L or back: that puts the English text in the Hindi chapter.
+- **Source and register.** The PDF is `source_pdfs/new/class_NN/<subject>_hindi/Chapter_N.pdf`, read straight from that folder (`chapter_steps.py`, `step_plugins` source-PDF lookup, `extract_ncert_figures.py`). The `register/books.csv` row is `BIO11H,Biology_hindi,11,Hindi,latest,,2026-27,…`.
+- **Output folder** (`chapter_out_dir`): `data/new_ncert/class_NN/<subject>_hindi/chNN_<ENGLISH slug>/`. A Hindi title slugs to nothing, so the folder takes the English twin's folder slug, or `_ENGLISH_SLUG` if there is none.
+- **Node ids.** `doc["book"]` is `BIO11` (no letter); `doc["book_id"]` is `BIO11H`. `chapter_tree.stable_id` hashes (book without the edition letter, chapter, tree path), so a PYQ mapped once serves both languages. That holds **only if the Hindi tree has the same shape**. Mid-build ch15 shared 20 of 64 ids (a duplicate title node and missing summary/exercises nodes shifted the paths); after the fixes below it shares 75 of its 78 ids with the twin's 77. After every build, diff the twins' id sets.
+- **Rows** (`export_rows.py`):
+  - PK is `CH#BIO11-NN#HI`.
+  - `_slug` keeps Devanagari for any non-EN lang. The ASCII rule had put 36 of 40 terms on the one key `TERM#`. Duplicate slugs get `-2`, `-3`.
+  - The term `list_key` is `TERM#HI#<slug>` (English keeps `TERM#<slug>`). Pairs are `PAIR#BIO11#HI`: Hindi pairs only with Hindi.
+  - `subtopic_key` is `BIO11-CH15-HI` (the `-<lang>` suffix for any non-EN lang), so Hindi subtopic rows never land on the English list's key.
+  - The STYLE key is `BIO11H`. It must be its own: `BIO11H` sorts before `BIO11L`, so a shared key would publish the Hindi page as the English style.
+- **A3/A4** (`structure_inputs`):
+  - `norm` (the passage fingerprint) keeps Devanagari after NFC with ZWJ/ZWNJ dropped; the a-z0-9 rule gave 14 of 39 paragraphs the one fingerprint `para|`. Latin strings take the old rule.
+  - The A4 list is the Hindi chapter's own, `a4_book` → `BIO11H-CH15` (also used by `join_agent_structure`). Keyed by `doc["book"]`, it read and overwrote the English `BIO11-CH15`: the first ch15 JSON carried 13 English subtopics.
+  - The inputs carry `A3_HINDI` / `A4_HINDI` (`language: "hi"` + a note): a sentence ends on `।`; subtopic names are the book's printed Hindi, never a translation. The A4 input also lists `_latin_words` (Latin words the chapter prints).
+  - `checks/A4.py _hindi` (runs only on `language: "hi"`): every name has Devanagari and no Latin word outside `_latin_words`; `from_heading` is a heading of the input; every input passage is covered by a known id.
+- **CDN folder `ncert/<reprint>/BIO11H/chNN`** (`cdn_publish.publish`, `upload_assets`). The crop names and node ids are the same as the English twin's, so the book id in the folder is all that keeps the keys apart. `publish` therefore refuses a JSON whose `book_id`-chNN is not the chapter asked for, or whose `lang` disagrees with the edition (H book without `HI`, or `HI` on a non-H book).
+  - `upload_assets._slug` reads Devanagari digits (`२०२६-२७` → `2026-27`), else the imprint slugged to `unknown`; `upload` raises on any non-ASCII file name or folder before sending.
+  - ch15 published 19 keys: 5 crops named by printed folio (`p194_fig01`, `p195_table01`, …), `p193_header`, `p193_qr`, and one `pNNN_ground.png` per page (0.4–2 MB each); `--verify` 19/19 OK.
+
+### The PDF
+- **Producer:** PageMaker 7.0 → GPL Ghostscript 8.15.
+- **Fonts.** Hindi is set in Walkman-Chanakya905 (Normal, NormalItalic, Bold, BoldItalic), a pre-Unicode legacy encoding: the title's layer reads `'kjhj nzo rFkk ifjlapj.k`. Latin (`CO2`, `ECG`, `Rh`, folios) is Bookman-Light or Bookman-Demi, 10pt beside 14pt Chanakya. The imprint is Arial.
+- **Italic shows only in the flags.** PyMuPDF cuts span font names to 24 characters, so Normal and NormalItalic both read `Walkman-Chanakya905Norma`. Read italic from span `flags & 2` (6 vs 4) or from the full names in `page.get_fonts()`. A mark check by font name misses every Hindi italic (ch15 p004).
+- **A Latin word in a slanted heading** is set upright and slanted by the text matrix (`Rh`, p004 15.1.3.2). `hindi_layer.mark_sheared` sets flag 2 on spans that start at a sheared `Tm`.
+- **No fake bold in prose.** Render mode is 0 throughout; the only overprint is p008's folio. The font flags describe all bold and italic.
+- **Page boxes.** The CropBox is (18, 18, 594, 802.8), i.e. 576 × 784.8 pt, on the same 612 × 820.8 sheet as the English (CropBox 0, 19.1, 612, 801.7). Every Hindi coordinate is the English one −18 in x and +1.1 in y. Same design, measured: `book_design._EDITION_OVERRIDES[("BIO","11","H")]`, `MEASURED_EDITIONS`.
+
+### The converter
+- **`code/lib/chanakya.py`:**
+  - `convert`: one run → Unicode. KrutiDev layout plus Chanakya's own keys, each checked on the ch15 page images.
+  - `rebalance`: moves a sign split across adjacent Chanakya runs (है printed as regular `g` + bold `S`).
+  - `is_chanakya`: the font name contains `Chanakya`.
+- **`code/lib/hindi_layer.py`** patches `pymupdf.Page.get_text` (text, words, blocks, dict, rawdict, json), only on pages that carry a Chanakya font. It is installed by importing `code/lib` (`lib/__init__.py`). **A script that reads a Hindi PDF must `import lib` first**, or it sees raw keys.
+- **Hindi glyph positions are approximate.** After conversion, rawdict `chars` are spread evenly over the span box. For real glyph geometry use `hindi_layer._orig`, as `render_print._hindi_runs` does.
+- **Open edge:** `(?<=\S)%` → visarga turns `5%` into `5ः` (and a `)%` inside a Chanakya run into `)ः`). Every colon in ch15 had a space before it. Grep each new chapter's layer for `ः` after a digit or a bracket.
+- **Nukta letters come out decomposed** (ड + U+093C, NFC-normal), and the A2 reads match. Normalise both sides the same way or not at all; **never NFKC only one side**.
+- **Stale inputs after a converter change.** A2 inputs written before the change keep the old text (`मेंं`, `) रू` in ch15's p005/p010/p011 inputs). After any `chanakya.py` change, rebuild the A2 inputs, and compare reads with the live layer, never with stored inputs.
+- **ch15 proofread:** 0 converter errors on 12 pages. Book misprints (अकुंर, अलिंदं, एथिरोकाठिंय, `हालांकि;`) stay as printed.
+
+### Layout (`extract_page_layout.py`)
+- **A Latin word on a Chanakya baseline is never a script.** `runs_for_lines` records the row's Chanakya origin (`row_origin`), and a span on it gets `script: None`. Before this, the 10pt Bookman `Rh`, `AB` and `स्तंभ I` were read as superscripts.
+- **No fake small caps in a Hindi line.** `_smallcaps` returns None for any line with a Chanakya span or Devanagari text: `15.1.3.1 ABO समूह` (size ratio 0.71) came out `abo समूह`.
+- **`isalpha()` is False for Hindi words**, because vowel signs (ा ं ्) are Mn/Mc. The unnumbered-heading test also accepts `[ऀ-ॣॱ-ॿ]+`. The same goes for Python's `\w` (it excludes vowel signs) and `\b` (it fires inside words: `re.match(r"शब्दावली\b", …)` is None). In new patterns use `[\wऀ-ॿ]` and `(?![\wऀ-ॿ])`.
+
+### Checks and keys made Devanagari-aware
+Detection uses `[ऀ-ॿ]`; words use `[ऀ-ॣॱ-ॿ]` (letters and signs, no danda, no digits).
+- **Checks:**
+  - `checks/A2.py _prose_words`
+  - `check_words_vs_print.toks`
+  - `check_html_parity`, which also counts `जीव विज्ञान` and `अध्याय` as furniture
+  - `check_json_vs_html`
+  - `text_layer_residue` (`DEV`, `_lettered`)
+  - `check_chapter`: a word is 4+ Devanagari characters; `CAPTION_IN_PROSE` knows `चित्र`/`तालिका`, and a postposition after the number (`चित्र 15.1 में`) makes it a mention
+  - `fix_structure_refs`: a Devanagari start may continue a sentence
+- **Join and fingerprint keys:**
+  - `join_agent_text._norm` keeps Devanagari. With `[^a-z0-9]`, every Hindi block keyed to its digits, the join ran by position, and p009's second paragraph was dropped.
+  - The same `_norm` lets **figure labels be absorbed**: the A2-figure pass (`short_text`, the `absorbed_labels` filter) refuses a label whose `_norm` is in `kept_text` (A2's own blocks). Every Hindi block and label keyed `""`, so every Hindi label counted as "kept as a block" and stayed a stray paragraph.
+  - `structure_inputs.norm`: see A3/A4 above.
+- **Joining across breaks:** `stitch_across_pages` treats a Devanagari start as lower case and `।`/`॥` as sentence ends.
+
+### Marks placed by layer position (`join_agent_text._take_runs`)
+- **Hindi repeats its line endings,** so a mark searched for by its text lands on the first copy. ch15 p002 bolds only the `।` of `(बाईकोनकेव) होती है।` (line 6); the search found `अधिक होती है।` on line 2, and all three deliverables bolded the wrong danda. The context-word test compares `[a-z0-9]` only, which a Devanagari word reduces to nothing.
+- **Fix, Devanagari blocks only (`_DEVANAGARI` gate, not CHE11O):** `_hi_layer_map` aligns the layer's run text onto the agent's text (difflib; None under 60% agreement); after each run is placed, `_hi_relocate` moves it, if it sits more than 15 characters from where its layer offset maps (`_hi_text_pos`), to the copy of the same text nearest that spot with the same word/non-word edges and no overlap with earlier marks. `_hi_wordish` is the edge test.
+- **A2's term marks skip a copy the layer printed plain** (`_hi_layer_plain`): A2 gives one box's bold terms to every paragraph cut from it, so the `सारांश` box's first paragraph got the bold `ऊतक द्रव` on its plain `लसीका ऊतक द्रव` (p011); the bold copy is in the next paragraph.
+- **A lone bold danda drops** like a lone bold full stop: `।` and `॥` are in `chapter_tree._TRIM_TAIL`.
+
+### Contents rail (`build_chapter_json._rail_style`)
+- ch15 p001 sets the number `15.1` upright and the title `रुधिर` italic (flags 4 / 6). The entry style came from the first run, the number, so every italic title was lost. For a Devanagari entry the style now comes from the title run (`_rail_title_run`), and `_rail_num_slant` adds `num_i: false` when the number's slant differs (as `num_b` does for PHY11 weight). The MD then writes `- 15.1 *रुधिर*` (`_num_upright`). English entries are unchanged (number and title share one face).
+
+### Figures and tables
+- **Hindi table crop (`cut_figures._hindi_table_rect`).** The table element runs from its `तालिका 15.1 …` caption to its last row, so the padded text box put the caption in the crop and cut off the peach ground's edges (p195). For a table whose lines are Chanakya, the crop is the rows under the caption line plus the drawn ground and rules they lie on (half the outline stroke added). Non-Chanakya tables return None and are cut as before.
+- **Labels inside a figure** are absorbed via the Devanagari `_norm` (see above).
+
+### Hindi structure words (landed unless marked pending)
+- **`अध्याय NN` is the chapter banner, never the title.** Handled in `chapter_title_of`, the `build()` title fallbacks, `_restore_title_lines` (its Latin-only key duplicated the title node), and step_plugins `_CHAPTER_PREFIX_RE`. The `extract_page_layout` guards (a head-band line with a folio in `classify`, both bands; the opener's top-band title in the running-head demotion) take `अध्याय|इकाई|एकक` (unit is `इकाई` in Biology, `एकक` in Chemistry), ended by `(?![\wऀ-ॿ])` because `\b` fires inside `अध्यायों`. No change on ch15, whose `अध्याय 15` sits at y 0.32; they guard unit openers and a Hindi head-tab opener.
+- **`सारांश` → summary, `अभ्यास` → exercises.** Handled in `chapter_tree.classify_heading` (`_UNNUMBERED`, Devanagari key), `build_tree`, and the join_agent_text heading-in-box test (end = no letter follows). The Summary needs nothing more: ch15 gives 5 paragraphs with the same ids as English ch15 (3 on p203, the cross-page tail and 1 on p204, the same shape as the twin). The generic join (`join_agent_text._split_absorbed_paragraphs`, indent test) splits it, as for BIO12L. `_split_summary_box` belongs to the `title_lines_join` (Chemistry) path, which no Biology book takes in either language. For a Hindi Chemistry book, use whatever the user decides for CHE12L.
+- **`चित्र` / `तालिका` captions and references.** Handled in `_FIG_REF`, `_TAB_REF`, `_FIG_NUM`, `_TAB_NUM`, `_CAPTION_LABEL`, and the caption merge and own-text rules; on the layer side, `_cap_words` and `_CAPTION_START(_UC)`. Without them every figure `number` was None and no figure moved to its first mention.
+- **Parts `(क)(ख)(ग)(घ)(ङ)(च)`,** in this order; the book may skip ङ. Handled in `_DEV_PARTS`, `_ITEM_START`, `_PART_LEAD` and `_PART`, and in `extract_page_layout.classify`'s list role (`^\(?[कखगघ]\)`, the twin of `[a-d]`). The role matters only for a layer block that A2 did not claim, because A2's kind overrides `paragraph`/`list`. No change on ch15: no layer block opens on `(क)`.
+- **Match the columns:** `मिलान` (`_MATCH_WORD`), rows `(i) … (क) …` (`_MATCH_ROW_HI`), header `स्तंभ I` / `स्तंभ II`.
+- **Sentences end on `।`/`॥`,** and on `?`/`!` when Devanagari follows (`chapter_tree._SENT_END`). Before this, every Hindi paragraph was one sentence. A full stop is not a stop: it ends abbreviations (`मिमी.`, `मिली.`).
+  - **`_Q_SPLIT`** (exercise fallback split) also takes `।` before the number and a Devanagari letter after it. Before, a flattened Hindi block of TWO questions (`13. … करें। 14. …`), too few for the sequential scan (which needs 3), found no number and was left whole with `needs_agent_split`. ch15 is unchanged: its 14 questions come as one run, and the scan splits it.
+  - **`_LINE_END_HYPHEN` stays Latin-only, on purpose.** Hindi ends a line with the colon-dash (`भेद स्पष्ट करें-` / `(क) …`, ch15 p012, the only line-end `-` in the chapter's layer; `जैसे-` is common). Welding that would join a lead-in to the next word. A real compound broken at its hyphen cannot be told from it without layout.
+  - *Pending:* the MD meta line (`*Biology · Class 11 · new NCERT · …*`) is still in English.
+
+### A2 page reads on Hindi pages
+- **Same brief** (`agents/a2-page-reader.md`); the input `text_layer` is the converted Unicode layer. ch15's block kinds: paragraph 42, heading 18, question 14, figure_caption 5, figure 4, table 1, box 1.
+- **Habits that differ from the English reads:**
+  - **One line per paragraph** (19 `\n` in 85 blocks). Any rule that reads printed line breaks gets nothing.
+  - Exercises come as `question` blocks; for Devanagari text, `_A2_KIND_TO_ROLE_HI` maps them to `list`.
+  - The Summary is a `box` whose first line is `सारांश`.
+- **p001:** `15.1 रुधिर` is both a contents-rail entry and a heading. List every rail line in `running_header_footer_removed`. The check false-failed ch15's p001 on this, and the read was accepted on review.
+- **Marks:** ch15 has 42 bold and 2 italic prose terms, and the reads carry all of them. Check marks by `flags`, not by font name.
+
+### Render (`code/render_print.py`, landed)
+- **Switch:** `_set_book` sets `_HINDI` when the design's `ground_fonts` holds a Chanakya face (or the design sets `ground_text`); `_GROUND_DPI` is then `GROUND_DPI_TEXT` (400) unless the design sets `ground_dpi`. Design: `print_render=True`, `ground_fonts=("Walkman-Chanakya",)` (a prefix match: Normal, Bold, BoldI). No web font matches Chanakya; naming it in CSS would draw Latin as Devanagari. Everything below is gated on `_HINDI`.
+- **Ground = the print minus the live Latin glyphs.** `_mark_live` redacts each live glyph (not a ground face, not a piece, not invisible) by a 0.1pt square at its box centre, which removes exactly that glyph. `_text_ground` builds the ground from three renders: the print (`full`), the redacted page (`bare`) and a no-text page (`empty`): `empty` inside each live glyph's core box, `bare` only where lighter in a 1.5pt ring, and a Chanakya glyph that MuPDF's rewrite **moved** (p012 `(AVN) तथा …` came back 4.3pt right) is taken from `bare` at its new place. Everywhere else the print is untouched.
+- **Ink the print hides** (`_hidden`): the p001 opener keeps its running head and folio `193` in the layer under the picture drawn later. A glyph covered by a later fill (`get_bboxlog` index vs trace `seqno`) whose removal changes no pixel is not set live and gets no overlay.
+- **Faux bold** (`_merge_overprint`): p008's folio `200` is five plain copies 0.15pt apart; one copy is kept and the run set `-FauxBold`. **Slant from the text matrix** (`_sheared` → `hindi_layer._sheared_origins`): the Latin `Rh` in the heading is set `-Oblique`; `_hindi_font` likewise adds Bold/Italic from span flags, since the Chanakya names are cut to 24 characters.
+- **Overlay:** `_hindi_runs` gives one transparent Unicode element per printed Chanakya span (`HINDI_FACE`, `<html lang="hi">`) for select/copy/search. Glyph geometry comes from `hindi_layer._orig`, and `_word_chars` places **each word** at its printed extent with its characters spread evenly inside (fitting a whole line let a word drift up to a word mid-line). If converted and printed words do not pair one for one, the run is spread evenly as a whole.
+- **Symbol/dingbat glyphs stay printed** (`_hindi_ink`, `_INK_FACES`): a non-letter glyph in Symbol, MT-Extra, Math*, Wingdings, Hygiene … or any U+FFFD glyph is neither redacted nor set live (ch16 p006's Hygiene arrow vanished; ch14 p010's MathType `⇌` heads were set apart from their shafts and its `+` raised). Greek letters in Symbol stay live; an overprinted one (ch19 p008 `α` ×5) is stroked at `_OVERPRINT_STROKE` 0.06 em (Cambria Math has no bold).
+- **Strip-built art at 200 dpi** (`_sliver_art`): a drawing cluster with 50+ fills under 1pt wide (Illustrator gradients/tubes, ch19 Fig 19.3) is taken from a `GROUND_DPI` render scaled up, text ±1.5pt kept at 400; at 400 dpi the strips blended into a smooth peach and the trachea tube went see-through.
+- **Look at every page against the print** anyway; `verify_chapter_full` part 7 and `compare_render` give the diff and collisions.
+
+### ch14, ch16–ch19 (2026-12-10, five chapters in parallel)
+- **Converter keys added** (`lib/chanakya.py`, each checked on the page images): `Ï` स्र (स्राव, स्रवण), `ß` ह्र (ह्रास), `Â` न्न (विभिन्न), `à` ह्व (जिह्वा), `Þ` half ह् (ह्यूमेरस), `É` ह (चिंहित), `Ú` फ्र (एपिनेफ्रीन), `Í` ऋ (ऋण). Ordering: the `Q` hook also crosses ्र, ् and reph (`izQ` फ्र, `o~Q` क्, `koZQ` र्क); a reph typed between a half form and its ा, or between ा and े/ै, moves out so the pair composes (प्रदर्शित, सार्कोमियर, पदार्थों); `ैे`→ै (`gSs` है), `ॉा`→ॉ (रॉ), `एे`→ऐ (`,as` ऐं); a nukta typed after the signs moves onto the consonant (जोड़ों); `%` after `)`/`]` is a colon, never a visarga (`(Gout):`); `:&` is `:-`. **Scan every new chapter** for characters outside U+0900–097F/ASCII and for `ाे ाै ैे ॉा ्ा`-type sequences in the converted layer BEFORE building A2 inputs — agents copy the layer, and a stale garble (सार्काेमियर) reached ch17's JSON once.
+- **A2 inputs are stale after any converter change**: delete `steps/A2/work/<id>-p*.runA.input.json` and re-run `chapter_steps.py prepare` (prepare skips existing inputs).
+- **Openers**: every chapter's p001 false-fails A2 (rail entry and the hidden running-head title copy both equal a printed heading); accept with a status file like ch15's. ch19's last page is a blank `टिप्पणी` notes page (0 blocks) — accept too.
+- **ch14 PDF opens with the two unit pages** (unit opener + Corti biography), like the English twin; the unit's chapter list stays as text paras, as in English.
+- **Build fixes landed (all Devanagari/Chanakya/lang-HI gated):** `join_agent_text._claim_followers` space-blind probe (`CO₂` vs layer `co2` dropped Q4/Q8 and folded Q5–14 into Q3's parts); `_split_exercise_questions` one box per numbered Hindi question; parts `(अ)(ब)(स)(द)(य)…` (`_DEV_PARTS2`) and `(छ)(ज)(झ)` split like English (a)(b); `extract_page_layout._split_leading_heading_hi` (a bold `n.m` heading fused with the paragraph below made the paragraph a section); `_drop_overlap_copies` compares baselines on Chanakya lines (5× overprinted Latin `DCT` bolded `Na+`); `chapter_tree.runs_to_body_marks` keeps a closing bracket a Devanagari bold run opened; `_vector_ink` uses clipped drawings on Chanakya pages (a clipped gradient pulled Fig 16.2's crop over the header band); `apply_agent_figures` may grow a figure box over a silhouette its own labels cross (Fig 19.1 legs); `text_layer_residue` counts a cross-page node on every page it spans, ignores print words inside figure boxes, and hands a dropped piece's boxes to its owner.
+- **Node-id sharing** with the twin depends on paragraph counts before each section; ch16 (Hindi opener has 9 paragraphs vs English 4) and ch17 share few ids. By design — the print differs.
+- **Agents**: one page per A2 agent; batches of 3 pages stalled (watchdog) under load. A2S/A2L/A3 at 2–4 items per agent were fine.
+
+### ch01–ch05 (2026-12-11, five chapters in parallel)
+- **PDFs**: official Reprint 2026-27 (Ghostscript 8.15, 576×784.8pt). ch01 and ch05 open with the two unit pages (इकाई एक + Ernst Mayr, इकाई दो + Katherine Esau); chapter opener is p003. ch04 also uses `WalkmanChanakya901Normal/Bold` (`is_chanakya` matches on "Chanakya") and repeats the folio in its layer.
+- **Converter keys added** (`lib/chanakya.py`, each checked on the page image): `í` द्द (उद्देश्य), `µ` – (dash after उदाहरण), `·` * (`*एकाइनोडर्म`, Chanakya901), `ñ` ॰ (डा॰), `’` ष्ठ (पृष्ठ, प्रकोष्ठ), `$` + (`nks $ ck;ksl` दो + बायोस), `£` = ि + reph on the next cluster (`o£xdh` वर्गिकी, placeholder `` resolved after the ि move). Rules: `I(+)k` before the `Q` hook is फ़ (`DyksjksfI+kQy` क्लोरोफ़िल); `ि` before ं/ँ moves past the cluster ahead of the nasal (`faMoh` डिंवी); a ि hidden under ी is dropped (कॉन्ड्रीक्थीज); a reph typed after a half form moves to the full consonant (`ik'Zo` पार्श्व). ch15–19 layers unchanged; ch14 changes in one span (p007 `$`→`+`), already `+` in its published JSON/MD — only the transparent HTML overlay of ch14 still holds `$` (not re-published).
+- **Left as printed / layer quirks**: `fNznz` gives छ्रिद्र where the print shows छिद्र (agents copy the image); misprints स्प्रिुलाइना, तंतुे stay.
+- **A2 accepted fails**: ch04 p001 (title twice in the layer, 98.9% recall), ch05 p003 (`5.1 मूल` is rail entry and heading).
+- **Agents**: at most 64 subagents run at once; the 65th fails to start. A usage-limit stop kills every running agent — `chapter_steps.py check A2S/A2L` then prints `DONE` because it only checks existing outputs; use `list` to see what is really missing.
+
+### Visual-QA text fixes (2026-12-10, ch14/16–19; all Devanagari/lang-HI gated, BIO11L ch16/17 + CHE11L ch04 byte-identical in a mirror root)
+- **Paragraphs by indent, line by line** (`join_agent_text._hi_paragraph_groups`, called from `_split_absorbed_paragraphs`): the layer does not cut a Hindi summary at its paragraphs (ch14 p011 split one paragraph over two blocks, ch16 p011 held two paragraphs in one block), so every measured line 8–30pt in starts a paragraph and each block's runs are cut at its lines.
+- **Same-page / page-turn joins** (`stitch_across_pages`): a Devanagari block whose first line is indented (`_hi_opens_indented`) is a new paragraph (ch19 `होते हैं–` / `मोचक हार्मोन`), and a paragraph that already took its continuation from a page does not take a second block there (ch19 p009→p010). Inside `सारांश` a paragraph over the page turn stays two (ch15 convention; ch16 and ch19 now match).
+- **A2L furniture** (`join_agent_layout`): an unnumbered `decorative_image` etc. is never matched by overlap onto a Devanagari paragraph (it made a split summary paragraph a `decorative_image`).
+- **Colon, not visarga** (`lib/chanakya.visarga_colons`): `ः` after a vowel sign/letter or anusvara, before space/punctuation/end, is `:` — in `convert`, in every A2 read (`join_agent_text.load_a2`, used by all A2 loaders), and on the finished doc (`build_chapter_json._hi_visarga_colons`). ch15's layer is unchanged. A3 inputs cut before it still match (`join_agent_structure.tree_passages.fpk`). A2 inputs/checks for ch14–19 still hold the glyph.
+- **Scripts**: `_take_runs` places the layer's script runs on a plain view of the agent text (the old in-order matcher gave `pCO₂` another line's `2`), and `chapter_tree.runs_to_body_marks` turns every Unicode script char in a Devanagari node into plain + `sub`/`sup` mark (English prose form). Parts' marks reach the MD (`to_markdown._part_md`).
+- **Figures/captions/parts**: a moved figure never goes before a lower-numbered one after the same paragraph (ch17 17.1/17.2); a caption line break becomes a space unless a panel-label line follows (`_hi_caption_lines`); a Hindi question opening on `(अ)` splits into parts under an empty stem (`_split_parts`, ch18 Q7/Q9).
+
+### Running the next Hindi chapter (order that worked on ch15)
+1. **PDF** in `source_pdfs/new/class_NN/<subject>_hindi/Chapter_N.pdf`; `register/books.csv` row present; the book's design in `book_design._EDITION_OVERRIDES` (+ `MEASURED_EDITIONS` once measured). Grep the converted layer for `ः` after a digit or bracket (converter edge, above).
+2. **Agent steps** via `code/chapter_steps.py` (`prepare`, then `list`/`check <STEP>` per step) or the `ncert-chapter-pipeline` workflow: **A2 → A2S → A2L**, then the first **build**, then **A3 → A4** (they read the built tree; A4 writes the `BIO11H-CHNN` list).
+3. **Build everything:** `python -X utf8 code/run_chapter.py BIO11H-chNN --allow-unmeasured` runs build, rows, exact, cdn, check, compare. (`--allow-unmeasured` is a no-op for BIO11H, which is measured; a new Hindi book needs it until its design is.) CDN runs when `--upload` is given, a CDN map exists or `ARIVIHAN_TOKEN` is set.
+   - **Timing:** the 400 dpi text grounds take about 3–4 min per chapter; don't kill the build as hung.
+   - **CDN token:** `python code/cdn_login.py --phone <number>` sends the OTP, then `--phone <number> --otp <code>` prints the export lines. Set `ARIVIHAN_TOKEN` / `ARIVIHAN_USER_ID` (user scope wins over a stale shell copy, `upload_assets._creds`). Never write the number or the token into this repo.
+   - After upload: `python code/cdn_publish.py BIO11H-chNN --verify` (every link fetched, sha256 compared).
+4. **Verify:** `python -X utf8 code/verify_chapter_full.py BIO11H-chNN` (from `data_flow/ncert_extractions`; `--no-render`, `--no-cdn`, `--dir <copy>` for a scratch copy). It is read-only on `data/` and writes `qa/verify/<id>/report.md|json` + `compare/`. It runs the existing checks (check_chapter, check_words_vs_print, text_layer_residue dry run, check_html_parity, check_json_vs_html, compare_render, cdn_publish.verify) plus types, marks vs PDF fonts, positions, MD↔JSON, HTML↔JSON, CDN, layout. `check_json_vs_html` reads only `<text x=`, so on a Hindi page (`<text lang="hi" x=`) its counts mean nothing; part 5 does that comparison. Then diff the twins' node-id sets and look at every page.
+5. **Regression-check English** after any shared-code change, never into `data/`: build the twin (e.g. BIO11L-chNN) once with baseline code and once with live code in a **mirror root** (its own `code/` copy, real empty `data/` and `cache/`, copied `flags/` and `register/`, everything else junctioned read-only to the live root; outputs redirected outside `data/`), then diff the two outputs. ch15's harness is temporary and lives in the session scratchpad (`regress/regress.py`: `build <code_dir> <chapter_id> <label>`, `diff <labelA> <labelB> <chapter_id>`); rebuild it if the scratchpad is gone.

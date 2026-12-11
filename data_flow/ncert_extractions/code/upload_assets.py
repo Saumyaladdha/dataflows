@@ -53,16 +53,34 @@ UPLOAD_URL = ("https://platform-stage.arivihan.com/internal-metrics/secure/uploa
               "?uploadType=general&folderPath={folder}&targetDpi={dpi}")
 
 
+#: A Hindi book may print its imprint in Devanagari digits (`पुनर्मुद्रण २०२६-२७`); the ASCII-only
+#: filter below would wipe them and file the chapter under `unknown`. Read as 0-9 first, so the
+#: Hindi imprint gives the same `2026-27` segment as the English one. A string with no Devanagari
+#: digit (every English/Chemistry/Physics imprint) is unchanged.
+_DEVANAGARI_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+
+
 def _slug(v):
     """`Reprint 2026-27` -> `2026-27`; anything else made safe for a URL path segment."""
-    t = re.sub(r"^\s*Reprint\s+", "", str(v or "")).strip()
+    t = re.sub(r"^\s*Reprint\s+", "", str(v or "").translate(_DEVANAGARI_DIGITS)).strip()
     t = re.sub(r"[^A-Za-z0-9._-]+", "-", t).strip("-")
     return t
 
 
+def _user_scope(name):
+    """Windows USER-scope value (registry HKCU\\Environment): a fresh OTP login is saved there,
+    while a long-lived shell or agent keeps the copy it inherited, which may have expired (401)."""
+    try:
+        import winreg
+        with winreg.OpenKey(winreg.HKEY_CURRENT_USER, "Environment") as k:
+            return winreg.QueryValueEx(k, name)[0] or None
+    except (ImportError, OSError):
+        return None
+
+
 def _creds():
-    token = os.environ.get("ARIVIHAN_TOKEN")
-    user = os.environ.get("ARIVIHAN_USER_ID")
+    token = _user_scope("ARIVIHAN_TOKEN") or os.environ.get("ARIVIHAN_TOKEN")
+    user = _user_scope("ARIVIHAN_USER_ID") or os.environ.get("ARIVIHAN_USER_ID")
     if not token or not user:
         raise SystemExit(
             "ARIVIHAN_TOKEN and ARIVIHAN_USER_ID must be set.\n"
@@ -94,6 +112,12 @@ def _multipart(path):
 
 def upload(path, folder, dpi=300, timeout=60):
     """POST one file, return the CDN URL the API reports."""
+    # THE CDN KEY IS `<folder>/<stem>_<ddmmyyyy><ext>`, built from these two strings. A
+    # non-ASCII name (a Devanagari caption slug, a Hindi imprint) would go into the multipart
+    # header and the query string raw, and the key the CDN makes of it is not pinned anywhere:
+    # refuse before anything is sent. Every English/Chemistry/Physics name is ASCII.
+    if not (os.path.basename(path).isascii() and str(folder).isascii()):
+        raise ValueError(f"non-ASCII CDN key refused: {folder}/{os.path.basename(path)}")
     token, user = _creds()
     body, ctype = _multipart(path)
     req = urllib.request.Request(

@@ -62,11 +62,24 @@ async function runner(label, commands, phaseName) {
     `Working directory: ${ROOT}`,
     'Run EACH command below, in order, from that directory (cd into it first; quote the path, it has spaces). Use the Bash tool.',
     'Do not fix, retry or skip anything. Report the combined stdout and stderr of all commands verbatim, and the exit code of the last one.',
+    'Run every command in the FOREGROUND with the Bash timeout set to 600000; never use run_in_background (a backgrounded build dies when you return).',
     '',
     ...commands.map((c, i) => `${i + 1}. ${c}`),
   ].join('\n')
   const result = await agent(prompt, { label, phase: phaseName, schema: RUN, agentType: 'general-purpose' })
   return result || { stdout: '', exit_code: 1 }
+}
+
+// A list/check/build that crashes must not pass as "nothing to do": parallel chapter runs hit
+// Windows file locks (run_log.csv, ncert/blocks) and a crashed `list` printed no items, so whole
+// steps were skipped while the report said ok. Run it again once; a second crash stops the run.
+async function mustRun(label, commands, phaseName) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    const r = await runner(attempt ? `${label} (rerun)` : label, commands, phaseName)
+    if (!r.exit_code && !/Traceback \(most recent call last\)/.test(r.stdout || '')) return r
+    if (attempt) throw new Error(`${label} failed twice:\n${(r.stdout || '').slice(-1500)}`)
+    log(`${label}: crashed (exit ${r.exit_code}) -- running it again`)
+  }
 }
 
 function parseLines(stdout) {
@@ -94,12 +107,12 @@ function dispatch(step, lines, phaseName) {
 }
 
 async function step(name, phaseName) {
-  const listed = await runner(`${name} list`, [`${PY} code/chapter_steps.py list ${name} ${CID}`], phaseName)
+  const listed = await mustRun(`${name} list`, [`${PY} code/chapter_steps.py list ${name} ${CID}`], phaseName)
   const lines = parseLines(listed.stdout)
   log(`${name}: ${lines.length} item(s) to run`)
   if (lines.length) await dispatch(name, lines, phaseName)
   for (let attempt = 0; attempt <= MAX_RETRIES; attempt++) {
-    const checked = await runner(`${name} check`, [`${PY} code/chapter_steps.py check ${name} ${CID}`], phaseName)
+    const checked = await mustRun(`${name} check`, [`${PY} code/chapter_steps.py check ${name} ${CID}`], phaseName)
     const retries = parseLines(checked.stdout)
     if (!retries.length) {
       log(`${name}: DONE`)
@@ -131,16 +144,16 @@ phase('Special')
 report.push(...(await parallel([() => step('A2S', 'Special'), () => step('A2L', 'Special')])).filter(Boolean))
 
 phase('Build')
-await runner('first build', [`${BUILD} --no-cdn --no-compare`], 'Build')
+await mustRun('first build', [`${BUILD} --no-cdn --no-compare`], 'Build')
 
 phase('Structure')
 report.push(...(await parallel([() => step('FIGP', 'Structure'), () => step('A3', 'Structure')])).filter(Boolean))
 // A4 reads the passages A3 produced, which only a build joins into the tree.
-await runner('passages build', [`${BUILD} --no-cdn --no-compare`], 'Structure')
+await mustRun('passages build', [`${BUILD} --no-cdn --no-compare`], 'Structure')
 report.push(await step('A4', 'Structure'))
 
 phase('Publish')
-const publish = await runner('final build', [
+const publish = await mustRun('final build', [
   `powershell -NoProfile -Command "$env:ARIVIHAN_TOKEN=[Environment]::GetEnvironmentVariable('ARIVIHAN_TOKEN','User'); $env:ARIVIHAN_USER_ID=[Environment]::GetEnvironmentVariable('ARIVIHAN_USER_ID','User'); python -X utf8 code/run_chapter.py ${CID} --allow-unmeasured"`,
   `${PY} code/chapter_steps.py status ${CID}`,
 ], 'Publish')

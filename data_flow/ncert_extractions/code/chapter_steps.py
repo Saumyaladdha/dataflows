@@ -47,7 +47,7 @@ STRUCTURE_RUN = "tree"
 
 def parse_cid(cid):
     import re
-    m = re.fullmatch(r"(([A-Z]{3})(\d{2})([LO]))-ch(\d+)", cid)
+    m = re.fullmatch(r"(([A-Z]{3})(\d{2})([LOH]))-ch(\d+)", cid)
     if not m:
         raise SystemExit(f"bad chapter id {cid!r}; expected like PHY11L-ch01")
     return m.group(1), m.group(2), int(m.group(3)), m.group(4), int(m.group(5))
@@ -55,8 +55,10 @@ def parse_cid(cid):
 
 def chapter_pdf(cid):
     _book, subj, klass, ed, num = parse_cid(cid)
-    return os.path.join(ROOT, "source_pdfs", "new" if ed == "L" else "old", f"class_{klass}",
-                        SUBJECT_DIR[subj], f"Chapter_{num}.pdf")
+    # H = the Hindi latest edition: source_pdfs/new/class_NN/<subject>_hindi/
+    return os.path.join(ROOT, "source_pdfs", "new" if ed in ("L", "H") else "old",
+                        f"class_{klass}", SUBJECT_DIR[subj] + ("_hindi" if ed == "H" else ""),
+                        f"Chapter_{num}.pdf")
 
 
 def emit(lines):
@@ -74,6 +76,54 @@ def best_out(step, item_id):
 
 
 # ---------------------------------------------------------------- prepare -------------------
+def unrotate_pages(path):
+    """Set a sideways-figure page back on the book's portrait frame.
+
+    CHE11O ch03 (2022-23 Ghostscript PDF, 2026-11-16): the Fig. 3.1 / Fig. 3.3 pages carry
+    /Rotate 90 and a transposed crop box, so the page reads 820.8 x 595pt while every other page
+    is 630 x 785.8pt; heads, folios, captions and boxes were all measured in the wrong frame
+    (the head became a paragraph, folios and captions were lost, a box fell off the page).
+    Unrotated, the page's own content sits exactly on the normal sheet (head at raw y 87 like
+    every page) with the figure set sideways -- the way the 2024-25 PDF encodes the same pages.
+    A rotated page is reset only when its media box equals the book's usual one; its crop box
+    becomes the usual crop box. Returns the 1-based pages changed."""
+    import fitz
+    from collections import Counter
+    doc = fitz.open(path)
+    upright = [p for p in doc if p.rotation == 0]
+    rotated = [p for p in doc if p.rotation]
+    if not upright or not rotated:
+        doc.close()
+        return []
+    key = lambda r: tuple(round(v, 1) for v in r)
+    media = Counter(key(p.mediabox) for p in upright).most_common(1)[0][0]
+    crop = Counter(key(p.cropbox) for p in upright).most_common(1)[0][0]
+    crop_rect = next(p.cropbox for p in upright if key(p.cropbox) == crop)
+    changed = []
+    turns = {}
+    for p in rotated:
+        if key(p.mediabox) != media:
+            continue
+        # the book's turn is kept (lib/page_turn): the exact HTML shows the page turned and its
+        # crops are cut upright, as the PDF shows them
+        turns[p.number + 1] = p.rotation
+        p.set_rotation(0)
+        p.set_cropbox(crop_rect)
+        changed.append(p.number + 1)
+    if changed:
+        tmp = path + ".unrotated.tmp"
+        doc.save(tmp, garbage=0, deflate=True)
+        doc.close()
+        os.replace(tmp, path)
+        from lib import page_turn
+        page_turn.record(path, turns)
+        print(f"unrotated page(s) {changed}: set on the {crop_rect.width:.1f} x "
+              f"{crop_rect.height:.1f}pt sheet")
+    else:
+        doc.close()
+    return changed
+
+
 def prepare(cid, pdf=None):
     """Put the PDF where the build reads it, refuse a PDF with no text layer, build every page's
     A2 input, and rebuild this chapter's `ncert/blocks` records from the A2 reads on disk."""
@@ -86,8 +136,10 @@ def prepare(cid, pdf=None):
     if not os.path.exists(dest):
         raise SystemExit(f"{cid}: no PDF at {os.path.relpath(dest, ROOT)} -- pass --pdf")
     import fitz
+    if subj == "CHE":
+        unrotate_pages(dest)
     doc = fitz.open(dest)
-    empty = [i + 1 for i, p in enumerate(doc) if not p.get_text().strip()]
+    empty =[i + 1 for i, p in enumerate(doc) if not p.get_text().strip()]
     # A "Microsoft: Print To PDF" copy has no text layer at all and wrecks every measurement
     # (BIO12L ch01, LESSONS 15). An opener page with only art may be empty; most pages may not.
     if len(empty) > max(1, doc.page_count // 4):
@@ -122,6 +174,15 @@ def sync_blocks(cid):
     A2L read their work from this file, so the chapter's records are replaced wholesale."""
     book, _s, _k, _e, num = parse_cid(cid)
     path = rc.pp("ncert", "blocks", f"{book}.jsonl")
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    # several chapters of one book run in parallel: read-modify-write under a lock, swap atomically
+    with lib_io.file_lock(path):
+        n = _sync_blocks_locked(cid, book, num, path)
+    sp.A2SPlugin._page_blocks_cache = None
+    return n
+
+
+def _sync_blocks_locked(cid, book, num, path):
     keep = [r for r in (lib_io.read_jsonl(path) if os.path.exists(path) else [])
             if r.get("chapter_num") != num]
     n = 0
@@ -143,11 +204,7 @@ def sync_blocks(cid):
         last = data["blocks"][-1]
         sp._write_json(rc.pp("steps", "A2", "status", f"{item}.last_block.json"),
                        {"kind": last.get("kind"), "text_tail": (last.get("text") or "")[-100:]})
-    os.makedirs(os.path.dirname(path), exist_ok=True)
-    with open(path, "w", encoding="utf-8") as fh:
-        for r in keep:
-            fh.write(json.dumps(r, ensure_ascii=False) + "\n")
-    sp.A2SPlugin._page_blocks_cache = None
+    lib_io.atomic_write_text(path, "".join(json.dumps(r, ensure_ascii=False) + "\n" for r in keep))
     return n
 
 
@@ -251,7 +308,9 @@ def figp_item(cid, image_local):
 def _bridge(*args):
     """lib/physics_figure, figure_text, print_trace and spec_trace live in paper_extraction, whose
     package is also called `lib` -- so they run in their own process (code/figp_bridge.py)."""
-    r = subprocess.run([sys.executable, os.path.join(HERE, "figp_bridge.py"), *args],
+    # -X utf8: the child prints printed-text JSON (ρ, µ, Ω); on a cp1252 console that raised
+    # UnicodeEncodeError and the whole FIGP list for PHY12L ch03 died
+    r = subprocess.run([sys.executable, "-X", "utf8", os.path.join(HERE, "figp_bridge.py"), *args],
                        capture_output=True, text=True, encoding="utf-8", cwd=ROOT)
     if r.returncode:
         raise SystemExit(f"figp_bridge {args[0]} failed: {(r.stderr or r.stdout)[-800:]}")
@@ -278,6 +337,8 @@ def list_figp(cid):
         if st and st.get("status") in ("pass", "flagged", "blocked"):
             continue
         if best_out("FIGP", item)[0] or rc.read_pending("FIGP", item):
+            continue
+        if not fig.get("image_bbox"):   # no measured box to probe the strokes in: not redrawable
             continue
         page = int(fig.get("page_file") or fig["pages"][0])
         crop = os.path.join(work, f"{item}.png")
@@ -335,9 +396,146 @@ def check_figp(cid):
     return lines
 
 
+# ---------------------------------------------------------------- FIGC ----------------------
+# User, 2026-11-19: "for organic part of our ncerts extracted ... draw their smiles as we did in
+# paper extraction, draw the accurate smiles for them". The paper pipeline's step FIGC, run for
+# NCERT figures: an agent reads each printed structure into a SMILES card
+# (agents/figc-structure-reader.md); code checks it -- RDKit, OPSIN rebuilding the name, every
+# printed word, and the SMILES laid atom for atom on the PDF's own vector drawing -- and draws a
+# passing card on that geometry (code/figc_bridge.py). The book's crop stays the figure in the
+# exact HTML; the JSON and MD carry the card and the drawing beside it (user's choice).
+FIGC_AGENT = "figc-structure-reader"
+
+#: The ORGANIC chapters of each chemistry book (user: "all organic chapters").
+FIGC_CHAPTERS = {
+    "CHE11L": {8, 9},                     # Organic -- Basic Principles; Hydrocarbons
+    "CHE11O": {12, 13},                   # (Unit 12 not built yet: scanned PDF); Hydrocarbons
+    "CHE12L": {6, 7, 8, 9, 10},           # Haloalkanes ... Biomolecules
+    "CHE12O": {10, 11, 12, 13, 14, 15, 16},   # Haloalkanes ... Chemistry in Everyday Life
+}
+
+
+def figc_item(cid, image_local):
+    return f"{cid}-{os.path.splitext(os.path.basename(image_local))[0]}"
+
+
+def _figc_bridge(*args):
+    r = subprocess.run([sys.executable, "-X", "utf8", os.path.join(HERE, "figc_bridge.py"), *args],
+                       capture_output=True, text=True, encoding="utf-8", cwd=ROOT)
+    if r.returncode:
+        raise SystemExit(f"figc_bridge {args[0]} failed: {(r.stderr or r.stdout)[-800:]}")
+    return json.loads(r.stdout.strip().splitlines()[-1])
+
+
+def list_figc(cid):
+    """One item per figure of an ORGANIC chemistry chapter.
+
+    A figure printed as an embedded picture (a photograph) is left out: there is no drawing on
+    the page to read a structure from or check one against. Every vector figure is queued --
+    an apparatus or an orbital picture is answered `not_a_structure` by the reader."""
+    book, subj, _k, _e, num = parse_cid(cid)
+    if subj != "CHE" or num not in FIGC_CHAPTERS.get(book, set()):
+        return []
+    cdir, doc = _chapter_doc(cid)
+    pdf = chapter_pdf(cid)
+    work = rc.pp("steps", "FIGC", "work")
+    os.makedirs(work, exist_ok=True)
+    # A PUBLISHED chapter has swapped each crop's `image_local` for its CDN link; the crop is
+    # still in figures/ and _cdn_map.json says which file each link is. The item is named after
+    # the local file either way, as a fresh build (which still has `image_local`) names it.
+    import cdn_publish
+    url_to_local = {}
+    mpath = os.path.join(cdir, "figures", cdn_publish.MAP_NAME)
+    if os.path.exists(mpath):
+        with open(mpath, encoding="utf-8") as fh:
+            url_to_local = {v.get("url"): f"figures/{k}" for k, v in json.load(fh).items()}
+    figs = []
+
+    def rec(ns):
+        for n in ns:
+            if n.get("kind") == "figure":
+                local = n.get("image_local") or url_to_local.get(n.get("image"))
+                if local and os.path.exists(os.path.join(cdir, local)):
+                    figs.append(dict(n, image_local=local))
+            rec(n.get("children") or [])
+    rec(doc["tree"])
+    lines = []
+    for fig in figs:
+        item = figc_item(cid, fig["image_local"])
+        st = rc.read_item_status("FIGC", item)
+        if st and st.get("status") in ("pass", "flagged", "blocked"):
+            continue
+        if best_out("FIGC", item)[0] or rc.read_pending("FIGC", item):
+            continue
+        if not fig.get("image_bbox"):
+            continue
+        prev_in = sp._work_input_path("FIGC", item, "runA")
+        if os.path.exists(prev_in) and sp._read_json(prev_in).get("bbox_frac") == fig["image_bbox"]:
+            # listed before (an interrupted run): same figure box, same probe -- reuse, don't re-probe
+            lines.append(sp.ListLine(item, FIGC_AGENT, sp._relpath(prev_in),
+                                     sp._relpath(sp._out_path("FIGC", item, "runA")), "runA"))
+            continue
+        page = int(fig.get("page_file") or fig["pages"][0])
+        probe = _figc_bridge("probe", pdf, str(page - 1), json.dumps(fig["image_bbox"]))
+        if probe["pictures"] and probe["strokes"] < 3:
+            continue                     # a photograph: nothing drawn to read
+        crop = os.path.join(work, f"{item}.png")
+        shutil.copyfile(os.path.join(cdir, fig["image_local"]), crop)
+        inp = {"item_id": item, "chapter_id": cid, "subject": "Chemistry",
+               "caption": fig.get("caption") or "",
+               "figures": [{"figure_id": "figure", "image": sp._relpath(crop), "role": "figure",
+                            "printed_text": probe["printed_text"]}],
+               "source_pdf": sp._relpath(pdf), "page_index": page - 1,
+               "bbox_frac": fig["image_bbox"]}
+        sp._write_json(sp._work_input_path("FIGC", item, "runA"), inp)
+        lines.append(sp.ListLine(item, FIGC_AGENT, sp._relpath(sp._work_input_path("FIGC", item, "runA")),
+                                 sp._relpath(sp._out_path("FIGC", item, "runA")), "runA"))
+    return lines
+
+
+def check_figc(cid):
+    """Check each card (figc_bridge `check`), draw the passing ones to steps/FIGC/drawn/, and
+    queue one retry carrying the previous output and what failed."""
+    lines = []
+    pv = rc.get_prompt_version("FIGC")
+    drawn_dir = rc.pp("steps", "FIGC", "drawn")
+    os.makedirs(drawn_dir, exist_ok=True)
+    for inp_path in sorted(glob.glob(rc.pp("steps", "FIGC", "work", f"{cid}-*.runA.input.json"))):
+        item = os.path.basename(inp_path)[:-len(".runA.input.json")]
+        st = rc.read_item_status("FIGC", item)
+        if st and st.get("status") in ("pass", "flagged"):
+            continue
+        run, out = best_out("FIGC", item)
+        if not run:
+            continue
+        res = _figc_bridge("check", inp_path, out, drawn_dir)
+        if res["ok"]:
+            cards = [dict(c, svg=sp._relpath(c["svg"]) if c.get("svg") else None,
+                          species_svgs=[sp._relpath(p) if p else None
+                                        for p in c.get("species_svgs") or []])
+                     for c in res.get("cards") or []]
+            rc.write_item_status("FIGC", item, "pass", pv,
+                                 extra={"run": run, "check_message": res["msg"], "cards": cards})
+            rc.clear_pending("FIGC", item)
+            continue
+        if run == "runA":
+            retry = dict(sp._read_json(inp_path))
+            retry["PREVIOUS OUTPUT"] = sp._read_json(out)
+            retry["PREVIOUS ATTEMPT FAILED"] = res["msg"]
+            sp._write_json(sp._work_input_path("FIGC", item, "retry1"), retry)
+            rc.write_pending("FIGC", item, {"reason": res["msg"], "next_run": "retry1"})
+            lines.append(sp.ListLine(item, FIGC_AGENT, sp._relpath(sp._work_input_path("FIGC", item, "retry1")),
+                                     sp._relpath(sp._out_path("FIGC", item, "retry1")), "retry1"))
+        else:
+            # Still wrong after the retry: the figure keeps only its printed crop, no card.
+            rc.write_item_status("FIGC", item, "flagged", pv,
+                                 extra={"run": run, "check_message": res["msg"]})
+    return lines
+
+
 # ---------------------------------------------------------------- A3 / A4 -------------------
 def _structure_status(step, item, ok, msg):
-    rc.write_item_status(step, item, "pass" if ok else "pending", rc.get_prompt_version(step),
+    rc.write_item_status(step, item, "pass" if ok else "stale", rc.get_prompt_version(step),
                          extra={"run": STRUCTURE_RUN, "check_message": msg})
 
 
@@ -406,7 +604,8 @@ def check_a4(cid):
 
 STEPS = {
     "A2": (list_a2, check_a2), "A2S": (list_a2s, check_a2s), "A2L": (list_a2l, check_a2l),
-    "FIGP": (list_figp, check_figp), "A3": (list_a3, check_a3), "A4": (list_a4, check_a4),
+    "FIGP": (list_figp, check_figp), "FIGC": (list_figc, check_figc),
+    "A3": (list_a3, check_a3), "A4": (list_a4, check_a4),
 }
 
 
@@ -417,7 +616,7 @@ def status(cid):
     print(f"  A2   {sum(s.get('status') == 'pass' for s in a2)} pass, "
           f"{sum(s.get('status') == 'flagged' for s in a2)} flagged, "
           f"{sum(not s for s in a2)} unresolved")
-    for step in ("A2S", "A2L", "FIGP"):
+    for step in ("A2S", "A2L", "FIGP", "FIGC"):
         outs = glob.glob(rc.pp("steps", step, "out", f"{cid}-*.json"))
         print(f"  {step:<4} {len(outs)} output(s)")
     print(f"  A3   {len(glob.glob(rc.pp('steps', 'A3', 'out', f'{cid}-s*.{STRUCTURE_RUN}.json')))} section output(s)")

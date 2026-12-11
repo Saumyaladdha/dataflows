@@ -58,7 +58,7 @@ _RE_OBJECTIVES = re.compile(r"^\s*Objectives\b", re.I)
 _RE_SUMMARY = re.compile(r"^\s*Summary\b", re.I)
 _RE_INTEXT = re.compile(r"^\s*Intext\s+Questions\b", re.I)
 _RE_EXERCISES = re.compile(r"^\s*Exercises?\s*$", re.I)
-_RE_ANSWERS = re.compile(r"^\s*Answers\s+to\s+Some\s+Intext\s+Questions\b", re.I)
+_RE_ANSWERS = re.compile(r"^\s*Answers\s+(?:to|of)\s+Some\s+Intext\s+Questions\b", re.I)
 _RE_FIG_CAPTION = re.compile(r"^\s*Fig\.?\s*\d", re.I)
 _RE_TABLE_CAPTION = re.compile(r"^\s*Table\s+\d", re.I)
 # A scientist panel opens with the subject's name and says they were born. NCERT sets exactly one

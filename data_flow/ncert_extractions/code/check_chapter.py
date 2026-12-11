@@ -27,6 +27,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+import lib  # noqa: F401,E402 -- Hindi books: Walkman-Chanakya text layers read as Unicode
 
 try:
     import pymupdf
@@ -41,8 +42,12 @@ def _walk(nodes):
             yield from _walk(n["children"])
 
 
+# a word: 4+ Latin letters, or 4+ Devanagari letters/signs (Hindi books; never in a Latin chapter)
+_WORD4 = r"[a-z]{4,}|[\u0900-\u0963\u0971-\u097F]{4,}"
+
+
 def _norm_words(s):
-    return set(re.findall(r"[a-z]{4,}", (s or "").lower()))
+    return set(re.findall(_WORD4, (s or "").lower()))
 
 
 def check(doc, chapter_dir):
@@ -290,12 +295,16 @@ def check(doc, chapter_dir):
     # (b) a caption must not be welded onto the prose that follows it
     for n in nodes:
         b = (n.get("body") or "")
-        if n["kind"] in ("para", "box") and re.match(r"^\s*(?:Figure|Fig\.|Table)\s*\d", b):
-            m = re.match(r"^\s*(?:Figure|Fig\.|Table)\s*[\d.]+\s*(.{0,400})", b, re.S)
+        # Hindi books: चित्र (figure), तालिका (table)
+        if n["kind"] in ("para", "box") and re.match(r"^\s*(?:Figure|Fig\.|Table|चित्र|तालिका)\s*\d", b):
+            m = re.match(r"^\s*(?:Figure|Fig\.|Table|चित्र|तालिका)\s*[\d.]+\s*(.{0,400})", b, re.S)
             # A paragraph may open by MENTIONING a figure: `Figure 1.2a shows the two parts of a
             # typical stamen ...` (BIO12L ch01 p005) is the book's own sentence, not a caption.
             mentions = re.match(r"^[a-z]?\s*(?:shows|depicts|indicates|illustrates|gives|"
-                                r"represents|is|are)\b", m.group(1) if m else "")
+                                r"represents|summarises|summarizes|lists|compares|displays|is|"
+                                r"are)\b", m.group(1) if m else "") or re.match(
+                # Hindi: `चित्र 15.1 में ...` -- a postposition after the number is a mention
+                r"^(?:में|से|के|की|का|को|पर|द्वारा)(?=[\s,]|$)", m.group(1) if m else "")
             if m and len(m.group(1)) > 160 and not mentions:
                 fail("CAPTION_IN_PROSE",
                      f"a caption and the paragraph after it are one node: "
@@ -326,8 +335,8 @@ def check(doc, chapter_dir):
             if len(words) < 30 or i >= len(sheets):
                 continue
             body = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", sheets[i])).strip()
-            mine = re.findall(r"[a-z]{4,}", body.lower())
-            ptail = re.findall(r"[a-z]{4,}", pg.get_text().lower())
+            mine = re.findall(_WORD4, body.lower())
+            ptail = re.findall(_WORD4, pg.get_text().lower())
             if not mine or not ptail:
                 continue
             # the last real word of the PDF page should appear near the end of the sheet
@@ -361,7 +370,7 @@ def check(doc, chapter_dir):
     # 15 ── FURNITURE MUST NOT BE CONTENT ------------------------------------------------
     for n in nodes:
         b = (n.get("body") or "").strip()
-        if re.fullmatch(r"(?:\d{1,3}\s+)?(Biology|BIOLOGY)|\d{4}-\d{2}|Reprint \d{4}-\d{2}", b):
+        if re.fullmatch(r"(?:\d{1,3}\s+)?(Biology|BIOLOGY|जीव विज्ञान)|\d{4}-\d{2}|Reprint \d{4}-\d{2}", b):
             fail("FURNITURE_AS_CONTENT",
                  f"{b!r} is page furniture and must not be a content node")
     return out

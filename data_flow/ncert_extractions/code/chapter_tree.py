@@ -72,8 +72,38 @@ def stable_id(kind, book_base, chapter_num, path):
 # A mark must cover the WORD and nothing else. The text layer routinely runs a trailing full
 # stop, comma or closing bracket into the italic run -- "Solanum." is stored italic WITH its
 # full stop -- and that then renders as an italic punctuation mark the book does not print.
-_TRIM_TAIL = " \t.,;:!?)]}’”"
+_TRIM_TAIL = " \t.,;:!?)]}’”।॥"  # danda: a lone bold । drops like a lone bold . (BIO11H)
 _TRIM_HEAD = " \t([{‘“"
+
+
+# HINDI: ONE FORM FOR A SCRIPT. The page reader writes `CO₂`, `pO₂`, `H⁺`. Where the layer
+# prints the digit lowered its mark was placed and the digit set plain; where it does not
+# (BIO11H-ch14 p008 prints `pO2` as one flat span, lowered by the font) the Unicode stayed -- one
+# paragraph read `क्रमशः pO₂ तथा pCO2`. In a Devanagari block every Unicode script character
+# becomes its plain digit/sign (minus: the printed `–`) with a `sub`/`sup` mark, the form the
+# English prose uses (`CO` + sub `2`, Markdown `CO<sub>2</sub>`). Latin-only runs are unchanged.
+_HI_SUB, _HI_SUP = "₀₁₂₃₄₅₆₇₈₉₊₋", "⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻"
+_HI_UNI_SCRIPT = re.compile(f"[{_HI_SUB}]+|[{_HI_SUP}]+")
+
+
+def _hi_unicode_scripts(runs):
+    out = []
+    for r in runs:
+        t = r.get("t") or ""
+        at = 0
+        for m in _HI_UNI_SCRIPT.finditer(t):
+            if m.start() > at:
+                out.append(dict(r, t=t[at:m.start()]))
+            kind = "sub" if m.group()[0] in _HI_SUB else "sup"
+            table = _HI_SUB if kind == "sub" else _HI_SUP
+            out.append(dict(r, t="".join("0123456789+–"[table.index(c)] for c in m.group()),
+                            script=kind))
+            at = m.end()
+        if at == 0:
+            out.append(r)
+        elif at < len(t):
+            out.append(dict(r, t=t[at:]))
+    return out
 
 
 def runs_to_body_marks(runs):
@@ -83,6 +113,9 @@ def runs_to_body_marks(runs):
     and keep its italics. With offsets that is arithmetic on the sentence's own range; with a
     chain of formatted pieces it means re-walking and re-splitting the chain every time.
     """
+    if runs and any(_HI_UNI_SCRIPT.search(r.get("t") or "") for r in runs) \
+            and any(re.search(r"[ऀ-ॿ]", r.get("t") or "") for r in runs):
+        runs = _hi_unicode_scripts(runs)
     body, marks = [], []
     pos = 0
     # COLOURED TYPE. BIO12L ch05 p097 prints the inserted `B`, `BI`, `BIG` of `RAM HAS BRE DCA P`
@@ -99,6 +132,12 @@ def runs_to_body_marks(runs):
             return None
         r_, g_, b_ = (int(c[i:i + 2], 16) for i in (1, 3, 5))
         return c.lower() if (r_ * 299 + g_ * 587 + b_ * 114) / 1000 > 60 else None
+    # HINDI: A BOLD TERM CUT INTO RUNS BY FONT. `दूरस्थ संवलित नलिका (` (Chanakya), `DCT`
+    # (Bookman) and `) : ` (Chanakya) are three bold runs (BIO11H-ch16 p006); the `)` closes the
+    # bracket the first run opened, but each run was trimmed alone and the JSON bolded
+    # `…(DCT`. A run's closing bracket is kept when the same-flag runs just before it (holding
+    # Devanagari) left that bracket open. Latin-only chains carry nothing: other books unchanged.
+    _chain, _chain_flags = "", None
     for r in runs or []:
         t = r.get("t", "")
         if not t:
@@ -109,6 +148,10 @@ def runs_to_body_marks(runs):
             flags[r["script"]] = True          # sup / sub are marks too
         if flags and _own_colour(r.get("color")):
             flags["color"] = _own_colour(r.get("color"))
+        _same = bool(flags) and flags == _chain_flags
+        _carry = (max(0, _chain.count("(") + _chain.count("[") - _chain.count(")")
+                      - _chain.count("]")) if _same and re.search(r"[ऀ-ॿ]", _chain) else 0)
+        _chain, _chain_flags = (_chain + t) if _same else t, flags
         if flags:
             start, end = pos, pos + len(t)
             # Pull the mark in off surrounding whitespace and punctuation.
@@ -133,7 +176,7 @@ def runs_to_body_marks(runs):
             # (BIO12L ch06 p004) wholly in Bookman-LightItalic, `?` included, and trimming it set
             # the `?` upright in all three deliverables.
             while end > start and t[end - pos - 1] in _TRIM_TAIL and (whole or not (
-                    t[end - pos - 1] in ")]" and _pairs(t[start - pos:end - pos]) >= 0)) and not (
+                    t[end - pos - 1] in ")]" and _pairs(t[start - pos:end - pos]) + _carry >= 0)) and not (
                     t[end - pos - 1] in "?!" and flags.get("i") and not flags.get("b")):
                 end -= 1
             if end > start:
@@ -174,7 +217,14 @@ def line_end_hyphen_cuts(text):
     return [m.start() + 1 for m in _LINE_END_HYPHEN.finditer(text or "")]
 
 
-_SENT_END = re.compile(r"(?<=[.!?’”])\s+(?=[A-Z‘“(])")
+# HINDI ENDS A SENTENCE ON THE DANDA `।` (and `?`/`!`), and Devanagari has no capitals, so the
+# Latin rule found no stop at all: every BIO11H paragraph was one sentence. The two Devanagari
+# branches never fire on Latin text -- the danda is not used there, and the `?`/`!` branch needs
+# a Devanagari letter next. A full stop is NOT a Hindi stop: it marks abbreviations (`प्रति घन
+# मिमी. रक्त`, `100 मिली. रक्त`), which must not split.
+_SENT_END = re.compile(r"(?<=[.!?’”])\s+(?=[A-Z‘“(])"
+                       r"|(?<=[।॥])\s+(?=\S)|(?<=[।॥][’”])\s+(?=\S)"
+                       r"|(?<=[!?])\s+(?=[ऀ-ॿ])")
 
 
 def split_sentences(body):
@@ -246,7 +296,9 @@ def to_body_md(body, marks):
             marks.extend(g)
     edits = []
     for m in marks:
-        a, b = m["from"], m["to"]
+        # a mark past the text's end (the item was stripped after its marks were re-based:
+        # CHE12L-ch06 crashed here) ends at the text's end
+        a, b = min(m["from"], len(body)), min(m["to"], len(body))
         if m.get("b") or m.get("i"):
             # `*` and `**` only work hugging a word. The book sets the `(` after *Chara* italic
             # across a line break (BIO11L ch03 p004), and `*Chara (*Figure 3.1a)` printed its
@@ -326,7 +378,9 @@ _FURNITURE = {"page_furniture", "running_header", "page_number", "reprint_line",
 
 _SECTION_RE = re.compile(r"^\s*(\d+(?:\.\d+){0,3})\s+(\S.*)$")
 _UNNUMBERED = {"summary": "summary", "exercises": "exercises", "exercise": "exercises",
-               "glossary": "summary"}
+               "glossary": "summary",
+               # the Hindi books (BIO11H-ch15 prints `सारांश` and `अभ्यास`)
+               "सारांश": "summary", "अभ्यास": "exercises"}
 
 
 def classify_heading(text):
@@ -340,7 +394,8 @@ def classify_heading(text):
     m = _SECTION_RE.match(t)
     if m:
         return m.group(1), m.group(2).strip(), m.group(1).count(".")
-    key = re.sub(r"[^a-z]", "", t.lower())
+    # (Devanagari kept, for `सारांश` / `अभ्यास`; a Latin key is unchanged)
+    key = re.sub(r"[^a-zऀ-ॿ]", "", t.lower())
     if key in _UNNUMBERED and len(t) < 40:
         return None, t.strip().title(), 0
     return None

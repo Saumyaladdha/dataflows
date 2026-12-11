@@ -44,6 +44,7 @@ import json
 import os
 import re
 import sys
+import unicodedata
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
@@ -55,6 +56,23 @@ SUBJECT_SHORT = {"biology": "Bio", "chemistry": "Chem", "physics": "Phy"}
 # `class` and `text` are DynamoDB RESERVED WORDS -- every query naming them needs an expression
 # alias. Renamed at the source so no caller ever has to remember.
 RESERVED_RENAMES = {"class": "grade", "text": "body"}
+
+
+def _slug(text, lang):
+    """Key-safe slug of a term or title.
+
+    EN keeps the original ASCII slug byte for byte (published rows depend on it). Any other
+    language (HI: BIO11H) keeps its own script: the ASCII rule turned every Devanagari term
+    into "" -- 36 of the 40 BIO11H-ch15 terms landed on the one key `TERM#` and overwrote each
+    other. Letters, combining marks (matras, virama, nukta) and digits survive; format chars
+    (ZWJ/ZWNJ) are dropped; every other run becomes "-".
+    """
+    if lang == "EN":
+        return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+    s = unicodedata.normalize("NFC", text).lower()
+    s = "".join(ch for ch in s if unicodedata.category(ch) != "Cf")
+    s = "".join(ch if unicodedata.category(ch)[0] in "LMN" else " " for ch in s)
+    return "-".join(s.split())
 
 
 def _num(v, dp=4):
@@ -126,7 +144,7 @@ def chapter_rows(doc):
             row["para_no"] = para_no
         for k in ("number", "title", "body", "body_md", "marks", "sentences", "terms",
                   "pages", "boxes", "items", "caption", "table_text",
-                  "image", "image_local", "image_sha256", "source", "qa",
+                  "image", "image_local", "image_sha256", "structure", "source", "qa",
                   "line_pitch_pt", "moved_from_printed_position"):
             if node.get(k) not in (None, [], ""):
                 row[k] = node[k]
@@ -151,11 +169,22 @@ def chapter_rows(doc):
                                else "text_layer"})
 
     # ---- term rows -----------------------------------------------------------------------
+    used_slugs = set()
     for low, (term, node, topic, sub) in sorted(terms.items()):
-        slug = re.sub(r"[^a-z0-9]+", "-", low).strip("-")
+        slug = _slug(low, lang)
+        if lang != "EN":
+            # Two different terms must never share a sort key (the later one would overwrite
+            # the earlier on load), so a clash gets a numeric suffix.
+            base_slug, k = slug, 2
+            while slug in used_slugs:
+                slug, k = f"{base_slug}-{k}", k + 1
+            used_slugs.add(slug)
+        # The term GSI is shared by every book; a non-English term carries its language so a
+        # Latin-script term in the Hindi book (e.g. `Rh`) never joins the English list.
+        list_key = f"TERM#{slug}" if lang == "EN" else f"TERM#{lang}#{slug}"
         row = {"PK": pk, "SK": f"TERM#{slug}", "kind": "term", **base,
                "term": term, "defined_in": node["id"], "defined_at": f"N#{node['path']}",
-               "list_key": f"TERM#{slug}"}
+               "list_key": list_key}
         if topic:
             row["topic_no"], row["topic_title"] = topic.get("number"), topic.get("title")
         if sub:
@@ -180,7 +209,10 @@ def chapter_rows(doc):
         n = st.get("n")
         rows.append({"PK": pk, "SK": f"ST#{int(n):02d}" if n else f"ST#{st['name'][:20]}",
                      "kind": "subtopic", **base,
-                     "subtopic_key": f"{book}-CH{chn:02d}",
+                     # A Hindi book has its own subtopic list (Hindi names, its own numbering:
+                     # BIO11H-ch15 has 14 where BIO11L has 13), so it gets its own key --
+                     # still without the edition letter, so a later Hindi edition can share it.
+                     "subtopic_key": f"{book}-CH{chn:02d}" + ("" if lang == "EN" else f"-{lang}"),
                      "n": n, "name": st.get("name"),
                      "passages": st.get("passages"), "node_ids": st.get("node_ids"),
                      "from_heading": st.get("from_heading"),
@@ -273,18 +305,28 @@ def pair_rows(docs):
     """old <-> new, matched on TITLE. Never on chapter number -- the editions renumber."""
     by = {}
     for _p, d in docs:
-        key = (d["book"], re.sub(r"[^a-z0-9]+", " ",
-                                 (d["chapter"]["title"] or "").lower()).strip())
+        lang = d.get("lang", "EN")
+        if lang == "EN":
+            key = (d["book"], re.sub(r"[^a-z0-9]+", " ",
+                                     (d["chapter"]["title"] or "").lower()).strip())
+        else:
+            # A Hindi book pairs only with a Hindi book: the language is part of the key, and
+            # the title keeps its own script (the ASCII rule made every Hindi title "").
+            key = (f"{d['book']}#{lang}", _slug(d["chapter"]["title"] or "", lang))
         by.setdefault(key, {})[d["edition"]] = d
     out = []
     for (book, title), eds in sorted(by.items()):
         if "latest" in eds and "older" in eds and title:
-            out.append({"PK": f"PAIR#{book}", "SK": f"LATEST#{eds['latest']['chapter']['number']:02d}",
-                        "kind": "pair", "chapter_title": eds["latest"]["chapter"]["title"],
-                        "latest_chapter_num": eds["latest"]["chapter"]["number"],
-                        "older_chapter_num": eds["older"]["chapter"]["number"],
-                        "matched_on": "title", "book": book,
-                        "grade": eds["latest"]["grade"], "subject": eds["latest"]["subject"]})
+            row = {"PK": f"PAIR#{book}", "SK": f"LATEST#{eds['latest']['chapter']['number']:02d}",
+                   "kind": "pair", "chapter_title": eds["latest"]["chapter"]["title"],
+                   "latest_chapter_num": eds["latest"]["chapter"]["number"],
+                   "older_chapter_num": eds["older"]["chapter"]["number"],
+                   "matched_on": "title", "book": book,
+                   "grade": eds["latest"]["grade"], "subject": eds["latest"]["subject"]}
+            lang = eds["latest"].get("lang", "EN")
+            if lang != "EN":       # PK is PAIR#BIO11#HI; `book` stays the bare book code
+                row["book"], row["lang"] = eds["latest"]["book"], lang
+            out.append(row)
     return out
 
 
@@ -324,7 +366,9 @@ def main():
         os.makedirs(os.path.join(ddb, "_pairs"), exist_ok=True)
         by_book = {}
         for r in pairs:
-            by_book.setdefault(r["PK"].split("#")[1], []).append(r)
+            # PAIR#BIO11 -> PAIR_BIO11.json (unchanged); PAIR#BIO11#HI -> PAIR_BIO11_HI.json,
+            # so Hindi pairs never rewrite the English pair file.
+            by_book.setdefault("_".join(r["PK"].split("#")[1:]), []).append(r)
         for b, rs in by_book.items():
             with open(os.path.join(ddb, "_pairs", f"PAIR_{b}.json"), "w",
                       encoding="utf-8") as fh:

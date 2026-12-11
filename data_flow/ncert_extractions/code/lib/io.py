@@ -1,10 +1,12 @@
 """Standard-library-only I/O helpers used by every other module: atomic writes (so a crash
 never leaves a half-written file), JSONL append/read, and CSV read/write.
 """
+import contextlib
 import csv
 import json
 import os
 import tempfile
+import time
 
 # scripts/lib/io.py -> scripts/lib -> scripts -> project root
 PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -33,7 +35,7 @@ def atomic_write_bytes(path, data: bytes):
             f.write(data)
             f.flush()
             os.fsync(f.fileno())
-        os.replace(tmp_path, path)
+        replace_retry(tmp_path, path)
     except BaseException:
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
@@ -75,6 +77,47 @@ def read_jsonl(path):
             yield json.loads(line)
 
 
+def replace_retry(src, dst, tries=40):
+    """os.replace that waits out Windows sharing locks (OneDrive sync, a parallel reader):
+    WinError 5/32 on the rename is transient, so retry for ~10 s before giving up."""
+    for i in range(tries):
+        try:
+            os.replace(src, dst)
+            return
+        except PermissionError:
+            if i == tries - 1:
+                raise
+            time.sleep(0.25)
+
+
+@contextlib.contextmanager
+def file_lock(path, stale_s=60):
+    """Hold `path + '.lock'` (created exclusively) while a read-modify-write runs, so parallel
+    chapter runs don't drop each other's rows. A lock older than `stale_s` is taken over."""
+    lock = path + ".lock"
+    while True:
+        try:
+            fd = os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY)
+            os.close(fd)
+            break
+        except (FileExistsError, PermissionError):
+            # PermissionError: Windows reports a lock whose delete is still pending this way
+            try:
+                if time.time() - os.path.getmtime(lock) > stale_s:
+                    os.remove(lock)
+                    continue
+            except OSError:
+                pass
+            time.sleep(0.1)
+    try:
+        yield
+    finally:
+        try:
+            os.remove(lock)
+        except OSError:
+            pass
+
+
 def write_csv(path, rows, fieldnames):
     """Atomically write `rows` (an iterable of dicts) to `path` as CSV with a header row of
     `fieldnames`."""
@@ -89,7 +132,7 @@ def write_csv(path, rows, fieldnames):
                 writer.writerow(row)
             f.flush()
             os.fsync(f.fileno())
-        os.replace(tmp_path, path)
+        replace_retry(tmp_path, path)
     except BaseException:
         if os.path.exists(tmp_path):
             os.remove(tmp_path)
@@ -108,9 +151,10 @@ def read_csv(path):
 def append_csv_row(path, row, fieldnames):
     """Append one row to a CSV file, writing the header first if the file doesn't exist yet.
     Rewrites the whole file atomically (CSVs here are small register tables, not logs)."""
-    rows = read_csv(path)
-    rows.append(row)
-    write_csv(path, rows, fieldnames)
+    with file_lock(path):
+        rows = read_csv(path)
+        rows.append(row)
+        write_csv(path, rows, fieldnames)
 
 
 if __name__ == "__main__":

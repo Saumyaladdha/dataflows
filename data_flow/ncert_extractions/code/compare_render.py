@@ -31,6 +31,7 @@ import tempfile
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
+import lib  # noqa: F401,E402 -- Hindi books: Walkman-Chanakya text layers read as Unicode
 
 _BROWSERS = [
     r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
@@ -42,25 +43,45 @@ _BROWSERS = [
 ]
 
 
-def browser():
-    for b in _BROWSERS:
-        if os.path.exists(b):
-            return b
+def browsers():
+    """Every installed Edge/Chrome, in order of preference."""
+    found = [b for b in _BROWSERS if os.path.exists(b)]
     for name in ("msedge", "chrome", "google-chrome", "chromium"):
         p = shutil.which(name)
-        if p:
-            return p
-    raise SystemExit("no Edge/Chrome found for headless printing")
+        if p and p not in found:
+            found.append(p)
+    if not found:
+        raise SystemExit("no Edge/Chrome found for headless printing")
+    return found
+
+
+def browser():
+    return browsers()[0]
 
 
 def print_html(html_path, pdf_out):
-    """chapter-exact.html -> PDF, one page per `.sheet` (fonts and CDN images loaded)."""
+    """chapter-exact.html -> PDF, one page per `.sheet` (fonts and CDN images loaded).
+
+    Each installed browser is tried in turn until one writes the PDF. On 2026-11-06 Edge
+    156 exited in 0.1s with code 0 and no file, even for about:blank, and every compare
+    silently came back "skipped"; Chrome printed the same page. Each try gets a private
+    profile: on the shared one a browser left open by another session takes the job over
+    and the headless process exits at once, or hangs while several sessions print together."""
     url = "file:///" + os.path.abspath(html_path).replace("\\", "/")
-    subprocess.run([browser(), "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
-                    "--virtual-time-budget=30000", f"--print-to-pdf={pdf_out}", url],
-                   capture_output=True, timeout=300)
-    if not os.path.exists(pdf_out):
-        raise SystemExit(f"headless print produced nothing for {html_path}")
+    for b in browsers():
+        profile = tempfile.mkdtemp(prefix="ncert_print_")
+        try:
+            subprocess.run([b, "--headless=new", "--disable-gpu", "--no-pdf-header-footer",
+                            f"--user-data-dir={profile}", "--no-first-run",
+                            "--virtual-time-budget=30000", f"--print-to-pdf={pdf_out}", url],
+                           capture_output=True, timeout=1200)
+        except subprocess.TimeoutExpired:
+            pass
+        finally:
+            shutil.rmtree(profile, ignore_errors=True)
+        if os.path.exists(pdf_out) and os.path.getsize(pdf_out) > 0:
+            return
+    raise SystemExit(f"headless print produced nothing for {html_path}")
 
 
 def _gray(pix):
@@ -82,9 +103,33 @@ def page_diff(a_pix, b_pix):
     return float(np.abs(a - b).mean())
 
 
+def _visible_line_boxes(page):
+    """Each printed line's box. A HINDI page's select/copy overlay is not print: it is set in
+    Nirmala UI at fill-opacity 0 (`render_print._hindi_runs`, span alpha 0), and that face's
+    1.33em line box is taller than the book's 15.5pt line pitch, so every pair of 14pt Hindi
+    lines `collided` by 3.1pt (BIO11H-ch16 p05: 45, ch17 p02: 15) on pages that print exactly
+    like the book. Invisible Devanagari spans are left out of the line's box; a line with no
+    other span is dropped. Pages without them are measured as before."""
+    out = []
+    for blk in page.get_text("dict")["blocks"]:
+        for l in blk.get("lines", []):
+            if not "".join(s["text"] for s in l["spans"]).strip():
+                continue
+            spans = l["spans"]
+            if any(s.get("alpha") == 0 and re.search(r"[ऀ-ॿ]", s["text"]) for s in spans):
+                spans = [s for s in spans if s["text"].strip() and not (
+                    s.get("alpha") == 0 and re.search(r"[ऀ-ॿ]", s["text"]))]
+                if not spans:
+                    continue
+                out.append((min(s["bbox"][0] for s in spans), min(s["bbox"][1] for s in spans),
+                            max(s["bbox"][2] for s in spans), max(s["bbox"][3] for s in spans)))
+            else:
+                out.append(l["bbox"])
+    return out
+
+
 def collisions(page):
-    lines = [l["bbox"] for blk in page.get_text("dict")["blocks"] for l in blk.get("lines", [])
-             if "".join(s["text"] for s in l["spans"]).strip()]
+    lines = _visible_line_boxes(page)
     n = 0
     for i in range(len(lines)):
         for j in range(i + 1, len(lines)):

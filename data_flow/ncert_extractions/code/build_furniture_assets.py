@@ -47,8 +47,9 @@ import book_design as design_lib  # noqa: E402
 import extract_page_layout as extract_mod  # noqa: E402
 
 DPI = 200
-EDITION_WORD = {"L": "new", "O": "old"}
+EDITION_WORD = {"L": "new", "O": "old", "H": "new"}
 SUBJECT_WORD = {"BIO": "biology", "CHE": "chemistry", "PHY": "physics"}
+LANG_SUFFIX = {"H": "_hindi"}     # H = latest edition in Hindi: <subject>_hindi folders
 
 
 def asset_dir(design_key):
@@ -58,7 +59,7 @@ def asset_dir(design_key):
 def _chapters_for(book_id):
     subject, klass, edition = design_lib.parse_book_id(book_id)
     base = os.path.join(ROOT, "source_pdfs", EDITION_WORD[edition],
-                        f"class_{klass}", SUBJECT_WORD[subject])
+                        f"class_{klass}", SUBJECT_WORD[subject] + LANG_SUFFIX.get(edition, ""))
     if not os.path.isdir(base):
         return []
     import re

@@ -186,7 +186,9 @@ def _face(font):
     elif any(k in font for k in ("Arial", "Helvetica")):
         css += ";font-family:Arial,Helvetica,sans-serif"
     css += ";font-weight:" + ("700" if re.search(r"Demi|Bold|Heavy|Black", font) else "400")
-    if re.search(r"Italic|Oblique", font):
+    # `Ital`, not `Italic`: CHE11 names its face `BookmanOldStyle-BoldItal`, and the italic
+    # sub-headings (`Multiplication and Division`, p012) printed upright (2026-11-06).
+    if re.search(r"Ital|Oblique", font):
         css += ";font-style:italic"
     return css
 
@@ -293,6 +295,91 @@ _FIT_JS = """<script>
 # LaTeX that plain text cannot set: fractions, words above/below a formula, labelled arrows.
 _TEX_NEEDED = re.compile(r"\\(?:frac|dfrac|overset|underset|stackrel|xrightarrow|xleftarrow|"
                          r"xrightleftharpoons|sqrt|longrightarrow|longleftarrow|quad|qquad)\b")
+def _plain_len(t):
+    """Rough printed width of a LaTeX row in characters: a fraction counts its wider part."""
+    t = re.sub(r"\\(?:text|mathrm)\s*", "", t)
+    while True:
+        m = re.search(r"\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}", t)
+        if not m:
+            break
+        a, b = m.group(1), m.group(2)
+        t = t[:m.start()] + (a if len(a) >= len(b) else b) + t[m.end():]
+    t = re.sub(r"\\[A-Za-z]+", "x", t)
+    return len(re.sub(r"[{}^_&\s]", "", t)) + t.count(" ") * 0.3
+
+
+def _split_wide_row(r, cap):
+    """`Label = rest` that cannot fit `cap` characters, broken after its label as the book
+    sets it: `Number of moles of N2` / `= 50.0 kg N2 x ...` (CHE11L-ch01 p022)."""
+    if cap <= 0 or _plain_len(r) <= cap:
+        return [r]
+    depth = 0
+    for i, c in enumerate(r):
+        if c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+        elif c == "=" and depth == 0 and i > 6 and "&" not in r[:i]:
+            head, tail = r[:i].strip(), r[i:].strip()
+            if _plain_len(head) >= 4:
+                return [head, "\\quad " + tail]
+            return [r]
+        elif c == "\\" and depth == 0 and r.startswith("\\\\", i):
+            return [r]                         # already broken here
+            return [r]
+    return [r]
+
+
+def _chem_rows(tex, cap=0):
+    """A chemistry display of several rows, as the book stacks them.
+
+    A2S writes `Moles of hydrogen = \\frac{..}{..} = 4.04 \\\\ Moles of carbon = ...` with no
+    environment; KaTeX then breaks the line with no room for the fractions and the rows printed
+    over each other (CHE11L-ch01 p019, p022). Top-level rows become a left-aligned array, each
+    row in display style, with a gap between them. A display that names its own environment
+    keeps it."""
+    body = tex.replace("\\displaystyle", "").strip()
+    # The upright wrapper (`\mathrm{...}` round the whole display) hides its row breaks inside
+    # braces: p012's sums stayed one row and ran into the next column. Unwrapped here, each
+    # row is set upright on its own.
+    upright = False
+    if body.startswith("\\mathrm{") and body.endswith("}"):
+        inner, d = body[len("\\mathrm{"):-1], 0
+        ok = True
+        for ch in inner:
+            d += ch == "{"
+            d -= ch == "}"
+            if d < 0:
+                ok = False
+                break
+        if ok and d == 0:
+            body, upright = inner, True
+    if "\\begin" in body or ("\\\\" not in body and len(_split_wide_row(body, cap)) < 2):
+        return tex
+    rows, depth, cur, i = [], 0, "", 0
+    while i < len(body):
+        c = body[i]
+        if c == "{":
+            depth += 1
+        elif c == "}":
+            depth -= 1
+        if depth == 0 and body.startswith("\\\\", i):
+            rows.append(cur)
+            cur, i = "", i + 2
+            continue
+        cur += c
+        i += 1
+    rows.append(cur)
+    rows = [r.strip() for r in rows if r.strip()]
+    rows = [x for r in rows for x in _split_wide_row(r, cap)]
+    if len(rows) < 2:
+        return tex
+    if upright:
+        rows = ["\\mathrm{" + r + "}" for r in rows]
+    return ("\\displaystyle \\begin{array}{l}"
+            + " \\\\[3pt] ".join("\\displaystyle " + r for r in rows) + "\\end{array}")
+
+
 def _physics_display(tex):
     """A physics display equation as KaTeX sets it like the book.
 
@@ -303,6 +390,11 @@ def _physics_display(tex):
     continuation lines start with `=` under the first line's `=`."""
     if "\\\\" not in tex or "\\begin{" in tex:
         return tex
+    # A LINE OF WORDS WITH MATHS IN IT keeps the book's flush-left lines: aligned on `=`, PHY12L
+    # ch01 p013's `The resultant of forces ... / parallelogram law ... Q = ... / = 0, where r̂ is
+    # the unit vector along OA.` pushed its last line off the panel onto the Example strip.
+    if any(len(re.findall(r"[A-Za-z]{2,}", t)) >= 3 for t in re.findall(r"\\text\{([^}]*)\}", tex)):
+        return "\\begin{array}{l}" + " \\\\ ".join(r.strip() for r in tex.split("\\\\")) + "\\end{array}"
     rows = []
     for row in tex.split("\\\\"):
         row = row.strip()
@@ -322,6 +414,15 @@ _KATEX_RUN = """<script>
   document.querySelectorAll('.tex[data-tex]').forEach(function(el){
     try { katex.render(el.dataset.tex, el, {throwOnError: true, displayMode: false}); }
     catch (e) { /* the flat text stays */ }
+  });
+  // A display marked `data-fitbox` (Chemistry) keeps inside the box the book printed it in:
+  // `Mass % of an element = mass of that element ... / molar mass ...` ran 90mm past its
+  // column (CHE11L-ch01 p019). Shrunk only when it overflows, never enlarged.
+  document.querySelectorAll('.blk.eqtex[data-fitbox]').forEach(function(b){
+    var k = b.querySelector('.katex'); if (!k) return;
+    var sw = k.scrollWidth, sh = k.scrollHeight, bw = b.clientWidth, bh = b.clientHeight;
+    var f = Math.min(1, bw / Math.max(sw, 1), bh > 0 ? bh / Math.max(sh, 1) : 1);
+    if (f < 0.999) { k.style.fontSize = (1.05 * Math.max(f, 0.5)).toFixed(3) + 'em'; }
   });
 })();
 </script>"""
@@ -480,9 +581,17 @@ def render(doc, chapter_dir):
             return ""
         if (cb.get("page_file") or _pf_for_folio(cb.get("page"))) != pf:
             return ""
+        # a redrawing that already sets `FIGURE 1.10` under its art (build's `caption_in_art`)
+        if n.get("caption_in_art") and n.get("image_drawn"):
+            return ""
         get = lambda k: n.get(f"caption_{k}", n.get(k))          # noqa: E731
         style = (f'left:{bb[0] * W:.2f}mm;top:{bb[1] * H:.2f}mm;'
                  f'width:{max((bb[2] - bb[0]) * W, 4.0):.2f}mm')
+        # A LABEL-ONLY CAPTION (`FIGURE 4.14`) is one line: in the substitute face it outran its
+        # 19mm box, wrapped, and its number printed on the text below.
+        if not design_lib.is_measured(doc["book_id"]) and re.fullmatch(
+                r"(FIGURE|Figure|TABLE|Table)\s*\d+\.\d+\s*", cap):
+            style += ";white-space:nowrap"
         if get("print_size_pt"):
             style += f';font-size:{float(get("print_size_pt")):.2f}pt'
         if get("ink"):
@@ -610,9 +719,23 @@ def render(doc, chapter_dir):
     grouped = {}
     for pf, items in by_page.items():
         keyed, order, unions = {}, [], {}
+        # A FIGURE BETWEEN TWO QUESTIONS SPLITS THE GROUP. PHY12L ch01 p043 prints 1.14-1.17,
+        # then Fig. 1.31, then 1.18-1.20; flowed as one region the questions ran under the
+        # figure. Unmeasured books only.
+        figs = ([bb_ for n_, bb_, _t, _m in items if n_.get("kind") == "figure"]
+                if not design_lib.is_measured(doc["book_id"]) else [])
+        seg, last_q = {}, {}
         for n, bb, text, marks in items:
-            if id(n) in q_parent:
-                k = ("questions", q_parent[id(n)])
+            # PHY12 measures every question's own box: each is set there. Spread as one group
+            # over the page's depth, ch07 p200's 7.1-7.7 were pulled down over Fig. 7.17.
+            if id(n) in q_parent and design_lib.is_measured(doc["book_id"]):
+                par = q_parent[id(n)]
+                prev = last_q.get(par)
+                if prev is not None and any(prev[1] <= f[1] < bb[1]
+                                            and min(f[2], bb[2]) > max(f[0], bb[0]) for f in figs):
+                    seg[par] = seg.get(par, 0) + 1
+                last_q[par] = bb
+                k = ("questions", par, seg.get(par, 0))
                 u = unions.get(k)
                 unions[k] = bb if u is None else [min(u[0], bb[0]), min(u[1], bb[1]),
                                                   max(u[2], bb[2]), max(u[3], bb[3])]
@@ -891,9 +1014,12 @@ def render(doc, chapter_dir):
             # PHYSICS TABLES TOO: Table 1.1 is set over cyan header bars and grey cell fills in
             # two header rows; typeset from its grid it lost all three (PHY11L ch01 p002). The
             # crop is the book's table; the grid stays the data in the JSON and the Markdown.
+            # ...with or without a caption: PHY12L ch01 p040's units table has none, so it fell to
+            # the browser's grid, whose columns drifted off the book's tinted column stripes.
             if kind == "table" and (n.get("grid_drawn") or doc.get("subject") == "physics") \
-                    and cb and (n.get("image") or n.get("image_local")):
-                top = max(cb[3], ib[1])
+                    and (cb or doc.get("subject") == "physics") \
+                    and (n.get("image") or n.get("image_local")):
+                top = max(cb[3], ib[1]) if cb else ib[1]
                 blocks.append(
                     f'<div class="blk fig" style="left:{ib[0] * W:.2f}mm;top:{top * H:.2f}mm;'
                     f'width:{(ib[2] - ib[0]) * W:.2f}mm;height:{(ib[3] - top) * H:.2f}mm;'
@@ -917,10 +1043,25 @@ def render(doc, chapter_dir):
                 ital = n.get("cell_italics") or []
                 t = [f'<div class="blk tbl" data-boxh="{(bb[3] - bb[1]) * H:.2f}" '
                      f'style="{style}">']
+                # A BOOK NOT YET MEASURED SETS ITS TABLES IN THEIR OWN MEASURED TYPE AND COLOUR:
+                # CHE11 prints `Table 1.1 ...` in cyan #00aeef at 10.5pt, the header lavender
+                # #e0deef over a peach #ffe4b8 body, ruled 0.5pt #221f1f -- the stylesheet set
+                # Biology's black 9.5pt caption and orange grid (CHE11L-ch01, 2026-11-06).
+                own = doc.get("subject") == "chemistry"
+                cap_css = ""
+                if own and cap:
+                    if n.get("caption_ink"):
+                        cap_css += f"color:{n['caption_ink']};"
+                    if n.get("caption_print_size_pt"):
+                        cap_css += f"font-size:{float(n['caption_print_size_pt']):.2f}pt;"
+                    cbx = (n.get("caption_box") or {}).get("bbox")
+                    if cbx and abs((cbx[0] + cbx[2]) / 2 - (bb[0] + bb[2]) / 2) > 0.04:
+                        cap_css += "text-align:left;"
                 if cap:
                     # with its marks: `Table 11.1` is set in small caps
                     cm = n.get("caption_marks") or []
-                    t.append(f'<div class="tcap">{marked(cap, cm) if cm else esc(cap)}</div>')
+                    cap_attr = f' style="{cap_css}"' if cap_css else ""
+                    t.append(f'<div class="tcap"{cap_attr}>{marked(cap, cm) if cm else esc(cap)}</div>')
                 # A table the book prints with no tint (exercise 10's Column I / Column II) is
                 # set plain: no ruled grid, no peach ground the page does not have.
                 tinted = bool(n.get("table_fill") or n.get("table_header_fill"))
@@ -941,14 +1082,23 @@ def render(doc, chapter_dir):
                 if not tinted and n.get("fill") and str(n["fill"]).lower() not in (
                         "#000000", "#231f20", "#ffffff"):
                     ts.append("width:100%")
+                rules = n.get("table_rules") if own else None
+                if own and tinted:
+                    ts.append(f"--th:{n.get('table_header_fill') or n.get('table_fill')}")
+                    ts.append(f"--td:{n.get('table_fill') or n.get('table_header_fill')}")
+                if rules:
+                    ts.append(f"--rule:{rules['color']}")
+                    ts.append(f"--rw:{float(rules.get('width_pt') or 0.5):.2f}pt")
                 tstyle = f' style="{";".join(ts)}"' if ts else ""
+                ruled = ((" ruled" + ("" if rules.get("rows_ruled") else " norows")
+                          + ("" if rules.get("cols_ruled") else " nocols")) if rules else "")
                 import join_agent_special
 
                 def cell_html(ri, ci, c):
                     # A cell with sup/sub marks (`I<sup>A</sup>`) is set from its marks.
                     mk = join_agent_special.cell_marks(g, ri, ci, ital)
                     return marked(c, mk) if mk else _cell(c, ital)
-                t.append(f'<table class="grid{"" if tinted else " plain"}"{tstyle}><thead><tr>'
+                t.append(f'<table class="grid{"" if tinted else " plain"}{ruled}"{tstyle}><thead><tr>'
                          + "".join(f"<th>{cell_html(0, ci, c)}</th>" for ci, c in enumerate(head))
                          + "</tr></thead><tbody>")
                 for ri, r in enumerate(rows[1:], 1):
@@ -980,7 +1130,16 @@ def render(doc, chapter_dir):
             if num and "." in num:
                 # Physics prints `1.3` -- chapter.question, bold, in the book's accent, no stop.
                 lead = (f'<span class="qn" style="font-weight:700;color:'
-                        f'{getattr(d, "accent", None) or "#00aeef"}">{esc(num)}</span> ')
+                        f'{getattr(d, "question_ink", None) or getattr(d, "accent", None) or "#00aeef"}">'
+                        f'{esc(num)}</span> ')
+                # CHEMISTRY HANGS ITS QUESTIONS: `1.6` regular weight at x 103pt, the text at
+                # 142pt, turnovers under the text (CHE11L-ch01 p025-p028). Physics keeps its own.
+                if doc.get("subject") == "chemistry" and getattr(d, "question_hang_pt", None):
+                    h = float(d.question_hang_pt) * PT_MM
+                    style += f";padding-left:{h:.2f}mm;text-indent:-{h:.2f}mm"
+                    lead = (f'<span class="qn" style="display:inline-block;text-indent:0;'
+                            f'width:{h:.2f}mm;font-weight:400;color:'
+                            f'{getattr(d, "question_ink", None) or "#231f20"}">{esc(num)}</span>')
             # A QUESTION'S SUB-PARTS ARE ITS CONTENT, not decoration.
             # Moving them into `parts` made the Markdown correct and silently emptied this
             # render: question 7 lost all three sequences to compare and question 9 lost all
@@ -1025,6 +1184,22 @@ def render(doc, chapter_dir):
             # One printed line when the book set the parts on one line (`parts_inline`).
             subs = (f'<div class="qsub">{"&ensp; ".join(parts)}</div>' if n.get("parts_inline")
                     else "".join(f'<div class="qsub">{p_}</div>' for p_ in parts)) + grid
+            # A FIGURE INSIDE THE QUESTION'S BOX: its parts print below it. PHY12L ch07 p200 sets
+            # 7.8's `Figure 7.17 shows ...`, the circuit, then `(a) ... (b) ... (c)`; flowed on
+            # after the question's words, the parts ran over the drawing.
+            if subs and not n.get("parts_inline") and not design_lib.is_measured(doc["book_id"]):
+                _figb = [b_["bbox"][3] for _n2, _b2, _t2, _m2 in items if _n2.get("kind") == "figure"
+                         for b_ in _n2.get("boxes") or []
+                         if b_.get("bbox") and b_.get("page_file", pf) == pf
+                         and bb[1] < b_["bbox"][1] < bb[3] and b_["bbox"][3] < bb[3]
+                         and min(b_["bbox"][2], bb[2]) > max(b_["bbox"][0], bb[0])]
+                if _figb:
+                    subs = (f'<div style="position:absolute;left:0;right:0;'
+                            f'top:{(max(_figb) - bb[1]) * H + 1.0:.2f}mm">{subs}</div>')
+            # ...or run on after the question's own words, as PHY12 sets 1.21's `(a) ... (b)`.
+            if n.get("parts_runin") and not grid:
+                subs = " " + " ".join(marked(sp.get("body", ""), sp.get("marks") or [])
+                                      for sp in sps)
             if shared:
                 # inside a shared container: static, so they stack in reading order -- each in
                 # the size, pitch and ink the book printed it in, so the group takes the height
@@ -1043,15 +1218,34 @@ def render(doc, chapter_dir):
                 # The text hangs where the book hung it (`hang_pt`, measured), first line and
                 # turnovers alike. With the stylesheet's 6.5mm column plus a justified word space,
                 # BIO11L ch13's first lines started 3mm right of their own turnover lines.
-                if lead and n.get("hang_pt"):
-                    h = float(n["hang_pt"]) * PT_MM
+                # A book whose design records its exercise column (PHY12: `1.21` bold black at
+                # x 192pt, the text hung at 220pt) sets it so; the number ran into the text in
+                # the stylesheet's 6.5mm and printed in Class 11's cyan.
+                hang_pt = n.get("hang_pt") or (getattr(d, "question_hang_pt", None)
+                                               if "." in num else None)
+                if lead and hang_pt:
+                    h = float(hang_pt) * PT_MM
                     gs += f";padding-left:{h:.2f}mm;text-indent:-{h:.2f}mm"
                     lead = (f'<span class="qn" style="width:{h:.2f}mm;font-weight:700;color:'
-                            f'{getattr(d, "accent", None) or "#00aeef"}">{esc(num)}</span>'
+                            f'{getattr(d, "question_ink", None) or getattr(d, "accent", None) or "#00aeef"}">'
+                            f'{esc(num)}</span>'
                             if "." in num else
                             f'<span class="qn" style="width:{h:.2f}mm">{esc(num)}.</span>')
+                shown = marked(body, marks)
+                # AN EQUATION IN A GROUP IS TYPESET TOO. The Summary's displays (PHY12L ch01
+                # p038-p040) are members of the Summary box, and this path printed their flat
+                # text -- `E = q/4 π \varepsilon_0 r^2 \hatr \qquad (r \geq R)` on p040.
+                if doc.get("subject") in ("physics", "chemistry") and n.get("latex"):
+                    uses_tex[0] = True
+                    # Chemistry keeps its upright type; physics its italic quantities.
+                    gtex = "\\displaystyle " + (_physics_display(n["latex"])
+                                                if doc.get("subject") == "physics"
+                                                else _chem_rows(n["latex"]))
+                    shown = (f'<span class="tex" data-tex="{esc(gtex)}">{shown}</span>'
+                             + (f'<span style="float:right">{esc(n["eq_number"])}</span>'
+                                if n.get("eq_number") else ""))
                 inner.append(f'<div class="grp {cls}" style="{gs}">{lead}'
-                             f'{marked(body, marks)}{subs}</div>')
+                             f'{shown}{subs}</div>')
             else:
                 # `data-h`: the height the book printed this block at, for `_FIT_JS`. Only on
                 # prose that wraps -- a one-line title or label is held by `nowrap` instead.
@@ -1079,6 +1273,7 @@ def render(doc, chapter_dir):
                 # that names no face of its own is set in roman, and a fraction keeps its italics.
                 # Physics sets its quantities in ITALIC (l b, T, g), so it keeps the math face.
                 if (tex and not physics and "\\frac" not in tex
+                        and not (doc.get("subject") == "chemistry" and "\\begin" in tex)
                         and not re.search(r"\\(?:text|mathrm|mathbf)", tex)):
                     tex = "\\mathrm{" + tex + "}"
                 if tex and physics:
@@ -1086,11 +1281,94 @@ def render(doc, chapter_dir):
                 # At the book's size: a displayed fraction, and names under a formula set as text
                 # (`carbon dioxide` under CO₂ prints at body size, not KaTeX's script size).
                 tex = "\\displaystyle " + tex.replace("\\underset{", "\\underset{\\textstyle ")
-                if kind == "para" and (_TEX_NEEDED.search(tex) or (physics and n.get("latex"))):
+                # CHEMISTRY TYPESETS EVERY DISPLAY TOO. Its sums (`12.11 / 18.0 / 1.012`, an
+                # `array` with rules) and stacked `= ...` lines carry no `\frac`, so they printed
+                # as the flat text -- `lccl Hydrogen + Oxygen -> Water ; 2g 16g 18g`, `l 12.11 ;
+                # 18.0 ; ... hline` (CHE11L-ch01 p013, p015, 2026-11-06).
+                chem = doc.get("subject") == "chemistry"
+                if chem:
+                    # characters the box holds at body size (0.5em a character)
+                    # -- of the column, not of the fragment's box (`Molarity (M) = ...` fits on
+                    # its line in the book), and only where the book's box holds two lines
+                    cap = (max(int(w_mm / PT_MM / 5.0), 46)
+                           if box_h_pt >= 1.8 * float(n.get("print_size_pt") or 10.5) else 0)
+                    tex = _chem_rows(tex, cap=cap)
+                if kind == "para" and (_TEX_NEEDED.search(tex)
+                                       or ((physics or chem) and n.get("latex"))):
                     uses_tex[0] = True
-                    blocks.append(f'<div class="blk {cls} eqtex"{fit} style="{style}">'
+                    # A DISPLAY IS SET AT THE TEXT'S SIZE. Its measured size is the text layer's
+                    # smallest span -- a subscript -- so PHY12L ch01's Eq. (1.1) was typeset at
+                    # 6pt. Physics prints displays at body size: 9.5pt in an Example box (the
+                    # tinted panel), 10.5pt in the running text.
+                    # Chemistry too: `(1 m/100 cm)^3 => ...` was typeset at 6.4pt (p014).
+                    if physics or chem:
+                        want = 9.5 if "background:" in style else 10.5
+                        # (chemistry both ways: a display that landed on a Symbol-face
+                        # fragment measured 12.9pt -- `Number of moles of CO2 ...`, p022)
+                        if sz < 0.9 * want or (chem and sz > 1.1 * want):
+                            style = re.sub(r"font-size:[0-9.]+pt", f"font-size:{want:.2f}pt",
+                                           style, count=1)
+                            sz = want
+                        # ...and FLUSH LEFT at its measured start, as the book sets a display
+                        # (`F = 1/4πε0 |q1 q2|/r²` indented under the paragraph), not centred.
+                        style += ";justify-content:flex-start;text-align:left"
+                    fitbox = ""
+                    if chem:
+                        # the box the book printed it in, both ways; the line-height fit
+                        # (`data-h`) squeezed a four-row display into one line's depth
+                        fit = ""
+                        fitbox = ' data-fitbox="1"'
+                        if not re.search(r"(^|;)\s*height:", style) and box_h_pt > 0:
+                            style += f";height:{box_h_pt * PT_MM:.2f}mm"
+                        # a one-line display carries only `min-width`; the fit needs the box
+                        # it may not leave (p012's sums ran into the next column)
+                        style = re.sub(r"(^|;)min-width:", r"\1width:", style)
+                        style = style.replace("white-space:nowrap;", "")
+                    blocks.append(f'<div class="blk {cls} eqtex"{fit}{fitbox} style="{style}">'
                                   f'<span class="tex" data-tex="{esc(tex)}">'
                                   f'{marked(body, marks)}</span></div>')
+                    # THE EQUATION'S NUMBER, flush right on the display's lines as the book
+                    # sets `(1.1)`. A2S reads it into `eq_number`; it sits inside the measured
+                    # box, whose right edge is the column's.
+                    if n.get("eq_number"):
+                        # ...at the COLUMN's right edge, not the formula's: a display gathered
+                        # from the layer is only as wide as its glyphs, and Eq. (1.11) (p022)
+                        # printed its number over `ΔS cos θ`. The column's edge is the furthest
+                        # right any text block on this sheet reaches, within this column.
+                        col_r = max([b_[2] for _n, b_, _t, _m in items
+                                     if b_ and b_[0] < bb[2] and b_[2] > bb[0]
+                                     and _n.get("kind") in ("para", "section", "list")
+                                     and not _n.get("latex")
+                                     # ...of THIS column, near the display: the Volta box's
+                                     # text beside p047's (2.3) reached the sheet's edge, and
+                                     # the number printed on the box's blue strip
+                                     and b_[0] <= bb[0] + 0.03
+                                     and abs((b_[1] + b_[3]) / 2 - (bb[1] + bb[3]) / 2) < 0.15]
+                                    + [bb[2]])
+                        # ...and never over what is printed to its right on the same rows: a
+                        # figure, its caption, a box, a side strip.
+                        _obst = [b_ for _n, b_, _t, _m in items
+                                 if b_ and _n is not n and not _n.get("latex")
+                                 and b_[0] > bb[0] + 0.1 and b_[0] < col_r
+                                 and min(b_[3], bb[3]) - max(b_[1], bb[1]) > 0]
+                        _obst += [f_["bbox"] for f_ in p.get("furniture") or []
+                                  if f_.get("kind") == "side label" and len(f_.get("bbox") or []) == 4
+                                  and f_["bbox"][0] > bb[0] + 0.1 and f_["bbox"][0] < col_r
+                                  and min(f_["bbox"][3], bb[3]) - max(f_["bbox"][1], bb[1]) > 0]
+                        if _obst:
+                            col_r = max(bb[0] + 0.05, min(o[0] for o in _obst) - 0.006)
+                        _eqno_align = ("flex-end" if "\\\\" in (n.get("latex") or "")
+                                       and not design_lib.is_measured(doc["book_id"])
+                                       else "center")
+                        blocks.append(
+                            f'<div class="blk eqno" style="left:{bb[0] * W:.2f}mm;'
+                            f'top:{bb[1] * H:.2f}mm;width:{(col_r - bb[0]) * W:.2f}mm;'
+                            f'height:{max((bb[3] - bb[1]) * H, 4.0):.2f}mm;display:flex;'
+                            # a display of several lines carries its number on the LAST one, as
+                            # the book sets Eq. (1.5): centred, it ran into the long first line
+                            f'align-items:{_eqno_align};justify-content:flex-end;'
+                            f'font-size:{min(sz, 10.5):.1f}pt;color:#231f20">'
+                            f'{esc(n["eq_number"])}</div>')
                     continue
                 # A list in one box prints its items joined by newlines (`_join_items`), its body
                 # by spaces -- same length, same offsets -- so the measured lines still apply.
@@ -1116,6 +1394,15 @@ def render(doc, chapter_dir):
                 n_lines = n.get("line_count") or 0
                 pitch_mm = (box_h_pt * PT_MM / n_lines
                             if box_h_pt > 0 and n_lines >= n_rows else None)
+                # ...unless the count is wrong. PHY12L ch01's Points to Ponder items counted 4
+                # lines for 6 printed (rows 6.0mm apart, the type then shrunk to fit the box) and
+                # item 5 counted too many (2.96mm: its lines overprinted). Where the estimate
+                # strays from the pitch the page measured, the measured pitch is the book's.
+                if (pitch_mm and n.get("line_pitch_pt")
+                        and not design_lib.is_measured(doc["book_id"])):
+                    lp = float(n["line_pitch_pt"]) * PT_MM
+                    if not 0.8 * lp <= pitch_mm <= 1.25 * lp:
+                        pitch_mm = lp
                 # A BULLETED LIST KEEPS ITS LINE PITCH AND OPENS UP BETWEEN ITEMS. Each `•` sits on
                 # a baseline of its own, so `line_count` counts the bullets as lines (13 for
                 # BIO11L ch12 p161's 9 printed lines): depth over that set the rows 3.8mm apart
@@ -1128,6 +1415,24 @@ def render(doc, chapter_dir):
                 # ...and ONE item hangs too: BIO12L ch05 p095's list fragment is item (ii) alone
                 # (item (i) printed on p094), and set as plain text its turnover lines ran out
                 # to the margin instead of under `The`.
+                # A2's own line breaks (build's `hard_breaks`): Example 1.6's `F1 + F2 + F3 = 0`
+                # on its line, not in mid-sentence. A fragment's offsets are its slice's.
+                if n.get("hard_breaks") and not design_lib.is_measured(doc["book_id"]):
+                    whole = n.get("body") or ""
+                    off = whole.find(body) if body else -1
+                    if off >= 0:
+                        breaks = [b_ - off for b_ in n["hard_breaks"] if off < b_ < off + len(body)]
+                # A LINE THAT OPENS WITH A DISPLAY: `c = 1/√(μ0ε0). The value of c equals ...`
+                # (PHY12L ch08 p212) prints the formula and then the prose on ONE line. The
+                # paragraph's box starts where the formula does, so its first line is indented
+                # past the formula instead of printing over it.
+                if kind == "para" and not design_lib.is_measured(doc["book_id"]):
+                    _lead_eq = [b_ for _n2, b_, _t2, _m2 in items
+                                if _n2.get("latex") and b_ and _n2 is not n
+                                and abs(b_[1] - bb[1]) < 0.008 and b_[0] <= bb[0] + 0.02
+                                and b_[2] < bb[2] - 0.1]
+                    if _lead_eq:
+                        style += f";text-indent:{(max(e_[2] for e_ in _lead_eq) - bb[0]) * W + 1.5:.2f}mm"
                 hang = n.get("first_indent_pt")
                 content = (_items_html(body, marks, pitch_mm, bullet=bool(n.get("marker")),
                                        hang_mm=float(hang) * PT_MM if hang else None)
@@ -1194,12 +1499,25 @@ def render(doc, chapter_dir):
                 # AvantGarde-Demi 8pt grey #6d6f71, Class 11 in Bookman small caps.
                 hb = p["header_bbox"]
                 side = (p.get("page_side") or "recto").lower()
+                align = "right" if side == "verso" else "left"
+                extra = ""
+                if not design_lib.is_measured(doc["book_id"]):
+                    # PHY12 prints its head as set -- `Electric Charges` / `and Fields`, two
+                    # centred lines of 15pt Century Gothic -- not in the class's small caps.
+                    align, extra = "center", ";font-variant:normal;white-space:pre-line"
+                    # ...but CHE11 prints `CHEMISTRY` / `SOME BASIC CONCEPTS OF CHEMISTRY`,
+                    # ranged to its folio, where the layer holds `chemistry` (All Caps).
+                    _rh = getattr(design_lib.design_for(doc["book_id"]), "running_head", None)                         if design_lib.parse_book_id(doc["book_id"])[0] else None
+                    if (_rh or {}).get("caps"):
+                        align, extra = ("right" if side == "verso" else "left",
+                                        ";font-variant:normal;text-transform:uppercase")
+                n_lines = head.count("\n") + 1
                 furn += (f'<div class="furn rhead" style="left:{hb[0] * W:.2f}mm;'
                          f'top:{hb[1] * H:.2f}mm;width:{(hb[2] - hb[0]) * W:.2f}mm;'
                          f'font-size:{hst.get("size") or 9.5}pt;letter-spacing:0;'
-                         f'line-height:{(hb[3] - hb[1]) * H:.2f}mm;'
+                         f'line-height:{(hb[3] - hb[1]) * H / n_lines:.2f}mm;'
                          f'color:{hst.get("color") or "#231f20"}{_face(hst.get("font"))};'
-                         f'text-align:{"right" if side == "verso" else "left"}">'
+                         f'text-align:{align}{extra}">'
                          f'{esc(head)}</div>')
             elif head:
                 side = (p.get("page_side") or "recto").lower()
@@ -1215,6 +1533,33 @@ def render(doc, chapter_dir):
                     hx = 17.0 if side == "recto" else W * 0.34
                     furn += (f'<div class="furn rhead" style="left:{hx:.2f}mm;'
                              f'top:{top:.2f}mm">{esc(head)}</div>')
+            # SIDEWAYS LABELS on the page's furniture -- `EXAMPLE 1.1` turned up the blue strip
+            # beside each Example (PHY12) -- at their measured box, turned as printed.
+            for f in p.get("furniture") or []:
+                if f.get("kind") != "side label" or not f.get("text") or len(f.get("bbox") or []) < 4:
+                    continue
+                fb, fst = f["bbox"], f.get("style") or {}
+                bw, bh = (fb[2] - fb[0]) * W, (fb[3] - fb[1]) * H
+                cx, cy = (fb[0] + fb[2]) / 2 * W, (fb[1] + fb[3]) / 2 * H
+                label = re.sub(r"\s+", " ", f["text"]).strip()
+                # Only a label printed in capitals is set in small caps (`EXAMPLE 2.3`). The
+                # rail's `Electric potential, equipotential surfaces:` and its video.mit.edu
+                # link (PHY12L ch02 p053) print in lower case, and in small caps the link ran
+                # far past its measured length; such a note is also fitted to that length.
+                caps = label.isupper()
+                size = float(fst.get("size") or 9)
+                if not caps:
+                    est = len(label) * size * 0.5 * PT_MM
+                    if est > bh:
+                        size = max(5.0, size * bh / est)
+                furn += (f'<div class="furn slabel" style="left:{cx - bh / 2:.2f}mm;'
+                         f'top:{cy - bw / 2:.2f}mm;width:{bh:.2f}mm;height:{bw:.2f}mm;'
+                         f'line-height:{bw:.2f}mm;text-align:{"center" if caps else "left"};'
+                         f'white-space:nowrap;'
+                         f'transform:rotate({int(f.get("rotate") or -90)}deg);z-index:3;'
+                         f'font-variant:{"small-caps" if caps else "normal"};font-size:{size:.1f}pt;'
+                         f'color:{fst.get("color") or "#ffffff"}{_face(fst.get("font"))}">'
+                         f'{esc(label.title() if label.isupper() else label)}</div>')
             fol = getattr(d, "folio", None)
             mf = p.get("folio")
             if measured and mf and p.get("printed") is not None:
@@ -1361,9 +1706,15 @@ table.grid.plain{{width:auto}} .tcap{{font-weight:700;font-size:9.5pt;text-align
 .tbl .tcap{{background:#fff;margin:0;padding:0 0 2.2mm}}
 table.grid th,table.grid td{{border:.4pt solid #f0c89a;padding:.5mm 1.2mm;
                             text-align:left;vertical-align:top}}
-table.grid th{{font-weight:700;background:#fdd9b0}}
+table.grid th{{font-weight:700;background:var(--th,#fdd9b0)}}
+table.grid.ruled th,table.grid.ruled td{{border:var(--rw,.5pt) solid var(--rule,#221f1f)}}
+table.grid.ruled.norows td{{border-top:none;border-bottom:none}}
+table.grid.ruled.norows tbody tr:last-child td{{border-bottom:var(--rw,.5pt) solid var(--rule,#221f1f)}}
+table.grid.ruled.nocols th,table.grid.ruled.nocols td{{border-left:none;border-right:none}}
+table.grid.ruled.nocols th:first-child,table.grid.ruled.nocols td:first-child{{border-left:var(--rw,.5pt) solid var(--rule,#221f1f)}}
+table.grid.ruled.nocols th:last-child,table.grid.ruled.nocols td:last-child{{border-right:var(--rw,.5pt) solid var(--rule,#221f1f)}}
 table.grid td.nw{{white-space:nowrap}}
-table.grid td{{background:#fef1e1}}
+table.grid td{{background:var(--td,#fef1e1)}}
 .bar{{position:sticky;top:0;z-index:9;background:#111;color:#eee;font:12px ui-monospace,
       monospace;padding:7px 12px;display:flex;gap:10px;flex-wrap:wrap}}
 .tag{{background:#2a2a2a;padding:2px 7px;border-radius:3px}}
@@ -1394,8 +1745,20 @@ table.grid td{{background:#fef1e1}}
 
 def write(doc, chapter_dir):
     out = os.path.join(chapter_dir, "chapter-exact.html")
+    # A book whose design sets `print_render` (CHE11) is set from its own print: the page's
+    # ground plus its live text at the printed positions (`render_print`). Every other book
+    # keeps the tree renderer below, unchanged.
+    try:
+        _d = design_lib.design_for(doc.get("book_id") or "")
+    except (KeyError, ValueError):
+        _d = None
+    if getattr(_d, "print_render", False):
+        import render_print
+        html = render_print.render(doc, chapter_dir)
+    else:
+        html = render(doc, chapter_dir)
     with open(out, "w", encoding="utf-8") as fh:
-        fh.write(render(doc, chapter_dir))
+        fh.write(html)
     return out
 
 

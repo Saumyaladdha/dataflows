@@ -69,6 +69,9 @@ import book_design as design_lib  # noqa: E402
 
 BOLD_NAMES = ("Bold", "Demi", "Black", "Heavy", "Semibold")
 ITALIC_NAMES = ("Italic", "Oblique")
+# Devanagari (the Hindi books, BIO11H). Latin text never matches, so a test gated on it leaves
+# every English, Chemistry and Physics book as it was.
+_DEVA = re.compile(r"[ऀ-ॿ]")
 
 # Where a book id's pages live. <SUBJECT><CLASS><EDITION>, edition L=latest O=older.
 #
@@ -77,7 +80,9 @@ ITALIC_NAMES = ("Italic", "Oblique")
 # `inputs/ncert/latest/Class_11th/Biology/` needed you to know that "latest" meant the
 # rationalised edition everyone calls "new".
 SUBJECT_DIR = {"BIO": "biology", "CHE": "chemistry", "PHY": "physics"}
-EDITION_DIR = {"L": "new", "O": "old"}
+# H = the latest edition in Hindi (BIO11H): `source_pdfs/new/class_11/biology_hindi/`.
+EDITION_DIR = {"L": "new", "O": "old", "H": "new"}
+LANG_DIR_SUFFIX = {"H": "_hindi"}
 SOURCE_ROOT = "source_pdfs"
 
 
@@ -86,7 +91,8 @@ def pdf_path(book_id, chapter_num):
     subject = SUBJECT_DIR[book_id[:3]]
     class_dir = "class_%s" % book_id[3:5]
     edition = EDITION_DIR[book_id[5]]
-    base = os.path.join(SOURCE_ROOT, edition, class_dir, subject)
+    base = os.path.join(SOURCE_ROOT, edition, class_dir,
+                        subject + LANG_DIR_SUFFIX.get(book_id[5], ""))
     if not os.path.isdir(base):
         raise SystemExit("no source folder %s (book %s)" % (base, book_id))
     pretty = {"biology": "Bio", "chemistry": "Chem", "physics": "Phy"}[subject]
@@ -147,6 +153,13 @@ def _smallcaps(spans):
     heading). Ordinary ALL-CAPS headings set at one size are left alone.
     """
     letters = [s for s in spans if s["text"].strip()]
+    # HINDI BOOKS HAVE NO SMALL CAPS. Their Latin words are set in 10pt Bookman beside 14pt
+    # Chanakya (the Hindi face is cut small on its body), so `15.1.3.1` + `ABO ` + `समूह`
+    # (BIO11H-ch15 p003) has the size ratio of a small-caps heading and came out `abo समूह`.
+    # A line holding a Chanakya span or Devanagari text is never small caps; no Latin book
+    # carries either, so every other book is unchanged.
+    if any("Chanakya" in (s.get("font") or "") or _DEVA.search(s["text"]) for s in spans):
+        return None
     whole = _smallcaps_run(letters)
     if whole or len(letters) < 3:
         return whole
@@ -317,15 +330,31 @@ def runs_for_lines(lines):
     # p032) is a 6.1pt line under the 10.5pt row. Measured against itself it is a normal
     # character, so `N2` reached the page as a plain 2. Against its row it is plainly a
     # subscript. Same row also means no forced space between `N` and its `2`.
-    row_of = {}
+    row_of, row_origin, row_tops = {}, {}, {}
     for row in row_list:
         spans_r = [s for l in row for s in l["spans"] if s["text"].strip()]
         if not spans_r:
             continue
         rsize = max(s["size"] for s in spans_r)
         rbase = max(s["bbox"][3] for s in spans_r if s["size"] >= rsize - 0.05)
+        # HINDI BOOKS: a Latin word set in 10pt Bookman inside a 14pt Chanakya line sits ON the
+        # Hindi baseline (BIO11H-ch15 p004 `Rh`, `AB`; p012 `स्तंभ I`) but is small and its box
+        # ends higher, so the size/box test read it as a superscript. A Chanakya row records its
+        # baseline (span origin) and a span on that baseline is never a script. Rows without a
+        # Chanakya font keep rbase_origin None, so every other book is unchanged.
+        ch_origins = [round(s["origin"][1], 1) for s in spans_r if "Chanakya" in s["font"]]
+        rorigin = collections.Counter(ch_origins).most_common(1)[0][0] if ch_origins else None
+        # ...and a Latin span that OPENS ON A LOWERED SPACE takes that space's origin: BIO11H-ch14
+        # p005 sets `O`+sub `2 `+`और`+` CO`+sub `2`, the space of ` CO` sits at the subscript's
+        # depth, and `CO` read as a subscript. Its box top is the top of a Latin piece of the
+        # same face and size on the Hindi baseline, which marks it as on the baseline too.
+        rtops = {(s["font"], round(s["size"], 1)): s["bbox"][1] for s in spans_r
+                 if rorigin is not None and "Chanakya" not in s["font"]
+                 and abs(s["origin"][1] - rorigin) < 0.6}
         for k, l in enumerate(row):
             row_of[id(l)] = (rsize, rbase, row[k + 1] if k + 1 < len(row) else None)
+            row_origin[id(l)] = rorigin
+            row_tops[id(l)] = rtops
     runs, dehyphenated = [], []
     for li, line in enumerate(lines):
         spans = [s for s in line["spans"] if s["text"].strip()]
@@ -358,11 +387,31 @@ def runs_for_lines(lines):
                 # the SAME baseline as the capitals, but their font box is shorter, so the
                 # baseline test reads every one of them as a superscript -- which rendered
                 # `The Living World` as `T`+`he `(sup)+`L`+`iving `(sup).
-                "script": None if sc and sc[i][2] else _script(s, line_size, line_base),
+                "script": None if (sc and sc[i][2]) or (
+                    row_origin.get(id(line)) is not None and not s["flags"] & 1
+                    and (abs(s["origin"][1] - row_origin[id(line)]) < 0.6
+                         or (s["text"][:1].isspace()
+                             and abs(row_tops[id(line)].get((s["font"], round(s["size"], 1)),
+                                                            -99) - s["bbox"][1]) < 0.6))
+                ) else _script(s, line_size, line_base),
+                # CHE11: A RUN OF WORDS IS NEVER A SCRIPT. An 8pt footnote line beside its 12pt
+                # `*` and 10.5pt `|ψ|` read as raised against them, and `If probability density`
+                # printed as superscript (CHE11O-ch02 p030, ch06 p019; CHE11L-ch05 p019).
                 "color": "#%06x" % s["color"],
                 "size": round(s["size"], 1),
                 "font": s["font"],
             })
+        if _WORDS_NOT_SCRIPT:
+            for pc in pieces:
+                # (a real WORD of 4+ letters: `q` with subscript `sys rev` is two abbreviations
+                # and stays a subscript, CHE11L-ch05)
+                # SUPERSCRIPTS only: a subscript can be words -- ∆fH⊖ with subscript `bonds of
+                # products` (CHE11L-ch05 p019, CHE11O-ch06 p019)
+                if (pc["script"] == "sup" and " " in pc["t"].strip()
+                        and len(re.findall(r"[A-Za-z]", pc["t"])) >= 6
+                        and re.search(r"[A-Za-z]{4,}", pc["t"])):
+                    _WORDS_NOT_SCRIPT_LOG.append(pc["t"])
+                    pc["script"] = None
         # A piece followed by more of the SAME printed row: a space only where the page leaves
         # a word gap, never a forced one (`N` + subscript `2` stays `N2`).
         if same_row_next is not None and pieces:
@@ -494,13 +543,69 @@ def is_imprint(text):
     return bool(_IMPRINT_RE.match((text or "").strip()))
 
 
-def classify(text, runs, bbox, page_w, page_h, body_size):
+# Set by extract() for the book in hand: rules that would move approved (measured) books'
+# classification apply only to unmeasured ones.
+_NEW_RULES = False
+# Set by extract() from the design's `caption_label_set` (CHE11): a caption's label is SET
+# (bold or italic run); a line opening `Fig. 1.6 helps to ...` in the plain body face is prose.
+_CAPTION_LABEL_SET = False
+# Set by extract() from the design's `shadow_copies` (CHE12): see lib/shadow_text.
+_SHADOW = False
+_WORDS_NOT_SCRIPT = False
+_WORDS_NOT_SCRIPT_LOG = []      # audit: the runs the rule un-scripted
+from lib import shadow_text  # noqa: E402
+
+
+def _head_cut(design, page_h, raw=None):
+    """The running-head band's lower edge, as a fraction of this page's height.
+
+    A design that sets `head_cut_from_bottom_pt` (CHE11) finds the band ON THE PAGE: the sheet
+    height and the head's place change from chapter to chapter (ch01 764.7pt with the head 708pt
+    above the foot, ch04 798.5pt with it 722pt above, the first body line 713pt above -- a fixed
+    cut lost ch04's first lines, a fraction let ch02's `structure of atom 37` into the text). The
+    head is the TOPMOST line cluster, in the top 13% of the page, that carries the folio (a line
+    of 1-3 digits, alone or at either end); the cut is just under it. No such cluster (an opener):
+    the bottom-anchored value, else `head_cut_frac`."""
+    if design is None:
+        return 0.11
+    fb = getattr(design, "head_cut_from_bottom_pt", None)
+    if fb and raw:
+        lines = []
+        for b in raw.get("blocks") or []:
+            for l in b.get("lines") or []:
+                t = "".join(sp_.get("text", "") for sp_ in l.get("spans") or []).strip()
+                if t:
+                    lines.append((l["bbox"][1], l["bbox"][3], t))
+        lines.sort()
+        top = [x for x in lines if x[0] < 0.13 * page_h]
+        if top:
+            y0 = top[0][0]
+            cluster = [x for x in top if x[0] <= y0 + 4]
+            folio = any(re.fullmatch(r"\d{1,3}", x[2]) or re.match(r"\d{1,3}\s", x[2])
+                        or re.search(r"\s\d{1,3}$", x[2]) for x in cluster)
+            if folio:
+                bottom = max(x[1] for x in cluster)
+                nxt = [x[0] for x in lines if x[0] > bottom - 0.5]
+                cut = (bottom + min(nxt)) / 2 if nxt else bottom + 2
+                return min(cut, bottom + 6) / page_h
+    if fb and page_h > fb:
+        return (page_h - fb) / page_h
+    return getattr(design, "head_cut_frac", 0.11)
+
+
+def classify(text, runs, bbox, page_w, page_h, body_size, head_cut=0.11, foot_cut=0.92):
     """What the element IS on the printed page."""
     size = max((r["size"] for r in runs), default=0)
     x0f, y0f = bbox[0] / page_w, bbox[1] / page_h
     colour = runs[0]["color"] if runs else "#000000"
     if y0f > 0.93 and is_imprint(text):
         return "reprint_line"
+    # A PRINTER'S JOB SLUG at the page foot -- `C:\Chemistry XI\Unit-2\Unit-2(2)-Lay-3(reprint).pmd
+    # 27.7.6, 16.10.6 (Reprint)` (CHE11O ch02 p014; the only one in all 73 source PDFs,
+    # 2026-11-17) -- is PageMaker file info, not book text: it shipped as a paragraph and its
+    # backslashes read as LaTeX commands in the MD.
+    if y0f > 0.9 and re.search(r"[A-Z]:\\\S.*\.(?:pmd|p65|indd)\b", text):
+        return "page_furniture"
     # A bare number standing on its own, set in the OUTER margin rather than in the measure:
     # that is the folio, and on a Class 12 page it sits two-thirds of the way down (measured
     # BIO12L ch3 p002: `42` at x 0.110-0.138, y 0.794). Without this it classified as a
@@ -515,14 +620,32 @@ def classify(text, runs, bbox, page_w, page_h, body_size):
     # its header sits higher -- and was taken for the running head and dropped from the chapter.
     # Class 12 sets its fourth-level headings ITALIC, not bold, at 12pt: `4.2.2.1 Incomplete
     # Dominance` opens BIO12L ch04 p010 at y 0.107 and went the same way.
-    if (y0f < 0.11 and re.match(r"^\d+\.\d+(\.\d+)*\s+\S", text) and runs
+    if (y0f < head_cut and re.match(r"^\d+\.\d+(\.\d+)*\s+\S", text) and runs
             and (runs[0].get("b") or runs[0].get("i")) and size >= body_size * 1.05):
         return "section_heading"
     # A TABLE OR FIGURE CAPTION IS NEVER THE RUNNING HEAD. `Table 4.1: Contrasting Traits Studied
     # by` opens BIO12L ch04 p005 at y 0.108 -- the Class 12 sheet's head sits higher -- and was
     # filed as the head, so the table had no caption to grow from and vanished from all three
     # deliverables, its rows with it.
-    if (y0f < 0.11 or y0f > 0.92) and len(text) < 60 and not _TABLE_RE.match(text) \
+    # The 0.11 band is Biology's (head 0.083, first body line 0.136). CHE11 (630 x 746.7pt) sets
+    # its head at 0.060-0.074 and starts the body at 0.103, so every short first line under the
+    # head -- `1.1 IMPORTANCE OF CHEMISTRY`, `Solution`, a box title -- was filed as the running
+    # head and left the chapter (CHE11L-ch01, 2026-11-06). A book that measured its own band
+    # passes `head_cut`.
+    # A LONG HEAD WITH ITS FOLIO (CHE11): `organic chemistry – some basic principles and
+    # techniques 257` is 60 characters -- over the 60 limit below, so it was typed a paragraph,
+    # its title split off as a side note into the text 19 times and the folio lost (CHE11L-ch08,
+    # every recto). In the head band, a line that is a title plus a folio is the running head.
+    if _CAPTION_LABEL_SET and y0f < head_cut and len(text) < 100:
+        _f, _h, _ = split_head_line(text, runs)
+        # (Hindi: `अध्याय` chapter, `इकाई`/`एकक` unit. `\b` fires inside a Devanagari word --
+        # `अध्यायों` -- so the end is "no letter or sign follows"; identical on Latin text.)
+        if _f is not None and _h and not re.match(r"(?i)(chapter|unit|अध्याय|इकाई|एकक)(?![\wऀ-ॿ])", _h):
+            return "running_header"
+    # The FOOT band: 0.92 everywhere but CHE12, which sets its running head and folio
+    # (`Chemistry  2` / `3  Solutions`) at y 0.902 of its 784.8pt sheet, 10pt under the last
+    # body line (design `foot_cut_frac`, CHE12L-ch01, 2026-11-12).
+    if (y0f < head_cut or y0f > foot_cut) and len(text) < 60 and not _TABLE_RE.match(text) \
             and not re.match(r"(?i)^fig(ure|\.)\s*\d+\.\d+", text.strip()):
         if size <= body_size * 1.2:
             return "running_header"
@@ -531,7 +654,7 @@ def classify(text, runs, bbox, page_w, page_h, body_size):
         # (`Biomolecules 107`, Figure 9.1 filling the page) was typed chapter_title, lost its
         # folio, and came out as page "4", verso.
         folio, head, _ = split_head_line(text, runs)
-        if folio is not None and head and not re.match(r"(?i)(chapter|unit)\b", head):
+        if folio is not None and head and not re.match(r"(?i)(chapter|unit|अध्याय|इकाई|एकक)(?![\wऀ-ॿ])", head):
             return "running_header"
         return "chapter_title"
     if size >= body_size * 1.8:
@@ -548,29 +671,54 @@ def classify(text, runs, bbox, page_w, page_h, body_size):
     # NCERT's end-of-chapter headings carry no number -- SUMMARY, EXERCISES, GLOSSARY. They are
     # set at heading size, so size is what identifies them; without this they read as one-word
     # paragraphs and a chapter renders with no visible structure after its last numbered section.
-    if len(text) < 30 and size > body_size * 1.1 and text.strip().isalpha():
+    # A Hindi word is not `isalpha()`: its vowel signs (ा ं ्) are marks, so `सारांश` and
+    # `अभ्यास` (BIO11H-ch15, 18pt over 14pt body) were typed paragraphs. One Devanagari word
+    # passes too; a Latin line is tested exactly as before.
+    if len(text) < 30 and size > body_size * 1.1 and (
+            text.strip().isalpha() or re.fullmatch(r"[ऀ-ॣॱ-ॿ]+", text.strip())):
         return "section_heading"
     # A CAPTION NAMES THE FIGURE; A SENTENCE MENTIONS IT. `Figure 1.1 Taxonomic categories
     # showing hierarchial arrangement` is a caption; `Table 1.1 indicates the taxonomic
     # categories to which some common organisms belong.` is running prose, and typing it as a
     # caption turned a paragraph into a figure node with no picture. A caption is short and is
     # not a sentence -- it does not end in a full stop and does not run past a line or two.
-    m_cap = re.match(r"^(Figure|Fig\.|TABLE|Table)\s*\d+\.\d+(.*)$", text, re.S)
+    # PHY12 prints `FIGURE 4.7 Illustration of ...` in capitals (unmeasured books only): read as
+    # prose, every caption lost its number and its lines were left as paragraphs.
+    # The Hindi books label `चित्र 15.2` (figure) and `तालिका 15.1` (table) (BIO11H-ch15): the
+    # captions were typed paragraphs and one was swallowed by its figure as a label.
+    _cap_words = (r"Figure|Fig\.|Fig(?=\s*\d+\.\d+\s*:)|TABLE|Table|चित्र|तालिका"
+                  + (r"|FIGURE" if _NEW_RULES else ""))
+    m_cap = re.match(r"^(" + _cap_words + r")\s*\d+\.\d+(.*)$", text, re.S)
     if m_cap:
         tail = m_cap.group(2).strip()
         # Long is not prose: Figure 3.1's caption lists every alga it shows (BIO11L ch03 p025,
         # 190 characters) and was typed a paragraph, losing its figure number. Prose is a long
         # text that ENDS a sentence.
+        # (A Hindi sentence ends in the danda `।`, which no Latin text carries.)
         looks_like_prose = ((len(text) > 160 and text.rstrip().endswith("."))
+                            or text.rstrip().endswith("।")
                             or re.match(r"^(indicates|shows|gives|lists|is|are|was|were|"
-                                        r"presents|summaris|describ)", tail, re.I))
+                                        r"presents|summaris|describ)", tail, re.I)
+                            # `Figure 2.28 (a) shows two capacitors ...` opens a paragraph
+                            # (PHY12L ch02 p072): a panel letter before the verb
+                            or (_NEW_RULES and re.match(
+                                r"^(\([a-z]\)\s*)?(indicates|shows|gives|lists|is|are|presents|"
+                                r"describ|depicts|illustrat|displays|represents|exhibits)",
+                                tail, re.I)))
         # ...unless it is SET as a caption: its label a bold run of its own, the text below body
         # size. Figure 1.8's caption (BIO12L ch01 p010) is 197 characters ending in a full stop,
         # `Figure 1.8` in Bookman-Demi at 9.5pt over 10.5pt prose, and was typed a paragraph.
-        label = re.match(r"^(Figure|Fig\.|TABLE|Table)\s*\d+\.\d+", text).group(0)
+        label = re.match(r"^(" + _cap_words + r")\s*\d+\.\d+", text).group(0)
         set_as_caption = (runs and runs[0].get("b") and runs[0]["t"].strip().startswith(label)
                           and size < body_size * 0.97)
-        if set_as_caption or not looks_like_prose:
+        # A BOOK THAT ALWAYS SETS ITS CAPTION LABEL (CHE11): `Fig. 1.6 helps to visualise these
+        # relations.` (CHE11L-ch01 p009) is set wholly in the plain body face -- the real caption
+        # `Fig. 1.6 Different units ...` below the drawing opens with a bold-italic label. Typed a
+        # caption, the sentence took the drawing and the true caption became a second Fig. 1.6.
+        label_plain = runs and not (runs[0].get("b") or runs[0].get("i"))
+        if _CAPTION_LABEL_SET and label_plain:
+            pass
+        elif set_as_caption or not looks_like_prose:
             return "figure_caption"
     # A note set in the MARGINAL RAIL, not in the measure. The rail mirrors every page, so
     # testing only the left edge found it on versos and missed it on every recto -- measured on
@@ -584,12 +732,13 @@ def classify(text, runs, bbox, page_w, page_h, body_size):
     if ((x0f < 0.30 or x0f > 0.68) and size < body_size
             and (bbox[2] - bbox[0]) / page_w < 0.40):
         return "side_note"
-    if re.match(r"^\(?[ivx]+\)|^\(?[a-d]\)|^\d+\.\s", text.strip()):
+    # (Hindi parts are `(क)`..`(घ)`, the twin of `(a)`..`(d)`; no Latin text starts with one.)
+    if re.match(r"^\(?[ivx]+\)|^\(?[a-d]\)|^\(?[कखगघ]\)|^\d+\.\s", text.strip()):
         return "list"
     return "paragraph"
 
 
-def split_head_line(text, runs):
+def split_head_line(text, runs, box_w=None):
     """`24 Biology` / `Plant Kingdom 29` -> (folio, head_text, folio_at). Else (None, text, None).
 
     NCERT sets the folio and the running head on ONE line at opposite ends of the measure, and
@@ -610,6 +759,19 @@ def split_head_line(text, runs):
         return int(m.group(2)), m.group(1).strip(), "end"
     if re.fullmatch(r"\d{1,3}", t):
         return int(t), "", None
+    # GLUED: `THERMODYNAMICS161` (CHE11O ch06, 2022-23 Ghostscript PDF, 2026-11-16) -- the
+    # space between head and folio is its own hair-thin glyph mid-measure, so the join drops it
+    # and every recto lost its folio. Taken only when the caller passes the line's printed width
+    # and it is far wider than the text could set (the folio prints at the other end).
+    if box_w:
+        size = next((r.get("size") for r in runs or [] if r.get("size")), 9.0)
+        if box_w > 2.0 * 0.7 * size * len(t):
+            m = re.match(r"^(\d{1,3})([A-Z][A-Z ,&'’-]*\S)$", t)
+            if m:
+                return int(m.group(1)), m.group(2).strip(), "start"
+            m = re.match(r"^(\S[A-Z ,&'’-]*[A-Z])(\d{1,3})$", t)
+            if m:
+                return int(m.group(2)), m.group(1).strip(), "end"
     return None, t, None
 
 
@@ -963,6 +1125,35 @@ def _visible_drawings(page):
     return out, raw
 
 
+def _panel_shadow(bb, panels, reach=10.0):
+    """An image that is a panel's soft DROP SHADOW (CHE12): the shadow is raster -- a block the
+    panel's size and 1-2px strips along its edges -- and as image fragments it became a
+    "figure" over the box, absorbing its labels (CHE12L-ch01 p005)."""
+    x0, y0, x1, y1 = bb
+    for r in panels:
+        if (r.x0 - reach <= x0 and x1 <= r.x1 + reach and r.y0 - reach <= y0
+                and y1 <= r.y1 + reach and ((x1 - x0) * (y1 - y0) >= 0.6 * r.width * r.height
+                                            or min(x1 - x0, y1 - y0) <= 3.0)):
+            return True
+    return False
+
+
+def _is_panel_shape(d, min_side=40.0):
+    """A ROUNDED RECTANGLE IS A PANEL, NOT ARTWORK (CHE12).
+
+    The Class 12 Chemistry book draws every Example, Intext Questions, Summary and Exercises box
+    as a white rounded panel with a cyan, coral or green rounded bar down one side -- each ONE
+    path of four lines and four curves. Clustered, they made `figures` out of a slice of the box,
+    and the labels on them (`Example 1.3`, `Exercises`) were absorbed as the figure's labels
+    and vanished from the text (CHE12L-ch01 p005, p027; 2026-11-12). Gated by the design's
+    `shadow_copies` (the CHE12 switch in this module)."""
+    items = d.get("items") or []
+    kinds = sorted(it[0] for it in items)
+    r = d["rect"]
+    return (len(items) in (8, 9) and kinds.count("c") == 4 and kinds.count("l") >= 4
+            and max(r.width, r.height) >= min_side)
+
+
 def vector_figures(page, text_boxes, page_w, page_h, min_frac=0.025):
     """Figures the book DRAWS rather than places as an image.
 
@@ -993,6 +1184,8 @@ def vector_figures(page, text_boxes, page_w, page_h, min_frac=0.025):
         r = d["rect"]
         if r.width <= 0 or r.height <= 0:
             continue
+        if _SHADOW and _is_panel_shape(d):
+            continue                      # a panel / side bar of CHE12's boxes (see below)
         if r.width >= 0.97 * page_w and r.height >= 0.97 * page_h:
             continue                      # the page ground
         if r.y1 / page_h <= HEAD_ZONE or r.y0 / page_h >= FOOT_ZONE:
@@ -1291,7 +1484,138 @@ def _drop_overprint(blocks, tol=1.0):
     return out
 
 
-_CAPTION_START = re.compile(r"^\s*(?:Figure|Fig\.|TABLE|Table)\s*\d")
+_CAPTION_START = re.compile(r"^\s*(?:Figure|Fig\.|Fig(?=\s*\d+\.\d+\s*:)|TABLE|Table|चित्र|तालिका)\s*\d")
+# PHY12's capitals (`FIGURE 4.7 ...`), for unmeasured books (see `_NEW_RULES`)
+_CAPTION_START_UC = re.compile(r"^\s*(?:FIGURE|Figure|Fig\.|Fig(?=\s*\d+\.\d+\s*:)|TABLE|Table|चित्र|तालिका)\s*\d")
+
+
+def _split_column_tail_captions(elements):
+    """A CAPTION IN THE NEXT COLUMN, delivered as the tail of a paragraph block (CHE11).
+
+    CHE11L-ch08 p025: the layer gave `Fig.8.7  Different types of fractionating columns.` (x
+    328-555, under the figure in the right column) inside the left column's paragraph block (x
+    78-309), because the rows share baselines. The caption was read as body text and lost, and
+    Fig 8.7 went out uncaptioned. Lines lying wholly right of every other line of the block,
+    whose text is the block's tail and opens with a bold `Fig. N.M` label, are a caption."""
+    out = []
+    for e in elements:
+        lines = e.get("_lines") or []
+        txt = e.get("text") or ""
+        runs = e.get("runs") or []
+        if (e.get("role") not in ("paragraph", "list") or len(lines) < 3 or not runs
+                or "".join(r.get("t") or "" for r in runs) != txt):
+            out.append(e)
+            continue
+        cand = None
+        for cut in sorted({l[0][0] for l in lines}):
+            right = [l for l in lines if l[0][0] >= cut]
+            left = [l for l in lines if l[0][0] < cut]
+            if left and right and min(l[0][0] for l in right) > max(l[0][2] for l in left) + 8:
+                cand = (left, right)
+                break
+        if not cand:
+            out.append(e)
+            continue
+        left, right = cand
+        head = right[0][1].strip()
+        k = txt.rfind(head) if head else -1
+        tail = txt[k:] if k > 0 else ""
+        norm = lambda s: re.sub(r"\s+", " ", s).strip()
+        if (not tail or norm(tail) != norm(" ".join(l[1] for l in right))
+                or not re.match(r"Fig\.?\s*\d+\.\d+", tail)):
+            out.append(e)
+            continue
+        # the runs split at character k: the caption keeps its own faces (bold label, italic)
+        pre, post, pos = [], [], 0
+        for r in runs:
+            t = r.get("t") or ""
+            if pos + len(t) <= k:
+                pre.append(dict(r))
+            elif pos >= k:
+                post.append(dict(r))
+            else:
+                pre.append(dict(r, t=t[:k - pos]))
+                post.append(dict(r, t=t[k - pos:]))
+            pos += len(t)
+        if not post or not post[0].get("b"):
+            out.append(e)
+            continue
+        box = lambda ls: [round(min(l[0][0] for l in ls), 1), round(min(l[0][1] for l in ls), 1),
+                          round(max(l[0][2] for l in ls), 1), round(max(l[0][3] for l in ls), 1)]
+        cb, rb = box(right), box(left)
+        rows = len({round(l[0][1]) for l in right})
+        cap = dict(e, role="figure_caption", text=tail.strip(), runs=post, bbox_pt=cb,
+                   _x0=cb[0], _x1=cb[2], _lines=right, line_count=rows)
+        rest = dict(e, text=txt[:k].rstrip(), runs=[r for r in pre if r.get("t")], bbox_pt=rb,
+                    _x0=rb[0], _x1=rb[2], _lines=left,
+                    line_count=max(1, (e.get("line_count") or len(lines)) - rows))
+        if rest["runs"]:
+            rest["runs"][-1] = dict(rest["runs"][-1], t=rest["runs"][-1]["t"].rstrip())
+        out += [rest, cap]
+    return out
+
+
+def _split_column_strays(elements):
+    """A line printed in ANOTHER COLUMN, delivered inside a block, is its own element.
+
+    The layer joins rows that share a baseline: PHY12L ch01 p022 gave the last line of Fig.
+    1.16's caption, `n̂ and ΔS.` (x 108-157, the caption rail), and the footnote beside it (x
+    204-552) as one block. The caption lost its end, and the footnote opened with the caption's
+    words. A line lying wholly left of every other line of its block, with a clear gap, at the
+    start or the end of the block's text, is split off -- the caption join can then take it."""
+    out = []
+    for e in elements:
+        lines = e.get("_lines") or []
+        txt = e.get("text") or ""
+        if e.get("role") not in ("paragraph", "side_note", "list") or len(lines) < 2 or not e.get("runs"):
+            out.append(e)
+            continue
+        real = [l for l in lines if len(re.sub(r"\W", "", l[1])) >= 3]
+        stray = next((l for l in real if all(o[0][0] > l[0][2] + 8 for o in real if o is not l)
+                      and len(real) > 1), None)
+        piece = stray[1].strip() if stray else ""
+        if not piece or not (txt.startswith(piece) or txt.endswith(piece)):
+            out.append(e)
+            continue
+        at_start = txt.startswith(piece)
+        rest_lines = [l for l in lines if l is not stray]
+        # the piece keeps its own runs -- their font says `D` is a Symbol-face Δ
+        want, mine = len(piece), []
+        for r in (e["runs"] if at_start else e["runs"][::-1]):
+            t = r.get("t") or ""
+            if want <= 0:
+                break
+            if not t:
+                continue
+            take = min(want, len(t))
+            mine.append(dict(r, t=t[:take] if at_start else t[len(t) - take:]))
+            want -= take
+        mine = mine if at_start else mine[::-1]
+        new = dict(e, role="side_note", text=piece, runs=mine or [dict(e["runs"][0], t=piece)],
+                   bbox_pt=[round(v, 1) for v in stray[0]], _x0=stray[0][0], _x1=stray[0][2],
+                   _lines=[stray], line_count=1)
+        rest = (txt[len(piece):] if at_start else txt[:-len(piece)]).strip()
+        # the runs lose the piece's characters from the same end
+        runs, cut = [dict(r) for r in e["runs"]], len(piece)
+        seq = runs if at_start else runs[::-1]
+        for r in seq:
+            t = r.get("t") or ""
+            if cut <= 0:
+                break
+            if not t.strip() and cut:
+                r["t"] = ""
+                continue
+            take = min(cut, len(t))
+            r["t"] = t[take:] if at_start else t[:len(t) - take]
+            cut -= take
+        e = dict(e, text=rest, runs=[r for r in runs if r.get("t")], _lines=rest_lines,
+                 line_count=max(1, (e.get("line_count") or len(lines)) - 1))
+        bxs = [l[0] for l in rest_lines]
+        e["bbox_pt"] = [round(min(b[0] for b in bxs), 1), round(min(b[1] for b in bxs), 1),
+                        round(max(b[2] for b in bxs), 1), round(max(b[3] for b in bxs), 1)]
+        e["_x0"], e["_x1"] = e["bbox_pt"][0], e["bbox_pt"][2]
+        out += ([new, e] if at_start else [e, new])
+    return out
 
 
 def _join_caption_lines(elements, gap_pt=4.0):
@@ -1305,8 +1629,9 @@ def _join_caption_lines(elements, gap_pt=4.0):
     A block directly under a `Figure n.m` caption, inside its width and in its type size, is
     the caption's next line.
     """
+    start = _CAPTION_START_UC if _NEW_RULES else _CAPTION_START
     caps = [e for e in elements if e["role"] == "figure_caption"
-            and _CAPTION_START.match(e.get("text") or "") and e.get("runs")]
+            and start.match(e.get("text") or "") and e.get("runs")]
     gone = set()
     for cap in caps:
         size = cap["runs"][-1].get("size")
@@ -1318,7 +1643,7 @@ def _join_caption_lines(elements, gap_pt=4.0):
                 if i in gone or e is cap or e["role"] not in ("side_note", "paragraph", "list"):
                     continue
                 eb, txt = e["bbox_pt"], (e.get("text") or "").strip()
-                if not txt or not e.get("runs") or _CAPTION_START.match(txt):
+                if not txt or not e.get("runs") or start.match(txt):
                     continue
                 # It STARTS under the caption; it may run wider than the first line. Figure 1.2's
                 # first line `Figure 1.2 (a) A typical stamen;` (BIO12L ch01 p005) is shorter than
@@ -1327,10 +1652,23 @@ def _join_caption_lines(elements, gap_pt=4.0):
                 # A caption's `Note:` is set a little apart -- 4.7pt under Figure 4.11's last line
                 # (BIO12L ch04 p018) -- and was printed as a loose paragraph under the figure.
                 reach = 8.0 if re.match(r"(?i)note\s*:", txt) else gap_pt
+                # (a CENTRED caption's next line may be wider and start further left: PHY12's
+                # `FIGURE 1.8 Electric` / `field (a) due to a charge Q, ...` begins 3pt left)
+                centred = (_NEW_RULES and cb[0] - 15 <= eb[0]
+                           and abs((eb[0] + eb[2]) / 2 - (cb[0] + cb[2]) / 2) <= 25)
+                # (a line with scripts in it sits lower: Fig. 7.3's `peak current i_m by I =
+                # i_m/√2 = 0.707 i_m.` is 6.3pt under the first line)
+                if centred:
+                    reach = max(reach, 8.0)
                 if not (-1.0 <= eb[1] - cb[3] <= reach
-                        and cb[0] - 2 <= eb[0] < cb[2]):
+                        and (cb[0] - 2 <= eb[0] < cb[2] or centred)):
                     continue
-                if size is None or any(abs((r.get("size") or 0) - size) > 0.3 for r in e["runs"]):
+                off = [r for r in e["runs"] if abs((r.get("size") or 0) - size) > 0.3] \
+                    if size is not None else None
+                # (a symbol in the line -- Fig. 4.7's `⊗ sign` -- is set in its own size: in an
+                # unmeasured book most of the line's letters in the caption's size will do)
+                if size is None or (off and not (_NEW_RULES and sum(
+                        len(r.get("t") or "") for r in off) <= 0.2 * len(txt))):
                     continue
                 # A TABLE's caption runs on in its own bold: `Table 4.1: Contrasting Traits
                 # Studied by` / `Mendel in Pea` (BIO12L ch04 p005). Only a bold line continues it,
@@ -1459,11 +1797,18 @@ def _split_heading_from_body(blocks):
         k = 0
         while k < len(rows) and styled(rows[k]):
             k += 1
-        if 0 < k < len(rows) and re.match(r"^\d+(\.\d+)+\s+\S", first):
-            for part in (rows[:k], rows[k:]):
+        # CHE12's unnumbered subheads are whole lines of Bookman-DemiItalic over the prose
+        # (`Strong Electrolytes`, `Potassium permanganate KMnO4`); in one block with it, A2's
+        # paragraph text replaced the block and the heading was lost (CHE12L-ch02 p017, ch04 p018)
+        demi_it = (_SHADOW and 0 < k <= 2 and all(
+            ("Italic" in s.get("font", "") or "Ital" in s.get("font", ""))
+            and ("Demi" in s.get("font", "") or "Bold" in s.get("font", ""))
+            for r in rows[:k] for ln in r for s in ln["spans"] if s["text"].strip()))
+        if 0 < k < len(rows) and (re.match(r"^\d+(\.\d+)+\s+\S", first) or demi_it):
+            for pi_, part in enumerate((rows[:k], rows[k:])):
                 lines = [ln for r in part for ln in r]
                 bx = [ln["bbox"] for ln in lines]
-                out.append({**b, "lines": lines,
+                out.append({**b, "lines": lines, "_subhead": bool(demi_it and pi_ == 0),
                             "bbox": (min(x[0] for x in bx), min(x[1] for x in bx),
                                      max(x[2] for x in bx), max(x[3] for x in bx))})
             continue
@@ -1471,7 +1816,87 @@ def _split_heading_from_body(blocks):
     return out
 
 
-def _split_numbered_exercises(blocks, chapter_num):
+def _split_trailing_heading_hi(blocks):
+    """HINDI BOOKS: a numbered heading the text layer files as the LAST line of the paragraph
+    above it is its own block. BIO11H-ch15 p007 returns `शिराअलिंदपर्व (गांठ) ...` (14pt Chanakya)
+    and `15.3.2 हृद चक्र` (16pt Chanakya Bold) as one block, so the paragraph took the heading's
+    size (`size_rel` 1.14) and its box ran over the heading. Only blocks set in a Chanakya font
+    are looked at, so every other book is unchanged."""
+    out = []
+    for b in blocks:
+        lines = b.get("lines") or [] if b.get("type") == 0 else []
+        if len(lines) < 2 or not any("Chanakya" in s.get("font", "")
+                                     for ln in lines for s in ln["spans"]):
+            out.append(b)
+            continue
+        rows = _line_rows(lines)
+
+        def spans_of(r):
+            return [s for ln in r for s in ln["spans"] if s["text"].strip()]
+
+        k = len(rows)
+        while k > 1:
+            sp = spans_of(rows[k - 1])
+            text = " ".join(s["text"] for s in sp).strip()
+            if not (sp and re.match(r"^\d+(\.\d+)+\s+\S", text)
+                    and all(_weight(s) for s in sp)):
+                break
+            k -= 1
+        body = [s["size"] for r in rows[:k] for s in spans_of(r)]
+        head = [s["size"] for r in rows[k:] for s in spans_of(r)]
+        if k == len(rows) or not body or min(head) <= max(body) + 0.5:
+            out.append(b)
+            continue
+        for part in (rows[:k], rows[k:]):
+            ls = [ln for r in part for ln in r]
+            bx = [ln["bbox"] for ln in ls]
+            out.append({**b, "lines": ls,
+                        "bbox": (min(x[0] for x in bx), min(x[1] for x in bx),
+                                 max(x[2] for x in bx), max(x[3] for x in bx))})
+    return out
+
+
+def _split_leading_heading_hi(blocks):
+    """HINDI BOOKS: a numbered heading the text layer files as the FIRST line(s) of the paragraph
+    below it is its own block (the twin of `_split_trailing_heading_hi`). BIO11H-ch14 p009 returns
+    `14.4.1 ऑक्सीजन का परिवहन (Transport of Oxygen)` (16pt Chanakya Bold, cyan) and `हीमोग्लोबिन
+    लाल रक्त ...` (14pt Chanakya) as one block; it classified `section_heading`, and the text
+    join's split-off paragraph kept that role, so the paragraph became an untitled section.
+    Leading rows wholly bold, the first opening on `n.m`, set larger than the rows below, are
+    split off. Only blocks set in a Chanakya font are looked at, so every other book is
+    unchanged."""
+    out = []
+    for b in blocks:
+        lines = b.get("lines") or [] if b.get("type") == 0 else []
+        if len(lines) < 2 or not any("Chanakya" in s.get("font", "")
+                                     for ln in lines for s in ln["spans"]):
+            out.append(b)
+            continue
+        rows = _line_rows(lines)
+
+        def spans_of(r):
+            return [s for ln in r for s in ln["spans"] if s["text"].strip()]
+
+        first = " ".join(s["text"] for s in spans_of(rows[0])).strip()
+        k = 0
+        while k < len(rows) and spans_of(rows[k]) and all(_weight(s) for s in spans_of(rows[k])):
+            k += 1
+        head = [s["size"] for r in rows[:k] for s in spans_of(r)]
+        body = [s["size"] for r in rows[k:] for s in spans_of(r)]
+        if (not 0 < k < len(rows) or not body or not re.match(r"^\d+(\.\d+)+\s+\S", first)
+                or max(head) <= max(body) + 0.5):
+            out.append(b)
+            continue
+        for part in (rows[:k], rows[k:]):
+            ls = [ln for r in part for ln in r]
+            bx = [ln["bbox"] for ln in ls]
+            out.append({**b, "lines": ls,
+                        "bbox": (min(x[0] for x in bx), min(x[1] for x in bx),
+                                 max(x[2] for x in bx), max(x[3] for x in bx))})
+    return out
+
+
+def _split_numbered_exercises(blocks, chapter_num, skip_fonts=()):
     """Each exercise `C.k` is its own block (Physics numbers its exercises `1.1` ... `1.17`).
 
     The layer returned exercises 1.3-1.7 as ONE block and 1.8 with 1.10 as another, and as a
@@ -1487,7 +1912,9 @@ def _split_numbered_exercises(blocks, chapter_num):
             continue
         rows = _line_rows(b["lines"])
         starts = [k for k, r in enumerate(rows)
-                  if num_re.match(" ".join(s["text"] for ln in r for s in ln["spans"]) + " ")]
+                  if num_re.match(" ".join(s["text"] for ln in r for s in ln["spans"]) + " ")
+                  and not (skip_fonts and r and r[0]["spans"]
+                           and str(r[0]["spans"][0].get("font", "")).startswith(skip_fonts))]
         if not starts:
             out.append(b)
             continue
@@ -1533,13 +1960,30 @@ def _drop_overlap_copies(blocks, tol=1.0):
     rows = sorted((ln for b in blocks if b.get("type") == 0 for ln in b.get("lines") or []),
                   key=lambda ln: ln["bbox"][0])
     gone = set()
+
+    # HINDI BOOKS: a 10pt Latin copy on a 14pt Chanakya line has its box top ~3pt below the
+    # line's, so the top test missed BIO11H-ch16 p006's overprinted `DCT` (drawn five times on
+    # `दूरस्थ संवलित नलिका (DCT) :`) and the text read `(DCTDCT)`. When either line is set in
+    # Chanakya the two are compared on their baselines (first span's origin). Other books keep
+    # the top test.
+    def _hi(line):
+        return any("Chanakya" in s.get("font", "") for s in line.get("spans") or [])
+
+    def _base(line):
+        sp = line.get("spans") or []
+        return sp[0].get("origin", (0, line["bbox"][3]))[1] if sp else line["bbox"][3]
+
+    his = {id(line): _hi(line) for line in rows}
     for ln in rows:
         t = _line_text(ln)
         if not t.strip():
             continue
         x0, y0 = ln["bbox"][0], ln["bbox"][1]
         for o in rows:
-            if o is ln or id(o) in gone or abs(o["bbox"][1] - y0) >= tol:
+            if o is ln or id(o) in gone:
+                continue
+            hi = his[id(ln)] or his[id(o)]
+            if (abs(_base(o) - _base(ln)) if hi else abs(o["bbox"][1] - y0)) >= tol:
                 continue
             if not (o["bbox"][0] + tol < x0 < o["bbox"][2] - tol):
                 continue
@@ -1575,7 +2019,10 @@ def _drop_overlap_copies(blocks, tol=1.0):
                 gone.add(id(ln))
             else:
                 _trim_line_start(ln, k)
-            for s in ln.get("spans") or []:
+            # (not on a Hindi line: Hindi thickens only the Latin word itself, and the copy's
+            # Bookman face is also the face of every plain Latin word after it -- `Na+` on
+            # BIO11H-ch16 p006 came out bold)
+            for s in ([] if hi else ln.get("spans") or []):
                 if s.get("text", "").strip() and s.get("font") in head_fonts:
                     s["flags"] = s.get("flags", 0) | 16
             break
@@ -1616,7 +2063,7 @@ def _prepare_text_blocks(blocks):
         while lead < len(rows) and _LABEL_ROW.match(texts[lead] or "x"):
             lead += 1
         rest = [l for r in rows[lead:] for l in r]
-        if lead and (lead == len(rows) or re.match(r"^\s*(Figure|Fig\.)\s*\d", texts[lead])):
+        if lead and (lead == len(rows) or re.match(r"^\s*(Figure|Fig\.|Fig(?=\s*\d+\.\d+\s*:))\s*\d", texts[lead])):
             for r in rows[:lead]:
                 for ln in r:
                     out.append({**b, "lines": [ln], "bbox": tuple(ln["bbox"])})
@@ -1629,6 +2076,15 @@ def _prepare_text_blocks(blocks):
                     "bbox": (min(x[0] for x in bx), min(x[1] for x in bx),
                              max(x[2] for x in bx), max(x[3] for x in bx))})
     return out
+
+
+def _BOOK_LATIN_FOR(book_id):
+    """(font, char) -> printed char for a book whose TT maths fonts carry Latin stand-ins."""
+    try:
+        import render_print
+        return render_print._BOOK_LATIN.get((book_id or "").split("-")[0].upper(), {})
+    except Exception:
+        return {}
 
 
 def extract(book_id, chapter_num):
@@ -1646,9 +2102,41 @@ def extract(book_id, chapter_num):
     # biology chapter they changed 19 approved Class 11 pages (tables, opener grounds, order);
     # the measured books keep exactly the behaviour they were approved with.
     new_rules = not design_lib.is_measured(book_id)
+    global _NEW_RULES, _CAPTION_LABEL_SET, _SHADOW, _WORDS_NOT_SCRIPT
+    _NEW_RULES = new_rules
+    _WORDS_NOT_SCRIPT = book_id.startswith("CHE11")
+    _SHADOW = bool(design is not None and getattr(design, "shadow_copies", False))
+    _CAPTION_LABEL_SET = bool(design is not None and getattr(design, "caption_label_set", False))
     for pi, page in enumerate(doc):
         pw, ph = page.rect.width, page.rect.height
         raw = page.get_text("dict")
+        # CHE12O's nameless TT maths subsets give Latin letters for symbols (`EV` for E⊖, `l`
+        # for ⇌, `(Lm)` for Λm). Decoded here with render_print's crop-verified table, so the
+        # layer reads as printed and its leftovers match A2's text (2026-11-17).
+        _latin = _BOOK_LATIN_FOR(book_id)
+        # ...and CHE11O ch08-ch14's per-chapter stand-ins (`E0`/`ΔfH V` for E⊖/ΔfH⊖, U+FFFD
+        # for `→` and `)`, user 2026-11-20): read as printed, or the layer's leftovers carry the
+        # wrong sign into the JSON and MD (render_print._CHAPTER_GLYPHS, text glyphs only)
+        try:
+            import render_print
+            _latin = {**_latin, **render_print.text_glyphs(book_id, chapter_num)}
+        except Exception:
+            pass
+        if _latin:
+            for b in raw["blocks"]:
+                for ln in b.get("lines", []):
+                    for sp in ln["spans"]:
+                        f = str(sp.get("font") or "").split("+")[-1]
+                        if any((f, c) in _latin for c in sp["text"]):
+                            sp["text"] = "".join(_latin.get((f, c), c) for c in sp["text"])
+        if _SHADOW:
+            raw = shadow_text.dedupe_dict(raw)     # faux-bold heading copies (CHE12)
+            raw = shadow_text.split_script_spans(  # margin labels on a body line (CHE12)
+                raw, ("BallroomTango",))
+            if pi == 0:
+                raw = shadow_text.unit_badge(raw)  # `Unit N` badge, not a folio (CHE12)
+        _hc = _head_cut(design, ph, raw)
+        _fc = (getattr(design, "foot_cut_frac", None) if design is not None else None) or 0.92
         sizes = collections.Counter()
         for b in raw["blocks"]:
             if b["type"] != 0:
@@ -1660,16 +2148,29 @@ def extract(book_id, chapter_num):
         body_size = sizes.most_common(1)[0][0] if sizes else 10.5
 
         elements, fragments = [], []
+        _panels = ([d["rect"] for d in visible_drawings(page) if _is_panel_shape(d)]
+                   if _SHADOW else [])
         raw["blocks"] = _split_head_from_title(_prepare_text_blocks(raw["blocks"]), ph)
+        # (Chanakya blocks only -- the Hindi books)
+        raw["blocks"] = _split_leading_heading_hi(_split_trailing_heading_hi(raw["blocks"]))
         if new_rules:
             raw["blocks"] = _split_heading_from_body(raw["blocks"])
         # PAST THE EXERCISES HEADING, `1.3 A calorie is ...` is a question, not a heading.
         if new_rules and not in_exercises:
+            # CHE12 prints `Exercises` in a script face (case-insensitive only there: CHE11's
+            # layer reads `exerciseS`, and its approved build must not move)
             in_exercises = any(re.fullmatch(r"\s*EXERCISES\s*", " ".join(
-                s["text"] for ln in b.get("lines", []) for s in ln["spans"]))
+                s["text"] for ln in b.get("lines", []) for s in ln["spans"]),
+                re.I if _SHADOW else 0)
                 for b in raw["blocks"] if b.get("type") == 0)
-        if in_exercises:
-            raw["blocks"] = _split_numbered_exercises(raw["blocks"], chapter_num)
+        # CHE12: its INTEXT QUESTIONS are numbered like the exercises (`1.1 Calculate ...`, the
+        # number in Bookman-Demi) and typed as section headings, every question's text in a
+        # heading (CHE12L-ch01 p005). Its real `1.3 Solubility` headings are set in the script
+        # face, which the split skips.
+        if in_exercises or _SHADOW:
+            raw["blocks"] = _split_numbered_exercises(
+                raw["blocks"], chapter_num,
+                skip_fonts=tuple(getattr(design, "ground_fonts", ()) or ()) if _SHADOW else ())
         for b in raw["blocks"]:
             # A MIRRORED IMAGE COMES BACK WITH x1 < x0. The Class 12 header strip is drawn
             # flipped on recto pages, so its bbox is (38.4, 0.0, 0.0, 76.9) -- a negative width.
@@ -1680,6 +2181,24 @@ def extract(book_id, chapter_num):
                          max(b["bbox"][0], b["bbox"][2]), max(b["bbox"][1], b["bbox"][3]))
             if b["type"] != 0:
                 role, why = classify_image(b["bbox"], pw, ph, design, tall_ground=new_rules)
+                # A 1-2 PIXEL IMAGE STRETCHED OVER A PAGE AREA IS NO PICTURE. The 2020-21 CHE12O
+                # PDFs (3-Heights optimiser) carry the watermark as four 1x1 images over
+                # 143-433 x 187-597pt on every page; typed as figure fragments they made the
+                # opener's `Solutions` title and `Unit 2` badge part of a phantom figure, so
+                # ch02 was named `Objectives` (2026-11-17). `pdf_watermark.strip` empties them.
+                if (role != "page_furniture" and (b.get("width") or 9) <= 2
+                        and (b.get("height") or 9) <= 2
+                        and max(b["bbox"][2] - b["bbox"][0], b["bbox"][3] - b["bbox"][1]) > 20):
+                    role, why = "page_furniture", "stretched pixel"
+                if _SHADOW and role != "page_furniture" and _panel_shadow(b["bbox"], _panels):
+                    role, why = "page_furniture", "panel shadow"
+                # A QR CODE IS ON THE OPENER. Square, 60-120pt and in the head of the page is
+                # also a margin portrait: Gay Lussac's (p015, an engraving, black and white
+                # like a QR) was filed as a QR code and left the chapter (CHE11L-ch01,
+                # 2026-11-07). CHE11 prints its QR only on the chapter's first page.
+                if (why == "qr code" and design is not None and pi > 0
+                        and getattr(design, "qr_opener_only", False)):
+                    role, why = "figure", None
                 if role == "page_furniture":
                     elements.append({"role": role, "bbox_pt": [round(v, 1) for v in b["bbox"]],
                                      "_x0": b["bbox"][0], "_x1": b["bbox"][2],
@@ -1687,6 +2206,30 @@ def extract(book_id, chapter_num):
                 else:
                     fragments.append(tuple(b["bbox"]))
                 continue
+            # A LINE SET SIDEWAYS IS A LABEL ON THE PAGE'S FURNITURE. PHY12 prints `EXAMPLE 1.1`
+            # turned 90° on the blue strip beside each Example; read as text, p006's two labels
+            # became one 11pt-wide paragraph `Example 1.1 Example 1.2` -- a paragraph in the
+            # JSON and the Markdown, and clipped `EX` fragments over the Example in the render.
+            # Unmeasured books only.
+            turned = [ln for ln in b["lines"] if abs((ln.get("dir") or (1, 0))[0]) < 0.5]
+            if new_rules and turned:
+                for ln in turned:
+                    t = "".join(s["text"] for s in ln["spans"]).strip()
+                    s0 = next((s for s in ln["spans"] if s["text"].strip()), None)
+                    if not t or s0 is None:
+                        continue
+                    lb = ln["bbox"]
+                    elements.append({
+                        "role": "page_furniture", "furniture": "side label",
+                        "bbox_pt": [round(v, 1) for v in lb], "_x0": lb[0], "_x1": lb[2],
+                        "runs": [], "text": t,
+                        # dir (0,-1) reads bottom to top; (0,1) top to bottom
+                        "rotate": -90 if ln["dir"][1] < 0 else 90,
+                        "style": {"font": s0["font"], "size": round(s0["size"], 1),
+                                  "color": "#%06x" % s0["color"]}})
+                b["lines"] = [ln for ln in b["lines"] if ln not in turned]
+                if not b["lines"]:
+                    continue
             runs, text, dehy = runs_for_lines(b["lines"])
             if not text:
                 continue
@@ -1713,15 +2256,22 @@ def extract(book_id, chapter_num):
                 _sz = sorted(s.get("size", 0) for l in b["lines"] for s in l["spans"]
                              if (s.get("text") or "").strip())
                 _floor = max(1.0, 0.5 * _sz[len(_sz) // 2]) if _sz else 1.0
+                # A STACKED FRACTION IS NOT A LINE EITHER. PHY12L ch02 p053's solution prints
+                # `V ∝ 1/r` as numerator, bar line and denominator; their 5-7pt gaps cleared the
+                # half-size floor and the list was set at a 6pt pitch, its lines overprinting.
+                # No printed line sits closer than its own type size (unmeasured books).
+                if new_rules and _sz:
+                    _floor = max(_floor, 0.9 * _sz[len(_sz) // 2])
+                    _rows = 1 + sum(1 for g in gaps if g > _floor)
                 gaps = [g for g in gaps if g > _floor]
                 if gaps:
                     pitch = round(sorted(gaps)[len(gaps) // 2], 2)
             el = {"bbox_pt": [round(v, 1) for v in b["bbox"]],
                   "_x0": b["bbox"][0], "_x1": b["bbox"][2],
-                  "_lines": [(tuple(l["bbox"]),
+                  "_lines": [(_hindi_ink_line_bbox(page, l),
                               "".join(s["text"] for s in l["spans"]).strip())
                              for l in sorted(b["lines"], key=lambda l: l["bbox"][3])],
-                  "line_count": len(ys),
+                  "line_count": (_rows if new_rules and len(ys) > 1 and _sz else len(ys)),
                   "line_pitch_pt": pitch,
                   # SPAN POSITIONS, kept only long enough to rebuild a table's columns.
                   # A table ROW arrives as ONE block whose cells are separate spans at
@@ -1736,13 +2286,90 @@ def extract(book_id, chapter_num):
                              if ("".join(c["c"] for c in sp.get("chars") or ())
                                  or sp.get("text", "")).strip()],
                   "runs": runs, "text": text}
-            el["role"] = classify(text, runs, b["bbox"], pw, ph, body_size)
+            el["role"] = classify(text, runs, b["bbox"], pw, ph, body_size,
+                                  head_cut=_hc, foot_cut=_fc)
+            # THE RUNNING HEAD SET LARGE. PHY12 prints `Physics` (20pt) and `Electric Charges /
+            # and Fields` (15pt) in the grey head tab at y 0.07-0.09: over classify's 1.2x-body
+            # limit for a head line, so all 43 pages after the opener carried chapter titles --
+            # chapter.md repeated them, and `_late_opener_art` took every captionless figure on
+            # a "title page" for background art (PHY12L ch01: 33 of 35 figures left the tree).
+            # A chapter that opens on a VERSO keeps the head on its opener too: PHY12L ch05 p136
+            # prints `Physics` in the tab above `Chapter Five`, and the chapter was named
+            # `ch05_physics`. The opener's own title sits far below the band, so the band rule
+            # holds on page 1 as well -- only a `Chapter N` label is kept as a title there.
+            # (Not CHE12: it sets no head at the top at all -- its folio and head are at the foot
+            # -- and `Exercises` opening CHE12L-ch03 p025 went as a running head.)
+            if (new_rules and not _SHADOW and el["role"] == "chapter_title"
+                    and b["bbox"][1] / ph < 0.11 and len(text) < 60
+                    and (pi > 0 or not re.match(r"(?i)\s*(chapter|unit|अध्याय|इकाई|एकक)(?![\wऀ-ॿ])",
+                                                text))):
+                el["role"] = "running_header"
+            # CHE12's BOX LABELS, set in the script face in the margin of a panel: `Example 1.3`,
+            # `Solution`, `Intext Questions`. Typed as headings, `Solution` opened a section that
+            # swallowed the text after it, the label then the next Example (CHE12L-ch01). They
+            # are the bold run-in labels Class 11 prints as `Problem 2.1` / `Solution`.
+            if (_SHADOW and el["role"] in ("section_heading", "chapter_title", "paragraph")
+                    and re.fullmatch(r"\s*(Solution|Example\s+\d+\.\d+|Intext\s+Questions?)\s*",
+                                     text)
+                    and runs and str(runs[0].get("font", "")).startswith(
+                        tuple(getattr(design, "ground_fonts", ()) or ("BallroomTango",)))):
+                el["role"] = "paragraph"
+                el["box_label"] = re.sub(r"\s+", " ", text).strip()
+            # THE OBJECTIVES PANEL (CHE12 opener): its 24pt script label shares a block with the
+            # bullets, so the whole panel typed as a chapter title. It is the side panel Class
+            # 11 builds as a box.
+            # The label alone is typed the same: A2 reads the panel as one block that the join
+            # pours into the label's element, and as a chapter title it named the folder
+            # `ch02_objectives-after-studying-...` (CHE12L-ch02, 2026-11-12).
+            elif (_SHADOW and pi == 0 and el["role"] == "chapter_title"
+                    and re.match(r"\s*Objectives(\s|$)", text)):
+                # the bare label is the unnumbered `Objectives` section Class 11 builds; a
+                # label merged with the bullets is the panel
+                el["role"] = "section_heading" if text.strip() == "Objectives" else "side_note"
+            # AN UNNUMBERED SUBHEAD: one short line wholly in Bookman-DemiItalic (`Strong
+            # Electrolytes`, `Effect of temperature`, `Potassium permanganate KMnO4`) -- Class
+            # 11's `Photoelectric Effect` heading (CHE12L-ch02 p017, ch04 p018).
+            # Only a line the heading split cut off its prose (`_subhead`); formula letters set
+            # bold italic (`w`) and a table's sub-heads are not headings.
+            elif _SHADOW and b.get("_subhead") and el["role"] in ("paragraph", "side_note"):
+                el["role"] = "section_heading"
+            # A LETTERED SUBHEAD on a line of its own, wholly Bookman-DemiItalic: `(a) Coordination
+            # entity` ... `(h) Homoleptic and heteroleptic complexes` (CHE12L-ch05 5.2) printed as
+            # side notes, paragraphs and headings by turns. All are the book's subheads.
+            elif (_SHADOW and el["role"] in ("paragraph", "side_note") and runs
+                    and len(text.strip()) <= 70 and "\n" not in text.strip()
+                    and re.match(r"\s*\(\s?([a-z]|[ivx]{1,4})\s?\)\s+[A-Z]", text)
+                    and all("Ital" in str(r_.get("font", "")) and (
+                        "Demi" in str(r_.get("font", "")) or "Bold" in str(r_.get("font", "")))
+                            for r_ in runs if (r_.get("t") or r_.get("text") or "").strip())):
+                el["role"] = "section_heading"
+            # ...and a formula letter set bold italic (`w`, CHE12L-ch01 p017-p019's `w2`
+            # fragments) is not one
+            elif (_SHADOW and el["role"] == "section_heading"
+                    and not re.search(r"[A-Za-z]{3}", text)):
+                el["role"] = "paragraph"
+            # A label PyMuPDF set on its question's line (`Example 1.2 Calculate the molarity
+            # ...`, CHE12L-ch01 p004) is bold the same way: its script-face runs.
+            elif (_SHADOW and el["role"] == "paragraph" and runs
+                    and re.match(r"\s*(Example\s+\d+\.\d+|Solution)\s", text)
+                    and str(runs[0].get("font", "")).startswith(
+                        tuple(getattr(design, "ground_fonts", ()) or ("BallroomTango",)))):
+                for r_ in runs:
+                    if str(r_.get("font", "")).startswith(
+                            tuple(getattr(design, "ground_fonts", ()) or ("BallroomTango",))):
+                        r_["b"] = True
+                for r_ in runs:
+                    r_["b"] = True
             if b.get("_exercise") and el["role"] == "section_heading":
                 el["role"] = "paragraph"           # an exercise `C.k`, not a heading
                 el["exercise_number"] = text.split()[0]
             if dehy:
                 el["dehyphenated"] = dehy
             elements.append(el)
+        if new_rules:
+            if _CAPTION_LABEL_SET:
+                elements = _split_column_tail_captions(elements)
+            elements = _split_column_strays(elements)
         elements = _join_caption_lines(elements)
 
         # Vector artwork, where the page draws rather than places its figure.
@@ -1863,7 +2490,7 @@ def extract(book_id, chapter_num):
         # that caption. Everything else waits for A2L, whose whole job is to say what a reader
         # sees as a figure -- a judgement, not an inference from path geometry.
         _caps = [e for e in elements if e["role"] == "figure_caption"
-                 and re.match(r"^\s*(Figure|Fig\.)", e.get("text") or "")]
+                 and re.match(r"^\s*(Figure|Fig\.|Fig(?=\s*\d+\.\d+\s*:))", e.get("text") or "")]
         _unclaimed = max(0, len(_caps) - len(_img))
         if _unclaimed <= 0:
             _vec = []
@@ -1904,7 +2531,9 @@ def extract(book_id, chapter_num):
             if el["role"] != "running_header":
                 split_out.append(el)
                 continue
-            folio, head, at = split_head_line(el["text"], el["runs"])
+            folio, head, at = split_head_line(
+                el["text"], el["runs"],
+                box_w=(el["bbox_pt"][2] - el["bbox_pt"][0]) if book_id.startswith("CHE") else None)
             if folio is not None and printed_folio is None:
                 printed_folio, folio_at = folio, at
             if folio is None or not head:
@@ -1939,7 +2568,89 @@ def extract(book_id, chapter_num):
         # Figure 4.2 and were absorbed as its labels, so the table grew from its caption into
         # nothing and the rows left the chapter. A table claims its rows first.
         elements = _mark_tables(elements, pw, ph, nocolon=new_rules)
+        # AN END-OF-CHAPTER HEADING SET ON A TINTED TAB. CHE11 prints `EXERCISES` (Bookman Bold
+        # at body size) on a small green tab; the tab is a vector rectangle, so it was taken for
+        # a figure, the heading became its label, the chapter had no Exercises section and its
+        # 1.1-1.19 ran together as two lists (CHE11L-ch01 p025, 2026-11-06). Only for a book
+        # whose design says so; the tab and the side bars are page decor, not figures.
+        if design is not None and getattr(design, "tab_headings", False):
+            # ...and the Exercises' green SIDE BARS (16pt x the column's height, either side of
+            # the questions) are decor: kept as figures, label absorption grew the left bar
+            # over question 1.27 and shipped the question as a picture (p026, p027).
+            for e in elements:
+                fb = e.get("bbox_pt")
+                if (e["role"] == "figure" and fb and fb[2] - fb[0] < 24
+                        and fb[3] - fb[1] > 0.5 * ph):
+                    e["role"] = "page_furniture"
+                    e["_side_bar"] = True      # a figure again after label absorption
+            # A QUESTION NUMBER IS ITS QUESTION'S FIRST WORD. The Exercises set `1.10` (x 103pt)
+            # and `(iii)` (x 142pt) as blocks of their own, a tab stop left of their text; alone
+            # they read as margin notes and the question lost its number (p026).
+            gone = []
+            for e in elements:
+                t = (e.get("text") or "").strip()
+                if (e["role"] not in ("side_note", "paragraph", "list") or not e.get("bbox_pt")
+                        or not re.fullmatch(r"\d{1,2}\.\d{1,2}|\((?:[ivx]{1,5}|[a-z])\)", t)):
+                    continue
+                lb = e["bbox_pt"]
+                nxt = [f for f in elements if f is not e and f.get("bbox_pt")
+                       and f["role"] in ("paragraph", "list", "side_note")
+                       and not any(f is g for g in gone)
+                       and abs(f["bbox_pt"][1] - lb[1]) < 2.5
+                       and (0 <= f["bbox_pt"][0] - lb[2] < 45
+                            # (`Number of molecules of ethane.` opens with an empty glyph at
+                            # 103pt, left of its `(iii)`)
+                            or (f["bbox_pt"][0] <= lb[0] and f["bbox_pt"][2] > lb[2] + 20
+                                and not re.match(r"\s*\(", f.get("text") or "")))
+                       and re.search(r"[A-Za-z0-9]", f.get("text") or "")]
+                if not nxt:
+                    continue
+                f = min(nxt, key=lambda g: g["bbox_pt"][0])
+                fbb = f["bbox_pt"]
+                f["text"] = t + " " + (f.get("text") or "").lstrip()
+                f["runs"] = list(e.get("runs") or []) + [dict((e.get("runs") or [{}])[-1] or {}, t=" ")] \
+                    + list(f.get("runs") or [])
+                f["bbox_pt"] = [min(lb[0], fbb[0]), min(lb[1], fbb[1]), max(lb[2], fbb[2]), max(lb[3], fbb[3])]
+                f["_x0"] = f["bbox_pt"][0]
+                if f.get("_lines"):
+                    (b0, t0), rest = f["_lines"][0], f["_lines"][1:]
+                    f["_lines"] = [((min(lb[0], b0[0]), min(lb[1], b0[1]), b0[2], max(lb[3], b0[3])),
+                                    t + " " + t0)] + list(rest)
+                if f["role"] == "side_note":
+                    f["role"] = "paragraph"
+                # its printed rows, recounted: `1.24 Dinitrogen ...` / `the following chemical
+                # equation:` came out `line_count: 1`, so the render held it to one line and
+                # shrank the question to 6pt (p027)
+                rows_ = []
+                for (bx, tx) in sorted(f.get("_lines") or [], key=lambda z: z[0][1]):
+                    if not (tx or "").strip():
+                        continue
+                    if rows_ and min(bx[3], rows_[-1][1]) - max(bx[1], rows_[-1][0]) >= 0.5 * (bx[3] - bx[1]):
+                        rows_[-1] = (min(rows_[-1][0], bx[1]), max(rows_[-1][1], bx[3]))
+                    else:
+                        rows_.append((bx[1], bx[3]))
+                if len(rows_) > (f.get("line_count") or 0):
+                    f["line_count"] = len(rows_)
+                gone.append(e)
+            if gone:
+                elements = [e for e in elements if not any(e is g for g in gone)]
+            for e in elements:
+                t = re.sub(r"[^a-z]", "", (e.get("text") or "").lower())
+                if (e["role"] in ("paragraph", "side_note") and t in ("exercises", "summary")
+                        and any(r.get("b") for r in e.get("runs") or [])):
+                    e["role"] = "section_heading"
+                    hb = e["bbox_pt"]
+                    for f in elements:
+                        fb = f.get("bbox_pt")
+                        if (f["role"] == "figure" and fb and fb[0] <= hb[0] + 2 and fb[2] >= hb[2] - 2
+                                and fb[1] <= hb[1] + 2 and fb[3] >= hb[3] - 2
+                                and (fb[2] - fb[0]) * (fb[3] - fb[1]) < 4 * (hb[2] - hb[0]) * (hb[3] - hb[1])):
+                            f["role"] = "page_furniture"
         elements = _absorb_figure_labels(elements, pw, ph, body_size=body_size)
+        for e in elements:
+            # the side bars print as the book's own art, at their own box, labels untouched
+            if e.pop("_side_bar", False):
+                e["role"] = "figure"
         _absorb_drawn_marks(page, elements, pw, ph)
 
         # --- the chapter opener's section-contents list -------------------------------------
@@ -2050,6 +2761,24 @@ def extract(book_id, chapter_num):
                     folio_at = "start" if x_mid < pw / 2 else "end"
                     break
 
+        # SEVERAL BARE NUMBERS PASS FOR THE FOLIO when a displayed equation is set low on the
+        # page: PHY12L ch01 p023 prints `q / 4πε0(r-a)^2` beside its folio `23`, and the `4`
+        # (x 0.18, in the margin band) won -- the page claimed to be page 4, and every node of
+        # the real page 4 was filed onto sheet 023 and vanished from the render. p011 read `1`
+        # off `1/4πε0` the same way. The folio is the candidate in the head or foot band
+        # nearest the outer edge. Unmeasured books only (the measured books' folios are approved).
+        if new_rules:
+            cands = [el for el in elements
+                     if el["role"] == "page_number" and el["text"].strip().isdigit()]
+            if len(cands) > 1:
+                def _folio_rank(el):
+                    x0, y0, x1, y1 = el["bbox_pt"]
+                    return (not (y0 > 0.85 * ph or y1 < 0.15 * ph), min(x0, pw - x1))
+                best = min(cands, key=_folio_rank)
+                printed_folio = int(best["text"].strip())
+                x_mid = (best["bbox_pt"][0] + best["bbox_pt"][2]) / 2.0
+                folio_at = "start" if x_mid < pw / 2 else "end"
+
         side = ("verso" if folio_at == "start" else "recto") if folio_at else \
             design_lib.page_side(printed_folio, pi + 1)
 
@@ -2081,11 +2810,36 @@ def extract(book_id, chapter_num):
             dx, dy, note, sheet_w, sheet_h = 0.0, 0.0, "no design", pw, ph
 
         cols = columns_for(elements, pw)
+        # A TWO-COLUMN PAGE THE LEFT-EDGE CLUSTERING READ AS ONE. A page of display maths
+        # arrives as dozens of MathType fragments whose left edges fill every 60pt gap between
+        # the two columns, so `columns_for` returned a single column, reading order became
+        # plain top-to-bottom across BOTH columns, and the A2 join paired only the right
+        # column -- CHE11L-ch01 p014's left-column prose lost its boxes and `Example` took a
+        # paragraph's (2026-11-06). The book's gutter is the page's middle: an element wholly
+        # left of it is the first column, wholly right the second, across it full width.
+        # ...and a page whose clustering split at a TABLE's columns: Table 1.3's `Prefix` and
+        # `Symbol` cells (x 155, 230pt) made p009's "second column", and the table's cells
+        # were read between the right column's paragraphs (CHE11L-ch01, 2026-11-06). The gutter
+        # decides for every element wholly on one side of it; one across it keeps its cluster.
+        gutter = None
+        if design is not None and getattr(design, "gutter_split", False):
+            mid = pw / 2.0
+            txt = [e for e in elements if e["role"] in ("paragraph", "list", "section_heading")]
+            if any(e["_x1"] <= mid + 8 for e in txt) and any(e["_x0"] >= mid - 8 for e in txt):
+                gutter = mid
         for e in elements:
             e["column"] = cols[0]["name"] if cols else "full"
             for c in cols:
                 if c["x0_pt"] - 2 <= e["_x0"] <= c["x1_pt"]:
                     e["column"] = c["name"]
+            if gutter is not None and e["role"] not in ("page_number", "running_header",
+                                                        "reprint_line", "page_furniture"):
+                if e["_x1"] <= gutter + 8:
+                    e["column"] = "side"
+                elif e["_x0"] >= gutter - 8:
+                    e["column"] = "body"
+                elif len(cols) <= 1:
+                    e["column"] = "full"
             e["bbox"] = [round(e["bbox_pt"][0] / pw, 4), round(e["bbox_pt"][1] / ph, 4),
                          round(e["bbox_pt"][2] / pw, 4), round(e["bbox_pt"][3] / ph, 4)]
             e["size_rel"] = round(max((r["size"] for r in e["runs"]), default=body_size) / body_size, 2)
@@ -2153,6 +2907,38 @@ def extract(book_id, chapter_num):
             "pages": pages}
 
 
+_HINDI_RAW = {}
+
+
+def _hindi_ink_line_bbox(page, line):
+    """A printed line's box from its first INKED glyph (Chanakya lines only).
+
+    The Hindi books indent a paragraph's first line with SPACE characters: BIO11H-ch15 p009's
+    `    जैसा कि पहले बताया जा चुका है ...` opens with four, so the line's box started at the
+    column edge (x 42.0pt), `first_indent_pt` came out null and `line_geom[0]` was drawn flush
+    where the book prints at x 67.7pt. The converted layer re-spreads its letters evenly, so the
+    first glyph's place is read from the ORIGINAL layer (`hindi_layer._orig`). Any other line --
+    every English, Chemistry and Physics line -- keeps its box as the layer gives it."""
+    bb = tuple(line["bbox"])
+    spans = line.get("spans") or []
+    if (not "".join(s.get("text") or "" for s in spans)[:1].isspace()
+            or not any("Chanakya" in (s.get("font") or "") for s in spans)):
+        return bb
+    from lib import hindi_layer
+    key = (id(page.parent), page.parent.name, page.number)
+    if key not in _HINDI_RAW:
+        raw = hindi_layer._orig(page, "rawdict")
+        _HINDI_RAW[key] = [(ln["bbox"], next((c["bbox"][0] for s in ln["spans"]
+                                              for c in s.get("chars") or () if not c["c"].isspace()),
+                                             None))
+                           for blk in raw.get("blocks", []) if blk.get("type", 0) == 0
+                           for ln in blk.get("lines", [])]
+    for rb, x0 in _HINDI_RAW[key]:
+        if x0 is not None and all(abs(rb[i] - bb[i]) < 0.5 for i in range(4)) and bb[0] < x0 < bb[2]:
+            return (x0, bb[1], bb[2], bb[3])
+    return bb
+
+
 def _sample_fills(page, elements, page_w, page_h):
     """Record the FILL the book prints behind each element.
 
@@ -2166,6 +2952,12 @@ def _sample_fills(page, elements, page_w, page_h):
     tint from being reported as the whole table's fill.
     """
     fills = []
+    # THE WATERMARK'S MASK IS NO GROUND. Every Hindi page carries a 10%-opacity black path at the
+    # watermark's rect; it contained Table 15.1 (caption and grid, BIO11H-ch15 p003) and the
+    # summary paragraphs (p011), and they reached chapter.json with `fill` #000000 where the
+    # book prints peach and white. Pages set in a Chanakya font only (the Hindi books), so
+    # every English, Chemistry and Physics element keeps the fill it had.
+    hindi = any("Chanakya" in (r.get("font") or "") for e in elements for r in e.get("runs") or [])
     for d in visible_drawings(page):
         f = d.get("fill")
         if not f:
@@ -2174,6 +2966,9 @@ def _sample_fills(page, elements, page_w, page_h):
         if r.width <= 2 or r.height <= 2:
             continue
         if r.width >= 0.97 * page_w and r.height >= 0.97 * page_h:
+            continue
+        if hindi and ((d.get("fill_opacity") or 1) < 0.2 or design_lib.is_watermark(
+                (r.x0 / page_w, r.y0 / page_h, r.x1 / page_w, r.y1 / page_h))):
             continue
         fills.append((r.x0, r.y0, r.x1, r.y1,
                       "#%02x%02x%02x" % tuple(int(round(c * 255)) for c in f),
@@ -2458,8 +3253,14 @@ def _mark_tables(elements, page_w, page_h, nocolon=False):
     inside the table's own column band, stopping at the next heading or a gap wider than two
     lines.
     """
+    # A HINDI TABLE CAPTION (`तालिका 15.1 रक्त समूह तथा रक्तदाता सुयोग्यता`, BIO11H-ch15 p003) has
+    # no capitals or colon to tell it from prose, so it counts once it is TYPED a caption (its
+    # bold label set as one, see `figure_caption`): the region grew from nothing, the header row
+    # was left a loose paragraph and the caption a picture-less figure.
     idx = [i for i, e in enumerate(elements) if _TABLE_RE.match(e.get("text") or "")
-           or (nocolon and _is_table_caption_nocolon(e))]
+           or (nocolon and _is_table_caption_nocolon(e))
+           or (e.get("role") == "figure_caption"
+               and re.match(r"^\s*तालिका\s*\d+\.\d+\s", e.get("text") or ""))]
     if not idx:
         return elements
     # THE ROWS ARE FOUND BY GEOMETRY, NOT BY LIST ORDER.
@@ -2614,6 +3415,11 @@ def _mark_tables(elements, page_w, page_h, nocolon=False):
         _hdr = [m.get("fill") for m in members[:3] if m.get("fill")]
         if _hdr and _hdr[0] != cap.get("table_fill"):
             cap["table_header_fill"] = _hdr[0]
+        # A HINDI TABLE'S GROUND IS ITS ROWS'. Its box runs up over the caption, which prints
+        # above the peach panel, so no fill contains it (BIO11H-ch15 Table 15.1); the English
+        # twin's box sits on the panel and carries `fill` #fedbb4. Devanagari captions only.
+        if _DEVA.search(cap.get("text") or "") and cap.get("table_fill") and not cap.get("fill"):
+            cap["fill"] = cap["table_fill"]
         cap["table_text"] = " ".join(p for p in parts if p)
         grid = _cell_grid(members, page_w, page_h)
         if grid:
@@ -2676,7 +3482,7 @@ def main():
     ap.add_argument("chapter", help="e.g. BIO11L-ch01")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
-    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", a.chapter)
+    m = re.fullmatch(r"([A-Z]{3}\d{2}[LOH])-ch(\d+)", a.chapter)
     if not m:
         raise SystemExit("chapter must look like BIO11L-ch01")
     book, num = m.group(1), int(m.group(2))

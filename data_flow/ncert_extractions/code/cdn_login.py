@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Get a CDN bearer token, so `upload_assets.py` can run.
 
-    python code/cdn_login.py --phone 7489451099            # sends the OTP
-    python code/cdn_login.py --phone 7489451099 --otp 1234 # prints the export lines
+    python code/cdn_login.py --phone 8989705185            # sends the OTP
+    python code/cdn_login.py --phone 8989705185 --otp 1234 # prints the export lines
 
 Then:
 

@@ -45,11 +45,13 @@ def _source_pdf(book_id, chapter_num):
     takes a bbox in px at a given dpi and does the conversion properly -- it is the tool this
     project already has for exactly this job.
     """
-    m = re.match(r"^(BIO|CHE|PHY)(\d{2})([LO])$", book_id or "")
+    m = re.match(r"^(BIO|CHE|PHY)(\d{2})([LOH])$", book_id or "")
     if not m:
         return None
     subject, cls, edition = _SUBJ[m.group(1)], int(m.group(2)), m.group(3)
-    want_edition = "latest" if edition == "L" else "older"
+    want_edition = "latest" if edition in ("L", "H") else "older"
+    if edition == "H":      # Hindi latest edition: source_pdfs/new/class_NN/<subject>_hindi/
+        subject += "_hindi"
     for relpath, abspath in rc.iter_ncert_files():
         info = rc.parse_ncert_relpath(relpath)
         if not info:

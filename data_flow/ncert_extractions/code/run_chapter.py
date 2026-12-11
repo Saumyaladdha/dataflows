@@ -35,6 +35,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
+from lib import drawings_memo           # noqa: E402
+drawings_memo.install()                 # heavy pages read once per build (CHE11O ch12 p031)
+
 import book_design as design_lib        # noqa: E402
 import build_chapter_json as bcj        # noqa: E402
 
@@ -44,7 +47,7 @@ SUBJ_CODE = {"biology": "BIO", "chemistry": "CHE", "physics": "PHY"}
 def resolve(args):
     """A chapter id from either `BIO11O-ch02` or the plain-words form."""
     if args.chapter_id:
-        m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", args.chapter_id)
+        m = re.fullmatch(r"([A-Z]{3}\d{2}[LOH])-ch(\d+)", args.chapter_id)
         if not m:
             raise SystemExit(f"bad chapter id {args.chapter_id!r}; expected like BIO11O-ch02")
         return m.group(1), int(m.group(2))
@@ -65,7 +68,7 @@ def main():
     ap.add_argument("--subject")
     ap.add_argument("--class", dest="klass")
     ap.add_argument("--chapter", type=int)
-    ap.add_argument("--lang", default="EN")
+    ap.add_argument("--lang", default=None, help="default: HI for a Hindi book (H), else EN")
     ap.add_argument("--upload", action="store_true", help="push crops to the CDN")
     ap.add_argument("--no-cdn", action="store_true",
                     help="leave local figures/ paths (skip the CDN publish step)")
@@ -79,9 +82,10 @@ def main():
     book_id, num = resolve(a)
     cid = f"{book_id}-ch{num:02d}"
     subject, klass, edition = design_lib.parse_book_id(book_id)
-    ed_word = "old" if edition == "O" else "new"
+    a.lang = a.lang or bcj.book_lang(book_id)      # H (Hindi) -> "HI", every other book "EN"
+    ed_word = "old" if edition == "O" else "new"   # H is the latest edition: "new"
     print(f"=== {cid}  ({ed_word} NCERT, class {klass}, "
-          f"{bcj.SUBJECT_WORD[subject]}, {a.lang})")
+          f"{bcj.subject_folder(subject, edition)}, {a.lang})")
 
     if not design_lib.is_measured(book_id) and not a.allow_unmeasured:
         raise SystemExit(

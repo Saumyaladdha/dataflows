@@ -31,6 +31,21 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from A2 import _prose_words  # noqa: E402  (reuse A2's own word-extraction; one definition, two steps)
 
+
+def _unscript(s):
+    """`sᵃ pᵇdᶜ` -> `sa pbdc`: super/subscript LETTERS mapped to their base letters."""
+    import unicodedata
+    out = []
+    for ch in s or "":
+        d = unicodedata.decomposition(ch)
+        if d.startswith(("<super>", "<sub>")):
+            base = chr(int(d.split()[1], 16))
+            if base.isalpha():
+                out.append(base)
+                continue
+        out.append(ch)
+    return "".join(out)
+
 _NOTHING_NOTES = {
     "", "none", "n/a", "na", "ok", "done", "nothing", "no change", "no changes", "-",
     "no note", "not applicable", "complete",
@@ -91,6 +106,12 @@ def check(data, context):
 
             orig_words = _prose_words(original)
             new_words = _prose_words(corrected)
+            # RESTORED SCRIPT LETTERS ARE NOT A DROPPED WORD. The layer flattens `sᵃ pᵇdᶜ` to
+            # `sa pbdc` (CHE11L-ch02 p035), which reads as the "word" `pbdc`; the correct fix
+            # removed it and failed. Compared again with every super/subscript LETTER mapped
+            # back to its base letter, a notation-only fix gives exactly the original words.
+            if new_words != orig_words and _prose_words(_unscript(corrected)) == orig_words:
+                new_words = orig_words
             if new_words != orig_words:
                 return False, (
                     f"A2N_BAD_OUTPUT: block n={n}'s corrected_text changes the prose itself -- "

@@ -40,8 +40,9 @@ import extract_page_layout as extract_mod  # noqa: E402
 import render_chapter_html as render_mod  # noqa: E402
 
 PY = sys.executable
-EDITION_WORD = {"L": "new", "O": "old"}
+EDITION_WORD = {"L": "new", "O": "old", "H": "new"}
 SUBJECT_WORD = {"BIO": "biology", "CHE": "chemistry", "PHY": "physics"}
+LANG_SUFFIX = {"H": "_hindi"}     # H = latest edition in Hindi: <subject>_hindi folders
 
 
 def slugify(s):
@@ -51,6 +52,9 @@ def slugify(s):
 
 def chapter_dir(book_id, chapter_num, title):
     subject, klass, edition = design_lib.parse_book_id(book_id)
+    if edition in LANG_SUFFIX:          # folder named from the English chapter, not the title
+        import build_chapter_json as bcj
+        return bcj.chapter_out_dir(book_id, chapter_num, title)
     return os.path.join(
         ROOT, "data", f"{EDITION_WORD[edition]}_ncert", f"class_{klass}",
         SUBJECT_WORD[subject], f"ch{chapter_num:02d}_{slugify(title)}")
@@ -197,7 +201,7 @@ def chapter_readme(book_id, chapter_num, title, layout, n_figs, folios):
 |  |  |
 |---|---|
 | book | **{d.name}** |
-| edition | **{ed} NCERT** (`{edition}` = {'latest / rationalised' if edition == 'L' else 'older / pre-rationalisation'}) |
+| edition | **{ed} NCERT** (`{edition}` = {'latest / rationalised' if edition in ('L', 'H') else 'older / pre-rationalisation'}) |
 | book id | `{book_id}` |
 | printed pages | {len(layout['pages'])} (folios {span}) |
 | imprint | `{layout['pages'][0].get('imprint') or d.imprint(edition)}` |
@@ -243,14 +247,14 @@ def main():
 
     jobs = []
     for c in a.chapters:
-        m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", c)
+        m = re.fullmatch(r"([A-Z]{3}\d{2}[LOH])-ch(\d+)", c)
         if not m:
             raise SystemExit(f"bad chapter id {c!r}; expected like BIO11L-ch03")
         jobs.append((m.group(1), int(m.group(2))))
     for book in a.book:
         subject, klass, edition = design_lib.parse_book_id(book)
         base = os.path.join(ROOT, "source_pdfs", EDITION_WORD[edition],
-                            f"class_{klass}", SUBJECT_WORD[subject])
+                            f"class_{klass}", SUBJECT_WORD[subject] + LANG_SUFFIX.get(edition, ""))
         if not os.path.isdir(base):
             print(f"!! no source folder for {book}: {base}", file=sys.stderr)
             continue

@@ -129,7 +129,9 @@ def _prose_words(s):
     Excludes digits, single letters and symbols -- i.e. exactly the material NCERT's
     sub/superscript formulae get scrambled into (artifact (c))."""
     cleaned = normalise_quote(latex_normalise(s or ""))
-    return [w.lower() for w in re.findall(r"[A-Za-z]+", cleaned)
+    # Devanagari letters and signs count as word characters too (Hindi books, 2026-12-10); a
+    # Latin-only page has none, so its tokens are unchanged.
+    return [w.lower() for w in re.findall(r"[A-Za-z]+|[ऀ-ॣॱ-ॿ]+", cleaned)
             if len(w) >= MIN_PROSE_WORD_LEN]
 
 

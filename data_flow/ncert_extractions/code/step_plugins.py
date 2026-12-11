@@ -553,6 +553,21 @@ class A1Plugin:
 # would look.
 # ===========================================================================
 
+def _layer_text(book_id, abspath, page_num):
+    """The page's text layer for an A2 input. A book whose design sets `shadow_copies` (CHE12)
+    prints each script heading as five offset copies; the input carries it once
+    (lib/shadow_text)."""
+    from lib import shadow_text
+    if shadow_text.enabled(book_id):
+        try:
+            import fitz
+            with fitz.open(abspath) as d:
+                return shadow_text.text_of_dict(shadow_text.dedupe_dict(d[page_num - 1].get_text("dict")))
+        except Exception:
+            pass
+    return lib_pdf.extract_text_layer(abspath, page_num)
+
+
 class A2Plugin:
     step = "A2"
     agent = "a2-page-reader"
@@ -607,6 +622,14 @@ class A2Plugin:
         records carry book_id/chapter_num/page/bbox but never the source PDF path itself, so A2S
         needs this to crop a needs_special block's bbox out of the real page. Returns None if the
         book isn't registered or no chapter file matches."""
+        # THE HINDI LATEST EDITION (H, e.g. BIO11H) is read straight from its own folder,
+        # source_pdfs/new/class_NN/<subject>_hindi/Chapter_N.pdf; L/O/M keep the register route.
+        _hb = str(book_id or "").upper()
+        if len(_hb) == 6 and _hb[5] == "H" and _hb[3:5].isdigit():
+            _subj = {"BIO": "biology", "CHE": "chemistry", "PHY": "physics"}.get(_hb[:3])
+            _p = rc.pp("source_pdfs", "new", f"class_{_hb[3:5]}", f"{_subj}_hindi",
+                       f"Chapter_{int(chapter_num)}.pdf") if _subj else None
+            return _p if _p and os.path.exists(_p) else None
         books = lib_io.read_csv(rc.pp("register", "books.csv"))
         row = next((r for r in books if r.get("book_id") == book_id), None)
         if not row:
@@ -668,7 +691,7 @@ class A2Plugin:
         return {
             "book_id": book_id, "chapter_num": chapter_num, "page": page_num,
             "image": _relpath(png_path),
-            "text_layer": lib_pdf.extract_text_layer(abspath, page_num),
+            "text_layer": _layer_text(book_id, abspath, page_num),
             "previous_page_last_block": prev_block,
             # For the check, which measures what the PDF prints inside boxes deferred to A2S.
             "pdf": _relpath(abspath),
@@ -1099,8 +1122,9 @@ class A3Plugin:
         r"|TWENTY(?:[-\s](?:ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|NINE))?"
         r")"
     )
+    # (the Hindi books' banner is `अध्याय 15`, BIO11H-ch15)
     _CHAPTER_PREFIX_RE = re.compile(
-        r"^(?:CHAPTER|UNIT)\s+" + _BANNER_NUMBER + r"\s*\n*\s*", re.IGNORECASE)
+        r"^(?:CHAPTER|UNIT|अध्याय)\s+" + _BANNER_NUMBER + r"\s*\n*\s*", re.IGNORECASE)
 
     # Unnumbered headings that name a PART OF EVERY CHAPTER and so can never be a chapter's title.
     #
@@ -1119,6 +1143,7 @@ class A3Plugin:
     # what the comment above _BANNER_NUMBER warns about.
     _STRUCTURAL_HEADINGS = frozenset({
         "SUMMARY", "SUMMARISE", "EXERCISE", "EXERCISES", "NOTE", "NOTES", "GLOSSARY",
+        "सारांश", "अभ्यास",                      # the Hindi books' (BIO11H-ch15)
         "APPENDIX", "APPENDICES", "ANSWERS", "ANSWER KEY", "REFERENCES", "FURTHER READING",
         "FURTHER READINGS", "SUGGESTED READING", "SUGGESTED READINGS", "INTRODUCTION",
         "CONTENTS", "INDEX", "BIBLIOGRAPHY", "ACKNOWLEDGEMENT", "ACKNOWLEDGEMENTS",

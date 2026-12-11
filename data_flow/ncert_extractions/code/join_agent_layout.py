@@ -51,6 +51,7 @@ measured for.
 import glob
 import json
 import os
+import re
 
 _RUN_PRIORITY = {"adjudicated": 0, "retry2": 1, "retry1": 2, "runB": 3, "runA": 4}
 
@@ -127,6 +128,14 @@ def apply_agent_layout(layout, chapter, steps_dir="steps", min_iou=0.30):
                 best, best_i = None, 0.0
                 for e in els:
                     if id(e) in used:
+                        continue
+                    # HINDI: a furniture fill A2L tied to no block is never a paragraph. The
+                    # summary box's pale ground (`decorative_image`, BIO11H-ch16 p011) lies on
+                    # the box's printed paragraphs once they are split apart, and the best
+                    # overlap made one of them a `decorative_image`.
+                    if (ae.get("role") in _FURNITURE_ROLES
+                            and e.get("role") in ("paragraph", "list", "side_note")
+                            and re.search(r"[ऀ-ॿ]", e.get("text") or "")):
                         continue
                     i = _iou(abox, e.get("bbox_sheet") or e["bbox"])
                     if i > best_i:

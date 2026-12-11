@@ -60,6 +60,58 @@ CUT_FURNITURE = {"header art": "header", "qr code": "qr", "ornament": "ornament"
 GROUND_MIN_STDDEV = 4.0
 
 
+def _hindi_table_rect(p, box, pw, ph):
+    """A HINDI TABLE IS CUT ON ITS PRINTED GROUND, under its caption. Returns (x0, y0, x1, y1)
+    in points, or None to leave the usual padded cut.
+
+    BIO11H-ch15 Table 15.1 (p195): the table element runs from its `तालिका 15.1 ...` caption
+    line down to its last row of text, so the padded text box put the caption in the crop and cut
+    off the peach ground's left, right and bottom edges (rows 73-387pt across, ground 58-395pt
+    and down to 640pt). The crop is the rows plus the drawn ground (tint and rules) that they lie
+    on, with half the outline's stroke width, and starts under the caption line. Only a table
+    whose lines are set in a Chanakya font (the Hindi books) is looked at, so every English,
+    Chemistry and Physics crop is cut exactly as before."""
+    lines = [(ln["bbox"], "".join(s["text"] for s in ln["spans"]).strip(), ln["spans"])
+             for b in p.get_text("dict")["blocks"] for ln in b.get("lines", [])]
+    inside = [(bb, t, sp) for bb, t, sp in lines
+              if t and box[0] - 1 <= (bb[0] + bb[2]) / 2 <= box[2] + 1
+              and box[1] - 1 <= (bb[1] + bb[3]) / 2 <= box[3] + 1]
+    if not any("Chanakya" in (s.get("font") or "") for _, _, sp in inside for s in sp):
+        return None
+    caps = [bb for bb, t, _ in inside if re.match(r"^\s*तालिका\s*\d", t)]
+    cap_bottom = max((bb[3] for bb in caps), default=None)
+    rows = [bb for bb, t, _ in inside if cap_bottom is None or (bb[1] + bb[3]) / 2 > cap_bottom]
+    if not rows:
+        return None
+    rb = [min(b[0] for b in rows), min(b[1] for b in rows),
+          max(b[2] for b in rows), max(b[3] for b in rows)]
+    import book_design
+    from extract_page_layout import visible_drawings
+    grown = list(rb)
+    for d in visible_drawings(p):
+        r = d["rect"]
+        if d.get("coarse") or r.width >= 0.9 * pw or r.height >= 0.9 * ph \
+                or book_design.is_watermark((r.x0 / pw, r.y0 / ph, r.x1 / pw, r.y1 / ph)):
+            continue
+        # the rows' own ground: it overlaps them and reaches no more than a margin past them,
+        # and never up over the caption line
+        if min(r.x1, rb[2]) - max(r.x0, rb[0]) <= 0 or min(r.y1, rb[3]) - max(r.y0, rb[1]) <= 0:
+            continue
+        if r.x0 < rb[0] - 24 or r.x1 > rb[2] + 24 or r.y0 < rb[1] - 24 or r.y1 > rb[3] + 24:
+            continue
+        if cap_bottom is not None and r.y0 < cap_bottom - 1:
+            continue
+        hw = (d.get("width") or 0.0) / 2 if d.get("color") else 0.0
+        grown = [min(grown[0], r.x0 - hw), min(grown[1], r.y0 - hw),
+                 max(grown[2], r.x1 + hw), max(grown[3], r.y1 + hw)]
+    if grown == rb:
+        return None                     # no drawn ground: the padded cut stands
+    x0, y0, x1, y1 = grown[0] - 0.5, grown[1] - 0.5, grown[2] + 0.5, grown[3] + 0.5
+    if cap_bottom is not None:
+        y0 = max(y0, cap_bottom + 0.5)
+    return x0, y0, x1, y1
+
+
 def _is_blank(path):
     """True when an image is one flat tone -- a mask or a plain sheet, nothing to draw."""
     from PIL import Image, ImageStat
@@ -140,10 +192,24 @@ def _extract_embedded(doc, page, el, out_path, tol=3.0):
 def cut(pdf_path, layout, out_dir, dpi=DPI):
     os.makedirs(out_dir, exist_ok=True)
     doc = pymupdf.open(pdf_path)
+    import book_design
+    new_rules = bool(layout.get("book_id")) and not book_design.is_measured(layout["book_id"])
+    # CHE11 (design `caption_label_set`): A CROP EDGE NEVER SLICES A LINE OF TEXT. A2S's boxes
+    # are drawn by eye and stop inside a line: CHE11L-ch09 p026's orbital figure carried the top
+    # half of `The unhybridised p orbital of carbon atoms` (body text), p025's portrait the top of
+    # `FRIEDRICH` (its name, set below it), ch08 p003/p020/p021 slivers of the prose above.
+    try:
+        slice_guard = bool(getattr(book_design.design_for(layout.get("book_id") or ""),
+                                   "caption_label_set", False))
+    except (KeyError, ValueError):
+        slice_guard = False
     import pdf_watermark
     pdf_watermark.strip(doc)                  # crops never carry `© NCERT not to be republished`
+    from lib import page_turn
+    turns = page_turn.turned_pages(page_turn.resolve(pdf_path))
     written = []
     for pi, page in enumerate(layout["pages"]):
+        turn = turns.get(pi + 1, 0)
         # A table is cropped exactly like a figure -- see `_mark_tables` for why a ruled
         # grid is reproduced as an image rather than re-typeset from a text layer that
         # carries no columns.
@@ -165,17 +231,103 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
         # the text column bakes slivers of its last letters into the picture. Figure 2.4's crop
         # (BIO11L ch02 p015) began 0.2pt left of the justified right edge of the prose beside it
         # and carried a column of half-letters down its left side.
-        prose = [ln["bbox"] for b in p.get_text("dict")["blocks"] for ln in b.get("lines", [])
-                 if len("".join(s["text"] for s in ln["spans"]).strip()) > 12]
+        _all_lines = [(ln["bbox"], "".join(s["text"] for s in ln["spans"]).strip())
+                      for b in p.get_text("dict")["blocks"] for ln in b.get("lines", [])]
+        prose = [bb for bb, t in _all_lines if len(t) > 12]
+        # every printed word line, short ones too (`FRIEDRICH`), for the slice guard
+        words_t = [(bb, t) for bb, t in _all_lines if len(re.sub(r"\W", "", t)) >= 2]
+        words = [bb for bb, t in words_t]
+        # A2's captions on this page: a line A2 reads as a caption is not the drawing's label
+        a2_caps = set()
+        if slice_guard and layout.get("book_id") and layout.get("chapter_num"):
+            try:
+                import join_agent_text
+                _ap = join_agent_text.best_a2_path(
+                    f"{layout['book_id']}-ch{int(layout['chapter_num']):02d}", pi + 1,
+                    os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "steps"))
+                if _ap:
+                    for _b in (join_agent_text.load_a2(_ap) or {}).get("blocks") or []:
+                        if (_b.get("kind") or "") in ("figure_caption", "caption"):
+                            a2_caps.add(re.sub(r"[^a-z0-9]", "", (_b.get("text") or "").lower()))
+            except (OSError, ValueError, TypeError):
+                pass
+        kept_labels = []
 
-        def _clear_of_prose(rect, own):
+        def _own_label(bb, t, own):
+            """A short line under/over the drawing, within its width, that neither the page's
+            text nor A2's captions hold, is the drawing's own label (ch06 p033's `Acid strength
+            increases` under its arrow): the edge takes it in rather than cutting it off."""
+            sq = re.sub(r"[^a-z0-9]", "", (t or "").lower())
+            # the same LINE printed elsewhere, outside every figure: a phrase inside a sentence
+            # (`... the acid strength increases. For example,`) does not make it prose
+            def _in_any_fig(b):
+                cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+                return any(f["bbox_pt"][0] - 4 <= cx <= f["bbox_pt"][2] + 4
+                           and f["bbox_pt"][1] - 4 <= cy <= f["bbox_pt"][3] + 4
+                           for f in figs if f.get("bbox_pt"))
+            elsewhere = any(_sqz(t2) == sq for b2, t2 in _all_lines
+                            if tuple(b2) != tuple(bb) and not _in_any_fig(b2))
+            # ...nor is a line that ends (or opens) a paragraph standing on it: `the reaction
+            # (Fig. 6.7) :` (ch06 p015) is the last line of the prose over the figure
+            cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+            in_prose = any(
+                e.get("bbox_pt") and e["bbox_pt"][0] - 2 <= cx <= e["bbox_pt"][2] + 2
+                and e["bbox_pt"][1] - 2 <= cy <= e["bbox_pt"][3] + 2
+                and sq in _sqz(e.get("text")) and len(_sqz(e.get("text"))) > len(sq) + 8
+                for e in page["elements_in_reading_order"]
+                if e.get("role") not in ("figure", "table", "page_furniture"))
+            elsewhere = elsewhere or in_prose
+            return (len(t.split()) <= 5 and bb[0] >= own[0] - 6 and bb[2] <= own[2] + 6
+                    and len(sq) >= 3 and not elsewhere
+                    and not any(sq in c for c in a2_caps))
+
+        def _clear_of_prose(rect, own, guard=False):
             """Shrink `rect` off every prose line whose centre lies outside `own`."""
             x0, y0, x1, y1 = rect
-            for lx0, ly0, lx1, ly1 in prose:
+            if guard:
+                # a line straddling the top or bottom edge with its centre outside the box
+                for (lx0, ly0, lx1, ly1), t in words_t:
+                    if lx1 <= x0 or lx0 >= x1:
+                        continue
+                    cy = (ly0 + ly1) / 2
+                    if ly0 < own[3] < ly1 and cy > own[3]:
+                        if _own_label((lx0, ly0, lx1, ly1), t, own):
+                            y1 = max(y1, min(ly1 + 0.5, own[3] + 20))
+                            kept_labels.append((lx0, ly0, lx1, ly1))
+                        else:
+                            y1 = min(y1, ly0 - 0.5)
+                    elif ly0 < own[1] < ly1 and cy < own[1]:
+                        if _own_label((lx0, ly0, lx1, ly1), t, own):
+                            y0 = min(y0, max(ly0 - 0.5, own[1] - 20))
+                            kept_labels.append((lx0, ly0, lx1, ly1))
+                        else:
+                            y0 = max(y0, ly1 + 0.5)
+            # CHE11: a SHORT line poking into the pad is cut off too (`butane are:`, 11
+            # characters, ch08 p003 -- under the 12-character prose limit)
+            for lx0, ly0, lx1, ly1 in (words if guard else prose):
+                if (lx0, ly0, lx1, ly1) in kept_labels:
+                    continue                      # the drawing's own label, taken in above
                 cx, cy = (lx0 + lx1) / 2, (ly0 + ly1) / 2
                 if own[0] <= cx <= own[2] and own[1] <= cy <= own[3]:
+                    # ...unless it is a line of prose the figure's box was grown over: it runs
+                    # out past the drawing's side and lies along its top or bottom edge. PHY12L
+                    # ch01 p043's Fig. 1.31 crop carried 1.17's last line and 1.18's first, drawn
+                    # over the live text. Unmeasured books only.
+                    band = 0.15 * (own[3] - own[1])
+                    if ((new_rules or guard) and (lx0 < own[0] - 8 or lx1 > own[2] + 8)
+                            and (cy < own[1] + band or cy > own[3] - band)):
+                        if cy < (own[1] + own[3]) / 2:
+                            y0 = max(y0, ly1 + 0.5)
+                        else:
+                            y1 = min(y1, ly0 - 0.5)
                     continue                      # the figure's own label or caption line
                 if lx1 <= x0 or lx0 >= x1 or ly1 <= y0 or ly0 >= y1:
+                    continue
+                # a SHORT line beside the box is the drawing's own label more often than not: ch04
+                # p005's `O:` of [O N O]⁻ stood right of A2S's narrow box, and the right edge cut
+                # the ion in half. Only a prose line moves a side edge.
+                if guard and (lx1 <= own[0] + 1 or lx0 >= own[2] - 1) and \
+                        (lx0, ly0, lx1, ly1) not in prose:
                     continue
                 # move the edge the line pokes through, choosing the side it sits on
                 if lx1 <= own[0] + 1:
@@ -186,7 +338,58 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
                     y0 = max(y0, ly1 + 0.5)
                 elif ly0 >= own[3] - 1:
                     y1 = min(y1, ly0 - 0.5)
+            if guard:
+                # ...BUT NEVER INSIDE THE FIGURE'S OWN DRAWING. ch08 p020's `I` and `II` are
+                # vector strokes down to y 695.4, under a prose line whose box starts at 694:
+                # the cut at 693.5 took their feet off. The edge goes back out to the strokes
+                # that start inside the box, never past the pad it began with.
+                oh = own[3] - own[1]
+                # A MARGIN BAR IS NOT THE FIGURE'S. The exercises' green bar (an image 16pt wide
+                # down the column edge, ch09 p032 / ch08 p038) lay inside A2S's box for the
+                # exercise structures and printed as a stripe down the crop's side. A narrow item
+                # running well past the box, at its side, moves that edge clear.
+                for rx0, ry0, rx1, ry1 in _drawing_boxes() + _image_boxes():
+                    # ...beside the box: it runs ALONG it (ch04 p005's [O N O]⁻ lost its right
+                    # end to a stroke elsewhere in the column when this was not asked)
+                    if (rx1 - rx0 < 25 and ry1 - ry0 > 1.5 * oh and (ry0 < own[1] - 4 or ry1 > own[3] + 4)
+                            and ry0 < own[3] and ry1 > own[1]
+                            and min(ry1, own[3]) - max(ry0, own[1]) > 0.5 * oh
+                            and rx1 > x0 and rx0 < x1):
+                        if (rx0 + rx1) / 2 < own[0] + 30:
+                            x0 = max(x0, rx1 + 0.5)
+                        elif (rx0 + rx1) / 2 > own[2] - 30:
+                            x1 = min(x1, rx0 - 0.5)
+                # at most 3pt: the strokes' feet, not a stroke reaching up past the prose line
+                # the edge was moved off (ch07 p004's Fig 7.1 took `Reaction (7.15) may be
+                # rewritten as :` back in when the edge followed a tall stroke to the pad)
+                y0c, y1c = y0, y1
+                for rx0, ry0, rx1, ry1 in _drawing_boxes():
+                    if rx1 <= own[0] or rx0 >= own[2] or ry1 - ry0 > 1.5 * oh:
+                        continue
+                    if own[1] - 1 <= ry0 < own[3] and ry1 > y1:
+                        y1 = min(ry1 + 0.4, rect[3], y1c + 3.0)
+                    if own[1] < ry1 <= own[3] + 1 and ry0 < y0:
+                        y0 = max(ry0 - 0.4, rect[1], y0c - 3.0)
             return x0, y0, x1, y1
+
+        _dcache = []
+
+        def _drawing_boxes():
+            """The page's vector strokes and fills, page-size art and tints left out."""
+            if not _dcache:
+                _dcache.append([(d["rect"].x0, d["rect"].y0, d["rect"].x1, d["rect"].y1)
+                                for d in p.get_drawings()
+                                if d["rect"].width < 0.6 * pw and d["rect"].height < 0.6 * ph])
+            return _dcache[0]
+
+        _icache = []
+
+        def _image_boxes():
+            """The page's placed images, page-size grounds left out."""
+            if not _icache:
+                _icache.append([tuple(i["bbox"]) for i in p.get_image_info()
+                                if (i["bbox"][2] - i["bbox"][0]) < 0.6 * pw])
+            return _icache[0]
 
         # The CAPTION TINTS: the filled box a caption is set on. A figure's pad stops at its
         # edge -- Figures 6.2, 6.6, 6.10 and 6.11 (BIO12L ch06) are printed 2-3pt above their
@@ -215,11 +418,103 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
                     y0 = max(y0, ty1 + 0.3)
             return x0, y0, x1, y1
 
+        # script digits folded: the page's text reads `C₆H₁₄` where the layer line has `C6H14`
+        _fold = str.maketrans("₀₁₂₃₄₅₆₇₈₉⁰¹²³⁴⁵⁶⁷⁸⁹", "01234567890123456789")
+        _sqz = lambda t: re.sub(r"[^a-z0-9]", "", (t or "").translate(_fold).lower())
+        # the page's TEXT: not the figures', nor lines lying inside a figure's box (a drawing's own
+        # label set as its own element -- ch06 p033's second `Acid strength increases` made the
+        # first diagram's identical label look like prose, and it was cut off)
+        def _in_fig(e):
+            b = e.get("bbox_pt")
+            if not b:
+                return False
+            cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+            return any(f["bbox_pt"][0] - 4 <= cx <= f["bbox_pt"][2] + 4
+                       and f["bbox_pt"][1] - 4 <= cy <= f["bbox_pt"][3] + 4
+                       for f in figs if f is not e and f.get("bbox_pt"))
+        _page_text = "|".join(_sqz(e.get("text")) for e in page["elements_in_reading_order"]
+                              if e.get("role") not in ("figure", "table", "page_furniture"))
+        # the text A2 READ (it goes into the JSON and the MD): what a crop may leave out as
+        # already printed. A layer fragment (ch06 p033's `Electronegativity of A increases`, the
+        # second diagram's label) is not -- trimmed as "text", it was lost from every output.
+        _a2_els = [e for e in page["elements_in_reading_order"]
+                   if e.get("role") not in ("figure", "table", "page_furniture") and e.get("bbox_pt")
+                   and (e.get("a2_block_n") is not None or e.get("text_source") == "a2-agent")]
+
+        def _a2_holds(bb, s):
+            """A2-read text standing AT this line holds it (not the same phrase elsewhere: ch06
+            p033's label `Electronegativity of A increases` echoes the paragraph beside it)."""
+            cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+            return any(e["bbox_pt"][0] - 3 <= cx <= e["bbox_pt"][2] + 3
+                       and e["bbox_pt"][1] - 3 <= cy <= e["bbox_pt"][3] + 3
+                       and s in _sqz(e.get("text")) for e in _a2_els)
+
+        def _trim_text_rows(rect, own):
+            """CHE11: the rows of TEXT a figure box opens with, which the page's text already
+            holds, are left out of the picture. A2S boxed the whole Problem 8.10 box (CHE11L-ch08
+            p015) -- `Problem 8.10 / Write the structural formula of: (a) o-Ethylanisole ...
+            / Solution` over the four answer structures -- so the question was printed twice, once
+            as text and once inside the picture; ch09's Problems 9.1 and 9.7 the same. Top-down,
+            each row whose words the page's text holds (15+ letters, or a `Problem`/`Example`/
+            `Solution` head) moves the top edge under it; the first row that is not text stops."""
+            x0, y0, x1, y1 = rect
+            rows = []
+            for bb, t in sorted(_all_lines, key=lambda z: z[0][1]):
+                cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+                if not (own[0] <= cx <= own[2] and max(y0, own[1]) <= cy <= own[3]) or not t.strip():
+                    continue
+                if rows and abs(bb[1] - rows[-1][0][1]) < 3:
+                    r0 = rows[-1][0]
+                    rows[-1] = ([min(r0[0], bb[0]), min(r0[1], bb[1]), max(r0[2], bb[2]),
+                                 max(r0[3], bb[3])], rows[-1][1] + " " + t)
+                else:
+                    rows.append((list(bb), t))
+            def _ink_beside(bb):
+                # a drawn label at the row's height beside it (ch08 p015's `NH2` over answer (b),
+                # level with `Solution`): the row cannot be cut away without cutting the drawing
+                for rx0, ry0, rx1, ry1 in _drawing_boxes() + _image_boxes():
+                    if rx0 <= bb[0] and rx1 >= bb[2] and ry0 <= bb[1] and ry1 >= bb[3]:
+                        continue                  # a ground or tint the row is set on
+                    if (min(ry1, bb[3]) - max(ry0, bb[1]) > 1 and rx1 > own[0] and rx0 < own[2]
+                            and (rx0 > bb[2] + 4 or rx1 < bb[0] - 4)):
+                        return True
+                return False
+
+            cut, prev = None, ""
+            for bb, t in rows:
+                s = _sqz(t)
+                # a short row ending the text above it (`compounds:`, ch09 p013) goes with it
+                if len(s) >= 6 and _a2_holds(bb, s) and not _ink_beside(bb) and (
+                        len(s) >= 15 or re.match(r"(problem|example|solution)", s)
+                        or (cut is not None and _a2_holds(bb, prev + s))):
+                    cut, prev = bb[3], s
+                    # the answer starts under `Solution`: ch09 p003's `(i) CH3–CH2–...` is in the
+                    # text too, but it is the first row of the drawn answer
+                    if s.startswith("solution"):
+                        break
+                    continue
+                break
+            if cut is not None and own[3] - cut >= 0.25 * (own[3] - own[1]):
+                y0 = max(y0, cut + 0.5)
+            return x0, y0, x1, y1
+
         def _save(el, name, pad, own=None):
+            kept_labels.clear()
             x0, y0, x1, y1 = el["bbox_pt"]
-            x0, y0, x1, y1 = _clear_of_prose((x0 - pad, y0 - pad, x1 + pad, y1 + pad),
-                                             own or el["bbox_pt"])
-            x0, y0, x1, y1 = _clear_of_tints((x0, y0, x1, y1), own or el["bbox_pt"])
+            # a Hindi table: its printed ground, under its caption (`_hindi_table_rect`)
+            drawn = (_hindi_table_rect(p, el["bbox_pt"], pw, ph)
+                     if el.get("role") == "table" and own is None else None)
+            if drawn:
+                x0, y0, x1, y1 = drawn
+            else:
+                # the slice rules are for pictures: a table's crop holds its own text, and A2S's
+                # table boxes cut through their header rows (ch03 Table 3.6(b) lost its header)
+                x0, y0, x1, y1 = _clear_of_prose((x0 - pad, y0 - pad, x1 + pad, y1 + pad),
+                                                 own or el["bbox_pt"],
+                                                 guard=slice_guard and el.get("role") != "table")
+                x0, y0, x1, y1 = _clear_of_tints((x0, y0, x1, y1), own or el["bbox_pt"])
+                if slice_guard and el.get("role") == "figure":
+                    x0, y0, x1, y1 = _trim_text_rows((x0, y0, x1, y1), own or el["bbox_pt"])
             rect = pymupdf.Rect(max(0, x0), max(0, y0), min(pw, x1), min(ph, y1))
             if rect.width < 8 or rect.height < 8:
                 return None
@@ -238,11 +533,23 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
             # and the live text shows through. A crop no line enters is saved unchanged.
             own_box = own or el["bbox_pt"]
             # Figures and their panels only: a table's crop holds its own cell text.
-            holes = [] if el.get("role") == "table" else [
+            holes = [] if el.get("role") == "table" else [  # (the drawing's own labels kept)
                      (lx0, ly0, lx1, ly1) for lx0, ly0, lx1, ly1 in prose
                      if not (own_box[0] <= (lx0 + lx1) / 2 <= own_box[2]
                              and own_box[1] <= (ly0 + ly1) / 2 <= own_box[3])
-                     and lx1 > rect.x0 and lx0 < rect.x1 and ly1 > rect.y0 and ly0 < rect.y1]
+                     and lx1 > rect.x0 and lx0 < rect.x1 and ly1 > rect.y0 and ly0 < rect.y1
+                     and (lx0, ly0, lx1, ly1) not in kept_labels]
+            # CHE11: a BODY SENTENCE inside the figure's box, beside its labels, is made clear the
+            # same way. ch07 Fig 7.1's box takes in `Reaction (7.15) may be rewritten as :` on the
+            # row of the right reaction's `release of 2e-`: no edge drops the one and keeps the
+            # other. A line of five or more words that the page's text holds is not the drawing's.
+            if slice_guard and el.get("role") != "table":
+                for bb, t in _all_lines:
+                    cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2
+                    if (own_box[0] <= cx <= own_box[2] and own_box[1] <= cy <= own_box[3]
+                            and len(t.split()) >= 5 and len(_sqz(t)) >= 15
+                            and _a2_holds(bb, _sqz(t))):
+                        holes.append(tuple(bb))
             if holes:
                 from PIL import Image, ImageDraw
                 img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples).convert("RGBA")
@@ -256,6 +563,15 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
                 img.save(os.path.join(out_dir, name))
             else:
                 pix.save(os.path.join(out_dir, name))
+            if turn:
+                # A PAGE THE BOOK TURNS (lib/page_turn): the figure is printed sideways on the
+                # portrait sheet and the PDF shows the page turned, so the crop is turned the same
+                # way -- CHE11O ch03 Fig. 3.1 / 3.3 had gone into the JSON and MD on their side.
+                from PIL import Image
+                fp = os.path.join(out_dir, name)
+                with Image.open(fp) as im:
+                    up = im.rotate(-turn, expand=True)
+                up.save(fp)
             return name
 
         for k, el in enumerate(sorted(figs, key=lambda e: (e["bbox_pt"][1], e["bbox_pt"][0])), 1):
