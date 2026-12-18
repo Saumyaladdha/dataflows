@@ -2552,7 +2552,8 @@ def _split_exercise_questions(root, book_base, chapter_num):
             # parts set a line each -- in small type, running out past the panel's edge
             # (a shade, not BLACK: the layer gives PHY12L ch13 p016's `Atomic masses are given to
             # be ...` a #000000 page shape's fill, and 13.6 under it was no question any more)
-            if (n.get("fill") and str(n["fill"]).lower() not in ("#000000", "#ffffff")
+            # (Hindi books only: the English books were built with any fill a panel)
+            if (n.get("fill") and (not re.ACTIVE or str(n["fill"]).lower() not in ("#000000", "#ffffff"))
                     and n.get("kind") in ("para", "list", "box")):
                 out.append(n)
                 continue
@@ -5253,6 +5254,20 @@ def _side_captions(layout, pdf_path):
                 e["role"], e["rotated"] = "side_note", "down" if dirs[0] > 0 else "up"
 
 
+def _foot_at_caption(page, fb, cb):
+    """Where a figure's foot stops over the caption `cb` (pt) set in it: 1pt above the caption --
+    unless the caption is NARROW and the figure's own labels stand beside it, level with it
+    (PHY12LH ch02 p056's Fig. 2.15: `-q`, `+q` either side of `चित्र 2.15`, cut off at `q`). Then
+    the foot runs to the labels' bottom, short of the caption's, and the render cuts the
+    caption out of the crop as a notch (`render_exact`). See `join_agent_text._ink_beside_caption`."""
+    cut = cb[1] - 1
+    if (cb[2] - cb[0]) < 0.6 * (fb[2] - fb[0]):
+        low = join_agent_text._ink_beside_caption(page, fb, cb)
+        if low is not None:
+            cut = max(cut, min(low + 1, cb[3] - 0.5))
+    return cut
+
+
 def _whole_figures(layout, pdf_path):
     """A HINDI BOOK'S FIGURE TAKES IN ITS OWN LABELS AND ARROWS.
 
@@ -5365,7 +5380,7 @@ def _whole_figures(layout, pdf_path):
             lab = [l for l in lines if _plain_re.fullmatch(r"चित्र\s*[\d.]+", l[1])
                    and q[0] <= (l[0][0] + l[0][2]) / 2 <= q[2] and q[1] < l[0][1] < q[3] and l[0][3] > q[3] - 30]
             if lab:
-                q[3] = lab[0][0][1] - 1
+                q[3] = _foot_at_caption(page, q, lab[0][0])
                 if not any(e.get("role") == "figure_caption" and lets(e.get("text")) == lets(lab[0][1]) for e in els):
                     cap = {"role": "figure_caption", "text": lab[0][1], "column": f.get("column"), "line_count": 1,
                            "text_source": "text_layer", "size_rel": 1.0, "ink": "#00aeef", "print_size_pt": 9.7,
@@ -5429,7 +5444,7 @@ def _whole_figures(layout, pdf_path):
                 t = e.get("bbox_pt") if e.get("role") == "figure_caption" else None
                 if (t and t[1] >= first[3] - 6 and cur[3] > t[1] + 2 and cur[1] < t[1]
                         and min(cur[2], t[2]) - max(cur[0], t[0]) > 0.4 * (t[2] - t[0])):
-                    cur[3] = max(first[3], t[1] - 1)
+                    cur[3] = max(first[3], _foot_at_caption(page, cur, t))
             if any(abs(a - b) > 0.5 for a, b in zip(cur, first)):
                 _set_box(pg, f, cur)
 
@@ -9719,6 +9734,39 @@ def _last_question_row(doc, pdf, pf_index):
             p["line_starts"] = (p.get("line_starts") or []) + [len(p["body"]) - back(len(b))]
 
 
+_ANSWER_ROW = _plain_re.compile(r"(\\begin\{aligned\}\s*)&?\s*\\(?:textbf|text|mathbf|mathrm)\{\s*हल\s*\}\s*\\\\(?:\[[^\]]*\])?\s*")
+
+
+def _drop_answer_rows(tree, stats):
+    """`हल` IS NO ROW OF A FORMULA. A2S set the heading over a worked answer as the first row of
+    its array (PHY12LH ch02 p005's `\\textbf{हल} \\\\ (a) V = ...`, ch13 p005's `\\textbf{हल} \\\\
+    m_Fe = 55.85 ...`): the formula held a row more than its measured rows, so none was placed,
+    and `हल` printed in it over the line A2 read. The row is taken out; `_answer_labels` sets the
+    printed `हल` as its own line."""
+    def walk(ns):
+        for n in ns:
+            tx = n.get("latex") or ""
+            m = _ANSWER_ROW.match(tx.lstrip())
+            if m:
+                before = tx.count("\\\\") + 1
+                n["latex"] = m.group(1) + tx.lstrip()[m.end():]
+                b = n.get("body") or ""
+                mb = _plain_re.match(r"\s*हल\s*\n", b)
+                if mb:
+                    k = mb.end()
+                    n["body"] = b[k:]
+                    if n.get("marks"):
+                        n["marks"] = [dict(x, **{"from": max(0, x["from"] - k), "to": x["to"] - k})
+                                      for x in n["marks"] if x["to"] > k]
+                    n["body_md"] = ct.to_body_md(n["body"], n.get("marks") or [])
+                if n.get("line_count") == before:
+                    n["line_count"] = before - 1
+                stats["answer_rows_dropped"] = stats.get("answer_rows_dropped", 0) + 1
+            walk(n.get("children") or [])
+            walk(n.get("items") or [])
+    walk(tree)
+
+
 def _answer_labels(doc, pdf, pf_index, stats):
     """`हल` ON A LINE OF ITS OWN is a line of its own. A2 reads it into the answer's first line
     (PHY12LH ch13 p005's `हल ऊर्जा E = ...`) or the join lost it (ch05 p005): every such printed
@@ -10276,6 +10324,17 @@ def _formula_places(doc, pdf, pf_index, stats):
                 stats["question_rows"] += 1
 
 
+def _stray_first_row(body, lg):
+    """The first of a block's rows is ANOTHER block's line it took a scrap into: one to three
+    letters (ch05 p010's `M` of the formula over it), or the block's part label alone (ch02 p005's
+    `(b)`, set on the row of (a)'s last word `कीजिए।` and printed over it), with the block's
+    words going on in the row under it."""
+    k = (lg[1].get("from") or 0) if len(lg) > 1 else 0
+    head = (body or "")[:k].strip()
+    return (0 < k and (k <= 3 or bool(_plain_re.fullmatch(r"\(?(?:[a-h]|[ivx]{1,4})\)", head)))
+            and lg[1]["bbox"][1] > lg[0]["bbox"][3] - .004)
+
+
 def _lines_by_words(doc, pdf, pf_index, stats):
     """`_geom_by_text` for every block and caption of a Hindi book that has no measured lines."""
     tree = doc["tree"]
@@ -10310,7 +10369,7 @@ def _lines_by_words(doc, pdf, pf_index, stats):
         # (...and one or two letters are no printed line: ch05 p010's `M एक सदिश राशि ...` took the
         # `M` of the formula over it)
         if (n.get("kind") in ("para", "box") and len(lg) > 1 and len(n.get("boxes") or []) == 1
-                and 0 < (lg[1].get("from") or 0) <= 3 and lg[1]["bbox"][1] > lg[0]["bbox"][3] - .004):
+                and _stray_first_row(n.get("body"), lg)):
             lg = n["line_geom"] = [dict(lg[1], **{"from": 0})] + lg[2:]
             n["line_count"] = len(lg)
             b = n["boxes"][0]
@@ -10333,7 +10392,7 @@ def _lines_by_words(doc, pdf, pf_index, stats):
                 continue
             page = pdf[pf_index[pf]]
             g, u = _geom_by_text(page, n["body"], b["bbox"], 1)
-            if g and len(g) > 1 and 0 < (g[1].get("from") or 0) <= 3 and g[1]["bbox"][1] > g[0]["bbox"][3] - .004:
+            if g and len(g) > 1 and _stray_first_row(n["body"], g):
                 g = [dict(g[1], **{"from": 0})] + g[2:]     # (ch04 p021's `B की दिशा ...`)
                 g = [dict(x, row=i) for i, x in enumerate(g)]
                 W, H = page.rect.width, page.rect.height
@@ -10420,6 +10479,7 @@ def _finalise_for_consumers(doc, cdir):
 
         if re.ACTIVE:
             _drop_second_chapter_label(doc["tree"])
+            _drop_answer_rows(doc["tree"], stats)
             _answer_labels(doc, pdf, pf_index, stats)
             _last_question_row(doc, pdf, pf_index)
             _a2_places(doc, pdf, pf_index, stats)

@@ -3801,6 +3801,30 @@ def _panels_from_hints(pdf_page, hints, pw, ph):
     return panels
 
 
+def _ink_beside_caption(pg, fb, cb):
+    """The lowest bottom (pt) of a figure's own ink set BESIDE its narrow caption -- inside the
+    figure's width, clear of the caption's sides, level with the caption's line: drawn label
+    glyphs (Fig. 2.15's outlined `-q` / `+q`, PHY12LH ch02 p056) or text-layer labels. None when
+    there is none, and the caption alone stands in the figure's foot."""
+    from extract_page_layout import visible_drawings
+    boxes = [[d["rect"].x0, d["rect"].y0, d["rect"].x1, d["rect"].y1] for d in visible_drawings(pg)
+             if not d.get("coarse") and d["rect"].width < 60 and d["rect"].height < 60]
+    for blk in pg.get_text("dict")["blocks"]:
+        for ln in blk.get("lines", []):
+            if "".join(s["text"] for s in ln["spans"]).strip():
+                boxes.append(list(ln["bbox"]))
+    low = None
+    for b in boxes:
+        if not (fb[0] - 1 <= b[0] and b[2] <= fb[2] + 1 and b[1] >= fb[1]):
+            continue
+        if not (b[2] < cb[0] - 2 or b[0] > cb[2] + 2):      # (beside the caption, not on it)
+            continue
+        if b[3] <= cb[1] - 1 or b[1] >= cb[3]:              # (level with the caption's line)
+            continue
+        low = b[3] if low is None else max(low, b[3])
+    return low
+
+
 def _grow_to_drawn(box, small, others, captions, page_size=None):
     """`box` grown over small drawn shapes within 6pt of it, repeatedly (see the call in
     `apply_agent_figures`). A shape inside another box in `others` is never taken, and the box
@@ -4716,6 +4740,7 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
         # that copy. A figure box reaching into a caption is cut back to the caption's edge.
         caps_here = [c["bbox_pt"] for c in page["elements_in_reading_order"]
                      if c["role"] == "figure_caption" and c.get("bbox_pt")]
+        pg_cap = pdf_page() if (re.ACTIVE and caps_here) else None
         for e in page["elements_in_reading_order"]:
             if e["role"] != "figure":
                 continue
@@ -4747,6 +4772,17 @@ def apply_agent_figures(layout, chapter, steps_dir="steps", pdf_path=None):
                         k = 3 if below else 1
                         cuts[k] = cb[1] - 1 if below else cb[3] + 1
                 if k is not None:
+                    # (...but a NARROW caption set in the figure's foot keeps the foot's own labels
+                    # beside it: PHY12LH ch02 p056's Fig. 2.15 draws `-q` and `+q` under D and C,
+                    # level with `चित्र 2.15`; cut at the caption's top, the crop took them off at
+                    # `q`. The foot runs to the labels' bottom, short of the caption's, and the
+                    # render cuts the caption out of the crop as a notch. Hindi books only.)
+                    if (k == 3 and pg_cap is not None
+                            and (cb[2] - cb[0]) < 0.6 * (fb[2] - fb[0])):
+                        low = _ink_beside_caption(pg_cap, fb, cb)
+                        if low is not None:
+                            cuts[3] = max(cb[1] - 1, min(low + 1, cb[3] - 0.5))
+                            stats["figure_feet_kept_by_caption"] = stats.get("figure_feet_kept_by_caption", 0) + 1
                     fb[k] = cuts[k]
             if fb != e["bbox_pt"] and fb[2] > fb[0] and fb[3] > fb[1]:
                 _set_union_geometry(e, [{"bbox_pt": fb}], page)
@@ -4837,7 +4873,9 @@ def _split_example_answer(blocks):
                                     text=x.strip(), bold_terms=[q for q in b.get("bold_terms") or [] if q in x]))
             continue
         # (...and the part of it on the next page, `(c) ... / (d) ... / हल / (a) ...`: ch05 p005, p010)
-        if (re.ACTIVE and (b.get("kind") or "").lower() == "box" and re.search(r"\n\s*\([a-h]\)\s", t)
+        # (...and `हल / (a)`, the heading with only its first part's label, the part's formula
+        # read as an equation: ch02 p005, p016 -- unsplit, `हल (a)` printed in a box for `हल`)
+        if (re.ACTIVE and (b.get("kind") or "").lower() == "box" and re.search(r"\n\s*\([a-h]\)(?:\s|$)", t)
                 and (re.search(r"(?:^|\n)\s*हल\s*\n", t) or not re.match(r"\s*\([a-h]\)\s", t))):
             for x in t.split("\n"):
                 if x.strip():

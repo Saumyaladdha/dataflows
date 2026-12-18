@@ -835,12 +835,6 @@ _FIT_JS = """<script>
       }
       var avail = el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 2;
       var fs = parseFloat(cs.fontSize), base = fs;
-      if (document.documentElement.lang === 'hi' && k.getBoundingClientRect().width > avail) {
-        var _ms = [].slice.call(el.querySelectorAll('.mspace')).filter(function(m){ return parseFloat(m.style.marginRight) > 0; });
-        var _mr = _ms.map(function(m){ return parseFloat(m.style.marginRight); });
-        for (var _q = 0.9; _q >= 0.35 && k.getBoundingClientRect().width > avail; _q -= 0.1)
-          _ms.forEach(function(m, i){ m.style.marginRight = (_mr[i] * _q) + 'em'; });
-      }
       while (k.getBoundingClientRect().width > avail && fs > base * 0.6) {
         fs -= base * 0.01; el.style.fontSize = fs + 'px';
       }
@@ -2214,11 +2208,13 @@ def render(doc, chapter_dir):
                                 and b_[1] - 0.005 <= g["bbox"][1] and g["bbox"][3] <= b_[3] + 0.005]
                         texts += geo_ or [b_]
                     capb = (n.get("caption_box") or {})
+                    _capref = None
                     if capb.get("bbox") and (capb.get("page_file") or n.get("page_file")) == pf:
                         _cb = list(capb["bbox"])
                         if doc.get("lang") == "HI":     # (its ink starts 3pt under the line's top:
                             _cb[1] += 0.004             # ch08 p003's `(c)` stands that close over it)
                         texts.append(_cb)
+                        _capref = _cb
                     # ...a NARROW text at the foot (a caption under the middle of a wide crop) is
                     # cut out as a notch, not across the crop: Fig. 5.12's `x` (PHY11L ch05 p019)
                     # hangs under the axis's tip level with `Fig. 5.12`, and a full-width cut
@@ -2228,7 +2224,13 @@ def render(doc, chapter_dir):
                     for b_ in texts:
                         if min(b_[2], fb_[2]) - max(b_[0], fb_[0]) <= 0.3 * (b_[2] - b_[0]):
                             continue
-                        if b_[1] < fb_[3] < b_[3] and b_[1] > fb_[3] - 0.03:
+                        # (...and a NARROW CAPTION the crop runs past whole, in a Hindi book: the figure
+                        # kept the labels set beside it -- PHY12LH ch02 p056's Fig. 2.15, `-q` and `+q`
+                        # either side of `चित्र 2.15` -- and the crop's pad took the caption under them)
+                        _whole_cap = (b_ is _capref and doc.get("lang") == "HI" and fw_ > 0
+                                      and (b_[2] - b_[0]) < 0.6 * fw_
+                                      and fb_[3] - 0.012 < b_[3] <= fb_[3])
+                        if (b_[1] < fb_[3] < b_[3] or _whole_cap) and b_[1] > fb_[3] - 0.03:
                             d_ = (fb_[3] - b_[1] + 0.002) * H
                             if (b_[2] - b_[0]) < 0.6 * fw_ and fw_ > 0:
                                 nx0 = max(0.0, (b_[0] - 0.004 - fb_[0]) / fw_)
@@ -4139,10 +4141,14 @@ _EQN_LEVEL_JS = """    // EVERY MEASURED LINE ENDS WHERE THE BOOK'S ENDS. Its bo
         w = r.getBoundingClientRect().width;
       }
       if (!(w > 0.75 * room && w < room)) return;
-      for (var f1 = fs; w < room - 0.5 && f1 < 1.05 * fs;) {
+      // (a Hindi book's bold heading face is wider than the substitute Devanagari bold: the
+      // width is made up in the TYPE, to 12%, and the word gaps stay near the book's -- PHY12LH
+      // ch02 p018's `3. स्थैतिक स्थिति में ...` took it all as gaps and printed small and spread)
+      var hi = document.documentElement.lang === 'hi';
+      for (var f1 = fs; w < room - 0.5 && f1 < (hi ? 1.12 : 1.05) * fs;) {
         f1 += 0.1; el.style.fontSize = f1 + 'px'; w = r.getBoundingClientRect().width;
       }
-      while (w < room - 0.5 && ws < 0.6 * fs) {
+      while (w < room - 0.5 && ws < (hi ? 0.3 : 0.6) * fs) {
         ws += 0.25; el.style.wordSpacing = ws + 'px'; w = r.getBoundingClientRect().width;
       }
     });
@@ -4321,6 +4327,10 @@ _EQN_LEVEL_JS = """    // EVERY MEASURED LINE ENDS WHERE THE BOOK'S ENDS. Its bo
 """
 
 
+_SQUEEZE_AT = '      var fs = parseFloat(cs.fontSize), base = fs;\n      while (k.getBoundingClientRect().width > avail && fs > base * 0.6) {'
+_HI_SQUEEZE = "      if (document.documentElement.lang === 'hi' && k.getBoundingClientRect().width > avail) {\n        var _ms = [].slice.call(el.querySelectorAll('.mspace')).filter(function(m){ return parseFloat(m.style.marginRight) > 0; });\n        var _mr = _ms.map(function(m){ return parseFloat(m.style.marginRight); });\n        for (var _q = 0.9; _q >= 0.35 && k.getBoundingClientRect().width > avail; _q -= 0.1)\n          _ms.forEach(function(m, i){ m.style.marginRight = (_mr[i] * _q) + 'em'; });\n      }\n"
+
+
 def _devanagari_page(page, doc=None):
     """A Hindi book's page: every type stack gets a Devanagari face.
 
@@ -4345,6 +4355,9 @@ def _devanagari_page(page, doc=None):
             .replace("NcertDisplay,", "NcertDisplay,NcertDeva,")
             .replace("font-family:Arial,", "font-family:Arial,NcertDeva,")
             .replace('<html lang="en">', '<html lang="hi">', 1))
+    # (a formula too wide for its line first gives up the spaces A2S set in it: Hindi pages only)
+    if page.count(_SQUEEZE_AT) == 1:
+        page = page.replace(_SQUEEZE_AT, _SQUEEZE_AT.split("\n")[0] + "\n" + _HI_SQUEEZE + _SQUEEZE_AT.split("\n")[1])
     # The Greek is Times' own, upright and italic, and its phi is the straight one, as the
     # books' Symbol prints it. (`render_from_tree` names the upright face for both.)
     page = re.sub(r'src:local\("Times New Roman"\)[^;]*;font-weight:(\d+);font-style:italic',
