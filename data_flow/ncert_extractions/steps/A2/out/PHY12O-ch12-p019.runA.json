@@ -1,0 +1,41 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "The formulation of Bohr model involves electrical force between positively charged nucleus and electron. It does not include the electrical forces between electrons which necessarily appear in multi-electron atoms.\n(ii) While the Bohr’s model correctly predicts the frequencies of the light emitted by hydrogenic atoms, the model is unable to explain the relative intensities of the frequencies in the spectrum. In emission spectrum of hydrogen, some of the visible frequencies have weak intensity, others strong. Why? Experimental observations depict that some transitions are more favoured than others. Bohr’s model is unable to account for the intensity variations.",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "Bohr’s model presents an elegant picture of an atom and cannot be generalised to complex atoms. For complex atoms we have to use a new and radical theory based on Quantum Mechanics, which provides a more complete picture of the atomic structure.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "box",
+      "text": "LASER LIGHT\nImagine a crowded market place or a railway platform with people entering a gate and going towards all directions. Their footsteps are random and there is no phase correlation between them. On the other hand, think of a large number of soldiers in a regulated march. Their footsteps are very well correlated. See figure here.\nThis is similar to the difference between light emitted by an ordinary source like a candle or a bulb and that emitted by a laser. The acronym LASER stands for Light Amplification by Stimulated Emission of Radiation. Since its development in 1960, it has entered into all areas of science and technology. It has found applications in physics, chemistry, biology, medicine, surgery, engineering, etc. There are low power lasers, with a power of 0.5 mW, called pencil lasers, which serve as pointers. There are also lasers of different power, suitable for delicate surgery of eye or glands in the stomach. Finally, there are lasers which can cut or weld steel.\nLight is emitted from a source in the form of packets of waves. Light coming out from an ordinary source contains a mixture of many wavelengths. There is also no phase relation between the various waves. Therefore, such light, even if it is passed through an aperture, spreads very fast and the beam size increases rapidly with distance. In the case of laser light, the wavelength of each packet is almost the same. Also the average length of the packet of waves is much larger. This means that there is better phase correlation over a longer duration of time. This results in reducing the divergence of a laser beam substantially.\nIf there are N atoms in a source, each emitting light with intensity I, then the total intensity produced by an ordinary source is proportional to NI, whereas in a laser source, it is proportional to N²I. Considering that N is very large, we see that the light from a laser can be much stronger than that from an ordinary source.\nWhen astronauts of the Apollo missions visited the moon, they placed a mirror on its surface, facing the earth. Then scientists on the earth sent a strong laser beam, which was reflected by the mirror on the moon and received back on the earth. The size of the reflected laser beam and the time taken for the round trip were measured. This allowed a very accurate determination of (a) the extremely small divergence of a laser beam and (b) the distance of the moon from the earth.",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [1065, 1045, 1475, 1405],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "Physics",
+    "432",
+    "2022-23"
+  ],
+  "note": "previous_page_last_block is null although page is 19; first block judged a continuation because it is the indented tail of list item (i) (Bohr model limitations) with no (i) marker on this page, followed by item (ii). The LASER LIGHT box is one block; its inset figure ((a) Light from a bulb / (b) Laser light, captions are artwork not in text layer) is deferred as block 4. Italic symbols N, I, NI, N²I in the box are physics scalar notation and not recorded as italic_terms. N²I written with real superscript (layer flattens to N2I). Diagonal 'not to be republished' watermark ignored."
+}

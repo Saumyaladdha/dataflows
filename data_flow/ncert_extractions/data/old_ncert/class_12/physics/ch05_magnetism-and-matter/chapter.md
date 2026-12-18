@@ -14,7 +14,7 @@ The directional property of magnets was also known since ancient times. A thin l
 
 A Chinese legend narrates the tale of the victory of the emperor Huang-ti about four thousand years ago, which he owed to his craftsmen (whom nowadays you would call engineers). These ‘engineers’ built a chariot on which they placed a magnetic figure with arms outstretched. Figure 5.1 is an artist’s description of this chariot. The figure swiveled around so that the finger of the statuette on it always pointed south. With this chariot, Huang-ti’s troops were able to attack the enemy from the rear in thick fog, and to defeat them.
 
-![FIGURE 5.1 The arm of the statuette mounted on the chariot always points south. This is an artist’s sketch of one of the earliest known compasses, thousands of years old.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch05/p174_fig01_13112026.png)
+![FIGURE 5.1 The arm of the statuette mounted on the chariot always points south. This is an artist’s sketch of one of the earliest known compasses, thousands of years old.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch05/p174_fig01-3ba968e1_07122026_d3a1750a.png)
 
 **FIGURE 5.1** The arm of the statuette mounted on the chariot always points south. This is an artist’s sketch of one of the earliest known compasses, thousands of years old.
 
@@ -131,7 +131,7 @@ $$
 $$
 
 $$
-\frac{d^2\theta}{dt^2} = -\frac{mB}{\mathscr{I}}\theta
+\text{or,}\qquad \frac{d^2\theta}{dt^2} = -\frac{mB}{\mathscr{I}}\theta
 $$
 
 This represents a simple harmonic motion. The square of the angular frequency is ω² = mB/I and the time period is,
@@ -164,6 +164,8 @@ $$
 B = \frac{4\pi^2 \mathcal{I}}{mT^2} \\ = \frac{4 \times (3.14)^2 \times 7.5 \times 10^{-6}}{6.7 \times 10^{-2} \times (0.67)^2} \\ = 0.01 \text{ T}
 $$
 
+ **Example 5.1**
+
 **Example 5.2** A short bar magnet placed with its axis at 30° with an external field of 800 G experiences a torque of 0.016 Nm. (a) What is the magnetic moment of the magnet? (b) What is the work done in moving it from its most stable to most unstable position? (c) The bar magnet is replaced by a solenoid of cross-sectional area 2 × 10⁻⁴ m² and 1000 turns, but of the same magnetic moment. Determine the current flowing through the solenoid.
 
 **Solution** (a) From Eq. (5.3), τ = *m B* sin θ, θ = 30°, hence sinθ =1/2. Thus, 0.016 = *m* × (800 × 10⁻⁴ T) × (1/2) *m* = 160 × 2/800 = 0.40 A m² (b) From Eq. (5.6), the most stable position is θ = 0° and the most unstable position is θ = 180°. Work done is given by
@@ -174,7 +176,7 @@ $$
 
  **Example 5.2**
 
-- (c) Fro*m* Eq. (4.30), mₛ *= NIA*. Fro*m* part (a), mₛ = 0.40 A m² 0.40 = 1000 × *I* × 2 × 10⁻⁴ *I* = 0.40 × 10⁴/(1000 × 2) = 2A
+- (c) From Eq. (4.30), mₛ *= NIA*. From part (a), mₛ = 0.40 A *m*² 0.40 = 1000 × *I* × 2 × 10⁻⁴ *I* = 0.40 × 10⁴/(1000 × 2) = 2A
 
 **Example 5.3** (a) What happens if a bar magnet is cut into two pieces: (i) transverse to its length, (ii) along its length? (b) A magnetised needle in a uniform magnetic field experiences a torque but no net force. An iron nail near a bar magnet, however, experiences a force of attraction in addition to a torque. Why? (c) Must every magnetic configuration have a north pole and a south pole? What about the field due to a toroid? (d) Two identical looking iron bars A and B are given, one of which is definitely known to be magnetised. (We do not know which one.) How would one ascertain whether or not both are magnetised? If only one is magnetised, how does one ascertain which one? [Use nothing else but the bars A and B.]
 
@@ -227,11 +229,7 @@ $$
 B_E = \frac{\mu_0 m}{4 \pi r^3} = \frac{10^{-7} \times 0.4}{(0.5)^3} = \frac{10^{-7} \times 0.4}{0.125} = 3.2 \times 10^{-7}\ \text{T} \\ \text{From Eq. (5.8), } B_A = \frac{\mu_0 2m}{4 \pi r^3} = 6.4 \times 10^{-7}\ \text{T}
 $$
 
-**Example 5.5** Figure 5.5 shows a small magnetised needle P placed at a point O. The arrow shows the direction of its magnetic moment. The other arrows show different positions (and orientations of the magnetic moment) of another identical magnetised needle Q. (a) In which configuration the system is not in equilibrium? (b) In which configuration is the system in (i) stable, and (ii) unstable
-
-equilibrium? (c) Which configuration corresponds to the lowest potential energy
-
-among all the configurations shown?
+**Example 5.5** Figure 5.5 shows a small magnetised needle P placed at a point O. The arrow shows the direction of its magnetic moment. The other arrows show different positions (and orientations of the magnetic moment) of another identical magnetised needle Q. (a) In which configuration the system is not in equilibrium? (b) In which configuration is the system in (i) stable, and (ii) unstable equilibrium? (c) Which configuration corresponds to the lowest potential energy among all the configurations shown?
 
 ![FIGURE 5.5](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch05/p181_fig01_13112026.png)
 
@@ -260,6 +258,8 @@ In Chapter 1, we studied Gauss’s law for electrostatics. In Fig 5.3(c), we see
 The situation is radically different for magnetic fields which are continuous and form closed loops. Examine the Gaussian surfaces represented by (i) or (ii) in Fig 5.3(a) or Fig. 5.3(b). Both cases visually demonstrate that the number of magnetic field lines leaving the surface is balanced by the number of lines entering it. The *net magnetic flux is zero for both the surfaces*. This is true for any closed surface.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch05/p182_fig01_13112026.png)
+
+KARL FRIEDRICH GAUSS (1777 – 1855)
 
 ![FIGURE 5.6](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch05/p182_fig02-744c9c7f_14112026.png)
 
@@ -291,7 +291,7 @@ Thus, Gauss’s law for magnetism is:
 
 **Example 5.6** Many of the diagrams given in Fig. 5.7 show magnetic field lines (thick lines in the figure) *wrongly*. Point out what is wrong with them. Some of them may describe electrostatic field lines correctly. Point out which ones.
 
-![FIGURE 5.7](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch05/p183_fig01_13112026.png)
+![FIGURE 5.7](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch05/p183_fig01-551ea472_07122026_b378b0a6.png)
 
 **FIGURE 5.7**
 
@@ -318,6 +318,8 @@ Thus, Gauss’s law for magnetism is:
 - (c) Gauss’s law of magnetism states that the flux of **B** through any closed surface is always zero ∫ₛ **B**.∆**s** = 0 . If monopoles existed, the right hand side would be equal to the monopole (magnetic charge) qₘ enclosed by S. [Analogous to Gauss’s law of electrostatics, ∫ₛ **B**.∆**s** = *µ*₀qₘ where qₘ is the (monopole) magnetic charge enclosed by *S*.]
 - (d) *No*. There is no force or torque on an element due to the field produced by that element itself. But there is a force (or torque) on an element of the same wire. (For the special case of a straight wire, this force is zero.)
 - (e) *Yes*. The average of the charge in the system may be zero. Yet, the mean of the magnetic moments due to various current loops may not be zero. We will come across such examples in connection with paramagnetic material where atoms have net dipole moment through their net charge is zero.
+
+ **Example 5.7**
 
 ## 5.4 The Earth’s Magnetism
 
@@ -365,9 +367,9 @@ There is one more quantity of interest. If a magnetic needle is perfectly balanc
 
 **FIGURE 5.11** The earth’s magnetic field, **B**<sub>E</sub>, its horizontal and vertical components, **H**<sub>E</sub> and **Z**<sub>E</sub>. Also shown are the declination, *D* and the inclination or angle of dip, *I*.
 
-![FIGURE 5.10 The circle is a section through the earth containing the magnetic meridian. The angle between BE and tHe horizontal component HE is the angle of dip.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch05/p187_fig02-5e9c2ce5_14112026.png)
+![FIGURE 5.10 The circle is a section through the earth containing the magnetic meridian. The angle between BE and the horizontal component HE is the angle of dip.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch05/p187_fig02-5e9c2ce5_14112026.png)
 
-**FIGURE 5.10** The circle is a section through the earth containing the magnetic meridian. The angle between **B**<sub>E</sub> and t**H**e horizontal component HE is the angle of dip.
+**FIGURE 5.10** The circle is a section through the earth containing the magnetic meridian. The angle between **B**<sub>E</sub> and the horizontal component HE is the angle of dip.
 
 In most of the northern hemisphere, the north pole of the dip needle tilts downwards. Likewise in most of the southern hemisphere, the south pole of the dip needle tilts downwards.
 
@@ -407,7 +409,9 @@ $$
 
  **Example 5.9**
 
-EARTH’S MAGNETIC FIELD It must not be assumed that there is a giant bar magnet deep inside the earth which is causing the earth’s magnetic field. Although there are large deposits of iron inside the earth, it is highly unlikely that a large solid block of iron stretches from the magnetic north pole to the magnetic south pole. The earth’s core is very hot and molten, and the ions of iron and nickel are responsible for earth’s magnetism. This hypothesis seems very probable. Moon, which has no molten core, has no magnetic field, Venus has a slower rate of rotation, and a weaker magnetic field, while Jupiter, which has the fastest rotation rate among planets, has a fairly strong magnetic field. However, the precise mode of these circulating currents and the energy needed to sustain them are not very well understood. These are several open questions which form an important area of continuing research.
+#### Earth’s magnetic field
+
+It must not be assumed that there is a giant bar magnet deep inside the earth which is causing the earth’s magnetic field. Although there are large deposits of iron inside the earth, it is highly unlikely that a large solid block of iron stretches from the magnetic north pole to the magnetic south pole. The earth’s core is very hot and molten, and the ions of iron and nickel are responsible for earth’s magnetism. This hypothesis seems very probable. Moon, which has no molten core, has no magnetic field, Venus has a slower rate of rotation, and a weaker magnetic field, while Jupiter, which has the fastest rotation rate among planets, has a fairly strong magnetic field. However, the precise mode of these circulating currents and the energy needed to sustain them are not very well understood. These are several open questions which form an important area of continuing research.
 
 The variation of the earth’s magnetic field with position is also an interesting area of study. Charged particles emitted by the sun flow towards the earth and beyond, in a stream called the solar wind. Their motion is affected by the earth’s magnetic field, and in turn, they affect the pattern of the earth’s magnetic field. The pattern of magnetic field near the poles is quite different from that in other regions of the earth.
 
@@ -492,7 +496,7 @@ The three quantities χ, µᵣ and µ are interrelated and only one of them is i
 | Silver | –2.6 × 10⁻⁵ | Platinum | 2.9 × 10⁻⁴ |
 | Silicon | –4.2 × 10⁻⁶ | Tungsten | 6.8 × 10⁻⁵ |
 
-**Example 5.10** A solenoid has a core of a material with relative permeability 400. The windings of the solenoid are insulated from the core and carry a current of 2A. If the number of turns is 1000 per metre, calculate (a) *H*, (b) *M*, (c) *B* and (d) the magnetising current Iₘ. Solution (a) The field H is dependent of the material of the core, and is H = n*I* = 1000 × 2.0 = 2 ×10³ A/m. (b) The magnetic field B is given by B = µᵣ µ₀ *H* = 400 × 4π ×10⁻⁷ (N/A²) × 2 × 10³ (A/m) = 1.0 T (c) Magnetisation is given by M = (B– µ₀ *H*)/ µ₀ = (µᵣ µ₀ H–µ₀ H)/µ₀ = (µᵣ – 1)H = 399 × H ≅ 8 × 10⁵ A/m (d) The magnetising current I<sub>M</sub> is the additional current that needs to be passed through the windings of the solenoid in the absence of the core which would give a *B* value as in the presence of the core. Thus *B* = µᵣ n (I + I*<sub>M</sub>*). Using *I* = 2A, B = 1 T, we get I*<sub>M</sub>* = 794 A.
+**Example 5.10** A solenoid has a core of a material with relative permeability 400. The windings of the solenoid are insulated from the core and carry a current of 2A. If the number of turns is 1000 per metre, calculate (a) *H*, (b) *M*, (c) *B* and (d) the magnetising current Iₘ. Solution (a) The field H is dependent of the material of the core, and is H = nI = 1000 × 2.0 = 2 ×10³ A/m. (b) The magnetic field B is given by B = µᵣ µ₀ H = 400 × 4π ×10⁻⁷ (N/A²) × 2 × 10³ (A/m) = 1.0 T (c) Magnetisation is given by M = (B– µ₀ H)/ µ₀ = (µᵣ µ₀ H–µ₀ H)/µ₀ = (µᵣ – 1)H = 399 × H ≅ 8 × 10⁵ A/m (d) The magnetising current I<sub>M</sub> is the additional current that needs to be passed through the windings of the solenoid in the absence of the core which would give a B value as in the presence of the core. Thus B = µᵣ n (*I* + I<sub>M</sub>). Using I = 2A, *B* = 1 T, we get I*<sub>M</sub>* = 794 A.
 
  **Example 5.10**
 
@@ -516,15 +520,23 @@ Diamagnetic substances are those which have tendency to move from stronger to th
 
 Figure 5.12(a) shows a bar of diamagnetic material placed in an external magnetic field. The field lines are repelled or expelled and the field inside the material is reduced. In most cases, as is evident from Table 5.2, this reduction is slight, being one part in 10⁵. When placed in a non-uniform magnetic field, the bar will tend to move from high to low field.
 
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch05/p192_fig02_07122026_8cdcf724.png)
+
 The simplest explanation for diamagnetism is as follows. Electrons in an atom orbiting around nucleus possess orbital angular momentum. These orbiting electrons are equivalent to current-carrying loop and thus possess orbital magnetic moment. Diamagnetic substances are the ones in which resultant magnetic moment in an atom is zero. When magnetic field is applied, those electrons having orbital magnetic moment in the same direction slow down and those in the opposite direction speed up. This happens due to induced current in accordance with Lenz’s law which you will study in Chapter 6. Thus, the substance develops a net magnetic moment in direction opposite to that of the applied field and hence repulsion.
 
-**FIGURE 5.12**
+![FIGURE 5.12
+Behaviour of magnetic field lines near a
+(a) diamagnetic,
+(b) paramagnetic substance.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch05/020_vec01_07122026_68aa513a.png)
 
-Behaviour of magnetic field lines
+**FIGURE 5.12**
+Behaviour of magnetic field lines near a
+(a) diamagnetic,
+(b) paramagnetic substance.
 
 Some diamagnetic materials are bismuth, copper, lead, silicon, nitrogen (at STP), water and sodium chloride. Diamagnetism is present in all the substances. However, the effect is so weak in most cases that it gets shifted by other effects like paramagnetism, ferromagnetism, etc.
 
-near a (a) diamagnetic, (b) paramagnetic
+substance.
 
 The most exotic diamagnetic materials are *superconductors*. These are metals, cooled to very low temperatures which exhibits both *perfect conductivity* and *perfect diamagnetism*. Here the field lines are completely expelled! χ = –1 and µᵣ = 0. A superconductor repels a magnet and (by Newton’s third law) is repelled by the magnet. The phenomenon of perfect diamagnetism in superconductors is called the *Meissner effect*, after the name of its discoverer. Superconducting magnets can be gainfully exploited in variety of situations, for example, for running magnetically levitated superfast trains.
 
@@ -570,7 +582,7 @@ $$
 \chi = \frac{C}{T - T_c} \quad (T > T_c) \tag{5.21}
 $$
 
-**TABLE 5.4 CURIE TEMPERATURE $T_c$ OF SOME FERROMAGNETIC MATERIALS**
+TABLE 5.4 CURIE TEMPERATURE $T_c$ OF SOME FERROMAGNETIC MATERIALS
 
 | Material | $T_c$ (K) |
 | --- | --- |
@@ -580,6 +592,8 @@ $$
 | Nickel | 631 |
 | Gadolinium | 317 |
 
+ **Example 5.11**
+
 **Example 5.11** A domain in ferromagnetic iron is in the form of a cube of side length 1µm. Estimate the number of iron atoms in the domain and the maximum possible dipole moment and magnetisation of the domain. The atomic mass of iron is 55 g/mole and its density is 7.9 g/cm³. Assume that each iron atom has a dipole moment of 9.27×10⁻²⁴ A m².
 
 **Solution** The volume of the cubic domain is *V* = (10⁻⁶ m)³ = 10⁻¹⁸ m³ = 10⁻¹² cm³ Its mass is volume × density = 7.9 g cm⁻³ × 10⁻¹² cm³= 7.9 × 10⁻¹² g It is given that Avagadro number (6.023 × 10²³) of iron atoms have a mass of 55 g. Hence, the number of atoms in the domain is
@@ -588,13 +602,13 @@ $$
 N = \frac{7.9 \times 10^{-12} \times 6.023 \times 10^{23}}{55}
 $$
 
-= 8.65 × 10¹⁰ atoms The maximu*m* possible dipole moment mₘₐₓ is achieved for the (unrealistic) case when all the atomic moments are perfectly aligned. Thus, mₘₐₓ = (8.65 × 10¹⁰) × (9.27 × 10⁻²⁴) = 8.0 × 10⁻¹³ A *m*² The consequent magnetisation is Mₘₐₓ = mₘₐₓ/Domain volume = 8.0 × 10⁻¹³ A*m*²/10⁻¹⁸ m³ = 8.0 × 10⁵ Am⁻¹
+= 8.65 × 10¹⁰ atoms The maximum possible dipole moment mₘₐₓ is achieved for the (unrealistic) case when all the atomic moments are perfectly aligned. Thus, mₘₐₓ = (8.65 × 10¹⁰) × (9.27 × 10⁻²⁴) = 8.0 × 10⁻¹³ A *m*² The consequent magnetisation is Mₘₐₓ = mₘₐₓ/Domain volume = 8.0 × 10⁻¹³ Am²/10⁻¹⁸ *m*³ = 8.0 × 10⁵ Am⁻¹
 
  **Example 5.11**
 
 The relation between **B** and **H** in ferromagnetic materials is complex. It is often not linear and it depends on the magnetic history of the sample. Figure 5.14 depicts the behaviour of the material as we take it through one cycle of magnetisation. Let the material be unmagnetised initially. We place it in a solenoid and increase the current through the solenoid. The magnetic field *B* in the material rises and saturates as depicted in the curve Oa. This behaviour represents the alignment and merger of domains until no further enhancement is possible. It is pointless to increase the current (and hence the magnetic intensity *H*) beyond this. Next, we decrease *H* and reduce it to zero. At *H* = 0, B ≠ 0. This is represented by the curve ab. The value of *B* at *H* = 0 is called *retentivity* or *remanence*. In Fig. 5.14, B<sub>R</sub> ~ 1.2 T, where the subscript *R* denotes retentivity. The domains are not completely randomised even though the external driving field has been removed. Next, the current in the solenoid is reversed and slowly increased. Certain domains are flipped until the net field inside stands nullified. This is represented by the curve bc. The value of *H* at c is called *coercivity*. In Fig. 5.14 H<sub>c</sub> ~ –90 A m⁻¹. As the reversed current is increased in magnitude, we once again obtain saturation. The curve cd depicts this. The saturated magnetic field Bₛ ~ 1.5 T. Next, the current is reduced (curve de) and reversed (curve ea). The cycle repeats itself. Note that the curve Oa does not retrace itself as H is reduced. For a given value of H, *B* is not unique but depends on previous history of the sample. This phenomenon is called *hysterisis*. The word *hysterisis* means *lagging behind* (and not ‘history’).
 
-![FIGURE 5.14 The magnetic hysteresis loop is the B-H curve for ferromagnetic materials.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch05/p195_fig01_13112026.png)
+![FIGURE 5.14 The magnetic hysteresis loop is the B-H curve for ferromagnetic materials.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch05/p195_fig01-2091fcfe_07122026_16c75211.png)
 
 **FIGURE 5.14** The magnetic hysteresis loop is the B-H curve for ferromagnetic materials.
 
@@ -620,7 +634,9 @@ In certain applications, the material goes through an ac cycle of magnetisation 
 
 Electromagnets are used in electric bells, loudspeakers and telephone diaphragms. Giant electromagnets are used in cranes to lift machinery, and bulk quantities of iron and steel.
 
-**Mapping India’s magnetic field** Because of its practical application in prospecting, communication, and navigation, the magnetic field of the earth is mapped by most nations with an accuracy comparable to geographical mapping. In India over a dozen observatories exist, extending from Trivandrum (now Thrivuvananthapuram) in the south to Gulmarg in the north. These observatories work under the aegis of the Indian Institute of Geomagnetism (IIG), in Colaba, Mumbai. The IIG grew out of the Colaba and Alibag observatories and was formally established in 1971. The IIG monitors (via its nation-wide observatories), the geomagnetic fields and fluctuations on land, and under the ocean and in space. Its services are used by the Oil and Natural Gas Corporation Ltd. (ONGC), the National Institute of Oceanography (NIO) and the Indian Space Research Organisation (ISRO). It is a part of the world-wide network which ceaselessly updates the geomagnetic data. Now India has a permanent station called Gangotri.
+### Mapping India’s magnetic field
+
+Because of its practical application in prospecting, communication, and navigation, the magnetic field of the earth is mapped by most nations with an accuracy comparable to geographical mapping. In India over a dozen observatories exist, extending from Trivandrum (now Thrivuvananthapuram) in the south to Gulmarg in the north. These observatories work under the aegis of the Indian Institute of Geomagnetism (IIG), in Colaba, Mumbai. The IIG grew out of the Colaba and Alibag observatories and was formally established in 1971. The IIG monitors (via its nation-wide observatories), the geomagnetic fields and fluctuations on land, and under the ocean and in space. Its services are used by the Oil and Natural Gas Corporation Ltd. (ONGC), the National Institute of Oceanography (NIO) and the Indian Space Research Organisation (ISRO). It is a part of the world-wide network which ceaselessly updates the geomagnetic data. Now India has a permanent station called Gangotri.
 
 ## Summary
 
@@ -757,50 +773,28 @@ $$
 
 ### ADDITIONAL EXERCISES
 
-**5.16** Answer the following questions:
+- **5.16** Answer the following questions:
+- (a) Why does a paramagnetic sample display greater magnetisation (for the same magnetising field) when cooled?
+- (b) Why is diamagnetism, in contrast, almost independent of temperature?
+- (c) If a toroid uses bismuth for its core, will the field in the core be (slightly) greater or (slightly) less than when the core is empty?
+- (d) Is the permeability of a ferromagnetic material independent of the magnetic field? If not, is it more for lower or higher fields?
+- (e) Magnetic field lines are always nearly normal to the surface of a ferromagnet at every point. (This fact is analogous to the static electric field lines being normal to the surface of a conductor at every point.) Why?
+- (f) Would the maximum possible magnetisation of a paramagnetic sample be of the same order of magnitude as the magnetisation of a ferromagnet?
+- **5.17** Answer the following questions:
+- (a) Explain qualitatively on the basis of domain picture the irreversibility in the magnetisation curve of a ferromagnet.
+- (b) The hysteresis loop of a soft iron piece has a much smaller area than that of a carbon steel piece. If the material is to go through repeated cycles of magnetisation, which piece will dissipate greater heat energy?
+- (c) ‘A system displaying a hysteresis loop such as a ferromagnet, is a device for storing memory?’ Explain the meaning of this statement.
+- (d) What kind of ferromagnetic material is used for coating magnetic tapes in a cassette player, or for building ‘memory stores’ in a modern computer?
+- (e) A certain region of space is to be shielded from magnetic fields. Suggest a method.
+- **5.18** A long straight horizontal cable carries a current of 2.5 A in the direction 10° south of west to 10° north of east. The magnetic meridian of the place happens to be 10° west of the geographic meridian. The earth’s magnetic field at the location is 0.33 G, and the angle of dip is zero. Locate the line of neutral points (ignore the thickness of the cable)? (At *neutral points*, magnetic field due to a current-carrying cable is equal and opposite to the horizontal component of earth’s magnetic field.)
+- **5.19** A telephone cable at a place has four long straight horizontal wires carrying a current of 1.0 A in the same direction east to west. The
 
-   (a) Why does a paramagnetic sample display greater magnetisation (for the same magnetising field) when cooled?
-
-   (b) Why is diamagnetism, in contrast, almost independent of temperature?
-
-   (c) If a toroid uses bismuth for its core, will the field in the core be (slightly) greater or (slightly) less than when the core is empty?
-
-   (d) Is the permeability of a ferromagnetic material independent of the magnetic field? If not, is it more for lower or higher fields?
-
-   (e) Magnetic field lines are always nearly normal to the surface of a ferromagnet at every point. (This fact is analogous to the static electric field lines being normal to the surface of a conductor at every point.) Why?
-
-   (f) Would the maximum possible magnetisation of a paramagnetic sample be of the same order of magnitude as the magnetisation of a ferromagnet?
-
-**5.17** Answer the following questions:
-
-   (a) Explain qualitatively on the basis of domain picture the irreversibility in the magnetisation curve of a ferromagnet.
-
-   (b) The hysteresis loop of a soft iron piece has a much smaller area than that of a carbon steel piece. If the material is to go through repeated cycles of magnetisation, which piece will dissipate greater heat energy?
-
-   (c) ‘A system displaying a hysteresis loop such as a ferromagnet, is a device for storing memory?’ Explain the meaning of this statement.
-
-   (d) What kind of ferromagnetic material is used for coating magnetic tapes in a cassette player, or for building ‘memory stores’ in a modern computer?
-
-   (e) A certain region of space is to be shielded from magnetic fields. Suggest a method.
-
-**5.18** A long straight horizontal cable carries a current of 2.5 A in the direction 10° south of west to 10° north of east. The magnetic meridian of the place happens to be 10° west of the geographic meridian. The earth’s magnetic field at the location is 0.33 G, and the angle of dip is zero. Locate the line of neutral points (ignore the thickness of the cable)? (At *neutral points*, magnetic field due to a current-carrying cable is equal and opposite to the horizontal component of earth’s magnetic field.)
-
-**5.19** A telephone cable at a place has four long straight horizontal wires carrying a current of 1.0 A in the same direction east to west. The
-
-   earth’s magnetic field at the place is 0.39 G, and the angle of dip is 35°. The magnetic declination is nearly zero. What are the resultant magnetic fields at points 4.0 cm below the cable?
-
-**5.20** A compass needle free to turn in a horizontal plane is placed at the centre of circular coil of 30 turns and radius 12 cm. The coil is in a vertical plane making an angle of 45° with the magnetic meridian. When the current in the coil is 0.35 A, the needle points west to east.
-
-   (a) Determine the horizontal component of the earth’s magnetic field at the location.
-
-   (b) The current in the coil is reversed, and the coil is rotated about its vertical axis by an angle of 90° in the anticlockwise sense looking from above. Predict the direction of the needle. Take the magnetic declination at the places to be zero.
-
-**5.21** A magnetic dipole is under the influence of two magnetic fields. The angle between the field directions is 60°, and one of the fields has a magnitude of 1.2 × 10⁻² T. If the dipole comes to stable equilibrium at an angle of 15° with this field, what is the magnitude of the other field?
-
-**5.22** A monoenergetic (18 keV) electron beam initially in the horizontal direction is subjected to a horizontal magnetic field of 0.04 G normal to the initial direction. Estimate the up or down deflection of the beam over a distance of 30 cm (mₑ = 9.11 × 10⁻³¹ kg). [**Note**: *Data* in this exercise are so chosen that the answer will give you an idea of the effect of earth’s magnetic field on the motion of the electron beam from the electron gun to the screen in a TV set.]
-
-**5.23** A sample of paramagnetic salt contains 2.0 × 10²⁴ atomic dipoles each of dipole moment 1.5 × 10⁻²³ J T⁻¹. The sample is placed under a homogeneous magnetic field of 0.64 T, and cooled to a temperature of 4.2 K. The degree of magnetic saturation achieved is equal to 15%. What is the total dipole moment of the sample for a magnetic field of 0.98 T and a temperature of 2.8 K? (Assume Curie’s law)
-
-**5.24** A Rowland ring of mean radius 15 cm has 3500 turns of wire wound on a ferromagnetic core of relative permeability 800. What is the magnetic field **B** in the core for a magnetising current of 1.2 A?
-
-**5.25** The magnetic moment vectors µₛ and µₗ associated with the intrinsic spin angular momentum **S** and orbital angular momentum **l**, respectively, of an electron are predicted by quantum theory (and verified experimentally to a high accuracy) to be given by: µₛ = –(*e*/*m*) **S**, µₗ = –(*e*/2*m*)**l** Which of these relations is in accordance with the result expected *classically*? Outline the derivation of the classical result.
+- earth’s magnetic field at the place is 0.39 G, and the angle of dip is 35°. The magnetic declination is nearly zero. What are the resultant magnetic fields at points 4.0 cm below the cable?
+- **5.20** A compass needle free to turn in a horizontal plane is placed at the centre of circular coil of 30 turns and radius 12 cm. The coil is in a vertical plane making an angle of 45° with the magnetic meridian. When the current in the coil is 0.35 A, the needle points west to east.
+- (a) Determine the horizontal component of the earth’s magnetic field at the location.
+- (b) The current in the coil is reversed, and the coil is rotated about its vertical axis by an angle of 90° in the anticlockwise sense looking from above. Predict the direction of the needle. Take the magnetic declination at the places to be zero.
+- **5.21** A magnetic dipole is under the influence of two magnetic fields. The angle between the field directions is 60°, and one of the fields has a magnitude of 1.2 × 10⁻² T. If the dipole comes to stable equilibrium at an angle of 15° with this field, what is the magnitude of the other field?
+- **5.22** A monoenergetic (18 keV) electron beam initially in the horizontal direction is subjected to a horizontal magnetic field of 0.04 G normal to the initial direction. Estimate the up or down deflection of the beam over a distance of 30 cm (mₑ = 9.11 × 10⁻³¹ kg). [**Note**: *Data* in this exercise are so chosen that the answer will give you an idea of the effect of earth’s magnetic field on the motion of the electron beam from the electron gun to the screen in a TV set.]
+- **5.23** A sample of paramagnetic salt contains 2.0 × 10²⁴ atomic dipoles each of dipole moment 1.5 × 10⁻²³ J T⁻¹. The sample is placed under a homogeneous magnetic field of 0.64 T, and cooled to a temperature of 4.2 K. The degree of magnetic saturation achieved is equal to 15%. What is the total dipole moment of the sample for a magnetic field of 0.98 T and a temperature of 2.8 K? (Assume Curie’s law)
+- **5.24** A Rowland ring of mean radius 15 cm has 3500 turns of wire wound on a ferromagnetic core of relative permeability 800. What is the magnetic field **B** in the core for a magnetising current of 1.2 A?
+- **5.25** The magnetic moment vectors µₛ and µₗ associated with the intrinsic spin angular momentum **S** and orbital angular momentum **l**, respectively, of an electron are predicted by quantum theory (and verified experimentally to a high accuracy) to be given by: µₛ = –(*e*/*m*) **S**, µₗ = –(*e*/2*m*)**l** Which of these relations is in accordance with the result expected *classically*? Outline the derivation of the classical result.

@@ -1,0 +1,16 @@
+{
+  "passages": [
+    [1, 2, 3, 4],
+    [5, 6, 7],
+    [8],
+    [9, 10],
+    [11],
+    [12, 13, 14, 15],
+    [16, 17, 18],
+    [19, 20, 21],
+    [22, 23, 24],
+    [25],
+    [26, 27]
+  ],
+  "note": "Block 26 ends mid-sentence and block 27 continues it, so they are one passage; block 27 also holds points 2 and 3 of the same list (separate ideas) run together, which cannot be cut by block number. Block 25 (table) has empty text in the input."
+}

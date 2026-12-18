@@ -1,0 +1,16 @@
+{
+  "passages": [
+    [1, 2, 3, 4, 5, 6],
+    [7, 8, 9, 10, 11, 12],
+    [13, 14, 15],
+    [16, 17, 18, 19, 20, 21, 22, 23],
+    [24, 25, 26],
+    [27],
+    [28, 29],
+    [30, 31, 32, 33],
+    [34],
+    [35],
+    [36, 37]
+  ],
+  "note": "Block 2 holds summary points 1 and 2 in one block, so they cannot be separated. Blocks 36 and 37 are one list whose point 4 runs across both blocks (37 opens with the rest of point 4), so they are kept together; its numbering restarts at 1 and no heading block for it is present in the input. Block 8 looks like a garbled duplicate of the equations in blocks 9 and 11. Blocks 20-22 look out of order: block 21 seems to belong after block 19 or 22. Block 35 (table) has empty text."
+}

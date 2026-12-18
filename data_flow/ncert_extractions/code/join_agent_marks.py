@@ -36,7 +36,7 @@ Longer terms are placed first and their spans excluded, so each later term finds
 import glob
 import json
 import os
-import re
+import hindi_re as re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)

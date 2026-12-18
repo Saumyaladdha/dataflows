@@ -1,0 +1,143 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "total pressure is obtained by summing over the contribution due to all groups:",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    166,
+    300,
+    777,
+    346
+   ],
+   "text": ""
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "where v̄ₓ² is the average of vₓ². Now the gas is isotropic, i.e. there is no preferred direction of velocity of the molecules in the vessel. Therefore, by symmetry,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    166,
+    494,
+    777,
+    608
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "where v is the speed and v̄² denotes the mean of the squared speed. Thus",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    166,
+    710,
+    777,
+    750
+   ],
+   "text": ""
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "text": "Some remarks on this derivation. First, though we choose the container to be a cube, the shape of the vessel really is immaterial. For a vessel of arbitrary shape, we can always choose a small infinitesimal (planar) area and carry through the steps above. Notice that both A and ∆t do not appear in the final result. By Pascal’s law, given in Ch. 10, pressure in one portion of the gas in equilibrium is the same as anywhere else. Second, we have ignored any collisions in the derivation. Though this assumption is difficult to justify rigorously, we can qualitatively see that it will not lead to erroneous results. The number of molecules hitting the wall in time ∆t was found to be ½ n Avₓ ∆t. Now the collisions are random and the gas is in a steady state. Thus, if a molecule with velocity (vₓ, vy, vz ) acquires a different velocity due to collision with some molecule, there will always be some other molecule with a different initial velocity which after a collision acquires the velocity (vₓ, vy, vz ). If this were not so, the distribution of velocities would not remain steady. In any case we are finding v̄ₓ². Thus, on the whole, molecular collisions (if they are not too frequent and the time spent in a collision is negligible compared to time between collisions) will not affect the calculation above.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "heading",
+   "text": "13.4.2 Kinetic Interpretation of Temperature"
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "Equation (13.14) can be written as",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    855,
+    982,
+    1460,
+    1022
+   ],
+   "text": ""
+  },
+  {
+   "n": 11,
+   "kind": "box",
+   "text": "Founders of Kinetic Theory of Gases\nJames Clerk Maxwell (1831 – 1879), born in Edinburgh, Scotland, was among the greatest physicists of the nineteenth century. He derived the thermal velocity distribution of molecules in a gas and was among the first to obtain reliable estimates of molecular parameters from measurable quantities like viscosity, etc. Maxwell’s greatest achievement was the unification of the laws of electricity and magnetism (discovered by Coulomb, Oersted, Ampere and Faraday) into a consistent set of equations now called Maxwell’s equations. From these he arrived at the most important conclusion that light is an electromagnetic wave. Interestingly, Maxwell did not agree with the idea (strongly suggested by the Faraday’s laws of electrolysis) that electricity was particulate in nature.",
+   "bold_terms": [
+    "James Clerk Maxwell (1831 – 1879)"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 101,
+   "kind": "box",
+   "text": "Ludwig Boltzmann (1844 – 1906) born in Vienna, Austria, worked on the kinetic theory of gases independently of Maxwell. A firm advocate of atomism, that is basic to kinetic theory, Boltzmann provided a statistical interpretation of the Second Law of thermodynamics and the concept of entropy. He is regarded as one of the founders of classical statistical mechanics. The proportionality constant connecting energy and temperature in kinetic theory is known as Boltzmann’s constant in his honour.",
+   "bold_terms": [
+    "Ludwig Boltzmann (1844 – 1906)"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    163,
+    1132,
+    589,
+    1662
+   ],
+   "text": ""
+  },
+  {
+   "n": 13,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    1013,
+    1446,
+    1429,
+    1948
+   ],
+   "text": ""
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "KINETIC THEORY",
+  "329",
+  "2022-23"
+ ],
+ "note": "previous_page_last_block is null but page 7 opens mid-sentence ('total pressure is obtained...'), continuing the derivation from page 6, so first_block_continues_from_previous is true. Inline overlined means are written as v̄ₓ² / v̄² (the overline spans the whole symbol on the page). Subscripts y and z on vy, vz have no Unicode subscript character, so they are left inline as printed letters; x uses ₓ. Blocks 12-13 are the uncaptioned portraits of Maxwell and Boltzmann inside the box. Main text after eq. (13.15a) continues on the next page; the last block (box) is complete. | retry2: Maxwell's and Boltzmann's biographies are two blocks."
+}

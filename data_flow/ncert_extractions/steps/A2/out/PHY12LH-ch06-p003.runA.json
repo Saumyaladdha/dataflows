@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "स्थिर रखा जाता है तथा C₁ गतिमान होता है तो उन्हीं प्रभावों को फिर से देखा जा सकता है। यहाँ भी कुंडलियों के मध्य सापेक्ष गति विद्युत धारा प्रेरित करती है।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["कुंडलियों के मध्य सापेक्ष गति विद्युत धारा प्रेरित करती है"]
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [130, 305, 576, 776],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "चित्र 6.2 धारायुक्त कुंडली C₂ की गति के कारण कुंडली C₁ में प्रेरित धारा उत्पन्न होती है।",
+      "bold_terms": ["चित्र 6.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "प्रयोग 6.3"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "उपरोक्त दोनों प्रयोगों में चुंबक तथा कुंडली के बीच तथा दो कुंडलियों के बीच सापेक्ष गति शामिल है। एक अन्य प्रयोग द्वारा फैराडे ने दर्शाया कि यह सापेक्ष गति कोई अति आवश्यक अनिवार्यता नहीं है। चित्र 6.3 में दो कुंडलियाँ C₁ तथा C₂ दर्शायी गई हैं जो स्थिर रखी गई हैं। कुंडली C₁ को एक धारामापी G से जोड़ा गया है जबकि दूसरी कुंडली C₂ को एक दाब-कुंजी K से होकर एक बैटरी से जोड़ा जाता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "यह देखा जाता है कि दाब-कुंजी K को दबाने पर धारामापी एक क्षणिक विक्षेप दर्शाता है और फिर इसका संकेतक तत्काल शून्य पर वापस आ जाता है। यदि कुंजी को लगातार दबाकर रखा जाए तो धारामापी में कोई विक्षेप नहीं होता। जब कुंजी को छोड़ा जाता है तो फिर से एक क्षणिक विक्षेप देखा जाता है, लेकिन यह विक्षेप विपरीत दिशा में होता है। यह भी देखा गया है कि यदि कुंडलियों में उनके अक्ष के अनुदिश एक लोहे की छड़ रख दी जाए तो विक्षेप नाटकीय रूप से बढ़ जाता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [568, 920, 1366, 1464],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "figure_caption",
+      "text": "चित्र 6.3 प्रयोग 6.3 के लिए प्रयोगात्मक व्यवस्था",
+      "bold_terms": ["चित्र 6.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "box",
+      "text": "फैराडे एवं लेंज के नियमों से संबंधित प्रभावी एवं सजीव चित्रण\nhttp://micro.magnet.fsu.edu/electromage/java/faraday2",
+      "bold_terms": ["फैराडे एवं लेंज के नियमों से संबंधित प्रभावी एवं सजीव चित्रण"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "6.3 चुंबकीय फ्लक्स"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "फैराडे की विशाल अंतर्दृष्टि के कारण वैद्युतचुंबकीय प्रेरण पर उनके द्वारा किए गए प्रयोगों की शृंखला की व्याख्या करने वाले एक सरल गणितीय संबंध की खोज करना संभव हुआ। तथापि, इसके पहले कि हम वह नियम बताएँ तथा उसकी प्रशंसा में कुछ कहें, हमें चुंबकीय फ्लक्स $\\Phi_{\\mathrm{B}}$ की अवधारणा से परिचित हो जाना आवश्यक है। चुंबकीय फ्लक्स को भी ठीक उसी प्रकार परिभाषित किया जाता है जिस प्रकार विद्युतीय फ्लक्स को अध्याय 1 में परिभाषित किया गया है।",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "154",
+    "Reprint 2026-27"
+  ],
+  "note": "The word भौतिकी is printed twice as furniture: the running head and the label on the web-link icon in the left margin. Block 6 is one printed paragraph that Figure 6.3 interrupts after 'यदि कुंजी'. Block 9 is the web-link note printed vertically in the left margin. In block 11 the flux symbol is an italic capital Phi with an upright subscript B, written as inline LaTeX because Unicode has no subscript B."
+}

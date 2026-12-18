@@ -1,0 +1,17 @@
+{
+  "passages": [
+    [1, 2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7, 8, 9],
+    [10, 11, 12, 13],
+    [14],
+    [15, 16],
+    [17, 19],
+    [18],
+    [20]
+  ],
+  "note": "Block 20 ends with a colon introducing an equation that is not in this section's blocks (it seems to continue after the section input ends). Block 18 is a figure with empty text (no caption); kept as its own passage because it interrupts blocks 17 and 19."
+}

@@ -1,0 +1,97 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "आरोपित होती है। कुंडली का घूर्णन अक्ष चुंबकीय क्षेत्र की दिशा के लंबवत है। कुंडली (जिसे आर्मेचर कहते हैं) को किसी एकसमान चुंबकीय क्षेत्र में किसी बाह्य साधन द्वारा यांत्रिक विधि से घूर्णन कराया जाता है। कुंडली के घूमने से, इसमें चुंबकीय फ्लक्स परिवर्तित होता है, जिससे कि कुंडली में एक विद्युत वाहक बल प्रेरित होता है। कुंडली के सिरों को सर्पी वलयों (slip rings) तथा ब्रुशों (brushes) की सहायता से एक बाह्य परिपथ से जोड़ा जाता है।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "जब कुंडली को एकसमान कोणीय चाल ω से घूर्णन कराया जाता है तो चुंबकीय क्षेत्र सदिश B तथा क्षेत्रफल सदिश A के बीच कोण θ का मान किसी समय t पर θ = ωt है (यह मानते हुए कि जब t = 0 , θ = 0°) है। परिणामस्वरूप, कुंडली का प्रभावी क्षेत्रफल, जिसमें चुंबकीय क्षेत्र रेखाएँ होकर गुजरती हैं, समय के साथ परिवर्तित होता है। समीकरण (6.1) के अनुसार किसी समय t पर फ्लक्स है :",
+      "bold_terms": [],
+      "italic_terms": ["ω", "θ", "t", "ωt"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 700, 540, 744],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "फैराडे के नियम से, N फेरों वाली घूर्णी कुंडली के लिए प्रेरित विद्युत वाहक बल होगा",
+      "bold_terms": [],
+      "italic_terms": ["N"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 796, 604, 876],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "अत:, विद्युत वाहक बल का तात्क्षणिक मान है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 928, 1132, 968],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "यहाँ NBAω विद्युत वाहक बल का अधिकतम मान है, जो sin ωt = ±1 पर प्राप्त होता है। यदि हम NBAω को ε₀ से दर्शाएँ, तब",
+      "bold_terms": [],
+      "italic_terms": ["NBAω", "ωt", "ε"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1058, 1132, 1102],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "क्योंकि ज्या फलन (sine function) का मान +1 से –1 के बीच बदलता है, विद्युत वाहक बल का चिह्न या ध्रुवता समय के साथ परिवर्तित होता है। चित्र 6.14 से नोट कीजिए कि जब θ = 90° या θ = 270° होता है तो विद्युत वाहक बल अपने चरम मान पर होता है क्योंकि इन बिंदुओं पर फ्लक्स में परिवर्तन अधिकतम है।",
+      "bold_terms": [],
+      "italic_terms": ["θ"]
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [118, 1288, 1366, 1974],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "चित्र 6.14 एक चुंबकीय क्षेत्र में घूर्णन करते तार के लूप में एक प्रत्यावर्ती विद्युत वाहक बल उत्पन्न होता है।",
+      "bold_terms": ["चित्र 6.14"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "169",
+    "वैद्युतचुंबकीय प्रेरण",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null in the input, but the page opens mid-sentence (आरोपित होती है।), so the first block is marked as continuing. The stray 'n' in the text layer is printed inside the figure artwork (near x=751, y=1622) and belongs to the figure region, not to the prose. B and A in block 2 are bold vector symbols and are left out of bold_terms as the brief says."
+}

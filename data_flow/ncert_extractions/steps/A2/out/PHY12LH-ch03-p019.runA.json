@@ -1,0 +1,133 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "हल परिपथ जाल को प्रतिरोधकों के सरल श्रेणी एवं पार्श्व संयोजन में परिवर्त्य नहीं किया जा सकता तथापि प्रश्न में स्पष्ट सममिति है जिसके उपयोग द्वारा परिपथ जाल के समतुल्य प्रतिरोध को ज्ञात किया जा सकता है।",
+      "continues_from_previous": false,
+      "bold_terms": ["हल"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "AA′, AD तथा AB पथों को परिपथ जाल में सममितीय विधि से रखा गया है। इसलिए प्रत्येक में समान विद्युत धारा, मान लीजिए I प्रवाहित होनी चाहिए। इसके अतिरिक्त A′, B व D सिरों पर आगत धारा I को दो समान निर्गत शाखाओं में टूटना चाहिए। इस प्रकार, घन के सभी 12 किनारों में धारा को सरलतापूर्वक I के पद में लिख सकते हैं। इसमें किरखोफ के प्रथम नियम तथा प्रश्न की सममिति का उपयोग करते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["I"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "आगे एक बंद पाश जैसे ABCC′ EA लीजिए और उस पर किरखोफ का द्वितीय नियम लागू कीजिए :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [180, 676, 510, 714],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "यहाँ प्रत्येक किनारे का प्रतिरोध R है तथा बैटरी का विद्युत वाहक बल ε है।",
+      "bold_terms": [],
+      "italic_terms": ["R", "ε"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "इस प्रकार,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [180, 800, 298, 886],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "परिपथ जाल (नेटवर्क) का समतुल्य प्रतिरोध $R_{\\mathrm{eq}}$ निम्नवत् है:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [180, 930, 402, 1008],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "R = 1 Ω के लिए $R_{\\mathrm{eq}}$ = (5/6) Ω तथा ε = 10 V के लिए, परिपथ जाल (नेटवर्क) में कुल धारा है",
+      "bold_terms": [],
+      "italic_terms": ["R", "ε"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [180, 1078, 686, 1116],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "प्रत्येक किनारे में प्रवाहित होने वाली धारा को अब चित्र 3.16 से जाना जा सकता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "box",
+      "text": "किरखोफ के नियमों के अनुप्रयोग के अनुकार\nhttp://www.phys.hawaii.edu/~teb/optics/java/kirch3/",
+      "bold_terms": ["किरखोफ के नियमों के अनुप्रयोग के अनुकार"],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "इस बात पर ध्यान दिया जाना चाहिए कि परिपथ नेटवर्क की सममिति के कारण उदाहरण 3.5 में किरखोफ के नियमों की विशाल शक्ति का उपयोग नहीं किया गया है। एक सामान्य परिपथ नेटवर्क में सममिति के कारण इस प्रकार का सरलीकरण नहीं होता। इसलिए संधियों एवं बंद पाशों में (इनकी संख्या उतनी होनी चाहिए जितनी कि नेटवर्क में अज्ञात राशियाँ हैं) किरखोफ के नियमों के उपयोग द्वारा समस्या को हल कर सकते हैं। यह उदाहरण 3.6 में स्पष्ट किया गया है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "उदाहरण 3.6 चित्र 3.17 में दिखलाए गए नेटवर्क की प्रत्येक शाखा में धारा ज्ञात कीजिए।",
+      "bold_terms": ["उदाहरण 3.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [350, 1512, 912, 1942],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "figure_caption",
+      "text": "चित्र 3.17"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "विद्युत धारा",
+    "97",
+    "उदाहरण 3.5",
+    "उदाहरण 3.6",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens with the solution (हल) of Example 3.5, whose question is on the previous page, and ends inside the Example 3.6 panel with no हल printed yet; no sentence is cut at either edge. The removed उदाहरण 3.5 / उदाहरण 3.6 are the vertical side tabs of the example panels; भौतिकी is the label on the margin e-resource icon. Block 13 is the vertical margin web-link note beside Example 3.5."
+}

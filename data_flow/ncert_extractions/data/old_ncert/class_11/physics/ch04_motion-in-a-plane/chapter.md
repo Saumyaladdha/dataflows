@@ -15,7 +15,10 @@
 - *4.9 Relative velocity in two dimensions*
 - *4.10 Projectile motion*
 - *4.11 Uniform circular motion*
-- *Summary Points to ponder Exercises Additional exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises*
 
 **Chapter Four**
 
@@ -47,11 +50,11 @@ It is important to note that displacement vector is the straight line joining th
 
 Two vectors **A** and **B** are said to be equal if, and only if, they have the same magnitude and the same direction.******
 
-Figure 4.2(a) shows two equal vectors **A** and **B**. We can easily check their equality. Shift **B** parallel to itself until its tail Q coincides with that of *A*, i.e. Q coincides with O. Then, since their tips S and P also coincide, the two vectors are said to be equal. In general, equality is indicated
+Figure 4.2(a) shows two equal vectors **A** and **B**. We can easily check their equality. Shift **B** parallel to itself until its tail Q coincides with that of *A*, i.e. Q coincides with O. Then, since their tips S and P also coincide, the two vectors are said to be equal. In general, equality is indicated as **A** = **B**. Note that in Fig. 4.2(b), vectors **A**′ and **B**′ have the same magnitude but they are not equal because they have different directions. Even if we shift **B**′ parallel to itself so that its tail Q′ coincides with the tail O′ of **A**′ , the tip S′ of **B**′ does not coincide with the tip P′ of **A**′ .
 
 **\*** *Addition and subtraction of scalars make sense only for quantities with same units. However, you can multiply and divide scalars of different units*.
 
-**\**** *In our study, vectors do not have fixed locations. So displacing a vector parallel to itself leaves the vector unchanged. Such vectors are called f*ree vectors. *However, in some physical applications, location or line of application of a vector is important. Such vectors are called* localised vectors. as **A** = **B**. Note that in Fig. 4.2(b), vectors **A**′ and **B**′ have the same magnitude but they are not equal because they have different directions. Even if we shift **B**′ parallel to itself so that its tail Q′ coincides with the tail O′ of **A**′ , the tip S′ of **B**′ does not coincide with the tip P′ of **A**′ .
+**\**** *In our study, vectors do not have fixed locations. So displacing a vector parallel to itself leaves the vector unchanged. Such vectors are called f*ree vectors. *However, in some physical applications, location or line of application of a vector is important. Such vectors are called* localised vectors.
 
 ![Fig. 4.2 (a) Two equal vectors A and B. (b) Two vectors A′ and B′ are unequal though they are of the same length.](https://d30lmobgrc5gb8.cloudfront.net/general/04112026/ncert/2022-23/PHY11O/ch04/p067_fig01_04112026.png)
 
@@ -131,7 +134,7 @@ We can also use the **parallelogram method** to find the sum of two vectors. Sup
 
 ***Example 4.1*** Rain is falling vertically with a speed of 35 m s⁻¹. Winds starts blowing after sometime with a speed of 12 m s⁻¹ in east to west direction. In which direction should a boy waiting at a bus stop hold his umbrella ?
 
-![Fig. 4.7](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch04/p069_fig02-fa6ce2da_06112026.png)
+![Fig. 4.7](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch04/p069_fig02-001267cd_07122026_45410886.png)
 
 ***Fig. 4.7***
 
@@ -194,6 +197,8 @@ $$
 where n̂ is a unit vector along **A**.
 
 We can now resolve a vector **A** in terms of component vectors that lie along unit vectors î and ĵ. Consider a vector **A** that lies in *x-y* plane as shown in Fig. 4.9(b). We draw lines from the head of **A** perpendicular to the coordinate axes as in Fig. 4.9(b), and get vectors **A**₁ and **A**₂ such that **A**₁ + **A**₂ = **A**. Since **A**₁ is parallel to î and A₂ is parallel to ĵ, we have :
+
+and **A<sub>2</sub>** is parallel to **j**, we have :
 
 $$
 \mathbf{A_1} = A_x \, \hat{\mathbf{i}}, \; \mathbf{A_2} = A_y \, \hat{\mathbf{j}} \tag{4.11}
@@ -349,7 +354,7 @@ Similarly,
 PM = *A* sin α = *B* sin β
 
 $$
-\frac{A}{\sin \beta} = \frac{B}{\sin \alpha} \tag{4.24c}
+\text{or,}\qquad \frac{A}{\sin \beta} = \frac{B}{\sin \alpha} \tag{4.24c}
 $$
 
 Combining Eqs. (4.24b) and (4.24c), we get
@@ -367,7 +372,7 @@ $$
 where *R* is given by Eq. (4.24a).
 
 $$
-\tan \alpha = \frac{SN}{OP + PN} = \frac{B \sin \theta}{A + B \cos \theta} \tag{4.24f}
+\text{or,}\qquad \tan \alpha = \frac{SN}{OP + PN} = \frac{B \sin \theta}{A + B \cos \theta} \tag{4.24f}
 $$
 
 Equation (4.24a) gives the magnitude of the resultant and Eqs. (4.24e) and (4.24f) its direction. Equation (4.24a) is known as the **Law of cosines** and Eq. (4.24d) as the **Law of sines**.
@@ -439,10 +444,10 @@ $$
 $$
 
 $$
-\overline{\mathbf{v}} = \overline{v}_x \, \hat{\mathbf{i}} + \overline{v}_y \, \hat{\mathbf{j}}
+\text{Or,}\qquad \overline{\mathbf{v}} = \overline{v}_x \, \hat{\mathbf{i}} + \overline{v}_y \, \hat{\mathbf{j}}
 $$
 
-Since v̄ = ∆**r**/∆*t* , the direction of the average velocity is the same as that of ∆**r** (Fig. 4.12). The **velocity** (instantaneous velocity) is given by the limiting value of the average velocity as the time interval approaches zero :
+Since $\displaystyle \overline{\mathbf{v}} = \frac{\Delta \mathbf{r}}{\Delta t}$, the direction of the average velocity is the same as that of ∆**r** (Fig. 4.12). The **velocity** (instantaneous velocity) is given by the limiting value of the average velocity as the time interval approaches zero :
 
 $$
 \mathbf{v} = \lim_{\Delta t \to 0} \frac{\Delta \mathbf{r}}{\Delta t} = \frac{\mathrm{d}\mathbf{r}}{\mathrm{d}t} \tag{4.28}
@@ -493,7 +498,7 @@ $$
 $$
 
 $$
-\overline{\mathbf{a}} = a_{x}\hat{\mathbf{i}} + a_{y}\hat{\mathbf{j}}. \tag{4.31b}
+\text{Or,}\qquad \overline{\mathbf{a}} = a_{x}\hat{\mathbf{i}} + a_{y}\hat{\mathbf{j}}. \tag{4.31b}
 $$
 
 \* *In terms of x and y, a<sub>x</sub>* *and a<sub>y</sub>* *can be expressed as*
@@ -513,7 +518,7 @@ $$
 $$
 
 $$
-\mathbf{a} = a_x \hat{\mathbf{i}} + a_y \hat{\mathbf{j}} \tag{4.32b}
+\text{Or,}\qquad \mathbf{a} = a_x \hat{\mathbf{i}} + a_y \hat{\mathbf{j}} \tag{4.32b}
 $$
 
 $$
@@ -530,7 +535,7 @@ As in the case of velocity, we can understand graphically the limiting process u
 
 ***Example 4.4*** The position of a particle is given by **r** = 3.0*t* î + 2.0*t*² ĵ + 5.0 **k**̂ where *t* is in seconds and the coefficients have the proper units for **r** to be in metres. (a) Find **v**(*t*) and **a**(*t*) of the particle. (b) Find the magnitude and direction of **v**(*t*) at *t* = 1.0 s.
 
-#### Answer
+#### *Answer*
 
 $$
 \mathbf{v}(t) = \frac{\mathrm{d}\mathbf{r}}{\mathrm{d}t} = \frac{\mathrm{d}}{\mathrm{d}t}\left(3.0\ t\,\hat{\mathbf{i}} + 2.0t^{2}\,\hat{\mathbf{j}} + 5.0\,\hat{\mathbf{k}}\right) \\ = 3.0\hat{\mathbf{i}} + 4.0t\hat{\mathbf{j}} \\ \mathbf{a}\ (t) = \frac{\mathrm{d}\mathbf{v}}{\mathrm{d}t} = +4.0\hat{\mathbf{j}}
@@ -561,7 +566,7 @@ $$
 $$
 
 $$
-\mathbf{v} = \mathbf{v_0} + \mathbf{a}t \tag{4.33a}
+\text{Or,}\qquad \mathbf{v} = \mathbf{v_0} + \mathbf{a}t \tag{4.33a}
 $$
 
 In terms of components :
@@ -570,7 +575,7 @@ $$
 v_x = v_{ox} + a_x t \\ v_y = v_{oy} + a_y t \tag{4.33b}
 $$
 
-Let us now find how the position **r** changes with time. We follow the method used in the one-dimensional case. Let rₒ and **r** be the position vectors of the particle at time 0 and t and let the velocities at these instants be vₒ and v. Then, ove**r** this time interval *t*, the average velocity is (vₒ + **v**)/2. The displacemen*t* is the average velocity multiplied by the time interval :
+Let us now find how the position **r** changes with time. We follow the method used in the one-dimensional case. Let rₒ and **r** be the position vectors of the particle at time 0 and *t* and let the velocities at these instants be vₒ and **v**. Then, over this time interval *t*, the average velocity is (vₒ + **v**)/2. The displacement is the average velocity multiplied by the time interval :
 
 $$
 \mathbf{r} - \mathbf{r_0} = \left( \frac{\mathbf{v} + \mathbf{v_0}}{2} \right) t = \left( \frac{(\mathbf{v_0} + \mathbf{a}t) + \mathbf{v_0}}{2} \right) t
@@ -699,7 +704,7 @@ Now, since *g*, θₒ and vₒ are constants, Eq. (4.40) is of the form *y = a x
 
 ### Time of maximum height
 
-How much time does the projectile take to reach the maximum heigh*t* ? Let this time be denoted by tₘ. Since at this point, *v<sub>y</sub>=* 0, we have from Eq. (4.39):
+How much time does the projectile take to reach the maximum height ? Let this time be denoted by tₘ. Since at this point, *v<sub>y</sub>=* 0, we have from Eq. (4.39):
 
 $$
 v_y = v_o \sin\theta_o - g\, t_m = 0 \\ \text{Or,} \quad t_m = v_o \sin\theta_o / g \tag{4.41a}
@@ -803,7 +808,11 @@ $$
 R = \frac{\left(v_o^2 \sin 2\theta_o\right)}{g} = \frac{28 \times 28 \times \sin 60^o}{9.8} = 69 \text{ m}
 $$
 
-**Neglecting air resistance - what does the assumption really mean**? While treating the topic of projectile motion, we have stated that we assume that the air resistance has no effect on the motion of the projectile. You must understand what the statement really means. Friction, force due to viscosity, air resistance are all dissipative forces. In the presence of any of such forces opposing motion, any object will lose some part of its initial energy and consequently, momentum too. Thus, a projectile that traverses a parabolic path would certainly show deviation from its idealised trajectory in the presence of air resistance. It will not hit the ground with the same speed with which it was projected from it. In the absence of air resistance, the x-component of the velocity remains constant and it is only the y-component that undergoes a continuous change. However, in the presence of air resistance, both of these would get affected. That would mean that the range would be less than the one given by Eq. (4.43). Maximum height attained would also be less than that predicted by Eq. (4.42). Can you then, anticipate the change in the time of flight? In order to avoid air resistance, we will have to perform the experiment in vacuum or under low pressure, which is not easy. When we use a phrase like ‘neglect air resistance’, we imply that the change in parameters such as range, height etc. is much smaller than their values without air resistance. The calculation without air resistance is much simpler than that with air resistance.
+### Neglecting air resistance - what does the assumption really mean?
+
+While treating the topic of projectile motion, we have stated that we assume that the air resistance has no effect on the motion of the projectile. You must understand what the statement really means. Friction, force due to viscosity, air resistance are all dissipative forces. In the presence of any of such forces opposing motion, any object will lose some part of its initial energy and consequently, momentum too. Thus, a projectile that traverses a parabolic path would certainly show deviation from its idealised trajectory in the presence of air resistance. It will not hit the ground with the same speed with which it was projected from it. In the absence of air resistance, the x-component of the velocity remains constant and it is only the y-component that undergoes a continuous change. However, in the presence of air resistance, both of these would get affected. That would mean that the range would be less than the one given by Eq. (4.43). Maximum height attained would also be less than that predicted by Eq. (4.42). Can you then, anticipate the change in the time of flight?
+
+In order to avoid air resistance, we will have to perform the experiment in vacuum or under low pressure, which is not easy. When we use a phrase like ‘neglect air resistance’, we imply that the change in parameters such as range, height etc. is much smaller than their values without air resistance. The calculation without air resistance is much simpler than that with air resistance.
 
 ## 4.11 UNIFORM CIRCULAR MOTION
 
@@ -828,10 +837,8 @@ $$
 $$
 
 $$
-|\Delta \mathbf{v}| = v \frac{|\Delta \mathbf{r}|}{R}
+\text{Or,}\qquad |\Delta \mathbf{v}| = v \frac{|\Delta \mathbf{r}|}{R}
 $$
-
-Or,
 
 Therefore,
 
@@ -846,10 +853,8 @@ $$
 $$
 
 $$
-\lim_{\Delta t \to 0} \frac{|\Delta \mathbf{r}|}{\Delta t} = v
+\text{Or,}\qquad \lim_{\Delta t \to 0} \frac{|\Delta \mathbf{r}|}{\Delta t} = v
 $$
-
-Or,
 
 Therefore, the centripetal acceleration *a<sub>c</sub>* is :
 
@@ -952,9 +957,9 @@ $$
 \begin{aligned} \Delta \mathbf{r} &= \mathbf{r}' - \mathbf{r} \\ &= (x' - x)\,\hat{\mathbf{i}} + (y' - y)\,\hat{\mathbf{j}} \\ &= \Delta x\,\hat{\mathbf{i}} + \Delta y\,\hat{\mathbf{j}} \end{aligned}
 $$
 
-13. If an object undergoes a displacement ∆**r** in time ∆*t*, its *average velocity* is given by v = ∆**r**/∆t. The *velocity* of an object at time *t* is the limiting value of the average velocity
+13. If an object undergoes a displacement ∆**r** in time ∆*t*, its *average velocity* is given by $\displaystyle \mathbf{v} = \frac{\Delta \mathbf{r}}{\Delta t}$. The *velocity* of an object at time *t* is the limiting value of the average velocity
 
-∆ as ∆*t* tends to zero :
+as ∆*t* tends to zero :
 
 $$
 \mathbf{v} = \lim_{\Delta t \to 0} \frac{\Delta \mathbf{r}}{\Delta t} = \frac{d\mathbf{r}}{dt}.
@@ -968,11 +973,7 @@ $$
 
 When position of an object is plotted on a coordinate system, **v** is always tangent to the curve representing the path of the object.
 
-14. If the velocity of an object changes from **v** to **v**′in time ∆*t*, then its *average acceleration* is given by:
-
-$$
-\overline{\mathbf{a}} = \frac{\mathbf{v} - \mathbf{v}'}{\Delta t} = \frac{\Delta \mathbf{v}}{\Delta t}
-$$
+14. If the velocity of an object changes from **v** to **v**′in time ∆*t*, then its *average acceleration* is given by: $\displaystyle \overline{\mathbf{a}} = \frac{\mathbf{v} - \mathbf{v}'}{\Delta t} = \frac{\Delta \mathbf{v}}{\Delta t}$
 
 The *acceleration* **a** at any time *t* is the limiting value of **a**̅ as ∆*t* →0 :
 
@@ -980,15 +981,17 @@ $$
 \mathbf{a} = \lim_{\Delta t \to 0} \frac{\Delta \mathbf{v}}{\Delta t} = \frac{\mathrm{d}\mathbf{v}}{\mathrm{d}t}
 $$
 
+$$
+\mathbf{a} = a_x\hat{\mathbf{i}} + a_y\hat{\mathbf{j}} + a_z\hat{\mathbf{k}}
+$$
+
 In component form, we have :
 
 $$
-a = |\mathbf{a}| = \sqrt{a_x^2 + a_y^2}
+\text{where, } a_x = \frac{dv_x}{dt},\ a_y = \frac{dv_y}{dt},\ a_z = \frac{dv_z}{dt}
 $$
 
-15. If an object is moving in *a* plane with constant acceleration
-
-and its position vector at time *t* = 0 is rₒ, then at any othe**r** time *t*, it will be at a point given by:
+15. If an object is moving in *a* plane with constant acceleration $a = |\mathbf{a}| = \sqrt{a_x^2 + a_y^2}$ and its position vector at time *t* = 0 is rₒ, then at any other time *t*, it will be at a point given by:
 
 $$
 \mathbf{r} = \mathbf{r}_{\mathbf{o}} + \mathbf{v}_{\mathbf{o}} t + \frac{1}{2} \mathbf{a} t^{2}
@@ -1158,25 +1161,45 @@ $$
 
 **4.20** The position of a particle is given by
 
-   $r = 3.0t \hat{i} - 2.0t^2 \hat{j} + 4.0 \hat{k} m$
+   $\displaystyle \mathbf{r} = 3.0t\,\hat{\mathbf{i}} - 2.0t^{2}\,\hat{\mathbf{j}} + 4.0\,\hat{\mathbf{k}}\ \text{m}$
 
-- where *t* is in seconds and the coefficients have the proper units for **r** to be in metres.
-- (a) Find the **v** and **a** of the particle? (b) What is the magnitude and direction of velocity of the particle at *t* = 2.0 s ?
-- **4.21** A particle starts from the origin at *t* = 0 s with a velocity of 10.0 ĵ m/s and moves in the *x-y* plane with a constant acceleration of (8.0î + 2.0ĵ) m s⁻². (a) At what time is the *x*- coordinate of the particle 16 m? What is the *y*-coordinate of the particle at that time? (b) What is the speed of the particle at the time ?
-- **4.22** î and ĵ are unit vectors along *x*- and *y*- axis respectively. What is the magnitude and direction of the vectors î + ĵ, and î − ĵ ? What are the components of a vector **A**= 2 î + 3ĵ along the directions of î + ĵ and î − ĵ? [You may use graphical method]
-- **4.23** For any arbitrary motion in space, which of the following relations are true :
-- (a) **v**_<sub>average</sub> = (1/2) (**v** (*t*₁) + **v** (*t*₂))
-- (b) **v**_<sub>average</sub> = [**r**(*t*₂) - **r**(*t*₁) ] /(*t*₂ – *t*₁)
-- (c) **v** (*t*) = **v** (0) + **a** *t*
-- (d) **r** (*t*) = **r** (0) + **v** (0) *t* + (1/2) **a** *t*²
-- (e) **a**_<sub>average</sub> =[ **v** (*t*₂) - **v** (*t*₁ )] /( *t*₂ – *t*₁) (The ‘average’ stands for average of the quantity over the time interval *t*₁ to *t*₂)
-- **4.24** Read each statement below carefully and state, with reasons and examples, if it is true or false : A scalar quantity is one that
-- (a) is conserved in a process
-- (b) can never take negative values
-- (c) must be dimensionless
-- (d) does not vary from one point to another in space
-- (e) has the same value for observers with different orientations of axes.
-- **4.25** An aircraft is flying at a height of 3400 m above the ground. If the angle subtended at a ground observation point by the aircraft positions 10.0 s apart is 30°, what is the speed of the aircraft ?
+   where *t* is in seconds and the coefficients have the proper units for **r** to be in metres. (a) Find the **v** and **a** of the particle? (b) What is the magnitude and direction of
+
+   velocity of the particle at *t* = 2.0 s ?
+
+**4.21** A particle starts from the origin at t = 0 s with a velocity of 10.0 ĵ m/s and moves in the x-y plane with a constant acceleration of (8.0î + 2.0ĵ) m s⁻².
+
+   (a) At what time is the x- coordinate of the particle 16 m? What is the y-coordinate of the particle at that time?
+
+   (b) What is the speed of the particle at the time ?
+
+**4.22** î and ĵ are unit vectors along *x*- and *y*- axis respectively. What is the magnitude and direction of the vectors î + ĵ, and î − ĵ ? What are the components of a vector **A**= 2 î + 3ĵ along the directions of î + ĵ and î − ĵ? [You may use graphical method]
+
+**4.23** For any arbitrary motion in space, which of the following relations are true :
+
+   (a) v_average = (1/2) (v (t₁) + v (t₂))
+
+   (b) v_average = [r(t₂) - r(t₁) ] /(t₂ – t₁)
+
+   (c) v (t) = v (0) + a t
+
+   (d) r (t) = r (0) + v (0) t + (1/2) a t²
+
+   (e) a_average =[ v (t₂) - v (t₁ )] /( t₂ – t₁) (The ‘average’ stands for average of the quantity over the time interval t₁ to t₂)
+
+**4.24** Read each statement below carefully and state, with reasons and examples, if it is true or false : A scalar quantity is one that
+
+   (a) is conserved in a process
+
+   (b) can never take negative values
+
+   (c) must be dimensionless
+
+   (d) does not vary from one point to another in space
+
+   (e) has the same value for observers with different orientations of axes.
+
+**4.25** An aircraft is flying at a height of 3400 m above the ground. If the angle subtended at a ground observation point by the aircraft positions 10.0 s apart is 30°, what is the speed of the aircraft ?
 
 ### Additional Exercises
 
@@ -1200,9 +1223,9 @@ $$
 
 **4.32** (a) Show that for a projectile the angle between the velocity and the *x*-axis as a function of time is given by
 
-   $\theta(t) = \tan^-1(\fracv_0y - gtv_ox)$
+   $\displaystyle \theta(t) = \tan^{-1}\left(\frac{v_{0y} - gt}{v_{ox}}\right)$
 
-   $\theta_0 = \tan^{-1}\left(\frac{4h_m}{R}\right)$
+   $\displaystyle \theta_0 = \tan^{-1}\left(\frac{4h_m}{R}\right)$
 
    (b) Shows that the projection angle θ₀ for a projectile launched from the origin is given by
 

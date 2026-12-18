@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} \\mathbf{E}(\\mathbf{r}) &= \\mathbf{E}_{1}(\\mathbf{r}) + \\mathbf{E}_{2}(\\mathbf{r}) + \\ldots + \\mathbf{E}_{\\mathrm{n}}(\\mathbf{r}) \\\\ &= \\frac{1}{4\\pi\\varepsilon_{0}} \\frac{q_{1}}{r_{1\\mathrm{P}}^{2}} \\hat{\\mathbf{r}}_{1\\mathrm{P}} + \\frac{1}{4\\pi\\varepsilon_{0}} \\frac{q_{2}}{r_{2\\mathrm{P}}^{2}} \\hat{\\mathbf{r}}_{2\\mathrm{P}} + \\ldots + \\frac{1}{4\\pi\\varepsilon_{0}} \\frac{q_{n}}{r_{n\\mathrm{P}}^{2}} \\hat{\\mathbf{r}}_{n\\mathrm{P}} \\end{aligned}",
+  "number": "",
+  "note": "Two printed lines inside the target box; no equation number printed. The subscript n of E in the first line is printed upright, the later n subscripts are italic. The Hindi prose above and the next equation line (summation form) below lie outside the target box and are excluded."
+}

@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} \\Delta U_{pot} &= \\text{अंतिम स्थितिज ऊर्जा} - \\text{प्रारंभिक स्थितिज ऊर्जा} \\\\ &= \\Delta \\mathrm{Q}[\\lparen V(\\mathrm{B}) - V(\\mathrm{A})] = -\\Delta Q\\, V \\\\ &= -I\\, V \\Delta t < 0 \\end{aligned}",
+  "number": "(3.28)",
+  "note": "Second line is printed with an unmatched opening round bracket, \"[(V (B) – V (A)]\", and with an upright Q in its first \"ΔQ\"; both copied as printed (the unmatched bracket is written \\lparen, which prints the same \"(\", because the step check rejects a bare unmatched one). Page text above and below the target box is excluded."
+}

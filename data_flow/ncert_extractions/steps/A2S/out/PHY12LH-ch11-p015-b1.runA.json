@@ -1,0 +1,49 @@
+{
+  "kind": "table",
+  "header": [
+    "भौतिक राशि",
+    "प्रतीक",
+    "विमाएँ",
+    "मात्रक",
+    "टिप्पणी"
+  ],
+  "rows": [
+    [
+      "प्लांक स्थिरांक",
+      "$h$",
+      "$[\\mathrm{ML^{2}T^{-1}}]$",
+      "J s",
+      "$E = h\\nu$"
+    ],
+    [
+      "निरोधक विभव",
+      "$V_{0}$",
+      "$[\\mathrm{ML^{2}T^{-3}A^{-1}}]$",
+      "V",
+      "$e V_{\\mathrm{o}} = K_{\\text{उच्च}}$"
+    ],
+    [
+      "कार्य-फलन",
+      "$\\phi_{0}$",
+      "$[\\mathrm{ML^{2}T^{-2}}]$",
+      "J; eV",
+      "$K_{\\text{उच्च}} = E - \\phi_{0}$"
+    ],
+    [
+      "देहली आवृत्ति",
+      "$\\nu_{0}$",
+      "$[\\mathrm{T^{-1}}]$",
+      "Hz",
+      "$\\nu_{0} = \\phi_{0}/h$"
+    ],
+    [
+      "दे ब्रॉग्ली तंरगदैर्घ्य",
+      "$\\lambda$",
+      "$[\\mathrm{L}]$",
+      "m",
+      "$\\lambda = h/p$"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "In row 2 the remark cell prints the subscript of V as a letter 'o' while the symbol cell prints '0'; both copied as printed. Row 5 is printed 'तंरगदैर्घ्य' (anusvara over the first letter group as printed, usual spelling तरंगदैर्घ्य); kept as printed. Excluded from outside the target box: running header 'भौतिकी' and the 'विचारणीय विषय' panel below."
+}

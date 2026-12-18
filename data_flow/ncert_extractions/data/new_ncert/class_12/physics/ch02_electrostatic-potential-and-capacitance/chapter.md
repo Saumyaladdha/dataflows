@@ -50,7 +50,7 @@ Two important comments may be made at this stage:
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch02/p047_fig01_14112026.png)
 
-![](figures/p047_fig02.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch02/p047_fig02_07122026_ac4914c9.png)
 
 $$
 (U_P + \alpha) - (U_R + \alpha) = U_P - U_R
@@ -932,7 +932,7 @@ $$
 
 Figure 2.28 (a) shows two capacitors arranged in parallel. In this case, the same potential difference is applied across both the capacitors. But the plate charges (±*Q*<sub>1</sub>) on capacitor 1 and the plate charges (±*Q*<sub>2</sub>) on the capacitor 2 are not necessarily the same:
 
-![FIGURE 2.28 Parallel combination of (a) two capacitors, (b) n capacitors.](figures/p072_fig01.png)
+![FIGURE 2.28 Parallel combination of (a) two capacitors, (b) n capacitors.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch02/p072_fig01-b1aee544_07122026_af62eaa6.png)
 
 **FIGURE 2.28** Parallel combination of (a) two capacitors, (b) n capacitors.
 

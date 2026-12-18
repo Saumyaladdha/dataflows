@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [515, 295, 1435, 412],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "यहाँ A = ab आयत का क्षेत्रफल है।",
+      "bold_terms": [],
+      "italic_terms": ["A", "ab"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "अब हम आगे उस प्रकरण पर विचार करेंगे जिसमें पाश का तल चुंबकीय क्षेत्र के अनुदिश नहीं है, परंतु इनके बीच कोई कोण बनता है। हम चुंबकीय क्षेत्र B तथा कुंडली पर अभिलंब के बीच का कोण θ लेते हैं (पहला प्रकरण θ = π/2 के तदनुरूपी है)। चित्र 4.19 में यह व्यापक प्रकरण दर्शाया गया है।",
+      "bold_terms": [],
+      "italic_terms": ["θ"]
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [130, 545, 738, 1322],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "चित्र 4.19 (a) पाश ABCD का क्षेत्र सदिश चुंबकीय क्षेत्र से कोई यादृच्छिक कोण θ बनाता है। (b) पाश का ऊपरी दृश्य। भुजाओं AB तथा CD पर कार्यरत बल F₁ तथा F₂ दर्शाए गए हैं।",
+      "bold_terms": ["चित्र 4.19"],
+      "italic_terms": ["θ"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "भुजाओं BC तथा DA पर कार्यरत बल परिमाण में समान दिशा में विपरीत तथा कुंडली के अक्ष के अनुदिश कार्य करते हैं। ये बल BC तथा DA के संहति केंद्रों को संयोजित करते हैं। अक्ष के अनुदिश संरेखित होने के कारण ये एक दूसरे को निरस्त करते हैं, परिणामस्वरूप कोई नेट बल अथवा बल आघूर्ण नहीं है। भुजाओं AB तथा CD पर कार्यरत बल F₁ तथा F₂ हैं। ये भी परिमाण सहित समान एवं विपरीत हैं।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [808, 903, 1025, 949],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "परंतु ये संरेख नहीं हैं। इसके परिणामस्वरूप पहले की तरह एक बल युग्म उत्पन्न होता है। तथापि, पिछले प्रकरण जिसमें पाश का तल चुंबकीय क्षेत्र के अनुदिश था, की तुलना में बल आघूर्ण का परिमाण अब कम है। इसका कारण यह है कि बलयुग्म बनाने वाले बलों के बीच की लंबवत दूरी कम हो गई है। चित्र 4.19(b) में सिरे AD से इस व्यवस्था का दृश्य दिखाया गया है। इसमें यह दर्शाया गया है कि ये दो बल एक बलयुग्म बनाते हैं। पाश पर बल आघूर्ण का परिमाण है :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [812, 1285, 1455, 1455],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "जैसे-जैसे θ → 0, बलयुग्म के बलों के बीच लंबवत दूरी भी शून्य की ओर बढ़ती है। इससे बल संरेख बन जाते हैं तथा नेट बल तथा बल आघूर्ण शून्य हो जाते हैं। समीकरणों (4.20) तथा (4.21) के बल आघूर्णों को कुंडली के चुंबकीय आघूर्ण तथा चुंबकीय क्षेत्र के सदिश गुणनफल के रूप में व्यक्त कर सकते हैं। विद्युत धारा पाश के चुंबकीय आघूर्ण को हम इस प्रकार परिभाषित करते हैं",
+      "bold_terms": [],
+      "italic_terms": ["θ", "चुंबकीय आघूर्ण"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1670, 1455, 1710],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "यहाँ क्षेत्र सदिश A की दिशा दक्षिण हस्त अंगुष्ठ नियम के अनुसार कागज़ के तल के भीतर की ओर निर्दिष्ट है (चित्र 4.18 देखिए) चूँकि m तथा B के बीच का कोण θ है, समीकरणों (4.20) तथा (4.21) को केवल एक व्यंजक द्वारा व्यक्त किया जा सकता है",
+      "bold_terms": [],
+      "italic_terms": ["θ"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1843, 1455, 1890],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "यह स्थिरवैद्युतिकी के प्रकरण के सदृश है। [विद्युत क्षेत्र E में द्विध्रुव आघूर्ण pₑ का वैद्युत द्विध्रुव]",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1988, 642, 2034],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "124",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens with the continuation lines of a displayed equation (starts with '='), so the first block is marked as continuing although previous_page_last_block is null. In block 10 the text layer has 'à' where the image prints a right arrow; the arrow is written. Bold vector symbols (F₁, F₂, A, B, m, E, pₑ) are not listed in bold_terms, as the brief says; the B in block 3 is printed in plain roman. The 'Reprint 2026-27' stamp is the one printed on this page."
+}

@@ -1,0 +1,55 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(c) होल (विवर) अल्पसंख्यक वाहक हैं और पंचसंयोजी परमाणु अपमिश्रक हैं।\n(d) होल (विवर) बहुसंख्यक वाहक हैं और त्रिसंयोजी परमाणु अपमिश्रक हैं।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "14.2 अभ्यास 14.1 में दिए गए कथनों में से कौन-सा p-प्रकार के अर्धचालकों के लिए सत्य है?",
+      "bold_terms": ["14.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "14.3 कार्बन, सिलिकॉन और जर्मेनियम, प्रत्येक में चार संयोजक इलेक्ट्रॉन हैं। इनकी विशेषता ऊर्जा बैंड अंतराल द्वारा पृथक्कृत संयोजकता और चालन बैंड द्वारा दी गई हैं, जो क्रमश: $(E_\\text{g})_\\text{C}$, $(E_\\text{g})_\\text{Si}$ तथा $(E_\\text{g})_\\text{Ge}$ के बराबर हैं। निम्नलिखित में से कौन-सा प्रकथन सत्य है?\n(a) $(E_g)_\\text{Si}$ < $(E_g)_\\text{Ge}$ < $(E_g)_\\text{C}$\n(b) $(E_g)_\\text{C}$ < $(E_g)_\\text{Ge}$ > $(E_g)_\\text{Si}$\n(c) $(E_g)_\\text{C}$ > $(E_g)_\\text{Si}$ > $(E_g)_\\text{Ge}$\n(d) $(E_g)_\\text{C}$ = $(E_g)_\\text{Si}$ = $(E_g)_\\text{Ge}$",
+      "bold_terms": ["14.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "14.4 बिना बायस p-n संधि से, होल p- क्षेत्र में n- क्षेत्र की ओर विसरित होते हैं, क्योंकि\n(a) n- क्षेत्र में मुक्त इलेक्ट्रॉन उन्हें आकर्षित करते हैं।\n(b) ये विभवांतर के कारण संधि के पार गति करते हैं।\n(c) p- क्षेत्र में होल-सांद्रता, n- क्षेत्र में इनकी सांद्रता से अधिक है।\n(d) उपरोक्त सभी।",
+      "bold_terms": ["14.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "14.5 जब p-n संधि पर अग्रदिशिक बायस अनुप्रयुक्त किया जाता है, तब यह\n(a) विभव रोधक बढ़ाता है।\n(b) बहुसंख्यक वाहक धारा को शून्य कर देता है।\n(c) विभव रोधक को कम कर देता है।\n(d) उपरोक्त में से कोई नहीं।",
+      "bold_terms": ["14.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "14.6 अर्ध-तरंगी दिष्टकरण में, यदि निवेश आवृत्ति 50 Hz है तो निर्गम आवृत्ति क्या है? समान निवेश आवृत्ति हेतु पूर्ण तरंग दिष्टकारी की निर्गम आवृत्ति क्या है?",
+      "bold_terms": ["14.6"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "342",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "Block 1 is options (c) and (d) of exercise 14.1, which starts on the previous page. The band-gap symbols in 14.3 are inline math because their nested subscripts have no Unicode form; their italic E (and italic g in the options) is carried by the math, so it is not repeated in italic_terms."
+}

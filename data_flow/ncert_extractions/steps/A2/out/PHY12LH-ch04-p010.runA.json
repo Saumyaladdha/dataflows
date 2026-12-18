@@ -1,0 +1,104 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "अब r² = x² + R²। साथ ही, पाश का कोई भी अवयव, इस अवयव से अक्षीय बिंदु के विस्थापन सदिश के लंबवत होगा। उदाहरण के लिए, चित्र 4.9 में अवयव dl y-z दिशा में है जबकि विस्थापन सदिश r अवयव dl से अक्षीय बिंदु P तक x-y तल में है। अत: |dl × r|=r dl, इस प्रकार",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["r", "x", "R", "y-z", "x-y", "r dl"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [496, 486, 1452, 578],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "dB की दिशा चित्र 4.9 में दर्शायी गई है। यह dl तथा r द्वारा बने तल के लंबवत है। इसका एक x- अवयव dBₓ तथा x- अक्ष के लंबवत अवयव dB⊥ है। जब x- अक्ष के लंबवत अवयवों को संयोजित करते हैं तो वे निरस्त हो जाते हैं तथा हमें शून्य परिणाम प्राप्त होता है। उदाहरण के लिए, चित्र 4.9 में दर्शाए अनुसार dl के कारण अवयव dB⊥ इसके त्रिज्यत: विपरीत dl अवयव के कारण योगदान द्वारा निरसित हो जाता है। इस प्रकार केवल x-अवयव ही बच पाता है। x-दिशा के अनुदिश नेट योगदान पाश के ऊपर dBₓ = dB cos θ को समाकलित करके प्राप्त किया जा सकता है।",
+      "bold_terms": [],
+      "italic_terms": ["x", "B", "θ"]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "चित्र 4.9 के लिए",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [496, 1002, 1452, 1084],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "समीकरणों (4.9) और (4.10),",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [496, 1158, 842, 1256],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "समस्त पाश पर dl अवयवों का संकलन, 2πR, प्राप्त होता है जो पाश की परिधि है। इस प्रकार",
+      "bold_terms": [],
+      "italic_terms": ["l", "R"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [496, 1324, 1452, 1424],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "उपरोक्त परिणाम की एक विशेष स्थिति के रूप में हम पाश के केंद्र पर चुंबकीय क्षेत्र प्राप्त कर सकते हैं। इस प्रकार यहाँ x = 0, तथा हमें प्राप्त होता है,",
+      "bold_terms": [],
+      "italic_terms": ["x"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [496, 1576, 1452, 1656],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "वृत्ताकार तार के कारण चुंबकीय क्षेत्र रेखाएँ बंद वृत्ताकार पाश बनाती हैं जिन्हें चित्र 4.10 में दर्शाया गया है। चुंबकीय क्षेत्र की दिशा (एक अन्य) दक्षिण हस्त अंगुष्ठ नियम द्वारा होती है। यह नियम नीचे दिया गया है,",
+      "bold_terms": [],
+      "italic_terms": ["दक्षिण हस्त अंगुष्ठ नियम"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "वृत्ताकार तार के चारों ओर अपने दाएँ हाथ की हथेली को इस प्रकार मोड़िए कि उँगलियाँ विद्युत धारा की दिशा की ओर संकेत करें, तब इस हाथ का फैला हुआ अँगूठा चुंबकीय क्षेत्र की दिशा बताता है।",
+      "bold_terms": [],
+      "italic_terms": ["वृत्ताकार तार के चारों ओर अपने दाएँ हाथ की हथेली को इस प्रकार मोड़िए कि उँगलियाँ विद्युत धारा की दिशा की ओर संकेत करें, तब इस हाथ का फैला हुआ अँगूठा चुंबकीय क्षेत्र की दिशा बताता है"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "114",
+    "Reprint 2026-27"
+  ],
+  "note": "Vector symbols printed bold (l, r, B in dl, r, dB) are not listed in bold_terms, per the brief. The subscript perpendicular sign has no Unicode subscript form, so in block 3 it is written dB⊥ as in the text layer; the page prints ⊥ as a subscript of bold B (both times). In block 3 the first dBₓ prints B bold, the second (dBₓ = dB cos θ) prints B italic."
+}

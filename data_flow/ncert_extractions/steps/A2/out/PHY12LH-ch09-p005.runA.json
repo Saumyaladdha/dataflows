@@ -1,0 +1,35 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "अथवा", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [248, 296, 1130, 376], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "क्योंकि ∠ APB = ∠ A′PB′, समकोण त्रिभुज A′B′P तथा ABP भी समरूप हैं। अत:", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [176, 434, 1130, 514], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "समीकरण (9.4) तथा (9.5) की तुलना करने पर हमें प्राप्त होगा", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [176, 588, 1130, 668], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "समीकरण (9.6) में दूरियों के परिमाण सम्मिलित हैं। अब हम चिह्न परिपाटी को लागू करते हैं। हम नोट करते हैं कि प्रकाश बिंब से दर्पण MPN की ओर गमन करता है। इस प्रकार इस दिशा को धनात्मक लिया जाता है। ध्रुव P से बिंब AB, प्रतिबिंब A′B′ तथा फ़ोकस F तक पहुँचने के लिए हमें आपतित प्रकाश की दिशा के विपरीत दिशा में गमन करना पड़ता है। इसलिए, इन तीनों के चिह्न ऋणात्मक होंगे। अत:", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [222, 898, 588, 942], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "समीकरण (9.6) में इनका उपयोग करने पर प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [176, 1002, 362, 1082], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "अथवा", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [202, 1102, 354, 1182], "text": ""},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [184, 1196, 336, 1276], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "इसे v से भाग देने पर हमें प्राप्त होगा", "bold_terms": [], "italic_terms": ["v"]},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [184, 1340, 1130, 1422], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "यह संबंध दर्पण समीकरण कहलाता है।", "bold_terms": [], "italic_terms": ["दर्पण समीकरण"]},
+    {"n": 17, "kind": "paragraph", "text": "वस्तु के साइज़ के सापेक्ष प्रतिबिंब का साइज़ भी एक महत्वपूर्ण विचारणीय राशि है। हम किसी दर्पण के रैखिक आवर्धन (m) को प्रतिबिंब के साइज़ (h′) तथा बिंब के साइज़ (h) के अनुपात के रूप में परिभाषित करते हैं। अत:", "bold_terms": [], "italic_terms": ["आवर्धन", "m", "h′", "h"]},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [174, 1616, 1130, 1696], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "h तथा h′ को मान्य चिह्न परिपाटी के अनुसार धनात्मक अथवा ऋणात्मक लिया जाएगा। त्रिभुजों A′B′P तथा ABP, में हमें मिलता है,", "bold_terms": [], "italic_terms": ["h", "h′"]},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [176, 1788, 344, 1868], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "चिह्न परिपाटी लगाने पर, यह हो जाएगा", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [176, 1936, 334, 2016], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "किरण प्रकाशिकी एवं",
+    "प्रकाशिक यंत्र",
+    "225",
+    "Reprint 2026-27"
+  ],
+  "note": "Equation (9.4) prints a stray 'Q' before 'PM = AB' where the 'because' sign belongs (font substitution in the book's PDF); it lies inside block 2, deferred. The page opens mid-derivation with 'अथवा' and ends on a displayed equation with no closing danda, so both continuation flags are true; previous_page_last_block was null."
+}

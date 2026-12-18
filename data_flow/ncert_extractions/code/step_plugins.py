@@ -28,7 +28,7 @@ docstring covers --list/--check):
 import collections
 import contextlib
 import os
-import re
+import hindi_re as re
 import subprocess
 import sys
 
@@ -607,6 +607,16 @@ class A2Plugin:
         records carry book_id/chapter_num/page/bbox but never the source PDF path itself, so A2S
         needs this to crop a needs_special block's bbox out of the real page. Returns None if the
         book isn't registered or no chapter file matches."""
+        import book_design
+        if book_design.medium_of(book_id) != "english":
+            # The register's (edition, class, subject) is the ENGLISH book's too: matched on it,
+            # every crop of a Hindi chapter would be cut from the English PDF.
+            subj, klass, ed = book_design.parse_book_id(book_id)
+            path = rc.pp("source_pdfs", "new" if ed == "L" else "old",
+                         book_design.medium_dir(book_id), f"class_{klass}",
+                         {"BIO": "biology", "CHE": "chemistry", "PHY": "physics"}[subj],
+                         f"Chapter_{int(chapter_num)}.pdf")
+            return path if os.path.exists(path) else None
         books = lib_io.read_csv(rc.pp("register", "books.csv"))
         row = next((r for r in books if r.get("book_id") == book_id), None)
         if not row:
@@ -7033,7 +7043,7 @@ class D4Plugin:
 # plus the lab manual before it decides a status, and again after the agent writes the note.
 # ===========================================================================
 
-_D_PASSAGE_ID_RE = re.compile(r"^([A-Z]{3})(\d{2})([LOM])-")
+_D_PASSAGE_ID_RE = re.compile(r"^([A-Z]{3})(\d{2})([LOM])H?-")
 
 
 def _d_passage_edition(passage_id):

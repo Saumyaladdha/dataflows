@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} & \\mathbf{F}_{1} = \\mathbf{F}_{12} + \\mathbf{F}_{13} + \\ldots + \\mathbf{F}_{1\\mathrm{n}} = \\frac{1}{4\\pi\\varepsilon_{0}} \\left[ \\frac{q_{1}q_{2}}{r_{12}^{2}} \\hat{\\mathbf{r}}_{12} + \\frac{q_{1}q_{3}}{r_{13}^{2}} \\hat{\\mathbf{r}}_{13} + \\ldots + \\frac{q_{1}q_{n}}{r_{1n}^{2}} \\hat{\\mathbf{r}}_{1n} \\right] \\\\ & = \\frac{q_{1}}{4\\pi\\varepsilon_{0}} \\sum_{i=2}^{n} \\frac{q_{i}}{r_{1i}^{2}} \\hat{\\mathbf{r}}_{1i} \\end{aligned}",
+  "number": "(1.5)",
+  "note": ""
+}

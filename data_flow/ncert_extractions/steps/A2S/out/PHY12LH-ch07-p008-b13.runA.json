@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "i = i_{m} \\sin\\left(\\omega t + \\frac{\\pi}{2}\\right)",
+  "number": "(7.16)",
+  "note": "The target box also overlaps the running text line above the equation (संबंध, cos(ωt) = sin(ωt + π/2), का उपयोग करने से हम पाते हैं,), which starts left of the box; it is page prose with an inline formula, so it is excluded from latex. The equation above it and the text line below are outside the box and also excluded."
+}

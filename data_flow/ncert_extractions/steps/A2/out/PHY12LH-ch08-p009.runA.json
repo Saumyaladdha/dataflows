@@ -1,0 +1,69 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [465, 295, 1445, 1192],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "चित्र 8.4 वैद्युतचुंबकीय स्पेक्ट्रम जिसके विभिन्न भागों के सामान्य नाम दर्शाए गए हैं। विभिन्न भागों के बीच कोई स्पष्ट विभाजन रेखा नहीं है।",
+      "bold_terms": ["चित्र 8.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "हम इन विभिन्न प्रकार की वैद्युतचुंबकीय तरंगों का अवरोही तरंगदैर्घ्य के क्रम में, संक्षेप में वर्णन कर रहे हैं।",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "heading",
+      "text": "8.4.1 रेडियो तरंगें"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "रेडियो तरंगें चालक तारों में आवेशों की त्वरित गति से उत्पन्न होती हैं। इनका उपयोग रेडियो एवं दूरदर्शन की संचार प्रणालियों में किया जाता है। इनका आवृत्ति परास सामान्यत: 500 kHz से लगभग 1000 MHz के बीच होता है। AM (आयाम मॉड्यूलित) बैंड 530 kHz से 1710 kHz के बीच होता है। इससे उच्चतर 54 MHz तक की आवृत्तियाँ लघुतंरग बैंडों के रूप में उपयोग की जाती हैं। टी.वी. तरंगों का परास 54 MHz से 890 MHz के बीच होता है। FM (आवृत्ति मॉड्यूलित) रेडियो बैंड 88 MHz से 108 MHz के बीच फैला होता है। सेल्यूलर फोनों में अत्युच्च आवृत्ति (UHF) बैंड की रेडियो तरंगों का उपयोग करके ध्वनि संदेशों के आदान-प्रदान की व्यवस्था की जाती है। ये तरंगें किस प्रकार प्रसारित एवं अभिगृहित की जाती है, इसका वर्णन अध्याय 15 में किया गया है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "8.4.2 सूक्ष्म तरंगें"
+    },
+    {
+      "n": 7,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [122, 1768, 430, 1956],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "सूक्ष्म तरंगों (लघु तरंगदैर्घ्य की रेडियो तरंगें) की आवृत्तियाँ गिगा हर्ट्ज़ (GHz) के परास में होती हैं ये विशेष प्रकार की निर्वात नलिकाओं (vacuum tubes) जिन्हें क्लाइस्ट्रॉन, मेगनेट्रॉन अथवा गन डायोड कहते हैं, द्वारा उत्पन्न होती हैं। अपने लघु तरंगदैर्घ्य के कारण विमान संचालन में रडार प्रणाली के लिए उपयुक्त हैं। रडार, तेज गेदों जैसे कि टेनिस में सर्व की गई गेंदों या वाहनों की गति ज्ञात करने के लिए उपयोग में लाए जाने वाले यंत्र, चाल-गनों (speed guns), गनों की कार्य",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "206",
+    "वैद्युतचुंबकीय स्पेक्ट्रम",
+    "http://www.fnal.gov/pub/inquiring/more/light",
+    "http://imagine.gsfc.nasa.gov/docs/science/",
+    "Reprint 2026-27"
+  ],
+  "note": "The rotated web-link panel in the left margin (title 'वैद्युतचुंबकीय स्पेक्ट्रम', two URLs, browser logo) is removed as margin furniture and listed. Block 7 is the uncaptioned margin photo of a microwave oven beside section 8.4.2. Printed spellings kept as they stand: 'लघुतंरग', 'गेदों', 'अभिगृहित', and no danda after 'होती हैं' before 'ये विशेष प्रकार'. previous_page_last_block is null; the page opens with a figure and its first prose starts a new sentence."
+}

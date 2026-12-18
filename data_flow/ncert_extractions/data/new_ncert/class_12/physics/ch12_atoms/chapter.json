@@ -245,24 +245,28 @@
     {
      "kind": "qr code",
      "z": 26,
-     "file": "figures/i001_qr.png",
+     "file": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/i001_qr_07122026_79164e69.png",
      "bbox": [
       0.7554,
       0.0557,
       0.9053,
       0.1664
-     ]
+     ],
+     "sha256": "d240997994867ac190850e4f0a0fcf5fb8101013548fdd52962fa54c307b9726",
+     "url": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/i001_qr_07122026_79164e69.png"
     },
     {
      "kind": "opener art",
      "z": null,
-     "file": "figures/i001_fig01.png",
+     "file": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/i001_fig01_07122026_65381f4f.png",
      "bbox": [
       0.7555,
       0.0556,
       0.9053,
       0.1664
-     ]
+     ],
+     "sha256": "e37bbdc587ed3d9e0f562ccd9d2baf253f87c2b1c279014bc76a93bb4b5179e0",
+     "url": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/i001_fig01_07122026_65381f4f.png"
     }
    ],
    "belongs": "chapter",
@@ -5551,7 +5555,6 @@
      "a2_block_n": 1,
      "path": "004.002",
      "belongs": "chapter",
-     "image_local": "figures/p292_fig01.png",
      "image_bbox": [
       0.0,
       0.1186,
@@ -5560,7 +5563,9 @@
      ],
      "page_files": [
       "003"
-     ]
+     ],
+     "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/p292_fig01-48bd3c33_07122026_d7441f40.png",
+     "image_sha256": "48bd3c332bea6ca1bd196eb986edd795a5fea8262e15edc1734dc060ef9075a1"
     },
     {
      "kind": "para",
@@ -11549,7 +11554,6 @@
      "size_rel": 1.0,
      "path": "006.003",
      "belongs": "chapter",
-     "image_local": "figures/p297_fig03.png",
      "image_bbox": [
       0.6521,
       0.5121,
@@ -11558,7 +11562,9 @@
      ],
      "page_files": [
       "008"
-     ]
+     ],
+     "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/p297_fig03_07122026_b0305fe1.png",
+     "image_sha256": "d044905ff38ef47725f5a987782420820a2a5f11fad48fe11c20730d555e3063"
     },
     {
      "kind": "box",

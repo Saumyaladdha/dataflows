@@ -30,7 +30,7 @@ Rutherford’s nuclear model was a major step towards how we see the atom today.
 
 At the suggestion of Ernst Rutherford, in 1911, H. Geiger and E. Marsden performed some experiments. In one of their experiments, as shown in Fig. 12.1, they directed a beam of 5.5 MeV α-particles emitted from a ²¹⁴₈₃Bi radioactive source at a thin metal foil made of gold. Figure 12.2 shows a schematic diagram of this experiment.
 
-![](figures/p292_fig01.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/p292_fig01-48bd3c33_07122026_d7441f40.png)
 
 Alpha-particles emitted by a ²¹⁴₈₃Bi radioactive source were collimated into a narrow beam by their passage through lead bricks. The beam was allowed to fall on a thin foil of gold of thickness 2.1 × 10⁻⁷ m. The scattered alpha-particles were observed through a rotatable detector consisting of zinc sulphide screen and a microscope. The scattered alpha-particles on striking the screen produced brief light flashes or scintillations. These flashes may be viewed through a microscope and the distribution of the number of scattered particles may be studied as a function of angle of scattering.
 
@@ -154,7 +154,7 @@ The model of the atom proposed by Rutherford assumes that the atom, consisting o
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2026-27/PHY12L/ch12/p297_fig02_13112026.png)
 
-![](figures/p297_fig03.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch12/p297_fig03_07122026_b0305fe1.png)
 
 NIELS HENRIK DAVID BOHR (1885 – 1962)
 

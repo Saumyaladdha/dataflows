@@ -1,0 +1,6 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": ["ε_1", "I_1", "I_1", "r_1", "A", "I", "B_1", "ε_2", "B_2", "I", "C", "I_2", "I_2", "r_2", "≡", "ε_{eq}", "A", "I", "r_{eq}", "I", "C"],
+  "note": "No caption is printed inside target_box_in_crop. The caption 'चित्र 3.14 ...' sits below the box and is cut off at the crop's lower edge, so it is excluded; the running header 'भौतिकी' and the right-column text are also outside the box and excluded. Subscripts are written with _ . The figure is two circuits joined by a printed equivalence sign (≡): the upper one with two cells in parallel between B_1 and B_2, the lower one with a single equivalent cell; the flat label list cannot show this grouping, and repeated labels are listed once per printed occurrence."
+}

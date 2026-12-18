@@ -1,0 +1,31 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "D'",
+    "I",
+    "3I",
+    "C'",
+    "I/2",
+    "I/2",
+    "I",
+    "I",
+    "A'",
+    "B'",
+    "I/2",
+    "I/2",
+    "I",
+    "D",
+    "I/2",
+    "C",
+    "I",
+    "I/2",
+    "A",
+    "3I",
+    "I",
+    "B",
+    "E",
+    "10 V"
+  ],
+  "note": "The printed caption line 'चित्र 3.16' sits below target_box_in_crop, so it is left out of caption. The example text above the figure and the 'Reprint 2026-27' footer are also outside the box and excluded. Labels are listed top-left to bottom-right; repeated current labels (I, I/2, 3I) are each printed beside a different edge of the cube, and the flat list cannot show which edge each belongs to. The edge B'C' has no printed current label of its own clearly beside it; the 'I' printed between edge B'C' and edge CC' and the 'I' to the right of edge CC' are both listed as printed."
+}

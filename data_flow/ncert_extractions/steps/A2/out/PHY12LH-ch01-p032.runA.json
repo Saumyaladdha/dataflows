@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [472, 298, 1215, 504], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "(b) हम घन के भीतर कुल आवेश q को ज्ञात करने के लिए गाउस नियम का उपयोग कर सकते हैं। हम जानते हैं कि φ = q/ε₀ अथवा q = φε₀ इसलिए", "bold_terms": [], "italic_terms": ["q", "φ", "ε₀"]},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [506, 600, 1086, 644], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "उदाहरण 1.11 कोई विद्युत क्षेत्र धनात्मक x के लिए, धनात्मक x दिशा में एकसमान है तथा उसी परिमाण के साथ परंतु ऋणात्मक x के लिए, ऋणात्मक x दिशा में एकसमान है। यह दिया गया है कि E = 200 î N/C जबकि x > 0 तथा E = –200 î N/C, जबकि x < 0 है। 20 cm लंबे 5 cm त्रिज्या के किसी लंबवृत्तीय सिलिंडर का केंद्र मूल बिंदु पर तथा इस अक्ष x के इस प्रकार अनुदिश है कि इसका एक फलक चित्र 1.25 में दर्शाए अनुसार x = +10 cm तथा दूसरा फलक x = –10 cm पर है। (a) प्रत्येक चपटे फलक से गुजरने वाला नेट बहिर्मुखी फ्लक्स कितना है? (b) सिलिंडर के पार्श्व से गुजरने वाला फ्लक्स कितना है? (c) सिलिंडर से गुजरने वाला नेट बहिर्मुखी फ्लक्स कितना है? (d) सिलिंडर के भीतर नेट आवेश कितना है?", "bold_terms": ["उदाहरण 1.11"], "italic_terms": ["x"]},
+    {"n": 5, "kind": "paragraph", "text": "हल", "bold_terms": ["हल"], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "(a) चित्र में हम यह देखते हैं कि बाएँ फलक पर E तथा ∆S समांतर हैं। इसलिए बहिर्मुखी फ्लक्स है", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [538, 1108, 1052, 1237], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "दाएँ फलक पर E तथा ∆S समांतर हैं, इसलिए", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [538, 1274, 930, 1313], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "(b) सिलिंडर के पार्श्व के किसी भी बिंदु पर E क्षेत्र अवयव ∆S के लंबवत है, इसलिए E·∆S = 0 इसलिए सिलिंडर के पार्श्व के बाहर फ्लक्स शून्य है।", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "(c) सिलिंडर से होकर नेट बहिर्मुखी फ्लक्स", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [538, 1427, 1036, 1465], "text": ""},
+    {"n": 13, "kind": "figure", "needs_special": true, "bbox": [672, 1468, 1212, 1784], "text": ""},
+    {"n": 14, "kind": "figure_caption", "text": "चित्र 1.25"},
+    {"n": 15, "kind": "paragraph", "text": "(d) सिलिंडर के भीतर नेट आवेश का मान गाउस नियम द्वारा ज्ञात किया जा सकता है जिससे हमें प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [538, 1924, 920, 2026], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["32", "भौतिकी", "उदाहरण 1.11", "उदाहरण 1.10", "Reprint 2026-27"],
+  "note": "The removed 'उदाहरण 1.10' and 'उदाहरण 1.11' are the vertical side labels of the two example boxes; the example's own printed lead-in 'उदाहरण 1.11' is kept in block 4. Page opens mid-solution of Example 1.10 (first line starts with '='). The centred dot in E·∆S and the hats on i are read from the image."
+}

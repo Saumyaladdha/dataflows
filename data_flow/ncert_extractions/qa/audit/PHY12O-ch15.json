@@ -1,0 +1,184 @@
+{
+ "chapter_id": "PHY12O-ch15",
+ "pages": 19,
+ "book_pages": 19,
+ "counts": {
+  "missing_words": 9,
+  "extra": 12,
+  "missing": 4,
+  "line_end": 9,
+  "size": 3
+ },
+ "by_page": {
+  "p01": {
+   "missing_words": [
+    "ntroduction"
+   ]
+  },
+  "p02": {
+   "extra": [
+    "able",
+    "comm",
+    "ion",
+    "majo",
+    "mile",
+    "nica",
+    "ome",
+    "one"
+   ]
+  },
+  "p03": {
+   "missing_words": [
+    "lectronic",
+    "ystems"
+   ]
+  },
+  "p04": {
+   "missing": [
+    {
+     "book": "JAGADIS CHANDRA BOSE (1858 – 1937)",
+     "y": 377
+    }
+   ]
+  },
+  "p07": {
+   "extra": [
+    "band"
+   ]
+  },
+  "p08": {
+   "extra": [
+    "iffe",
+    "propagating"
+   ]
+  },
+  "p09": {
+   "line_end": [
+    {
+     "book": "the distance to the horizon d T is given as T",
+     "render": "the distance to the horizon d T is given as d T = √ (2 Rh T ), where R is the",
+     "y": 639
+    }
+   ]
+  },
+  "p10": {
+   "line_end": [
+    {
+     "book": "15.7  M ODULATION AND ITS N ECESSITY",
+     "render": "15.7 M od u la t ion and i ts N ece ss i ty",
+     "y": 595
+    }
+   ],
+   "size": [
+    {
+     "book": "15.7  M ODULATION AND ITS N ECESSITY",
+     "book_pt": 11.0,
+     "render_pt": 14.5,
+     "y": 595
+    }
+   ],
+   "missing_words": [
+    "ecessity",
+    "its",
+    "odulation"
+   ]
+  },
+  "p11": {
+   "line_end": [
+    {
+     "book": "should have a size comparable to the wavelength of the signal (at least",
+     "render": "should have a size comparable to the wavelength of the signal (at least λ /4",
+     "y": 149
+    }
+   ],
+   "missing": [
+    {
+     "book": "A c , \u0006 c and \u0007 , of the carrier wave can be controlled by the message or",
+     "y": 726
+    }
+   ]
+  },
+  "p12": {
+   "size": [
+    {
+     "book": "Let c(t) = A c sin \u0006 c t represent carrier wave and m(t) = A m sin \u0006 m t represent",
+     "book_pt": 10.4,
+     "render_pt": 11.8,
+     "y": 597
+    }
+   ],
+   "line_end": [
+    {
+     "book": "frequency of the message signal. The modulated signal c m ( t ) can be",
+     "render": "​ ( t ) can be written as",
+     "y": 624
+    }
+   ],
+   "extra": [
+    "williamsonlabs"
+   ]
+  },
+  "p13": {
+   "line_end": [
+    {
+     "book": "Here \u000f\u0005 = A m /A c is the modulation index; in practice, \u000f is kept \u0005 1",
+     "render": "Here μ = A m /A c is the modulation index ; in practice, μ is kept ≤ 1 to avoid",
+     "y": 118
+    }
+   ],
+   "missing_words": [
+    "roduction"
+   ]
+  },
+  "p14": {
+   "line_end": [
+    {
+     "book": "Here the modulating signal A m sin \u0006 m t is added to the carrier signal",
+     "render": "Here the modulating signal A m | ​ sin ω ​ t is added to the carrier signal A c | m | ​ sin ω ​ t | c",
+     "y": 117
+    },
+    {
+     "book": "A c sin \u0006 c t to produce the signal x ( t ).  This signal x ( t ) = A m sin \u0006 m t",
+     "render": "to produce the signal | x ( t ) . This signal | x ( t ) = A ​ sin ω ​ t + A c | ​ sin ω ​ t is",
+     "y": 130
+    },
+    {
+     "book": "+ A c sin \u0006 c t is passed through a square law device which is a non-linear",
+     "render": "passed through a square law device which is a non-linear device which produces",
+     "y": 143
+    },
+    {
+     "book": "\u0006 c – \u0005\u0006 m and \u0006 c + \u0005\u0006 m . The output of the band pass filter therefore is of the",
+     "render": "frequencies ω , c | ​ c ω m ​ | ​ − ω and ω c | ​ + ω . The output of the band pass filter | m ​",
+     "y": 382
+    }
+   ],
+   "size": [
+    {
+     "book": "A c sin \u0006 c t to produce the signal x ( t ).  This signal x ( t ) = A m sin \u0006 m t",
+     "book_pt": 10.4,
+     "render_pt": 11.8,
+     "y": 130
+    }
+   ],
+   "missing": [
+    {
+     "book": "this signal is passed through a band pass filter * which rejects dc and the",
+     "y": 358
+    },
+    {
+     "book": "sinusoids of frequencies \u0006 m , 2 \u0006 m and 2 \u0006 c and retains the frequencies \u0006 c ,",
+     "y": 370
+    }
+   ],
+   "missing_words": [
+    "mplitude"
+   ]
+  },
+  "p16": {
+   "missing_words": [
+    "dditional"
+   ]
+  }
+ }
+}

@@ -1,0 +1,39 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "15 Ω प्रतिरोध के एक गैल्वेनोमीटर को BD के बीच जोड़ा गया है। गैल्वेनोमीटर से प्रवाहित होने वाली धारा को परिकलित कीजिए। AC के मध्य 10 V विभवांतर है।", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "हल", "bold_terms": ["हल"], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "पाश BADB पर विचार करने पर", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [476, 482, 786, 524], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "अथवा", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [545, 528, 1420, 572], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "पाश BCDB पर विचार करने पर", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [476, 625, 884, 668], "text": ""},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [476, 669, 750, 711], "text": ""},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [476, 712, 1420, 756], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "पाश ADCEA पर विचार करने पर", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [476, 806, 756, 849], "text": ""},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [476, 851, 682, 893], "text": ""},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [476, 894, 1420, 938], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "समीकरण [3.65(b)] को 10 से गुणा करने पर", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [476, 992, 1420, 1034], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "समीकरणों [3.65(d)] व [3.65 (a)] से हमें निम्नलिखित व्यंजक प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [476, 1069, 664, 1111], "text": ""},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [476, 1115, 1420, 1197], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "I₂ के मान को समीकरण [3.65(c)] में स्थानापन्न करने पर", "bold_terms": [], "italic_terms": ["I₂"]},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [476, 1258, 726, 1301], "text": ""},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [476, 1303, 640, 1342], "text": ""},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [476, 1338, 650, 1378], "text": ""},
+    {"n": 24, "kind": "heading", "text": "सारांश"},
+    {"n": 25, "kind": "list", "text": "1. किसी चालक के दिए गए क्षेत्रफल से प्रवाहित धारा उस क्षेत्रफल से प्रति एकांक समय में गुज़रने वाला नेट आवेश होता है।\n2. एक स्थायी धारा बनाए रखने के लिए हमें एक बंद परिपथ चाहिए जिसमें एक बाह्य स्रोत विद्युत आवेश को निम्न से उच्च स्थितिज ऊर्जा की ओर प्रवाहित कराता है। आवेश को निम्न से उच्च स्थितिज ऊर्जा (अर्थात स्रोत के एक टर्मिनल से दूसरे तक) की ओर ले जाने में स्रोत द्वारा प्रति एकांक आवेश पर किया गया कार्य स्रोत का विद्युत वाहक बल (electromotive force) या emf कहलाता है। ध्यान दीजिए कि emf एक बल नहीं है, बल्कि यह खुले परिपथ में स्रोत के दोनों टर्मिनलों के बीच वोल्टता का अंतर है।\n3. ओम का नियम— किसी चालक में प्रवाहित धारा I उसके सिरों के बीच विभवांतर V के अनुक्रमानुपातिक है अर्थात V ∝ I अथवा V = RI, जहाँ R को चालक का प्रतिरोध कहते हैं। प्रतिरोध का मात्रक ओम है— 1 Ω = 1 V A⁻¹\n4. चालक के प्रतिरोध R, संबंध", "bold_terms": [], "italic_terms": ["धारा", "emf", "ओम का नियम", "I", "V", "RI", "R", "प्रतिरोध"]},
+    {"n": 26, "kind": "equation", "needs_special": true, "bbox": [645, 1958, 735, 2028], "text": "", "continues_on_next": true}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "उदाहरण 3.7",
+    "100",
+    "Reprint 2026-27"
+  ],
+  "note": "The vertical side tab 'उदाहरण 3.7' is removed as furniture: the example starts on the previous page, which prints its own 'उदाहरण 3.7' lead-in. Blocks 1-23 are the rest of that example. Equation [3.65(e)] (block 19) prints 'I2 = n = (6.0×10^23/63.5) × 9.0×10^6 Ig = 31.5Ig'; the stray n-expression is a misprint in the book and is to be kept as printed. In block 25 only the first धारा (item 1), the first emf, and प्रतिरोध in 'R को चालक का प्रतिरोध' and 'चालक के प्रतिरोध R' are italic. Summary item 4 runs on to the next page after the last equation."
+}

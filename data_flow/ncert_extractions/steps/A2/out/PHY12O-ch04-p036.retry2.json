@@ -1,0 +1,138 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "To obtain the total field at P, we must integrate this vector expression over the entire length of the conductor.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "5. The magnitude of the magnetic field due to a circular coil of radius R carrying a current I at an axial distance x from the centre is",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    260,
+    470,
+    490,
+    552
+   ],
+   "text": ""
+  },
+  {
+   "n": 4,
+   "kind": "paragraph",
+   "text": "At the centre this reduces to",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    260,
+    608,
+    375,
+    680
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "6. Ampere’s Circuital Law: Let an open surface S be bounded by a loop C. Then the Ampere’s law states that $\\oint_C \\mathbf{B}.d\\mathbf{l} = \\mu_0 I$ where I refers to the current passing through S. The sign of I is determined from the right-hand rule. We have discussed a simplified form of this law. If B is directed along the tangent to every point on the perimeter L of a closed curve and is constant in magnitude along perimeter then,\nBL = µ₀ Iₑ\nwhere Iₑ is the net current enclosed by the closed circuit.",
+   "bold_terms": [],
+   "italic_terms": [
+    "Ampere’s Circuital Law:"
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "7. The magnitude of the magnetic field at a distance R from a long, straight wire carrying a current I is given by:",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    260,
+    1070,
+    390,
+    1142
+   ],
+   "text": ""
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "The field lines are circles concentric with the wire.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "8. The magnitude of the field B inside a long solenoid carrying a current I is\nB = µ₀nI\nwhere n is the number of turns per unit length. For a toroid one obtains,",
+   "bold_terms": [],
+   "italic_terms": [
+    "long solenoid",
+    "toroid"
+   ]
+  },
+  {
+   "n": 13,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    260,
+    1378,
+    395,
+    1450
+   ],
+   "text": ""
+  },
+  {
+   "n": 14,
+   "kind": "paragraph",
+   "text": "where N is the total number of turns and r is the average radius.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 15,
+   "kind": "paragraph",
+   "text": "9. Parallel currents attract and anti-parallel currents repel.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 16,
+   "kind": "paragraph",
+   "text": "10. A planar loop carrying a current I, having N closely wound turns, and an area A possesses a magnetic moment m where,\nm = N I A\nand the direction of m is given by the right-hand thumb rule : curl the palm of your right hand along the loop with the fingers pointing in the direction of the current. The thumb sticking out gives the direction of m (and A)\nWhen this loop is placed in a uniform magnetic field B, the force F on it is: F = 0\nAnd the torque on it is,\nτ = m × B\nIn a moving coil galvanometer, this torque is balanced by a counter-torque due to a spring, yielding\nkφ = NI AB",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "Moving Charges and",
+  "Magnetism",
+  "167",
+  "2022-23"
+ ],
+ "note": "Page is inside the chapter's Summary box (light-blue panel). previous_page_last_block was null although page is 36; the page opens with the tail of summary item 4 (\"To obtain the total field at P...\"), so first block is marked as continuing. The page ends on the displayed relation kφ = NI AB with no closing punctuation inside the still-open summary box, so it is marked as continuing on the next page. Display equations (items 5, 7, 8) and the inline contour-integral form of Ampere's law in item 6 are deferred to A2S. Bold vector symbols (B, m, A, F) excluded from bold_terms per the vector-notation rule. Diagonal 'NCERT not to be republished' watermark ignored. | retry2: item 6's formula is inline in its sentence."
+}

@@ -1,0 +1,15 @@
+{
+  "passages": [
+    [1, 2],
+    [3],
+    [4],
+    [5, 6, 7],
+    [8, 9, 10, 11, 12, 13, 14, 15, 16],
+    [17],
+    [18, 19, 20, 21, 22],
+    [23, 24, 25],
+    [26, 27],
+    [28]
+  ],
+  "note": "Blocks 23-25 describe only the step-down case (Ns < Np); no block states the step-up case, although block 28 refers to stepping voltage up. Possible missing text upstream, not verified against the book page. Block 28 also has an opening bracket that is never closed."
+}

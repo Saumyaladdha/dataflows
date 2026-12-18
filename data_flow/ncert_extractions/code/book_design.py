@@ -415,10 +415,41 @@ def parse_book_id(book_id):
     ch5 of the older).
     """
     head = (book_id or "").split("-")[0].upper()
+    if len(head) == 7 and head[6] == "H":        # the Hindi-medium book, see `medium_of`
+        head = head[:6]
     if len(head) != 6 or not head[3:5].isdigit() or head[5] not in "LOM":
         raise ValueError(
             f"book id {book_id!r} is not <SUBJ><CLASS><EDITION> (e.g. BIO11L, BIO12O)")
     return head[:3], head[3:5], head[5]
+
+
+def medium_of(book_id):
+    """'hindi' for a book id ending in H (`PHY12LH`), else 'english'.
+
+    The Hindi-medium book is a BOOK OF ITS OWN -- its own PDFs, pages and line ends -- that
+    shares its chapters with the English one. Without a mark in the id the two wrote to the
+    same folder, steps and rows, and building one replaced the other."""
+    head = (book_id or "").split("-")[0].upper()
+    return "hindi" if len(head) == 7 and head[6] == "H" else "english"
+
+
+def medium_dir(book_id):
+    """The folder a medium's files sit under, inside new_ncert/ old_ncert/ or source_pdfs/new.
+    The English books keep the paths they have always had, so this is empty for them."""
+    return {"hindi": "hindi_medium"}.get(medium_of(book_id), "")
+
+
+def phy12_fixes(book_id):
+    """Books that take the fixes made against the old Class 12 Physics pages (stacked nuclides,
+    prose-like formulas as text, margin notes, ...). The Hindi-medium book is built after them
+    and takes them from the start; the English PHY12L keeps the render it was accepted with."""
+    b = str(book_id or "")
+    return b.startswith("PHY12O") or (b.startswith("PHY12") and medium_of(b) == "hindi")
+
+
+def lang_of(book_id):
+    """The language key of a book's rows (`CH#PHY12-13#HI`)."""
+    return {"hindi": "HI"}.get(medium_of(book_id), "EN")
 
 
 def design_for(book_id):
@@ -598,6 +629,6 @@ def is_qr_code(bbox_frac, design):
     return y1 < 0.30          # and sits in the head of the opener
 
 
-__all__ = ["Design", "design_for", "is_measured", "parse_book_id", "normalise_page",
+__all__ = ["Design", "design_for", "is_measured", "parse_book_id", "medium_of", "medium_dir", "lang_of", "normalise_page",
            "page_side", "is_watermark", "is_page_ground", "is_header_art", "is_qr_code",
            "CANONICAL_TRIM_PT", "MEASURED_KEYS", "pt_to_mm"]

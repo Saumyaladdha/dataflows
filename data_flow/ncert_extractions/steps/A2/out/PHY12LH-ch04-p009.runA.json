@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [440, 300, 865, 600], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "चित्र 4.8", "bold_terms": ["चित्र 4.8"], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "हल", "bold_terms": ["हल"], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [160, 685, 660, 762], "text": ""},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [158, 772, 935, 838], "text": ""},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [158, 838, 390, 868], "text": ""},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [158, 878, 590, 956], "text": ""},
+    {"n": 8, "kind": "paragraph", "text": "इस चुंबकीय क्षेत्र की दिशा +z दिशा में है। इसका कारण यह है कि", "bold_terms": [], "italic_terms": ["z"]},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [172, 1000, 655, 1048], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "यहाँ हम आपको सदिश गुणनफलों के निम्नलिखित चक्रीय गुणों को याद कराते हैं", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [172, 1090, 522, 1134], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "ध्यान दीजिए इस क्षेत्र का परिमाण लघु है।", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "paragraph", "text": "अगले अनुभाग में हम वृत्ताकार पाश के कारण चुंबकीय क्षेत्र परिकलित करने के लिए बायो-सावर्ट नियम का उपयोग करेंगे।", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "heading", "text": "4.5 विद्युत धारावाही वृत्ताकार पाश के अक्ष पर चुंबकीय क्षेत्र"},
+    {"n": 15, "kind": "paragraph", "text": "इस अनुभाग में हम विद्युत धारावाही वृत्ताकार पाश के कारण उसके अक्ष के अनुदिश चुंबकीय क्षेत्र का मूल्यांकन करेंगे। इस मूल्यांकन में पिछले अनुभाग में वर्णित अत्यल्प विद्युत धारा अवयवों (I dl) के प्रभाव को संयोजित किया जाएगा। हम यह मानते हैं कि प्रवाहित विद्युत धारा अपरिवर्ती है तथा मूल्यांकन मुक्त दिक्स्थान (निर्वात) में किया गया है।", "bold_terms": [], "italic_terms": ["I"]},
+    {"n": 16, "kind": "paragraph", "text": "चित्र 4.9 में वृत्ताकार पाश में स्थायी विद्युत धारा I प्रवाहित होते हुए दर्शाई गई है। पाश को मूल बिंदु पर x y तल में स्थित दर्शाया गया है तथा पाश का त्रिज्या R है। x-अक्ष ही लूप का अक्ष है। हमें इसी अक्ष के बिंदु P पर चुंबकीय क्षेत्र परिकलित करना है, मान लीजिए बिंदु P पाश के केंद्र से x दूरी पर स्थित है।", "bold_terms": [], "italic_terms": ["I", "x", "y", "R"]},
+    {"n": 17, "kind": "paragraph", "text": "पाश के चालक अवयव dl पर विचार कीजिए, इसे चित्र 4.9 में दर्शायी गई है। dl के कारण चुंबकीय क्षेत्र का परिमाण बायो-सावर्ट नियम [समीकरण 4.7(a)] के अनुसार", "bold_terms": [], "italic_terms": ["l"]},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [172, 1972, 1095, 2058], "text": ""},
+    {"n": 19, "kind": "figure", "needs_special": true, "bbox": [918, 1312, 1448, 1758], "text": ""},
+    {"n": 20, "kind": "figure_caption", "text": "चित्र 4.9 त्रिज्या R विद्युत धारावाही वृत्ताकार पाश के अक्ष पर चुंबकीय क्षेत्र। इस चित्र में रेखा अवयव dl के कारण चुंबकीय क्षेत्र dB तथा अक्ष के लंबवत कार्यरत इसके अवयवों को दर्शाया गया है।", "bold_terms": ["चित्र 4.9"], "italic_terms": ["R", "d"]}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "गतिमान आवेश और चुंबकत्व",
+    "113",
+    "उदाहरण 4.4",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens inside the box of उदाहरण 4.4, whose statement is not on this page; blocks 1-12 belong to that box. It starts mid-box, not mid-sentence. The vertical side tab 'उदाहरण 4.4' is listed as removed. Block 4's bbox includes the bracketed remark [समीकरण (4.7द्वारा)] printed on the same row; block 18's bbox includes the equation number (4.8). In blocks 15 and 20 the l of dl and the B of dB are bold vector symbols, so they are not listed as terms. The footer reads 'Reprint 2026-27'; there is no '2024-25' stamp."
+}

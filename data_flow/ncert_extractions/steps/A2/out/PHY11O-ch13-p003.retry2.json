@@ -1,0 +1,122 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "is misleading. The gas is full of activity and the equilibrium is a dynamic one. In dynamic equilibrium, molecules collide and change their speeds during the collision. Only the average properties are constant.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "Atomic theory is not the end of our quest, but the beginning. We now know that atoms are not indivisible or elementary. They consist of a nucleus and electrons. The nucleus itself is made up of protons and neutrons. The protons and neutrons are again made up of quarks. Even quarks may not be the end of the story. There may be string like elementary entities. Nature always has surprises for us, but the search for truth is often enjoyable and the discoveries beautiful. In this chapter, we shall limit ourselves to understanding the behaviour of gases (and a little bit of solids), as a collection of moving molecules in incessant motion.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "heading",
+   "text": "13.3 BEHAVIOUR OF GASES"
+  },
+  {
+   "n": 4,
+   "kind": "paragraph",
+   "text": "Properties of gases are easier to understand than those of solids and liquids. This is mainly because in a gas, molecules are far from each other and their mutual interactions are negligible except when two molecules collide. Gases at low pressures and high temperatures much above that at which they liquefy (or solidify) approximately satisfy a simple relation between their pressure, temperature and volume given by (see Chapter 11)",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    165,
+    1335,
+    780,
+    1380
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "for a given sample of the gas. Here T is the temperature in kelvin or (absolute) scale. K is a constant for the given sample but varies with the volume of the gas. If we now bring in the idea of atoms or molecules, then K is proportional to the number of molecules, (say) N in the sample. We can write K = N k . Observation tells us that this k is same for all gases. It is called Boltzmann constant and is denoted by kB.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    820,
+    560,
+    1462,
+    645
+   ],
+   "text": ""
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "if P, V and T are same, then N is also same for all gases. This is Avogadro’s hypothesis, that the number of molecules per unit volume is the same for all gases at a fixed temperature and pressure. The number in 22.4 litres of any gas is 6.02 × 10²³. This is known as Avogadro number and is denoted by NA. The mass of 22.4 litres of any gas is equal to its molecular weight in grams at S.T.P (standard temperature 273 K and pressure 1 atm). This amount of substance is called a mole (see Chapter 2 for a more precise definition). Avogadro had guessed the equality of numbers in equal volumes of gas at a fixed temperature and pressure from chemical reactions. Kinetic theory justifies this hypothesis.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "The perfect gas equation can be written as",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    853,
+    1225,
+    1462,
+    1268
+   ],
+   "text": ""
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "where µ is the number of moles and R = NA kB is a universal constant. The temperature T is absolute temperature. Choosing kelvin scale for",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "box",
+   "text": "John Dalton (1766 – 1844)\nHe was an English chemist. When different types of atoms combine, they obey certain simple laws. Dalton’s atomic theory explains these laws in a simple way. He also gave a theory of colour blindness.",
+   "bold_terms": [
+    "John Dalton (1766 – 1844)"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 101,
+   "kind": "box",
+   "text": "Amedeo Avogadro (1776 – 1856)\nHe made a brilliant guess that equal volumes of gases have equal number of molecules at the same temperature and pressure. This helped in understanding the combination of different gases in a very simple way. It is now called Avogadro’s hypothesis (or law). He also suggested that the smallest constituent of gases like hydrogen, oxygen and nitrogen are not atoms but diatomic molecules.",
+   "bold_terms": [
+    "Amedeo Avogadro (1776 – 1856)"
+   ],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "KINETIC THEORY",
+  "325",
+  "2022-23"
+ ],
+ "note": "previous_page_last_block was null, but the page visibly opens mid-sentence ('is misleading.'), so first_block_continues_from_previous is true. The running prose ends mid-sentence at block 11 ('Choosing kelvin scale for', continues_on_next true); block 12 is the page-bottom biography sidebar (Dalton/Avogadro), placed last in reading order and itself complete, so last_block_continues_on_next refers to the prose flow in block 11. The two portrait photos inside the box are omitted. Subscript capital letters (k_B, N_A) have no Unicode subscript form and are written as kB, NA. Equations 13.1, 13.2 (with its lead-in 'As') and 13.3 are deferred. | retry2: the Dalton and Avogadro biographies are two boxes."
+}

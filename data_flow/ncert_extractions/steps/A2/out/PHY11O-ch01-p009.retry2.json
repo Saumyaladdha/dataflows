@@ -1,0 +1,95 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    264,
+    237,
+    531,
+    591
+   ],
+   "text": ""
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "text": "Satyendranath Bose (1894-1974)",
+   "bold_terms": [
+    "Satyendranath Bose (1894-1974)"
+   ],
+   "italic_terms": [
+    "Satyendranath Bose (1894-1974)"
+   ]
+  },
+  {
+   "n": 21,
+   "kind": "box",
+   "text": "Satyendranath Bose, born in Calcutta in 1894, is among the great Indian physicists who made a fundamental contribution to the advance of science in the twentieth century. An outstanding student throughout, Bose started his career in 1916 as a lecturer in physics in Calcutta University; five years later he joined Dacca University. Here in 1924, in a brilliant flash of insight, Bose gave a new derivation of Planck’s law, treating radiation as a gas of photons and employing new statistical methods of counting of photon states. He wrote a short paper on the subject and sent it to Einstein who immediately recognised its great significance, translated it in German and forwarded it for publication. Einstein then applied the same method to a gas of molecules.\nThe key new conceptual ingredient in Bose’s work was that the particles were regarded as indistinguishable, a radical departure from the assumption that underlies the classical Maxwell-Boltzmann statistics. It was soon realised that the new Bose-Einstein statistics was applicable to particles with integers spins, and a new quantum statistics (Fermi-Dirac statistics) was needed for particles with half integers spins satisfying Pauli’s exclusion principle. Particles with integers spins are now known as bosons in honour of Bose.\nAn important consequence of Bose-Einstein statistics is that a gas of molecules below a certain temperature will undergo a phase transition to a state where a large fraction of atoms populate the same lowest energy state. Some seventy years were to pass before the pioneering ideas of Bose, developed further by Einstein, were dramatically confirmed in the observation of a new state of matter in a dilute gas of ultra cold alkali atoms - the Bose-Eintein condensate.",
+   "continues_from_previous": false,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "If we reflect a little, the enormous strength of the electromagnetic force compared to gravity is evident in our daily life. When we hold a book in our hand, we are balancing the gravitational force on the book due to the huge mass of the earth by the ‘normal force’ provided by our hand. The latter is nothing but the net electromagnetic force between the charged constituents of our hand and the book, at the surface in contact. If electromagnetic force were not intrinsically so much stronger than gravity, the hand of the strongest man would crumble under the weight of a feather ! Indeed, to be consistent, in that circumstance, we ourselves would crumble under our own weight !",
+   "continues_from_previous": false,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "heading",
+   "text": "1.4.3 Strong Nuclear Force"
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "The strong nuclear force binds protons and neutrons in a nucleus. It is evident that without some attractive force, a nucleus will be unstable due to the electric repulsion between its protons. This attractive force cannot be gravitational since force of gravity is negligible compared to the electric force. A new basic force must, therefore, be invoked. The strong nuclear force is the strongest of all fundamental forces, about 100 times the electromagnetic force in strength. It is charge-independent and acts equally between a proton and a proton, a neutron and a neutron, and a proton and a neutron. Its range is, however, extremely small, of about nuclear dimensions (10⁻¹⁵m). It is responsible for the stability of nuclei. The electron, it must be noted, does not experience this force.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "Recent developments have, however, indicated that protons and neutrons are built out of still more elementary constituents called quarks.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "heading",
+   "text": "1.4.4 Weak Nuclear Force"
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "The weak nuclear force appears only in certain nuclear processes such as the β-decay of a nucleus. In β-decay, the nucleus emits an electron and an uncharged particle called neutrino. The weak nuclear force is not as weak as the gravitational force, but much weaker than the strong nuclear and electromagnetic forces. The range of weak nuclear force is exceedingly small, of the order of 10⁻¹⁶ m.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "heading",
+   "text": "1.4.5 Towards Unification of Forces"
+  },
+  {
+   "n": 10,
+   "kind": "paragraph",
+   "text": "We remarked in section 1.1 that unification is a basic quest in physics. Great advances in physics often amount to unification of different",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "PHYSICAL WORLD",
+  "9",
+  "2022-23"
+ ],
+ "note": "Block n=1 is the portrait photograph inside the Satyendranath Bose box (bbox in original image pixels). Box title 'Satyendranath Bose (1894-1974)' is bold italic, treated as the box's heading so not listed in bold_terms/italic_terms. Printed misprints kept as is: 'integers spins', 'Bose-Eintein condensate'. previous_page_last_block was null although page is 9; page opens with an indented new paragraph so first block judged not a continuation. Reprint stamp on this page is '2022-23'. | retry2: the biography's title and body are two blocks."
+}

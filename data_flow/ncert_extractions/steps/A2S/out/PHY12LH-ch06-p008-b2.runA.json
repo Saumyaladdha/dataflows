@@ -1,0 +1,6 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": ["d", "a", "c", "(i)", "b", "a", "c", "b", "(ii)", "a", "b", "c", "d", "(iii)"],
+  "note": "No caption is printed inside target_box_in_crop; the caption line 'चित्र 6.7' is printed just below the box and is excluded, as is the surrounding example text. Three loops share the figure, so letters repeat: loop (i) has a, b, c, d; loop (ii) has a, b, c; loop (iii) has a, b, c, d. The flat list is in reading order and cannot show which loop a letter belongs to. The grid of × marks is the magnetic field symbol, not listed as labels."
+}

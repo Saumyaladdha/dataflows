@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} &= \\frac{1}{2} L \\left( \\frac{B}{\\mu_0 n} \\right)^2 && \\left( \\text{क्योंकि परिनालिका के लिए, } B = \\mu_0 n I \\right) \\\\ &= \\frac{1}{2} (\\mu_0 n^2 A l) \\left( \\frac{B}{\\mu_0 n} \\right)^2 && [\\text{समीकरण (6.15) से}] \\\\ &= \\frac{1}{2\\mu_0} B^2 A l \\end{aligned}",
+  "number": "",
+  "note": "No equation number is printed for this block; (6.15) is a reference inside the bracketed remark. The prose line at the bottom edge of the target box, \"(b) प्रति एकांक आयतन चुंबकीय ऊर्जा है,\", is page text and not part of the equation, so it is left out of latex. The running header and the equation for u_B below are outside the target box and excluded."
+}

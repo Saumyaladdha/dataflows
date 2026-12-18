@@ -1,0 +1,114 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "उदाहरण 5.5 एक परिनालिका के क्रोड में भरे पदार्थ की आपेक्षिक चुंबकशीलता 400 है। परिनालिका के विद्युतीय रूप से पृथक्कृत फेरों में 2A की धारा प्रवाहित हो रही है। यदि इसकी प्रति 1m लंबाई में फेरों की संख्या 1000 है तो (a) H, (b) M, (c) B एवं (d) चुंबककारी धारा Iₘ की गणना कीजिए।",
+      "continues_from_previous": false,
+      "bold_terms": ["उदाहरण 5.5"],
+      "italic_terms": ["H", "M", "B", "Iₘ"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "हल\n(a) क्षेत्र H क्रोड के पदार्थ पर निर्भर करता है और इसके लिए सूत्र है",
+      "bold_terms": ["हल"],
+      "italic_terms": ["H"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 544, 986, 582],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "(b) चुंबकीय क्षेत्र B के लिए सूत्र है",
+      "bold_terms": [],
+      "italic_terms": ["B"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 621, 1063, 717],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(c) चुंबकन",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 758, 1118, 856],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(d) चुंबकन धारा I_M वह अतिरिक्त धारा है जो क्रोड की अनुपस्थिति में परिनालिका के फेरों में प्रवाहित किए जाने पर इसके अंदर उतना ही क्षेत्र B उत्पन्न करेगी जितना क्रोड की उपस्थिति में होता। अत: B = µᵣ n (I + I_M) लेने पर I = 2 A, B = 1 T हमें प्राप्त होता है",
+      "bold_terms": [],
+      "italic_terms": ["I_M", "B", "µᵣ", "n", "I"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 978, 690, 1018],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "5.5 पदार्थों के चुंबकीय गुण"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "पिछले अनुभाग में वर्णित विचार हमें पदार्थों को प्रतिचुंबकीय, अनुचुंबकीय एवं लोहचुंबकीय श्रेणियों में वर्गीकृत करने में सहायता प्रदान करते हैं। चुंबकीय प्रवृत्ति χ की दृष्टि से देखें तो कोई पदार्थ प्रतिचुंबकीय है यदि इसके लिए χ ऋणात्मक है, अनुचुंबकीय होगा यदि χ धनात्मक एवं अल्प मान वाला है, और लोहचुंबकीय होगा यदि χ धनात्मक एवं अधिक मान वाला है।",
+      "bold_terms": [],
+      "italic_terms": ["χ"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "अधिक मूर्त रूप में सारणी 5.2 पर एक दृष्टि हमें इन पदार्थों का एक अच्छा अनुभव प्रदान करती है। यहाँ ε एक छोटी धन संख्या है जो अनुचुंबकत्व का परिमाण निर्धारित करने के लिए लाई गई है। अब हम इन पदार्थों के बारे में कुछ विस्तार से चर्चा करेंगे।",
+      "bold_terms": [],
+      "italic_terms": ["ε"]
+    },
+    {
+      "n": 13,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [448, 1469, 1450, 1796],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "heading",
+      "text": "5.5.1 प्रतिचुंबकत्व"
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "प्रतिचुंबकीय पदार्थ वह होते हैं जिनमें बाह्य चुंबकीय क्षेत्र में अधिक तीव्रता वाले भाग से कम तीव्रता वाले भाग की ओर जाने की प्रवृत्ति होती है। दूसरे शब्दों में कहें तो चुंबक लोहे जैसी धातुओं को तो अपनी ओर आकर्षित करता है, परंतु यह प्रतिचुंबकीय पदार्थों को विकर्षित करेगा।",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "146",
+    "Reprint 2026-27"
+  ],
+  "note": "The vertical side tab beside the example box repeats 'उदाहरण 5.5'; it is decoration and was left out of blocks (not listed as removed because the same words open block 1). Table bbox (n=13) includes its title bar 'सारणी 5.2'. Unicode has no subscript capital M, so the printed I with subscript M is written I_M in block 8."
+}

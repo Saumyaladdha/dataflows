@@ -58,7 +58,7 @@ import argparse
 import collections
 import json
 import os
-import re
+import hindi_re as re
 import sys
 
 import pymupdf
@@ -86,7 +86,7 @@ def pdf_path(book_id, chapter_num):
     subject = SUBJECT_DIR[book_id[:3]]
     class_dir = "class_%s" % book_id[3:5]
     edition = EDITION_DIR[book_id[5]]
-    base = os.path.join(SOURCE_ROOT, edition, class_dir, subject)
+    base = os.path.join(SOURCE_ROOT, edition, design_lib.medium_dir(book_id), class_dir, subject)
     if not os.path.isdir(base):
         raise SystemExit("no source folder %s (book %s)" % (base, book_id))
     pretty = {"biology": "Bio", "chemistry": "Chem", "physics": "Phy"}[subject]
@@ -407,7 +407,7 @@ def runs_for_lines(lines):
         if li + 1 < len(lines) and pieces:
             tail = pieces[-1]["t"]
             nxt = [t for t in lines[li + 1]["spans"] if t["text"].strip()]
-            if tail.endswith("-") and len(tail) > 1 and tail[-2].isalpha() and nxt \
+            if tail.endswith("-") and len(tail) > 1 and re.alpha(tail[-2]) and nxt \
                     and nxt[0]["text"][:1].islower():
                 pieces[-1]["t"] = tail[:-1]
                 dehyphenated.append(tail)
@@ -423,6 +423,15 @@ def runs_for_lines(lines):
     for r in runs:
         key = (r["b"], r["i"], r["sc"], r["script"], r["color"], r["font"])
         if merged and merged[-1]["_key"] == key:
+            # (...nor a flat SUBSCRIPT's: PHY12O ch06 p025's `M12 = M21` ends in a 5.9pt `21`
+            # the layer flags as no script, the same face as the 9pt `8. When a current ...`
+            # after it; merged at the `21`'s size, the whole of item 8 printed at 5.9pt)
+            _head = merged[-1]["t"].strip()
+            if (not r["sc"] and len(_head) <= 3 and r.get("size") and merged[-1].get("size")
+                    and float(merged[-1]["size"]) < 0.75 * float(r["size"])
+                    and (re.search(r"[A-Za-z]{2,}", r["t"])
+                         or re.fullmatch(r"\s*\d{1,2}\.\s*", r["t"]))):
+                merged[-1]["size"] = r["size"]
             merged[-1]["t"] += r["t"]
             if merged[-1].pop("_bullet_size", False) and _BULLET_ONLY.sub("", r["t"]):
                 merged[-1]["size"] = r["size"]
@@ -552,7 +561,10 @@ def classify(text, runs, bbox, page_w, page_h, body_size,
     yb = y0f < 0.10 or y0f > 0.90
     if re.fullmatch(r"\d{1,3}", text.strip()) and not (
             body_size and size and size < 0.8 * body_size and not yb) and (
-            x0f < 0.16 or x0f > 0.84 or ((x0f < 0.22 or x0f > 0.78) and yb)):
+            x0f < 0.16 or x0f > 0.84 or ((x0f < 0.22 or x0f > 0.78) and yb)) and not (
+            # (the Hindi physics books set every folio at the foot: a graph's tick `10` in the
+            # margin, PHY12LH ch13 p007, took its place and `312` printed over the axis)
+            re.ACTIVE and not yb):
         return "page_number"
     # MEASURED on BIO11L ch01: every running header sits at y0 0.0825-0.0834 and the first body
     # line of the same page starts at 0.1358, so 0.11 separates them with room to spare. The
@@ -587,9 +599,14 @@ def classify(text, runs, bbox, page_w, page_h, body_size,
                                 # (a sentence going on after a raised number: PHY12L ch01 p020's
                                 # footnote ends `... equal to DS/R` / `2, where DS is the area on
                                 # the sphere cut out by the cone.`, the `R²` row its own block)
-                                or re.match(r"\s*\d{1,2}\s*[,;:]\s+[a-z]", text))
+                                or re.match(r"\s*\d{1,2}\s*[,;:]\s+[a-z]", text)
+                                # (or a bracketed turnover in body type: PHY12O ch14 p020's list
+                                # item (iii) ends `(solar cells).` at y 0.92 -- typed a running
+                                # head, the item lost its line and was squeezed onto one)
+                                or (re.match(r"\s*\([a-z]", text) and size <= body_size * 1.05))
     if (y0f < head_f or y0f > foot_f) and not foot_body and len(text) < 60 \
             and not _TABLE_RE.match(text) \
+            and not re.match(r"\s*Example\s+\d+\.\d+\s", text) \
             and not re.match(r"^\s*Table\s*\d+\.\d+\s", text) \
             and not re.match(r"(?i)^fig(ure|\.)\s*\d+\.\d+", text.strip()):
         if size <= body_size * 1.2:
@@ -619,7 +636,7 @@ def classify(text, runs, bbox, page_w, page_h, body_size,
     # NCERT's end-of-chapter headings carry no number -- SUMMARY, EXERCISES, GLOSSARY. They are
     # set at heading size, so size is what identifies them; without this they read as one-word
     # paragraphs and a chapter renders with no visible structure after its last numbered section.
-    if len(text) < 30 and size > body_size * 1.1 and text.strip().isalpha():
+    if len(text) < 30 and size > body_size * 1.1 and re.alpha(text.strip()):
         return "section_heading"
     # A CAPTION NAMES THE FIGURE; A SENTENCE MENTIONS IT. `Figure 1.1 Taxonomic categories
     # showing hierarchial arrangement` is a caption; `Table 1.1 indicates the taxonomic
@@ -627,6 +644,15 @@ def classify(text, runs, bbox, page_w, page_h, body_size,
     # caption turned a paragraph into a figure node with no picture. A caption is short and is
     # not a sentence -- it does not end in a full stop and does not run past a line or two.
     m_cap = re.match(r"^(FIGURE|Figure|Fig\.|TABLE|Table)\s*\d+\.\d+(.*)$", text, re.S)
+    # A HINDI BOOK WRITES `चित्र` IN BOTH, so the word cannot tell them apart, but the type does:
+    # over the 14 chapters of Class 12 every caption's label is bold or coloured (236 of them)
+    # and every citation plain black (64). `चित्र 13.1 में बहुत से नाभिकों के लिए ...` (ch13
+    # p007) was typed a caption, and the column under it was cropped as that figure's picture.
+    if m_cap and re.ACTIVE:
+        _r0 = next((r for r in runs or [] if (r.get("t") or "").strip()), {})
+        if _r0.get("b") or (_r0.get("color") or "#231f20").lower() not in ("#231f20", "#000000"):
+            return "figure_caption"
+        m_cap = None
     if m_cap:
         tail = m_cap.group(2).strip()
         # Long is not prose: Figure 3.1's caption lists every alga it shows (BIO11L ch03 p025,
@@ -862,12 +888,19 @@ def page_decor(page, figure_boxes, ruled_boxes=(), head_bar=False):
         r = d["rect"]
         w, h = r.width, r.height
         fill, stroke = d.get("fill"), (d.get("color") if "s" in (d.get("type") or "") else None)
+        # THE RUNNING HEAD'S SMALL PIECES (Hindi books): the 2pt dark rule closing the grey tab and
+        # the two 9.5pt squares, grey and cyan, beside the book's name -- all under a panel's size.
+        headpiece = bool(re.ACTIVE and fill and not stroke and not d.get("hairline")
+                         and 0.06 * ph < r.y0 and r.y1 < 0.14 * ph
+                         and ((w >= 100 and 1 <= h < 4) or (7 <= w <= 14 and 7 <= h <= 14)))
         # A GRADIENT BAND IS A RUN OF SLIVERS. PHY11's opener sets a cyan-to-white band above
         # and below the chapter title as ~100 filled rectangles ~1.7pt wide, each a shade
         # lighter (PHY11L ch01 p001). Each is far under a panel's 20pt, so every sliver was
         # dropped and the opener printed no bands at all. They are collected here and joined
         # into one band below.
-        if (fill and not stroke and not d.get("hairline") and w < 20 and 2 <= h <= 60
+        if (not headpiece and fill and not stroke and not d.get("hairline") and w < 20 and 2 <= h <= 60
+                # (an example panel's 9pt side bar, its panel only 57pt deep at the page's foot: PHY12LH ch02 p028)
+                and not (re.ACTIVE and 7 <= w and h >= 4 * w)
                 and [it[0] for it in d.get("items") or []] == ["re"]):
             strips.append((r, fill, d.get("seqno")))
             continue
@@ -903,6 +936,7 @@ def page_decor(page, figure_boxes, ruled_boxes=(), head_bar=False):
             if any(f[0] - 2 <= (r.x0 + r.x1) / 2 <= f[2] + 2 and f[1] - 2 <= (r.y0 + r.y1) / 2
                    <= f[3] + 2 for f in ruled_boxes):
                 continue
+        panel = panel or headpiece
         if not (panel or rule):
             continue
         items = [it[0] for it in d.get("items") or []]
@@ -936,7 +970,12 @@ def page_decor(page, figure_boxes, ruled_boxes=(), head_bar=False):
         if items.count("c") > 8 or items.count("l") > 6:
             continue
         frac = (r.x0 / pw, r.y0 / ph, r.x1 / pw, r.y1 / ph)
-        if book_design.is_watermark(frac) or (fill and (d.get("fill_opacity") or 1) < 0.2):
+        # (a COLOURED panel is never the watermark, whatever its place: PHY12O ch01 p003's
+        # `Unification of electricity and magnetism` panel, #c7eafb, sits where the watermark
+        # does and was left out -- the box printed with no panel; the watermark's own 10% mask
+        # is caught by its opacity)
+        if ((book_design.is_watermark(frac) and not (fill and max(fill[:3]) - min(fill[:3]) > 0.08))
+                or (fill and (d.get("fill_opacity") or 1) < 0.2)):
             continue
         if fill and min(fill) > 0.97 and w * h > 0.6 * pw * ph:
             continue                      # the white ground
@@ -952,11 +991,13 @@ def page_decor(page, figure_boxes, ruled_boxes=(), head_bar=False):
         # bar runs the panel's height, 72% of it beside Fig. 3.19, and printed as a stub beside
         # the figure only)
         _in_frac = 0.95 if (4 <= w < 20 and h >= 100) else 0.7
-        if any(f[0] <= cx <= f[2] and f[1] <= cy <= f[3] and w * h < 0.7 * (f[2] - f[0]) * (f[3] - f[1])
+        if not headpiece and any(f[0] <= cx <= f[2] and f[1] <= cy <= f[3] and w * h < 0.7 * (f[2] - f[0]) * (f[3] - f[1])
                and (min(r.y1, f[3]) - max(r.y0, f[1])) >= _in_frac * h
                for f in figure_boxes_here):
             continue
-        if fill and panel and not _fill_shows(page, r, fill, _pix):
+        # (the Hindi opener's middle band is covered but for the 9pt strip along its foot)
+        if fill and panel and not (re.ACTIVE and w > 0.95 * pw and h > 100
+                                   ) and not _fill_shows(page, r, fill, _pix):
             _pix.setdefault("hidden", []).append(r)
             continue                      # painted, then covered: the book never shows it
         # ...and so is the OUTLINE drawn round it as a separate path, which the colour test
@@ -971,6 +1012,12 @@ def page_decor(page, figure_boxes, ruled_boxes=(), head_bar=False):
             c0 = next(it for it in d["items"] if it[0] == "c")
             radius = round(min(abs(c0[1].x - c0[4].x), abs(c0[1].y - c0[4].y)) or
                            max(abs(c0[1].x - c0[4].x), abs(c0[1].y - c0[4].y)), 1)
+            # (a corner drawn in two arcs: PHY12LH ch08 p005's box of Maxwell's equations)
+            if re.ACTIVE and sum(i_[0] == "c" for i_ in d["items"]) == 8:
+                flat = [min(i_[1].x, i_[2].x) - r.x0 for i_ in d["items"]
+                        if i_[0] == "l" and abs(i_[1].y - i_[2].y) < .1 and abs(i_[1].x - i_[2].x) > .5 * r.width]
+                if flat and 0 < min(flat) < .2 * r.width:
+                    radius = round(min(flat), 1)
         out.append({"z": d.get("seqno"), "kind": "rule" if rule and not panel else "panel",
                     "bbox_pt": [round(r.x0, 2), round(r.y0, 2), round(r.x1, 2), round(r.y1, 2)],
                     "fill": _hex(fill) if fill else None,
@@ -1203,6 +1250,13 @@ def vector_figures(page, text_boxes, page_w, page_h, min_frac=0.025):
         # path covering a third of the page; a drawing is made of many small ones.
         frac = (r.x0 / page_w, r.y0 / page_h, r.x1 / page_w, r.y1 / page_h)
         if design_lib.is_watermark(frac) or r.width * r.height > 0.30 * page_w * page_h:
+            continue
+        # A PANEL OR ITS FRAME -- a shape round a block of running text -- is no artwork:
+        # PHY11O ch06 p009's Example 6.7 box (fill and frame) stands just over Fig. 6.6, was
+        # clustered into the figure, and the example lost its box (its lines were striped blue)
+        if r.width > 60 and any(tb[0] >= r.x0 - 2 and tb[2] <= r.x1 + 2 and tb[1] >= r.y0 - 2
+                                and tb[3] <= r.y1 + 2 and (tb[2] - tb[0]) > 0.4 * r.width
+                                and (tb[3] - tb[1]) > 20 for tb in text_boxes):
             continue
         rects.append((r.x0, r.y0, r.x1, r.y1))
     if len(rects) < 3:
@@ -1449,7 +1503,11 @@ def _drop_hidden_text(page, raw):
     opaque = set()
     try:
         for dr in page.get_drawings():
-            if dr.get("fill") is not None and (dr.get("fill_opacity") or 1.0) >= 0.99:
+            # (a WHITE fill only: a tint painted after its text is blended over it in print --
+            # PHY11O ch05 p009's Newton box paints its pale blue after its title `Isaac Newton
+            # (1642 - 1727)`, which the book shows; dropped, the title ran into the paragraph)
+            if (dr.get("fill") is not None and (dr.get("fill_opacity") or 1.0) >= 0.99
+                    and min(dr["fill"]) >= 0.95):
                 opaque.add(dr.get("seqno"))
     except Exception:
         pass
@@ -1469,20 +1527,27 @@ def _drop_hidden_text(page, raw):
             ov = (max(0.0, min(b[2], r[2]) - max(b[0], r[0]))
                   * max(0.0, min(b[3], r[3]) - max(b[1], r[1])))
             if ov >= 0.9 * area:
-                hidden.append(b)
+                hidden.append((b, tuple(round(c * 255) for c in t["color"][:3])))
                 break
     if not hidden:
         return
 
-    def gone(sb):
+    # (only a span IN THE HIDDEN TEXT'S OWN INK: a hidden copy and the visible text can share
+    # a box -- PHY11O ch05 p009's Newton title -- and the visible one went with the copy)
+    def gone(s):
+        sb = s["bbox"]
+        c = s.get("color") or 0
+        ink = ((c >> 16) & 255, (c >> 8) & 255, c & 255)
         a = max((sb[2] - sb[0]) * (sb[3] - sb[1]), 1e-6)
         return any((max(0.0, min(sb[2], h[2]) - max(sb[0], h[0]))
-                    * max(0.0, min(sb[3], h[3]) - max(sb[1], h[1]))) >= 0.8 * a for h in hidden)
+                    * max(0.0, min(sb[3], h[3]) - max(sb[1], h[1]))) >= 0.8 * a
+                   and max(abs(ink[i] - hc[i]) for i in range(3)) <= 24
+                   for h, hc in hidden)
     for b in raw.get("blocks") or []:
         if b.get("type") != 0:
             continue
         for ln in b.get("lines") or []:
-            ln["spans"] = [s for s in ln.get("spans") or [] if not gone(s["bbox"])]
+            ln["spans"] = [s for s in ln.get("spans") or [] if not gone(s)]
         b["lines"] = [ln for ln in b.get("lines") or [] if ln["spans"]]
     raw["blocks"] = [b for b in raw["blocks"] if b.get("type") != 0 or b.get("lines")]
 
@@ -1801,6 +1866,12 @@ def _split_caption_from_prose(blocks):
                 break
             if not all_colour(l):
                 break
+        # ...and, whatever the inks, at a line that OPENS AN ANSWER OR AN EXAMPLE: PHY11O ch02
+        # p004's `Fig. 2.3` came with Example 2.2's `Answer We have, parallax angle θ = 40°` as
+        # one block, and the answer printed blue and italic in the caption's narrow box
+        if cut is None:
+            cut = next((k for k, l in enumerate(lines) if k >= 1 and re.match(
+                r"\s*(?:Answer|Solution|Example\s+\d)\b", _line_text(l))), None)
         if cut is None:
             out.append(b)
             continue
@@ -2103,8 +2174,8 @@ def _drop_overlap_copies(blocks, tol=1.0):
             def whole_words(j):
                 head = t[:j].rstrip()
                 return (len(head) >= 3 and ot.endswith(head)
-                        and (len(ot) == len(head) or not ot[-len(head) - 1].isalnum())
-                        and (j == len(t) or not t[j - 1].isalnum() or not t[j].isalnum()))
+                        and (len(ot) == len(head) or not re.alnum(ot[-len(head) - 1]))
+                        and (j == len(t) or not re.alnum(t[j - 1]) or not re.alnum(t[j])))
             k = max((j for j in range(3, len(t) + 1) if whole_words(j)), default=0)
             if not k:
                 continue
@@ -2181,7 +2252,7 @@ def _split_marker_lines(blocks):
         # as the arrow it draws, like the layer's own `⊳` markers: a bare `u` read as a word
         # (the Example's arrow `u` points RIGHT, ▶; the layer's own `⊳` is the answer's closing
         # mark, drawn pointing left -- kept apart so each prints as the book draws it)
-        return dict(m, spans=[dict(s, text=("▶" if (s.get("text") or "").strip() == "u" else "⊳")
+        return dict(m, spans=[dict(s, text=("▶" if (s.get("text") or "").strip() in ("u", "▶") else "⊳")
                                    if (s.get("text") or "").strip() else s.get("text"))
                               for s in m.get("spans") or []])
     def lead_split(l):
@@ -2190,8 +2261,31 @@ def _split_marker_lines(blocks):
         # printed nowhere, and the line's box began at the glyph, where `Example` was then set.
         # The span becomes a line of its own (a marker below) and the text line starts after it.
         sp = l.get("spans") or []
+        # ...and a marker that CLOSES one (PHY11O ch02 p010: `... clock 2 is to be preferred to
+        # clock 1.` then the old book's private-use arrow U+F074, padded with U+F020): split off
+        # as a line of its own at the glyph's box -- `_pua` below reads it as the closing mark
+        _pu = lambda s: re.sub(r"[\s]", "", s.get("text") or "")
+        j = max((i for i, s in enumerate(sp) if _pu(s)), default=None)
+        if (j is not None and j > 0 and _pu(sp[j]).endswith(("", ""))
+                and re.match(r"TT[0-9A-Fa-f]+[Tt]00$", sp[j].get("font") or "")
+                and any(_pu(s) for s in sp[:j]) and len(sp[j].get("chars") or []) == 0):
+            glyph = dict(sp[j], text="")
+            # the glyph's own box: the span's right end, one em wide
+            gb = sp[j]["bbox"]
+            em = max(gb[3] - gb[1], 6.0)
+            glyph["bbox"] = (gb[2] - em * 0.8, gb[1], gb[2], gb[3])
+            keep = [s for s in sp[:j] if _pu(s) or not re.search("", s.get("text") or "")]
+            last = max((s for s in keep if _pu(s)), key=lambda s: s["bbox"][2])
+            return ([dict(l, spans=keep, bbox=(l["bbox"][0], l["bbox"][1], last["bbox"][2], l["bbox"][3])),
+                     dict(l, spans=[glyph], bbox=tuple(glyph["bbox"]))])
         k = next((i for i, s in enumerate(sp) if (s.get("text") or "").strip()), None)
-        if (k is None or not _SYMBOL_FONT.search(sp[k].get("font") or "")
+        # (...and the old book's arrow, a `u` in an unnamed subset face, opening the label's own
+        # line: PHY11O ch10-ch15 set `u Example 15.3 A steel wire ...` as one line, so the ▶ never
+        # printed and the label lost its bold italic)
+        _old_u = (k is not None and (sp[k].get("text") or "").strip() == "u"
+                  and re.match(r"TT[0-9A-Fa-f]+[Tt]00$", sp[k].get("font") or "")
+                  and re.match(r"\s*Example\b", "".join(s.get("text") or "" for s in sp[k + 1:])))
+        if (k is None or not (_SYMBOL_FONT.search(sp[k].get("font") or "") or _old_u)
                 or not any((s.get("text") or "").strip() for s in sp[k + 1:])):
             return [l]
         rest = [s for s in sp[k + 1:]]
@@ -2213,9 +2307,25 @@ def _split_marker_lines(blocks):
                      and any((s.get("text") or "").strip() for s in l.get("spans") or []))
                  # ...and the old book's same arrow: a lone `u` in an unnamed subset face
                  # (`TT320T00`, PHY11O ch09) came out as a paragraph saying "u"
-                 or (_line_text(l).strip() == "u"
-                     and all(re.match(r"TT[0-9A-F]+T00$", s.get("font") or "")
+                 or (_line_text(l).strip() in ("u", "", "")
+                     and all(re.match(r"TT[0-9A-Fa-f]+[Tt]00$", s.get("font") or "")
                              for s in l.get("spans") or [] if (s.get("text") or "").strip()))]
+        # (the old book's arrow as a private-use glyph, U+F074, in PHY11O ch02: ONE glyph for
+        # both marks -- the opening one stands alone before `Example`, the closing one after the
+        # answer's last words on its row, so its direction is read from where it stands)
+        def _pua(m):
+            if _line_text(m).strip() not in ("", ""):
+                return m
+            mb = m["bbox"]
+            cy = (mb[1] + mb[3]) / 2
+            before = any(l is not m and abs((l["bbox"][1] + l["bbox"][3]) / 2 - cy) < 4
+                         and l["bbox"][2] <= mb[0] + 1 for l in lines)
+            return dict(m, spans=[dict(sp, text=("⊳" if before else "▶"))
+                                  if (sp.get("text") or "").strip() else sp
+                                  for sp in m.get("spans") or []])
+        _new = {id(m): _pua(m) for m in marks}
+        lines = [_new.get(id(l), l) for l in lines]
+        marks = [_new[id(m)] for m in marks]
         if not marks:
             out.append(b)
             continue
@@ -2226,9 +2336,17 @@ def _split_marker_lines(blocks):
         def box(ls):
             return (min(l["bbox"][0] for l in ls), min(l["bbox"][1] for l in ls),
                     max(l["bbox"][2] for l in ls), max(l["bbox"][3] for l in ls))
-        out.append(dict(b, lines=rest, bbox=box(rest)))
-        for m in marks:
+        # (a marker OPENING the block's first line goes before it: after it, it stood between
+        # PHY11O ch15's `Example 15.1 Given below are some` and `examples of wave motion ...`,
+        # and the label's line was left a block of its own)
+        r0 = box(rest)
+        lead = [m for m in marks if m["bbox"][2] <= r0[0] + 1 and m["bbox"][1] <= r0[1] + 3]
+        for m in lead:
             out.append(dict(b, lines=[as_arrow(m)], bbox=tuple(m["bbox"])))
+        out.append(dict(b, lines=rest, bbox=r0))
+        for m in marks:
+            if not any(m is x for x in lead):
+                out.append(dict(b, lines=[as_arrow(m)], bbox=tuple(m["bbox"])))
     return out
 
 
@@ -2829,16 +2947,45 @@ def extract(book_id, chapter_num):
                     if not ltext:
                         continue
                     if re.match(r"^\d+\.\d+(\s|$)", ltext) or cur is None:
-                        cur = {"box": list(lbox), "parts": [ltext]}
+                        cur = {"box": list(lbox), "parts": [ltext], "rl": [(list(lbox), ltext)]}
                         entries.append(cur)
                     else:
                         cur["parts"].append(ltext)
+                        cur["rl"].append((list(lbox), ltext))
                         cur["box"][0] = min(cur["box"][0], lbox[0])
                         cur["box"][1] = min(cur["box"][1], lbox[1])
                         cur["box"][2] = max(cur["box"][2], lbox[2])
                         cur["box"][3] = max(cur["box"][3], lbox[3])
+                def _rail_rows(rl):
+                    rws = []
+                    for lb_, lt_ in sorted(rl or [], key=lambda x: ((x[0][1] + x[0][3]) / 2, x[0][0])):
+                        mid_ = (lb_[1] + lb_[3]) / 2
+                        if rws and abs(mid_ - rws[-1]["mid"]) <= 4.0:
+                            rws[-1]["text"] += " " + lt_.strip()
+                            rws[-1]["bbox_pt"] = [min(rws[-1]["bbox_pt"][0], lb_[0]), min(rws[-1]["bbox_pt"][1], lb_[1]),
+                                                  max(rws[-1]["bbox_pt"][2], lb_[2]), max(rws[-1]["bbox_pt"][3], lb_[3])]
+                        else:
+                            rws.append({"mid": mid_, "text": lt_.strip(), "bbox_pt": list(lb_)})
+                    return [{"bbox_pt": [round(v, 1) for v in r_["bbox_pt"]], "text": r_["text"]} for r_ in rws]
+
+                # (the TITLE'S HANG, measured from the number's piece to the title's: PHY11O ch11's
+                # numbers at x 90, titles at 123 -- 33pt, where the 2.55em fallback set 23 and
+                # `11.10` ran into its title)
+                def _rail_hang(rl):
+                    nx = [lb_[0] for lb_, lt_ in rl or [] if re.fullmatch(r"\d+\.\d+", (lt_ or "").strip())]
+                    tx = [lb_[0] for lb_, lt_ in rl or [] if not re.match(r"\d+\.\d+", (lt_ or "").strip())]
+                    if nx and tx and min(tx) > min(nx) + 4:
+                        return round(min(tx) - min(nx), 1)
+                    return None
                 if len(entries) <= 1:
                     el["role"] = "contents_entry"
+                    if entries and entries[0].get("rl"):
+                        _rr = _rail_rows(entries[0]["rl"])
+                        if len(_rr) >= 2 and not el.get("line_boxes_pt"):
+                            el["line_boxes_pt"] = _rr
+                        _h = _rail_hang(entries[0]["rl"])
+                        if _h:
+                            el["rail_indent_pt"] = _h
                     contents_out.append(el)
                     continue
                 # A rail recognised by its text (not a `side_note`) sets its numbers bold and its
@@ -2854,9 +3001,14 @@ def extract(book_id, chapter_num):
                         num_b = bool(nums[0].get("b"))
                 for ent in entries:
                     box = [round(v, 1) for v in ent["box"]]
+                    # (its PRINTED ROWS, a number and its title's first line one row: the render
+                    # keeps the book's breaks -- PHY11O ch08's `8.6 Acceleration due to / gravity
+                    # below and above / the surface of earth` broke `grav- / ity` when reflowed)
                     contents_out.append({
                         "role": "contents_entry", "bbox_pt": box,
                         "_x0": box[0], "_x1": box[2],
+                        "line_boxes_pt": _rail_rows(ent.get("rl")),
+                        **({"rail_indent_pt": _rail_hang(ent.get("rl"))} if _rail_hang(ent.get("rl")) else {}),
                         "runs": [dict(base, t=" ".join(ent["parts"]))] if base else [],
                         "text": " ".join(ent["parts"]),
                         **({"num_b": num_b} if num_b is not None else {}),
@@ -2948,6 +3100,7 @@ def extract(book_id, chapter_num):
         # reading order: side column first, then body, top to bottom
         order = {"side": 0, "full": 1, "body": 1}
         elements.sort(key=lambda e: (order.get(e["column"], 1), e["bbox"][1]))
+        _panel_runs_together(elements)
 
         imprint = next((e["text"] for e in elements if e["role"] == "reprint_line"), None)
         # THE PAGE'S OWN DECORATION, measured: panels, bands, boxes, tints and borders, in the
@@ -2995,6 +3148,39 @@ def extract(book_id, chapter_num):
             "sheet_pt": list(design.trim_pt) if design else None,
             "produced_by": "scripts/extract_ncert_layout.py (PDF text layer)",
             "pages": pages}
+
+
+def _panel_runs_together(elements, gap_pt=6.0):
+    """A panel's text kept in one run of the reading order, top to bottom.
+
+    The column sort reads the side column first. A full-width tinted panel at the foot of a
+    page whose later paragraphs run wider than its first (wrapping round a picture, then out to
+    the page edge) has its first paragraphs filed under `body` and the rest under `side` --
+    PHY11O ch15 p008's `Propagation of a pulse on a rope`: `Take a stick ...` and `This is also
+    ...` were read BEFORE the right column, A2's one box block was matched onto the wrong
+    pieces, and the box's last paragraph joined the next page's prose with the box's tint.
+    An element sharing a panel fill with the one printed directly above it (within `gap_pt`,
+    overlapping across) follows that one."""
+    filled = [e for e in elements if e.get("fill") and e.get("bbox_pt")]
+    for e in sorted(filled, key=lambda e: e["bbox_pt"][1]):
+        x0, y0, x1, _ = e["bbox_pt"]
+        above = [a for a in filled if a is not e and a.get("fill") == e.get("fill")
+                 and 0 <= y0 - a["bbox_pt"][3] <= gap_pt
+                 and min(x1, a["bbox_pt"][2]) - max(x0, a["bbox_pt"][0]) > 0]
+        if not above:
+            continue
+        a = max(above, key=lambda a: a["bbox_pt"][3])
+        # (only a panel the column sort SPLIT: within one column the top-to-bottom order stands --
+        # PHY11O ch06 p018's Example panel, moved past the right column's `Fig. 6.10 ...` beside
+        # it, was matched to A2's blocks wrongly and printed squeezed into its first lines)
+        # (...unless the one above was itself moved past it)
+        i, j = elements.index(e), elements.index(a)
+        if e.get("column") == a.get("column") and j < i:
+            continue
+        if i == j + 1 or i > j and all(o.get("fill") == e.get("fill") for o in elements[j + 1:i]):
+            continue
+        elements.remove(e)
+        elements.insert(elements.index(a) + 1, e)
 
 
 def _repeated_heads_are_running_heads(pages):
@@ -3221,6 +3407,35 @@ def _absorb_figure_labels(elements, page_w, page_h, pad=14.0, body_size=None):
                 if eb_[1] < 0.13 * page_h and (float(e.get("size_rel") or 1.0) >= 1.5
                                                or (body_size and big_ >= 1.5 * body_size)):
                     continue
+                # (nor text ABOVE OR BELOW the artwork that does not stand over it across: PHY11O
+                # ch05 p009's box title `Isaac Newton (1642 - 1727)` is set above the box's text,
+                # left of the portrait and just over its top; taken as the portrait's label, the
+                # box lost its title)
+                ab_ = art[id(fig)]
+                if ((eb_[3] <= ab_[1] + 1 or eb_[1] >= ab_[3] - 1)
+                        and min(eb_[2], ab_[2]) - max(eb_[0], ab_[0]) <= 0):
+                    continue
+                # ...and a BOLD TITLE in a "figure" that is really a PANEL -- a box holding
+                # running prose: the Newton box (portrait and tint) came as one figure across the
+                # whole box, its title inside it
+                _runs = [r for r in e.get("runs") or [] if (r.get("t") or "").strip()]
+                if (_runs and all(r.get("b") for r in _runs)
+                        and len(re.findall(r"[A-Za-z]{3,}", e.get("text") or "")) >= 2
+                        and any(o is not e and len(o.get("text") or "") > 200
+                                and o.get("bbox_pt") and o["bbox_pt"][0] >= fb[0] - 2
+                                and o["bbox_pt"][2] <= fb[2] + 2 and o["bbox_pt"][1] >= fb[1] - 2
+                                and o["bbox_pt"][3] <= fb[3] + 2 for o in elements)):
+                    continue
+                # ...nor a BIOGRAPHY'S TITLE beside its portrait -- a bold name and life span:
+                # PHY11O ch13 p003's `John Dalton (1766–1844)` and `Amedeo Avogadro (1776–1856)`
+                # were taken as the Dalton portrait's labels, the "figure" grew across the panel's
+                # text, and the portrait was lost with both titles
+                # (any era: PHY11O ch10 p007's `Archimedes (287–212 B.C.)`, ch09's `Robert Hooke
+                # (1635 – 1703 A.D.)`)
+                if (_runs and all(r.get("b") for r in _runs)
+                        and re.search(r"\(\s*\d{3,4}\s*[–—-]\s*\d{2,4}\s*(?:[AB]\.?\s*[DC]\.?)?\s*\)",
+                                      e.get("text") or "")):
+                    continue
                 txt = (e.get("text") or "").strip()
                 # Only SHORT text is a label. A paragraph that happens to sit beside a marginal
                 # figure is still a paragraph, and swallowing it would delete real prose.
@@ -3364,6 +3579,17 @@ def _trim_figures_from_text(figs, elements):
             fb, tb = fig["bbox_pt"], e["bbox_pt"]
             if not _overlaps(tb, fb, _CROP_PAD):
                 continue
+            # ...by the LINES that reach in, not the paragraph's box: a paragraph set round a
+            # portrait has its box's corner over the art and no line there -- PHY11O ch13 p003's
+            # Avogadro text starts right of John Dalton's portrait and runs full width under it,
+            # and its box cut the portrait's lower third off (Dalton's text, Avogadro's top)
+            lns = [b for b, t in e.get("_lines") or [] if (t or "").strip()]
+            if lns:
+                hits = [b for b in lns if _overlaps(b, fb, _CROP_PAD)]
+                if not hits:
+                    continue
+                tb = [min(b[0] for b in hits), min(b[1] for b in hits),
+                      max(b[2] for b in hits), max(b[3] for b in hits)]
             # The side to give way on: the one that loses the least artwork.
             cut = {"top": tb[3] + _CROP_PAD + 0.5 - fb[1],
                    "bottom": fb[3] - (tb[1] - _CROP_PAD - 0.5),
@@ -3466,6 +3692,12 @@ def _cell_grid(members, page_w, page_h):
             "col_x_pt": [round(x, 1) for x in col_x]}
 
 
+def _cites_table(t):
+    """`सारणी 8.1 में विभिन्न प्रकार की ...` (PHY12LH ch08 p011): a sentence about the table."""
+    return bool(re.ACTIVE and re.match(
+        r"\s*सारणी\s*\d+\.\d+\s*(?:\([a-z]\)\s*)?(?:में|से|के|की|का|को|पर|तथा|एवं|और|द्वारा|देखिए|,)(?=\s|$)", t or ""))
+
+
 def _is_table_caption_nocolon(el):
     """Physics prints `Table 1.1 SI Base Quantities and Units*` -- no colon, so `_TABLE_RE`
     (`TABLE n.m` or `Table n.m:`) never matched, the caption typed as a figure caption, Table 1.1's
@@ -3473,7 +3705,7 @@ def _is_table_caption_nocolon(el):
     grid (PHY11L-ch01, 2026-10-28). A caption, not a sentence: typed a caption, the title opens
     with a capital, short, and not ending in a full stop -- `Table 1.1 indicates the ...` is prose."""
     t = (el.get("text") or "").strip()
-    return (el.get("role") == "figure_caption" and len(t) < 140 and not t.endswith(".")
+    return (el.get("role") == "figure_caption" and not _cites_table(t) and len(t) < 140 and not t.endswith(".")
             and bool(re.match(r"^Table\s*\d+\.\d+\s+[A-Z(]", t)))
 
 
@@ -3490,7 +3722,8 @@ def _mark_tables(elements, page_w, page_h, nocolon=False):
     inside the table's own column band, stopping at the next heading or a gap wider than two
     lines.
     """
-    idx = [i for i, e in enumerate(elements) if _TABLE_RE.match(e.get("text") or "")
+    idx = [i for i, e in enumerate(elements) if (_TABLE_RE.match(e.get("text") or "")
+                                                and not _cites_table(e.get("text")))
            or (nocolon and _is_table_caption_nocolon(e))]
     if not idx:
         return elements
@@ -3744,7 +3977,7 @@ def main():
     ap.add_argument("chapter", help="e.g. BIO11L-ch01")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
-    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", a.chapter)
+    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO]H?)-ch(\d+)", a.chapter)
     if not m:
         raise SystemExit("chapter must look like BIO11L-ch01")
     book, num = m.group(1), int(m.group(2))

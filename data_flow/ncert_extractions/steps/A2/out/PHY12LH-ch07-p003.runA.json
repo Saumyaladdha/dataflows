@@ -1,0 +1,228 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "जानते हैं जूल i²R द्वारा व्यक्त होता है और i² (जो सदैव धनात्मक ही होता है चाहे i धनात्मक हो या ऋणात्मक) पर निर्भर करता है, न कि i पर। अत: जब किसी प्रतिरोधक से ac धारा प्रवाहित होती है तो जूल तापन एवं वैद्युत ऊर्जा का क्षय होता है।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": [
+        "i",
+        "R"
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "प्रतिरोधकता के क्षयित होने वाली तात्क्षणिक शक्ति होती है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        715,
+        492,
+        1455,
+        545
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "एक समय चक्र में p का माध्य मान है *",
+      "bold_terms": [],
+      "italic_terms": [
+        "p"
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        715,
+        588,
+        1455,
+        641
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "जहाँ किसी अक्षर के ऊपर लगी रेखा (यहाँ p) उसका माध्य मान निर्दिष्ट करती है एवं <......> यह सूचित करता है कि कोष्ठक के अंदर की राशि का माध्य लिया गया है। चूँकि i²ₘ एवं R नियत राशियाँ हैं",
+      "bold_terms": [],
+      "italic_terms": [
+        "p",
+        "i²ₘ",
+        "R"
+      ]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        715,
+        763,
+        1455,
+        816
+      ],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "त्रिकोणमितीय सर्वसमिका sin² ωt = (1/2) (1– cos 2ωt ), का उपयोग करने पर < sin² ωt > = (1/2) (1– < cos 2ωt >) और चूँकि < cos2ωt > = 0**, इसीलिए",
+      "bold_terms": [],
+      "italic_terms": [
+        "ω",
+        "t"
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        715,
+        946,
+        940,
+        1022
+      ],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "अत:,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        715,
+        1080,
+        1455,
+        1156
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "ac शक्ति को उसी रूप में व्यक्त करने के लिए जिसमें dc शक्ति (P = i²R) को व्यक्त किया जाता है धारा के एक विशिष्ट मान का उपयोग किया जाता है जिसे वर्ग माध्य मूल (rms) अथवा प्रभावी (effective) धारा (चित्र 7.3) कहते हैं और इसे Iᵣₘₛ अथवा I द्वारा निर्दिष्ट किया जाता है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "P",
+        "i",
+        "R",
+        "वर्ग माध्य मूल",
+        "Iᵣₘₛ",
+        "I"
+      ]
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        752,
+        1402,
+        1168,
+        1735
+      ],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "चित्र 7.3 rms धारा I, शिखरधारा iₘ से सूत्र I = iₘ/√2 = 0.707 iₘ द्वारा संबंधित है।",
+      "bold_terms": [
+        "चित्र 7.3"
+      ],
+      "italic_terms": [
+        "I",
+        "iₘ"
+      ]
+    },
+    {
+      "n": 15,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        246,
+        339,
+        593,
+        711
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "box",
+      "text": "जॉर्ज वेस्टिंगहाउस (1846 – 1914)\nदिष्टधारा की तुलना में प्रत्यावर्ती धारा के प्रमुख पक्षधर। अत: दिष्टधारा के समर्थक थॉमस अल्वा एडीसन से उनका सीधा संघर्ष हुआ। वेस्टिंगहाउस का पूर्ण विश्वास था कि प्रत्यावर्ती धारा प्रौद्योगिकी के हाथ में ही वैद्युतीय भविष्य की कुंजी है। उन्होंने अपने नाम वाली प्रसिद्ध कम्पनी की स्थापना की और निकोला टेस्ला एवं अन्य आविष्कारकों को प्रत्यावर्ती धारा मोटरों एवं उच्च वोल्टता पर विद्युत धारा के संप्रेषण संबंधी उपकरणों के विकास के लिए नियुक्त किया, जिससे बड़े पैमाने पर प्रकाश प्राप्त करने का मार्ग खुला।",
+      "bold_terms": [
+        "जॉर्ज वेस्टिंगहाउस (1846 – 1914)"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "* किसी फलन F (t) का समयावधि T में माध्यमान ज्ञात करने के लिए सूत्र है",
+      "bold_terms": [],
+      "italic_terms": [
+        "F",
+        "t",
+        "T"
+      ]
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        1230,
+        1850,
+        1455,
+        1928
+      ],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "**",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        496,
+        1962,
+        1350,
+        2046
+      ],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "176",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "Main text column is listed first because the page opens mid-sentence there; the left margin biography (portrait n=15, box n=16) follows Figure 7.3, then the two footnotes (n=17 '*' sentence, whose formula printed at the end of the same row is the equation block n=18; n=19 is the '**' marker printed on the same row left of its formula, n=20). The vertical side strip beside the box repeats the box title 'जॉर्ज वेस्टिंगहाउस (1846 – 1914)'; it is decoration and is not transcribed a second time, and is not listed as removed because the same words stand as the title of block 16. The (7 .4) equation number is printed with a space. The footer stamp on this page reads 'Reprint 2026-27', not '2024-25'."
+}

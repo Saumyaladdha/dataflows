@@ -1,0 +1,144 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "j द्वारा निर्दिष्ट किया जाता है। धारा घनत्व का SI मात्रक A/m² है। इसके अतिरिक्त यदि एकसमान विद्युत क्षेत्र E के किसी चालक की लंबाई l है तो इस चालक के सिरों के बीच विभवांतर का परिणाम El होता है। इसका उपयोग करने पर समीकरण (3.10) को इस प्रकार व्यक्त करते हैं",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["j", "E", "l", "El"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [230, 415, 375, 455],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "अथवा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [256, 462, 1132, 502],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "E तथा j के परिमाण के लिए उपरोक्त समीकरण को अवश्य ही सदिश रूप में व्यक्त किया जा सकता है। धारा घनत्व (जिसे हमने धारा के अभिलंबवत प्रति एकांक क्षेत्रफल के रूप में परिभाषित किया है) भी E की ओर निर्दिष्ट है और j (≡ jE/E) एक सदिश भी है। इस प्रकार समीकरण (3.11) को इस प्रकार से व्यक्त करते हैं",
+      "bold_terms": [],
+      "italic_terms": ["j", "E"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [230, 690, 1132, 732],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "अथवा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [256, 748, 1132, 790],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "जहाँ σ =1/ρ को चालकता कहते हैं। ओम के नियम को प्राय: समीकरण (3.3) के अलावा समीकरण (3.13) द्वारा भी समतुल्य रूप में व्यक्त किया जाता है। अगले अनुच्छेद में हम ओम के नियम के उद्गम को इस रूप में समझने का प्रयास करेंगे जैसे कि यह इलेक्ट्रॉनों के अपवाह के अभिलक्षणों से उत्पन्न हुआ है।",
+      "bold_terms": [],
+      "italic_terms": ["σ", "ρ", "चालकता"]
+    },
+    {
+      "n": 10,
+      "kind": "heading",
+      "text": "3.5 इलेक्ट्रॉन का अपवाह एवं प्रतिरोधकता का उद्गम"
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "हमने पहले देखा है कि जब कोई इलेक्ट्रॉन किसी भारी आयन से संघट्ट करता है तो संघट्ट के बाद उसी चाल से चलता है लेकिन इसकी दिशा यादृच्छिक हो जाती है। यदि हम सभी इलेक्ट्रॉनों पर विचार करें तो उनका औसत वेग शून्य होगा, क्योंकि उनकी दिशाएँ यादृच्छिक हैं। इस प्रकार यदि iᵗʰ इलेक्टॉन (i = 1, 2, 3, ... N) का वेग किसी दिए समय में vᵢ हो तो",
+      "bold_terms": [],
+      "italic_terms": ["i"]
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1318, 905, 1408],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "अब ऐसी स्थिति पर विचार करें जब यह चालक किसी विद्युत क्षेत्र में उपस्थित है। इस क्षेत्र के कारण इलेक्ट्रॉन में त्वरण उत्पन्न होगा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1524, 905, 1606],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "जहाँ –e इलेक्ट्रॉन का आवेश तथा m इसका द्रव्यमान है। दिए गए समय t में iᵗʰ इलेक्ट्रॉन पर पुन: विचार करें। यह इलेक्ट्रॉन t के कुछ समय पहले अंतिम बार संघट्ट करेगा और मान लीजिए, tᵢ इसके अंतिम संघट्ट के बाद व्यतीत समय है। यदि vᵢ अंतिम संघट्ट के तुरंत पश्चात का वेग था तब समय t पर इसका वेग",
+      "bold_terms": [],
+      "italic_terms": ["e", "m", "t", "i", "tᵢ", "vᵢ"]
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1840, 905, 1916],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "चूँकि अपने अंतिम संघट्ट से आरंभ करने के पश्चात यह इलेक्ट्रॉन किसी समय अंतराल tᵢ के लिए समीकरण (3.15) द्वारा दिए गए त्वरण के साथ त्वरित हुआ था। सभी इलेक्ट्रॉनों का समय t पर औसत वेग सभी Vᵢ का औसत है।",
+      "bold_terms": [],
+      "italic_terms": ["tᵢ", "t"]
+    },
+    {
+      "n": 18,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [928, 1220, 1446, 1698],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "figure_caption",
+      "text": "चित्र 3.3 किसी बिंदु A से दूसरे बिंदु B तक बारम्बार संघट्टों के द्वारा इलेक्ट्रॉन की गति तथा संघट्टों के बीच रैखिक गति का आरेखीय चित्रण (सतत रेखाएँ)। यदि दर्शाए अनुसार कोई विद्युत क्षेत्र लगाया जाता है तो इलेक्ट्रॉन B' पर रुक जाता है (बिंदुकृत रेखाएँ)। विद्युत क्षेत्र के विपरीत दिशा में मामूली अपवाह दिखलाई दे रहा है।",
+      "bold_terms": ["चित्र 3.3"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "विद्युत धारा",
+    "83",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null in the input; the page opens mid-sentence (\"j द्वारा निर्दिष्ट...\"), so the first block is marked as continuing. In n=5 the E and j of \"E तथा j\", the E of \"भी E की ओर\" and the E right after j in \"jE/E\" are bold vectors; \"और j\", the j of \"jE/E\" and the E after the slash are italic. In n=11 vᵢ has a bold vector v, in n=15 vᵢ is printed italic, in n=17 Vᵢ has a bold vector V. The spelling \"इलेक्टॉन\" in n=11 is as printed. The figure and its caption stand beside the lower part of the text column and are listed after it."
+}

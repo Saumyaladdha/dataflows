@@ -2,7 +2,9 @@
 
 *Physics · Class 12 · old NCERT · chapter 10 · reprint 2022-23*
 
-*Printed pages 351–385*
+*Printed pages 352–385*
+
+## Chapter Ten
 
 ## Chapter Ten
 
@@ -16,9 +18,25 @@ The wave theory was not readily accepted primarily because of Newton’s authori
 
 After the interference experiment of Young in 1801, for the next 40 years or so, many experiments were carried out involving the interference and diffraction of lightwaves; these experiments could only be satisfactorily explained by assuming a wave model of light. Thus, around the middle of the nineteenth century, the wave theory seemed to be very well established. The only major difficulty was that since it was thought that a wave required a medium for its propagation, how could light waves propagate through vacuum. This was explained when Maxwell put forward his famous electromagnetic theory of light. Maxwell had developed a set of equations describing the laws of electricity and magnetism and using these equations he derived what is known as the wave equation from which he *predicted* the existence of electromagnetic waves*****. From the wave equation, Maxwell could calculate the speed of electromagnetic waves in free space and he found that the theoretical value was very close to the measured value of speed of light. From this, he propounded that *light must be an electromagnetic wave*. Thus, according to Maxwell, light waves are associated with changing electric and magnetic fields; changing electric field produces a time and space varying magnetic field and a changing magnetic field produces a time and space varying electric field. The changing electric and magnetic fields result in the propagation of electromagnetic waves (or light waves) even in vacuum.
 
-In this chapter we will first discuss the original formulation of the *Huygens principle* and derive the laws of reflection and refraction. In Sections 10.4 and 10.5, we will discuss the phenomenon of interference which is based on the principle of superposition. In Section 10.6 we will discuss the phenomenon of diffraction which is based on Huygens- Fresnel principle. Finally in Section 10.7 we will discuss the phenomenon of polarisation which is based on the fact that the light waves are *transverse electromagnetic waves*.
+In this chapter we will first discuss the original formulation of the *Huygens principle* and derive the laws of reflection and refraction. In Sections 10.4 and 10.5, we will discuss the phenomenon of interference which is based on the principle of superposition. In Section 10.6 we will discuss the phenomenon of diffraction which is based on Huygens-Fresnel principle. Finally in Section 10.7 we will discuss the phenomenon of polarisation which is based on the fact that the light waves are *transverse electromagnetic waves*.
 
-**\*** Maxwell had predicted the existence of electromagnetic waves around 1855; it was much later (around 1890) that Heinrich Hertz produced radiowaves in the laboratory. J.C. Bose and G. Marconi made practical applications of the *Hertzian waves* **Does light travel in a straight line**? Light travels in a straight line in Class VI; it does not do so in Class XII and beyond! Surprised, aren’t you? In school, you are shown an experiment in which you take three cardboards with pinholes in them, place a candle on one side and look from the other side. If the flame of the candle and the three pinholes are in a straight line, you can see the candle. Even if one of them is displaced a little, you cannot see the candle. *This proves*, so your teacher says, *that light travels in a straight line*. In the present book, there are two consecutive chapters, one on ray optics and the other on wave optics. Ray optics is based on rectilinear propagation of light, and deals with mirrors, lenses, reflection, refraction, etc. Then you come to the chapter on wave optics, and you are told that light travels as a wave, that it can bend around objects, it can diffract and interfere, etc. In optical region, light has a wavelength of about half a micrometre. If it encounters an obstacle of about this size, it can bend around it and can be seen on the other side. Thus a micrometre size obstacle will not be able to stop a light ray. If the obstacle is much larger, however, light will not be able to bend to that extent, and will not be seen on the other side. This is a property of a wave in general, and can be seen in sound waves too. The sound wave of our speech has a wavelength of about 50cm to 1 m. If it meets an obstacle of the size of a few metres, it bends around it and reaches points behind the obstacle. But when it comes across a larger obstacle of a few hundred metres, such as a hillock, most of it is reflected and is heard as an echo. Then what about the primary school experiment? What happens there is that when we move any cardboard, the displacement is of the order of a few millimetres, which is much larger than the wavelength of light. Hence the candle cannot be seen. If we are able to move one of the cardboards by a micrometer or less, light will be able to diffract, and the candle will still be seen. One could add to the first sentence in this box: *It learns how to bend as it grows up*!
+**\*** Maxwell had predicted the existence of electromagnetic waves around 1855; it was much later (around 1890) that Heinrich Hertz produced radiowaves in the laboratory. J.C. Bose and G. Marconi made practical applications of the *Hertzian waves*
+
+### Does light travel in a straight line?
+
+Light travels in a straight line in Class VI; it does not do so in Class XII and beyond! Surprised, aren’t you?
+
+In school, you are shown an experiment in which you take three cardboards with pinholes in them, place a candle on one side and look from the other side. If the flame of the candle and the three pinholes are in a straight line, you can see the candle. Even if one of them is displaced a little, you cannot see the candle. *This proves*, so your teacher says, *that light travels in a straight line*.
+
+In the present book, there are two consecutive chapters, one on ray optics and the other on wave optics. Ray optics is based on rectilinear propagation of light, and deals with mirrors, lenses, reflection, refraction, etc. Then you come to the chapter on wave optics, and you are told that light travels as a wave, that it can bend around objects, it can diffract and interfere, etc.
+
+In optical region, light has a wavelength of about half a micrometre. If it encounters an obstacle of about this size, it can bend around it and can be seen on the other side. Thus a micrometre size obstacle will not be able to stop a light ray. If the obstacle is much larger, however, light will not be able to bend to that extent, and will not be seen on the other side.
+
+This is a property of a wave in general, and can be seen in sound waves too. The sound wave of our speech has a wavelength of about 50cm to 1 m. If it meets an obstacle of the size of a few metres, it bends around it and reaches points behind the obstacle. But when it comes across a larger obstacle of a few hundred metres, such as a hillock, most of it is reflected and is heard as an echo.
+
+Then what about the primary school experiment? What happens there is that when we move any cardboard, the displacement is of the order of a few millimetres, which is much larger than the wavelength of light. Hence the candle cannot be seen. If we are able to move one of the cardboards by a micrometer or less, light will be able to diffract, and the candle will still be seen.
+
+One could add to the first sentence in this box: *It learns how to bend as it grows up*!
 
 ## 10.2 Huygens Principle
 
@@ -40,7 +58,7 @@ Now, if we know the shape of the wavefront at *t* = 0, then Huygens principle al
 
 ![FIGURE 10.2 F₁F₂ represents the spherical wavefront (with O as centre) at t = 0. The envelope of the secondary wavelets emanating from F₁F₂ produces the forward moving wavefront G₁G₂. The backwave D₁D₂ does not exist.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch10/p354_fig03_13112026.png)
 
-**FIGURE 10.2** F₁F₂ represents the spherical wavefront (with O as centre) at *t* = 0. The envelope of the secondary wavelets emanating from F₁F₂ produces the forward moving wavefront G₁G₂. The backwave D₁D₂ does not exist.
+**FIGURE 10.2** F₁F₂ represents the spherical wavefront (with O as centre) at t = 0. The envelope of the secondary wavelets emanating from F₁F₂ produces the forward moving wavefront G₁G₂. The backwave D₁D₂ does not exist.
 
 ![FIGURE 10.3 Huygens geometrical construction for a plane wave propagating to the right. F₁ F₂ is the plane wavefront at t = 0 and G₁G₂ is the wavefront at a later time τ. The lines A₁A₂, B₁B₂ … etc., are normal to both F₁F₂ and G₁G₂ and represent rays.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch10/p354_fig04_13112026.png)
 
@@ -54,17 +72,21 @@ In a similar manner, we can use Huygens principle to determine the shape of the 
 
 ## 10.3 Refraction and Reflection of Plane Waves using Huygens Principle
 
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch10/p355_fig01-4cf5aa4c_08122026_49b0b462.png)
+
 ### 10.3.1 Refraction of a plane wave
 
 We will now use Huygens principle to derive the laws of refraction. Let PP′ represent the surface separating medium 1 and medium 2, as shown in Fig. 10.4. Let *v*₁ and *v*₂ represent the speed of light in medium 1 and medium 2, respectively. We assume a plane wavefront AB propagating in the direction A′A incident on the interface at an angle *i* as shown in the figure. Let τ be the time taken by the wavefront to travel the distance BC. Thus,
 
 **Christiaan Huygens (1629 – 1695)** Dutch physicist, astronomer, mathematician and the founder of the wave theory of light. His book, *Treatise on light*, makes fascinating reading even today. He brilliantly explained the double refraction shown by the mineral calcite in this work in addition to reflection and refraction. He was the first to analyse circular and simple harmonic motion and designed and built improved clocks and telescopes. He discovered the true geometry of Saturn’s rings.
 
+CHRISTIAAN HUYGENS (1629 – 1695)
+
 $$
 BC = v_1 \tau
 $$
 
-![FIGURE 10.4 A plane wave AB is incident at an angle i on the surface PP′ separating medium 1 and medium 2. The plane wave undergoes refraction and CE represents the refracted wavefront. The figure corresponds to v₂ < v₁ so that the refracted waves bends towards the normal.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch10/p355_fig01-0c0d0014_14112026.png)
+![FIGURE 10.4 A plane wave AB is incident at an angle i on the surface PP′ separating medium 1 and medium 2. The plane wave undergoes refraction and CE represents the refracted wavefront. The figure corresponds to v₂ < v₁ so that the refracted waves bends towards the normal.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch10/p355_fig02-4c6d4de9_08122026_095759fd.png)
 
 **FIGURE 10.4** *A plane wave* AB is incident at an angle *i* on the surface PP′ *s*eparating medium 1 and medium 2. The plane wave undergoes refraction and CE represents the refracted wavefront. The figure corresponds to *v*₂ < *v*₁ so that the refracted waves bends towards the normal.
 
@@ -152,7 +174,7 @@ $$
 AE = BC = v\tau
 $$
 
-![FIGURE 10.6 Reflection of a plane wave AB by the reflecting surface MN. AB and CE represent incident and reflected wavefronts.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch10/p357_fig02_13112026.png)
+![FIGURE 10.6 Reflection of a plane wave AB by the reflecting surface MN. AB and CE represent incident and reflected wavefronts.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch10/p357_fig02-3ebc79bf_08122026_9f23fc8d.png)
 
 **FIGURE 10.6** Reflection of a plane wave AB by the reflecting surface MN. AB and CE represent incident and reflected wavefronts.
 
@@ -180,17 +202,17 @@ The formula given above is valid only when the speed of the source is small comp
 
 **Example 10.1** What speed should a galaxy move with respect to us so that the sodium line at 589.0 nm is observed at 589.6 nm?
 
-$$
-\frac{\Delta \nu}{\nu} = -\frac{\Delta \lambda}{\lambda}
-$$
+**Solution** Since νλ = *c*, $\dfrac{\Delta \nu}{\nu} = -\dfrac{\Delta \lambda}{\lambda}$ (for small changes in ν and λ). For
 
-**Solution** Since νλ = *c*,
+∆λ = 589.6 – 589.0 = + 0.6 nm
 
-(for small changes in ν and λ). For ∆λ = 589.6 – 589.0 = + 0.6 nm we get [using Eq. (10.9)]
+we get [using Eq. (10.9)]
 
 $$
 \frac{\Delta \nu}{\nu} = -\frac{\Delta \lambda}{\lambda} = -\frac{v_{radial}}{c}
 $$
+
+ **Example 10.1**
 
 $$
 \text{or,}\ v_{\text{radial}} \cong +c\left(\frac{0.6}{589.0}\right) = +3.06 \times 10^{5}\,\text{m s}^{-1}
@@ -200,9 +222,11 @@ $$
 
 **Example 10.2** (a) When monochromatic light is incident on a surface separating two media, the reflected and refracted light both have the same frequency as the incident frequency. Explain why? (b) When light travels from a rarer to a denser medium, the speed decreases. Does the reduction in speed imply a reduction in the energy carried by the light wave? (c) In the wave picture of light, intensity of light is determined by the square of the amplitude of the wave. What determines the intensity of light in the photon picture of light.
 
-**Solution** (a) Reflection and refraction arise through interaction of incident light
+ **Example 10.2**
 
-with the atomic constituents of matter. Atoms may be viewed as oscillators, which take up the frequency of the external agency (light) causing forced oscillations. The frequency of light emitted by a charged oscillator equals its frequency of oscillation. Thus, the frequency of scattered light equals the frequency of incident light. (b) No. Energy carried by a wave depends on the amplitude of the wave, not on the speed of wave propagation. (c) For a given frequency, intensity of light in the photon picture is determined by the number of photons crossing an unit area per unit time.
+**Solution** (a) Reflection and refraction arise through interaction of incident light with the atomic constituents of matter. Atoms may be viewed as oscillators, which take up the frequency of the external agency (light) causing forced oscillations. The frequency of light emitted by a charged oscillator equals its frequency of oscillation. Thus, the frequency of scattered light equals the frequency of incident light. (b) No. Energy carried by a wave depends on the amplitude of the wave, not on the speed of wave propagation. (c) For a given frequency, intensity of light in the photon picture is determined by the number of photons crossing an unit area per unit time.
+
+**Example 10.2**
 
 ## 10.4 Coherent and Incoherent Addition of Waves
 
@@ -249,7 +273,7 @@ $$
 
 where *I*₀ represents the intensity produced by each one of the individual sources; *I*₀ is proportional to *a*². In fact at any point on the perpendicular bisector of S₁S₂, the intensity will be 4*I*₀. The two sources are said to interfere constructively and we have what is referred to as *constructive interference*. We next consider a point *Q* [Fig. 10.9(a)] for which
 
-![FIGURE 10.9 (a) Constructive interference at a point Q for which the path difference is 2λ. (b) Destructive interference at a point R for which the path difference is 2.5 λ.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch10/p361_fig01_13112026.png)
+![FIGURE 10.9 (a) Constructive interference at a point Q for which the path difference is 2λ. (b) Destructive interference at a point R for which the path difference is 2.5 λ.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch10/p361_fig01-766c5dc4_08122026_e474bd97.png)
 
 **FIGURE 10.9** (a) Constructive interference at a point Q for which the path difference is 2λ. (b) Destructive interference at a point R for which the path difference is 2.5 λ.
 
@@ -327,11 +351,15 @@ $$
 
 The amplitude of the resultant displacement is 2*a* cos (φ/2) and therefore the intensity at that point will be
 
+•••
+
 $$
 I = 4 I_0 \cos^2 (\phi/2) \tag{10.12}
 $$
 
 If φ = 0, ± 2 π, ± 4 π,… which corresponds to the condition given by Eq. (10.10) we will have constructive interference leading to maximum intensity. On the other hand, if φ = ± π, ± 3π, ± 5π … [which corresponds to the condition given by Eq. (10.11)] we will have destructive interference leading to zero intensity.
+
+•
 
 Now if the two sources are coherent (i.e., if the two needles are going up and down regularly) then the phase difference φ at any point will not change with time and we will have a stable interference pattern; i.e., the positions of maxima and minima will not change with time. However, if the two needles do not maintain a constant phase difference, then the interference pattern will also change with time and, if the phase difference changes very rapidly with time, the positions of maxima and minima will also vary rapidly with time and we will see a “time-averaged” intensity distribution. When this happens, we will observe an average intensity that will be given by
 
@@ -378,6 +406,8 @@ $$
 where S₁S₂ = *d* and OP = *x*. Thus
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch10/p364_fig01-a03e14d5_14112026.png)
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch10/p364_fig02-b4932e69_08122026_e683167b.png)
 
 $$
 \mathrm{S_2P} - \mathrm{S_1P} = \frac{2xd}{\mathrm{S_2P} + \mathrm{S_1P}} \tag{10.16}
@@ -431,9 +461,9 @@ In the double-slit experiment shown in Fig. 10.12(b), we have taken the source h
 
 We end this section by quoting from the Nobel lecture of Dennis Gabor*****
 
-*The wave nature of light was demonstrated convincingly for the first time in 1801 by Thomas Young by a wonderfully simple experiment. He let a ray of sunlight into a dark room, placed a dark screen in front of it, pierced with two small pinholes, and beyond this, at some distance, a white screen. He then saw two darkish lines at both sides of a bright line, which gave him sufficient encouragement to repeat the experiment, this time with spirit flame as light source, with a little salt in it to produce the bright yellow sodium light. This time he saw a number of dark lines, regularly spaced; the first clear proof that light added to light can produce darkness. This phenomenon is called*
+*The wave nature of light was demonstrated convincingly for the first time in 1801 by Thomas Young by a wonderfully simple experiment. He let a ray of sunlight into a dark room, placed a dark screen in front of it, pierced with two small pinholes, and beyond this, at some distance, a white screen. He then saw two darkish lines at both sides of a bright line, which gave him sufficient encouragement to repeat the experiment, this time with spirit flame as light source, with a little salt in it to produce the bright yellow sodium light. This time he saw a number of dark lines, regularly spaced; the first clear proof that light added to light can produce darkness. This phenomenon is called interference. Thomas Young had expected it because he believed in the wave theory of light*.
 
-**\*** Dennis Gabor received the 1971 Nobel Prize in Physics for discovering the principles of holography. *interference. Thomas Young had expected it because he believed in the wave theory of light*.
+**\*** Dennis Gabor received the 1971 Nobel Prize in Physics for discovering the principles of holography.
 
 We should mention here that the fringes are straight lines although S₁ and S₂ are point sources. If we had slits instead of the point sources (Fig. 10.14), each pair of points would have produced straight line fringes resulting in straight line fringes with increased intensities.
 
@@ -441,12 +471,16 @@ We should mention here that the fringes are straight lines although S₁ and S�
 
 **FIGURE 10.14** Photograph and the graph of the intensity distribution in Young’s double-slit experiment.
 
-**Example 10.3** Two slits are made one millimetre apart and the screen is placed one metre away. What is the fringe separation when blue-green light of wavelength 500 nm is used? **Solution** Fringe spacing
+
+
+•
+
+**Example 10.3** Two slits are made one millimetre apart and the screen is placed one metre away. What is the fringe separation when blue-green light of wavelength 500 nm is used?
 
  **Example 10.3**
 
 $$
-= \frac{D\lambda}{d} = \frac{1\times5\times10^{-7}}{1\times10^{-3}}\,\mathrm{m} \\ = 5 \times 10^{-4}\ \mathrm{m} = 0.5\ \mathrm{mm}
+\begin{aligned}\textbf{Solution}\ \text{Fringe spacing } &= \dfrac{D\lambda}{d} = \dfrac{1\times5\times10^{-7}}{1\times10^{-3}}\,\mathrm{m} \\ &= 5 \times 10^{-4}\ \mathrm{m} = 0.5\ \mathrm{mm}\end{aligned}
 $$
 
 **Example 10.4** What is the effect on the interference fringes in a Young’s double-slit experiment due to each of the following operations: (a) the screen is moved away from the plane of the slits; (b) the (monochromatic) source is replaced by another (monochromatic) source of shorter wavelength; (c) the separation between the two slits is increased; (d) the source slit is moved closer to the double-slit plane; (e) the width of the source slit is increased; (f) the monochromatic source is replaced by a source of white light?
@@ -483,7 +517,7 @@ $$
 
 Similarly, if two points M₁ and M₂ in the slit plane are separated by *y*, the path difference M₂P – M₁P ≈ *y*θ. We now have to sum up equal, coherent contributions from a large number of sources, each with a different phase. This calculation was made by Fresnel using integral calculus, so we omit it here. The main features of the diffraction pattern can be understood by simple arguments.
 
-At the central point *C* on the screen, the angle θ is zero. All path differences are zero and hence all the parts of the slit contribute in phase. This gives maximum intensity at C. Experimental observation shown in Fig. 10.15 indicates that the intensity has a central maximum at θ = 0 and other secondary maxima at θ ≈ (n+1/2) λ/*a*, and has minima (zero intensity) at θ ≈ nλ/a, *n* = ±1, ±2, ±3, .... It is easy to see why it has minima at these values of angle. Consider first the angle θ where the path difference aθ is λ. The*n*,
+At the central point *C* on the screen, the angle θ is zero. All path differences are zero and hence all the parts of the slit contribute in phase. This gives maximum intensity at C. Experimental observation shown in Fig. 10.15 indicates that the intensity has a central maximum at θ = 0 and other secondary maxima at θ ≈ (n+1/2) λ/*a*, and has minima (zero intensity) at θ ≈ nλ/a, *n* = ±1, ±2, ±3, .... It is easy to see why it has minima at these values of angle. Consider first the angle θ where the path difference *a*θ is λ. Then,
 
 ![FIGURE 10.15 The geometry of path differences for diffraction by a single slit.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch10/p369_fig01_13112026.png)
 
@@ -507,11 +541,13 @@ $$
 
 The first two-thirds of the slit can therefore be divided into two halves which have a λ/2 path difference. The contributions of these two halves cancel in the same manner as described earlier. Only the remaining one-third of the slit contributes to the intensity at a point between the two minima. Clearly, this will be much weaker than the central maximum (where the entire slit contributes in phase). One can similarly show that there are maxima at (*n* + 1/2) λ/*a* with *n* = 2, 3, etc. These become weaker with increasing *n*, since only one-fifth, one-seventh, etc., of the slit contributes in these cases. The photograph and intensity pattern corresponding to it is shown in Fig. 10.16.
 
-There has been prolonged discussion about difference between intereference and diffraction among scientists since the discovery of these phenomena. In this context, it is interesting to note what Richard Feynman***** has said in his famous Feynman Lectures on Physics:
+There has been prolonged discussion about difference between intereference and diffraction among scientists since the discovery of these phenomena. In this context, it is interesting to note what Richard Feynman***** has said in his famous *Feynman Lectures on Physics*:
 
 *No one has ever been able to define the difference between interference and diffraction satisfactorily. It is just a question of usage, and there is no specific, important physical difference between them. The best we can do is, roughly speaking, is to say that when there are only a few sources, say two interfering sources, then the result is usually called interference, but if there is a large number of them, it seems that the word diffraction is more often used*.
 
 In the double-slit experiment, we must note that the pattern on the screen is actually a superposition of single-slit diffraction from each slit or hole, and the double-slit interference pattern. This is shown in Fig. 10.17. It shows a broader diffraction peak in which there appear several fringes of smaller width due to double-slit interference. The number of interference fringes occuring in the broad diffraction peak depends on the ratio *d*/*a*, that is the ratio of the distance between the two slits to the width of a slit. In the limit of *a* becoming very small, the diffraction pattern will become very flat and we will obsrve the two-slit interference pattern [see Fig. 10.13(b)].
+
+•
 
 - 
 
@@ -521,13 +557,19 @@ In the double-slit experiment, we must note that the pattern on the screen is ac
 
 **Example 10.5** In Example 10.3, what should the width of each slit be to obtain 10 maxima of the double slit pattern within the central maximum of the single slit pattern?
 
+**Solution** We want $a\theta = \lambda,\ \theta = \dfrac{\lambda}{a}$
+
  **Example 10.5**
+
+$$
+10\,\dfrac{\lambda}{d} = 2\,\dfrac{\lambda}{a} \qquad a = \dfrac{d}{5} = 0\ 2\ \text{mm}
+$$
 
 Notice that the wavelength of light and distance of the screen do not enter in the calculation of *a*.
 
-In the double-slit interference experiment of Fig. 10.12, what happens if we close one slit? You will see that it now amounts to a single slit. But you will have to take care of some shift in the pattern. We now have a source at S, and only one hole (or slit) S<sub>1</sub> or S<sub>2</sub>. This will produce a single-
+In the double-slit interference experiment of Fig. 10.12, what happens if we close one slit? You will see that it now amounts to a single slit. But you will have to take care of some shift in the pattern. We now have a source at S, and only one hole (or slit) S₁ or S₂. This will produce a single-slit diffraction pattern on the screen. The centre of the central bright fringe will appear at a point which lies on the straight line *SS*₁ or *SS*₂, as the case may be.
 
-**\*** Richand Feynman was one of the recipients of the 1965 Nobel Prize in Physics for his fundamental work in quantum electrodynamics. slit diffraction pattern on the screen. The centre of the central bright fringe will appear at a point which lies on the straight line *SS*₁ or *SS*₂, as the case may be.
+**\*** Richand Feynman was one of the recipients of the 1965 Nobel Prize in Physics for his fundamental work in quantum electrodynamics.
 
 We now compare and contrast the interference pattern with that seen for a coherently illuminated single slit (usually called the single slit diffraction pattern).
 
@@ -585,9 +627,19 @@ $$
 
 Thus Δθ will be small if the diameter of the objective is large. This implies that the telescope will have better resolving power if *a* is large. It is for this reason that for better resolution, a telescope must have a large diameter objective.
 
-**Example 10.6** Assume that light of wavelength 6000Å is coming from a star. What is the limit of resolution of a telescope whose objective has a diameter of 100 inch? **Solution** A 100 inch telescope implies that 2*a* = 100 inch = 254 cm. Thus if, λ ≈ 6000Å = 6×10⁻⁵ cm then Δθ ≈ (0.61 × 6 × 10⁻⁵)/127 ≈ 2.9 × 10⁻⁷ radians
+**Example 10.6** Assume that light of wavelength 6000Å is coming from a star. What is the limit of resolution of a telescope whose objective has a diameter of 100 inch?
+
+**Solution** A 100 inch telescope implies that 2*a* = 100 inch = 254 cm. Thus if,
 
  **Example 10.6**
+
+λ ≈ 6000Å = 6×10⁻⁵ cm
+
+then
+
+$$
+\Delta\theta \approx \dfrac{0.61 \times 6 \times 10^{-5}}{127} \approx 2.9 \times 10^{-7}\ \text{radians}
+$$
 
 We can apply a similar argument to the objective lens of a microscope. In this case, the object is placed slightly beyond *f*, so that a real image is formed at a distance *v* [Fig. 10.20]. The magnification (ratio of image size to object size) is given by *m* ≈ v/*f*. It can be seen from Fig. 10.20 that
 
@@ -601,9 +653,15 @@ where 2β is the angle subtended by the diameter of the objective lens at the fo
 
 **FIGURE 10.20** Real image formed by the objective lens of the microscope.
 
-Determine the resolving power of your eye You can estimate the resolving power of your eye with a simple experiment. Make black stripes of equal width separated by white stripes; see figure here. All the black stripes should be of equal width, while the width of the intermediate white stripes should increase as you go from the left to the right. For example, let all black stripes have a width of 5 mm. Let the width of the first two white stripes be 0.5 mm each, the next two white stripes be 1 mm each, the next two 1.5 mm each, etc. Paste this pattern on a wall in a room or laboratory, at the height of your eye. Now watch the pattern, preferably with one eye. By moving away or closer to the wall, find the position where you can just see some two black stripes as separate stripes. All the black stripes to the left of this stripe would merge into one another and would not be distinguishable. On the other hand, the black stripes to the right of this would be more and more clearly visible. Note the width *d* of the white stripe which separates the two regions, and measure the distance *D* of the wall from your eye. Then *d*/*D* is the resolution of your eye. You have watched specks of dust floating in air in a sunbeam entering through your window. Find the distance (of a speck) which you can clearly see and distinguish from a neighbouring speck. Knowing the resolution of your eye and the distance of the speck, estimate the size of the speck of dust.
+#### Determine the resolving power of your eye
+
+You can estimate the resolving power of your eye with a simple experiment. Make black stripes of equal width separated by white stripes; see figure here. All the black stripes should be of equal width, while the width of the intermediate white stripes should increase as you go from the left to the right. For example, let all black stripes have a width of 5 mm. Let the width of the first two white stripes be 0.5 mm each, the next two white stripes be 1 mm each, the next two 1.5 mm each, etc. Paste this pattern on a wall in a room or laboratory, at the height of your eye.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch10/p374_fig01_13112026.png)
+
+Now watch the pattern, preferably with one eye. By moving away or closer to the wall, find the position where you can just see some two black stripes as separate stripes. All the black stripes to the left of this stripe would merge into one another and would not be distinguishable. On the other hand, the black stripes to the right of this would be more and more clearly visible. Note the width *d* of the white stripe which separates the two regions, and measure the distance *D* of the wall from your eye. Then *d*/*D* is the resolution of your eye.
+
+You have watched specks of dust floating in air in a sunbeam entering through your window. Find the distance (of a speck) which you can clearly see and distinguish from a neighbouring speck. Knowing the resolution of your eye and the distance of the speck, estimate the size of the speck of dust.
 
 When the separation between two points in a microscopic specimen is comparable to the wavelength λ of the light, the diffraction effects become important. The image of a point object will again be a diffraction pattern whose size in the image plane will be
 
@@ -611,7 +669,7 @@ $$
 v \theta = v \left( \frac{1.22 \lambda}{D} \right) \tag{10.27}
 $$
 
-Two objects whose images are closer than this distance will not be resolve*d*, they will be seen as one. The corresponding minimum separation, dₘᵢₙ, in the object plane is given by
+Two objects whose images are closer than this distance will not be resolved, they will be seen as one. The corresponding minimum separation, dₘᵢₙ, in the object plane is given by
 
 $$
 d_{\min} = \left[ v \left( \frac{1.22\,\lambda}{D} \right) \right] \Big/ m \\ = \frac{1.22\,\lambda}{D} \cdot \frac{v}{m} \\ \text{or, since } m = \frac{v}{f} \\ = \frac{1.22\,f\,\lambda}{D} \tag{10.28}
@@ -655,10 +713,10 @@ $$
 
 Equation (10.31) shows that for distances much smaller than *z<sub>F</sub>*, the spreading due to diffraction is smaller compared to the size of the beam. It becomes comparable when the distance is approximately *z<sub>F</sub>*. For distances much greater than *z<sub>F</sub>*, the spreading due to diffraction dominates over that due to ray optics (i.e., the size *a* of the aperture). Equation (10.31) also shows that ray optics is valid in the limit of wavelength tending to zero.
 
-**Example 10.7** For what distance is ray optics a good approximation when the aperture is 3 mm wide and the wavelength is 500 nm? **Solution**
+**Example 10.7** For what distance is ray optics a good approximation when the aperture is 3 mm wide and the wavelength is 500 nm?
 
 $$
-z_F = \frac{a^2}{\lambda} = \frac{\left(3 \times 10^{-3}\right)^2}{5 \times 10^{-7}} = 18 \text{ m}
+\textbf{Solution}\qquad z_F = \frac{a^2}{\lambda} = \frac{\left(3 \times 10^{-3}\right)^2}{5 \times 10^{-7}} = 18 \text{ m}
 $$
 
  **Example 10.7**
@@ -749,25 +807,37 @@ The light from a clear blue portion of the sky shows a rise and fall of intensit
 
 The scattering of light by molecules was intensively investigated by C.V. Raman and his collaborators in Kolkata in the 1920s. Raman was awarded the Nobel Prize for Physics in 1930 for this work.
 
+#### A special case of total transmission
+
 When light is incident on an interface of two media, it is observed that some part of it gets reflected and some part gets transmitted. Consider a related question: *Is it possible that under some conditions a monochromatic beam of light incident on a surface (which is normally reflective) gets completely transmitted with no reflection?* To your surprise, the answer is *yes*.
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch10/p380_fig01_08122026_6f07c8e0.png)
 
 Let us try a simple experiment and check what happens. Arrange a laser, a good polariser, a prism and screen as shown in the figure here.
 
-Let the light emitted by the laser source pass through the polariser and be incident on the surface of the prism at the Brewster’s angle of incidence *i*<sub>B</sub>. Now rotate the polariser carefully and you will observe that for a specific alignment of the polariser, the light incident on the prism is completely transmitted and no light is reflected from the surface of the prism. The reflected spot will completely vanish.
+Let the light emitted by the laser source pass through the polariser and be incident on the surface of the prism at the Brewster’s angle of incidence $i_B$. Now rotate the polariser carefully and you will observe that for a specific alignment of the polariser, the light incident on the prism is completely transmitted and no light is reflected from the surface of the prism. The reflected spot will completely vanish.
 
 ### 10.7.2 Polarisation by reflection
 
 Figure 10.23(b) shows light reflected from a transparent medium, say, water. As before, the dots and arrows indicate that both polarisations are present in the incident and refracted waves. We have drawn a situation in which the reflected wave travels at right angles to the refracted wave. The oscillating electrons in the water produce the reflected wave. These move in the two directions transverse to the radiation from wave in the medium, i.e., the *refracted wave*. The arrows are parallel to the direction of the *reflected* wave. Motion in this direction does not contribute to the reflected wave. As the figure shows, the reflected light is therefore linearly polarised perpendicular to the plane of the figure (represented by dots). This can be checked by looking at the reflected light through an analyser. The transmitted intensity will be zero when the axis of the analyser is in the plane of the figure, i.e., the plane of incidence.
 
-When unpolarised light is incident on the boundary between two transparent media, the reflected light is polarised with its electric vector perpendicular to the plane of incidence when the refracted and reflected rays make a right angle with each other. Thus we have seen that when reflected wave is perpendicular to the refracted wave, the reflected wave is a totally polarised wave. The angle of incidence in this case is called *Brewster’s angle* and is denoted by *i*<sub>B</sub>. We can see that *i*<sub>B</sub> is related to the refractive index of the denser medium. Since we have *i*<sub>B</sub>+*r* = π/2, we get from Snell’s law
+When unpolarised light is incident on the boundary between two transparent media, the reflected light is polarised with its electric vector perpendicular to the plane of incidence when the refracted and reflected rays make a right angle with each other. Thus we have seen that when reflected wave is perpendicular to the refracted wave, the reflected wave is a totally polarised wave. The angle of incidence in this case is called *Brewster’s angle* and is denoted by $i_B$. We can see that $i_B$ is related to the refractive index of the denser medium. Since we have $i_B + r = \pi/2$, we get from Snell’s law
 
-= *ii* = *i* (10.36)
+$$
+\mu = \dfrac{\sin i_B}{\sin r} = \dfrac{\sin i_B}{\sin(\pi/2 - i_B)}
+$$
+
+$$
+= \dfrac{\sin i_B}{\cos i_B} = \tan i_B \tag{10.36}
+$$
+
+This is known as *Brewster’s la*w.
 
 **Example 10.9** Unpolarised light is incident on a plane glass surface. What should be the angle of incidence so that the reflected and refracted rays are perpendicular to each other?
 
  **Example 10.9**
 
-**Solution** For *i* + *r* to be equal to π/2, we should have tan *i<sub>B</sub>* = µ = 1.5. This gives *i* <sub>B</sub> = 57°. This is the Brewster’s angle for air to glass interface.
+**Solution** For $i + r$ to be equal to $\pi/2$, we should have $\tan i_B = \mu = 1.5$. This gives $i_B$ = 57°. This is the Brewster’s angle for air to glass interface.
 
 For simplicity, we have discussed scattering of light by 90°, and reflection at the Brewster angle. In this special situation, one of the two perpendicular components of the electric field is zero. At other angles, both components are present but one is stronger than the other. There is no stable phase relationship between the two perpendicular components since these are derived from two perpendicular components of an unpolarised beam. When such light is viewed through a rotating analyser, one sees a maximum and a minimum of intensity but not complete darkness. This kind of light is called *partially polarised*.
 
@@ -775,12 +845,19 @@ Let us try to understand the situation. When an unpolarised beam of light is inc
 
 We began this chapter by pointing out that there are some phenomena which can be explained only by the wave theory. In order to develop a proper understanding, we first described how some phenomena like reflection and refraction, which were studied on this basis of Ray Optics in Chapter 9, can also be understood on the basis of Wave Optics. Then we described Young’s double slit experiment which was a turning point in the study of optics. Finally, we described some associated points such as diffraction, resolution, polarisation, and validity of ray optics. In the next chapter, you will see how new experiments led to new theories at the turn of the century around 1900 A.D.
 
+## Summary
+
 1. Huygens’ principle tells us that each point on a wavefront is a source of secondary waves, which add up to give the wavefront at a later time.
 2. Huygens’ construction tells us that the new wavefront is the forward envelope of the secondary waves. When the speed of light is independent of direction, the secondary waves are spherical. The rays are then perpendicular to both the wavefronts and the time of travel
 
-is the same measured along any ray. This principle leads to the well known laws of reflection and refraction. 3. The principle of superposition of waves applies whenever two or more sources of light illuminate the same point. When we consider the intensity of light due to these sources at the given point, there is an interference term in addition to the sum of the individual intensities. But this term is important only if it has a non-zero average, which occurs only if the sources have the same frequency and a stable phase difference. 4. Young’s double slit of separation *d* gives equally spaced fringes of angular separation λ*/d*. The source, mid-point of the slits, and central bright fringe lie in a straight line. An extended source will destroy the fringes if it subtends angle more than λ*/d* at the slits. 5. A single slit of width *a* gives a diffraction pattern with a central maximum. The intensity falls to zero at angles of ±λ/a, ±2λ/a, etc., with successively weaker secondary maxima in between. Diffraction limits the angular resolution of a telescope to λ*/D* where *D* is the diameter. Two stars closer than this give strongly overlapping images. Similarly, a microscope objective subtending angle 2β at the focus, in a medium of refractive index *n*, will just separate two objects spaced at a distance λ/(2*n* sin β), which is the resolution limit of a microscope. Diffraction determines the limitations of the concept of light rays. A beam of width *a* travels a distance *a*²/λ, called the Fresnel distance, before it starts to spread out due to diffraction. 6. Natural light, e.g., from the sun is unpolarised. This means the electric vector takes all possible directions in the transverse plane, rapidly and randomly, during a measurement. A polaroid transmits only one component (parallel to a special axis). The resulting light is called linearly polarised or plane polarised. When this kind of light is viewed through a second polaroid whose axis turns through 2π, two maxima and minima of intensity are seen. Polarised light can also be produced by reflection at a special angle (called the Brewster angle) and by scattering through π/2 in the earth’s atmosphere.
+is the same measured along any ray. This principle leads to the well known laws of reflection and refraction. 3. The principle of superposition of waves applies whenever two or more sources of light illuminate the same point. When we consider the intensity of light due to these sources at the given point, there is an interference term in addition to the sum of the individual intensities. But this term is important only if it has a non-zero average, which occurs only if the sources have the same frequency and a stable phase difference. 4. Young’s double slit of separation *d* gives equally spaced fringes of angular separation λ*/d*. The source, mid-point of the slits, and central bright fringe lie in a straight line. An extended source will destroy the fringes if it subtends angle more than λ*/d* at the slits. 5. A single slit of width *a* gives a diffraction pattern with a central maximum. The intensity falls to zero at angles of $\pm\dfrac{\lambda}{a}, \pm\dfrac{2\lambda}{a}$, etc., with successively weaker secondary maxima in between. Diffraction limits the angular resolution of a telescope to λ*/D* where *D* is the diameter. Two stars closer than this give strongly overlapping images. Similarly, a microscope objective subtending angle 2β at the focus, in a medium of refractive index *n*, will just separate two objects spaced at a distance λ/(2*n* sin β), which is the resolution limit of a microscope. Diffraction determines the limitations of the concept of light rays. A beam of width *a* travels a distance *a*²/λ, called the Fresnel distance, before it starts to spread out due to diffraction. 6. Natural light, e.g., from the sun is unpolarised. This means the electric vector takes all possible directions in the transverse plane, rapidly and randomly, during a measurement. A polaroid transmits only one component (parallel to a special axis). The resulting light is called linearly polarised or plane polarised. When this kind of light is viewed through a second polaroid whose axis turns through 2π, two maxima and minima of intensity are seen. Polarised light can also be produced by reflection at a special angle (called the Brewster angle) and by scattering through π/2 in the earth’s atmosphere.
 
-POINTS TO PONDER 1. Waves from a point source spread out in all directions, while light was seen to travel along narrow rays. It required the insight and experiment of Huygens, Young and Fresnel to understand how a wave theory could explain all aspects of the behaviour of light. 2. The crucial new feature of waves is interference of amplitudes from different sources which can be both constructive and destructive, as shown in Young’s experiment. 3. Diffraction phenomena define the limits of ray optics. The limit of the ability of microscopes and telescopes to distinguish very close objects is set by the wavelength of light. 4. Most interference and diffraction effects exist even for longitudinal waves like sound in air. But polarisation phenomena are special to transverse waves like light waves.
+### POINTS TO PONDER
+
+1. Waves from a point source spread out in all directions, while light was seen to travel along narrow rays. It required the insight and experiment of Huygens, Young and Fresnel to understand how a wave theory could explain all aspects of the behaviour of light.
+2. The crucial new feature of waves is interference of amplitudes from different sources which can be both constructive and destructive, as shown in Young’s experiment.
+3. Diffraction phenomena define the limits of ray optics. The limit of the ability of microscopes and telescopes to distinguish very close objects is set by the wavelength of light.
+4. Most interference and diffraction effects exist even for longitudinal waves like sound in air. But polarisation phenomena are special to transverse waves like light waves.
 
 ## Exercises
 
@@ -795,7 +872,9 @@ POINTS TO PONDER 1. Waves from a point source spread out in all directions, whil
    (b) Light emerging out of a convex lens when a point source is placed at its focus.
 
    (c) The portion of the wavefront of light from a distant star intercepted by the Earth.
-10.3 (a) The refractive index of glass is 1.5. What is the speed of light in glass? (Speed of light in vacuum is 3.0 × 10⁸ m s⁻¹) (b) Is the speed of light in glass independent of the colour of light? If not, which of the two colours red and violet travels slower in a glass prism?
+
+**10.3** (a) The refractive index of glass is 1.5. What is the speed of light in glass? (Speed of light in vacuum is 3.0 × 10⁸ m s⁻¹)
+(b) Is the speed of light in glass independent of the colour of light? If not, which of the two colours red and violet travels slower in a glass prism?
 
 **10.4** In a Young’s double-slit experiment, the slits are separated by 0.28 mm and the screen is placed 1.4 m away. The distance between the central bright fringe and the fourth bright fringe is measured to be 1.2 cm. Determine the wavelength of light used in the experiment.
 

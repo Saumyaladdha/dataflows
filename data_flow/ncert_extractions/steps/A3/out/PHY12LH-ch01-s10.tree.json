@@ -1,0 +1,21 @@
+{
+  "passages": [
+    [1, 2],
+    [3],
+    [4, 6],
+    [5],
+    [7, 8, 9],
+    [10, 11],
+    [12, 13, 14],
+    [15],
+    [16, 18],
+    [17],
+    [19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36],
+    [37, 38],
+    [39],
+    [40],
+    [41, 42, 43, 44, 45, 46],
+    [47, 48, 49, 50]
+  ],
+  "note": "Blocks 18, 36, 42 and 48 are only the example side labels, kept with the example text around them. In the solution of example 1.5 (blocks 21-35) the lines look out of reading order: each force equation comes before its introducing line, and the equation in block 33 comes before the line in block 34 that introduces it; the solution is therefore kept as one passage. Block 31 seems to have lost the resultant expression before block 32, and block 41 ends at 'F1 is' with no equation after it."
+}

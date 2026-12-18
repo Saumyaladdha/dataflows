@@ -1,0 +1,93 @@
+{
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "381",
+  "Wave Optics",
+  "EXAMPLE 10.9",
+  "2022-23"
+ ],
+ "note": "retry2: written from the page's PDF text lines (no A2 read existed for this page).",
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "equation",
+   "needs_special": true,
+   "continues_from_previous": true,
+   "bbox": [
+    228,
+    319,
+    1183,
+    408
+   ]
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "This is known as Brewster’s law."
+  },
+  {
+   "n": 3,
+   "kind": "box",
+   "bold_terms": [
+    "Example 10.9"
+   ],
+   "italic_terms": [],
+   "text": "Example 10.9 Unpolarised light is incident on a plane glass surface. What should be the angle of incidence so that the reflected and refracted rays are perpendicular to each other?"
+  },
+  {
+   "n": 4,
+   "kind": "box",
+   "bold_terms": [
+    "Solution"
+   ],
+   "italic_terms": [],
+   "text": "Solution For $i + r$ to be equal to $\\pi/2$, we should have $\\tan i_B = \\mu = 1.5$. This gives $i_B$ = 57°. This is the Brewster’s angle for air to glass interface."
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "bold_terms": [],
+   "italic_terms": [
+    "partially polarised"
+   ],
+   "text": "For simplicity, we have discussed scattering of light by 90°, and reflection at the Brewster angle. In this special situation, one of the two perpendicular components of the electric field is zero. At other angles, both components are present but one is stronger than the other. There is no stable phase relationship between the two perpendicular components since these are derived from two perpendicular components of an unpolarised beam. When such light is viewed through a rotating analyser, one sees a maximum and a minimum of intensity but not complete darkness. This kind of light is called partially polarised."
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "Let us try to understand the situation. When an unpolarised beam of light is incident at the Brewster’s angle on an interface of two media, only part of light with electric field vector perpendicular to the plane of incidence will be reflected. Now by using a good polariser, if we completely remove all the light with its electric vector perpendicular to the plane of incidence and let this light be incident on the surface of the prism at Brewster’s angle, you will then observe no reflection and there will be total transmission of light."
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "We began this chapter by pointing out that there are some phenomena which can be explained only by the wave theory. In order to develop a proper understanding, we first described how some phenomena like reflection and refraction, which were studied on this basis of Ray Optics in Chapter 9, can also be understood on the basis of Wave Optics. Then we described Young’s double slit experiment which was a turning point in the study of optics. Finally, we described some associated points such as diffraction, resolution, polarisation, and validity of ray optics. In the next chapter, you will see how new experiments led to new theories at the turn of the century around 1900 A.D."
+  },
+  {
+   "n": 8,
+   "kind": "heading",
+   "text": "SUMMARY"
+  },
+  {
+   "n": 9,
+   "kind": "box",
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "1. Huygens’ principle tells us that each point on a wavefront is a source of secondary waves, which add up to give the wavefront at a later time."
+  },
+  {
+   "n": 10,
+   "kind": "box",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "2. Huygens’ construction tells us that the new wavefront is the forward envelope of the secondary waves. When the speed of light is independent of direction, the secondary waves are spherical. The rays are then perpendicular to both the wavefronts and the time of travel"
+  }
+ ]
+}

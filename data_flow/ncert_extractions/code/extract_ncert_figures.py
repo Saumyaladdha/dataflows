@@ -45,7 +45,7 @@ def _source_pdf(book_id, chapter_num):
     takes a bbox in px at a given dpi and does the conversion properly -- it is the tool this
     project already has for exactly this job.
     """
-    m = re.match(r"^(BIO|CHE|PHY)(\d{2})([LO])$", book_id or "")
+    m = re.match(r"^(BIO|CHE|PHY)(\d{2})([LO])H?$", book_id or "")
     if not m:
         return None
     subject, cls, edition = _SUBJ[m.group(1)], int(m.group(2)), m.group(3)

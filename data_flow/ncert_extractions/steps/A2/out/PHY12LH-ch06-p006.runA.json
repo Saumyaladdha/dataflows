@@ -1,0 +1,192 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "हल कुंडली का क्षेत्रफल-सदिश, चुंबकीय क्षेत्र के साथ θ = 45° कोण बनाता है। समीकरण (6.1) से, प्रारंभिक चुंबकीय फ्लक्स है",
+      "continues_from_previous": false,
+      "bold_terms": [
+        "हल"
+      ],
+      "italic_terms": [
+        "θ"
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        400,
+        390,
+        524
+      ],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "अंतिम फ्लक्स,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        326,
+        534,
+        446,
+        576
+      ],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "फ्लक्स में परिवर्तन 0.70 s में हुआ। समीकरण (6.3) से, प्रेरक विद्युत वाहक बल होगा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        626,
+        686,
+        716
+      ],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "और धारा का परिमाण होगा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        780,
+        460,
+        862
+      ],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "ध्यान दें कि पृथ्वी का चुंबकीय क्षेत्र भी लूप में कुछ फ्लक्स उत्पन्न करता है। किन्तु पृथ्वी का चुंबकीय क्षेत्र स्थिर है (जो कि प्रयोग की अल्प अवधि में परिवर्तित नहीं होता) और कोई विद्युत वाहक बल प्रेरित नहीं करता।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "उदाहरण 6.3\n10 cm त्रिज्या, 500 फेरों तथा 2 Ω प्रतिरोध की एक वृत्ताकार कुंडली को इसके तल के लंबवत पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज घटक में रखा गया है। इसे अपने ऊर्ध्व व्यास के परित: 0.25 s में 180° से घुमाया गया कुंडली में प्रेरित विद्युत वाहक बल तथा विद्युत धारा का आकलन कीजिए। दिए गए स्थान पर पृथ्वी के चुंबकीय क्षेत्र के क्षैतिज घटक का मान 3.0 × 10⁻⁵ T है।",
+      "bold_terms": [
+        "उदाहरण 6.3"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "हल\nकुंडली में प्रारंभिक फ्लक्स,",
+      "bold_terms": [
+        "हल"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        1386,
+        704,
+        1516
+      ],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "घूर्णन के पश्चात अंतिम फ्लक्स,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        1580,
+        744,
+        1666
+      ],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "इसलिए प्रेरित विद्युत वाहक बल का आकलित मान है,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        1734,
+        536,
+        1900
+      ],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        170,
+        1904,
+        460,
+        1946
+      ],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "ध्यान दें कि ये ε तथा I के परिमाणों के आकलित मान हैं। इनके तात्क्षणिक मान भिन्न हैं तथा वे किसी विशेष समय पर घूर्णन गति पर निर्भर करते हैं।",
+      "continues_on_next": false,
+      "bold_terms": [],
+      "italic_terms": [
+        "ε",
+        "I"
+      ]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "वैद्युतचुंबकीय प्रेरण",
+    "157",
+    "उदाहरण 6.2",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens with the solution (हल) of Example 6.2, whose question is on the previous page; it starts a new paragraph, not mid-sentence. The rotated side-strip labels beside the two example boxes read 'उदाहरण 6.2' and 'उदाहरण 6.3' and were left out of the blocks; only the first is listed as removed, because 'उदाहरण 6.3' is also the printed heading of the example kept in block 10. The row of blocks 3-4 is one printed line: the formula carries a Devanagari subscript, so it is deferred as an equation."
+}

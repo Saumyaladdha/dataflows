@@ -1,0 +1,18 @@
+{
+  "passages": [
+    [1, 2],
+    [3],
+    [4, 5, 6, 7, 8, 9],
+    [10],
+    [11],
+    [12, 13, 14, 15],
+    [16],
+    [17],
+    [18, 19],
+    [20, 21],
+    [22, 23, 24, 25, 26],
+    [27, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42],
+    [28]
+  ],
+  "note": "Block 36 (box) holds only the label of Example 4.12, so it is kept with that worked example instead of standing alone. Input looks damaged in places: blocks 30-33 of the solution seem out of order (block 31 'isliye' comes before the equation in block 32, and block 33 starts with a stray ohm sign and repeats 'isliye'); block 19 reads 'R_G + R R :' and seems to have lost a relation sign; block 35 has '- 0.02' where an approximately-equal sign is expected."
+}

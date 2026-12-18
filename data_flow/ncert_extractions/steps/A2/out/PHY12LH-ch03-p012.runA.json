@@ -1,0 +1,184 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "box",
+      "text": "उदाहरण 3.4 प्लैटिनम प्रतिरोध तापमापी के प्लैटिनम के तार का प्रतिरोध हिमांक पर 5 Ω तथा भाप बिंदु पर 5.23 Ω है। जब तापमापी को किसी तप्त-ऊष्मक में प्रविष्ट कराया जाता है तो प्लैटिनम के तार का प्रतिरोध 5.795 Ω हो जाता है। ऊष्मक का ताप परिकलित कीजिए।",
+      "bold_terms": [
+        "उदाहरण 3.4"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "हल",
+      "bold_terms": [
+        "हल"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        540,
+        458,
+        1068,
+        504
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "अब,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        640,
+        506,
+        1080,
+        764
+      ],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "3.9 विद्युत ऊर्जा, शक्ति"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "किसी चालक AB पर विचार कीजिए जिसमें A से B की ओर I धारा प्रवाहित हो रही है। A तथा B पर विद्युत विभव क्रमश: V(A) एवं V(B) से निरूपित किए गए हैं। चूँकि धारा A से B की ओर प्रवाहित हो रही है, V(A) > V(B) और चालक AB के सिरों के बीच विभवांतर V = V(A) – V(B) > 0 है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "I",
+        "V"
+      ]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "∆t काल अंतराल में, आवेश की एक मात्रा ∆Q = I ∆t A से B की ओर चलती है। परिभाषानुसार बिंदु A पर आवेश की स्थितिज ऊर्जा Q V(A) थी तथा इसी प्रकार बिंदु B पर आवेश की स्थितिज ऊर्जा Q V(B) है। इसलिए स्थितिज ऊर्जा में यह परिवर्तन ∆Uₚₒₜ है",
+      "bold_terms": [],
+      "italic_terms": [
+        "t",
+        "Q",
+        "I",
+        "V",
+        "Uₚₒₜ"
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        490,
+        1170,
+        1452,
+        1308
+      ],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "यदि आवेश चालक के अंदर बिना संघट्ट किए गतिमान हैं तो उनकी गतिज ऊर्जा भी परिवर्तित होती है जिससे कि समस्त ऊर्जा अपरिवर्तित रहे। समस्त ऊर्जा के संरक्षण से यह परिणाम निकलता है कि",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        490,
+        1440,
+        1452,
+        1492
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "अथवा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        490,
+        1538,
+        1452,
+        1580
+      ],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "अत: चालक के अंदर विद्युत क्षेत्र के प्रभाव से अगर आवेश मुक्त रूप से गतिमान रहते तो उनकी गतिज ऊर्जा बढ़ जाती। तथापि, हमने पहले समझा है कि सामान्य तौर पर, आवेश त्वरित गति से गमन नहीं करते हैं बल्कि अपरिवर्ती अपवाह वेग से चलते हैं। यह पारगमन की अवधि में आयनों तथा परमाणुओं से संघट्ट के कारण होता है। संघट्टों के समय आवेशों द्वारा प्राप्त की गई ऊर्जा, परमाणुओं के साथ आपस में बाँट ली जाती है। परमाणु ज्यादा प्रबल रूप से कंपन करते हैं अर्थात चालक गर्म हो जाते हैं। इस प्रकार एक वास्तविक चालक में काल अंतराल ∆t में ऊष्मा के रूप में क्षयित ऊर्जा का परिमाण",
+      "bold_terms": [],
+      "italic_terms": [
+        "t"
+      ]
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        490,
+        1864,
+        1452,
+        1904
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "प्रति एकांक समय में क्षय हुई ऊर्जा क्षयित शक्ति के बराबर है P = ∆W/∆t और हम प्राप्त कर सकते हैं",
+      "bold_terms": [],
+      "italic_terms": [
+        "P",
+        "W",
+        "t"
+      ]
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        490,
+        1994,
+        1452,
+        2036
+      ],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "90",
+    "उदाहरण 3.4",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 3.4' is the rotated label on the blue side tab of the example box, printed in addition to the lead-in kept in block 1. In block 8 only the Q of '∆Q' is printed italic; the Q in 'Q V(A)' and 'Q V(B)' is printed upright. Block 3 (the given values printed on the हल row) is deferred as an equation: the check scores that symbol-and-number line 0% against the text layer even when it is copied verbatim from it."
+}

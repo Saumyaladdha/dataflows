@@ -1,0 +1,31 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "अर्थात", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [494, 340, 1452, 426], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "यह व्युत्पत्ति संपर्क में रखे कई पतले लेंसों के निकाय के लिए भी मान्य है। यदि f₁, f₂, f₃,... फ़ोकस दूरियों के बहुत से लेंस एक-दूसरे के संपर्क में रखे हैं, तो इस संयोजन की प्रभावी फ़ोकस दूरी होगी :", "bold_terms": [], "italic_terms": ["f₁", "f₂", "f₃"]},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [494, 574, 1452, 660], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "क्षमता के पदों में समीकरण (9.31) को इस प्रकार भी लिखा जा सकता है", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [494, 714, 1452, 760], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "यहाँ P इस लेंस संयोजन की नेट क्षमता है। ध्यान दीजिए, समीकरण (9.32) में अलग-अलग क्षमताओं का बीजगणितीय योग दिया गया है, अर्थात समीकरण के दक्षिण पक्ष में कुछ पद धनात्मक (उत्तल लेंसों के लिए) तथा कुछ पद ऋणात्मक (अवतल लेंसों के लिए) हो सकते हैं। लेंसों के संयोजन हमें व्युत्पन्न आवर्धन क्षमता के अपसारित अथवा अभिसारित लेंस प्राप्त करने में सहायक होते हैं तथा ये प्रतिबिंब की तीक्ष्णता में भी वृद्धि कर देते हैं। क्योंकि पहले लेंस द्वारा बना प्रतिबिंब दूसरे लेंस के लिए बिंब बन जाता है, समीकरण (9.25) में यह अंतर्निहित है कि संयोजन का कुल आवर्धन m, अलग-अलग आवर्धनों (m₁, m₂, m₃,..) के गुणनफल के बराबर होता है।", "bold_terms": [], "italic_terms": ["P", "m", "m₁", "m₂", "m₃"]},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [494, 1056, 1452, 1097], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "इस प्रकार के लेंसों के संयोजन सामान्यत: कैमरों, सूक्ष्मदर्शियों, दूरबीनों तथा अन्य प्रकाशिक यंत्रों के लेंसों के डिज़ाइन में उपयोग किए जाते हैं।", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "उदाहरण 9.8 चित्र 9.20 में दिए गए लेंसों के संयोजन द्वारा निर्मित प्रतिबिंब की स्थिति ज्ञात कीजिए।", "bold_terms": ["उदाहरण 9.8"], "italic_terms": []},
+    {"n": 11, "kind": "figure", "needs_special": true, "bbox": [676, 1318, 1232, 1602], "text": ""},
+    {"n": 12, "kind": "figure_caption", "text": "चित्र 9.20"},
+    {"n": 13, "kind": "paragraph", "text": "हल पहले लेंस द्वारा निर्मित प्रतिबिंब", "bold_terms": ["हल"], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [478, 1726, 630, 1806], "text": ""},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [478, 1818, 656, 1898], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "अथवा", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [545, 1904, 698, 1944], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "पहले लेंस द्वारा निर्मित प्रतिबिंब दूसरे लेंस के लिए बिंब की भाँति कार्य करता है। यह दूसरे लेंस के दायीं ओर (15 – 5) cm = 10 cm दूरी पर है। यद्यपि प्रतिबिंब वास्तविक है परंतु यह दूसरे", "continues_on_next": true, "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "238",
+    "भौतिकी",
+    "उदाहरण 9.8",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 9.8' is the rotated label in the blue side strip of the example panel; the example's own printed lead-in is kept in block 10. Blocks 10-18 are printed on the grey example panel, which continues on the next page."
+}

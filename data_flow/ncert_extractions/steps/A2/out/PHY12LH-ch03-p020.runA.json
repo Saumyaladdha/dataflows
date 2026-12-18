@@ -1,0 +1,188 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "हल\nनेटवर्क की प्रत्येक शाखा के लिए एक अज्ञात धारा निर्धारित की गयी है जिसे किरखोफ के नियम को लागू कर ज्ञात करना है। प्रारंभ में ही अज्ञातों की संख्या कम करने के लिए प्रत्येक शाखा में अज्ञात विद्युत धारा को निर्दिष्ट करने हेतु किरखोफ के प्रथम नियम का उपयोग करते हैं। इस प्रकार, हमारे पास तीन अज्ञात धाराएँ I₁, I₂ तथा I₃ हैं जिन्हें तीन विभिन्न बंद पाशों में किरखोफ के द्वितीय नियम के उपयोग से ज्ञात कर सकते हैं।",
+      "continues_from_previous": false,
+      "bold_terms": ["हल"],
+      "italic_terms": ["I₁", "I₂", "I₃"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "बंद पाश ADCA में किरखोफ के द्वितीय नियम के उपयोग से हमें निम्नलिखित व्यंजक प्राप्त होता है—",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [488, 555, 1402, 595],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "अर्थात",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 594, 782, 632],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "बंद पाश ABCA के लिए हमें प्राप्त होता है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [488, 669, 830, 708],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "अर्थात",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 706, 1402, 745],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "बंद पाश BCDEB के लिए हमें प्राप्त है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [488, 782, 896, 821],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "अर्थात",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 820, 1402, 858],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "समीकरण (a), (b) व (c) तीन युगपत समीकरण हैं जिनमें तीन राशियाँ अज्ञात हैं, इन्हें सामान्य विधि से हल किया जा सकता है। इस प्रकार,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [488, 934, 932, 1002],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "परिपथ जाल की विभिन्न शाखाओं में धाराएँ इस प्रकार हैं:",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [487, 1041, 995, 1183],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "यह आसानी से सत्यापित किया जा सकता है कि यदि किरखोफ के नियम को शेष बंद पाशों में उपयोग किया जाए तो हमें कोई अन्य स्वतंत्र समीकरण नहीं प्राप्त होगा अर्थात धाराओं के उपरोक्त मान नेटवर्क के हर बंद पाश के लिए द्वितीय नियम को संतुष्ट करेंगे। उदाहरण के तौर पर बंद परिपथ BADEB के लिए कुल वोल्टता पात",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1331, 834, 1403],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "शून्य होगा, जैसा कि किरखोफ के द्वितीय नियम द्वारा अपेक्षित है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 21,
+      "kind": "heading",
+      "text": "3.13 व्हीटस्टोन सेतु"
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "किरखोफ के एक अनुप्रयोग के रूप में चित्र 3.18 में दिखाए परिपथ पर विचार कीजिए, जो कि व्हीटस्टोन सेतु कहलाता है। सेतु में चार प्रतिरोधक R₁, R₂, R₃ तथा R₄ होते हैं। विकर्णत: विपरीत बिंदुओं (चित्र में A तथा C) के एक युग्म से कोई विद्युत स्रोत संबद्ध है। यह (अर्थात AC) बैटरी भुजा कहलाती है। दूसरे दो शीर्ष बिंदुओं, B तथा D के मध्य एक गैल्वेनोमीटर (जो विद्युत धारा के संसूचन की एक युक्ति है) संबद्ध है। यह लाइन, जिसे चित्र में BD से दिखाया गया है, गैल्वेनोमीटर भुजा कहलाती है।",
+      "bold_terms": [],
+      "italic_terms": ["R₁", "R₂", "R₃", "R₄"]
+    },
+    {
+      "n": 23,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [130, 1438, 512, 1960],
+      "text": ""
+    },
+    {
+      "n": 24,
+      "kind": "figure_caption",
+      "text": "चित्र 3.18 व्हीटस्टोन सेतु",
+      "bold_terms": ["चित्र 3.18"],
+      "italic_terms": []
+    },
+    {
+      "n": 25,
+      "kind": "paragraph",
+      "text": "सरलता के लिए हम कल्पना करते हैं कि सेल में कोई आंतरिक प्रतिरोध नहीं है। सामान्यत: G से होकर विद्युत धारा $I_{\\mathrm{g}}$ तथा सभी प्रतिरोधकों से होकर भी धारा प्रवाहित होगी। उस संतुलित सेतु का उदाहरण एक विशेष महत्व रखता है जिसमें प्रतिरोधक ऐसे हों कि $I_{\\mathrm{g}}$ = 0। हम आसानी से ऐसी संतुलन अवस्था प्राप्त कर सकते हैं जिससे G से होकर कोई धारा प्रवाहित नहीं होती। ऐसे प्रकरण में, संधि D तथा B के लिए (चित्र देखिए) किरखोफ के संधि नियम को अनुप्रयुक्त करने पर हमें संबंध I₁ = I₃ तथा I₂ = I₄ तुरंत",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["I₁", "I₃", "I₂", "I₄"]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "98",
+    "भौतिकी",
+    "उदाहरण 3.6",
+    "Reprint 2026-27"
+  ],
+  "note": "Blocks 1-20 are the solution (हल) of Example 3.6, inside the example box whose question is not on this page; the page opens on a fresh paragraph (हल), so the first block is not marked as a continuation. The vertical side tab 'उदाहरण 3.6' is listed as removed. The footer stamp reads 'Reprint 2026-27'. The upright subscript g has no Unicode form, so that symbol is written as inline LaTeX."
+}

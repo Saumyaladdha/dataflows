@@ -32,11 +32,15 @@ What this module decides, and the measurement behind each:
 """
 
 import argparse
+import copy
 import collections
+import statistics
+import glob
 import hashlib
 import json
 import os
-import re
+import hindi_re as re
+import re as _plain_re
 import unicodedata
 import sys
 
@@ -391,6 +395,12 @@ def stitch_across_pages(blocks):
                 # prose printed in the box's blue bold type with its tint
                 if x["el"].get("a2_kind") == "box" and b["el"].get("a2_kind") != "box":
                     return True
+                # ...and the previous page's FOOTNOTE (`* It will not be proper to say ...`):
+                # PHY12O ch01 p027's `projection of area normal to E ...` was stitched onto
+                # p026's footnote and printed its lines at the footnote's 9pt
+                if (re.match(r"\s*[*†‡]\s*\S", t) and x.get("page_file") != b.get("page_file")
+                        and not re.match(r"\s*[*†‡]", b["el"].get("text") or "")):
+                    return True
                 return (x["el"]["role"] in ("figure", "table", "figure_caption")
                         or (x["el"]["role"] == "list" and len(t) < 120
                             and re.match(r"^\(\s?[a-h]\s?\)\s*\S", t)
@@ -402,8 +412,12 @@ def stitch_across_pages(blocks):
                 prev = out[k]
         # An equation is never stitched into prose, nor prose into an equation: each is set on
         # its own lines, and run together the formula printed as inline text.
+        # (never onto a SCRAP: PHY11O ch04 p018 ends on the `∆` of item 13's fraction, left as
+        # a paragraph of its own; p019's `as ∆t tends to zero :` was joined onto it and printed
+        # one word to a line in the scrap's sliver of a box, at the foot of the wrong page)
         if (prev and b["continues_from_previous"]
                 and prev["el"]["role"] == b["el"]["role"] == "paragraph"
+                and re.search(r"[A-Za-z]{3,}", prev["el"].get("text") or "")
                 and not prev["el"].get("latex") and not b["el"].get("latex")):
             # Each page's printed lines, kept per fragment, so the halves can be placed line
             # by line on their own pages (`_apply_line_geom`) instead of reflowed.
@@ -602,7 +616,7 @@ def _split_item_runs(runs):
         # A LETTER PRINTED TWICE opens a row of its own. BIO11L ch16 p215's match table prints
         # `(d) Uricotelism` and then `(d) ADH` on the next line; `(d)` was no successor of `(d)`,
         # so ADH's row ran on inside Uricotelism's. The sequence stays where it was.
-        elif mk == cur and len(mk) == 1 and mk.isalpha():
+        elif mk == cur and len(mk) == 1 and re.alpha(mk):
             cuts.append(m.start())
     # A LIST WITH NO PRINTED MARKERS IN ITS TEXT is still one item per line when every line is
     # short: the book's bullets are glyphs in a separate column, so A2 read `Interphase\nM Phase
@@ -743,11 +757,25 @@ def node_from(block, book_base, chapter_num, path):
             # a physics table's caption line (`_mark_tables`): the crop prints under it
             node["caption_box"] = {"page": el.get("page"), "src": "measured",
                                    "bbox": [round(v, 4) for v in el["caption_bbox_sheet"]]}
+            # ...and its PRINTED LINES, as a figure caption's: flowed, PHY11O ch11's `Table 11.2
+            # Values of coefficient of volume / expansion for some substances` broke `expan- /
+            # sion` and set its turnover under the label instead of hung under the text
+            if el.get("line_boxes_pt"):
+                _cr = _print_rows(el)
+                if _cr and len({r.get("row") for r in _cr}) >= 2:
+                    node["_caption_rows"] = _cr
         if el.get("grid_drawn"):
             node["grid_drawn"] = True
             if el.get("caption_bbox_sheet"):
                 node["caption_box"] = {"page": el.get("page"), "src": "measured",
                                        "bbox": [round(v, 4) for v in el["caption_bbox_sheet"]]}
+                # (its printed lines too: PHY11O ch13's drawn `Table13.2 Measured values of specific
+                # heat / capacities of some gases` broke `ca- / pacities` when flowed)
+                if el.get("line_boxes_pt"):
+                    _cr = [r for r in (_print_rows(el) or []) if r.get("bbox")
+                           and r["bbox"][3] <= el["caption_bbox_sheet"][3] + 0.004]
+                    if _cr and len({r.get("row") for r in _cr}) >= 2:
+                        node["_caption_rows"] = _cr
             # THE CELLS ARE TEXT. Storing only the grid left every cell out of `body`, so a
             # search for `Monocotyledonae` or `Anacardiaceae` found nothing -- 17 words of
             # Table 1.1 were absent from the chapter's text entirely.
@@ -850,6 +878,10 @@ def node_from(block, book_base, chapter_num, path):
                 node["eq_number"] = el["eq_number"]
                 if el.get("eq_number_at") is not None:
                     node["eq_number_at"] = el["eq_number_at"]
+                if el.get("eq_numbers_at"):
+                    node["eq_numbers_at"] = el["eq_numbers_at"]
+                    if el.get("eq_numbers_own_row"):
+                        node["eq_numbers_own_row"] = True
         node["body_md"] = ct.to_body_md(body, marks)
         node["sentences"] = ct.split_sentences(body)
         terms = ct.terms_in(body, marks)
@@ -898,6 +930,10 @@ def node_from(block, book_base, chapter_num, path):
     if el.get("line_boxes"):
         node["line_boxes"] = el["line_boxes"]
     node.update(_typography(el, node.get("body") or ""))
+    # (a list of formulae A2S set as one array: set a line each, at the text's size, never fitted
+    # to the box measured off the layer's broken formula pieces -- `formula_rows`)
+    if el.get("no_rows"):
+        node["formula_rows"] = True
     # The printed lines, for line-by-line placement (`_apply_line_geom`, after the text passes).
     # (and a QUESTION's, for its `q_line_geom`: PHY11L ch13's 13.4, 13.10 and 13.13 came in typed
     # as questions and, with no rows, flowed -- 13.13's parts printed above Fig. 13.21, not under)
@@ -950,6 +986,20 @@ def node_from(block, book_base, chapter_num, path):
     # text the book sets sideways (`extract_page_layout`, PHY12O's margin notes)
     if node.get("kind") == "section" and _hang_pt(el):
         node["hang_pt"] = _hang_pt(el)
+    # (a BOX'S TITLE in small capitals too, as the numbered headings are marked: PHY12O ch01
+    # p003's `UNIFICATION OF ELECTRICITY AND MAGNETISM` and p041's `ON SYMMETRY OPERATIONS` are
+    # set U + NIFICATION ..., and printed in title case)
+    # (box titles only -- the headings `_split_box_titles` cut from a box, numbered 1000 up)
+    # (...or any title set WHITE on a tab: PHY12O ch02 p027's `ELECTRIC DISPLACEMENT`, read by A2
+    # as a heading block of its own)
+    if (node.get("kind") == "section" and not node.get("small_caps")
+            and ((el.get("a2_block_n") or 0) >= 1000
+                 or any((r.get("color") or "").lower() == "#ffffff" and (r.get("t") or "").strip()
+                        for r in el.get("runs") or []))):
+        _t = node.get("title") or el.get("text") or ""
+        _sc = sum(len((r.get("t") or "").strip()) for r in el.get("runs") or [] if r.get("sc"))
+        if _t and _sc >= 0.5 * len(re.sub(r"\s", "", _t)):
+            node["small_caps"] = True
     if el.get("rotated"):
         node["rotated"] = el["rotated"]
         node.pop("_print_rows", None)
@@ -1025,6 +1075,11 @@ def _print_rows(el):
     match table prints `(a) Chlamydomonas` and `(i) Moss` on one row in two columns, and each
     must be placed at its own x. Pieces that touch -- `20` and its superscript `th` -- are one.
     """
+    # (none for a list of formulae A2S set as one array (`join_agent_text.labelled_rows_from_latex`):
+    # the layer's rows are the formulae broken at every script, and matched against them PHY11O
+    # ch03 p022's `(b) v(t2) = ...` was run onto `(a)`'s line -- the parts are set a line each)
+    if el.get("no_rows"):
+        return []
     lines = [ln for ln in (el.get("line_boxes_pt") or []) if (ln.get("text") or "").strip()]
     pt, sh = el.get("bbox_pt"), el.get("bbox_sheet") or el.get("bbox")
     if len(lines) < 2 or not pt or not sh or (pt[2] - pt[0]) <= 0 or (pt[3] - pt[1]) <= 0:
@@ -1047,6 +1102,8 @@ def _print_rows(el):
         b = ln["bbox_pt"]
         return 0 if (b[0] + b[2]) / 2.0 < mid_x else 1
 
+    _hs = sorted(ln["bbox_pt"][3] - ln["bbox_pt"][1] for ln in lines)
+    h_typ = max(_hs[len(_hs) // 2], 6.0)        # the block's typical line height
     rows = []                                   # grouped by vertical overlap, as the extractor
     ordered = (lines if multi_col
                else sorted(lines, key=lambda l: (l["bbox_pt"][1] + l["bbox_pt"][3]) / 2))
@@ -1056,12 +1113,22 @@ def _print_rows(el):
         for r in rows:
             if r.get("col", 0) != c:
                 continue
-            if min(y1, r["y1"]) - max(y0, r["y0"]) >= 0.5 * min(y1 - y0, r["y1"] - r["y0"]):
+            # (...and the SAME FOOT, within half the row's first line: a raised glyph stretches a
+            # line's box upward, not its foot -- PHY11O ch04 p002's `over a letter, say v⃗ ...`
+            # carries its arrow high enough to overlap `... an arrow placed` above it, the two
+            # printed lines were one row, and set as one they were squeezed into one line)
+            # (only between two LONG lines a full line apart: a fraction's denominator or a
+            # lowered script is a short piece with its own foot, and is the row's -- split off,
+            # paragraphs in ch06, ch13, ch14 and ch15 lost their line placement)
+            _apart = (abs(y1 - r["foot"]) > 0.8 * h_typ and len((ln.get("text") or "").strip()) >= 20
+                      and any(len((x.get("text") or "").strip()) >= 20 for x in r["lines"]))
+            if (min(y1, r["y1"]) - max(y0, r["y0"]) >= 0.5 * min(y1 - y0, r["y1"] - r["y0"])
+                    and not _apart):
                 r["lines"].append(ln)
                 r["y0"], r["y1"] = min(r["y0"], y0), max(r["y1"], y1)
                 break
         else:
-            rows.append({"y0": y0, "y1": y1, "lines": [ln], "col": c})
+            rows.append({"y0": y0, "y1": y1, "lines": [ln], "col": c, "foot": y1})
     rows.sort(key=lambda r: (r.get("col", 0), r["y0"]))
     out = []
     for k, r in enumerate(rows):
@@ -1108,7 +1175,8 @@ def _is_letter(ch):
     # Letters only: a DIGIT may be a script on one side and plain on the other -- the body's
     # `CO₂` is the page line's `CO2` (BIO11L ch09 p105), so counting digits left that paragraph
     # unplaced and flowed across Table 9.1. Every line still has its letters to match on.
-    return ch.isalpha() and ch not in _NOT_LETTER
+    # (the INCREMENT sign `∆` is the Greek `Δ` on both sides -- `_letters` reads it so)
+    return (re.alpha(ch) or ch == "∆") and ch not in _NOT_LETTER
 
 
 def _fold(ch):
@@ -1117,6 +1185,16 @@ def _fold(ch):
     ...and a Greek letter matches the Symbol font's Latin the layer may print for it: PHY12L ch04
     p006's `T = 2π/ω ≡ 1/ν` is `T= 2p/ w º 1/n` on the page line, and the paragraph beside
     Figure 4.6 flowed full width over the figure's caption."""
+    # (...and a letter with a HAT is its letter: the text's precomposed `î`, `ĵ` against the
+    # layer's `ˆi`, `ˆj` -- PHY11O ch07 p012's `Note that the magnitude of î × ĵ ...` matched no row)
+    # (every accented letter, as `_letters` reads the page line: folded there and not here,
+    # PHY11O ch02 p005's `0.6 Å` was `a` on the line and `å` in the text, and its paragraph
+    # lost its lines)
+    if ch == "∆":
+        ch = "Δ"
+    d_ = unicodedata.normalize("NFD", ch)
+    if len(d_) > 1 and unicodedata.category(d_[0]) != "Mn":
+        ch = d_[0]
     return (unicodedata.normalize("NFKC", ch).lower()[:1] or ch.lower()).translate(_GREEK_LATIN)
 
 
@@ -1130,7 +1208,23 @@ _GREEK_CMD = {"alpha": "a", "beta": "b", "gamma": "g", "delta": "d", "epsilon": 
 
 
 def _letters(s):
-    return "".join(_fold(ch) for ch in (s or "") if _is_letter(ch))
+    # (a DEGREE SIGN set as a raised `o` after its number is no letter: PHY11O ch02 p004's row
+    # `is 1o 54′. Given ...` read `isogiven` against the text's `is 1° 54′` -- the line was not
+    # found, the break slid back into `observati|on`, and the word printed cut)
+    s = re.sub(r"(?<=\d)o(?![A-Za-z])", "", s or "")
+    # (the layer's INCREMENT sign `∆` (U+2206) is the text's Greek `Δ`, a letter: PHY11O ch11
+    # p009's `m s1 Al∆T` was a letter short of `m₁ s_Al ΔT`, and the working lost its lines)
+    # (...but one the layer set INSIDE A WORD is a stacked fraction's, out of its place: PHY11O
+    # ch15 p009's `volumetric strai∆n V.` has the `∆` of `∆V/V` inside `strain`)
+    s = re.sub(r"(?<=[A-Za-z])[∆Δ](?=[A-Za-z])", "", s)
+    s = s.replace("∆", "Δ")
+    # (a unit vector's HAT is no letter either side: the layer prints `ˆi×ˆj`, a modifier `ˆ`
+    # before its letter, and the text `î × ĵ`, precomposed -- PHY11O ch07 p012's `Note that the
+    # magnitude of î × ĵ ...` and p017's `Answer Here r = î − ĵ + k̂` matched no row, and the
+    # paragraphs flowed: 16 lines' depth for the book's 8, and the answer run into one line)
+    s = "".join(ch for ch in unicodedata.normalize("NFD", "".join(c for c in s if c not in _NOT_LETTER))
+                if not (unicodedata.category(ch) == "Mn" and not "\u0900" <= ch <= "\u0963" or "ʰ" <= ch <= "˿"))
+    return "".join(_fold(ch) for ch in s if _is_letter(ch))
 
 
 def _line_geom(rows, body):
@@ -1160,8 +1254,16 @@ def _line_geom(rows, body):
         out_, last_f = [], None
         for x in g:
             f = x.get("from")
+            # (...or a row of its own that OVERLAPS the piece before it: a fraction's layer pieces
+            # form rows of their own -- PHY11O ch04 p019's item 14 `is given by: a = (v - v')/dt
+            # = dv/dt` set its formula in a 13mm sliver, one fraction piece wide, below the line)
+            _ov = (x.get("bbox") and out_ and out_[-1].get("bbox")
+                   and min(x["bbox"][3], out_[-1]["bbox"][3]) - max(x["bbox"][1], out_[-1]["bbox"][1]) > 0
+                   # (to its RIGHT, on its line -- never the next line opening on a formula:
+                   # ch05 p010's `p_g = - p_b i.e. ...` was run onto `firing and p_g is ...`)
+                   and x["bbox"][0] >= out_[-1]["bbox"][2] - 0.004)   # (sheet fractions)
             if (out_ and isinstance(f, int) and f in starts_
-                    and (x.get("row") == out_[-1].get("row") or f == last_f)
+                    and (x.get("row") == out_[-1].get("row") or f == last_f or _ov)
                     and x.get("bbox") and out_[-1].get("bbox")):
                 p_ = out_[-1]
                 p_["bbox"] = [min(p_["bbox"][0], x["bbox"][0]), min(p_["bbox"][1], x["bbox"][1]),
@@ -1183,13 +1285,82 @@ def _line_geom(rows, body):
                 continue
             # (the break is often gone by now -- the text joined with spaces: a row the book
             # OPENS with an operator before its first letter starts at that operator)
-            rt = next((r.get("text") or "" for r in rows or [] if r.get("row") == g[i].get("row")), "")
+            # (the row BY ITS BOX first: a question's rows are pooled from several blocks and
+            # their numbers repeat -- PHY11O ch05 5.11 read another block's row, found it opening
+            # on `=` and moved `t =`'s `=` to the start of `11s ? (Neglect ...)`)
+            rt = next((r.get("text") or "" for r in rows or [] if r.get("bbox") == g[i].get("bbox")),
+                      None)
+            if rt is None:
+                rt = next((r.get("text") or "" for r in rows or [] if r.get("row") == g[i].get("row")), "")
             pre = re.split(r"[^\W\d_]", rt.strip(), maxsplit=1)[0].strip()
-            if pre and pre[0] in "=≈+×<>":
+            if pre and pre[0] in ("=≈+×<>±" if re.ACTIVE else "=≈+×<>"):   # (`± 2λ, ± 3λ हैं।`: ch10 p009)
                 k = body.rfind(pre[0], p_ + 1, f)
                 if k > p_ and not _letters(re.sub(r"\\[A-Za-z]+", "", body[k:f])):
                     g[i]["from"] = k
+        # A ROW THAT OPENS ON A FORMULA THE PAGE HAS NO TEXT FOR starts at that formula. PHY11O
+        # ch02 p012's Example 2.10 ends `1/R' = 1/R1 + 1/R2 and dR'/R'^2 = ...` on a line whose only
+        # text is `and` (the fractions are not text); matched on `and` the row began there, and
+        # `1/R' = ...` hung on the line above, which shrank to hold it. A row standing in from the
+        # block's left edge by more than a word, after inline maths, starts at that maths.
+        # (the edge of the TURNOVER lines: a question's first line hangs its number out left,
+        # and measured from it every turnover of PHY11O ch05 5.11 stood "indented" -- its last
+        # line was pulled back over `t =` and set at the number's edge)
+        x0s = [x["bbox"][0] for x in g[1:] if x.get("bbox")] or [x["bbox"][0] for x in g if x.get("bbox")]
+        left = min(x0s) if x0s else None
+        for i in range(1, len(g)):
+            f, p_, bb_ = g[i].get("from"), g[i - 1].get("from"), g[i].get("bbox")
+            if not (isinstance(f, int) and isinstance(p_, int) and f > p_ and bb_ and left is not None):
+                continue
+            # (the row's FIRST piece only: a second piece on its row stands in by the first's
+            # width -- PHY11O ch02 p007's `2π in` / `T = 2π√(L/g), have a large ...`)
+            if bb_[0] - left < 0.04 or g[i].get("row") == g[i - 1].get("row"):
+                continue
+            m_ = re.search(r"\$[^$]+\$\s*$", body[p_:f])
+            if m_ and m_.start() > 0 and _letters(body[p_:p_ + m_.start()]):
+                g[i]["from"] = p_ + m_.start()
+                g[i]["bbox"] = [left] + list(bb_[1:])
+        # NEVER A LINE THAT OPENS ON THE LAST SENTENCE'S STOP: PHY11O ch05 p005's bullet rows
+        # (`• If two stones, ...`) stepped back one character for their bullet glyph and began on
+        # the previous item's `.` -- every item lost its stop and the next opened `. If two ...`
+        for i in range(1, len(g)):
+            f = g[i].get("from")
+            if (isinstance(f, int) and 0 < f < len(body) - 2 and body[f] in ".,;:"
+                    and body[f + 1] == " " and not body[f - 1].isspace()):
+                g[i]["from"] = f + 2
+        # NEVER A BREAK INSIDE A WORD the book does not hyphenate there: a line start that slid
+        # into a word (PHY11O ch02 p004 printed `... directions of observati` / `on is 1° 54′`)
+        # goes to the nearer end of that word
+        for i in range(1, len(g)):
+            f, p_ = g[i].get("from"), g[i - 1].get("from")
+            if (not isinstance(f, int) or not isinstance(p_, int) or g[i - 1].get("hyphen")
+                    or not 0 < f < len(body) or not (re.alpha(body[f - 1]) and re.alpha(body[f]))):
+                continue
+            back = max(body.rfind(" ", 0, f), body.rfind("\n", 0, f)) + 1
+            fwd = len(body)
+            for sep in (" ", "\n"):
+                k = body.find(sep, f)
+                if k >= 0:
+                    fwd = min(fwd, k + 1)
+            nxt = g[i + 1].get("from") if i + 1 < len(g) else None
+            cand = [c for c in (back, fwd) if c > p_ and "$" not in body[min(c, f):max(c, f)]
+                    and (not isinstance(nxt, int) or c < nxt)]
+            if cand:
+                g[i]["from"] = min(cand, key=lambda c: abs(c - f))
     return g
+
+
+def _literal_index(body):
+    """`body` squeezed for a literal search -- spaces out, each character NFKC'd (`10⁹` is `109`,
+    `Q₂` is `Q2`) and dashes one form -- with each squeezed character's index in `body`."""
+    out, idx = [], []
+    for i, ch in enumerate(body or ""):
+        if ch.isspace():
+            continue
+        for c_ in unicodedata.normalize("NFKC", ch):
+            if not c_.isspace():
+                out.append(c_)
+                idx.append(i)
+    return re.sub(r"[‐-‒–—−-]", "-", "".join(out)), idx
 
 
 def _line_geom_raw(rows, body):
@@ -1258,9 +1429,37 @@ def _line_geom_raw(rows, body):
         for r in rows:
             _rl[r.get("row")] += _letters(r.get("text"))
         _ord = sorted(k for k in _rl if k is not None)
-        _mid = {k for k in _ord[1:-1] if 0 < len(_rl[k]) <= 2}
+        # (a row that is ONLY those letters -- `a`, `a a` -- never a line of values with a unit:
+        # PHY11O ch11 p013's `= 1005000 J`, `(100 °C)`, `= 1255800 J` have one letter each and
+        # were dropped, run onto the lines above them)
+        _rtx = collections.defaultdict(str)
+        for r in rows:
+            _rtx[r.get("row")] += re.sub(r"\s", "", r.get("text") or "")
+        _mid = {k for k in _ord[1:-1] if 0 < len(_rl[k]) <= 2
+                and not re.search(r"\d{2,}|[()=]", _rtx[k])}
         if _mid:
             rows = [r for r in rows if r.get("row") not in _mid]
+    # ...and with the maths written in the text itself (no `$`), a middle row that is ONLY a
+    # letter or two -- a stacked fraction's denominator: PHY11O ch10 p011's `v2 = (A/a) v1` sets
+    # its `a` a row of its own under `at the constriction becomes v2 = A v1. Then`, and the
+    # Venturi-meter paragraph lost its lines
+    elif rows:
+        _rt = collections.defaultdict(str)
+        for r in rows:
+            _rt[r.get("row")] += (r.get("text") or "").strip()
+        _ord = sorted(k for k in _rt if k is not None)
+        # (Greek capitals and the increment sign too: PHY11O ch04 p016's lone `∆` over `∆v/∆t`)
+        _mid = {k for k in _ord[1:-1] if re.fullmatch(r"[A-Za-zα-ωΑ-Ω∆]{1,2}\d?", _rt[k])}
+        if _mid:
+            rows = [r for r in rows if r.get("row") not in _mid]
+    # ...and a LAST row that is only a narrow letter or two -- a stacked fraction's denominator
+    # under the last line: PHY11O ch13 p009's `Hence difference ΔV/V = 0.44 %.` came as `Hence
+    # difference` and `V`, and the sentence's end was squeezed into the `V`'s 4mm box
+    if (rows and len({r.get("row") for r in rows}) >= 2
+            and re.fullmatch(r"[A-Za-zΑ-Ωα-ω∆]{1,2}", (rows[-1].get("text") or "").strip())
+            and rows[-1].get("bbox") and rows[-1]["bbox"][2] - rows[-1]["bbox"][0] < 0.04
+            and not any(r is not rows[-1] and r.get("row") == rows[-1].get("row") for r in rows)):
+        rows = rows[:-1]
     if not rows or len(rows) < 2 or not body:
         return None
     # A PRINTED LINE WITH NO LETTERS -- `11.5).` closing `... electron flow (Figure` on BIO11L
@@ -1285,6 +1484,13 @@ def _line_geom_raw(rows, body):
         # later row onto the wrong measured line; they go back in by position at the end)
         apart = [g for g in geom if g.get("align") == "center"]
         geom = [g for g in geom if g.get("align") != "center"]
+        # (...unless a letterless row set aside here stands at its place: that row IS the
+        # formula, and goes back measured -- PHY12O ch06 p023's `= 100 × 0.01 × ... × 0.5`,
+        # kept as well as a centred copy, printed in the middle of Example 6.11's panel)
+        _aside = [r["bbox"] for r in rows if not _letters(r["text"]) and r.get("bbox")]
+        apart = [g for g in apart if not any(
+            min(g["bbox"][3], b[3]) - max(g["bbox"][1], b[1]) >= 0.5 * min(g["bbox"][3] - g["bbox"][1], b[3] - b[1])
+            for b in _aside)]
         placed = dict(zip((id(r) for r in keep), geom))
         nb = unicodedata.normalize("NFKC", body)
         nb = nb if len(nb) == len(body) else body
@@ -1293,8 +1499,19 @@ def _line_geom_raw(rows, body):
         # not found, and the whole worked answer lost its lines and flowed as one paragraph
         def _sq(s):
             return re.sub(r"[‐-‒–—−-]", "-", s)
-        sq_idx = [i for i, ch in enumerate(nb) if not ch.isspace()]
-        sq = _sq("".join(nb[i] for i in sq_idx))
+        # (character by character, each keeping its place: whole-text NFKC changes the length
+        # when the text holds `½` (`1⁄2`), and the text was then searched raw -- PHY11O ch09
+        # p007's row `= [(1078 × 0.5)/(9.4 × 109 × 1.26 × 10-3)]` against `10⁹`, `10⁻³`, not
+        # found, and the whole worked answer lost its lines)
+        sq_idx, _sqc = [], []
+        for i, ch in enumerate(body):
+            if ch.isspace():
+                continue
+            for c_ in unicodedata.normalize("NFKC", ch):
+                if not c_.isspace():
+                    sq_idx.append(i)
+                    _sqc.append(c_)
+        sq = _sq("".join(_sqc))
         out, lo = [], 0
         for k, r in enumerate(rows):
             if id(r) in placed:
@@ -1302,8 +1519,20 @@ def _line_geom_raw(rows, body):
                 lo = placed[id(r)]["from"] + 1
                 continue
             nxt = next((placed[id(q)]["from"] for q in rows[k + 1:] if id(q) in placed), len(body))
-            at = nb.find(r["text"].strip(), lo, nxt)
-            if at < 0:
+            # (a bare piece OPENING the next placed piece's row -- an `=` before its value -- is the
+            # occurrence nearest that piece: PHY11O ch11 p013's row 4 `=` / `1005000 J` took the
+            # first `=` after row 3's start, inside `m Lf ice = (3 kg) ...`)
+            _nq = next((q for q in rows[k + 1:] if id(q) in placed), None)
+            if (_nq is not None and _nq.get("row") == r.get("row")
+                    and not any(q.get("row") == r.get("row") for q in rows[:k])):
+                # (the placed piece may already OPEN with it -- then it is that piece's head,
+                # split off below, never an earlier `=` of the row above)
+                _head = nb.startswith(r["text"].strip(), nxt)
+                at = -1 if _head else nb.rfind(r["text"].strip(), lo, nxt)
+            else:
+                _head = False
+                at = nb.find(r["text"].strip(), lo, nxt)
+            if at < 0 and not _head:
                 probe = _sq(re.sub(r"\s+", "", unicodedata.normalize("NFKC", r["text"])))
                 s0 = next((j for j, i in enumerate(sq_idx) if i >= lo), len(sq_idx))
                 s1 = next((j for j, i in enumerate(sq_idx) if i >= nxt), len(sq_idx))
@@ -1315,14 +1544,19 @@ def _line_geom_raw(rows, body):
             # the text's indent instead of hanging, PHY11L ch09 p016)
             if at < 0:
                 tt = r["text"].strip()
-                q = next((placed[id(q_)] for q_ in rows if id(q_) in placed
-                          and q_.get("row") == r.get("row") and q_["bbox"][0] > r["bbox"][0]), None)
+                q_row = next((q_ for q_ in rows if id(q_) in placed
+                              and q_.get("row") == r.get("row") and q_["bbox"][0] > r["bbox"][0]), None)
+                q = placed[id(q_row)] if q_row is not None else None
                 if q is not None and tt and nb.startswith(tt, q["from"]):
                     at = q["from"]
                     nf = at + len(tt)
                     while nf < len(nb) and nb[nf].isspace():
                         nf += 1
                     q["from"] = nf
+                    # (...and that piece keeps its OWN left edge: it had reached back over the
+                    # symbol to the margin -- PHY11O ch11 p013's `m Lf ice = ...` printed over its `=`)
+                    if q.get("bbox"):
+                        q["bbox"] = [q_row["bbox"][0]] + list(q["bbox"][1:])
             # (a bare piece ON A PLACED NEIGHBOUR'S ROW is already in that neighbour's words:
             # PHY11L ch08 p006 prints `Y`, `=`, `9.4 × 109 N m–2.` as three pieces of one row; the
             # third's start took the `=`, and the lone `=` sank the whole worked answer)
@@ -1346,19 +1580,30 @@ def _line_geom_raw(rows, body):
     # is `µ0qm` on the page line, and without its `m` the Example 5.4 solution lost its lines)
     _gk = {m.start(): _GREEK_CMD[m.group(1)] for m in re.finditer(r"\\([a-z]+)", body)
            if m.group(1) in _GREEK_CMD}
+    # (...and a CAPITAL one, as the page line's glyph folds: PHY11O ch10 p008's `$\Delta m_P$` is
+    # `∆mP` on the line, its `∆` the Greek capital's letter)
+    _GK_CAP = {"Delta": "Δ", "Gamma": "Γ", "Theta": "Θ", "Lambda": "Λ", "Sigma": "Σ", "Pi": "Π",
+               "Phi": "Φ", "Psi": "Ψ", "Omega": "Ω", "Xi": "Ξ", "Upsilon": "Υ"}
+    _gk.update({m.start(): _fold(_GK_CAP[m.group(1)])
+                for m in re.finditer(r"\\([A-Z][a-z]+)", body) if m.group(1) in _GK_CAP})
     # (...and a FUNCTION NAME prints its letters: PHY12L ch07 p020's summary item 1 sets
     # `$v = v_m \sin \omega t$`, the page line has `sin`, and without it the item lost its lines
     # -- flowed, it broke `cur-rent` where the book breaks `drives a / current`)
     _fn = [(m.start(1) + k, ch) for m in re.finditer(
         r"\\(sinh|cosh|tanh|sin|cos|tan|cot|sec|csc|log|ln|exp|lim|max|min|det)(?![A-Za-z])", body)
         for k, ch in enumerate(m.group(1))]
-    letters = sorted([(i, _fold(ch)) for i, ch in enumerate(body) if _is_letter(ch) and i not in _cmd]
+    # (a `∆` between two letters is no letter on either side -- `_letters` drops it on the line)
+    _dx = {i for i, ch in enumerate(body) if ch in "∆Δ" and 0 < i < len(body) - 1
+           and body[i - 1].isascii() and re.alpha(body[i - 1])
+           and body[i + 1].isascii() and re.alpha(body[i + 1])}
+    letters = sorted([(i, _fold(ch)) for i, ch in enumerate(body)
+                      if _is_letter(ch) and i not in _cmd and i not in _dx]
                      + list(_gk.items()) + _fn)
     flat = "".join(ch for _i, ch in letters)
     want = [_letters(r["text"]) for r in rows]
     if any(not w for w in want):
         return None
-    starts, expect = [], 0
+    starts, expect, _lit = [], 0, None
     for k, w in enumerate(want):
         if k == 0:
             starts.append(0)
@@ -1380,15 +1625,42 @@ def _line_geom_raw(rows, body):
             while 0 <= at <= expect + 60 + skip:
                 hits.append(max(starts[-1] + 1, at - skip - 1))
                 at = flat.find(probe2, at + 1)
+        # (...or a STACKED FRACTION inside it took letters out of the row: PHY11O ch14 p008's
+        # `covers an angle of 2 t` lost the `π` above and the `T` below -- its first sixteen
+        # letters ran into the fraction; its first ten are found, near where it must start)
+        if not hits and len(w) >= 12:
+            at = flat.find(w[:10], max(starts[-1] + 1, expect - 30))
+            while 0 <= at <= expect + 30:
+                hits.append(at)
+                at = flat.find(w[:10], at + 1)
         if not hits:
             return None
         at = min(hits, key=lambda h: abs(h - expect))
+        # (a piece of ONE OR TWO LETTERS is checked by its whole characters, found after the
+        # piece before it: by its one letter, PHY11O ch11 p013's `1005000 J` took the `J` of
+        # `(3.35 × 10⁵ J kg⁻¹)` on the row above -- the rows `= 1005000 J`, `(100 °C)`, `= 1255800 J`
+        # of Example 11.5's working were run onto the lines above them)
+        _rt = rows[k].get("text") or ""
+        if len(w) <= 2 and len(re.sub(r"\s", "", _rt)) >= 3 and starts:
+            if _lit is None:
+                _lit = _literal_index(body)
+            _ls, _li = _lit
+            _p0 = letters[starts[-1]][0] + 1 if starts[-1] < len(letters) else len(body)
+            _probe = re.sub(r"[‐-‒–—−-]", "-", re.sub(r"\s+", "", unicodedata.normalize("NFKC", _rt)))
+            _s0 = next((j for j, i in enumerate(_li) if i >= _p0), len(_li))
+            _hit = _ls.find(_probe, _s0)
+            if _hit >= 0:
+                _bi = _li[_hit]
+                _lx = next((j for j, (i, _c) in enumerate(letters) if i >= _bi), None)
+                if _lx is not None and _lx > starts[-1]:
+                    at = _lx
         starts.append(at)
         expect = at + len(w)
     # Every piece must carry the letters the book printed there, give or take a hyphen
     # rejoined or a symbol the agent wrote differently.
     long_tail = False
     wide_rows = set()                       # rows that carry words the layer set apart
+    ragged_rows = set()                     # ...script letters set apart: the measure, set ragged
     for k, w in enumerate(want):
         end = starts[k + 1] if k + 1 < len(starts) else len(flat)
         got = end - starts[k]
@@ -1410,10 +1682,21 @@ def _line_geom_raw(rows, body):
             if "$" in body[p0:p1]:
                 slack = 16 + sum(len(_letters(re.sub(r"\\[A-Za-z]+", "", m_.group(0))))
                                  for m_ in re.finditer(r"\$[^$]*\$", body[p0:p1]))
+        # (...and any SHORT row a few SCRIPT letters over, the layer having set them as pieces of
+        # their own: PHY11O ch13 p016's point 3 ends its row `energy 2 × ½ k`, its `B T = kB T.`
+        # apart -- 5 letters over the 4 allowed, and the whole Points to Ponder list flowed)
+        _mslack = slack
+        slack = max(slack, 6)
         if abs(got - len(w)) > max(4, 0.12 * len(w)):
             if not (0 < got - len(w) <= slack):
                 return None
-            wide_rows.add(k)
+            # (reaching the measure only for words a FORMULA set apart: the script letters a
+            # short row is over by are its own -- widened, ch13's `energy 2 × ½ kB T = kB T.`
+            # was justified across the whole measure)
+            if 0 < got - len(w) <= _mslack:
+                wide_rows.add(k)
+            else:
+                ragged_rows.add(k)
     out = []
     for k, (r, at) in enumerate(zip(rows, starts)):
         start = letters[at][0] if k else 0
@@ -1461,6 +1744,19 @@ def _line_geom_raw(rows, body):
             while (i > 0 and body[i - 1] != "$"
                    and unicodedata.category(body[i - 1]).startswith("S")):
                 i -= 1
+            # (...and the NUMBER the printed row opens with: PHY11O ch14 p008's row `90o =π with
+            # the x-axis` began at `°`, its `90` left at the end of the line above)
+            _rt0 = (r.get("text") or "").lstrip()
+            _dg = re.match(r"\d+(?:\.\d+)?", _rt0)
+            if _dg and i > len(_dg.group(0)) - 1 and body[i - len(_dg.group(0)):i] == _dg.group(0):
+                i -= len(_dg.group(0))
+            # (...unless the row above ENDS WITH IT in the layer: PHY11O ch05 5.11's `... of the
+            # stone at t =` / `11s ? (Neglect ...)` -- the `=` closes the line above; moved, the
+            # last line opened `= 11s` at the number's edge)
+            _prev_row = out[-1]["row"] if out else None
+            _prev_txt = " ".join(x.get("text") or "" for x in rows if x.get("row") == _prev_row)
+            if i < j and _prev_txt.rstrip().endswith(body[i:j].strip()):
+                i = j
             if i < j and (i == 0 or body[i - 1].isspace()):
                 start = i
                 prev = out[-1] if out else None
@@ -1509,6 +1805,11 @@ def _line_geom_raw(rows, body):
         tail = body[e:nxt_from].strip()
         if "=" not in tail or len(tail) < 3:
             continue
+        # (nor the rest of the row's LAST WORD: PHY11O ch07 p041's 7.30 ends `friction is µₖ =
+        # 0.2.`, the layer's row ends at `µ` with `ₖ = 0.2.` set lower as pieces of its own, and
+        # taken for a formula row they were centred on the line under -- over 7.31's first line)
+        if e < len(body) and not body[e].isspace():
+            continue
         # (never INLINE maths of the sentence: PHY12L ch10 p012's `... region when xd/D = nλ.
         # That is,` sets its stacked xd/D in the line -- the layer keeps `D` and `= nλ. That is,`
         # apart, and taken for a formula row of its own they broke the paragraph's lines)
@@ -1522,6 +1823,16 @@ def _line_geom_raw(rows, body):
         t0 = e
         while t0 < nxt_from and body[t0].isspace():
             t0 += 1
+        # (...nor a formula that is ALREADY a measured row: PHY12O ch06 p023's Example 6.11
+        # `= 100 × 0.01 × 0.1 × 2 × 3.14 × 0.5` is the layer's row 8, set at the working's
+        # indent; added again as a centred row, it printed in the middle of the panel)
+        _nb = (lb[3] + 0.3 * h, lb[3] + 1.3 * h)
+        if any(g.get("from") == t0
+               or min(g["bbox"][3], _nb[1]) - max(g["bbox"][1], _nb[0])
+               >= 0.5 * min(g["bbox"][3] - g["bbox"][1], _nb[1] - _nb[0])
+               for g in list(out) + list(rows) if g is not out[k] and g.get("bbox")
+               and g.get("row") != out[k].get("row")):
+            continue
         extra.append((k, {"from": t0, "row": out[k]["row"] + 0.5, "solo": True, "hyphen": False,
                           "align": "center",
                           "bbox": [mx0, round(lb[3] + 0.3 * h, 4), mx1, round(lb[3] + 1.3 * h, 4)]}))
@@ -1530,11 +1841,16 @@ def _line_geom_raw(rows, body):
     if long_tail and out and not (extra and extra[-1][0] == len(starts) - 1):
         out[-1]["bbox"][2] = mx1
     # (...and such a row reaches the measure, where those words print)
-    for k in wide_rows:
+    for k in wide_rows | ragged_rows:
         rw = rows[k].get("row")
         cands = [g for g in out if g.get("row") == rw and not g.get("align")]
         if cands:
             cands[-1]["bbox"][2] = max(cands[-1]["bbox"][2], mx1)
+            # (a row a few SCRIPT letters over reaches the measure to hold them, but is set ragged,
+            # as the book ends it short: held to its box, PHY11O ch13's `energy 2 × ½ kB T = kB T.`
+            # was squeezed to a third; justified, spread across the line)
+            if k in ragged_rows:
+                cands[-1]["ragged"] = True
     return out
 
 
@@ -1546,10 +1862,21 @@ def _rows_hold(rows, text):
     p005's two-line `or 2.0000 as required. Similarly, in T = t/n, n is an exact number.` was set
     as one line running across both columns. Such a piece flows in its box instead."""
     have = set(re.findall(r"[A-Za-z]{2,}", " ".join(str(r.get("text") or "") for r in rows or [])))
+    # (a word the layer RAN INTO ITS NEIGHBOUR is still printed: PHY11O ch03 p004's row `the final
+    # position P2   asshown in Fig. 3.4.` holds `as` and `shown`; counted as missing, the
+    # paragraph flowed and its last line printed over the next paragraph's first)
+    flat = "".join(re.findall(r"[a-z]", " ".join(str(r.get("text") or "") for r in rows or []).lower()))
+
+    # (a Hindi word glued to a symbol, `Puके` for `Pu के`: ch13's question 13.7 lost its lines)
+    if re.ACTIVE:
+        flat = re.sub(r"[^A-Za-z]", "", " ".join(str(r.get("text") or "") for r in rows or [])).lower()
+
+    def _found(w):
+        return w in have or (len(w) >= 2 and w.lower() in flat)
     # (never a LaTeX command's name: `\int`, `\mathbf`, `\Delta` of PHY12L ch05 p010's integrals
     # are no words the page prints)
     want = re.findall(r"[A-Za-z]{2,}", re.sub(r"\\[A-Za-z]+", " ", text or ""))
-    if not want or sum(w in have for w in want) >= 0.97 * len(want):
+    if not want or sum(_found(w) for w in want) >= 0.97 * len(want):
         return True
     # ...but the few words AFTER the last inline formula may be the layer's piece beside it:
     # PHY12L ch10 p012's `... region when xd/D = nλ. That is,` keeps `= nλ. That is,` apart
@@ -1559,8 +1886,64 @@ def _rows_hold(rows, text):
         head = re.findall(r"[A-Za-z]{2,}", re.sub(r"\$[^$]*\$|\\[A-Za-z]+", " ", text[:cut + 1]))
         tail = re.findall(r"[A-Za-z]{2,}", text[cut + 1:])
         return (bool(head) and len(tail) <= 4
-                and sum(w in have for w in head) >= 0.97 * len(head))
+                and sum(_found(w) for w in head) >= 0.97 * len(head))
     return False
+
+
+def _clear_running_head(doc):
+    """An equation's box starts UNDER the running head. PHY11O ch04 p012 opens with the end of a
+    derivation, `= v0 t + (1/2) a t^2` / `Or, r = r0 + v0 t + (1/2) a t^2 (4.34a)`; its measured
+    box began at the head's own top (0.070), its rows were spread over that depth, and the first
+    printed on the header's rule and folio while `Or, ...` sank a line."""
+    heads = {p.get("page_file"): p["header_bbox"] for p in doc.get("pages") or []
+             if p.get("header_bbox")}
+    for n in _walk_nodes(doc["tree"]):
+        if not n.get("latex"):
+            continue
+        for b in n.get("boxes") or []:
+            hb = heads.get(b.get("page_file") or n.get("page_file"))
+            bb = b.get("bbox")
+            if hb and bb and bb[1] < hb[3] + 0.004 and bb[3] > hb[3] + 0.03:
+                b["bbox"] = [bb[0], round(hb[3] + 0.012, 4), bb[2], bb[3]]
+
+
+def _outdented_numbers(tree):
+    """A question whose measured box starts AT ITS TEXT, its number hung outside: PHY11O ch05
+    p022's 5.4 prints its text at x 197 like 5.5's, the `5.4` to its left; its box (the text's,
+    0.300) was set as number-then-text, the text 6.5mm right of the book's and a word short on
+    every line. Marked `num_outdent` when the box stands clearly right of the page's other
+    question boxes; the render hangs the number left of the box."""
+    by_pf = collections.defaultdict(list)
+    for n in _walk_nodes(tree):
+        if n.get("kind") == "question" and n.get("number") and len(n.get("boxes") or []) == 1:
+            b = n["boxes"][0]
+            by_pf[b.get("page_file") or n.get("page_file")].append((n, b["bbox"][0]))
+    for pf, qs in by_pf.items():
+        if len(qs) < 3:
+            continue
+        xs = sorted(x for _n, x in qs)
+        med = xs[len(xs) // 2]
+        for n, x in qs:
+            if 0.025 <= x - med <= 0.08:
+                n["num_outdent"] = True
+
+
+def _formula_rows_size(tree):
+    """A list of formulae (`formula_rows`) in the type of the text it follows: PHY11O ch03
+    p022's `(a) x(t2) = ...` ... `(f) ...` measured 9pt off its formula pieces, under a 10pt stem
+    `Which of the following formulae are correct ...` the book sets them alike."""
+    def rec(ns):
+        prev = None
+        for n in ns:
+            if n.get("children"):
+                rec(n["children"])
+            if n.get("formula_rows") and prev is not None and prev.get("print_size_pt"):
+                n["print_size_pt"] = prev["print_size_pt"]
+                if prev.get("line_pitch_pt"):
+                    n["line_pitch_pt"] = prev["line_pitch_pt"]
+            if n.get("kind") in ("para", "question", "box"):
+                prev = n
+    rec(tree)
 
 
 def _class11_label_italics(tree):
@@ -1593,7 +1976,8 @@ def _class11_label_italics(tree):
                 n["body_md"] = ct.to_body_md(body, n["marks"])
 
 
-_CAP_LABEL = re.compile(r"^(?:Fig\.?\s*\d+\.\d+(?:\s*\([a-z]\))?|Table\s+\d+\.\d+)")
+# (`Table13.2`: the old Class 11 book sets no space after `Table`)
+_CAP_LABEL = re.compile(r"^(?:Fig\.?\s*\d+\.\d+(?:\s*\([a-z]\))?|Table\s*\d+\.\d+)")
 
 
 def _caption_label_ink(tree):
@@ -1696,11 +2080,25 @@ def _apply_line_geom(tree, physics=False):
         # as one layer block (one box, two items), each item kept its own rows and the list
         # none, so neither placement ran and both items reflowed. Their rows, pooled in order,
         # are matched against the list's whole text.
-        if (physics and its and len(its) > 1 and len(n.get("boxes") or []) == 1
+        # (...or in two, a list CARRIED INTO THE NEXT COLUMN of the same page: PHY11O ch02 p013's
+        # five rules on significant figures end at the foot of the left column, the fifth opens
+        # the right -- two boxes, so the rules were reflowed and broke `non-zero / digits` where
+        # the book breaks `non-zero digits / are`. Each row is placed at its own measured box.)
+        _one_page = (len(n.get("boxes") or []) > 1
+                     and len({(b or {}).get("page_file") or n.get("page_file")
+                              for b in n["boxes"]}) == 1)
+        if (physics and its and len(its) > 1
+                and (len(n.get("boxes") or []) == 1 or (_one_page and len(its) != len(n["boxes"])))
                 and not n.get("char_ranges") and not n.get("_print_rows")):
             pool, seen_, r0 = [], set(), 0
+            in_block = False
             for it in its:
-                ir = it.get("_print_rows") or []
+                # (a block cut into several items gives all its rows to its first, `_block_rows`;
+                # the pieces after it have none of their own -- p013's rules 2-4 after rule 1)
+                ir = it.get("_print_rows") or (it.get("_block_rows") if _one_page else None) or []
+                if not ir and in_block:
+                    continue
+                in_block = bool(it.get("_block_rows")) and not it.get("_print_rows")
                 if not ir:
                     pool = []
                     break
@@ -1739,6 +2137,16 @@ def _apply_line_geom(tree, physics=False):
                     and len({(b or {}).get("page_file") for b in n.get("boxes") or []} - {None}) <= 1):
                 qt = _q_full_text(n)
                 qg = _line_geom(qrows, qt)
+                if not qg and all(r.get("bbox") for r in qrows):
+                    # (the parts are put in the order they print, their rows came in the order
+                    # they were joined: PHY12L ch13's 13.5 had `(i)`/`(ii)` after the masses)
+                    mid = {}
+                    for r in qrows:
+                        mid.setdefault(r.get("row"), (r["bbox"][1] + r["bbox"][3]) / 2)
+                    order = {k: i for i, k in enumerate(sorted(mid, key=mid.get))}
+                    qrows = sorted((dict(r, row=order[r.get("row")]) for r in qrows),
+                                   key=lambda r: (r["row"], r["bbox"][0]))
+                    qg = _line_geom(qrows, qt)
                 if qg and _rows_hold(qrows, qt):
                     n["q_line_geom"] = qg
             continue
@@ -1854,12 +2262,17 @@ def _typography(el, body):
         # separate runs), which a plain substring search never finds in `Biological
         # Classification` -- so chapters 2 and 3 got no breaks and their titles wrapped over
         # the opening paragraph.
-        letters = [(i, ch.lower()) for i, ch in enumerate(body) if ch.isalnum()]
+        letters = [(i, ch.lower()) for i, ch in enumerate(body) if re.alnum(ch)]
         flat = "".join(ch for _i, ch in letters)
         starts, cursor = [], 0
+        # (no nearer than half the line before: `2.9 DIMENSIONAL FORMULAE AND` / `DIMENSIONAL
+        # EQUATIONS` (PHY11O ch02 p016) found its second line's `DIMENSIONAL` in the first, and
+        # the heading broke after `2.9`, its title squeezed onto one line)
+        prev = sum(re.alnum(ch) for ch in rows[0])
         for text in rows[1:]:
-            probe = "".join(ch.lower() for ch in text if ch.isalnum())[:10]
-            at = flat.find(probe, cursor + 1) if probe else -1
+            probe = "".join(ch.lower() for ch in text if re.alnum(ch))[:10]
+            at = flat.find(probe, cursor + max(1, prev // 2)) if probe else -1
+            prev = sum(re.alnum(ch) for ch in text)
             if at < 0:
                 starts = []
                 break
@@ -1923,6 +2336,18 @@ def build_tree(blocks, book_base, chapter_num):
                            and m["to"] <= _at + len(title)]
                     if _ti and sum(m["to"] - m["from"] for m in _ti) < 0.9 * len(title):
                         node["title_marks"] = _ti
+                # THE NUMBER'S OWN INK, where the book sets it apart from the title: old Class 11
+                # Physics prints `2.6.2` in black (#231f20) and `Combination of Errors` in cyan
+                # (PHY11O ch02 p010); the whole heading printed cyan
+                if number:
+                    _nr = next((r for r in el.get("runs") or []
+                                if (r.get("t") or "").strip()
+                                and (r.get("t") or "").strip().split()[0] == number), None)
+                    _tr = next((r for r in el.get("runs") or []
+                                if title[:6] and title[:6] in (r.get("t") or "")), None)
+                    if (_nr and _tr and _nr is not _tr and _nr.get("color") and _tr.get("color")
+                            and _nr["color"].lower() != _tr["color"].lower()):
+                        node["number_ink"] = _nr["color"]
                 # The book sets this heading in SMALL CAPS (`1.1 Diversity in the Living World`,
                 # `Summary`). The title carries no marks, so the face is said here -- without it
                 # the render set the true-case title in ordinary capitals and lower case.
@@ -2121,6 +2546,16 @@ def _split_exercise_questions(root, book_base, chapter_num):
         _q_seen[0] = 0
         out = []
         for n in nodes:
+            # A SHADED PANEL IS NO EXERCISE: PHY11O ch07 p042's `Pluto - A Dwarf Planet` box
+            # follows the exercises, and its numbered definitions `1. A 'planet' is a celestial
+            # body that (a) ..., (b) ...` were cut into questions 1-3 with their (a)-(c) as
+            # parts set a line each -- in small type, running out past the panel's edge
+            # (a shade, not BLACK: the layer gives PHY12L ch13 p016's `Atomic masses are given to
+            # be ...` a #000000 page shape's fill, and 13.6 under it was no question any more)
+            if (n.get("fill") and str(n["fill"]).lower() not in ("#000000", "#ffffff")
+                    and n.get("kind") in ("para", "list", "box")):
+                out.append(n)
+                continue
             # INSIDE `Exercises`, A NUMBERED LINE IS A QUESTION, NOT A SECTION.
             #
             # The heading classifier cannot tell `1.2 SIGNIFICANT FIGURES` from
@@ -2222,6 +2657,11 @@ def _split_exercise_questions(root, book_base, chapter_num):
                             if rows_ and id(rows_) not in srcs_:
                                 srcs_.append(id(rows_))
                                 _q_add_rows(prev, rows_)
+                        # (where it printed, for `_absorb_question_tails` to keep the parts in
+                        # the book's order once the formulas between them join)
+                        _yb = ((own[k_it] if own else (n.get("boxes") or [{}])[0]) or {}).get("bbox")
+                        if _yb and part.get("page_file") is None:
+                            part["_y"] = _yb[1]
                         prev.setdefault("parts", []).append(part)
                         continue
                     if not m and cur is not None:
@@ -2253,7 +2693,16 @@ def _split_exercise_questions(root, book_base, chapter_num):
                             cur["_q_rows_src"] = n["_print_rows"]
                         out.append(cur)
                     else:
-                        cur["body"] = cur["body"] + "\n" + t
+                        # (an item ON THE ROW the question's last box ends on runs on in that
+                        # line: PHY11O ch15's 15.4 `Use the formula v = √(γP/ρ)` and `to explain
+                        # why the speed of sound in air` are two layer blocks of one printed line
+                        # either side of the root, and joined by a break the line printed as two)
+                        _pb = ((cur.get("boxes") or [{}])[-1] or {}).get("bbox")
+                        _ib = (own[k_it] or {}).get("bbox") if own else None
+                        _sep = ("\n" if not (_pb and _ib and _ib[0] > _pb[0] + 0.02
+                                             and _ib[1] < _pb[3] - 0.004 and _ib[3] <= _pb[3] + 0.004)
+                                else " ")
+                        cur["body"] = cur["body"] + _sep + t
                         if cur.get("_q_rows") is not None and it.get("_print_rows"):
                             # (row numbers run on: each item counts its rows from 0)
                             r0 = 1 + max((r.get("row", 0) for r in cur["_q_rows"]), default=-1)
@@ -2559,6 +3008,17 @@ def _absorb_question_tails(tree):
             if (prev is not None and prev.get("kind") == "question" and x.get("kind") == "para"
                     and (body or x.get("latex"))
                     and (x.get("page_file") == prev.get("page_file"))):
+                # ...and ITS BOX takes the part's: PHY11O ch04's 4.20 kept its stem's one line
+                # (as wide as `The position of a particle is given by`) and its formula and
+                # `where t is ... (a) ... (b) ...` were flowed in that sliver, down over 4.21
+                pbx, xbx = prev.get("boxes") or [], x.get("boxes") or []
+                if pbx and xbx and pbx[0].get("bbox") and xbx[0].get("bbox") and (
+                        (xbx[0].get("page_file") or x.get("page_file"))
+                        == (pbx[0].get("page_file") or prev.get("page_file"))):
+                    a_, c_ = pbx[0]["bbox"], xbx[0]["bbox"]
+                    pbx[0] = dict(pbx[0], bbox=[min(a_[0], c_[0]), min(a_[1], c_[1]),
+                                               max(a_[2], c_[2]), max(a_[3], c_[3])])
+                    prev["boxes"] = pbx
                 if x.get("latex"):
                     tex = x["latex"].strip()
                     # (rows the book prints one under another, each its own part on its own
@@ -2574,18 +3034,34 @@ def _absorb_question_tails(tree):
                             rt = rt.replace("&", "")
                             lab = re.match(r"\s*\\text\{\s*(\((?:[a-h]|[ivx]{1,4})\))\s*\}\s*(?:\\quad)?\s*", rt)
                             b_ = (lab.group(1) + " " if lab else "") + "$" + rt[lab.end() if lab else 0:].strip() + "$"
-                            prev.setdefault("parts", []).append({"body": b_, "marks": [], "body_md": b_})
+                            prev.setdefault("parts", []).append({"body": b_, "marks": [], "body_md": b_,
+                                                                 "_y": xb[1] + k_ * h_})
                             _q_add_rows(prev, [{"text": re.sub(r"\\[A-Za-z]+", " ", b_),
                                                 "solo": True, "row": 0,
                                                 "bbox": [xb[0], xb[1] + k_ * h_, xb[2], xb[1] + (k_ + 1) * h_]}])
                         continue
+                    # (a display formula stays display: inline, 4.32's `θ0 = tan^-1(4hm/R)` set its
+                    # fraction at script size)
+                    if re.search(r"\\(?:d?frac|sqrt|sum|int)\b", tex) and not tex.startswith("\\displaystyle"):
+                        tex = "\\displaystyle " + tex
                     body = "$" + tex + "$" + ((" " + x["eq_number"]) if x.get("eq_number") else "")
-                    prev.setdefault("parts", []).append(
-                        {"body": body, "marks": [], "body_md": body})
+                    part_ = {"body": body, "marks": [], "body_md": body,
+                             "_y": (((x.get("boxes") or [{}])[0]).get("bbox") or [0, None])[1]}
+                    # (where the book sets it across the question, as a fraction of its width:
+                    # 4.32's formulas stand well in from the text, 2.15's at the text's indent)
+                    qb_ = ((prev.get("boxes") or [{}])[0]).get("bbox")
+                    xb_ = ((x.get("boxes") or [{}])[0]).get("bbox")
+                    if qb_ and xb_ and qb_[2] - qb_[0] > 0.05 and xb_[0] > qb_[0]:
+                        part_["indent"] = round((xb_[0] - qb_[0]) / (qb_[2] - qb_[0]), 3)
+                    prev.setdefault("parts", []).append(part_)
                 else:
                     prev.setdefault("parts", []).append(
                         {"body": body, "marks": x.get("marks") or [], "tail": True,
-                         "body_md": x.get("body_md") or body})
+                         "body_md": x.get("body_md") or body,
+                         # (its own printed line breaks: 4.32's `(b) ... origin is` / `given by`)
+                         **({"line_starts": x["line_starts"]} if x.get("line_starts")
+                            and (x.get("body") or "").strip() == body else {}),
+                         "_y": (((x.get("boxes") or [{}])[0]).get("bbox") or [0, None])[1]})
                     # (a one-line block keeps no rows: its box is its line)
                     xb = ((x.get("boxes") or [{}])[0]).get("bbox")
                     _q_add_rows(prev, x.get("_print_rows") or (
@@ -2593,6 +3069,45 @@ def _absorb_question_tails(tree):
                 continue
             merged.append(x)
         out = merged
+        # THE PARTS IN THE ORDER THEY PRINT: PHY11O ch04's 4.32 is `(a) ... given by`, a formula,
+        # `(b) ... given by`, a formula -- the split hung `(b)` on the question first and the two
+        # formulas came after it, both printed under (a) and (b) left with a gap. Parts whose
+        # place is known are put in it; the stem's own parts (no place) stay first.
+        for x in out:
+            ps = x.get("parts") or []
+            if any(p.get("_y") is not None for p in ps):
+                tail_ = [p for p in ps if p.get("tail")]
+                rest_ = [p for p in ps if not p.get("tail")]
+                rest_.sort(key=lambda p: -1.0 if p.get("_y") is None else p["_y"])
+                # (a prose TAIL -- `where the symbols ...` -- keeps its place among them too)
+                if all(p.get("_y") is not None for p in tail_):
+                    allp = rest_ + tail_
+                    allp.sort(key=lambda p: -1.0 if p.get("_y") is None else p["_y"])
+                    x["parts"] = allp
+                else:
+                    x["parts"] = rest_ + tail_
+            for p in x.get("parts") or []:
+                p.pop("_y", None)
+            # ...and A FORMULA AFTER THE SENTENCE THAT CALLS FOR IT: 4.32's `(b) Shows that ...
+            # is given by` was cut from the question's own text (no measured place), and both
+            # formulas stood before it. Each part ending `... given by` / `:` takes the next
+            # formula; the stem, ending so, takes the first.
+            ps = x.get("parts") or []
+            is_f = [bool(re.fullmatch(r"\s*\$[^$]+\$\s*(?:\(\d+\.\d+[a-z]?\))?\s*", p.get("body") or ""))
+                    for p in ps]
+            wants = re.compile(r"(?:\bby|:|\bas|\bthat)\s*$")
+            texts = [p for p, f in zip(ps, is_f) if not f]
+            if (sum(is_f) >= 2 and any(wants.search((p.get("body") or "").rstrip()) for p in texts)
+                    and any(is_f[k] and is_f[k + 1] for k in range(len(ps) - 1))):
+                fq = [p for p, f in zip(ps, is_f) if f]
+                new = []
+                if wants.search((x.get("body") or "").rstrip()) and fq:
+                    new.append(fq.pop(0))
+                for p in texts:
+                    new.append(p)
+                    if wants.search((p.get("body") or "").rstrip()) and fq:
+                        new.append(fq.pop(0))
+                x["parts"] = new + fq
         # A PART A2 WROTE AS BARE LaTeX -- `r = 3.0t \hati - 2.0t^2 \hatj + 4.0 \hatk m` (PHY11L
         # ch03 p022) -- printed its backslashes. It is set as inline maths, `\hati` given its
         # brace; prose with `$...$` already, or none at all, is left as it is.
@@ -2888,7 +3403,7 @@ def _fold_alnum(s, lig=False):
         s = s.translate(_LIG)
     for i, ch in enumerate(s):
         c = ch.translate(_SUBS_PLAIN)
-        if len(c) == 1 and c.isalnum():
+        if len(c) == 1 and re.alnum(c):
             out.append(c.lower())
             idx.append(i)
     return "".join(out), idx
@@ -2942,10 +3457,10 @@ def _book_line_starts(nn, _p, sheet_h=None):
         t_i, ci = where[at]
         # a line opening on a bracket or quote starts there: `(Take 1 cal = 4.19 J)`
         t = texts[t_i]
-        while ci > 0 and not t[ci - 1].isspace() and not t[ci - 1].isalnum():
+        while ci > 0 and not t[ci - 1].isspace() and not re.alnum(t[ci - 1]):
             ci -= 1
         # (a part's own start -- `(a)`, its letter after the bracket -- is no line break)
-        if any(ch.isalnum() for ch in texts[t_i][:ci]):
+        if any(re.alnum(ch) for ch in texts[t_i][:ci]):
             starts.setdefault(t_i, []).append(ci)
         ptr, prev_len = at + len(pre), len(f) - len(pre)
     if not starts:
@@ -3009,6 +3524,17 @@ def _mark_inline_parts(nn, _p):
             return
     if any(sum(1 for h in heads if h in line) >= 2 for line in lines):
         nn["parts_inline"] = True
+        return
+    # (...or by their LABELS alone, when the parts are formulas the layer writes otherwise:
+    # PHY11O ch05 5.4 prints `(i) T, (ii) T - mv^2/l, (iii) T + mv^2/l, (iv) 0` on one line,
+    # its `−`, `²` read as `–`, `2`, and no part's opening matched; one a line, the options
+    # took four lines and pushed 5.5-5.8 down)
+    labs = [m.group(0) for m in (re.match(r"\(\s?(?:[ivx]{1,4}|[a-h])\s?\)", norm(sp.get("body")))
+                                 for sp in nn["parts"]) if m]
+    if len(labs) == len(nn["parts"]) >= 2 and any(
+            sum(1 for lb in labs if lb in line) >= 2
+            and re.search(r"[=+\-−–/0-9A-Za-z]", line) and len(line) <= 90 for line in lines):
+        nn["parts_inline"] = True
 
 
 # One row of a match-the-following question: `(a) Operculum` in column I, `(i) Ctenophora` in II.
@@ -3068,6 +3594,35 @@ def _absorb_table_cells(tree):
     def flat(s):
         return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", s or "").lower())
 
+    # A TABLE INSIDE ANOTHER ON ITS PAGE is a fragment of it: PHY11O ch08 p023's layer gave the
+    # Appendix 8.1 table's launch-vehicle column a table of its own, and its crop stood out under
+    # the real table's foot
+    def _pf(n):
+        return ((n.get("boxes") or [{}])[0].get("page_file")) or n.get("page_file")
+    all_t = [n for n in _walk_nodes(tree) if n.get("kind") == "table" and n.get("boxes")]
+    frag = set()
+    for a in all_t:
+        ab = a["boxes"][0]["bbox"]
+        ar = max(1e-9, (ab[2] - ab[0]) * (ab[3] - ab[1]))
+        for b in all_t:
+            if b is a or _pf(b) != _pf(a) or id(b) in frag:
+                continue
+            bb_ = b["boxes"][0]["bbox"]
+            ix = max(0.0, min(ab[2], bb_[2]) - max(ab[0], bb_[0]))
+            iy = max(0.0, min(ab[3], bb_[3]) - max(ab[1], bb_[1]))
+            if ix * iy >= 0.8 * ar and (bb_[2] - bb_[0]) * (bb_[3] - bb_[1]) > 2 * ar:
+                frag.add(id(a))
+                break
+    if frag:
+        def _drop_frag(nodes):
+            out_ = []
+            for n in nodes:
+                if n.get("children"):
+                    n["children"] = _drop_frag(n["children"])
+                if id(n) not in frag:
+                    out_.append(n)
+            return out_
+        tree[:] = _drop_frag(tree)
     tables = [n for n in _walk_nodes(tree) if n.get("kind") == "table"
               and (n.get("table_grid") or {}).get("source") == "a2s-agent" and n.get("boxes")]
     # TO A FIXPOINT. The table's box only reaches its last column once cells are absorbed: Table
@@ -3097,7 +3652,12 @@ def _absorb_into(t, tree, flat):
     absorbed = []
 
     def is_cell(n):
-        if n is t or n.get("kind") not in ("para", "box") or n.get("children"):
+        if n is t or n.get("kind") not in ("para", "box", "question", "list") or n.get("children"):
+            return False
+        # (never a FORMULA A2S read: its pieces flatten to scraps -- `a`, `12`, `r`, `vt` --
+        # found anywhere in the grid's run-together text, and PHY11O ch08 p003's (8.1) `ΔA = ½
+        # (r × vΔt)`, 0.16 below Table 8.1, was absorbed as a cell and lost)
+        if n.get("latex"):
             return False
         b = (n.get("boxes") or [{}])[0]
         bb = b.get("bbox")
@@ -3115,20 +3675,34 @@ def _absorb_into(t, tree, flat):
         # the grid's first-column cells and sits within the rows.
         left_ok = (bb[1] <= y1 and bb[2] <= x0 + 0.02
                    and flat(n.get("body")) in first_col)
-        # A table taller than half a page has rows below `y0 + 0.5`: Table 4.2's last row
-        # (`Notochord, dorsal hollow nerve cord, ...`) started at 0.848 against a 0.846 limit.
-        if (bb[1] < y0 or bb[1] > max(y0 + 0.5, y1 + 0.02)
-                or (bb[0] < x0 - 0.02 and not left_ok) or bb[2] > reach):
-            return False
         words = [flat(w) for w in (n.get("body") or "").split()]
         words = [w for w in words if w]
+        # ...and a ROW ABOVE the measured box that opens with one of the grid's row numbers:
+        # PHY11O ch08 p024's Appendix 8.1 table measured from row 107, and rows 96-106 printed
+        # as loose layer text over the crop of the rest
+        row_ok = (len(words) >= 3 and words[0] in first_col and re.fullmatch(r"\d+", words[0])
+                  and y0 - 0.45 <= bb[1] < y0 and bb[0] >= x0 - 0.03 and bb[2] <= x1 + 0.08)
+        # A table taller than half a page has rows below `y0 + 0.5`: Table 4.2's last row
+        # (`Notochord, dorsal hollow nerve cord, ...`) started at 0.848 against a 0.846 limit.
+        if ((bb[1] < y0 and not row_ok) or bb[1] > max(y0 + 0.5, y1 + 0.02)
+                or (bb[0] < x0 - 0.02 and not left_ok) or bb[2] > reach):
+            return False
         # The text layer may also set an ion's digits in the other order -- `PO34−` for the
         # grid's `PO₄³⁻` -- so a word with digits may match on its letters alone.
         # (up to 60 words when it lies WHOLLY inside the table's box: PHY12L ch13 p014's layer
         # gave the first two rows of the summary table as one 31-word block, refused, and it
         # printed over the grid)
         inside_tb = bb[0] >= x0 - 0.005 and bb[2] <= x1 + 0.005 and bb[1] >= y0 and bb[3] <= y1 + 0.005
-        return 0 < len(words) <= (60 if inside_tb else 25) and all(
+        # (a QUESTION or LIST only from inside the table or as a numbered row: PHY11O ch08 p021's
+        # layer took the appendix rows `1. Aryabhata Apr. 19, 1975 ...` for exercise questions,
+        # printed over the crop; a real question beside a table is never a cell)
+        if n.get("kind") in ("question", "list") and not (inside_tb or row_ok):
+            return False
+        # (a LIST wholly inside the table is its rows, however many: p024's layer gave rows 97-106
+        # as one numbered list, 110 words, every one of them in the grid)
+        cap_ = (400 if n.get("kind") in ("question", "list") and inside_tb
+                else 60 if (inside_tb or row_ok) else 25)
+        return 0 < len(words) <= cap_ and all(
             w in soup or (re.search(r"\d", w) and re.sub(r"\d", "", w)
                           and re.sub(r"\d", "", w) in soup_nd) for w in words)
 
@@ -3145,10 +3719,19 @@ def _absorb_into(t, tree, flat):
 
     tree[:] = prune(tree)
     if absorbed:
+        old_ = list(tb["bbox"])
         boxes = [tb["bbox"]] + [n["boxes"][0]["bbox"] for n in absorbed]
         tb["bbox"] = [round(min(b[0] for b in boxes), 4), round(min(b[1] for b in boxes), 4),
                       round(max(b[2] for b in boxes), 4), round(max(b[3] for b in boxes), 4)]
         t["cells_absorbed"] = t.get("cells_absorbed", 0) + len(absorbed)
+        # (its crop too, when the box grew past it: cut before this pass, it was stretched over
+        # the rows taken in -- `_recut_flagged`)
+        ib_ = t.get("image_bbox")
+        if ib_ and len(ib_) == 4 and tb["bbox"][1] < old_[1] - 0.005:
+            py_ = max(0.0, old_[1] - ib_[1])
+            t["image_bbox"] = [min(ib_[0], tb["bbox"][0] - py_), tb["bbox"][1] - py_,
+                               max(ib_[2], tb["bbox"][2] + py_), max(ib_[3], tb["bbox"][3] + py_)]
+            t["_recut"] = True
     return bool(absorbed)
 
 
@@ -3382,6 +3965,8 @@ def _drop_decor_inside_figures(doc):
                 arts.setdefault(b.get("page_file") or n.get("page_file"), []).append(b["bbox"])
 
     def inside(a, f, tol=0.004):
+        if doc.get("lang") == "HI" and a[3] < 0.13:
+            return False                          # (the rule under the head's tab: ch05 p004)
         # Never page furniture: BIO12L ch03 p045's folio tab bleeds off the trim (x 1.038), and
         # a figure box reaching the page's empty corner took it, so the page printed no tab.
         if a[0] <= 0.005 or a[1] <= 0.005 or a[2] >= 0.995 or a[3] >= 0.995:
@@ -3552,7 +4137,17 @@ def _drop_layer_duplicates(doc):
                      and t in flat(text(k))), None)
         # A caption's tail may be short -- `between C3 and C4 Plants`, Table 11.1's second
         # line -- and is still that caption's: the 25-letter floor guards running prose only.
-        if keep is None or len(t) < (12 if text(keep) == keep.get("caption") else 25):
+        # (...or any length, set BESIDE the caption on its own row: PHY11O ch03 p006's `Table 3.1
+        # Limiting value of Δx/Δt at t = 4 s` breaks at its fraction, and the layer's `t at t =
+        # 4 s` (six letters) stayed a loose scrap beside a caption box measured too narrow, which
+        # then wrapped onto two lines)
+        def _beside(k):
+            cb, b0 = (k.get("caption_box") or {}).get("bbox"), ((n.get("boxes") or [None])[0] or {}).get("bbox")
+            return bool(cb and b0 and min(cb[3], b0[3]) - max(cb[1], b0[1]) > 0.5 * (b0[3] - b0[1])
+                        and -0.01 <= b0[0] - cb[2] <= 0.03)
+        beside_ = keep is not None and text(keep) == keep.get("caption") and _beside(keep)
+        if keep is None or (len(t) < (12 if text(keep) == keep.get("caption") else 25)
+                            and not beside_):
             continue
         gone.add(id(n))
         if not (keep.get("source") == "page_image" and keep.get("body")):
@@ -3564,8 +4159,10 @@ def _drop_layer_duplicates(doc):
                     if bx.get("bbox") == a:
                         bx["bbox"] = merged
                 cb["bbox"] = merged
-                keep["caption_line_count"] = ((keep.get("caption_line_count") or 1)
-                                              + (n.get("line_count") or 1))
+                # (a piece on the caption's own row adds no line)
+                if not beside_:
+                    keep["caption_line_count"] = ((keep.get("caption_line_count") or 1)
+                                                  + (n.get("line_count") or 1))
                 for k in ("caption_line_starts", "caption_line_geom"):
                     keep.pop(k, None)
             continue
@@ -3653,6 +4250,32 @@ def _table_own_text(doc):
     doc["tree"] = prune(doc["tree"])
 
 
+def _recut_flagged(doc, cdir):
+    """Re-crop a node whose `image_bbox` a later pass widened (`_recut`): the crop was cut from the
+    layout before the tree's passes ran, and drawn into the wider box it stretched (PHY11O ch08
+    p003's Table 8.1, given back its caption above the grid)."""
+    nodes = [n for n in _walk_nodes(doc["tree"]) if n.pop("_recut", None)
+             and n.get("image_local") and n.get("image_bbox")]
+    if not nodes or not doc.get("source_pdf"):
+        return
+    import pymupdf
+    src = doc["source_pdf"]
+    pdf = pymupdf.open(src if os.path.isabs(src) else os.path.join(ROOT, src))
+    pages = {p.get("page_file"): i for i, p in enumerate(doc.get("pages") or [])}
+    for n in nodes:
+        pi = pages.get(n.get("page_file"))
+        if pi is None or pi >= pdf.page_count:
+            continue
+        pg = pdf[pi]
+        W, H = pg.rect.width, pg.rect.height
+        ib = n["image_bbox"]
+        clip = pymupdf.Rect(max(0, ib[0] * W), max(0, ib[1] * H), min(W, ib[2] * W), min(H, ib[3] * H))
+        if clip.width > 4 and clip.height > 4:
+            pg.get_pixmap(dpi=200, clip=clip).save(os.path.join(cdir, n["image_local"]))
+            n.pop("image", None)
+            n.pop("image_sha256", None)
+
+
 def _drop_shadow_figures(doc):
     """One picture, one figure node: a captionless figure on a captioned one's box is that figure.
 
@@ -3681,19 +4304,69 @@ def _drop_shadow_figures(doc):
     # picture -- so the caption printed twice and a picture of text went to the CDN.
     def fold(s):
         return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKC", s or "").lower())
+    kept = set()
     tcaps = {(box(t)[0], fold(t.get("caption"))) for t in _walk_nodes(doc["tree"])
              if t.get("kind") == "table" and (t.get("caption") or "").strip()}
     for n in _walk_nodes(doc["tree"]):
         if (n.get("kind") == "figure" and not n.get("number") and (n.get("caption") or "").strip()
                 and any(pf == box(n)[0] and fc.startswith(fold(n["caption"])[:40])
                         for pf, fc in tcaps)):
+            # ...but a PICTURE that took the table's caption keeps its picture: PHY11O ch08
+            # p003's Kepler portrait (in the box at the column's foot) was paired with Table
+            # 8.1's caption at its head, and dropped as the caption's copy, the portrait with it.
+            # Its own box is its first; the caption's box and text go back to the table.
+            if len(n.get("boxes") or []) >= 2 and n.get("a2_block_n") is not None:
+                kept.add(id(n))
+                # (the caption's box goes to the table it captions, whose crop takes it in)
+                for t_ in _walk_nodes(doc["tree"]):
+                    if (t_.get("kind") == "table" and t_.get("boxes") and box(t_)[0] == box(n)[0]
+                            and fold(t_.get("caption")).startswith(fold(n["caption"])[:40])):
+                        cb, tb_ = n["boxes"][1]["bbox"], t_["boxes"][0]["bbox"]
+                        t_["boxes"][0]["bbox"] = [min(cb[0], tb_[0]), min(cb[1], tb_[1]),
+                                                  max(cb[2], tb_[2]), max(cb[3], tb_[3])]
+                        ib_ = t_.get("image_bbox")
+                        if ib_ and len(ib_) == 4:
+                            # (and its crop, measured off the grid alone: by the grid's own pad)
+                            px_, py_ = max(0.0, tb_[0] - ib_[0]), max(0.0, tb_[1] - ib_[1])
+                            t_["image_bbox"] = [min(ib_[0], cb[0] - px_), min(ib_[1], cb[1] - py_),
+                                                max(ib_[2], cb[2] + px_), ib_[3]]
+                            t_["_recut"] = True
+                        break
+                n["boxes"] = n["boxes"][:1]
+                for k_ in ("caption", "caption_marks", "caption_ink", "caption_print_size_pt"):
+                    n.pop(k_, None)
+                continue
             shadow.add(id(n))
     for n in _walk_nodes(doc["tree"]):
         if n.get("kind") != "figure" or (n.get("caption") or "").strip() or n.get("panels"):
             continue
         pf, bb = box(n)
+        # (never one just given back its own picture above: `named` holds it, captioned then)
+        if id(n) in kept:
+            continue
         if bb and any(p == pf and q and iou(bb, q) >= 0.8 for p, q in named):
             shadow.add(id(n))
+    # ...and a captionless vector crop that A2 never boxed, lying INSIDE A TYPESET FORMULA, is
+    # that formula's own drawn brackets and rules: PHY11O ch08 p008's (8.10) has big drawn
+    # parentheses, its ink was cropped as a figure, and the crop -- the book's glyphs with them
+    # -- printed a second copy of the formula under the typeset one
+    eq_boxes = [box(m) for m in _walk_nodes(doc["tree"]) if m.get("latex") and m.get("boxes")]
+    for n in _walk_nodes(doc["tree"]):
+        if (n.get("kind") != "figure" or (n.get("caption") or "").strip() or n.get("number")
+                or n.get("a2_block_n") is not None or n.get("panels")):
+            continue
+        pf, bb = box(n)
+        if not bb or (bb[2] - bb[0]) * (bb[3] - bb[1]) <= 0:
+            continue
+        area = (bb[2] - bb[0]) * (bb[3] - bb[1])
+        for p, q in eq_boxes:
+            if p != pf or not q:
+                continue
+            ix = max(0.0, min(bb[2], q[2]) - max(bb[0], q[0]))
+            iy = max(0.0, min(bb[3], q[3]) - max(bb[1], q[1]))
+            if ix * iy >= 0.8 * area:
+                shadow.add(id(n))
+                break
     if not shadow:
         return
 
@@ -3772,7 +4445,17 @@ def _head_lines(p):
     fb = first.get("bbox_sheet") or first["bbox"]
     # (only lines stacked under the first, in its own band: a second head-band element far
     # along the line is not the head's continuation)
+    # (...and never a FORMULA ROW: PHY11O ch02 p005's equation `= 1920" = 1920 × 4.85 ×10−6 rad`
+    # opens the page just under the head band, was typed a head, and printed in the head's cyan
+    # across the page as its second line)
+    # (...nor a line in ANOTHER TYPE SIZE: PHY11O ch02 p011's box title `How will you measure the
+    # length of a line?` (bold 10pt) sits in the head band under `PHYSICS` (8pt) and was printed
+    # as the head's second line, over the column beside it)
+    def _sz(e):
+        return max((float(r.get("size") or 0) for r in e.get("runs") or []), default=0.0)
     lines = [e for e in heads if e is first or (
+        not re.search(r"[=×→]", e.get("text") or "") and
+        (not _sz(first) or not _sz(e) or abs(_sz(e) - _sz(first)) <= 0.5) and
         min((e.get("bbox_sheet") or e["bbox"])[2], fb[2])
         - max((e.get("bbox_sheet") or e["bbox"])[0], fb[0]) > 0
         and abs((e.get("bbox_sheet") or e["bbox"])[1] - fb[1]) < 0.06)]
@@ -3794,6 +4477,93 @@ def _head_lines(p):
             return t
         return "\n".join(b["text"].strip() for b in lb)
     return "\n".join(_split(e) for e in lines), box
+
+
+def _borrow_blank_heads(doc):
+    """A RUNNING HEAD SET IN UNMAPPED GLYPHS is still the head. PHY12O ch13 p017-p018 print
+    `Physics` and `Nuclei` in their head boxes in a font with no text codes -- the text layer
+    holds a blank line there -- so the pages kept no `header` and the boxes printed empty. A
+    page with a blank PDF line in the head band takes the head of the nearest page on its own
+    side, in that page's type and its place on the sheet (old Class 12 only)."""
+    if not design_lib.phy12_fixes(doc.get("book_id")):
+        return
+    src = doc.get("source_pdf") or ""
+    path = src if os.path.isabs(src) else os.path.join(ROOT, src)
+    if not os.path.exists(path):
+        return
+    import pymupdf
+    pdf = pymupdf.open(path)
+    pages = [p for p in doc.get("pages") or [] if p.get("belongs", "chapter") == "chapter"]
+    idx = {p.get("page_file"): i for i, p in enumerate(pages)}
+    for p in pages:
+        if p.get("header") or p.get("page_kind") not in (None, "ordinary"):
+            continue
+        try:
+            pg = pdf[int(p["page_file"]) - 1]
+        except (ValueError, IndexError, KeyError):
+            continue
+        blank = any(not re.search(r"[A-Za-z0-9]", "".join(s["text"] for s in ln["spans"]))
+                    and ln["bbox"][1] < 0.15 * pg.rect.height and ln["bbox"][2] - ln["bbox"][0] > 30
+                    for b in pg.get_text("dict")["blocks"] for ln in b.get("lines", []))
+        if not blank:
+            continue
+        i = idx[p["page_file"]]
+        like = min((q for q in pages if q.get("header") and q.get("header_style")
+                    and q.get("page_side") == p.get("page_side")),
+                   key=lambda q: abs(idx[q["page_file"]] - i), default=None)
+        if like is None:
+            continue
+        p["header"] = like["header"]
+        p["header_bbox"] = like.get("header_bbox")
+        p["header_style"] = like["header_style"]
+    pdf.close()
+
+
+def _hindi_heads(doc, pdf_path):
+    """A HINDI PAGE WHOSE RUNNING HEAD WAS LOST takes it from the pages on its own side, when the
+    PDF prints the same words in its tab (PHY12LH ch14 p009, p013, p017 printed an empty tab)."""
+    if not re.ACTIVE or not os.path.exists(pdf_path or ""):
+        return
+    import pymupdf
+
+    def lets(t):
+        return _plain_re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t or ""))
+    pdf = pymupdf.open(pdf_path)
+    pages = doc.get("pages") or []
+    have = [p for p in pages if p.get("header") and p.get("header_style") and p.get("header_bbox")]
+    for p in pages:
+        if p.get("header") or not str(p.get("page_file") or "").isdigit() or int(p["page_file"]) > len(pdf):
+            continue
+        pg = pdf[int(p["page_file"]) - 1]
+        W, H = pg.rect.width, pg.rect.height
+        lines = [(ln["bbox"], lets("".join(s["text"] for s in ln["spans"])))
+                 for b in pg.get_text("dict")["blocks"] for ln in b.get("lines", []) if ln["bbox"][3] < 0.135 * H]
+        said = "".join(l for _b, l in lines)
+        for q in have:
+            at = [b for b, l in lines if len(l) > 2 and l in lets(q["header"])]
+            if at and lets(q["header"]) in said and abs(min(b[0] for b in at) / W - q["header_bbox"][0]) < 0.03:
+                p["header"], p["header_style"] = q["header"], q["header_style"]
+                p["header_bbox"] = list(q["header_bbox"])
+                break
+    pdf.close()
+
+
+def _parts_from_body(tree):
+    """THE OPTIONS A2 READ, not the layer's: PHY12LH ch14's 14.3 kept all of A2's text in its body,
+    options too, and its parts beside it in the layer's letters, `(a) (Eg)Si < (Eg)Ge`."""
+    for n in _walk_nodes(tree):
+        ps = n.get("parts") or []
+        if n.get("kind") != "question" or len(ps) < 2:
+            continue
+        labs = [(_PART_LEAD.match(p.get("body") or "") or [""])[0].strip() for p in ps]
+        bits = _PART.split(n.get("body") or "")
+        if not all(labs) or bits[1::2] != labs:
+            continue
+        keep = {k: n[k] for k in ("body", "body_md", "sentences", "marks") if k in n}
+        n.pop("parts")
+        _split_parts(n, None)
+        if len(n.get("parts") or []) != len(ps):
+            n.update(keep, parts=ps)
 
 
 def _running_head_titles(doc):
@@ -3870,10 +4640,20 @@ def _absorb_caption_tails(tree):
             continue
         for f in figs:
             cb = f["caption_box"]["bbox"]
+            # (never text set LARGER than the caption: PHY12O ch03 p038's exercise parts `(a)
+            # What is the value ε?` / `(b) ...` (10.5pt) stand under Fig. 3.33's 8.5pt caption,
+            # and folded into it they printed small and blue)
+            _ns = n.get("print_size_pt") or (n.get("items") or [{}])[0].get("print_size_pt")
+            _cs = f.get("caption_print_size_pt")
+            if _ns and _cs and float(_ns) > float(_cs) + 0.8:
+                continue
             if (cb and (b0.get("page_file") or n.get("page_file"))
                     == (f["caption_box"].get("page_file") or f.get("page_file"))
                     and cb[3] - 0.004 <= bb[1] <= cb[3] + 0.012
                     and bb[0] < cb[2] and bb[2] > cb[0]):
+                _fb = (f.get("boxes") or [{}])[0].get("bbox") or cb
+                if re.ACTIVE and bb[0] < min(_fb[0], cb[0]) - .03 and bb[2] > max(_fb[2], cb[2]) + .03:
+                    continue              # (the answer's `(d) ...`: PHY12LH ch01 p032)
                 claimed[id(n)] = (n, f)
                 break
     # A LINE THE CAPTION ALREADY HOLDS IS THE CAPTION'S. PHY11L ch03 p006's Fig. 3.9 caption was
@@ -4118,7 +4898,9 @@ def _adopt_orphan_captions(tree):
     had no caption and no number. A paragraph opening `Fig./Figure/Table n.m` that does not go
     on as a sentence about the figure (`... describes`, `... shows`) becomes the caption of the
     uncaptioned figure on its page whose artwork ends nearest above it, and leaves the prose."""
-    mention = re.compile(r"^[a-z]?\s*(?:shows|depicts|indicates|illustrates|gives|represents|"
+    # (after a panel letter too: PHY12O ch10 p030's `Figure 10.23(b) shows light reflected ...`
+    # was taken for the caption of the box's laser sketch above it, and printed in caption type)
+    mention = re.compile(r"^(?:\(\s?[a-z]\s?\)|[a-z])?\s*(?:shows|depicts|indicates|illustrates|gives|represents|"
                          r"describes|summari[sz]es|lists|compares|plots|simply|is|are)\b")
     cap = re.compile(r"^\s*(Figure|FIGURE|Fig\.|Table)\s*(\d+\.\d+)\s*(.*)$", re.S)
     figs = [n for n in _walk_nodes(tree) if n.get("kind") in ("figure", "table")
@@ -4131,8 +4913,13 @@ def _adopt_orphan_captions(tree):
             m = cap.match(n.get("body") or "") if n.get("kind") == "para" else None
             if not m or mention.match(m.group(3)) or not n.get("boxes"):
                 continue
+            # (Hindi books: a caption's label is bold or coloured, a citation plain black, and the
+            # word is the same: ch13 p009's `चित्र 13.1 में दर्शाये गए ...` became Curie's caption)
+            if re.ACTIVE and (n.get("ink") or "#231f20").lower() in ("#231f20", "#000000") and not any(
+                    mk.get("b") and mk["from"] <= 1 for mk in n.get("marks") or []):
+                continue
             b = n["boxes"][0]
-            want = "table" if m.group(1) == "Table" else "figure"
+            want = "table" if m.group(1) in ("Table", "सारणी") else "figure"
             cands = [f for f in figs if f["kind"] == want
                      and (f["boxes"][0].get("page_file") or f.get("page_file"))
                      == (b.get("page_file") or n.get("page_file"))
@@ -4439,6 +5226,997 @@ def _restore_title_lines(layout, snap):
         p["elements_in_reading_order"] = keep[:at] + new + keep[at:]
 
 
+def _set_box(pg, el, b):
+    """Give a layout element a new box, in all three of its coordinate systems."""
+    pw, ph = pg["page_width_pt"], pg["page_height_pt"]
+    sw, sh = pg.get("sheet_pt") or (pw, ph)
+    dx, dy = pg.get("sheet_offset_pt") or (0.0, 0.0)
+    el["bbox_pt"] = [round(v, 2) for v in b]
+    el["bbox"] = [round(b[0] / pw, 4), round(b[1] / ph, 4), round(b[2] / pw, 4), round(b[3] / ph, 4)]
+    el["bbox_sheet"] = [round((b[0] + dx) / sw, 4), round((b[1] + dy) / sh, 4),
+                        round((b[2] + dx) / sw, 4), round((b[3] + dy) / sh, 4)]
+
+
+def _side_captions(layout, pdf_path):
+    """A portrait's name set sideways in the bar beside it is a side note, not the picture's
+    caption: PHY12LH ch10 p005's `क्रिस्टिआन हाइगेंस (1629-1695)` was set across the bar and cut."""
+    import pymupdf
+    doc = pymupdf.open(pdf_path)
+    for pi, pg in enumerate(layout["pages"]):
+        for e in pg["elements_in_reading_order"]:
+            b = e.get("bbox_pt")
+            if e.get("role") != "figure_caption" or not b or b[2] - b[0] > 30 or b[3] - b[1] < 60:
+                continue
+            dirs = [ln["dir"][1] for bl in doc[pi].get_text("dict", clip=b)["blocks"] for ln in bl.get("lines", [])
+                    if abs(ln["dir"][1]) > .9 and "".join(s["text"] for s in ln["spans"]).strip()]
+            if dirs:
+                e["role"], e["rotated"] = "side_note", "down" if dirs[0] > 0 else "up"
+
+
+def _whole_figures(layout, pdf_path):
+    """A HINDI BOOK'S FIGURE TAKES IN ITS OWN LABELS AND ARROWS.
+
+    A figure's box is read off the page picture or off its largest drawing, and its outer parts
+    stood outside: PHY12LH ch11 p005's Fig. 11.2 lost `प्रकाश की तीव्रता →` under its axis (the
+    layer had filed the words with the caption), Fig. 11.3 the heads of both its arrows, ch12
+    p004's Fig. 12.3 the whole sideways axis title. Every drawing and every printed piece within
+    12pt that no text block of the page owns is the figure's, one after another, as long as the
+    grown box swallows no line of text."""
+    import pymupdf
+
+    def lets(t):
+        return re.sub(r"\W", "", unicodedata.normalize("NFKC", t or ""))
+
+    doc = pymupdf.open(pdf_path)
+    for pi, pg in enumerate(layout["pages"]):
+        els = pg["elements_in_reading_order"]
+        figs = [e for e in els if e.get("role") == "figure" and e.get("bbox_pt")]
+        if not figs or pi >= len(doc):
+            continue
+        page = doc[pi]
+        pw, ph = page.rect.width, page.rect.height
+        lines = []
+        for b in page.get_text("dict")["blocks"]:
+            for ln in b.get("lines", []):
+                t = "".join(s["text"] for s in ln["spans"]).strip()
+                if t and max(abs(v) for v in ln["dir"]) > 0.99 and ln["bbox"][1] > 0.12 * ph:
+                    lines.append((list(ln["bbox"]), t))
+        _cut_short(pg, [(b, lets(t)) for b, t in lines], lets)
+        # the caption starts at its own `चित्र 11.2`
+        for e in els:
+            if e.get("role") != "figure_caption" or not e.get("bbox_pt"):
+                continue
+            b = e["bbox_pt"]
+            own = [l for l in lines if b[0] - 2 <= (l[0][0] + l[0][2]) / 2 <= b[2] + 2
+                   and b[1] - 1 <= (l[0][1] + l[0][3]) / 2 <= b[3] + 1]
+            lab = next((l for l in own if _plain_re.match(r"चित्र\s*\d", l[1])), None)
+            if lab and lab[0][1] - b[1] > 6:
+                keep = [l[0] for l in own if l[0][1] >= lab[0][1] - 3]
+                top = lab[0][1]
+                _set_box(pg, e, [min(k[0] for k in keep), top, max(k[2] for k in keep), b[3]])
+                if e.get("line_boxes_pt"):
+                    e["line_boxes_pt"] = [x for x in e["line_boxes_pt"]
+                                          if (x["bbox_pt"][1] + x["bbox_pt"][3]) / 2 > top] or e["line_boxes_pt"]
+                if e.get("line_count"):
+                    e["line_count"] = len({round(k[1] / 5) for k in keep})
+        texts = [e for e in els if e.get("bbox_pt") and e.get("role") not in ("figure", "page_furniture")]
+
+        def owned(b, t):
+            cx, cy, w = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2, lets(t)
+            for e in texts:
+                q = e["bbox_pt"]
+                if q[0] - 2 <= cx <= q[2] + 2 and q[1] - 2 <= cy <= q[3] + 2 and (
+                        e.get("latex") or e.get("role") == "table" or not w or w in lets(e.get("text"))):
+                    return True
+            return False
+        mine = [l[0] for l in lines if owned(*l)]
+        free = [l[0] for l in lines if not owned(*l)]
+
+        def holds(b, pts):
+            return [p for p in pts if b[0] <= (p[0] + p[2]) / 2 <= b[2] and b[1] <= (p[1] + p[3]) / 2 <= b[3]]
+        drawn, strokes = [], page.get_drawings()
+        # the running head's tab ends in a rule of its own, below the tab's panel
+        head = max([max(d["rect"].y0, d["rect"].y1) for d in strokes
+                    if min(d["rect"].y0, d["rect"].y1) < 0.08 * ph
+                    and max(d["rect"].y0, d["rect"].y1) < 0.2 * ph] or [0.0])
+        for d in strokes:
+            r = d["rect"]
+            b = [min(r.x0, r.x1), min(r.y0, r.y1), max(r.x0, r.x1), max(r.y0, r.y1)]
+            if (b[1] < max(0.12 * ph, head + 4) or b[3] > 0.96 * ph or b[0] < 0.05 * pw or b[2] > 0.95 * pw
+                    or b[2] - b[0] > 0.6 * pw or b[3] - b[1] > 0.6 * ph):
+                continue
+            if d.get("fill") and (b[2] - b[0]) * (b[3] - b[1]) > 2000:
+                continue                          # a panel or a side bar, not a line of the drawing
+            if d.get("fill") and min(d["fill"]) > 0.97 and not d.get("color"):
+                continue
+            if holds(b, mine):
+                continue
+            drawn.append(b)
+        for f in figs + [e for e in els if e.get("role") == "table" and e.get("bbox_pt")]:
+            # (under the head's tab, rule and all: ch05 p004's Fig. 5.3 took the rule in its box)
+            if head and f["bbox_pt"][1] < head + 1 < f["bbox_pt"][3]:
+                _set_box(pg, f, [f["bbox_pt"][0], head + 1, f["bbox_pt"][2], f["bbox_pt"][3]])
+        tops = {}
+        for f in figs:
+            # A FIGURE THAT TOOK THE WHOLE TINTED BOX gives back the words over and under it: ch05
+            # p008's Fig. 5.6 lay over Example 5.3's three lines, and they were not seen
+            q = list(f["bbox_pt"])
+            for e in texts:
+                t = e["bbox_pt"]
+                if (e.get("role") in ("paragraph", "list", "box") and not e.get("rotated") and not e.get("latex")
+                        and q[0] - 2 <= (t[0] + t[2]) / 2 <= q[2] + 2 and t[2] - t[0] > 0.5 * (q[2] - q[0])
+                        and t[1] >= q[1] - 4 and t[3] < q[3]
+                        and not any(q[1] <= (c[1] + c[3]) / 2 < t[1] and q[0] <= (c[0] + c[2]) / 2 <= q[2]
+                                    for c in free + drawn)):
+                    q[1] = t[3] + 1
+                # (a text's last line over the picture's top: ch06 p021's `कीजिए।`)
+                elif (e.get("role") in ("paragraph", "list", "question") and not e.get("rotated") and not e.get("latex")
+                        and q[0] - 2 <= (t[0] + t[2]) / 2 <= q[2] + 2 and t[1] < q[1] - 5 and 0 < t[3] - q[1] < 10
+                        and any(min(l[0][2], q[2]) - max(l[0][0], q[0]) > 2 for l in lines      # (ch04 p014's P)
+                                if l[0][3] > t[3] - 6 and l[0][1] < t[3] - 4 and t[0] - 3 <= l[0][0] and l[0][2] <= t[2] + 3
+                                and len(_plain_re.findall("[\u0900-\u097f]", l[1])) > 1)):
+                    q[1] = tops[id(f)] = t[3] + 1
+            # (a web note's picture took the first letters of the sideways title under it: ch03 p019)
+            for e in texts:
+                t = e["bbox_pt"]
+                if (e.get("rotated") and min(t[2], q[2]) - max(t[0], q[0]) > 5 and t[3] > q[3] + 10
+                        and (q[1] + q[3]) / 2 < t[1] < q[3]):
+                    q[3] = t[1] - .5
+            lab = [l for l in lines if _plain_re.fullmatch(r"चित्र\s*[\d.]+", l[1])
+                   and q[0] <= (l[0][0] + l[0][2]) / 2 <= q[2] and q[1] < l[0][1] < q[3] and l[0][3] > q[3] - 30]
+            if lab:
+                q[3] = lab[0][0][1] - 1
+                if not any(e.get("role") == "figure_caption" and lets(e.get("text")) == lets(lab[0][1]) for e in els):
+                    cap = {"role": "figure_caption", "text": lab[0][1], "column": f.get("column"), "line_count": 1,
+                           "text_source": "text_layer", "size_rel": 1.0, "ink": "#00aeef", "print_size_pt": 9.7,
+                           "runs": [{"t": lab[0][1], "b": True, "i": False, "color": "#00aeef"}],
+                           "print_font": "Walkman-Chanakya905Bold"}
+                    _set_box(pg, cap, lab[0][0])
+                    cap["line_boxes_pt"] = [{"bbox_pt": cap["bbox_pt"], "text": lab[0][1]}]
+                    for e in [e for e in els if e.get("role") != "figure" and lets(e.get("text")) == lets(lab[0][1])]:
+                        els.remove(e)
+                    els.insert(next(i for i, o in enumerate(els) if o is f) + 1, cap)
+            # (a portrait's box over the first line of the text under it: ch10 p005)
+            for l, t in lines:
+                if (q[0] - 2 <= (l[0] + l[2]) / 2 <= q[2] + 2 and l[1] > q[1] + 0.7 * (q[3] - q[1]) and l[3] < q[3] + 4
+                        and l[2] - l[0] > 0.5 * (q[2] - q[0])
+                        and any(e.get("role") == "paragraph" and not e.get("latex") and not e.get("rotated")
+                                and e["bbox_pt"][0] - 2 <= l[0] and l[2] <= e["bbox_pt"][2] + 2
+                                and abs(e["bbox_pt"][1] - l[1]) < 5 and e["bbox_pt"][3] > q[3] + 12 for e in texts)):
+                    q[3] = l[1] - 1
+            if q != list(f["bbox_pt"]):
+                _set_box(pg, f, q)
+        for f in figs:
+            cur = list(f["bbox_pt"])
+            if (cur[2] - cur[0]) * (cur[3] - cur[1]) > 0.5 * pw * ph:
+                continue
+            first, held = list(cur), len(holds(cur, mine))
+            others = [o["bbox_pt"] for o in figs if o is not f]
+            again = True
+            while again:
+                again = False
+                for c in free + drawn:
+                    if (c[0] >= cur[0] - .3 and c[1] >= cur[1] - .3 and c[2] <= cur[2] + .3 and c[3] <= cur[3] + .3):
+                        continue
+                    # (a field's last row of crosses, 20pt under the rest and over the caption: ch06 p011)
+                    if 12 < c[1] - cur[3] < 26 and cur[0] - 2 <= c[0] and c[2] <= cur[2] + 2 and any(
+                            e.get("role") == "figure_caption" and e.get("bbox_pt") and e["bbox_pt"][1] >= c[3] - 2
+                            and cur[0] < (e["bbox_pt"][0] + e["bbox_pt"][2]) / 2 < cur[2] for e in els):
+                        pass
+                    # (an axis' arrow and its sideways name, 20pt left of the drawing but over
+                    # the same caption: ch14 p007's `इलेक्ट्रॉन ऊर्जा`)
+                    elif (12 < max(c[0] - cur[2], cur[0] - c[2]) < 40 and cur[1] - 2 <= c[1] and c[3] <= cur[3] + 2
+                          and any(e.get("role") == "figure_caption" and e.get("bbox_pt")
+                                  and -4 < e["bbox_pt"][1] - cur[3] < 30 and e["bbox_pt"][0] - 14 <= c[0]
+                                  and c[2] <= e["bbox_pt"][2] + 14
+                                  and min(e["bbox_pt"][2], cur[2]) - max(e["bbox_pt"][0], cur[0]) > 0.6 * (cur[2] - cur[0])
+                                  for e in els)):
+                        pass
+                    elif max(c[0] - cur[2], cur[0] - c[2]) > 12 or max(c[1] - cur[3], cur[1] - c[3]) > 12:
+                        continue
+                    new = [min(cur[0], c[0]), min(cur[1], c[1]), max(cur[2], c[2]), max(cur[3], c[3])]
+                    if new[1] < tops.get(id(f), 0):
+                        continue
+                    if any(abs(new[i] - first[i]) > 60 for i in range(4)) or len(holds(new, mine)) > held:
+                        continue
+                    if any(min(new[2], o[2]) - max(new[0], o[0]) > 1 and min(new[3], o[3]) - max(new[1], o[1]) > 1
+                           and not (min(cur[2], o[2]) - max(cur[0], o[0]) > 1
+                                    and min(cur[3], o[3]) - max(cur[1], o[1]) > 1) for o in others):
+                        continue
+                    cur, again = new, True
+            # (not over its caption: ch07 p011's Fig. 7.11 printed its caption twice)
+            for e in els:
+                t = e.get("bbox_pt") if e.get("role") == "figure_caption" else None
+                if (t and t[1] >= first[3] - 6 and cur[3] > t[1] + 2 and cur[1] < t[1]
+                        and min(cur[2], t[2]) - max(cur[0], t[0]) > 0.4 * (t[2] - t[0])):
+                    cur[3] = max(first[3], t[1] - 1)
+            if any(abs(a - b) > 0.5 for a, b in zip(cur, first)):
+                _set_box(pg, f, cur)
+
+
+def _lead_words_apart(layout, pdf_path):
+    """`अथवा`, `इसलिए,` BEFORE A FORMULA STAND WHERE THEY PRINT. A2 reads the word as a block of its
+    own; joined into the formula it printed twice (the layer keeps it too: PHY12LH ch12's (12.8))
+    or not at all (ch11 p011's `अथवा λ = hc/(eV₀ + φ₀)`). It is a paragraph at its own printed box."""
+    import pymupdf
+    doc = pymupdf.open(pdf_path)
+
+    def lets(t):
+        return re.sub(r"\W", "", t or "")
+    for pi, pg in enumerate(layout["pages"]):
+        els = pg["elements_in_reading_order"]
+        # (a word the formula's own row ends in, `xd/D = (n + 1/2)λ, अर्थात`, is not a paragraph too)
+        for q in [e for e in els if e.get("latex") and e.get("bbox_pt")]:
+            m = _plain_re.search(r"\\text\{\s*([^{}]*[\u0900-\u097f][^{}]*)\}\s*$", q["latex"])
+            if not m or q["latex"].startswith("\\text"):
+                continue
+            own = [e for e in els if not e.get("latex") and e.get("bbox_pt") and e.get("role") == "paragraph"
+                   and lets(e.get("text")) == lets(m.group(1)) and abs(e["bbox_pt"][1] - q["bbox_pt"][1]) < 90]
+            if own:
+                els.remove(min(own, key=lambda e: abs(e["bbox_pt"][1] - q["bbox_pt"][1])))
+        for q, w in pg.pop("_lead_words", None) or []:
+            qb = q["bbox_pt"]
+            # (put back into the formula meanwhile, `\\text{तथा}\\qquad 1/T = ...`: ch08 p008)
+            m = _plain_re.match(r"\\text\{\s*([^{}]*)\}\s*(?:\\q?quad\s*)?", q["latex"])
+            if m and lets(m.group(1)) == lets(w):
+                q["latex"] = q["latex"][m.end():]
+            own = [e for e in els if not e.get("latex") and e.get("bbox_pt")
+                   and e.get("role") not in ("page_furniture", "figure") and lets(e.get("text")) == lets(w)
+                   and qb[1] - 30 <= (e["bbox_pt"][1] + e["bbox_pt"][3]) / 2 <= qb[3] + 24]
+            if own:
+                e = min(own, key=lambda e: abs(e["bbox_pt"][1] - qb[1]))
+                e["role"], e["column"] = "paragraph", q.get("column")
+                _free_word(els, e, w)
+                continue
+            hits = [x for x in doc[pi].get_text("words") if lets(x[4]) == lets(w) and x[0] <= qb[0] + 12
+                    and qb[1] - 30 <= (x[1] + x[3]) / 2 <= qb[3] + 24]
+            if not hits:
+                q["latex"] = "\\text{" + w + " }" + q["latex"]
+                continue
+            x = min(hits, key=lambda x: abs((x[1] + x[3]) / 2 - qb[1]))
+            e = {"role": "paragraph", "text": w, "runs": [{"t": w, "b": False, "i": False}],
+                 "column": q.get("column"), "text_source": "a2-agent", "size_rel": 1.0, "line_count": 1,
+                 "ink": "#231f20", "print_size_pt": 10.5 if qb[0] < 120 else 9.7,
+                 "print_font": "Walkman-Chanakya905Norma"}
+            _set_box(pg, e, list(x[:4]))
+            e["line_boxes_pt"] = [{"bbox_pt": e["bbox_pt"], "text": w}]
+            els.insert(next(i for i, o in enumerate(els) if o is q), e)
+            _free_word(els, e, w)
+
+
+def _cut_short(pg, lines, lets):
+    """A BLOCK CUT SHORT takes back its printed lines (ch06 p021's exercise 6.1 kept a third of one).
+    `lines`: (box in points, its letters)."""
+    for e in pg["elements_in_reading_order"]:
+        if e.get("latex") or e.get("rotated") or e.get("role") not in ("paragraph", "list", "question") \
+                or e.get("text_source") != "a2-agent" or not e.get("bbox_pt"):
+            continue
+        w = lets(e.get("text"))
+        y0_, y1_ = e["bbox_pt"][1] - 40, e["bbox_pt"][3] + 40       # (not the picture's own `चित्र 6.15`)
+        # (nor a formula's number, `[3.64(a)]`, over the paragraph that names it: ch03 p021)
+        mine = [(b, l) for b, l in lines if len(l) >= 4 and (l in w or w in l) and y0_ < (b[1] + b[3]) / 2 < y1_
+                and not _plain_re.fullmatch(r"\d{2,5}[a-z]?", l)
+                # (nor the formula above's `sin (2ωt)`, which the words name: ch07 p007)
+                and (len(l) > 10 or _plain_re.search("[\u0900-\u097f]", l) or w.startswith(l) or w.endswith(l))]
+        if not mine or len(mine) > 4:
+            continue
+        # (its number, and a last line of one short word, by the long lines)
+        top, low = min(b[1] for b, _l in mine), max(b[3] for b, _l in mine)
+        mine += [(b, l) for b, l in lines if 1 <= len(l) < 4 and (
+            w.startswith(l) and top - 4 < (b[1] + b[3]) / 2 < top + 16
+            or w.endswith(l) and low - 4 < (b[1] + b[3]) / 2 < low + 16)]
+        if not 2 <= len(mine) <= 5 or not 0.9 * len(w) <= sum(len(l) for _b, l in mine) <= 1.1 * len(w):
+            continue
+        u = [min(b[0] for b, _l in mine), min(b[1] for b, _l in mine),
+             max(b[2] for b, _l in mine), max(b[3] for b, _l in mine)]
+        q = e["bbox_pt"]
+        if u[3] - u[1] < 20 * len(mine) and q[3] - q[1] < 0.6 * (u[3] - u[1]):
+            rows = []
+            for b, l in sorted(mine, key=lambda m: (m[0][1] + m[0][3]) / 2):
+                if rows and (b[1] + b[3]) / 2 - (rows[-1][0][1] + rows[-1][0][3]) / 2 < 6:
+                    o = rows[-1][0]
+                    rows[-1] = ([min(o[0], b[0]), min(o[1], b[1]), max(o[2], b[2]), max(o[3], b[3])],
+                                rows[-1][1] + l if o[0] < b[0] else l + rows[-1][1])
+                else:
+                    rows.append((list(b), l))
+            _set_box(pg, e, u)
+            e["line_boxes_pt"] = [{"bbox_pt": b, "text": l} for b, l in rows]
+            e["line_count"] = len(rows)
+
+
+def _blocks_where_printed(layout, chapter, steps_dir, pdf_path):
+    """A HINDI PAGE'S EVERY SHORT BLOCK STANDS ON ITS OWN PRINTED LINE. The layer runs `प्रयोग 6.1` on
+    at the end of the paragraph above, `इस प्रकार,` at the end of a formula; A2's own block for it
+    then matched nothing and was lost, or was set in its neighbour's box (PHY12LH ch06 p002, p014,
+    p021's `चित्र 6.15` over the exercise). Each such block is found among the page's printed lines."""
+    import pymupdf
+    doc = pymupdf.open(pdf_path)
+
+    def hin_(t):
+        return _plain_re.sub("[^\u0900-\u097f]", "", t or "")
+
+    def lets(t):
+        t = unicodedata.normalize("NFKC", t or "").replace("न्न", "न्न").replace("ः", "")
+        return re.sub(r"\W", "", re.sub(r"\\[A-Za-z]+", "", t))
+
+    for pi, pg in enumerate(layout["pages"]):
+        path = join_agent_text.best_a2_path(chapter, pi + 1, steps_dir)
+        if not path or pi >= len(doc):
+            continue
+        with open(path, encoding="utf-8") as fh:
+            blocks = json.load(fh).get("blocks") or []
+        page, els = doc[pi], pg["elements_in_reading_order"]
+        ph = page.rect.height
+        lines = []
+        for b in page.get_text("dict")["blocks"]:
+            for ln in b.get("lines", []):
+                t = "".join(s["text"] for s in ln["spans"])
+                if t.strip() and abs(ln["dir"][0]) > .99 and 0.125 * ph < ln["bbox"][1] < 0.955 * ph:
+                    lines.append((list(ln["bbox"]), lets(t), ln["spans"]))
+        lines_all = lines
+        _page_once(pg, page, blocks, lines, lets, lambda n: os.path.join(
+            steps_dir, "A2S", "out", f"{chapter}-p{pi + 1:03d}-b{n}.runA.json"))
+        els = pg["elements_in_reading_order"]
+
+        def at(n):
+            return [e["bbox_pt"] for e in els if e.get("a2_block_n") == n and e.get("bbox_pt") and not e.get("rotated")]
+        # (`चित्र 9.25 ...` and `चित्र 9.26 ...`, the same words: both blocks were joined to the first
+        # caption's place, and the first was lost, ch09 p026)
+        for blk in blocks:
+            w = lets(blk.get("text"))
+            if (blk.get("kind") or "").lower() != "figure_caption" or len(w) < 8 or any(
+                    lets(e.get("text")) == w for e in els):
+                continue
+            row = [(b_, sp) for b_, l_, sp in lines if l_ == w]
+            o = next((e for e in els if len(row) == 1 and e.get("role") == "figure_caption" and e.get("bbox_pt")
+                      and abs(e["bbox_pt"][1] - row[0][0][1]) < 5 and e.get("a2_block_n") != blk.get("n")
+                      and any(l_ == lets(e.get("text")) and abs(b_[1] - row[0][0][1]) > 20 for b_, l_, _s in lines)), None)
+            if not o:
+                continue
+            c_ = copy.deepcopy(o)
+            txt = _plain_re.sub(r"\s+", " ", blk["text"]).strip()
+            lab = _plain_re.match(r"चित्र\s*[\d.]+", txt)
+            ink = "#%06x" % max(row[0][1], key=lambda s: len(s["text"]))["color"]
+            c_.update(text=txt, a2_block_n=blk.get("n"), runs=[
+                {"t": lab.group() if lab else "", "b": True, "i": False, "color": ink},
+                {"t": txt[lab.end():] if lab else txt, "b": False, "i": False, "color": ink}])
+            els.insert(next(i for i, e in enumerate(els) if e is o), c_)
+        taken, twice = set(), collections.Counter(lets(b.get("text")) for b in blocks)
+        for k, blk in enumerate(blocks):
+            kind, text = (blk.get("kind") or "").lower(), (blk.get("text") or "").strip()
+            w = lets(text)
+            if kind not in ("paragraph", "heading", "box", "list", "question", "figure_caption") or len(w) < 2:
+                continue
+            if not _plain_re.search("[\u0900-\u097f]", text) or "\n" in text:
+                continue
+            hits = []
+            for bb, l, spans in lines:
+                if l == w:
+                    hits.append((list(bb), spans))
+                # (the rest's small print is not prose: ch06 p006's Φ with `न्यूनतम` under it)
+                elif (len(w) >= 4 or lets(next((s["text"] for s in spans if s["text"].strip()), "")) == w) and (
+                        l.startswith(w)) and not _plain_re.search("[\u0900-\u097f]{3}", lets("".join(
+                        s["text"] for s in spans if s["size"] >= 8))[len(w):]):
+                    # (`अंतिम फ्लक्स, Φ = 0`: the words, and a formula after them on the row)
+                    got, own = "", []
+                    for s in spans:
+                        if len(got) >= len(w):
+                            break
+                        got += lets(s["text"])
+                        own.append(s)
+                    if got == w:
+                        hits.append(([own[0]["bbox"][0], bb[1], own[-1]["bbox"][2], bb[3]], own))
+                elif len(w) >= 4 and l.endswith(w) and not _plain_re.search("[\u0900-\u097f]", l[:-len(w)]):
+                    # (a formula's row that ends in the words: ch07 p006's `... π/2), लिखें तो`)
+                    got, own = "", []
+                    for s in reversed(spans):
+                        if len(got) >= len(w) and not (text[:1] in ",;:" and s["text"].strip() == text[:1]):
+                            break
+                        got, own = lets(s["text"]) + got, [s] + own
+                    if got == w:
+                        hits.append(([own[0]["bbox"][0], bb[1], own[-1]["bbox"][2], bb[3]], own))
+            # (a footnote's star, a piece of its own: ch07 p003)
+            m_ = _plain_re.match(r"\*+(?=\s)", text)
+            for h in hits if m_ else []:
+                st = next((s for b_, _l, sp in lines_all for s in sp if s["text"].strip() == m_.group()
+                           and abs((b_[1] + b_[3]) / 2 - (h[0][1] + h[0][3]) / 2) < 8 and 2 < h[0][0] - b_[0] < 40), None)
+                if st:
+                    h[0][0] = st["bbox"][0]
+            if not hits:
+                continue
+            # (THE SAME WORD AGAIN DOWN THE PAGE, `अर्थात` before three formulas: each block has its
+            # own, in order; all three stood on the last row, ch03 p020)
+            nth = None
+            if twice[w] > 1:
+                hits.sort(key=lambda h: h[0][1])
+                if len(hits) == twice[w]:
+                    nth = sum(lets(b.get("text")) == w for b in blocks[:k])
+                    hits = [hits[nth]]
+            # (a word that a formula's own row ends in is the formula's)
+            his = [e for e in els if e.get("latex") and e.get("bbox_pt")
+                   and w in [lets(x) for x in _plain_re.findall(r"\\text\{([^{}]*)\}", e["latex"])]]
+            rest = [h for h in hits if not any(e["bbox_pt"][1] - 4 <= (h[0][1] + h[0][3]) / 2 <= e["bbox_pt"][3] + 4 for e in his)]
+            if rest:        # (`या` inside one formula, and `या` before the next: ch07 p013)
+                hits = rest
+            else:
+                for e in [e for e in els if not e.get("latex") and e.get("bbox_pt") and lets(e.get("text")) == w
+                          and e.get("role") == "paragraph" and not e.get("rotated")]:
+                    els.remove(e)
+                continue
+            own = [e for e in els if not e.get("latex") and not e.get("rotated") and e.get("bbox_pt")
+                   and lets(e.get("text")) == w and e.get("role") not in (
+                       "page_furniture", "running_header", "chapter_title")]     # (ch03's name is 3.2's too)
+            own = [e for e in own if e.get("a2_block_n") == blk.get("n")] or [
+                e for e in own if nth is None or id(e) not in taken and e.get("a2_block_n") is None]
+            if nth is not None and len(own) > 1:
+                own.sort(key=lambda e: abs(e["bbox_pt"][1] - hits[0][0][1]))
+            if len(hits) > 1:
+                ys = [b[3] for b in at(blocks[k - 1].get("n"))[:1]] if k else []
+                ys += [b[1] for b in (at(blocks[k + 1].get("n"))[:1] if k + 1 < len(blocks) else [])]
+                if not ys and not own:
+                    continue
+                y = sum(ys) / len(ys) if ys else own[0]["bbox_pt"][1]
+                hits.sort(key=lambda h: abs((h[0][1] + h[0][3]) / 2 - y))
+            bb, spans = hits[0]
+            if own:
+                e = own[0]
+                taken.add(id(e))
+                if e.get("a2_block_n") is None:      # (the layer's own word: ch03 p009's `अत:` was lost)
+                    e.update(a2_block_n=blk.get("n"), text_source="a2-agent")
+                q = e["bbox_pt"]
+                if not e.get("print_size_pt") or abs(q[1] - bb[1]) >= 6 or abs(q[0] - bb[0]) >= 8:
+                    # (its face and size, with its place: ch06 p011's `प्रथम विधि :` is light)
+                    s0 = max(spans, key=lambda s: len(s["text"].strip()))
+                    if min(s["size"] for s in spans if s["text"].strip()) > 0.8 * s0["size"]:    # (no scripts to lose)
+                        e["runs"] = [{"t": s["text"], "b": _is_bold(s), "i": _is_italic(s), "color": "#%06x" % s["color"]}
+                                     for s in spans]
+                    e.update(size_rel=round(s0["size"] / 10.5, 2), ink="#%06x" % s0["color"],
+                             print_size_pt=round(s0["size"], 1), print_font=s0["font"])
+                if abs(q[1] - bb[1]) < 6 and abs(q[0] - bb[0]) < 8 and q[3] - q[1] < 1.7 * (bb[3] - bb[1]):
+                    continue
+            else:
+                cap = next((e for e in els if kind == "figure_caption" and e.get("role") in ("running_header", "side_note")
+                            and not e.get("rotated") and lets(e.get("text")) == w and e.get("bbox_pt")
+                            and abs(e["bbox_pt"][1] - bb[1]) < 6), None)
+                if cap:      # (ch03 p021's `चित्र 3.19`)
+                    cap.update(role="figure_caption", a2_block_n=blk.get("n"), text_source="a2-agent")
+                    for o in els:
+                        t_ = (o.get("text") or "").rstrip()
+                        if o is not cap and t_.endswith("\n" + text) and not any(
+                                (b.get("text") or "").rstrip().endswith("\n" + text) for b in blocks):
+                            o["text"] = t_[:-len(text)].rstrip()
+                            r_ = (o.get("runs") or [{}])[-1]
+                            if (r_.get("t") or "").rstrip().endswith(text):
+                                r_["t"] = r_["t"].rstrip()[:-len(text)].rstrip()
+                    continue
+                if kind == "figure_caption" or any(
+                        w in lets(e.get("text")) and e.get("bbox_pt") and not e.get("latex")
+                        and e["bbox_pt"][1] - 2 <= (bb[1] + bb[3]) / 2 <= e["bbox_pt"][3] + 2
+                        for e in els if e.get("text_source") == "a2-agent"):
+                    continue
+                s0 = max(spans, key=lambda s: len(s["text"].strip()))
+                e = {"role": "section_heading" if kind == "heading" else "paragraph", "text": text,
+                     "runs": [{"t": s["text"], "b": _is_bold(s), "i": _is_italic(s), "color": "#%06x" % s["color"]}
+                              for s in spans], "text_source": "a2-agent", "a2_block_n": blk.get("n"),
+                     "size_rel": round(s0["size"] / 10.5, 2), "line_count": 1, "ink": "#%06x" % s0["color"],
+                     "print_size_pt": round(s0["size"], 1), "print_font": s0["font"]}
+                near = [i for i, o in enumerate(els) if k and o.get("a2_block_n") == blocks[k - 1].get("n")]
+                nxt = [i for i, o in enumerate(els) if k + 1 < len(blocks) and o.get("a2_block_n") == blocks[k + 1].get("n")]
+                i = near[-1] + 1 if near else nxt[0] if nxt else len(els)
+                e["column"] = els[i - 1].get("column") if i else None
+                els.insert(i, e)
+            for o in [o for o in els if o is not e and o.get("role") in ("running_header", "side_note", "page_furniture")
+                      and not o.get("rotated") and lets(o.get("text")) == w]:
+                els.remove(o)
+            _set_box(pg, e, bb)
+            e["line_boxes_pt"], e["line_count"] = [{"bbox_pt": e["bbox_pt"], "text": text}], 1
+            _free_word(els, e, w)
+        # WHAT IS LEFT OF A FORMULA IN THE LAYER, under the typeset one: ch06 p015's `ε1 = ddIt2 –M`
+        for e in [e for e in els if not e.get("latex") and e.get("a2_block_n") is None and e.get("bbox_pt")
+                  and e.get("role") in ("paragraph", "list", "side_note") and not e.get("rotated")
+                  and len(e.get("text") or "") < 60 and not _plain_re.search("[\u0900-\u097f]", e.get("text") or "")]:
+            q = e["bbox_pt"]
+            if any(o.get("latex") and o.get("bbox_pt") and abs(o["bbox_pt"][0] - q[0]) < 8
+                   and min(o["bbox_pt"][3], q[3]) - max(o["bbox_pt"][1], q[1]) > 0.6 * min(
+                       q[3] - q[1], o["bbox_pt"][3] - o["bbox_pt"][1]) for o in els):
+                els.remove(e)
+        _cut_short(pg, [(b, l) for b, l, _s in lines], lets)
+        # (a line's printed size, where the layer gave none: ch07 p004's `(b) स्रोत की शिखर वोल्टता`)
+        for e in els:
+            q = e.get("bbox_pt")
+            if not q or e.get("latex") or e.get("print_size_pt") or e.get("rotated") or e.get("role") not in (
+                    "paragraph", "side_note", "list", "question") or (e.get("line_count") or 1) > 1:
+                continue
+            own = [s for b_, _l, sp in lines for s in sp if q[1] <= (b_[1] + b_[3]) / 2 <= q[3]
+                   and q[0] - 3 <= s["bbox"][0] and s["bbox"][2] <= q[2] + 6 and len(hin_(s["text"])) > 1]
+            if own:
+                s0 = max(own, key=lambda s: len(s["text"].strip()))
+                e.update(print_size_pt=round(s0["size"], 1), print_font=s0["font"])
+        # (a note's star its runs lost, ch07 p003; a starred formula starts after its star)
+        for e in els:
+            m_ = _plain_re.match(r"\*{1,3}(?=\s)", e.get("text") or "")
+            rs = e.get("runs") or []
+            if m_ and rs and not "".join(r_.get("t") or "" for r_ in rs).lstrip().startswith("*"):
+                st = next((s for _b, _l, sp in lines_all for s in sp if s["text"].strip() == m_.group()), None)
+                rs.insert(0, {"t": m_.group() + " ", "b": False, "i": False,
+                              "color": "#%06x" % st["color"] if st else e.get("ink")})
+            if _plain_re.fullmatch(r"\*{1,3}", (e.get("text") or "").strip()) and e.get("bbox_pt"):
+                q = e["bbox_pt"]
+                for o in els:
+                    b_ = o.get("bbox_pt")
+                    if o.get("latex") and b_ and b_[0] < q[2] + 1 and b_[1] < (q[1] + q[3]) / 2 < b_[3]:
+                        nx = [s["bbox"][0] for lb, _l, sp in lines_all for s in sp if s["text"].strip()
+                              and s["bbox"][0] > q[2] + 1 and abs((lb[1] + lb[3]) / 2 - (q[1] + q[3]) / 2) < 7]
+                        if nx and min(nx) < b_[2]:
+                            _set_box(pg, o, [min(nx), b_[1], b_[2], b_[3]])
+        # (a sideways address in its own blue: ch09 p025)
+        for e in els:
+            bare = _plain_re.sub(r"\s", "", e.get("text") or "")
+            if e.get("rotated") and bare:
+                s_ = next((ln["spans"][0] for bl in page.get_text("dict")["blocks"] for ln in bl.get("lines", [])
+                           if abs(ln["dir"][0]) < .01 and _plain_re.sub(
+                               r"\s", "", "".join(s["text"] for s in ln["spans"])) == bare), None)
+                if s_:
+                    e.update(ink="#%06x" % s_["color"], print_size_pt=round(s_["size"], 1), print_font=s_["font"])
+                    for r_ in e.get("runs") or []:
+                        r_["color"] = e["ink"]
+        # (two examples' tabs filed as one sideways note: ch07 p017's 7.9 and 7.10)
+        for e in [e for e in els if e.get("rotated") and _plain_re.fullmatch(
+                r"\s*(?:उदाहरण\s*[\d.]+\s*){2,}", e.get("text") or "")]:
+            tabs = []
+            for bl in page.get_text("dict")["blocks"]:
+                for ln in bl.get("lines", []):
+                    t = "".join(s["text"] for s in ln["spans"]).strip()
+                    b_ = ln["bbox"]
+                    if (abs(ln["dir"][0]) < .01 and _plain_re.fullmatch(r"उदाहरण\s*[\d.]+", t)
+                            and e["bbox_pt"][0] - 3 <= b_[0] <= e["bbox_pt"][2] and e["bbox_pt"][1] - 3 <= b_[1]
+                            and b_[3] <= e["bbox_pt"][3] + 3):
+                        tabs.append((list(b_), _plain_re.sub(r"उदाहरण\s*", "उदाहरण ", t)))
+            if len(tabs) != len(_plain_re.findall("उदाहरण", e["text"])):
+                continue
+            i = next(i for i, o in enumerate(els) if o is e)
+            new = []
+            for b_, t in tabs:
+                o = {k: v for k, v in e.items() if k not in ("runs", "line_boxes_pt", "rot_lines")}
+                r0 = (e.get("runs") or [{"b": True, "i": False, "color": "#ffffff"}])[0]
+                o.update(text=t, line_count=1, runs=[dict(r0, t=t, b=True)])
+                _set_box(pg, o, b_)
+                new.append(o)
+            els[i:i + 1] = new
+        # (a side note's link, its title also filed by itself: ch06 p017)
+        for e in els:
+            if e.get("rotated") and "\n" in (e.get("text") or ""):
+                said = {lets(o.get("text")) for o in els if o is not e and o.get("rotated")}
+                keep = [r for r in e["text"].split("\n") if lets(r) not in said]
+                if keep and len(keep) < e["text"].count("\n") + 1:
+                    e["text"] = "\n".join(keep)
+                    e.pop("runs", None)
+        # A FORMULA LED BY THE WORD THE ONE ABOVE ENDS IN: the word is said once, and the formula
+        # starts under it (ch06 p011: `dε = Bv dr  अत:,` / `ε = ∫dε ...`)
+        for f in [e for e in els if e.get("latex") and e.get("bbox_pt")]:
+            m = _plain_re.match(r"\s*(?:\\begin\{aligned\}\s*&?\s*)?\\text\{([^{}]*)\}\s*(?:\\(?:quad|,|;|!| )\s*)*", f["latex"])
+            if not m or len(lets(m.group(1))) < 2:
+                continue
+            for o in els:
+                tail = _plain_re.search(r"\\text\{([^{}]*)\}\s*$", o.get("latex") or "") if o is not f else None
+                if (tail and o.get("bbox_pt") and lets(tail.group(1)) == lets(m.group(1))
+                        and o["bbox_pt"][1] - 3 < f["bbox_pt"][1] < o["bbox_pt"][3] < f["bbox_pt"][3] - 10):
+                    f["latex"] = f["latex"][:m.start(1) - 6] + f["latex"][m.end():]
+                    _set_box(pg, f, [f["bbox_pt"][0], o["bbox_pt"][3] + 2, f["bbox_pt"][2], f["bbox_pt"][3]])
+                    break
+
+
+def _page_once(pg, page, blocks, lines, lets, read_path):
+    """What a Hindi page's layout says twice, in halves or not at all, set right before its short
+    blocks are placed. `blocks`: A2's; `lines`: (box, letters, spans) of the PDF page."""
+    els = pg["elements_in_reading_order"]
+    said = {b.get("n"): b for b in blocks}
+    hin = lambda t: _plain_re.sub("[^\u0900-\u097f]", "", lets(t)).replace("।", "")
+    # A BLOCK CUT INSIDE ITS OWN FORMULA is one block: ch07 p006's `यहाँ $i_m = ` | `\\frac{v_m}{ωL}$ धारा ...`
+    for e in list(els):
+        if e not in els or e.get("latex") or (e.get("text") or "").count("$") % 2 == 0 or e.get("a2_block_n") not in said:
+            continue
+        mate = next((o for o in els if o is not e and not o.get("latex") and o.get("a2_block_n") == e["a2_block_n"]
+                     and (o.get("text") or "").count("$") % 2 == 1 and o.get("bbox_pt")), None)
+        whole = (said[e["a2_block_n"]].get("text") or "").strip()
+        if not mate or not e.get("bbox_pt"):
+            continue
+        a, b = (e, mate) if whole.startswith((e["text"] or "")[:4]) else (mate, e)
+        cut = whole.find("$", whole.find("$") + 1) + 1
+        tail, runs, seen = "", [], False
+        for r in b.get("runs") or []:
+            if seen:
+                runs.append(r)
+            elif "$" in r["t"]:
+                seen = True
+                runs.append(dict(r, t=r["t"][r["t"].index("$") + 1:]))
+        tail = "".join(r["t"] for r in runs)
+        if lets(tail)[:12] != lets(whole[cut:])[:12]:
+            runs = [{"t": whole[cut:], "b": False, "i": False, "color": a.get("ink") or "#231f20"}]
+        qa, qb = a["bbox_pt"], b["bbox_pt"]
+        a["runs"] = [{"t": whole[:cut], "b": False, "i": False, "color": a.get("ink") or "#231f20"}] + runs
+        a["text"] = whole
+        _set_box(pg, a, [min(qa[0], qb[0]), min(qa[1], qb[1]), max(qa[2], qb[2]), max(qa[3], qb[3])])
+        a["line_boxes_pt"] = b.get("line_boxes_pt")
+        a["line_count"] = b.get("line_count")
+        for k in ("line_pitch_pt", "first_indent_pt", "print_font", "print_size_pt"):
+            if b.get(k) is not None:
+                a[k] = b[k]
+        if a["line_boxes_pt"]:
+            rows = []
+            for x in sorted(a["line_boxes_pt"] + [{"bbox_pt": list(qa), "text": ""}], key=lambda x: x["bbox_pt"][1]):
+                q = x["bbox_pt"]
+                if rows and (q[1] + q[3]) / 2 - (rows[-1]["bbox_pt"][1] + rows[-1]["bbox_pt"][3]) / 2 < 8:
+                    o = rows[-1]["bbox_pt"]
+                    rows[-1] = {"bbox_pt": [min(o[0], q[0]), min(o[1], q[1]), max(o[2], q[2]), max(o[3], q[3])],
+                                "text": rows[-1]["text"] + x["text"]}
+                else:
+                    rows.append({"bbox_pt": list(q), "text": x["text"]})
+            # (its rows are the printed ones that carry its words: the cut piece lay between them)
+            u, own = a["bbox_pt"], []
+            for bb_, l_, _s in sorted(lines, key=lambda v: (v[0][1] + v[0][3]) / 2):
+                cy = (bb_[1] + bb_[3]) / 2
+                if not (u[1] - 2 <= cy <= u[3] + 2 and u[0] - 4 <= bb_[0] <= u[2] + 4) or len(hin(l_)) < 2:
+                    continue
+                if own and abs(cy - own[-1][4]) < 8:
+                    o = own[-1]
+                    own[-1] = [min(o[0], bb_[0]), min(o[1], bb_[1]), max(o[2], bb_[2]), max(o[3], bb_[3]), o[4], o[5] + l_]
+                else:
+                    own.append(list(bb_) + [cy, l_])
+            if own:
+                rows = [{"bbox_pt": o[:4], "text": o[5]} for o in own]
+                if len(rows) > 1:
+                    a["line_pitch_pt"] = round((own[-1][4] - own[0][4]) / (len(own) - 1), 1)
+            a["line_boxes_pt"], a["line_count"] = rows, len(rows)
+        els.remove(b)
+    # A VECTOR'S NAME INSIDE `$...$` keeps the book's face: ch07 p011's bold V_L, ch07 p016's upright I_p
+    flat = sorted(((s["bbox"], s) for _b, _l, sp in lines for s in sp if s["text"].strip()),
+                  key=lambda x: (round((x[1].get("origin") or x[0])[1] / 6), x[0][0]))
+    tok = _plain_re.compile(r"(?<![A-Za-z\\\\{_])([A-Z])_(?:\{([A-Za-z0-9]{1,2})\}|([A-Za-z0-9]))(?![A-Za-z}])")
+    for e in els:
+        t, q = e.get("text") or "", e.get("bbox_pt")
+        if e.get("latex") or not q or "$" not in t or not e.get("runs"):
+            continue
+        # (each printed letter with a small one after it, in the order printed)
+        own = []
+        rows = [x["bbox_pt"] for x in e.get("line_boxes_pt") or []] or [q]
+        for rb in rows:
+            row = sorted((s for bx_, s in flat if rb[1] - 2 <= (bx_[1] + bx_[3]) / 2 <= rb[3] + 4
+                          and rb[0] - 2 <= bx_[0] <= rb[2] + 2), key=lambda s: s["bbox"][0])
+            for s, z in zip(row, row[1:]):
+                c = s["text"].rstrip()[-1:]
+                if s["size"] >= 8 and z["size"] < 0.8 * s["size"] and _plain_re.match("[A-Z]", c):
+                    own.append((c, z["text"].strip(), _is_bold(s), _is_italic(s), _is_bold(z)))
+        joined = "".join(r["t"] for r in e["runs"])
+        math = [m.span() for m in _MATH_RUN.finditer(joined)]
+        reps = []
+        for m in tok.finditer(joined):
+            if not any(a <= m.start() < b for a, b in math):
+                continue
+            sb = m.group(2) or m.group(3)
+            k = next((i for i, o in enumerate(own) if o[0] == m.group(1) and o[1].startswith(sb[:1])), None)
+            if k is None:
+                continue
+            o = own[k]
+            del own[:k + 1]
+            if o[2]:
+                reps.append((m.span(), "\\mathbf{%s_{%s}}" % (o[0], sb) if o[4] else "\\mathbf{%s}_{%s}" % (o[0], sb)))
+            elif not o[3]:
+                reps.append((m.span(), "\\mathrm{%s}_{%s}" % (o[0], sb)))
+        if not reps:
+            continue
+        out, at = [], 0
+        for r in e["runs"]:
+            f, g = at, at + len(r["t"])
+            at, cur, txt = g, f, ""
+            for (a, b), new in reps:
+                if b <= f or a >= g:
+                    continue
+                txt += joined[cur:max(cur, a)] + (new if f <= a < g else "")
+                cur = min(b, g)
+            txt += joined[cur:g]
+            # (a letter cut out of its formula by its face is the formula's again)
+            inside = any(a < f + 1 and g <= b for a, b in math)
+            out.append(dict(r, t=txt, **({"b": False, "i": False} if inside else {})))
+        e["runs"] = [r for r in out if r["t"]]
+        e["text"] = "".join(r["t"] for r in e["runs"])
+    # A NUMBERED FORMULA THAT NO ELEMENT HOLDS: its neighbour's box held both rows, and took the
+    # reading of the first (ch09 p016's `अतः P = 1/f (9.25)`). It stands on its number's line.
+    here = {e.get("a2_block_n") for e in els if e.get("latex")}
+    flat = lambda t: _plain_re.sub(r"\\(?:display|text)style|\\[,;:! ]|[\s{}&]", "", t or "")
+    for k, blk in enumerate(blocks):
+        if (blk.get("kind") or "").lower() != "equation" or blk.get("n") in here or not os.path.exists(read_path(blk.get("n"))):
+            continue
+        with open(read_path(blk["n"]), encoding="utf-8") as fh:
+            r = json.load(fh)
+        no = re.sub(r"\s", "", r.get("number") or "")
+        if r.get("kind") != "equation" or not no or not r.get("latex") or any(
+                re.sub(r"\s", "", e.get("eq_number") or "") == no for e in els):
+            continue
+        at_ = [b_ for b_, _l, sp in lines if re.sub(r"\s", "", "".join(s["text"] for s in sp)).endswith(no)]
+        if len(at_) != 1:
+            continue
+        cy = (at_[0][1] + at_[0][3]) / 2
+        ink = [s["bbox"] for b_, _l, sp in lines for s in sp if s["text"].strip() and abs((b_[1] + b_[3]) / 2 - cy) < 16
+               and b_[3] > cy - 13 and b_[1] < cy + 13 and not _plain_re.search("[\u0900-\u097f]", s["text"])
+               and s["bbox"][0] < at_[0][0] - 2 and s["bbox"][0] > at_[0][0] - 380]
+        top = [s["bbox"][3] for b_, _l, sp in lines for s in sp if _plain_re.search("[\u0900-\u097f]", s["text"]) and b_[3] < cy - 6]
+        ink = [b for b in ink if b[1] >= max([t for t in top if t < cy - 12] or [0]) - 4]
+        if not ink:
+            continue
+        near = [o for o in els if o.get("latex") and o.get("bbox_pt") and o["bbox_pt"][1] < cy]
+        like = min(near, key=lambda o: cy - o["bbox_pt"][1]) if near else None
+        e = {a: v for a, v in (like or {}).items() if a in ("column", "size_rel", "ink", "fill", "font", "weight", "text_source",
+                                                           "special_source", "print_size_pt", "print_font")}
+        e.update(role="paragraph", text=r["latex"], latex=r["latex"], eq_number=r["number"], a2_block_n=blk["n"], line_count=1,
+                 layout_source="measured")
+        _set_box(pg, e, [min(b[0] for b in ink), min(b[1] for b in ink), at_[0][2], max(b[3] for b in ink)])
+        i = next((i for i, o in enumerate(els) if k + 1 < len(blocks) and o.get("a2_block_n") == blocks[k + 1].get("n")),
+                 next((i + 1 for i, o in reversed(list(enumerate(els))) if o is like), len(els)))
+        els.insert(i, e)
+        # ...and the neighbour gives the row back
+        for o in near:
+            rows = _plain_re.split(r"\\\\(?:\[[^\]]*\])?", o["latex"])
+            lone = _plain_re.sub(r"\\end\{[a-z]+\}\s*$", "", rows[-1])
+            if len(rows) > 1 and flat(_plain_re.sub(r"\\text\{[^{}]*\}\s*(?:\\q?quad)?", "", lone)) == flat(r["latex"]):
+                env = _plain_re.match(r"\s*\\begin\{([a-z]+)\}(?:\{[a-z]*\})?", rows[0])
+                keep = "\\\\".join(rows[:-1]).strip()
+                o["latex"] = (keep[env.end():].replace("&", "").strip() if env and len(rows) == 2 else
+                              keep + ("\\end{%s}" % env.group(1) if env else ""))
+                b = o["bbox_pt"]
+                if b[3] > e["bbox_pt"][1] - 1:
+                    _set_box(pg, o, [b[0], b[1], b[2], max(b[1] + 12, e["bbox_pt"][1] - 1)])
+    # THE LATER LINES OF A BOX THE LAYER CUT SHORT: `(i) लेंस की क्षमता = +2D`, lost under `हल`, and
+    # `वायु का अपवर्तनांक ...`, filed as a running head (ch09 p016, Example 9.7)
+    for k, blk in enumerate(blocks):
+        rows_ = [r.strip() for r in (blk.get("text") or "").split("\n") if r.strip()]
+        if len(rows_) < 2:
+            continue
+        mine = [e for e in els if e.get("a2_block_n") == blk.get("n") and not e.get("latex") and e.get("bbox_pt")]
+        if not mine:
+            continue
+        last = mine[-1]
+        for r in rows_[1:]:
+            w = lets(r)
+            if len(hin(r)) < 4:
+                continue
+            o = next((e for e in els if lets(e.get("text")) == w and e.get("bbox_pt") and not e.get("latex")), None)
+            if o is None and any(w in lets(e.get("text")) for e in els if not e.get("latex") and e.get("role") != "running_header"):
+                continue
+            if o is not None and o.get("text_source") == "a2-agent":
+                last = o
+                continue
+            byrow = []
+            for b_, l_, sp in sorted(lines, key=lambda v: (v[0][1] + v[0][3])):
+                cy = (b_[1] + b_[3]) / 2
+                if byrow and abs(cy - byrow[-1][0]) < 6:
+                    byrow[-1][1].append((b_, l_, sp))
+                else:
+                    byrow.append([cy, [(b_, l_, sp)]])
+            # (the page's own number stands on the foot's last row: ch09 p016)
+            byrow = [(c_, sorted((x for x in v if not x[1].isdigit()), key=lambda x: x[0][0])) for c_, v in byrow]
+            hit = next((v for _c, v in byrow if v and "".join(x[1] for x in v) == w), None)
+            if not hit:
+                continue
+            spans = [s for x in hit for s in x[2]]
+            s0 = max((s for s in spans if hin(s["text"])), key=lambda s: len(s["text"].strip()))
+            e = {a: v for a, v in last.items() if a in ("column", "fill", "font", "weight")}
+            e.update(role="paragraph", text=r, text_source="a2-agent", a2_block_n=blk.get("n"), line_count=1,
+                     size_rel=round(s0["size"] / 10.5, 2), ink="#%06x" % s0["color"], print_size_pt=round(s0["size"], 1),
+                     print_font=s0["font"], runs=[{"t": r, "b": False, "i": False, "color": "#%06x" % s0["color"]}])
+            _set_box(pg, e, [min(x[0][0] for x in hit), min(x[0][1] for x in hit), max(x[0][2] for x in hit), max(x[0][3] for x in hit)])
+            e["line_boxes_pt"] = [{"bbox_pt": e["bbox_pt"], "text": r}]
+            if o is not None:
+                els.remove(o)
+            above = [i for i, v in enumerate(els) if v.get("bbox_pt") and not v.get("rotated") and v.get("role") in (
+                "paragraph", "list", "side_note", "question") and v["bbox_pt"][3] <= e["bbox_pt"][1] + 6
+                and min(v["bbox_pt"][2], e["bbox_pt"][2]) - max(v["bbox_pt"][0], e["bbox_pt"][0]) > -30]
+            els.insert(max(above, key=lambda i: els[i]["bbox_pt"][3]) + 1 if above else len(els), e)
+            last = e
+    # A FOOTNOTE THAT IS ONLY A FORMULA: its star stands alone before it (ch07 p003's `**`)
+    for k, blk in enumerate(blocks):
+        t = (blk.get("text") or "").strip()
+        if not _plain_re.fullmatch(r"\*{1,3}", t) or any((e.get("text") or "").strip() == t for e in els):
+            continue
+        st = [s for _b, _l, sp in lines for s in sp if s["text"].strip() == t]
+        st = max(st, key=lambda s: s["bbox"][1], default=None)
+        if not st:
+            continue
+        ink = "#%06x" % st["color"]
+        e = {"role": "paragraph", "text": t, "runs": [{"t": t, "b": _is_bold(st), "i": False, "color": ink}],
+             "text_source": "a2-agent", "a2_block_n": blk.get("n"), "size_rel": round(st["size"] / 10.5, 2),
+             "line_count": 1, "ink": ink, "print_size_pt": round(st["size"], 1), "print_font": st["font"]}
+        _set_box(pg, e, list(st["bbox"]))
+        e["line_boxes_pt"] = [{"bbox_pt": e["bbox_pt"], "text": t}]
+        after = [i for i, o in enumerate(els) if k + 1 < len(blocks) and o.get("a2_block_n") == blocks[k + 1].get("n")]
+        e["column"] = els[after[0]].get("column") if after else "body"
+        els.insert(after[0] if after else len(els), e)
+    # (...and the layer's own star of a note that A2 read whole)
+    for e in [e for e in els if not e.get("latex") and e.get("a2_block_n") is None
+              and _plain_re.fullmatch(r"\s*\*{1,3}\s*", e.get("text") or "") and e.get("bbox_pt")]:
+        if any((b.get("text") or "").strip().startswith(e["text"].strip() + " ") for b in blocks):
+            els.remove(e)
+    # THE SIGN OF AN AC SOURCE, a `~` in a ring: ch07 p002
+    for e in els:
+        if not e.get("latex") and _plain_re.search(r"(?<= )~(?= [^\d])", e.get("text") or ""):
+            e["text"] = _plain_re.sub(r"(?<= )~(?= [^\d])", "~\u20dd", e["text"])
+            for r in e.get("runs") or []:
+                r["t"] = _plain_re.sub(r"(?<![^ ])~(?![^ ])", "~\u20dd", r["t"])
+    # A FORMULA'S LATER ROWS THAT ARE READ AGAIN as formulas or words of their own under it
+    bare = lambda t: _plain_re.sub(r"\\(?:begin|end)\{[a-z]+\}(?:\{[a-z]*\})?|\\text\{[^{}]*\}|\\(?:q?quad|left|right|lparen|rparen|[,;: !])|[&\s\\{}()]",
+                                   "", t or "")
+    eqs = [e for e in els if e.get("latex") and e.get("bbox_pt")]
+    for f in eqs:
+        rows = _plain_re.split(r"\\\\(?:\[[^\]]*\])?", f["latex"])
+        if len(rows) < 2:
+            continue
+        below = [e for e in eqs if e is not f and e["bbox_pt"][1] > f["bbox_pt"][1] + 4 and e["bbox_pt"][1] < f["bbox_pt"][3] + 60]
+        firsts = {bare(_plain_re.split(r"\\\\", e["latex"])[0]): e for e in below}
+        words = {lets(_plain_re.sub(r"^\s*\([a-z]+\)", "", e.get("text") or "")) for e in els if not e.get("latex")}
+        keyed = {hin(e.get("text")) + _plain_re.sub(r"\D", "", e.get("text") or "") for e in els if not e.get("latex")}
+        drop = len(rows)
+        for i in range(len(rows) - 1, 0, -1):
+            r = _plain_re.sub(r"\\end\{[a-z]+\}", "", rows[i])
+            plain = lets(_plain_re.sub(r"\\text\{([^{}]*)\}", r"\1", r))
+            if (len(bare(r)) >= 8 and bare(r) in firsts) or (len(plain) >= 8 and plain in words) or (
+                    len(hin(plain)) >= 5 and hin(plain) + _plain_re.sub(r"\D", "", r) in keyed):
+                drop = i
+            else:
+                break
+        if drop == len(rows):
+            continue
+        hit = [firsts[bare(r)] for r in rows[drop:] if bare(r) in firsts]
+        env = _plain_re.match(r"\s*\\begin\{([a-z]+)\}(?:\{[a-z]*\})?", rows[0])
+        keep = "\\\\".join(rows[:drop]).strip()
+        if env:
+            keep = keep[env.end():].replace("&", "").strip() if drop == 1 else keep + "\\end{%s}" % env.group(1)
+        f["latex"] = keep
+        for e in hit:
+            no = re.sub(r"\s", "", e.get("eq_number") or "")
+            if no and f.get("eq_number") and no in re.sub(r"\s", "", f["eq_number"]):
+                f["eq_number"] = ", ".join(x for x in _plain_re.split(r"\s*,\s*", f["eq_number"]) if re.sub(r"\s", "", x) != no) or None
+                if not f["eq_number"]:
+                    f.pop("eq_number")
+        if hit and min(e["bbox_pt"][1] for e in hit) < f["bbox_pt"][3]:
+            b = f["bbox_pt"]
+            _set_box(pg, f, [b[0], b[1], b[2], max(b[1] + 12, min(e["bbox_pt"][1] for e in hit))])
+    # ...and its label, when the words beside it carry it: ch07 p017's `(b) कला-अंतर, (b) φ = ...`
+    for f in eqs:
+        m = _plain_re.match(r"\s*\\text\{\s*(\([a-z]+\))\s*\}\s*(?:\\(?:q?quad|,|;|!| )\s*)*", f["latex"])
+        if m and any(not e.get("latex") and (e.get("text") or "").lstrip().startswith(m.group(1)) and e.get("bbox_pt")
+                     and f["bbox_pt"][1] - 8 < (e["bbox_pt"][1] + e["bbox_pt"][3]) / 2 < f["bbox_pt"][3] for e in els) or m and (
+                (said.get((f.get("a2_block_n") or 0) - 1) or {}).get("text") or "").strip().startswith(m.group(1)):
+            f["latex"] = f["latex"][m.end():]
+    # THE LAYER'S FLAT COPY OF A FORMULA AND ITS WORD, under the typeset ones: ch07 p020's `v i = X जहाँ XL =ωL`
+    for e in [e for e in els if not e.get("latex") and e.get("a2_block_n") is None and e.get("bbox_pt") and not e.get("rotated")
+              and e.get("role") in ("paragraph", "side_note", "list") and e.get("text_source") == "pdf-text-layer"
+              and len(e.get("text") or "") < 60]:
+        q = e["bbox_pt"]
+        if hin(e["text"]) and hin(e["text"]) in {hin(b.get("text")) for b in blocks} and _plain_re.search("[A-Za-z=]", e["text"]) and any(
+                min(o["bbox_pt"][2], q[2]) - max(o["bbox_pt"][0], q[0]) > 10
+                and min(o["bbox_pt"][3], q[3]) - max(o["bbox_pt"][1], q[1]) > 0.5 * (q[3] - q[1]) for o in eqs):
+            els.remove(e)
+    # A BLOCK THE LAYOUT LOST, its rows in a neighbour's box (ch07 p019's `अर्थात यदि ...`), or a
+    # caption with only its first line (ch02 p010's Fig. 2.9)
+    hrows = [(b, hin("".join(s["text"] for s in sp)), sp) for b, _l, sp in lines]
+
+    def rows_of(w):
+        for i, (b0, h0, _s) in enumerate(hrows):
+            if len(h0) < 3 or not w.startswith(h0):
+                continue
+            got, at, last = [b0], len(h0), b0
+            for b, h, _s2 in sorted(hrows, key=lambda r: (round(r[0][1] / 5), r[0][0])):
+                if at >= len(w):
+                    break
+                if b is b0 or not h or b[1] < last[1] - 4 or not w.startswith(h, at) or b[1] - last[3] > 26:
+                    continue
+                got.append(b)
+                at, last = at + len(h), b
+            if at >= len(w):
+                # (the rows' own small pieces, and a last row with no Hindi)
+                return got
+        return None
+
+    def join(bs):
+        rows = []
+        for b in sorted(bs, key=lambda b: (b[1] + b[3]) / 2):
+            if rows and (b[1] + b[3]) / 2 - (rows[-1][1] + rows[-1][3]) / 2 < 7:
+                o = rows[-1]
+                rows[-1] = [min(o[0], b[0]), min(o[1], b[1]), max(o[2], b[2]), max(o[3], b[3])]
+            else:
+                rows.append(list(b))
+        return rows
+    for k, blk in enumerate(blocks):
+        kind, text = (blk.get("kind") or "").lower(), (blk.get("text") or "").strip()
+        w = hin(text)
+        if kind not in ("paragraph", "figure_caption") or len(w) < 24 or "\n" in text:
+            continue
+        own = [e for e in els if not e.get("latex") and e.get("a2_block_n") == blk.get("n")]
+        if kind == "paragraph" and (own or any(w[:20] in hin(e.get("text")) for e in els)):
+            continue
+        cap = None
+        if kind == "figure_caption":
+            cap = next((e for e in own + els if e.get("role") == "figure_caption" and e.get("bbox_pt")
+                        and w.startswith(hin(e.get("text"))) and len(hin(e.get("text"))) >= 4
+                        and _plain_re.findall(r"^\s*चित्र\s*([\d.]+)", e["text"]) == _plain_re.findall(r"^\s*चित्र\s*([\d.]+)", text)
+                        and len(hin(e.get("text"))) < 0.7 * len(w)), None)
+            if cap is None:
+                continue
+        bs = rows_of(w)
+        if not bs:
+            continue
+        rows = join(bs)
+        u = [min(b[0] for b in rows), rows[0][1], max(b[2] for b in rows), rows[-1][3]]
+        s0 = max((s for b, _h, sp in hrows for s in sp if any(b is x for x in bs)), key=lambda s: len(s["text"].strip()))
+        e = cap if cap is not None else {"role": "paragraph", "text_source": "a2-agent"}
+        lab = _plain_re.match(r"चित्र\s*[\d.]+(?:\s*\([a-z]\))?", text)
+        e.update(text=text, a2_block_n=blk.get("n"), text_source="a2-agent", line_count=len(rows),
+                 size_rel=round(s0["size"] / 10.5, 2), ink="#%06x" % s0["color"],
+                 print_size_pt=round(s0["size"], 1), print_font=s0["font"],
+                 runs=([{"t": lab.group(), "b": True, "i": False, "color": "#%06x" % s0["color"]}] if cap is not None and lab else [])
+                 + [{"t": text[lab.end():] if cap is not None and lab else text, "b": False, "i": False, "color": "#%06x" % s0["color"]}])
+        if len(rows) > 1:
+            e["line_pitch_pt"] = round((rows[-1][1] - rows[0][1]) / (len(rows) - 1), 1)
+            if cap is None and rows[0][0] - rows[1][0] > 6:
+                e["first_indent_pt"] = round(rows[0][0] - rows[1][0], 1)
+        for o in [o for o in els if o is not e and not o.get("latex") and o.get("a2_block_n") is None and o.get("bbox_pt")
+                  and not o.get("rotated") and o.get("role") not in ("figure", "page_furniture")
+                  and len(hin(o.get("text"))) >= 4 and hin(o.get("text")) in w
+                  and u[1] - 3 <= (o["bbox_pt"][1] + o["bbox_pt"][3]) / 2 <= u[3] + 3
+                  and u[0] - 6 <= (o["bbox_pt"][0] + o["bbox_pt"][2]) / 2 <= u[2] + 6]:
+            els.remove(o)
+        _set_box(pg, e, u)
+        e["line_boxes_pt"] = [{"bbox_pt": b, "text": ""} for b in rows]
+        if cap is None:
+            near = [i for i, o in enumerate(els) if k and o.get("a2_block_n") == blocks[k - 1].get("n")]
+            i = near[-1] + 1 if near else len(els)
+            e["column"] = els[i - 1].get("column") if i else None
+            els.insert(i, e)
+            # (the neighbour keeps its own rows)
+            for o in els:
+                q = o.get("bbox_pt")
+                if (o is e or o.get("latex") or not q or o.get("text_source") != "a2-agent" or len(hin(o.get("text"))) < 24
+                        or min(q[3], u[3]) - max(q[1], u[1]) < 10 or min(q[2], u[2]) - max(q[0], u[0]) < 20):
+                    continue
+                mine = rows_of(hin(o["text"]))
+                if mine:
+                    r2 = join(mine)
+                    _set_box(pg, o, [min(b[0] for b in r2), r2[0][1], max(b[2] for b in r2), r2[-1][3]])
+                    o["line_boxes_pt"], o["line_count"] = [{"bbox_pt": b, "text": ""} for b in r2], len(r2)
+
+
+def _free_word(els, word, w):
+    """A paragraph lower down that opens on the same word took its printed row for its own (ch10
+    p005's `तथा` between (10.4) and (10.5), by `n₁ तथा n₂, ...` under them): the row goes back."""
+    b = word["bbox_pt"]
+    for e in els:
+        lbs = e.get("line_boxes_pt") or []
+        if e is word or e.get("latex") or len(lbs) < 2:
+            continue
+        keep = [x for x in lbs if not (abs((x["bbox_pt"][1] + x["bbox_pt"][3]) / 2 - (b[1] + b[3]) / 2) < 5
+                                       and x["bbox_pt"][0] >= b[0] - 4 and x["bbox_pt"][2] <= b[2] + 6)]
+        if len(keep) < len(lbs) and min(x["bbox_pt"][1] for x in keep) > b[3] + 10:
+            e["line_boxes_pt"] = keep
+            q, e["line_count"] = e["bbox_pt"], len(keep)
+            top = min(x["bbox_pt"][1] for x in keep)
+            sh, sc = e.get("bbox_sheet"), e.get("bbox")
+            for box in (sh, sc):
+                if box and q[3] > q[1]:
+                    box[1] = round(box[1] + (top - q[1]) / (q[3] - q[1]) * (box[3] - box[1]), 4)
+            e["bbox_pt"] = [q[0], top, q[2], q[3]]
+
+
+def _drop_second_chapter_label(tree):
+    """A HINDI OPENER'S `अध्याय 11` read as a heading of its own as well as the title's first line:
+    both printed, one over the other (PHY12LH ch11)."""
+    labs = {(n.get("body") or "").strip() for n in tree if n.get("kind") == "chapter_title"}
+    for i, n in enumerate(list(tree)):
+        if (n.get("kind") == "section" and not n.get("number") and not n.get("children")
+                and _plain_re.fullmatch(r"अध्याय\s*\d{1,2}", (n.get("title") or "").strip())
+                and (n.get("title") or "").strip() in labs):
+            tree.remove(n)
+
+
 def _titles_before_opener_art(tree):
     """The chapter's titles open the tree, ahead of the opener's picture.
 
@@ -4473,6 +6251,11 @@ def _strip_repeated_heading(tree):
         m = re.match(r"^\s*%s\b[\s:.]*" % re.escape(n.get("title") or "~"), body, re.I)
         if not m or m.end() >= len(body):
             continue
+        # (`अभ्यास` is an everyday word too: PHY12LH ch13's exercises open `अभ्यास के प्रश्न हल
+        # करने में ...`, and the sentence lost its first word. A heading stands on its own line.)
+        if re.ACTIVE and n.get("kind") == "exercises" and not _plain_re.match(
+                r"[ \t]*(?:[:.\n]|\d)", body[len(n.get("title") or ""):]):
+            continue
         cut = m.end()
         body = body[cut:]
         marks = [dict(x, **{"from": x["from"] - cut, "to": x["to"] - cut})
@@ -4502,11 +6285,15 @@ def chapter_title_of(pages):
     return ""
 
 
-def build(book_id, chapter_num, use_agent=True, lang="EN"):
+def build(book_id, chapter_num, use_agent=True, lang=None):
     layout = extract_mod.extract(book_id, chapter_num)
     chapter = f"{book_id}-ch{chapter_num:02d}"
     join_stats = layout_stats = special_stats = None
     title_snap = _title_lines_snapshot(layout)
+    # (a Hindi Example's side tab, `उदाहरण 10.1`, says what its block's first words say, and the
+    # text join let the tab go with them: PHY12LH ch10 p008)
+    side_tabs = [[dict(e) for e in p["elements_in_reading_order"] if re.ACTIVE and e.get("rotated")
+                  and _plain_re.fullmatch(r"\s*उदाहरण\s+[\d.]+\s*", e.get("text") or "")] for p in layout["pages"]]
     if use_agent:
         steps = os.path.join(ROOT, "steps")
         # Figures BEFORE words: the text join would otherwise claim a figure's panel letters as
@@ -4529,6 +6316,142 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
         special_stats = join_agent_special.apply_agent_special(layout, chapter, steps_dir=steps)
         _restore_title_lines(layout, title_snap)
         _title_sizes_from_layer(layout, title_snap)
+        if re.ACTIVE:
+            for _pg, _tabs in zip(layout["pages"], side_tabs):
+                _els = _pg["elements_in_reading_order"]
+                _els += [t for t in _tabs if not any(e.get("rotated") and (e.get("text") or "").split()
+                                                     == t["text"].split() for e in _els)]
+            _side_captions(layout, layout["source_pdf"])
+            _whole_figures(layout, layout["source_pdf"])
+            _lead_words_apart(layout, layout["source_pdf"])
+            _blocks_where_printed(layout, chapter, steps, layout["source_pdf"])
+
+    # A TITLE HAS WORDS. PHY12O ch04 p014's `dB_x = ... R/(x² + R²)^{3/2}` sets its big brackets
+    # as glyphs of their own, 16pt; the layer gave them as a block ` ( )`, classed a chapter
+    # title by size, and it printed over the typeset formula. A heading without a letter or
+    # digit is no heading.
+    for _pg in layout["pages"]:
+        for _e in _pg["elements_in_reading_order"]:
+            if (_e.get("role") in ("chapter_title", "section_heading")
+                    and (_e.get("text") or "").strip()
+                    and not re.search(r"[A-Za-z0-9Ͱ-Ͽ]", _e.get("text") or "")):
+                _e["role"] = "page_furniture"
+                _e["furniture_reason"] = "wordless-heading"
+        # (...and the LAYER'S SCRAPS OF A TABLE THE PAGE CROPS are the table's: PHY12O ch07 p026's
+        # `Forced oscillations / Driven LCR circuit` table prints `L d²q/dt² + R dq/dt + q/C = vm
+        # sin ωt`, cropped whole with its formulas; the layer's pieces of that formula (`q q q L
+        # R vm t t t C`, `+ + = ω`) stayed text and printed over the crop)
+        if design_lib.phy12_fixes(book_id):
+            _tb = [_e["bbox_pt"] for _e in _pg["elements_in_reading_order"]
+                   if _e.get("role") == "table" and _e.get("bbox_pt")]
+            if _tb:
+                def _inside_tb(b):
+                    a_ = max(1e-6, (b[2] - b[0]) * (b[3] - b[1]))
+                    return any(max(0.0, min(b[2], t[2]) - max(b[0], t[0]))
+                               * max(0.0, min(b[3], t[3]) - max(b[1], t[1])) >= 0.75 * a_
+                               for t in _tb)
+                for _e in _pg["elements_in_reading_order"]:
+                    if (_e.get("role") in ("paragraph", "side_note")
+                            and _e.get("text_source") == "pdf-text-layer"
+                            and _e.get("bbox_pt") and _inside_tb(_e["bbox_pt"])):
+                        _e["role"] = "page_furniture"
+                        _e["furniture_reason"] = "table-scrap"
+            # (...a layer "heading" inside a typeset formula's box is that formula's glyphs:
+            # PHY12O ch08 p011's `0.022 Erms = (8.85 10−12)(3 108) V/m` printed over E_rms's row)
+            _lx = [_e["bbox_pt"] for _e in _pg["elements_in_reading_order"]
+                   if _e.get("latex") and _e.get("bbox_pt")]
+            # (...and a layer line that A2's block BELOW it opens with again: PHY12O ch08 p010's
+            # `(b) E0 = B0c = ... V/m` stayed a layer paragraph over block 8, which starts with
+            # the same line, and printed twice)
+            def _lets(t):
+                return re.sub(r"[^A-Za-z]", "", unicodedata.normalize("NFKC", t or ""))
+            _ag = [_e for _e in _pg["elements_in_reading_order"]
+                   if _e.get("text_source") == "a2-agent" and _e.get("bbox_pt")]
+            # (...and the layer's lone BULLET beside an A2 list that opens with it: PHY12O ch11
+            # p010's `•` stood apart at x 64 and the list `• In Einstein's picture ...` was boxed
+            # from 82 -- set there, bullet and all, it shrank to 9pt and the `•` printed again)
+            for _e in _pg["elements_in_reading_order"]:
+                _b = _e.get("bbox_pt")
+                if (not _b or _e.get("a2_block_n") or not re.fullmatch(r"\s*[•●▪■]\s*", _e.get("text") or "")):
+                    continue
+                _host = next((a for a in _ag if (a.get("text") or "").lstrip().startswith(("•", "●"))
+                              and 4 <= a["bbox_pt"][0] - _b[0] <= 30 and abs(a["bbox_pt"][1] - _b[1]) <= 6), None)
+                if _host is None:
+                    continue
+                _e["role"] = "page_furniture"
+                _e["furniture_reason"] = "bullet-of-a2-list"
+                hb = list(_host["bbox_pt"])
+                hb[0] = _b[0]
+                pw, ph = _pg["page_width_pt"], _pg["page_height_pt"]
+                sw, sh = _pg.get("sheet_pt") or (pw, ph)
+                dx, dy = _pg.get("sheet_offset_pt") or (0.0, 0.0)
+                _host["bbox_pt"] = hb
+                _host["bbox"] = [round(hb[0] / pw, 4), round(hb[1] / ph, 4), round(hb[2] / pw, 4), round(hb[3] / ph, 4)]
+                _host["bbox_sheet"] = [round((hb[0] + dx) / sw, 4), round((hb[1] + dy) / sh, 4),
+                                       round((hb[2] + dx) / sw, 4), round((hb[3] + dy) / sh, 4)]
+            for _e in _pg["elements_in_reading_order"]:
+                _b = _e.get("bbox_pt")
+                if not _b or _e.get("text_source") != "pdf-text-layer" or _e.get("a2_block_n"):
+                    continue
+                # (...a short layer scrap of the font's control/private glyphs is a formula's
+                # pieces that A2 read inline: PHY12O ch15 p017's `(\x03c \x03\x03m ).` printed
+                # under Summary item 11, which holds `(ω_c  ω_m)` already)
+                _t = _e.get("text") or ""
+                _odd = sum(1 for ch in _t if ord(ch) < 32 or 0xE000 <= ord(ch) <= 0xF8FF)
+                if (False and _e.get("role") in ("paragraph", "list") and len(_t.strip()) <= 30 and _odd >= 2
+                        and not re.search(r"[A-Za-z]{3,}", _t)):
+                    _e["role"] = "page_furniture"
+                    _e["furniture_reason"] = "glyph-scrap"
+                    continue
+                if _e.get("role") == "section_heading" and any(
+                        max(0.0, min(_b[2], q[2]) - max(_b[0], q[0]))
+                        * max(0.0, min(_b[3], q[3]) - max(_b[1], q[1]))
+                        >= 0.75 * max(1e-6, (_b[2] - _b[0]) * (_b[3] - _b[1])) for q in _lx):
+                    _e["role"] = "page_furniture"
+                    _e["furniture_reason"] = "formula-scrap"
+                    continue
+                _l = _lets(_e.get("text"))
+                # (...and a short layer piece set INSIDE an A2 paragraph's box, its letters that
+                # paragraph's: PHY12O ch13 p012's `92 U to`, the end of the line holding uranium's
+                # stacked numbers, stayed a margin note and printed over the paragraph's end)
+                if (_e.get("role") in ("side_note", "paragraph") and len((_e.get("text") or "").strip()) <= 16
+                        and any(min(_b[3], a["bbox_pt"][3]) - max(_b[1], a["bbox_pt"][1])
+                                >= 0.6 * max(1e-6, _b[3] - _b[1])
+                                and a["bbox_pt"][0] <= _b[0] and _b[2] <= a["bbox_pt"][2] + 30
+                                and _l and _l in _lets(a.get("text"))
+                                for a in _ag if a is not _e)):
+                    _e["role"] = "page_furniture"
+                    _e["furniture_reason"] = "layer-piece-inside-a2-block"
+                    continue
+                # (...or one whose words a formula on its own row prints in \text: PHY12O ch10
+                # p016's `Solution Fringe spacing` heads Example 10.3's formula row, read into it,
+                # and the layer's copy printed again beside it)
+                _fq = next((q for q in _pg["elements_in_reading_order"] if q.get("latex") and q.get("bbox_pt")
+                            and _l in _lets(" ".join(re.findall(r"\\text(?:bf|it)?\{([^{}]*)\}", q.get("latex") or "")))
+                            and min(_b[3], q["bbox_pt"][3]) - max(_b[1], q["bbox_pt"][1]) > 0.5 * (_b[3] - _b[1])),
+                           None) if _e.get("role") in ("paragraph", "list") and len(_l) >= 6 else None
+                if _fq is not None:
+                    _e["role"] = "page_furniture"
+                    _e["furniture_reason"] = "layer-copy-of-formula-words"
+                    # (...and the formula's row starts where those words print)
+                    qb = _fq["bbox_pt"]
+                    if _b[0] < qb[0]:
+                        nb_ = [_b[0], min(qb[1], _b[1]), qb[2], qb[3]]
+                        pw_, ph_ = _pg["page_width_pt"], _pg["page_height_pt"]
+                        sw_, sh_ = _pg.get("sheet_pt") or (pw_, ph_)
+                        dx_, dy_ = _pg.get("sheet_offset_pt") or (0.0, 0.0)
+                        _fq["bbox_pt"] = nb_
+                        _fq["bbox"] = [round(nb_[0] / pw_, 4), round(nb_[1] / ph_, 4),
+                                       round(nb_[2] / pw_, 4), round(nb_[3] / ph_, 4)]
+                        _fq["bbox_sheet"] = [round((nb_[0] + dx_) / sw_, 4), round((nb_[1] + dy_) / sh_, 4),
+                                             round((nb_[2] + dx_) / sw_, 4), round((nb_[3] + dy_) / sh_, 4)]
+                    continue
+                if _e.get("role") in ("paragraph", "list") and len(_l) >= 6 and any(
+                        abs(a["bbox_pt"][0] - _b[0]) < 4 and -4 <= a["bbox_pt"][1] - _b[1] <= 16
+                        and _lets((a.get("text") or "").split("\n")[0]).startswith(_l)
+                        for a in _ag if a is not _e):
+                    _e["role"] = "page_furniture"
+                    _e["furniture_reason"] = "layer-copy-of-a2-line"
 
     subject, klass, edition = design_lib.parse_book_id(book_id)
     book_base = f"{subject}{klass}"
@@ -4590,6 +6513,8 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
     blocks = collapse_lists(stitch_across_pages(collect_blocks(
         chapter_pages, two_col=not design_lib.is_measured(book_id))))
     tree = build_tree(blocks, book_base, chapter_num)
+    if re.ACTIVE:
+        _drop_second_chapter_label(tree)
     _titles_before_opener_art(tree)
     _strip_repeated_heading(tree)
 
@@ -4622,7 +6547,7 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
         "edition": {"L": "latest", "O": "older"}[edition],
         "grade": int(klass),
         "subject": SUBJECT_WORD[subject],
-        "lang": lang,
+        "lang": lang or design_lib.lang_of(book_id),
         "reprint": reprint,
         "reprint_inferred": bool(locals().get("reprint_inferred")),
         "ncert_file": None,
@@ -4700,7 +6625,7 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
                  # indent, in the rail's own type (Class 12: black Bookman italic 10pt in a
                  # peach box, not Class 11's blue 8.6pt).
                  "items": _rail_items(e.get("text", "")),
-                 "indent_pt": _rail_indent(e),
+                 "indent_pt": _rail_indent(e) or e.get("rail_indent_pt"),
                  "style": _run_style(e),
                  # its printed lines, for `_merge_split_rail` only (removed there)
                  "_rows": [(ln["bbox_pt"][1], (ln.get("text") or "").strip())
@@ -4726,7 +6651,11 @@ def build(book_id, chapter_num, use_agent=True, lang="EN"):
             "folio": next(({"bbox": [round(v, 4) for v in (e.get("bbox_sheet") or e["bbox"])],
                             "style": _run_style(e)}
                            for e in p["elements_in_reading_order"]
-                           if e["role"] == "page_number"), None),
+                           if e["role"] == "page_number"
+                           # (a formula's small `1 2` at the foot is not it: PHY12LH ch10 p005)
+                           and not (re.ACTIVE and (e.get("text") or "").strip() != str(p.get("printed_page_number"))
+                                    and any(o["role"] == "page_number" and (o.get("text") or "").strip()
+                                            == str(p.get("printed_page_number")) for o in p["elements_in_reading_order"]))), None),
             # FURNITURE IS A BAND, A TAB OR A MOTIF -- NEVER MOST OF THE PAGE.
             #
             # Every page of the Class 12 scan carried an "i00N_header2.png" covering 88.4% of
@@ -4844,6 +6773,17 @@ def _split_parts(nn, _p):
         return
     body = nn.get("body") or ""
     bits = _PART.split(body)
+    if re.ACTIVE:
+        # `चित्र 9.27 (a) तथा (b) में ...`, `क्या (a) में ...`: a label that is cited, not one that
+        # opens a part (PHY12LH ch09's 9.4, 9.22, 9.28)
+        i = 1
+        while i < len(bits) - 1:
+            if (_plain_re.search(r"\d+\.\d+\s*(?:\([a-z]\)\s*(?:तथा|एवं|व|और|या)\s*)?$", bits[i - 1])
+                    or _plain_re.match(r"(?:तथा|एवं|व|या|और|में|के|का|की|से|को|पर)(?=\s|$)|[\])]", bits[i + 1])):
+                bits[i - 1:i + 2] = [bits[i - 1].rstrip() + (" " if bits[i - 1].strip() else "") + bits[i]
+                                     + ("" if bits[i + 1][:1] in "])" else " ") + bits[i + 1]]
+            else:
+                i += 2
     if len(bits) < 5:                       # fewer than two labelled options
         return
     labels = [bits[i] for i in range(1, len(bits) - 1, 2)]
@@ -5379,6 +7319,7 @@ def _fix_numbered_list(nn, _p):
     if nn.get("kind") != "list" or not nn.get("items"):
         return
     out, seen, want = [], set(), 1
+    _last_num = None
     for it in nn["items"]:
         t = (it.get("body") or "").strip()
         if not t:
@@ -5431,6 +7372,13 @@ def _fix_numbered_list(nn, _p):
         m = _RUN_IN.match(t)
         num, piece = (m.group(1), t[m.end():].strip()) if m else (None, t)
         key = re.sub(r"\W+", "", piece.lower())[:60]
+        # (an unnumbered item -- a part `(a) ...` -- is the same only under the SAME numbered
+        # item: PHY12O ch02's exercises 2.6 and 2.7 both ask `(a) What is the total capacitance
+        # of the combination?`, and 2.7's was dropped as a repeat of 2.6's)
+        if re.match(r"\(\s?(?:[a-z]|[ivx]{1,4})\s?\)", t):
+            key = f"{_last_num}|{key}"
+        else:
+            _last_num = t[:40]
         if key in seen:
             continue                       # already emitted -- this is the duplicate
         seen.add(key)
@@ -5482,25 +7430,37 @@ def _rail_items(text):
     out = []
     for ln in (text or "").split("\n"):
         m = _RAIL_NUM.match(ln)
+        # (each entry keeps its PRINTED LINES, `lines`: the render sets them as the book breaks
+        # them -- flowed to the measured width, PHY11O ch08's `8.6 Acceleration due to / gravity
+        # below and above / the surface of earth` broke `grav- / ity` in a slightly wider face)
         if m:
-            out.append({"num": m.group(1), "title": (m.group(2) or "").strip()})
+            t0 = (m.group(2) or "").strip()
+            out.append({"num": m.group(1), "title": t0, "lines": [t0] if t0 else []})
         elif ln.strip() and out:
             out[-1]["title"] = (out[-1]["title"] + " " + ln.strip()).strip()
+            out[-1].setdefault("lines", []).append(ln.strip())
         elif ln.strip():
-            out.append({"num": None, "title": ln.strip()})
+            out.append({"num": None, "title": ln.strip(), "lines": [ln.strip()]})
     # `Summary` AND `Exercises` ARE THEIR OWN ENTRIES. NCERT lists them in the rail under the
     # numbered sections, with no number of their own. Arriving on the same line as the last
     # numbered entry -- the layer runs them together -- they were appended to its title, so the
     # Physics opener printed `1.6 Dimensional analysis and its applications Summary Exercises`
     # as one contents line. Split off the tail instead; they are entries, not part of 1.6.
-    tail = re.compile(r"\s+(?=(?:Summary|Exercises|Appendices|Points to Ponder)\b)")
+    # (and as the old Class 11 book writes them -- `Points to ponder`, `Additional exercises`:
+    # PHY11O ch08's rail printed `Summary Points to ponder` and `Exercises Additional exercises`)
+    # (never inside `Additional Exercises`: PHY11O ch11 printed `Additional` and `Exercises`)
+    tail = re.compile(r"(?<!Additional)\s+(?=(?:Summary|Exercises|Appendices|Points to [Pp]onder|"
+                      r"Additional [Ee]xercises)\b)")
     final = []
     for it in out:
         pieces = tail.split(it.get("title") or "")
-        final.append({**it, "title": pieces[0].strip()})
+        if len(pieces) > 1:
+            final.append({**it, "title": pieces[0].strip(), "lines": None})
+        else:
+            final.append(it)
         for extra in pieces[1:]:
             if extra.strip():
-                final.append({"num": None, "title": extra.strip()})
+                final.append({"num": None, "title": extra.strip(), "lines": [extra.strip()]})
     return final
 
 
@@ -5550,7 +7510,7 @@ def _merge_split_rail(entries, keep_closers=False):
             continue
         # The rail's closing `Summary` / `Exercises` lines are entries of their own, not the
         # last section's turnover (PHY11L ch01: `1.6 ... applications Summary Exercises`).
-        if keep_closers and re.fullmatch(r"(?:Summary|Exercises|Points to Ponder|Appendix)(?:\s+\S.*)?",
+        if keep_closers and re.fullmatch(r"(?:Summary|Exercises|Points to [Pp]onder|Additional [Ee]xercises|Appendix)(?:\s+\S.*)?",
                                          (its[0].get("title") or "").strip()):
             continue
         hb, eb = host["bbox"], e["bbox"]
@@ -5599,7 +7559,18 @@ def _merge_split_rail(entries, keep_closers=False):
         e["bbox"] = [eb[0], eb[1], round(max(eb[2], hb[2]), 4), round(max(eb[3], hb[3]), 4)]
         host["bbox"] = [hb[0], hb[1], hb[2], round(min(hb[3], eb[1]), 4)]
     for e in out:
-        e.pop("_rows", None)
+        rows = e.pop("_rows", None) or []
+        # each entry's PRINTED LINES, from its line boxes (the layer's text has no breaks): the
+        # render sets them as the book breaks them (`_rail_items`)
+        its = e.get("items") or []
+        if len(its) == 1 and len(rows) >= 2:
+            ls = [t for _y, t in sorted(rows, key=lambda r: r[0]) if t]
+            if its[0].get("num"):
+                ls = [x for x in ls if x.strip() != its[0]["num"]] or ls
+                ls[0] = re.sub(r"^\s*" + re.escape(its[0]["num"]) + r"\s*", "", ls[0]).strip()
+            ls = [x for x in ls if x]
+            if len(ls) >= 2 and " ".join(ls) == (its[0].get("title") or ""):
+                its[0]["lines"] = ls
     return out
 
 
@@ -5689,7 +7660,7 @@ def _despace(t):
     that separate WORDS are preserved as single spaces. Collapsing those too is how
     `categoriesshowing` happened.
     """
-    if not t or not _SPACED.search(t):
+    if not t or getattr(re, "ACTIVE", False) or not _SPACED.search(t):
         return t
 
     def close(m):
@@ -5698,7 +7669,11 @@ def _despace(t):
     out = []
     for chunk in re.split(r"(\s{2,})", t):
         if chunk.strip() and _SPACED.search(chunk):
-            chunk = _SPACED.sub(lambda m: m.group(0).replace(" ", ""), chunk)
+            # (the run's own TRAILING space is the gap to the next word: closed up with the
+            # letters, PHY11O ch07 p016's bicycle-rim panel `Tie two s t r i n g s at both ends`
+            # printed `stringsat`, and `a d j o i n i n g figure` `adjoiningfigure`)
+            chunk = _SPACED.sub(lambda m: m.group(0).replace(" ", "")
+                                + (" " if m.group(0).endswith(" ") else ""), chunk)
         out.append(chunk)
     return re.sub(r"\s{2,}", " ", "".join(out)).strip()
 
@@ -5720,7 +7695,13 @@ def _clean_text(nn, _p):
     """
     def fix(t):
         t = _despace(t)
-        t = t.replace("\u2070C", "\u00b0C").replace("\u2070 C", "\u00b0C")
+        if re.ACTIVE:      # (`1.6 \u00d7 10\u207b\u00b9\u2070 C` is a charge: PHY12LH ch01 p006)
+            t = _plain_re.sub("(?<![\u2070\u00b9\u00b2\u00b3\u2074-\u2079\u207b])\u2070 ?C", "\u00b0C", t)
+            t = _plain_re.sub("\u2234(?=[\u0900-\u097f])", "\u2234 ", t)      # (ch13 p010)
+            # (a sign typed after the blank, `\u0928\u0939\u0940 \u0902\u0939\u0948`: p025)
+            t = _plain_re.sub("(?<=[\u0900-\u097f]) ([\u0900-\u0903\u093c\u093e-\u094d]+)(?=[\u0900-\u097f])", r"\1 ", t)
+        else:
+            t = t.replace("\u2070C", "\u00b0C").replace("\u2070 C", "\u00b0C")
         return re.sub(r"(?<=[a-z]{2})\.(?=[A-Z][a-z])", ". ", t)
 
     for key in ("body", "body_md", "caption", "title"):
@@ -6086,6 +8067,44 @@ def _is_italic(span):
     return bool(span.get("flags", 0) & 2) or "Italic" in f or "Oblique" in f
 
 
+def _caption_ink_from_pdf(n, page):
+    """A caption's INK, read off the book where the build kept none.
+
+    PHY11O ch03 p006's `Table 3.1 Limiting value of Δx/Δt at t = 4 s` is set bold blue with its
+    `Table 3.1` black -- the reverse of the chapter's figure captions (cyan label, black words).
+    With no ink of its own the caption printed in the stylesheet's grey, and the label pass
+    painted `Table 3.1` the figures' cyan. The words' ink (by characters, the label left out) is
+    the caption's; a label in another ink keeps its own."""
+    bb = n["caption_box"]["bbox"]
+    lines = _pdf_lines(page, _box_px(bb, page.rect))
+    if not lines:
+        return
+    m = _CAP_LABEL.match(n["caption"])
+    label = m.group(0) if m else ""
+    inks, lab_ink = collections.Counter(), None
+    for ln in lines:
+        for s in ln["spans"]:
+            t = (s.get("text") or "").strip()
+            if not t:
+                continue
+            c = "#%06x" % (s.get("color") or 0)
+            if label and lab_ink is None and t and label.startswith(t.split()[0]):
+                lab_ink = c
+                continue
+            inks[c] += len(re.sub(r"\W", "", t))
+    if not inks:
+        return
+    ink = inks.most_common(1)[0][0]
+    r_, g_, b_ = (int(ink[i:i + 2], 16) for i in (1, 3, 5))
+    if max(r_, g_, b_) < 90:
+        return                                    # body ink: the stylesheet's own
+    n["caption_ink"] = ink
+    if label and lab_ink and lab_ink != ink:
+        n["caption_marks"] = [mk for mk in n.get("caption_marks") or []
+                              if not (mk.get("color") and mk["from"] <= 0 and mk["to"] <= len(label))]
+        n["caption_marks"].append({"from": 0, "to": len(label), "color": lab_ink})
+
+
 def _caption_under_photo(n, page, pf, folio, cdir):
     """A photograph with its name printed under it, inside the photo's measured box, has that
     name as its caption -- as TEXT, with the picture re-cut to the photograph alone."""
@@ -6284,9 +8303,16 @@ def _list_marks_from_pdf(n, page):
     runs = collections.defaultdict(list)          # (style, text) -> [word printed before it]
     for l in _pdf_lines(page, _box_px(n["boxes"][0]["bbox"], page.rect)):
         before = ""
+        # (Hindi books: a caption beside the list is not the list's line. Its bold `चित्र` is
+        # the same word the list cites a figure by, and that citation was set bold, ch13 p008)
+        if re.ACTIVE and re.match(r"\s*(?:Figure|Table)\s*\d+\.\d+",
+                                  "".join(s["text"] for s in l["spans"])):
+            continue
         for s in l["spans"]:
             st = "b" if _is_bold(s) else "i" if _is_italic(s) else None
             t = re.sub(r"\s+", " ", s["text"]).strip(" ,;:.()")
+            if re.ACTIVE and t in ("चित्र", "सारणी"):
+                st = None                  # a caption's own label, on a row shared with the list
             if st and len(re.sub(r"[^A-Za-z]", "", t)) >= 3:
                 runs[(st, t)].append((re.findall(r"[A-Za-z0-9]+", before) or [""])[-1].lower())
             before += s["text"]
@@ -6317,6 +8343,690 @@ def _list_marks_from_pdf(n, page):
             it["body_md"] = ct.to_body_md(body, marks)
             added += 1
     return added
+
+
+def _latin_italics_from_pdf(n, pages):
+    """A HINDI BOOK'S VARIABLES, italic where the PDF prints them italic (`m`, `A`, `R`).
+
+    In Devanagari text the Latin letters are few and are nearly all symbols, and A2 left some
+    unmarked (PHY12LH ch13 p016's `m (2H) = 2.014102 u`). The Latin words of the block's boxes
+    and of its body are the same sequence, so they are aligned and the face is carried across.
+    Only adds; a word inside `$...$` is KaTeX's own. `pages`: [(page, bbox)]."""
+    import difflib
+    seq = []
+    for page, bbox in pages:
+        lines = _pdf_lines(page, _box_px(bbox, page.rect))
+        for l in lines:
+            spans = sorted(l["spans"], key=lambda s: s["bbox"][0])
+            for s in spans:
+                ws = [v for w in _LATIN_WORD.findall(s["text"].replace("\u00b5", "\u03bc"))
+                      for v in ([w[0], w[1:]] if w[0] == "d" and w.isascii() and 2 <= len(w) <= 3 else [w])]
+                bb = s["bbox"]
+                over = [o for o in _overprints(page) if bb[0] - 1 <= o[1] <= bb[2] + 1 and bb[1] - 1 <= o[2] <= bb[3] + 1]
+                gr = [g for g in _greek_slants(page) if bb[0] - 1 <= g[1] <= bb[2] + 1
+                      and bb[1] - 1 <= g[2] <= bb[3] + 1] if any("\u0370" <= w[0] <= "\u03ff" for w in ws) else []
+                for w in ws:
+                    slant = _is_italic(s)
+                    if "\u0370" <= w[0] <= "\u03ff":
+                        k = next((i for i, g in enumerate(gr) if g[0] == w), None)
+                        slant = gr.pop(k)[3] if k is not None else slant
+                    o = next((o for o in over if o[0] == w), None)
+                    if o:
+                        over.remove(o)
+                    if w == "l" and s["text"].strip() == "l" and _is_bold(s) and len(s["text"]) == 1 and bb[2] - bb[0] > .45 * s["size"]:
+                        slant = True
+                    seq.append((unicodedata.normalize("NFKC", w), slant, _is_bold(s) or bool(o)))
+    if not any(i or b for _w, i, b in seq):
+        return 0
+
+    light = []
+
+    def mark(body, marks):
+        dead = [m.span() for m in _MATH_RUN.finditer(body)]
+        toks = []
+        for m in _LATIN_WORD.finditer(re.sub(r"\\[A-Za-z]+", lambda q: " " * len(q.group()), body.replace("\u00b5", "\u03bc"))):
+            # (`E` and its lowered `f` are two pieces in the PDF, one word in the body)
+            cut = sorted({m.start(), m.end()} | {v for x in marks if x.get("sub") or x.get("sup")
+                                                 for v in (x["from"], x["to"]) if m.start() < v < m.end()}
+                         # (`dA`, an upright d before a bold A: ch06 p004)
+                         | ({m.start() + 1} if m.group()[0] == "d" and m.group().isascii()
+                            and 2 <= len(m.group()) <= 3 else set()))
+            for a_, b_ in zip(cut, cut[1:]):
+                toks.append((unicodedata.normalize("NFKC", body[a_:b_]), a_, b_, any(a <= a_ < b for a, b in dead)))
+        sm = difflib.SequenceMatcher(None, [t[0] for t in toks], [w for w, _i, _b in seq], autojunk=False)
+        got = []
+        for a, b, size in sm.get_matching_blocks():
+            for k in range(size):
+                w, f, t, math = toks[a + k]
+                if (seq[b + k][1] and not math
+                        and not any(x.get("i") and x["from"] < t and x["to"] > f for x in marks)):
+                    got.append({"from": f, "to": t, "i": True})
+                # (a vector's bold letter too: PHY12LH ch08 p014's `(b) E तथा B के लिए`)
+                if (seq[b + k][2] and not math
+                        and not any(x.get("b") and x["from"] < t and x["to"] > f for x in marks)):
+                    got.append({"from": f, "to": t, "b": True})
+                # (...and a letter the book prints light is light: ch04 p007's `dB`, p021's `B`)
+                if not seq[b + k][2] and not math and len(seq[b + k][0]) == 1 and seq[b + k][0] not in ("d", "i", "j"):
+                    light.extend(x for x in marks if x.get("b") and x["from"] == f and x["to"] == t)
+        # a short or poor match says nothing about which copy is which
+        if not got or sm.ratio() < 0.8:
+            return []
+        return got
+
+    body, marks = n.get("body") or "", n.get("marks") or []
+    if n.get("kind") == "question" and n.get("parts"):      # the question and its parts, as printed
+        segs, at, all_marks = [(n, 0)], len(body), list(marks)
+        joined = body
+        for p in n["parts"]:
+            joined += "\n"
+            segs.append((p, len(joined)))
+            all_marks += [dict(m, **{"from": m["from"] + len(joined), "to": m["to"] + len(joined)})
+                          for m in p.get("marks") or []]
+            joined += p.get("body") or ""
+        got = mark(joined, all_marks)
+        for o, at in segs:
+            t = o.get("body") or ""
+            own = [dict(g, **{"from": g["from"] - at, "to": g["to"] - at}) for g in got
+                   if at <= g["from"] and g["to"] <= at + len(t)]
+            if own:
+                o["marks"] = sorted((o.get("marks") or []) + own, key=lambda x: x["from"])
+                o["body_md"] = ct.to_body_md(t, o["marks"])
+        return len(got)
+    got = mark(body, marks)
+    if light and difflib.SequenceMatcher(None, "".join(_LATIN_WORD.findall(body)), "".join(
+            w for w, _i, _b in seq), autojunk=False).ratio() > 0.9 and not n.get("items"):
+        marks = [x for x in marks if not any(x is y for y in light)]
+        n["marks"], got = marks, got or [None]
+        got = [g for g in got if g]
+        n["body_md"] = ct.to_body_md(body, marks)
+    if not got:
+        return 1 if light else 0
+    n["marks"] = sorted(marks + got, key=lambda x: x["from"])
+    n["body_md"] = ct.to_body_md(body, n["marks"])
+    at = 0
+    for it in n.get("items") or []:
+        t = it.get("body") or ""
+        p = body.find(t, at) if t else -1
+        if p < 0:
+            continue
+        at = p + len(t)
+        own = [dict(g, **{"from": g["from"] - p, "to": g["to"] - p}) for g in got
+               if p <= g["from"] and g["to"] <= at]
+        own = [g for g in own if not any(x.get("i") == g.get("i") and x.get("b") == g.get("b") and x["from"] < g["to"] and x["to"] > g["from"]
+                                         for x in it.get("marks") or [])]
+        if own:
+            it["marks"] = sorted((it.get("marks") or []) + own, key=lambda x: x["from"])
+            it["body_md"] = ct.to_body_md(t, it["marks"])
+    return len(got)
+
+
+def _bold_lead(n, pages):
+    """A HINDI BLOCK'S OPENING WORDS, bold where the PDF prints them bold: the name a portrait's
+    paragraph opens with (PHY12LH ch05 p007's `कार्ल फ्रेड्रिक गाउस (1777 – 1855)`)."""
+    def lets(t):
+        return _plain_re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t or ""))
+    body, lead, rest = n.get("body") or "", "", False
+    for page, bbox in pages[:1]:
+        for l in _pdf_lines(page, _box_px(bbox, page.rect)):
+            for s in sorted(l["spans"], key=lambda s: s["bbox"][0]):
+                if not lets(s["text"]):
+                    continue
+                if not _is_bold(s):
+                    rest = True
+                    break
+                lead += lets(s["text"])
+            if rest:
+                break
+    if len(lead) < 4 or not _plain_re.search("[\u0900-\u097f]", lead):
+        return 0
+    k, at = 0, None
+    for i, ch in enumerate(body):
+        for c in lets(ch):
+            if k >= len(lead) or c != lead[k]:
+                return 0
+            k += 1
+        if k == len(lead):
+            at = i + 1
+            break
+    if at is None:
+        return 0
+    while at < len(body) and (unicodedata.category(body[at])[0] == "M" or body[at] in ")]"):
+        at += 1
+    marks = n.get("marks") or []
+    if any(m.get("b") and m["from"] <= 0 and m["to"] >= at - 1 for m in marks):
+        return 0
+    n["marks"] = sorted([m for m in marks if not (m.get("b") and m["from"] < at and m["to"] <= at)]
+                        + [{"from": 0, "to": at, "b": True}], key=lambda x: x["from"])
+    n["body_md"] = ct.to_body_md(body, n["marks"])
+    return 1
+
+
+_RELATIONS = "=≈→∝≥≤><≅≠≡≃∼⇒"
+
+
+def _remark_gaps(n, page):
+    """`B = μ₀m/2πr³    (अक्ष के अनुदिश)`: the remark's distance from its formula, read off the page
+    (PHY12LH ch05 p006, p015), where A2S wrote a plain `\\quad`."""
+    t = n.get("latex") or ""
+    x0, y0, x1, y1 = _box_px(n["boxes"][0]["bbox"], page.rect)
+    words = page.get_text("words")
+    ink = [w[:4] for w in words] + [list(d["rect"]) for d in page.get_drawings()
+                                    if d["rect"].height < 2 and 4 < d["rect"].width < 200]
+
+    def gap(m):
+        first = m.group(2).split()[0]
+        for w in words:
+            if (w[4].strip() == first and y0 - 6 <= (w[1] + w[3]) / 2 <= y1 + 6 and w[0] > x0 + 10 and w not in used):
+                left = [q[2] for q in ink if q[2] <= w[0] + 1 and q[2] > x0 and min(q[3], w[3] + 4) - max(q[1], w[1] - 4) > 0]
+                if left and 9 < w[0] - max(left) < 120:
+                    used.append(w)
+                    return "\\hspace{%.1fpt}\\text{%s" % (w[0] - max(left), m.group(2))
+        return m.group()
+    used = []
+    if "\\begin{array}" in t:
+        return
+    new = _plain_re.sub(r"((?:\\q?quad|\\[ ,;:]|~|\s)*)\\text\{\s*([(\[][^{}]*[\u0900-\u097f][^{}]*)", gap, t)
+    if new != t:
+        n["latex"] = new
+
+
+def _drawn_equals(page, box):
+    """[(x, baseline, width)] of every `=` inked in `box`, pt, read off the page's picture: two level
+    bars of one length, 2 to 3pt apart, nothing between. Some formulas are artwork in whole or
+    part (PHY12LH ch05 p004's `U_m = ...`), and the text layer has no `=` for them."""
+    import numpy as np
+    import pymupdf
+    z = 8.0
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(z, z), clip=pymupdf.Rect(*box), colorspace=pymupdf.csGRAY)
+    dark = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.stride)[:, :pix.width] < 120
+    runs = []                              # (x0, x1, y0, y1) of each level bar
+    for y in range(dark.shape[0]):
+        d = np.diff(np.concatenate(([0], dark[y].astype(np.int8), [0])))
+        for a, b in zip(np.flatnonzero(d == 1), np.flatnonzero(d == -1)):
+            if 4.2 * z <= b - a <= 7.5 * z:
+                p = next((r for r in runs if r[3] == y - 1 and abs(r[0] - a) <= 3 and abs(r[1] - b) <= 3), None)
+                if p:
+                    p[3] = y
+                else:
+                    runs.append([a, b, y, y])
+    runs = [r for r in runs if r[3] - r[2] + 1 <= 1.3 * z]
+    out = []
+    for r in runs:
+        mates = [q for q in runs if q is not r and abs(q[0] - r[0]) <= 3 and abs(q[1] - r[1]) <= 3
+                 and 1.2 * z <= q[2] - r[3] <= 3.2 * z]
+        if len(mates) != 1 or any(abs(q[0] - r[0]) <= 3 and q[3] < r[2] and r[2] - q[3] < 3.2 * z for q in runs):
+            continue
+        q = mates[0]
+        if dark[r[3] + 2:q[2] - 1, r[0]:r[1]].any():
+            continue
+        w = (r[1] - r[0]) / z
+        out.append((pix.x / z + r[0] / z, (pix.y + (r[2] + q[3] + 1) / 2) / z + 0.2655 * w / 0.522, w))
+    return out
+
+
+def _row_once(n, prev):
+    """A FORMULA'S FIRST ROW THAT THE ONE ABOVE ALSO ENDS IN prints once: ch03 p012's `t = (R_t - R_o)/...`
+    was read with `R0 = 5 Ω, ...` over it and again with its own working."""
+    if not prev or prev.get("page_file") != n.get("page_file"):
+        return
+    flat = lambda t: re.sub(r"\\(?:begin|end)\{[a-z]+\}(?:\{[a-z]*\})?|\\text\{[^{}]*\}|\\(?:q?quad|[,;: !])|[&\s\\{}()]|lparen|rparen",
+                            "", t or "")
+    a, b = re.split(r"\\\\", prev.get("latex") or ""), re.split(r"\\\\", n.get("latex") or "")
+    if (len(a) == 1 and len(b) > 1 and len(flat(a[0])) >= 10 and flat(a[0]) == flat(b[0])
+            and prev["boxes"][0]["bbox"][3] < n["boxes"][0]["bbox"][1] + .004):
+        env = _plain_re.match(r"\s*\\begin\{([a-z]+)\}(?:\{[a-z]*\})?", b[0])      # (ch06 p011's `d\u03b5 = Bv dr \u0905\u0924\u0903,`)
+        if env:
+            rest = "\\\\".join(b[1:])
+            n["latex"] = (_plain_re.sub(r"\\end\{%s\}\s*$" % env.group(1), "", rest).replace("&", "", 1) if len(b) == 2
+                          else env.group() + rest).strip()
+            for k in ("body", "body_md"):
+                if "\n" in (n.get(k) or ""):
+                    n[k] = n[k].split("\n", 1)[1]
+            for k in ("eq_base", "eq_rows", "eq_row_xs"):
+                n.pop(k, None)
+        return
+    if len(a) < 2 or len(flat(a[-1])) < 12 or flat(a[-1]) != flat(b[0]):
+        return
+    if prev["boxes"][0]["bbox"][3] < n["boxes"][0]["bbox"][1] - 0.002:
+        return
+    env = re.match(r"\s*(\\begin\{([a-z]+)\}(?:\{[a-z]*\})?)", a[0])
+    prev["latex"] = "\\\\".join(a[:-1])
+    if env:
+        prev["latex"] = (prev["latex"][env.end():] if len(a) == 2 else prev["latex"] + "\\end{%s}" % env.group(2)).strip()
+    prev["boxes"][0]["bbox"][3] = round(min(prev["boxes"][0]["bbox"][3], n["boxes"][0]["bbox"][1]), 4)
+    prev["eq_rows"] = (prev.get("eq_rows") or [])[:len(a) - 1]
+    if "Ω" not in (prev.get("latex") or "") and "α" in "".join(prev.get("eq_greek") or []):
+        prev.pop("eq_greek", None)
+
+
+def _equation_base(n, page):
+    """Where the PDF sets a formula's first relation sign, and the size of its letters.
+
+    A HINDI BOOK'S DISPLAYED FORMULA stands on the book's own line in the book's own size:
+    centred in its glyph box and fitted to its depth, PHY12LH ch13 p014's `R = R0 A^(1/3)` printed
+    a size small and 2pt low. `eq_base` is [x, y] of the topmost row's first relation, as shares
+    of the page; `eq_size_pt` the size most of its Latin letters and figures are set in."""
+    W, H = page.rect.width, page.rect.height
+    sizes, rel, beside, said, besidex = collections.Counter(), [], [], [], []
+    num = re.sub(r"\s", "", n.get("eq_number") or "")
+    if num:
+        q = _box_px(n["boxes"][0]["bbox"], page.rect)
+        own = [s for bl in page.get_text("dict")["blocks"] for ln in bl.get("lines", []) for s in ln["spans"]
+               if re.sub(r"\s", "", s["text"]).endswith(num) and q[1] - 12 <= (s["bbox"][1] + s["bbox"][3]) / 2 <= q[3] + 12]
+        if own:
+            n["eq_num_pt"] = round(own[0]["size"], 1)
+            # (the box ends at its number's end: ch10 p009's (10.10) had the page's number in it)
+            below = len(own) == 1 and own[0]["bbox"][0] <= (q[0] + q[2]) / 2 and own[0]["bbox"][1] > q[1] + .45 * (q[3] - q[1])
+            if len(own) == 1 and (own[0]["bbox"][0] > (q[0] + q[2]) / 2 or below):
+                n["eq_num_y"] = round(own[0]["origin"][1] / H, 4)
+                n["eq_num_x"] = round(own[0]["bbox"][2] / W, 4)
+                if not below and q[2] - own[0]["bbox"][2] > 8:
+                    n["boxes"][0]["bbox"][2] = round(own[0]["bbox"][2] / W, 4)
+    if not n.get("_a2x"):
+        _whole_row_box(n, page)
+    # (`\u03b5\u2080 = 8.854 ...`: a scalar's Greek letter A2S took for bold, ch01 p008)
+    n["latex"] = _plain_re.sub(r"\\(?:boldsymbol|mathbf|bm)\{\s*(\\(?:varepsilon|epsilon|lambda|rho|theta|pi)(?![a-z]))\s*\}", r"{\1}", n.get("latex") or "")
+    for b in n["boxes"][:1]:
+        x0, y0, x1, y1 = _box_px(b["bbox"], page.rect)
+        # the formula starts at its first inked letter: the layer indents `p = 4.92 x ...` with
+        # blanks, and the box began where the blanks do (PHY12LH ch11 p013, Example 11.3)
+        ink = [c["bbox"][0] for bl in page.get_text("rawdict", clip=(x0 - 1, y0 - 2, x1 + 1, y1 + 2))["blocks"]
+               for ln in bl.get("lines", [])
+               if _plain_re.search("[\u0900-\u097f]", n.get("latex") or "") or not any(
+                   "\u0900" <= c["c"] <= "\u097f" for s in ln["spans"] for c in s["chars"])
+               for s in ln["spans"] for c in s["chars"]
+               if c["c"].strip() and x0 - 1 <= (c["bbox"][0] + c["bbox"][2]) / 2 <= x1 + 1
+               and y0 <= (c["bbox"][1] + c["bbox"][3]) / 2 <= y1
+               and (not num or not own or c["bbox"][0] < own[0]["bbox"][0] - 2) and c["bbox"][1] < 0.955 * H]
+        if not ink and not _plain_re.search("[\u0900-\u097f]", n.get("latex") or ""):
+            # (`इसलिए, n_e ≈ N_D`, one line of the layer: ch14 p010)
+            for ln in _pdf_lines(page, (x0 - 1, y0 - 2, x1 + 1, y1 + 2)):
+                hin = [s["bbox"][2] for s in ln["spans"] if _plain_re.search("[\u0900-\u097f]", s["text"])]
+                ink += [s["bbox"][0] for s in ln["spans"] if hin and s["bbox"][0] >= max(hin) - 1
+                        and re.sub(r"[\s,;:।]", "", s["text"])]
+        # (nor letters of a caption beside it: ch04 p020's (4.21) began at the caption's `F₂`)
+        if ink and not _plain_re.search("[\u0900-\u097f]", n.get("latex") or ""):
+            beside_ = [l["bbox"] for l in _pdf_lines(page, (0, y0 - 2, W, y1 + 2))
+                       if _plain_re.search("[\u0900-\u097f]", "".join(s["text"] for s in l["spans"]))
+                       and l["bbox"][0] < x0 - 12 and x0 < l["bbox"][2] < x0 + 60]
+            if beside_:
+                clear = []
+                for bl in page.get_text("rawdict", clip=(x0 - 1, y0 - 2, x1 + 1, y1 + 2))["blocks"]:
+                    for ln in bl.get("lines", []):
+                        for s in ln["spans"]:
+                            for c in s["chars"]:
+                                cx, cy = (c["bbox"][0] + c["bbox"][2]) / 2, (c["bbox"][1] + c["bbox"][3]) / 2
+                                if (c["c"].strip() and x0 - 1 <= cx <= x1 + 1 and y0 <= cy <= y1
+                                        and not any(q[0] <= cx <= q[2] + 1 and q[1] - 1 <= cy <= q[3] + 1 for q in beside_)):
+                                    clear.append(c["bbox"][0])
+                if clear and max(q[2] for q in beside_) - 2 < min(clear) < x0 + 90:
+                    ink = [min(clear)]
+        if ink and not n.get("_a2x") and 6 < min(ink) - x0 < 0.5 * (x1 - x0) + (30 if x1 - x0 < 90 else 0):
+            x0 = min(ink)
+            b["bbox"] = [round(x0 / W, 4)] + list(b["bbox"][1:])
+        # THE FORMULA'S FIRST LETTERS ON THE LINE OF THE WORD BEFORE IT, `अथवा, FD =` | `CD/2`: it
+        # starts at them (ch09 p004, p007, p013, p020)
+        if n.get("latex") and not n.get("_a2x") and not _plain_re.match(r"\s*(?:\\begin\{[a-z]+\}(?:\{[a-z]*\})?\s*&?\s*)?\\text", n["latex"]):
+            key = _plain_re.sub(r"[^A-Za-z0-9]", "", _plain_re.sub(
+                r"\\(?:begin|end)\{[a-z]+\}(?:\{[a-z]*\})?|\\(?!(?:tan|sin|cos|cot|sec|log|ln|lim)(?![a-z]))[A-Za-z]+", "",
+                n["latex"]))
+            grk = _plain_re.match(r"[\s{&]*\\(?:(?:mathbf|boldsymbol|vec|hat|bar)\{)?\\?(alpha|beta|gamma|delta|[Dd]elta|epsilon|varepsilon|theta|lambda|mu|nu|rho|sigma|tau|phi|varphi|Phi|omega|eta|psi)(?![a-z])",
+                                  _plain_re.sub(r"\\begin\{[a-z]+\}(?:\{[a-z]*\})?", "", n["latex"]))
+            for ln in _pdf_lines(page, (x0 - 90, y0 - 2, x1 + 1, y1 + 2)):
+                ws = [i for i, s in enumerate(ln["spans"]) if _plain_re.search("[\u0900-\u097f]", s["text"])]
+                cy_ = (ln["bbox"][1] + ln["bbox"][3]) / 2
+                if not ws or not (y0 - 2 <= cy_ <= y1 + 2) or (
+                        r"\\" not in n["latex"] and abs(cy_ - (y0 + y1) / 2) > max(6, .3 * (y1 - y0))):
+                    continue
+                tail = [s for s in ln["spans"][ws[-1] + 1:] if _plain_re.sub(r"[\s,;:।]", "", s["text"])]
+                t = _plain_re.sub(r"[^A-Za-z0-9]", "", tail[0]["text"]) if tail else ""
+                if not tail or not (t and key.startswith(t) or grk and _plain_re.match(
+                        r"[\s,;:।]*[\u0370-\u03ff]", tail[0]["text"])):
+                    continue
+                at_ = tail[0]["bbox"][0] + (tail[0]["bbox"][2] - tail[0]["bbox"][0]) * (
+                    len(tail[0]["text"]) - len(tail[0]["text"].lstrip(" ,;:"))) / max(len(tail[0]["text"]), 1)
+                if 2 < abs(at_ - x0) < 80 and at_ < x1 - 4:
+                    x0 = at_
+                    b["bbox"] = [round(x0 / W, 4)] + list(b["bbox"][1:])
+                break
+        # (a list of formulas keeps full fractions, as printed: ch09 p019's `1/v₂ – 1/10`)
+        if _plain_re.match(r"\s*\\begin\{array\}\{l+\}", n.get("latex") or ""):
+            n["latex"] = n["latex"].replace("\\frac", "\\dfrac")
+        # which of its Greek letters stand upright and which slant (`4πε₀`: π upright, ε slanted)
+        seen = collections.defaultdict(set)
+        for g, gx, gy, sl in _greek_slants(page):
+            if x0 - 2 <= gx <= x1 + 2 and y0 - 2 <= gy <= y1 + 2:
+                seen[g].add(sl)
+        up_ = "".join(sorted(g for g, v in seen.items() if v == {False}))
+        sl_ = "".join(sorted(g for g, v in seen.items() if v == {True}))
+        if up_ or sl_:
+            n["eq_greek"] = [up_, sl_]
+        for l in _pdf_lines(page, (x0 - 1, y0 - 2, x1 + 1, y1 + 2)):
+            for s in l["spans"]:
+                t = s["text"]
+                if s.get("origin") and _plain_re.search("[\u0900-\u097f]", t) and y0 <= s["origin"][1] <= y1 + 2:
+                    beside.append(s["origin"][1])
+                    besidex.append(s["bbox"][0])
+                if s["size"] < 8 or not s.get("origin") or _plain_re.search("[\u0900-\u097f]", t):
+                    continue
+                oy = s["origin"][1]
+                if not (y0 - 2 <= oy <= y1 + 4 and x0 - 2 <= s["bbox"][0] <= x1 + 2) or s["bbox"][1] > 0.955 * H:
+                    continue                # (nor the imprint's letters: ch07 p011's (7.26) came out at 8pt)
+                sizes[round(s["size"], 1)] += len(re.sub(r"[^A-Za-z0-9]", "", t))
+                said.append((oy, t))
+                k = next((i for i, c in enumerate(t) if c in _RELATIONS), None)
+                if k is not None:
+                    w = s["bbox"][2] - s["bbox"][0]
+                    rel.append((oy, s["bbox"][0] + w * k / max(len(t), 1), t[k]))
+                    rel.extend((oy, s["bbox"][0] + w * i / len(t), c)
+                               for i, c in enumerate(t) if i > k and c in _RELATIONS)
+    # (a display drawn as artwork, its remarks the only text: PHY12LH ch08 p005's four Maxwell
+    # equations stand on the lines of `(विद्युत संबंधी गाउस नियम)` ... beside them)
+    if not rel and beside and "\\begin{array}" in (n.get("latex") or ""):
+        rows = []
+        n["eq_remark_x"] = round(min(besidex) / W, 4)
+        for oy in sorted(beside):
+            if not rows or oy - rows[-1] > 8:
+                rows.append(oy)
+        if len(rows) > 1 and len(rows) == n["latex"].count("\\\\") + 1:
+            n["eq_base"], n["eq_size_pt"] = [round(x0 / W, 4), round(rows[0] / H, 4)], float(n.get("print_size_pt") or 10.5)
+            n["eq_rows"] = [round(v / H, 4) for v in rows]
+            return True
+    # (a formula part artwork: its rows are measured off the picture's own `=` signs)
+    tex_ = _plain_re.sub(r"\\substack\{(?:[^{}]|\{(?:[^{}]|\{[^{}]*\})*\})*\}|\\(?:text|mathrm)\{[^{}]*\}|\\\\\[[^\]]*\]",
+                         lambda m: r"\\" if m.group().startswith(r"\\") else "", n.get("latex") or "")
+    if tex_.count("=") > sum(1 for r in rel if len(r) > 2 and r[2] == "=") and not _plain_re.search(
+            r"\\(?:approx|to|rightarrow|propto|ge|le|geq|leq|simeq|equiv|sim|Rightarrow|neq?|cong|therefore)(?![a-zA-Z])|[<>]", tex_):
+        want = [r for r in tex_.split(r"\\") if "=" in r]
+        x0, y0, x1, y1 = _box_px(n["boxes"][0]["bbox"], page.rect)
+        rows = []
+        for x, y, w in sorted(_drawn_equals(page, (x0 - 2, y0 - 3, x1 + 2, y1 + 3)), key=lambda e: e[1]):
+            if rows and y - rows[-1][-1][1] < 6:
+                rows[-1].append((x, y, w))
+            else:
+                rows.append([(x, y, w)])
+        if len(want) == 1 and len(rows) > 1 and r"\\" not in tex_:
+            rows = [[min(e for r in rows for e in r)]]      # (ch05 p015's `φ_B = Σ`: its own first sign)
+        if rows and len(rows) == len(want) and all(len(r) <= w.count("=") for r, w in zip(rows, want)):
+            first = [min(r) for r in rows]
+            n["eq_base"] = [round(first[0][0] / W, 4), round(first[0][1] / H, 4)]
+            n["eq_rows"] = [round(f[1] / H, 4) for f in first]
+            big = [s for s in sizes if sizes[s] >= 2 and 8.5 <= s <= 12]
+            n["eq_size_pt"] = max(big, key=lambda s: sizes[s]) if big else round(
+                min(11.0, max(9.0, statistics.median(f[2] for f in first) / 0.522)), 1)
+            return True
+    if not rel or not sizes or not sizes.most_common(1)[0][1]:
+        if n.get("_a2x") and r"\\" not in tex_ and not rel:
+            x0, y0, x1, y1 = _box_px(n["boxes"][0]["bbox"], page.rect)
+            n["eq_ink"] = [round(y0 / H, 4), round(y1 / H, 4)]
+            big = [s for s in sizes if sizes[s] >= 1 and 8.5 <= s <= 12]
+            n["eq_size_pt"] = max(big, key=lambda s: sizes[s]) if big else float(n.get("print_size_pt") or 10.5)
+        return False
+    rel = [r[:2] for r in rel]
+    # (a one-row formula whose box holds the row above too stands on the row that says it: ch11
+    # p013's `p = 4.92 × 10⁻²⁴`)
+    tops = sorted({round(r[0], 1) for r in rel})
+    if len(tops) > 1 and tops[-1] - tops[0] > 10 and r"\\" not in tex_:
+        import difflib
+        me = re.sub(r"[^A-Za-z0-9]", "", re.sub(r"\\[A-Za-z]+", "", n.get("latex") or ""))
+        def like(v):
+            t = "".join(t_ for oy, t_ in said if abs(oy - v) < 8)
+            return difflib.SequenceMatcher(None, me, re.sub(r"[^A-Za-z0-9]", "", t), autojunk=False).ratio()
+        best = max(tops, key=like)
+        if best - tops[0] > 10 and like(best) > like(tops[0]) + 0.15:
+            rel = [r for r in rel if r[0] > best - 5]
+    top = min(r[0] for r in rel)
+    y, x = min((r for r in rel if r[0] <= top + 3), key=lambda r: r[1])
+    n["eq_base"] = [round(x / W, 4), round(y / H, 4)]
+    # (the letters' size, not the scripts': PHY12LH ch12's (12.2) `1/4πε₀ e²/r² = mv²/r` has as
+    # many small figures as full letters, and was set at 8pt)
+    full = sizes.most_common(1)[0]
+    for sz_, k_ in sizes.items():
+        if sz_ > full[0] * 1.15 and sz_ <= 13 and k_ >= max(2, full[1] * 0.4):
+            full = (sz_, k_)
+    n["eq_size_pt"] = full[0]
+    rows = []                              # every printed row's baseline, top to bottom
+    for oy in sorted(r[0] for r in rel):
+        if not rows or oy - rows[-1] > 5:
+            rows.append(oy)
+    # (the rows under the formula's own are the next formula's: ch04 p007's `r = mv/(qB) = ...`)
+    want_ = len(_plain_re.split(r"\\\\(?:\[[^\]]*\])?", tex_))
+    if len(rows) > want_ and "\\begin{aligned}" in (n.get("latex") or "") and "\\frac" not in tex_ and all(
+            "=" in r_ or "\\approx" in r_ for r_ in tex_.split("\\\\")):
+        rows = rows[:want_]
+        n["boxes"][0]["bbox"][3] = min(n["boxes"][0]["bbox"][3], round((rows[-1] + 6) / H, 4))
+        rel = [r for r in rel if r[0] <= rows[-1] + 3]
+    if want_ == 1 and len(rows) == 1 and not _plain_re.search(r"\\(?:d?frac|sum|int|oint|prod|sqrt|left)", tex_):
+        b_ = n["boxes"][0]["bbox"]
+        if b_[3] * H > rows[0] + 12:
+            b_[3] = round((rows[0] + 6) / H, 4)
+        if b_[1] * H < rows[0] - 24:
+            b_[1] = round((rows[0] - 10) / H, 4)
+    n["eq_rows"] = [round(v / H, 4) for v in rows]
+    # bold by overprinting, which no reader of the layer saw: `dl × r` (ch04 p009)
+    over = [o[0] for o in _overprints(page) if x0 - 2 <= o[1] <= x1 + 2 and y0 - 2 <= o[2] <= y1 + 2]
+    for g_, t_ in (("\u03c4", "tau"), ("\u03c9", "omega"), ("\u03bc", "mu")):
+        if over.count(g_) and "boldsymbol{\\" + t_ not in n["latex"] and len(_plain_re.findall(
+                r"\\" + t_ + r"(?![a-z])", n["latex"])) == over.count(g_):
+            n["latex"] = _plain_re.sub(r"\\" + t_ + r"(?![a-z])", lambda m: "{\\boldsymbol{\\" + t_ + "}}", n["latex"])
+    if over.count("l") and "boldsymbol{l}" not in n["latex"] and "mathbf{l}" not in n["latex"]:
+        ls = list(_plain_re.finditer(r"(?<![A-Za-z\\])(?:d)?(l)(?![A-Za-z])", _plain_re.sub(
+            r"\\[A-Za-z]+(?:\{[a-z]+\})?", lambda q: " " * len(q.group()), n["latex"])))
+        if len(ls) == over.count("l"):
+            for m_ in reversed(ls):
+                n["latex"] = n["latex"][:m_.start(1)] + "\\boldsymbol{l}" + n["latex"][m_.end(1):]
+    _row_starts(n, page, rel, rows, full[0])
+    _worded_rows(n, page, rows, full[0])
+    return True
+
+
+def _whole_row_box(n, page):
+    """A ONE-ROW FORMULA'S BOX HOLDS THE WHOLE ROW. The box of PHY12LH ch04 p014's `B(2πr) = μ₀ Ir²/a²`
+    held its fraction alone, p022's `ω_f = (2mB/I)^½ = ...` what the layer says (the rest is
+    artwork): the box is opened over the ink that runs on from it."""
+    import numpy as np
+    import pymupdf
+    tex = n.get("latex") or ""
+    if r"\\" in tex or _plain_re.search("[\u0900-\u097f]|\\\\begin", tex) or "=" not in tex:
+        return
+    W, H = page.rect.width, page.rect.height
+    x0, y0, x1, y1 = _box_px(n["boxes"][0]["bbox"], page.rect)
+    key = _plain_re.sub(r"[^A-Za-z0-9\u0370-\u03ff]", "", _plain_re.sub(r"\\(?!(?:tan|sin|cos|cot|sec|log|ln|lim)(?![a-z]))[A-Za-z]+",
+                        lambda m: "\u03b1" if m.group()[1:] in _GREEK_NAMES else "", tex))
+    spans = [s for l in _pdf_lines(page, (0, y0 - 2, W, y1 + 2)) for s in l["spans"] if s["text"].strip()]
+    cy = (y0 + y1) / 2
+    mine = sorted((s for s in spans if x0 - 2 <= s["bbox"][0] <= x1 and abs((s["bbox"][1] + s["bbox"][3]) / 2 - cy) < 5),
+                  key=lambda s: s["bbox"][0])
+    if not mine or not key:
+        return
+    first = _plain_re.sub(r"[^A-Za-z0-9\u0370-\u03ff=]", "", mine[0]["text"])[:1]
+    if first and (first == key[0] or "\u0370" <= first <= "\u03ff" and key[0] == "\u03b1"):
+        return
+    stop = max([s["bbox"][2] for s in spans if _plain_re.search("[\u0900-\u097f]", s["text"]) and s["bbox"][2] <= x0 + 1] + [40])
+    z = 4.0
+    clip = pymupdf.Rect(stop, y0, min(W, x1 + 160), y1)
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(z, z), clip=clip, colorspace=pymupdf.csGRAY)
+    dark = (np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.stride)[:, :pix.width] < 100)
+    if dark.mean() > 0.3:
+        return
+    col = np.flatnonzero(dark.any(axis=0)) / z + pix.x / z
+    left, right = x0, x1
+    for x in col[::-1]:
+        if x < left:
+            if left - x > 13:
+                break
+            left = x
+    num = _plain_re.sub(r"\s", "", n.get("eq_number") or "")
+    if not num:
+        for x in col:
+            if x > right:
+                if x - right > 9:
+                    break
+                right = x
+    if x0 - left > 8 and left > stop + 1:
+        n["boxes"][0]["bbox"][0] = round((left - .5) / W, 4)
+        n["boxes"][0]["bbox"][2] = round((right + 1) / W, 4)
+
+
+_GREEK_NAMES = set("alpha beta gamma delta epsilon varepsilon theta lambda mu nu rho sigma tau phi varphi omega eta psi pi Phi Delta Omega Sigma".split())
+
+
+def _relation_places(n, page):
+    """THE PLACE OF EVERY ROW'S FIRST `=` (`eq_row_xs`, shares of the width; None where not sure): a
+    formula stands under the book's own, PHY12LH ch04 p007's `= 28 × 10⁻² m` and p020's (4.21)."""
+    rows = n.get("eq_rows") or []
+    tex = _plain_re.sub(r"\\begin\{array\}\{[^}]*\}|\\(?:begin|end)\{[a-z]+\}", "", n.get("latex") or "")
+    tr = _plain_re.split(r"\\\\(?:\[[^\]]*\])?", tex)
+    if not rows or len(tr) != len(rows):
+        return
+    W, H = page.rect.width, page.rect.height
+    x0, y0, x1, y1 = _box_px(n["boxes"][0]["bbox"], page.rect)
+    signs = [(c["origin"][0], c["origin"][1]) for bl in page.get_text("rawdict", clip=(x0 - 3, y0 - 4, x1 + 3, y1 + 4))["blocks"]
+             for ln in bl.get("lines", []) for s in ln["spans"] if s["size"] >= 8 for c in s["chars"] if c["c"] == "="]
+    drawn, xs = None, []
+    for t, y in zip(tr, rows):
+        rel = _plain_re.search(r"=|\\(?:approx|propto|to|rightarrow|ge|le|geq|leq|simeq|equiv|sim|Rightarrow|neq?|cong|gg|ll)(?![a-zA-Z])|[<>]", t)
+        if not rel or rel.group() != "=":
+            xs.append(None)
+            continue
+        got = [x for x, oy in signs if abs(oy - y * H) <= 3.5]
+        if len(got) != t.count("="):
+            drawn = _drawn_equals(page, (x0 - 2, y0 - 3, x1 + 2, y1 + 3)) if drawn is None else drawn
+            got = [x for x, oy, _w in drawn if abs(oy - y * H) <= 4]
+        xs.append(round(min(got) / W, 4) if got and len(got) == t.count("=") else None)
+    if any(xs):
+        n["eq_row_xs"] = xs
+
+
+def _worded_rows(n, page, rows, size):
+    """`अथवा 1/v₃ = 1/∞ + 1/30` over `या v₃ = 30 cm` (PHY12LH ch09 p019): the first row's word is a
+    block of its own, so the row opened under it. Each row starts where the book starts it."""
+    m = _plain_re.fullmatch(r"\s*\\begin\{aligned\}(.*)\\end\{aligned\}\s*", n.get("latex") or "", _plain_re.S)
+    if not m or "\\begin" in m.group(1):
+        return
+    tex = [t.split("&") for t in _plain_re.split(r"\\\\(?:\[[^\]]*\])?", m.group(1))]
+    word = _plain_re.compile(r"\s*(\\text\{[^{}]*[\u0900-\u097f][^{}]*\})\s*(?:\\q?quad)?\s*")
+    if len(tex) != len(rows) or any(len(t) != 2 for t in tex) or not all(not t[0].strip() or word.fullmatch(t[0]) for t in tex):
+        return
+    if tex[0][0].strip() or not any(t[0].strip() for t in tex):
+        return
+    x0, _y0, x1, _y1 = _box_px(n["boxes"][0]["bbox"], page.rect)
+    spans = [s for l in _pdf_lines(page, (x0 - 60, rows[0] - 16, x1 + 1, rows[-1] + 16)) for s in l["spans"]
+             if s.get("origin") and s["text"].strip()]
+    out, left = [], []
+    for (a, b), y in zip(tex, rows):
+        near = [s for s in spans if abs((s["bbox"][1] + s["bbox"][3]) / 2 - (y - 3)) < 11]
+        hin = [s for s in near if _plain_re.search("[\u0900-\u097f]", s["text"]) and abs(s["origin"][1] - y) < 4]
+        if not hin:
+            return
+        own = [s["bbox"][0] for s in near if s["bbox"][0] >= hin[0]["bbox"][2] - 1 and s not in hin
+               and (abs(s["origin"][1] - y) < 3 or "frac" in b)]
+        if not own:
+            return
+        out.append((a, b, min(own)))
+        left.append(hin[0]["bbox"][0])
+    lo = min(left[i] for i, t in enumerate(tex) if t[0].strip())
+    if any(not 0 <= x - lo < 120 for _a, _b, x in out):
+        return
+    n["latex"] = "\\begin{array}{l}" + "\\\\".join(
+        ("\\rlap{" + word.fullmatch(a).group(1) + "}" if a.strip() else "")
+        + "\\hspace{%.2fem}" % ((x - lo) / size) + b.strip().replace("\\frac", "\\dfrac") for a, b, x in out) + "\\end{array}"
+    n["boxes"][0]["bbox"][0] = round(lo / page.rect.width, 4)
+
+
+def _row_starts(n, page, rel, rows, size):
+    """A FORMULA'S LATER ROW STARTS WHERE THE BOOK STARTS IT: `I = √i² = ... / = 0.707 I_m` stands
+    under the second sign (PHY12LH ch07 p004), `X_C = ... / = 1/...` left of the first (p016).
+    Only a plain two-column display whose every row is measured is moved."""
+    m = _plain_re.fullmatch(r"\s*\\begin\{aligned\}(.*)\\end\{aligned\}\s*", n.get("latex") or "", _plain_re.S)
+    if not m or "\\begin" in m.group(1) or "\\hspace" in m.group(1) or "\\substack" in m.group(1):
+        return
+    tex = _plain_re.split(r"\\\\(?:\[[^\]]*\])?", m.group(1))
+    if len(tex) < 2 or len(tex) != len(rows) or any(t.count("&") != 1 for t in tex):
+        return
+    if not all(_plain_re.match(r"\s*(?:=|\\approx)", t.split("&")[1]) for t in tex) or not tex[0].split("&")[0].strip():
+        return
+    if any(t.split("&")[0].strip() for t in tex[1:]):
+        return
+    xs = [min(r[1] for r in rel if abs(r[0] - y) <= 5) for y in rows]
+    x0, _y0, x1, _y1 = _box_px(n["boxes"][0]["bbox"], page.rect)
+    spans = [s for l in _pdf_lines(page, (x0 - 2, rows[0] - 30, x1 + 1, rows[-1] + 24)) for s in l["spans"]
+             if s.get("origin") and s["text"].strip() and x0 - 2 <= s["bbox"][0]]
+    # (each later row must start with its own sign)
+    for y, x in list(zip(rows, xs))[1:]:
+        if any(abs(s["origin"][1] - y) < 3 and s["bbox"][2] < x - 1 for s in spans):
+            return
+    lead = [s["bbox"][0] for s in spans if abs(s["origin"][1] - rows[0]) < 3 and s["bbox"][0] < xs[0] - 1]
+    off = [x - xs[0] for x in xs]
+    if not lead or max(abs(v) for v in off[1:]) < 6 or max(abs(v) for v in off[1:]) > 200:
+        return
+    out = []
+    for t, v in zip(tex, off):
+        a, b = t.split("&")
+        out.append(a + "&" + ("\\hspace{%.2fem}" % (v / size) if abs(v) >= 3 else "") + b)
+    shift = min(lead) - min(min(lead), min(xs[1:]))
+    if shift > 3:
+        out[0] = "\\hspace{%.2fem}" % (shift / size) + out[0]
+    n["latex"] = "\\begin{aligned}" + "\\\\".join(out) + "\\end{aligned}"
+
+
+# Latin words, a lettered subscript (`Eᵢ`), a raised `ᵗʰ`, and one Greek letter at a time
+_LATIN_WORD = _plain_re.compile(r"[A-Za-z]+|[ₐₑₒₓₕₖₗₘₙₚₛₜᵢᵣᵤᵥⱼ]+|[ᵃ-ᵛʰʲˡʳˢʷʸⁿⁱ]+|[\u0370-\u03ff]")
+# The Symbol face's own widths. NCERT slants a Greek variable by shearing the upright face, so no
+# flag says it is italic; a sheared letter's box is wider than its width by a fifth of its height.
+_GREEK_W = dict(α=.631, β=.549, γ=.411, δ=.494, ε=.439, ζ=.494, η=.603, θ=.521, λ=.549, μ=.576,
+                ν=.521, π=.549, ρ=.549, σ=.603, τ=.439, φ=.521, χ=.549, ψ=.686, ω=.686,
+                Φ=.763, Σ=.592, Δ=.612, Ω=.768, Λ=.686, Ψ=.795)
+_GREEK_CACHE = {}
+
+
+_FAKE_BOLD = {}
+
+
+def _overprints(page):
+    """[(letter, x, y)] of the letters the book made bold by printing them over and over in one
+    place, `τττττ` (PHY12LH ch04 p021): no face says so."""
+    key = (page.parent.name, page.number)
+    if key not in _FAKE_BOLD:
+        at = collections.defaultdict(list)
+        for t in page.get_texttrace():
+            for c in t["chars"]:
+                u = chr(c[0])
+                if u.isascii() and u.isalpha() or "\u0370" <= u <= "\u03ff":
+                    b = c[3]
+                    at[u].append(((b[0] + b[2]) / 2, (b[1] + b[3]) / 2))
+        got = []
+        for u, ps in at.items():
+            left = sorted(ps)
+            while left:
+                p = left.pop(0)
+                near = [q for q in left if abs(q[0] - p[0]) < 1.3 and abs(q[1] - p[1]) < 1.3]
+                if len(near) >= 2:
+                    got.append((u, p[0], p[1]))
+                left = [q for q in left if q not in near]
+        _FAKE_BOLD[key] = got
+    return _FAKE_BOLD[key]
+
+
+def _greek_slants(page):
+    """[(letter, x centre, y centre, slanted)] for every Greek letter of a page."""
+    key = (page.parent.name, page.number)
+    if key not in _GREEK_CACHE:
+        got = []
+        for b in page.get_text("rawdict")["blocks"]:
+            for ln in b.get("lines", []):
+                for s in ln["spans"]:
+                    ital = _is_italic(s)
+                    for c in s["chars"]:
+                        g_ = c["c"].replace("\u00b5", "\u03bc")          # (the micro sign is a mu)
+                        if "\u0370" <= g_ <= "\u03ff":
+                            x0, y0, x1, y1 = c["bbox"]
+                            wide = (x1 - x0) / max(s["size"], 1) - _GREEK_W.get(g_, 9)
+                            got.append((g_, (x0 + x1) / 2, (y0 + y1) / 2,
+                                        ital or ("Symbol" in s["font"] and wide > 0.12)))
+        _GREEK_CACHE[key] = got
+    return _GREEK_CACHE[key]
+_MATH_RUN = _plain_re.compile(r"\$[^$]+\$")
 
 
 def _table_italics(n, page):
@@ -6376,6 +9086,1285 @@ def _table_scripts(n, page):
     return changed
 
 
+_PAGE_ROWS = {}
+
+
+def _page_rows(page):
+    """A page's printed rows, top to bottom: each a list of (bbox, text) pieces, left to right."""
+    key = (page.parent.name, page.number)
+    if key not in _PAGE_ROWS:
+        got = []
+        for b in page.get_text("dict")["blocks"]:
+            for ln in b.get("lines", []):
+                t = "".join(s["text"] for s in ln["spans"])
+                if t.strip() and ln["dir"][0] > 0.99:
+                    got.append((list(ln["bbox"]), t.strip()))
+        rows = []
+        for bb, t in sorted(got, key=lambda p: -(p[0][3] - p[0][1])):      # tall pieces first
+            for r in rows:
+                q = r[0][0]
+                if min(bb[3], q[3]) - max(bb[1], q[1]) > 0.55 * (bb[3] - bb[1]):
+                    r.append((bb, t))
+                    break
+            else:
+                rows.append([(bb, t)])
+        for r in rows:
+            r.sort(key=lambda p: p[0][0])
+        rows.sort(key=lambda r: min(p[0][1] for p in r))
+        _PAGE_ROWS[key] = rows
+    return _PAGE_ROWS[key]
+
+
+def _geom_by_text(page, body, box, least=2):
+    """A block's printed lines found BY ITS WORDS, where its box did not hold them all.
+
+    PHY12LH ch11 p013's Example 11.3 sets `हल`, `(a) इलेक्ट्रॉन के लिए` and two rows of data; the
+    layer had them in three blocks, the block's box held two of the four rows, and they were run
+    together in small type. Read down the page from near the box, each row (or the part of it in
+    one column) must be the body's next letters; the block is taken only whole.
+    Returns (line_geom, union box in points) or (None, None)."""
+    import difflib
+
+    def lets(t):
+        return re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", (t or "").replace("\u02c6", "")))
+    idx, L = [], ""
+    for i, ch in enumerate(body):
+        k = lets(ch)
+        L += k
+        idx += [i] * len(k)
+    if len(L) < 8 or "$" in body:
+        return None, None
+    W, H = page.rect.width, page.rect.height
+    a = _box_px(box, page.rect)
+    rows = _page_rows(page)
+
+    def take(row, pos):
+        """(letters taken, box) of the part of `row` that prints the body's letters from `pos`."""
+        best = None
+        for i in range(len(row)):
+            got, bb = "", None
+            for j in range(i, len(row)):
+                if j > i and row[j][0][0] - row[j - 1][0][2] > 45:
+                    break
+                got += lets(row[j][1])
+                q = row[j][0]
+                bb = list(q) if bb is None else [min(bb[0], q[0]), min(bb[1], q[1]), max(bb[2], q[2]), max(bb[3], q[3])]
+                want = L[pos:pos + len(got)]
+                if not got or len(want) < len(got) - 1:
+                    continue
+                m = None if got == want else difflib.SequenceMatcher(None, got, want, autojunk=False)
+                if m is None or (len(got) >= 8 and m.ratio() > 0.9):
+                    # (the letters it shares, less those that are not the body's: ch09 p023's `से
+                    # प्रतिबिंब ...` took the `v/u` of the formula before it into its row)
+                    hit = len(got) if m is None else 2 * sum(x.size for x in m.get_matching_blocks()) - len(got)
+                    if best is None or hit > best[2]:
+                        best = (len(got), bb, hit)
+        return best
+    for s in range(len(rows)):
+        y = rows[s][0][0][1]
+        if y < a[1] - 45 or y > a[3] + 10:
+            continue
+        first = take(rows[s], 0)
+        if not first:
+            continue
+        pos, boxes, last, miss = 0, [], None, 0
+        for row in rows[s:]:
+            t = take(row, pos)
+            if t and (last is None or (t[1][1] - last[3] < 22 and t[1][0] < last[2] and t[1][2] > last[0])):
+                boxes.append((pos, t[1]))
+                pos, last, miss = pos + t[0], t[1], 0
+                if pos >= len(L) - 1:
+                    break
+            elif last is not None and row[0][0][1] - last[3] > 22:
+                break
+        if pos < len(L) - 2 or len(boxes) < least:
+            continue
+        geom = []
+        for k, (p, bb) in enumerate(boxes):
+            f = 0 if k == 0 else idx[min(p, len(idx) - 1)]
+            while f > 0 and not body[f - 1].isspace() and not re.match(r"[\w\u0900-\u097f,;:.)\]}?!%–—-]", body[f - 1]):
+                f -= 1                              # an opening bracket or sign goes with its word
+            geom.append({"from": f, "row": k, "solo": True, "hyphen": False,
+                         "bbox": [round(bb[0] / W, 4), round(bb[1] / H, 4), round(bb[2] / W, 4), round(bb[3] / H, 4)]})
+        if any(y_["from"] <= x_["from"] for x_, y_ in zip(geom, geom[1:])):
+            continue
+        u = [min(b[1][0] for b in boxes), min(b[1][1] for b in boxes),
+             max(b[1][2] for b in boxes), max(b[1][3] for b in boxes)]
+        return geom, u
+    return None, None
+
+
+_LABEL = _plain_re.compile(r"(?:हल|\(?[ivx]{1,4}\)|\(?[a-h]\)|\d{1,2}\.\d{1,2}|\d{1,2}\.|•)(?=\s)")
+
+
+def _label_gaps(doc, pdf, pf_index):
+    """How far after its label `(a)`, `(ii)`, `11.2` the book starts a line's words (`hang`, a share
+    of the page's width). Guessed from the turnover lines, a one-line part had none and its words
+    stood against the label (PHY12LH ch11 p011's `(b) यदि स्रोत ...`)."""
+    def rows_of(o, pf):
+        body = o.get("body") or ""
+        for k in ("line_geom", "q_line_geom"):
+            # (a question's rows index its number, its stem and its parts in one run)
+            full = body if k == "line_geom" else " ".join(
+                [str(o.get("number") or ""), body] + [p.get("body") or "" for p in o.get("parts") or []])
+            for g in o.get(k) or []:
+                yield full, g, pf
+        for gs, bx in zip(o.get("frag_line_geom") or [], o.get("boxes") or []):
+            for g in gs or []:
+                yield body, g, bx.get("page_file") or pf
+    for n in _walk_nodes(doc["tree"]):
+        bx = (n.get("boxes") or [{}])[0].get("bbox")
+        # the opener's words, each printed row at its own box (`तरंगें` under `वैद्युतचुंबकीय`)
+        if n.get("kind") == "chapter_title" and bx and n.get("page_file") in pf_index:
+            page = pdf[pf_index[n["page_file"]]]
+            W, H = page.rect.width, page.rect.height
+            rows = [("".join(s["text"] for s in ln["spans"]).strip(), ln["bbox"], ln["spans"][0]["size"], _is_bold(ln["spans"][0]))
+                    for bl in page.get_text("dict")["blocks"] for ln in bl.get("lines", []) if ln["spans"]
+                    and bx[1] * H - 3 <= (ln["bbox"][1] + ln["bbox"][3]) / 2 <= bx[3] * H + 3
+                    and bx[0] * W - 5 <= ln["bbox"][0] <= bx[2] * W and ln["spans"][0]["size"] > 20]
+            rows.sort(key=lambda r: r[1][1])
+            n["title_rows"] = [{"text": t, "size_pt": round(z, 1), "bbox": [round(b[0] / W, 4), round(b[1] / H, 4),
+                                round(b[2] / W, 4), round(b[3] / H, 4)], "b": h_} for t, b, z, h_ in rows if t]
+        # a heading's number and its words are each as heavy as their face (ch08: `8.1 भूमिका` is
+        # light through, `8.4.4` light before bold words)
+        if n.get("kind") == "section" and n.get("number") and bx and n.get("page_file") in pf_index:
+            page = pdf[pf_index[n["page_file"]]]
+            sp = [s for bl in page.get_text("dict", clip=_box_px(bx, page.rect))["blocks"] for ln in bl.get("lines", [])
+                  for s in ln["spans"] if s["text"].strip()]
+            no = [s for s in sp if s["text"].strip().startswith(str(n["number"]))]
+            wd = [s for s in sp if _plain_re.search("[\u0900-\u097f]", s["text"])]
+            if no:
+                # (`Bookman,Bold` is the light outline under a bold name: ch08 p001's `8.1`)
+                n["num_light"] = not _is_bold(no[0])
+                # (`Bookman,Bold` is a face between the light and the demi-bold)
+                if "Bookman,Bold" in (no[0].get("font") or ""):
+                    n["num_mid"] = True
+            if wd:
+                n["title_light"] = not any(_is_bold(s) for s in wd)
+                # (ch04's 4.2, 4.2.1, 4.7 came with no type, in a box lower than their letters)
+                if not n.get("print_size_pt") and (n.get("line_count") or 1) == 1:
+                    n["print_size_pt"], n["print_font"] = round(max(s["size"] for s in wd), 1), wd[0]["font"]
+                    ys = [(s["bbox"][1], s["bbox"][3]) for s in wd + no]
+                    H = page.rect.height
+                    if (bx[3] - bx[1]) * H < 1.25 * n["print_size_pt"] and max(y[1] for y in ys) - min(y[0] for y in ys) < 30:
+                        bx[1], bx[3] = round(min(y[0] for y in ys) / H, 4), round(max(y[1] for y in ys) / H, 4)
+        if n.get("kind") == "section" and n.get("number") and bx and n.get("page_file") in pf_index:
+            page = pdf[pf_index[n["page_file"]]]
+            W, H = page.rect.width, page.rect.height
+            ws = sorted(w for w in page.get_text("words") if bx[1] * H - 2 <= (w[1] + w[3]) / 2 <= bx[1] * H + 20
+                        and bx[0] * W - 3 <= w[0] <= bx[2] * W)
+            at = next((i for i, w in enumerate(ws) if w[4].strip() == str(n["number"])), None)
+            if at is not None and at + 1 < len(ws) and 20 < ws[at + 1][0] - ws[at][0] < 80:
+                n["title_hang_pt"] = round(ws[at + 1][0] - ws[at][0], 1)
+                low = [w for w in page.get_text("words") if ws[at][3] - 2 <= (w[1] + w[3]) / 2 <= bx[3] * H + 1
+                       and bx[0] * W - 3 <= w[0] <= bx[2] * W and w[1] > ws[at][1] + 10]
+                if low and abs(min(w[0] for w in low) - ws[at][0]) < 4:
+                    n["title_flush"] = True
+        if ((n.get("kind") == "para" or n.get("kind") == "box" and not n.get("rotated")
+             and (n.get("line_count") or 1) <= 2 or n.get("kind") == "list" and len(n.get("items") or []) == 1)
+                and not n.get("print_size_pt") and not n.get("latex") and bx
+                and n.get("page_file") in pf_index):
+            page, cnt = pdf[pf_index[n["page_file"]]], collections.Counter()
+            for l in _pdf_lines(page, _box_px(bx, page.rect)):
+                for s in l["spans"]:
+                    cnt[(round(s["size"], 1), s["font"])] += len(_plain_re.findall("[\u0900-\u097f]", s["text"]))
+            if cnt and cnt.most_common(1)[0][1] > 1:
+                n["print_size_pt"], n["print_font"] = cnt.most_common(1)[0][0]
+        # (a question's options whose printed rows its block did not hold: ch14's 14.3)
+        qg, ps = n.get("q_line_geom") or [], n.get("parts") or []
+        if (n.get("kind") == "question" and qg and len(ps) > 1 and n.get("page_file") in pf_index
+                and all(isinstance(g.get("from"), int) for g in qg)):
+            page = pdf[pf_index[n["page_file"]]]
+            W, H = page.rect.width, page.rect.height
+            at_, got, low = len(" ".join([str(n.get("number") or ""), n.get("body") or ""])) + 1, [], qg[-1]["bbox"][3] * H
+            if qg[-1]["from"] < at_:
+                rows_ = sorted((ln["bbox"], "".join(s["text"] for s in ln["spans"]).strip())
+                               for bl in page.get_text("dict")["blocks"] for ln in bl.get("lines", []))
+                rows_.sort(key=lambda r: r[0][1])
+                for p in ps:
+                    lab = (_PART_LEAD.match(p.get("body") or "") or [""])[0].strip()
+                    hit = next((b for b, t in rows_ if lab and t.startswith(lab) and -3 < b[1] - low < 40
+                                and b[0] >= bx[0] * W - 3), None)
+                    if not hit:
+                        break
+                    got.append({"from": at_, "row": qg[-1].get("row", 0) + len(got) + 1, "solo": True, "hyphen": False,
+                                "bbox": [round(hit[0] / W, 4), round(hit[1] / H, 4), round(hit[2] / W, 4), round(hit[3] / H, 4)]})
+                    at_, low = at_ + len(p.get("body") or "") + 1, hit[3]
+                if len(got) == len(ps):
+                    r_ = qg[-1]["bbox"]          # (its blanks run on to the edge)
+                    end = [c["bbox"][2] for bl in page.get_text("rawdict")["blocks"] for ln in bl.get("lines", [])
+                           for s in ln["spans"] for c in s["chars"] if c["c"].strip()
+                           and r_[1] * H < (c["bbox"][1] + c["bbox"][3]) / 2 < r_[3] * H
+                           and r_[0] * W - 2 <= c["bbox"][0] <= r_[2] * W]
+                    if end and max(end) < r_[2] * W - 8:
+                        r_[2] = round(max(end) / W, 4)
+                    qg.extend(got)
+                    bx[3] = max(bx[3], got[-1]["bbox"][3])
+        # (a bullet and the words beside it, two pieces of one row, are one line: ch14 p002)
+        for o in [n] + list(n.get("items") or []):
+            lg, t_ = o.get("line_geom") or [], o.get("body") or ""
+            for i in range(len(lg) - 1, 0, -1):
+                a_, b_ = lg[i - 1], lg[i]
+                if (isinstance(a_.get("from"), int) and isinstance(b_.get("from"), int)
+                        and t_[a_["from"]:b_["from"]].strip() == "•" and a_.get("row") == b_.get("row")
+                        and 0.01 < b_["bbox"][0] - a_["bbox"][0] < 0.08):
+                    a_["hang"] = round(b_["bbox"][0] - a_["bbox"][0], 4)
+                    a_["bbox"] = [a_["bbox"][0], b_["bbox"][1], b_["bbox"][2], b_["bbox"][3]]
+                    a_["solo"] = True
+                    del lg[i]
+        for o in [n] + list(n.get("items") or []) + list(n.get("parts") or []):
+            # (a bold `(i)` is bold with its brackets: ch14 p002)
+            for mk in o.get("marks") or []:
+                t_ = o.get("body") or ""
+                if mk.get("b") and mk["from"] == 1 and t_[:1] == "(" and t_[mk["to"]:mk["to"] + 1] == ")":
+                    mk["from"], mk["to"] = 0, mk["to"] + 1
+                    o["body_md"] = (o.get("body_md") or "").replace(f"(**{t_[1:mk['to'] - 1]}**)", f"**{t_[:mk['to']]}**", 1)
+        for o in [n] + list(n.get("items") or []) + [p for p in n.get("parts") or [] if p.get("line_geom")]:
+            for body, g, pf in rows_of(o, o.get("page_file") or n.get("page_file")):
+                f = g.get("from")
+                # (a bracket opens the line its words stand on: ch14 p005's `(E_g < 3 eV)`)
+                if isinstance(f, int) and 2 < f <= len(body) and body[:f].rstrip()[-1:] in ("(", "["):
+                    f = g["from"] = len(body[:f].rstrip()) - 1
+                if isinstance(f, int) and 0 < f < len(body) and body[f - 1].isdigit() and body[f].isdigit() and pf in pf_index:
+                    page = pdf[pf_index[pf]]
+                    b_ = g["bbox"]
+                    ws_ = sorted(w for w in page.get_text("words") if b_[1] * page.rect.height + 2 <= (w[1] + w[3]) / 2
+                                 <= b_[3] * page.rect.height - 2 and b_[0] * page.rect.width - 3 <= w[0] <= b_[2] * page.rect.width)
+                    if ws_ and not ws_[0][4][:1].isdigit():
+                        while f < len(body) and (body[f].isdigit() or body[f] == " "):
+                            f += 1
+                        g["from"] = f
+                m = _LABEL.match(body[f:].lstrip()) if isinstance(f, int) else None
+                if not m or pf not in pf_index:
+                    continue
+                page = pdf[pf_index[pf]]
+                W, H = page.rect.width, page.rect.height
+                b = g["bbox"]
+                ws = sorted(w for w in page.get_text("words")
+                            if b[1] * H - 2 <= (w[1] + w[3]) / 2 <= b[3] * H + 2
+                            and b[0] * W - 3 <= w[0] <= b[2] * W)
+                if len(ws) > 1 and ws[0][4].strip() == m.group() and 3 < ws[1][0] - ws[0][0] < 60:
+                    g["hang"] = round((ws[1][0] - ws[0][0]) / W, 4)
+
+
+def _join_turnovers(doc, pdf, pf_index):
+    """`(a) जब एकवर्णीय ... तब` and its second line, two pieces of one A2 block that the layer
+    held apart, are one paragraph of two printed lines (PHY12LH ch10 p008, Example 10.1)."""
+    def fit(ns):
+        i = 0
+        while i < len(ns):
+            fit(ns[i].get("children") or [])
+            a, b = ns[i], ns[i + 1] if i + 1 < len(ns) else {}
+            ok = (a.get("kind") == "para" == b.get("kind") and a.get("a2_block_n") is not None
+                  and a.get("a2_block_n") == b.get("a2_block_n") and a.get("page_file") == b.get("page_file")
+                  and not a.get("latex") and not b.get("latex") and not a.get("children") and not b.get("children")
+                  and len(a.get("boxes") or []) == 1 == len(b.get("boxes") or [])
+                  and _plain_re.match(r"\([a-h]\)\s", a.get("body") or "")
+                  and not _LABEL.match((b.get("body") or "").lstrip()))
+            if ok:
+                p, q = a["boxes"][0]["bbox"], b["boxes"][0]["bbox"]
+                ok = 0.015 < q[0] - p[0] < 0.06 and 0 <= q[1] - p[3] + 0.004 < 0.012
+            if not ok:
+                i += 1
+                continue
+            one = lambda n, f: n.get("line_geom") or [{"from": 0, "row": 0, "solo": True, "hyphen": False,
+                                                       "bbox": list(n["boxes"][0]["bbox"])}]
+            ga, gb = one(a, 0), one(b, 0)
+            if a.get("page_file") in pf_index:          # (a row ends where its last word does)
+                page = pdf[pf_index[a["page_file"]]]
+                for g in ga + gb:
+                    v = _box_px(g["bbox"], page.rect)
+                    r = [w[2] for w in page.get_text("words") if v[1] <= (w[1] + w[3]) / 2 <= v[3]
+                         and v[0] - 3 <= w[0] and w[2] <= v[2] + 3]
+                    if r:
+                        g["bbox"] = list(g["bbox"][:2]) + [round(max(r) / page.rect.width, 4), g["bbox"][3]]
+            at = len(a["body"]) + 1
+            a["line_geom"] = ga + [dict(g, **{"from": g["from"] + at, "row": len(ga) + k}) for k, g in enumerate(gb)]
+            a["line_count"] = len(a["line_geom"])
+            a["body"] += " " + b["body"]
+            a["marks"] = (a.get("marks") or []) + [dict(m, **{"from": m["from"] + at, "to": m["to"] + at})
+                                                   for m in b.get("marks") or []]
+            a["body_md"] = ct.to_body_md(a["body"], a["marks"])
+            a["boxes"][0]["bbox"] = [min(p[0], q[0]), p[1], max(p[2], q[2]), q[3]]
+            sa = a.get("sentences") or []
+            sb = [dict(s, **{"from": s["from"] + at, "to": s["to"] + at}) for s in b.get("sentences") or []]
+            if sa and sb and a["body"][at - 2] not in "।?!.":
+                sa[-1]["to"] = sb.pop(0)["to"]
+            a["sentences"] = [dict(s, n=k + 1) for k, s in enumerate(sa + sb)]
+            a.pop("line_starts", None)
+            ns.pop(i + 1)
+    fit(doc["tree"])
+
+
+def _web_badges(doc, pdf, pf_index, cdir):
+    """The round blue `e` behind the margin's web address is a drawing of two curved shapes. Its
+    paths were kept as a panel and drawn as a plain blue square (PHY12LH ch11 p013); it becomes
+    the page's own artwork, drawn from the same paths."""
+    for pg in doc.get("pages") or []:
+        pf = pg.get("page_file")
+        if pf not in pf_index:
+            continue
+        page = pdf[pf_index[pf]]
+        W, H = page.rect.width, page.rect.height
+        parts = [d for d in page.get_drawings()
+                 if d.get("fill") and abs(d["fill"][0] - .451) < .02 and abs(d["fill"][1] - .756) < .02
+                 and abs(d["fill"][2] - .883) < .02 and d["rect"].width < 40 and d["rect"].height < 60
+                 and sum(i[0] == "c" for i in d["items"]) >= 4]
+        done = []
+        for d in parts:
+            if any(d is x for x in done):
+                continue
+            mates = [x for x in parts if x["rect"].intersects(d["rect"])]
+            done += mates
+            box = pymupdf_rect_union([x["rect"] for x in mates])
+            path = []
+            for x in mates:
+                at = None
+                path.append("")
+                for it in x["items"]:
+                    if it[0] not in ("l", "c"):
+                        continue
+                    if at is None or abs(it[1].x - at.x) + abs(it[1].y - at.y) > .05:
+                        path[-1] += f"M{it[1].x:.2f} {it[1].y:.2f}"
+                    path[-1] += (f"L{it[2].x:.2f} {it[2].y:.2f}" if it[0] == "l" else
+                             "C" + " ".join(f"{q.x:.2f} {q.y:.2f}" for q in it[2:5]))
+                    at = it[-1]
+            name = f"figures/i{pf}_web{len(done)}.svg"
+            os.makedirs(os.path.join(cdir, "figures"), exist_ok=True)
+            # (`भौतिकी` printed across the badge, ch05 p014: the two are one picture)
+            over = [pymupdf_rect(ln["bbox"]) for bl in page.get_text("dict")["blocks"] for ln in bl.get("lines", [])
+                    if "".join(s["text"] for s in ln["spans"]).strip() and ln["bbox"][2] - ln["bbox"][0] < 60
+                    and box[0] < (ln["bbox"][0] + ln["bbox"][2]) / 2 < box[2]
+                    and box[1] < (ln["bbox"][1] + ln["bbox"][3]) / 2 < box[3]]
+            if over:
+                box = list(pymupdf_rect_union([pymupdf_rect(box)] + over))
+                # (not the first letters of the sideways title under it: ch03 p019)
+                for bl in page.get_text("dict")["blocks"]:
+                    for ln in bl.get("lines", []):
+                        r_ = ln["bbox"]
+                        if (abs(ln["dir"][0]) < .5 and min(r_[2], box[2]) - max(r_[0], box[0]) > 3
+                                and (box[1] + box[3]) / 2 < r_[1] < box[3]):
+                            box[3] = r_[1] - .3
+                name = name[:-3] + "png"
+                page.get_pixmap(clip=pymupdf_rect(box), dpi=400).save(os.path.join(cdir, name))
+
+                def _off(ns):
+                    for n_ in list(ns):
+                        q = (n_.get("boxes") or [{}])[0].get("bbox")
+                        if (q and n_.get("page_file") == pf and (n_.get("body") or "").strip() == "भौतिकी"
+                                and box[0] < (q[0] + q[2]) / 2 * W < box[2] and box[1] < (q[1] + q[3]) / 2 * H < box[3]):
+                            ns.remove(n_)
+                        else:
+                            _off(n_.get("children") or [])
+                _off(doc["tree"])
+            else:
+              with open(os.path.join(cdir, name), "w", encoding="utf-8", newline="") as fh:
+                fh.write(f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{box[0]:.2f} {box[1]:.2f} '
+                         f'{box[2] - box[0]:.2f} {box[3] - box[1]:.2f}">'
+                         + "".join(f'<path fill="#73c1e1" fill-rule="evenodd" d="{q}"/>' for q in path)
+                         + '</svg>')
+            bb = [round(box[0] / W, 4), round(box[1] / H, 4), round(box[2] / W, 4), round(box[3] / H, 4)]
+            hit = [c for c in pg.get("decor") or [] if c.get("bbox") and c.get("fill") == "#73c1e1"
+                   and bb[0] - .01 <= c["bbox"][0] and c["bbox"][2] <= bb[2] + .01
+                   and bb[1] - .01 <= c["bbox"][1] and c["bbox"][3] <= bb[3] + .01]
+            pg["decor"] = [c for c in pg.get("decor") or [] if not any(c is h for h in hit)]
+            pg["art"] = [a for a in pg.get("art") or [] if a.get("file") != name] + [
+                {"kind": "web badge", "z": hit[0].get("z") if hit else None, "file": name, "bbox": bb}]
+
+
+def pymupdf_rect(b):
+    import pymupdf
+    return pymupdf.Rect(*b)
+
+
+def pymupdf_rect_union(rects):
+    return [min(r.x0 for r in rects), min(r.y0 for r in rects),
+            max(r.x1 for r in rects), max(r.y1 for r in rects)]
+
+
+def _crops_without_panels(doc, cdir):
+    """A crop that reaches over a side bar of the page carries the bar's end and its label, drawn
+    again beside the live ones (PHY12LH ch10 p008's Fig. 10.8 over `उदाहरण 10.1`). That part of the
+    picture is made clear."""
+    from PIL import Image
+    pages = {p.get("page_file"): p for p in doc.get("pages") or []}
+    for n in _walk_nodes(doc["tree"]):
+        ib, src = n.get("image_bbox"), n.get("image_local")
+        if n.get("kind") != "figure" or not ib or not src or not src.endswith(".png"):
+            continue
+        cx, cy = (ib[0] + ib[2]) / 2, (ib[1] + ib[3]) / 2
+        hit = []
+        for dc in (pages.get(n.get("page_file")) or {}).get("decor") or []:
+            b = dc.get("bbox")
+            if (dc.get("kind") != "panel" or not b or not dc.get("fill") or (b[2] - b[0]) * (b[3] - b[1]) < 0.004
+                    or b[0] <= cx <= b[2] and b[1] <= cy <= b[3]):
+                continue
+            o = [max(b[0], ib[0]), max(b[1], ib[1]), min(b[2], ib[2]), min(b[3], ib[3])]
+            whole = (b[0] >= ib[0] and b[1] >= ib[1] and b[2] <= ib[2] and b[3] <= ib[3])
+            if o[2] - o[0] > .003 and o[3] - o[1] > .003 and not whole:
+                hit.append(o)
+        path = os.path.join(cdir, src)
+        if not hit or not os.path.exists(path):
+            continue
+        im = Image.open(path).convert("RGBA")
+        w, h = im.size
+        for o in hit:
+            x0, x1 = (o[0] - ib[0]) / (ib[2] - ib[0]) * w, (o[2] - ib[0]) / (ib[2] - ib[0]) * w
+            y0, y1 = (o[1] - ib[1]) / (ib[3] - ib[1]) * h, (o[3] - ib[1]) / (ib[3] - ib[1]) * h
+            im.paste((255, 255, 255, 0), (max(0, int(x0) - 2), max(0, int(y0) - 2),
+                                          min(w, int(x1) + 3), min(h, int(y1) + 3)))
+        im.save(path)
+
+
+def _labels_and_stars(doc, pdf, pf_index):
+    """`चित्र 10.7` is as heavy as its face (PHY12LH ch10 sets 10.7 and 10.11 light); a footnote's
+    star is cyan and hangs in the margin, its words from one edge (p002, p013)."""
+    for n in _walk_nodes(doc["tree"]):
+        cb = n.get("caption_box") or {}
+        pf = cb.get("page_file") or n.get("page_file")
+        if n.get("kind") == "figure" and cb.get("bbox") and n.get("caption") and pf in pf_index:
+            page = pdf[pf_index[pf]]
+            q = _box_px(cb["bbox"], page.rect)
+            lab = [s["font"] for bl in page.get_text("dict", clip=[q[0] - 2, q[1] - 2, q[2], q[1] + 14])["blocks"]
+                   for ln in bl.get("lines", []) for s in ln["spans"] if s["text"].strip().startswith("चित्र")]
+            if lab and "bold" not in lab[0].lower():
+                n["caption_label_light"] = True
+        if n.get("kind") in ("exercises", "summary", "section") and not n.get("print_size_pt") and n.get("page_file") in pf_index and n.get("boxes"):
+            page = pdf[pf_index[n["page_file"]]]
+            q = _box_px(n["boxes"][0]["bbox"], page.rect)
+            sz = [s["size"] for l in _pdf_lines(page, (q[0] - 4, q[1] - 4, q[2] + 4, q[3] + 4)) for s in l["spans"]
+                  if s["text"].strip() and s["text"].strip() in (n.get("title") or "")]
+            if sz:
+                n["print_size_pt"] = round(max(sz), 1)
+        body = n.get("body") or ""
+        if "*" not in body or n.get("latex") or n.get("page_file") not in pf_index:
+            continue
+        page = pdf[pf_index[n["page_file"]]]
+        W, H = page.rect.width, page.rect.height
+        for o in [n] if body.startswith("**") else []:      # (both stars of `**`: ch01 p007)
+            for m in o.get("marks") or []:
+                if m["from"] == 0 and m["to"] == 1 and m.get("color"):
+                    m["to"] = 2
+        stars = [(s["bbox"], s["color"]) for bl in page.get_text("dict")["blocks"]
+                 for ln in bl.get("lines", []) for s in ln["spans"] if s["text"].strip() == "*"]
+        ink = next((c for _b, c in stars if c not in (0x231f20, 0)), None)
+        for o in [n] + list(n.get("items") or []):          # (a list's, ch04 p013's `नियम*`)
+            if ink is not None and not any(m.get("color") for m in o.get("marks") or []):
+                o["marks"] = sorted((o.get("marks") or []) + [
+                    {"from": m.start(), "to": m.end(), "color": f"#{ink:06x}"}
+                    for m in _plain_re.finditer(r"\*", o.get("body") or "")], key=lambda m: m["from"])
+        if n.get("items"):
+            continue
+        g = (n.get("line_geom") or [None])[0]
+        if body.startswith("* ") and g:
+            b = g["bbox"]
+            st = next((s for s, _c in stars if b[1] * H - 4 <= (s[1] + s[3]) / 2 <= b[3] * H + 2 and s[0] < b[0] * W + 4), None)
+            ws = sorted(w for w in page.get_text("words") if b[1] * H <= (w[1] + w[3]) / 2 <= b[3] * H
+                        and w[0] >= b[0] * W - 3 and w[4].strip("* "))
+            if st and ws and 4 < ws[0][0] - st[0] < 60:
+                g["hang"] = round((ws[0][0] - st[0]) / W, 4)
+                b[0] = round(st[0] / W, 4)
+
+
+def _sideways_weight(doc, pdf, pf_index):
+    """Margin words set sideways are as heavy as their face: read off the picture, PHY12LH ch11
+    p013's light `इलेक्ट्रॉन-सूक्ष्मदर्शी का विकास` was called bold."""
+    for n in _walk_nodes(doc["tree"]):
+        bx = (n.get("boxes") or [{}])[0].get("bbox")
+        if not n.get("rotated") or not bx or n.get("page_file") not in pf_index:
+            continue
+        page = pdf[pf_index[n["page_file"]]]
+        q = _box_px(bx, page.rect)
+        if _plain_re.fullmatch(r"उदाहरण\s*[\d.]+", (n.get("body") or "").strip()):
+            n.pop("rot_lines", None)
+        runs = [(s["font"], c["bbox"]) for bl in page.get_text("rawdict", clip=q)["blocks"]
+                for ln in bl.get("lines", []) if abs(ln["dir"][1]) > .9
+                for s in ln["spans"] for c in s["chars"] if c["c"].strip()
+                and q[0] <= (c["bbox"][0] + c["bbox"][2]) / 2 <= q[2]
+                and q[1] - 1 <= (c["bbox"][1] + c["bbox"][3]) / 2 <= q[3] + 1]
+        fonts = {f for f, _b in runs}
+        for l_ in n.get("rot_lines") or []:
+            lb = _box_px(l_["bbox"], page.rect)
+            sp = [s for bl in page.get_text("dict", clip=lb)["blocks"] for ln in bl.get("lines", [])
+                  if abs(ln["dir"][1]) > .9 for s in ln["spans"] if s["text"].strip()
+                  and lb[0] <= (s["bbox"][0] + s["bbox"][2]) / 2 <= lb[2]]
+            if sp:
+                s = max(sp, key=lambda s: len(s["text"]))
+                l_["ink"], l_["size_pt"] = f"#{s['color']:06x}", round(s["size"] * (9.7 / 12 if "Chanakya" in s["font"] and s["size"] > 11.5 else 1), 1)
+                l_["b"] = "bold" in s["font"].lower()
+        # ...and stand between their first and last letter, not their blanks
+        # (an address in its own blue: ch09 p025)
+        if "http" in (n.get("body") or "") and not n.get("rot_lines"):
+            s = next((s for bl in page.get_text("dict", clip=q)["blocks"] for ln in bl.get("lines", [])
+                      if abs(ln["dir"][1]) > .9 for s in ln["spans"] if "http" in s["text"]), None)
+            if s:
+                n["ink"] = f"#{s['color']:06x}"
+        # A BOX WITH ITS NAME ON A SIDEWAYS TAB: only the tab is sideways (ch04 p003's Lorentz)
+        flat = []
+        if n.get("rot_lines") and n.get("kind") == "box":
+            for bl in page.get_text("dict", clip=(q[0] - 2, q[1] - 2, q[2] + 2, q[3] + 2))["blocks"]:
+                for ln in bl.get("lines", []):
+                    t, b = "".join(s["text"] for s in ln["spans"]), ln["bbox"]
+                    if abs(ln["dir"][0]) > .9 and t.strip() and q[1] - 1 <= (b[1] + b[3]) / 2 <= q[3] + 1:
+                        flat.append((b, ln["spans"]))
+        if len(flat) > 3:
+            flat.sort(key=lambda f: f[0][1])
+            W, H = page.rect.width, page.rect.height
+            right = max(b[2] for b, _s in flat)
+            n["rot_lines"] = [l_ for l_ in n["rot_lines"] if (l_["bbox"][3] - l_["bbox"][1]) * H
+                              > 2 * (l_["bbox"][2] - l_["bbox"][0]) * W]
+            for l_ in n["rot_lines"]:
+                l_["size_pt"] = round((l_.get("size_pt") or 10.4) * 1.18, 1)
+            for b, sp in flat:
+                big = max(sp, key=lambda s: len(s["text"]))
+                n["rot_lines"].append({
+                    "text": "".join(s["text"] for s in sp).strip(), "flat": True, "full": right - b[2] < 4,
+                    "runs": [[s["text"], _is_bold(s)] for s in sp], "ink": f"#{big['color']:06x}",
+                    "size_pt": round(big["size"], 1),
+                    "bbox": [round(b[0] / W, 4), round(b[1] / H, 4), round(b[2] / W, 4), round(b[3] / H, 4)]})
+        if runs and not n.get("rot_lines"):
+            ya, yb = min(b[1] for _f, b in runs), max(b[3] for _f, b in runs)
+            H = page.rect.height
+            if 0.6 * (q[3] - q[1]) < yb - ya:
+                n["boxes"][0]["bbox"] = [bx[0], round(ya / H, 4), bx[2], round(yb / H, 4)]
+        if fonts and not any("bold" in f.lower() or "demi" in f.lower() for f in fonts):
+            n["marks"] = [m for m in n.get("marks") or [] if not m.get("b")]
+            n.pop("print_bold", None)
+            n.pop("terms", None)
+            if "body_md" in n:
+                n["body_md"] = n["body_md"].replace("**", "")
+
+
+def _rows_on_sign(doc, pdf, pf_index):
+    """A printed row that starts with `=` starts with it: ch13 p006's `... kg m\u00b2/s\u00b2` | `= 1.4924 ...`
+    came out with the sign at the end of the row above."""
+    for n in _walk_nodes(doc["tree"]):
+        g, body, pf = n.get("line_geom") or [], n.get("body") or "", n.get("page_file")
+        if n.get("kind") not in ("para", "box", "list") or len(g) < 2 or pf not in pf_index or len(n.get("boxes") or []) != 1:
+            continue
+        chars = None
+        for i in range(1, len(g)):
+            f = g[i].get("from")
+            head = body[:f].rstrip() if isinstance(f, int) else ""
+            if not head.endswith("=") or len(head) - 1 <= g[i - 1]["from"] or body[f:f + 1] == "=":
+                continue
+            page = pdf[pf_index[pf]]
+            W, H = page.rect.width, page.rect.height
+            if chars is None:
+                chars = [(c["bbox"], c["c"]) for bl in page.get_text("rawdict")["blocks"] for ln in bl.get("lines", [])
+                         if ln["dir"][0] > .99 for s in ln["spans"] for c in s["chars"] if c["c"].strip()]
+
+            def row(q):
+                return [t for _x, t in sorted((b[0], t) for b, t in chars if q[1] * H - 1 <= (b[1] + b[3]) / 2 <= q[3] * H + 1
+                                              and q[0] * W - 8 <= b[0] <= q[2] * W + 2)]
+            a, b = row(g[i - 1]["bbox"]), row(g[i]["bbox"])
+            if a and b and a[-1] != "=" and b[0] == "=":
+                g[i]["from"] = len(head) - 1
+
+
+def _rows_past_next(doc):
+    """A question's last row that is the NEXT question's: PHY12LH ch12 p016's 12.5 ends `\u091c\u094d\u091e\u093e\u0924 \u0915\u0940\u091c\u093f\u090f\u0964`
+    on its second row, and its `\u0915\u0940\u091c\u093f\u090f\u0964` was found again as the third row of 12.6."""
+    qs = [n for n in _walk_nodes(doc["tree"]) if n.get("kind") == "question" and n.get("q_line_geom") and n.get("page_file")]
+    for n, m in zip(qs, qs[1:]):
+        g, top = n["q_line_geom"], m["q_line_geom"][0]["bbox"]
+        if n["page_file"] != m["page_file"] or len(n.get("boxes") or []) != 1:
+            continue
+        while (len(g) > 1 and g[-1].get("page_file") in (None, n["page_file"]) and g[-1]["bbox"][1] > top[1] + .004
+               and g[0]["bbox"][1] < top[1] and any(
+                   abs(g[-1]["bbox"][1] - r["bbox"][1]) < .003 and r["bbox"][0] - .01 < g[-1]["bbox"][0] < r["bbox"][2]
+                   for r in m["q_line_geom"])):
+            g.pop()
+            n["boxes"][0]["bbox"][3] = round(max(r["bbox"][3] for r in g), 4)
+
+
+def _last_question_row(doc, pdf, pf_index):
+    """A question's last row at the foot of the page, `क्या है?` (PHY12LH ch09's 9.28), stood outside
+    its measured box and was run into the row above: it is a row of its own."""
+    def lets(t):
+        return _plain_re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t or ""))
+    for n in _walk_nodes(doc["tree"]):
+        g = n.get("q_line_geom") or []
+        pf = n.get("page_file")
+        if n.get("kind") != "question" or len(g) < 2 or pf not in pf_index or n.get("options"):
+            continue
+        page = pdf[pf_index[pf]]
+        W, H = page.rect.width, page.rect.height
+        whole = " ".join([n.get("body") or ""] + [p.get("body") or "" for p in n.get("parts") or []])
+        last = g[-1]["bbox"]
+
+        def words(y0, y1):
+            return [c for r in _page_rows(page) for c in r if y0 <= (c[0][1] + c[0][3]) / 2 / H <= y1
+                    and c[0][0] / W >= last[0] - .004 and c[0][2] / W <= max(x["bbox"][2] for x in g) + .01]
+        one = words(last[1], last[3])
+        two = words(last[3], last[3] + 1.2 * (last[3] - last[1]))
+        a, b = lets("".join(t for _q, t in one)), lets("".join(t for _q, t in two))
+        if len(b) < 2 or len(a) < 8 or not lets(whole).endswith(a[-8:] + b):
+            continue
+
+        def back(k):
+            i = len(whole)
+            while k > 0 and i > 0:
+                i -= 1
+                k -= len(lets(whole[i]))
+            return len(whole) - i
+        f = g[-1]["from"] + back(len(a) + len(b)) - back(len(b))
+        q = [min(c[0][0] for c in two) / W, min(c[0][1] for c in two) / H, max(c[0][2] for c in two) / W, max(c[0][3] for c in two) / H]
+        if q[3] > .965 or f <= g[-1]["from"]:
+            continue
+        g.append({"from": f, "row": g[-1]["row"] + 1, "solo": True, "hyphen": False, "bbox": [round(v, 4) for v in q]})
+        n["boxes"][0]["bbox"][3] = round(max(n["boxes"][0]["bbox"][3], q[3]), 4)
+        if n.get("parts"):
+            p = n["parts"][-1]
+            p["line_starts"] = (p.get("line_starts") or []) + [len(p["body"]) - back(len(b))]
+
+
+def _answer_labels(doc, pdf, pf_index, stats):
+    """`हल` ON A LINE OF ITS OWN is a line of its own. A2 reads it into the answer's first line
+    (PHY12LH ch13 p005's `हल ऊर्जा E = ...`) or the join lost it (ch05 p005): every such printed
+    line is a paragraph at its own box, and the text under it opens on its own first word."""
+    def lets(t):
+        return _plain_re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t or ""))
+    lists = {}
+
+    def walk(ns):
+        for n in ns:
+            for b in n.get("boxes") or []:
+                pf = b.get("page_file") or n.get("page_file")
+                if b.get("bbox") and not n.get("rotated"):
+                    lists.setdefault(pf, []).append((b["bbox"], n, ns))
+            walk(n.get("children") or [])
+    walk(doc["tree"])
+    for pf, here in lists.items():
+        if pf not in pf_index:
+            continue
+        page = pdf[pf_index[pf]]
+        W, H = page.rect.width, page.rect.height
+        for row in _page_rows(page):
+            for i, (q, t) in enumerate(row):
+                if lets(t) != lets("हल") or (i + 1 < len(row) and row[i + 1][0][0] - q[2] < 60):
+                    continue
+                cy, x0 = (q[1] + q[3]) / 2 / H, q[0] / W
+                if any(n.get("kind") in ("para", "box") and lets(n.get("body")) == lets("हल")
+                       and abs((b[1] + b[3]) / 2 - cy) < .01 for b, n, _l in here):
+                    continue
+                at = [(b, n, l) for b, n, l in here if b[1] - .004 <= cy <= b[3] + .004 and b[0] - .02 <= x0 <= b[2]]
+                if any("हल" in (n.get("latex") or "") for b, n, l in at):
+                    continue
+                under = sorted([(b, n, l) for b, n, l in here if n.get("kind") in ("para", "box", "list")
+                                and b[3] > cy + .004 and b[0] - .02 <= x0 + .03 and b[2] > x0 + .05], key=lambda v: v[0][1])
+                if not under:
+                    continue
+                # (the block that opens on the word itself, before one that only reaches past it: ch07 p016)
+                b, n, l = next((v for v in under if v[0][1] < cy + .03 and _plain_re.match(r"\s*हल\s", v[1].get("body") or "")), under[0])
+                m = _plain_re.match(r"\s*हल\s*", n.get("body") or "")
+                if m and m.end() < len(n["body"]) and b[1] < cy + .03:
+                    k = m.end()
+                    n["body"] = n["body"][k:]
+                    for key in ("marks",):
+                        if n.get(key):
+                            n[key] = [dict(x, **{"from": max(0, x["from"] - k), "to": x["to"] - k})
+                                      for x in n[key] if x["to"] > k]
+                    n["body_md"] = ct.to_body_md(n["body"], n.get("marks") or [])
+                    if b[1] < q[3] / H - .002:
+                        b[1] = round(q[3] / H + .001, 4)
+                    if len(n.get("boxes") or []) == 1:
+                        for key in ("line_geom", "frag_line_geom", "line_starts"):
+                            n.pop(key, None)
+                    for it in (n.get("items") or [])[:1]:
+                        mi = _plain_re.match(r"\s*हल\s*", it.get("body") or "")
+                        if mi and it.get("body") != n["body"]:
+                            it["body"] = it["body"][mi.end():]
+                            it["marks"] = [dict(x, **{"from": max(0, x["from"] - mi.end()), "to": x["to"] - mi.end()})
+                                           for x in it.get("marks") or [] if x["to"] > mi.end()]
+                            it["body_md"] = ct.to_body_md(it["body"], it["marks"])
+                elif any(_plain_re.search(r"(?:^|\s)हल(?:\s|$)", v.get("body") or "") for _b, v, _l in at):
+                    continue
+                new = {k_: v for k_, v in n.items() if k_ in (
+                    "pages", "page_file", "source", "qa", "column", "ink", "a2_block_n", "belongs", "page_files", "fill")}
+                new.update(kind="para", body="हल", body_md="**हल**", marks=[{"from": 0, "to": 2, "b": True}],
+                           line_count=1, print_size_pt=n.get("print_size_pt") or 9.7, size_rel=n.get("size_rel") or 1.0,
+                           print_font="Walkman-Chanakya905Bold",
+                           boxes=[{"page_file": pf, "page": (n.get("boxes") or [{}])[0].get("page"),
+                                   "bbox": [round(q[0] / W, 4), round(q[1] / H, 4), round(q[2] / W, 4), round(q[3] / H, 4)]}])
+                l.insert(next(j for j, o in enumerate(l) if o is n), new)
+                here.append((new["boxes"][0]["bbox"], new, l))
+                stats["answer_labels"] += 1
+
+
+def _page_ink(page, box, z=4.0):
+    """(box in pt) of the dark ink inside `box`, or None."""
+    import numpy as np
+    import pymupdf
+    r = pymupdf.Rect(*box) & page.rect
+    if r.width < 2 or r.height < 2:
+        return None
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(z, z), clip=r, colorspace=pymupdf.csGRAY)
+    dark = np.frombuffer(pix.samples, np.uint8).reshape(pix.height, pix.stride)[:, :pix.width] < 110
+    if not dark.any() or dark.mean() > 0.35:
+        return None
+    xs, ys = np.flatnonzero(dark.any(axis=0)), np.flatnonzero(dark.any(axis=1))
+    return [float(v) / z for v in (pix.x + xs[0], pix.y + ys[0], pix.x + xs[-1] + 1, pix.y + ys[-1] + 1)]
+
+
+def _greek_letter(name):
+    """`Phi` -> `\u03a6`; any other LaTeX command -> nothing."""
+    try:
+        return unicodedata.lookup("GREEK %s LETTER %s" % ("CAPITAL" if name[0].isupper() else "SMALL",
+                                                          name.upper().replace("VAR", "").replace("LAMBDA", "LAMDA")))
+    except KeyError:
+        return ""
+
+
+def _a2_places(doc, pdf, pf_index, stats):
+    """A HINDI PAGE'S FORMULAS STAND IN THE BOXES THE PAGE READ GAVE THEM, and no block it read is
+    lost. A2 boxes every formula on the picture, 3pt wide of its ink; joined to the layer, whose
+    letters are often part of the formula only, PHY12LH ch04 p014's `B(2\u03c0r) = ...` began at its
+    fraction, ch02 p013's and ch09 p020's lay over the next formula, and ch01 p013's `F\u2081 = F r\u0302\u2081
+    ...` and the fraction inside the line above it were on no page at all."""
+    import glob as _glob
+    cid = f'{doc.get("book_id")}-ch{int(doc["chapter"]["number"]):02d}'
+    hin = lambda t: _plain_re.search("[\u0900-\u097f]", t or "")
+
+    def lets(t):
+        t = _plain_re.sub("[\u0302\u0304\u20d7\u02c6]", "", unicodedata.normalize("NFD", t or ""))
+        return _plain_re.sub(r"[^\w\u0900-\u097f]|_", "", unicodedata.normalize("NFKC", t))
+    here, said = collections.defaultdict(list), collections.defaultdict(str)
+
+    def walk(ns):
+        for n in ns:
+            pfs = {b.get("page_file") for b in n.get("boxes") or []} | {n.get("page_file")} | set(n.get("page_files") or [])
+            t = lets(" ".join([str(n.get("number") or ""), n.get("title") or "", n.get("body") or "", n.get("caption") or "",
+                               json.dumps([n.get(k) for k in ("parts", "items", "table_grid")], ensure_ascii=False)]))
+            for pf in pfs:
+                said[pf] += "|" + t
+            for b in n.get("boxes") or []:
+                if b.get("bbox"):
+                    here[b.get("page_file") or n.get("page_file")].append((b, n, ns))
+            walk(n.get("children") or [])
+    walk(doc["tree"])
+
+    def over(a, b):
+        return max(0, min(a[2], b[2]) - max(a[0], b[0])) * max(0, min(a[3], b[3]) - max(a[1], b[1]))
+    for pf, at in list(here.items()):
+        path = join_agent_text.best_a2_path(cid, int(pf), os.path.join(ROOT, "steps")) if pf in pf_index else None
+        if not path:
+            continue
+        with open(path, encoding="utf-8") as fh:
+            blocks = json.load(fh).get("blocks") or []
+        page = pdf[pf_index[pf]]
+        W, H = page.rect.width, page.rect.height
+        lines = _pdf_lines(page, (0, 0, W, H))
+        prev = None
+        for blk in blocks:
+            own = next(((b, n, ns) for b, n, ns in at if n.get("a2_block_n") == blk.get("n")), None)
+            kind = (blk.get("kind") or "").lower()
+            if kind == "equation" and len(blk.get("bbox") or []) == 4:
+                A = [v * 72 / 200 for v in blk["bbox"]]
+                if own and own[1].get("latex") and not own[1].get("eq_number"):      # (2.5), not read with its formula
+                    un = [(l["bbox"], t) for l in lines for t in ["".join(s["text"] for s in l["spans"]).strip()]
+                          if _plain_re.fullmatch(r"[\[(]\d+\.\d+(?:\s?\([a-z]\))?[\])]", t) and A[0] - 2 < l["bbox"][0] < A[2]
+                          and A[1] < (l["bbox"][1] + l["bbox"][3]) / 2 < A[3] + 2]
+                    if len(un) == 1:
+                        own[1]["eq_number"] = un[0][1]
+                if own and own[1].get("eq_number"):      # (its number under it is not its first letter)
+                    nm = _plain_re.sub(r"\s", "", own[1]["eq_number"])
+                    un = [l["bbox"] for l in lines if _plain_re.sub(r"\s", "", "".join(s["text"] for s in l["spans"])) == nm
+                          and A[1] + .45 * (A[3] - A[1]) < l["bbox"][1] < A[3] and l["bbox"][0] < A[0] + .5 * (A[2] - A[0])]
+                    if un:
+                        A[3] = un[0][1] - .5
+                R = _page_ink(page, A)
+                if own and own[1].get("latex") and len(own[1].get("boxes") or []) == 1 and R and not own[1].get("rotated"):
+                    b, n = own[0], own[1]
+                    q = _box_px(b["bbox"], page.rect)
+                    # (two formulas read as one, the first of them A2's block before: ch02 p029)
+                    if "\\\\" in n["latex"] and A[3] - A[1] < .62 * (q[3] - q[1]):
+                        continue
+                    num = bool(n.get("eq_number"))
+                    tex = _plain_re.sub(r"\\begin\{[a-z]+\}(?:\{[a-z]*\})?|[\s&]", "", n["latex"])
+                    # (a word of the row that is a block of its own stands before it)
+                    left = R[0]
+                    if not tex.startswith("\\text"):
+                        ws = [s["bbox"] for l in lines for s in l["spans"] if hin(s["text"])
+                              and A[1] <= (s["bbox"][1] + s["bbox"][3]) / 2 <= A[3] and s["bbox"][0] < A[0] + .5 * (A[2] - A[0])
+                              and s["bbox"][2] > A[0] + 3 and (not hin(n["latex"]) or s["bbox"][0] < A[0] + 14)]
+                        if ws:
+                            if hin(n["latex"]):
+                                left = None
+                            else:
+                                r = _page_ink(page, [max(w[2] for w in ws) + .5, A[1], A[2], A[3]])
+                                left = r[0] if r else None
+                    cy = (q[1] + q[3]) / 2
+                    if not A[1] - 2 <= cy <= A[3] + 2 or min(q[3], A[3]) - max(q[1], A[1]) < .4 * min(q[3] - q[1], A[3] - A[1]):
+                        q = [R[0] if left is None else left, R[1], max(R[2], q[2]) if num else R[2], R[3]]
+                        stats["a2_rows"] += 1
+                        n["_a2x"] = True
+                    elif left is not None and not (hin(n["latex"]) and "\\\\" in n["latex"]):
+                        if abs(left - q[0]) > 1:
+                            stats["a2_lefts"] += int(abs(left - q[0]) > 8)
+                            q[0] = left
+                            if not num and R[2] > q[2] + 4:
+                                q[2] = R[2]
+                        n["_a2x"] = True
+                    if q[2] - q[0] > 4:
+                        b["bbox"] = [round(q[0] / W, 4), round(q[1] / H, 4), round(q[2] / W, 4), round(q[3] / H, 4)]
+                elif not own and R and prev is not None:
+                    sp = join_agent_text._best_a2s_read(cid, int(pf), blk["n"], os.path.join(ROOT, "steps")) or {}
+                    area = (R[2] - R[0]) * (R[3] - R[1])
+                    if sp.get("latex") and not any(over(R, _box_px(b["bbox"], page.rect)) > .35 * area for b, _n, _l in at):
+                        own = _new_node(prev, page, pf, dict(
+                            body=join_agent_special._flatten_latex(sp["latex"]), latex=sp["latex"], a2_block_n=blk["n"],
+                            layout_source="measured", line_count=1), R)
+                        own[1]["_a2x"] = True
+                        at.append(own)
+                        stats["a2_formulas_kept"] += 1
+            elif kind == "paragraph" and not own and prev is not None and "$" not in (blk.get("text") or ""):
+                t = _plain_re.sub(r"\s+", " ", blk.get("text") or "").strip()
+                w = lets(t)
+                near = "".join(said.get(f"{int(pf) + d:03d}", "") for d in (-1, 0, 1))
+                if len(w) >= 6 and w not in near:
+                    g, u = _geom_by_text(page, t, prev[0]["bbox"], 1)
+                    area = (u[2] - u[0]) * (u[3] - u[1]) if u else 0
+                    if g and not any(over(u, _box_px(b["bbox"], page.rect)) > .35 * area for b, n, _l in at
+                                     if n.get("kind") != "box" or n.get("rotated") or (n.get("body") or "").strip()):
+                        own = _new_node(prev, page, pf, dict(body=t, a2_block_n=blk["n"], line_count=len(g), line_geom=g), u)
+                        at.append(own)
+                        stats["a2_lines_kept"] += 1
+            txt = (blk.get("text") or "").strip()
+            if kind in ("paragraph", "box", "list") and not own and prev is not None and (
+                    1 < len(lets(txt)) < 12 and hin(txt) and "\n" not in txt or _plain_re.fullmatch(r"\((?:[a-h]|[ivx]+)\)", txt)):
+                w, k = lets(txt), blocks.index(blk)
+                nx = next((o for o in blocks[k + 1:k + 2] if (o.get("kind") or "") == "equation" and len(o.get("bbox") or []) == 4), None)
+                if nx:
+                    N = [v * 72 / 200 for v in nx["bbox"]]
+                    hit = [s["bbox"] for l in lines for s in l["spans"] if lets(s["text"]) == w
+                           and N[1] - 2 <= (s["bbox"][1] + s["bbox"][3]) / 2 <= N[3] + 2 and s["bbox"][0] < N[0] + 14]
+                    if len(hit) == 1 and not any(      # (nor a word its formula says: ch09 p019's `\u092f\u093e v\u2083 = 30 cm`)
+                            n.get("latex") and w in [lets(t) for t in _plain_re.findall(r"\\text\{([^{}]*)\}", n["latex"])]
+                            and b["bbox"][1] * H - 2 < (hit[0][1] + hit[0][3]) / 2 < b["bbox"][3] * H + 2 for b, n, _l in at) and not any(
+                            over(hit[0], _box_px(b["bbox"], page.rect)) > .35 * (hit[0][2] - hit[0][0]) * (hit[0][3] - hit[0][1])
+                            and w in lets((n.get("body") or "") + (n.get("caption") or "")) for b, n, _l in at):
+                        own = _new_node(prev, page, pf, dict(body=txt, a2_block_n=blk["n"], line_count=1), hit[0])
+                        own[1]["kind"] = "para"
+                        at.append(own)
+                        stats["a2_lines_kept"] += 1
+            if own and own[1].get("kind") in ("para", "list", "box") and not own[1].get("rotated"):
+                prev = own
+        # THE LAST ROW OF A BLOCK, at the page's foot: ch02 p009's `\u0917\u0924\u093f\u091c \u090a\u0930\u094d\u091c\u093e \u0918\u091f \u091c\u093e\u0924\u0940 \u0939\u0948\u0964`
+        prow = _page_rows(page)
+        for b, n, _ns in at:
+            g = n.get("line_geom") or []
+            if (not g or n.get("latex") or n.get("kind") not in ("para", "list") or n.get("rotated") or len(n.get("boxes") or []) != 1
+                    or (n.get("body") or "").count("$", g[-1]["from"]) % 2):
+                continue
+            q, body = g[-1]["bbox"], n.get("body") or ""
+            tail, cut = body[g[-1]["from"]:], g[-1]["from"]
+            plain = lambda t: lets(_plain_re.sub(
+                r"\$([^$]*)\$", lambda m: _plain_re.sub(r"\\([A-Za-z]+)", lambda k: _greek_letter(k.group(1)),
+                                                      m.group(1)), t))
+            rows_ = [([p for p in r if q[0] * W - 24 < p[0][0] and p[0][2] < q[2] * W + 14]) for r in prow]
+            rows_ = [r for r in rows_ if r]
+            k = next((i for i, r in enumerate(rows_) if abs((r[0][0][1] + r[0][0][3]) / 2 / H - (q[1] + q[3]) / 2) < .006), None)
+            if k is None or k + 1 >= len(rows_):
+                continue
+            t0, t1, w = lets("".join(t for _p, t in rows_[k])), lets("".join(t for _p, t in rows_[k + 1])), plain(tail)
+            y0, y1 = rows_[k + 1][0][0][1], rows_[k + 1][0][0][3]
+            if len(t1) >= 4 and len(w) > len(t0) and w == t0[-len(w) + len(t1):] + t1 and y0 - q[1] * H < 24:
+                j, seen_ = len(tail), ""
+                while j > 0 and len(seen_) < len(t1):
+                    j -= 1
+                    seen_ = plain(tail[j:]) if tail[j:].count("$") % 2 == 0 else ""
+                x0 = min(p[0] for p, _t in rows_[k + 1])
+                g.append({"from": cut + j, "row": len(g), "solo": True, "hyphen": False, "bbox": [
+                    round(x0 / W, 4), round(y0 / H, 4), round(max(p[2] for p, _t in rows_[k + 1]) / W, 4), round(y1 / H, 4)]})
+                n["line_count"] = len(g)
+                b["bbox"][3] = max(b["bbox"][3], round(y1 / H, 4))
+                stats["last_rows"] += 1
+        # (ch01 p013: `\u0907\u0938\u0940\u0932\u093f\u090f, Q \u092a\u0930 \u0915\u0941\u0932 \u092c\u0932` ran under its formula, and so did the words after it)
+        for b, n, _ns in at:
+            tex = n.get("latex") or ""
+            if not n.get("_a2x") or not tex or "\\\\" in tex or n.get("eq_number"):
+                continue
+            q = _box_px(b["bbox"], page.rect)
+            for c, o, _l in at:
+                p = _box_px(c["bbox"], page.rect)
+                if (o.get("kind") != "para" or o.get("latex") or o.get("rotated") or len(o.get("line_geom") or []) > 1
+                        or p[3] - p[1] > 18 or abs((p[1] + p[3]) / 2 - (q[1] + q[3]) / 2) > 6):
+                    continue
+                if p[0] < q[0] < p[2] - 2 < q[2]:
+                    c["bbox"][2] = round((q[0] - 2) / W, 4)
+                elif q[0] - 2 < p[0] < q[2] - 2 and p[2] > q[2] + 10:
+                    w = lets((o.get("body") or "").split()[0]) if (o.get("body") or "").split() else ""
+                    xs = [s["bbox"][0] for l in lines for s in l["spans"] if w and lets(s["text"]).startswith(w)
+                          and abs((s["bbox"][1] + s["bbox"][3]) / 2 - (p[1] + p[3]) / 2) < 5 and s["bbox"][0] > q[2] - 6]
+                    c["bbox"][0] = round((min(xs) if xs else q[2] + 3) / W, 4)
+                else:
+                    continue
+                for g in (o.get("line_geom") or [])[:1]:
+                    g["bbox"][0], g["bbox"][2] = c["bbox"][0], c["bbox"][2]
+                stats["words_beside_formulas"] += 1
+        for b, n, _ns in at:
+            body = n.get("body") or ""
+            if n.get("kind") != "para" or n.get("latex") or "$" not in body or (n.get("line_count") or 1) != 1 or n.get("rotated"):
+                continue
+            q, w = _box_px(b["bbox"], page.rect), lets(body.split()[-1])
+            xs = [s["bbox"][2] for l in lines for s in l["spans"] if len(w) > 2 and hin(w) and lets(s["text"]).endswith(w)
+                  and q[1] - 2 < (s["bbox"][1] + s["bbox"][3]) / 2 < q[3] + 2 and s["bbox"][0] > q[0]]
+            if len(xs) == 1 and q[2] + 10 < xs[0] < q[2] + 150:
+                b["bbox"][2] = round(xs[0] / W, 4)
+                for g in (n.get("line_geom") or [])[:1]:
+                    g["bbox"][2] = b["bbox"][2]
+                stats["row_ends"] += 1
+        # a heading is as wide as its words (its box ran to the column's edge, and its words were
+        # spread to fill it: ch02 p015's 2.8.2, p018's 1. to 4.)
+        for b, n, _ns in at:
+            if n.get("kind") not in ("section", "summary", "exercises") or not b.get("bbox"):
+                continue
+            q = _box_px(b["bbox"], page.rect)
+            xs = [c["bbox"][2] for bl in page.get_text("rawdict", clip=(q[0] - 2, q[1] - 1, q[2] + 2, q[3] + 1))["blocks"]
+                  for ln in bl.get("lines", []) for s in ln["spans"] if s["size"] > 9 for c in s["chars"] if c["c"].strip()
+                  and q[1] <= (c["bbox"][1] + c["bbox"][3]) / 2 <= q[3]]
+            if xs and 3 < q[2] - max(xs) < .8 * (q[2] - q[0]):
+                b["bbox"][2] = round((max(xs) + 1) / W, 4)
+                stats["heading_widths"] += 1
+        # a question's number in the margin beside its words: ch09 p030's 9.4
+        for b, n, _ns in at:
+            g = (n.get("q_line_geom") or [None])[0]
+            if n.get("kind") != "question" or not g or not n.get("number"):
+                continue
+            q = b["bbox"]
+            cy = (g["bbox"][1] + g["bbox"][3]) / 2
+            hit = [s["bbox"] for l in lines for s in l["spans"] if s["text"].strip() == str(n["number"])
+                   and abs((s["bbox"][1] + s["bbox"][3]) / 2 / H - cy) < .008 and 12 < g["bbox"][0] * W - s["bbox"][0] < 60]
+            if len(hit) == 1 and q[0] * W - hit[0][0] > 12:
+                g["hang"] = round(g["bbox"][0] - hit[0][0] / W, 4)
+                g["bbox"][0] = b["bbox"][0] = round(hit[0][0] / W, 4)
+                stats["question_numbers"] += 1
+        # a row starts at its first inked letter: ch01 p043's `80.0 \u00b5C/m\u00b2 ...`
+        chars = None
+        for b, n, _ns in at:
+            for g in (n.get("q_line_geom") or [])[1:] + (n.get("line_geom") or [])[1:]:
+                if chars is None:
+                    chars = [c["bbox"] for bl in page.get_text("rawdict")["blocks"] for ln in bl.get("lines", [])
+                             if ln["dir"][0] > .99 for s in ln["spans"] for c in s["chars"] if c["c"].strip()]
+                x0, y0, x1, y1 = g["bbox"][0] * W, g["bbox"][1] * H, g["bbox"][2] * W, g["bbox"][3] * H
+                xs = [c[0] for c in chars if y0 - 1 <= (c[1] + c[3]) / 2 <= y1 + 1 and x0 - 2 <= c[0] < x1]
+                if xs and 8 < min(xs) - x0 < 60 and g.get("page_file") in (None, pf) and (n.get("page_file") == pf) and not _page_ink(
+                        page, [x0 - 1, y0 + 2, min(xs) - 1.5, y1 - 2]):
+                    g["bbox"][0] = round(min(xs) / W, 4)
+                    stats["row_lefts"] += 1
+        # `...` ends its row in the `=` the formula on the next row was read with: ch01 p034
+        for b, n, _ns in at:
+            tex = n.get("latex") or ""
+            if not tex.startswith("=") or "\\\\" in tex:
+                continue
+            q = _box_px(b["bbox"], page.rect)
+            mine = "".join(s["text"] for l in lines for s in l["spans"] if q[1] - 1 <= (s["bbox"][1] + s["bbox"][3]) / 2 <= q[3] + 1
+                           and q[0] - 3 <= s["bbox"][0] <= q[2])
+            for c, o, _l in at:
+                p = _box_px(c["bbox"], page.rect)
+                if "=" in mine or o.get("latex") or o.get("kind") != "para" or not 0 < q[1] - p[1] < 22 or (o.get("body") or "").rstrip().endswith("="):
+                    continue
+                row = [l for l in lines if abs(l["bbox"][1] - p[1]) < 4 and l["bbox"][0] >= p[0] - 2 and "".join(
+                    s["text"] for s in l["spans"]).rstrip().endswith("=")]
+                if row:
+                    o["body"] = o["body"].rstrip() + " ="
+                    if o.get("body_md"):
+                        o["body_md"] = o["body_md"].rstrip() + " ="
+                    if o.get("line_geom"):
+                        o["line_geom"][-1]["bbox"][2] = round(row[0]["bbox"][2] / W, 4)
+                    c["bbox"][2] = round(row[0]["bbox"][2] / W, 4)
+                    n["latex"], n["body"] = tex[1:].strip(), _plain_re.sub(r"^\s*=\s*", "", n.get("body") or "")
+                    stats["equals_given_back"] += 1
+                    break
+        # ...and the other way: the words' row ends at the formula's own `=` (ch01 p013)
+        for b, n, _ns in at:
+            if not (n.get("latex") or "").startswith("="):
+                continue
+            q = _box_px(b["bbox"], page.rect)
+            for c, o, _l in at:
+                p = _box_px(c["bbox"], page.rect)
+                if (o.get("kind") == "para" and not o.get("latex") and (o.get("body") or "").rstrip().endswith("=")
+                        and q[1] - 2 < (p[1] + p[3]) / 2 < q[3] + 2 and p[0] < q[0] < p[2] + 2):
+                    o["body"] = o["body"].rstrip()[:-1].rstrip()
+                    if o.get("body_md"):
+                        o["body_md"] = o["body_md"].rstrip().rstrip("=").rstrip()
+                    c["bbox"][2] = round((q[0] - 2) / W, 4)
+                    for g in (o.get("line_geom") or [])[-1:]:
+                        g["bbox"][2] = c["bbox"][2]
+
+
+def _new_node(prev, page, pf, keys, u):
+    """(box, node, list) of a paragraph put after `prev`, the block read before it."""
+    b, n, ns = prev
+    W, H = page.rect.width, page.rect.height
+    new = {k: copy.deepcopy(v) for k, v in n.items() if k in (
+        "pages", "page_file", "source", "qa", "column", "ink", "belongs", "page_files", "fill", "print_size_pt", "size_rel", "print_font")}
+    bb = {"page_file": pf, "page": b.get("page"), "bbox": [round(u[0] / W, 4), round(u[1] / H, 4), round(u[2] / W, 4), round(u[3] / H, 4)]}
+    new.update(kind="para", marks=[], body_md=keys["body"], boxes=[bb], page_file=pf, page_files=[pf],
+               pages=[b["page"]] if b.get("page") is not None else n.get("pages"), **keys)
+    new.setdefault("print_size_pt", 10.5)
+    ns.insert(next(j for j, o in enumerate(ns) if o is n) + 1, new)
+    return bb, new, ns
+
+
+def _hindi_italics(n, pages):
+    """Devanagari words the book slants (PHY12LH ch01 p017's `\u0906\u0935\u0947\u0936 q\u2081 \u0915\u0940 \u0924\u094d\u0935\u0930\u093f\u0924 ...`, three lines of it):
+    the layer's letters, slanted or not, laid against the body's."""
+    import difflib
+    seq = []
+    for page, bbox in pages:
+        for l in _pdf_lines(page, _box_px(bbox, page.rect)):
+            for s in sorted(l["spans"], key=lambda s: s["bbox"][0]):
+                it = _is_italic(s)
+                seq += [(c, it) for c in s["text"] if "\u0900" <= c <= "\u097f"]
+    if sum(i for _c, i in seq) < 3:
+        return 0
+    body, marks = n.get("body") or "", n.get("marks") or []
+    at = [i for i, c in enumerate(body) if "\u0900" <= c <= "\u097f"]
+    if not at or len(at) > 4000:
+        return 0
+    sm = difflib.SequenceMatcher(None, "".join(body[i] for i in at), "".join(c for c, _i in seq), autojunk=False)
+    if sm.ratio() < .85:
+        return 0
+    slant = {at[a + k] for a, b, size in sm.get_matching_blocks() for k in range(size) if seq[b + k][1]}
+    words = []
+    for m in _plain_re.finditer("[\u0900-\u0963\u0966-\u097f]+", body):
+        hit = sum(i in slant for i in range(*m.span()))
+        words.append((m.start(), m.end(), hit >= .7 * (m.end() - m.start())))
+    runs = []
+    for a, b, it in words:
+        if not it:
+            continue
+        if runs and not any(runs[-1][1] <= x < a and not i for x, _y, i in words) and a - runs[-1][1] < 12:
+            runs[-1][1] = b
+        else:
+            runs.append([a, b])
+    new = [{"from": a, "to": b, "i": True} for a, b in runs
+           if sum("\u0900" <= c <= "\u097f" for c in body[a:b]) >= 3
+           and not any(x.get("i") and x["from"] <= a and x["to"] >= b for x in marks)]
+    if new:
+        marks = [x for x in marks if not (set(x) <= {"from", "to", "i"} and any(y["from"] <= x["from"] and x["to"] <= y["to"] for y in new))]
+        n["marks"] = sorted(marks + new, key=lambda m: m["from"])
+    return len(new)
+
+
+def _formula_places(doc, pdf, pf_index, stats):
+    """What a Hindi page prints beside its formulas, where it prints it."""
+    here = collections.defaultdict(list)
+
+    def walk(ns):
+        for n in ns:
+            for b in n.get("boxes") or []:
+                if b.get("bbox") and not n.get("rotated"):
+                    here[b.get("page_file") or n.get("page_file")].append((b, n, ns))
+            walk(n.get("children") or [])
+    walk(doc["tree"])
+
+    def lets(t):
+        return _plain_re.sub(r"[^A-Za-z0-9\u0370-\u03ff]", "", unicodedata.normalize("NFKC", t or "").replace("\u00b5", "\u03bc"))
+
+    for pf, at in here.items():
+        if pf not in pf_index:
+            continue
+        page = pdf[pf_index[pf]]
+        W, H = page.rect.width, page.rect.height
+        rows = _page_rows(page)
+        for b, n, ns in at:
+            tex = n.get("latex") or ""
+            if not tex:
+                continue
+            q = b["bbox"]
+            # a word said by the block before it on the row, and again by the formula: ch04 p026's
+            # `R_G + 3 = 63 Ω` | `इसलिए` | `Ω इसलिए I = ...`
+            m = _plain_re.match(r"\s*(?:\\[A-Za-z]+|[^\s\\{}]{1,4})?\s*\\text\{\s*([\u0900-\u097f]+)\s*\}\s*(?:\\q?quad|\\ )?\s*", tex)
+            if m and any((o.get("body") or "").strip() == m.group(1) and c["bbox"][2] <= q[0] + .01
+                         and abs((c["bbox"][1] + c["bbox"][3]) / 2 - (q[1] + q[3]) / 2) < .012 for c, o, _l in at):
+                n["latex"] = tex = tex[m.end():]
+                k = (n.get("body") or "").find(m.group(1))
+                if k >= 0:
+                    n["body"] = n["body"][k + len(m.group(1)):].strip()
+            # the LETTER of an answer's part, left of the formula it opens: ch04 p021's `(c) τ = |m × B|`
+            if "\\begin{array}" not in tex and not _plain_re.match(r"\s*(?:\\text\{\s*)?\(\s*(?:[a-h]|[ivx]+)\s*\)", n.get("body") or ""):
+                for row in rows:
+                    for i, (p, t) in enumerate(row):
+                        cy = (p[1] + p[3]) / 2 / H
+                        if (not _plain_re.fullmatch(r"\((?:[a-h]|[ivx]+)\)", t) or not q[1] - .004 <= cy <= q[3]
+                                or not -.05 < p[0] / W - q[0] < .02 or i + 1 >= len(row) or row[i + 1][0][0] - p[2] > 40):
+                            continue
+                        if any(o is not n and c["bbox"][1] - .004 <= cy <= c["bbox"][3] + .004 and c["bbox"][0] - .01 <= p[0] / W <= c["bbox"][2]
+                               and t in (o.get("body") or "") for c, o, _l in at):
+                            continue
+                        new = {k_: v for k_, v in n.items() if k_ in (
+                            "pages", "page_file", "source", "qa", "column", "ink", "a2_block_n", "belongs", "page_files", "fill")}
+                        new.update(kind="para", body=t, body_md=t, marks=[], line_count=1, print_size_pt=n.get("print_size_pt") or 9.7,
+                                   size_rel=n.get("size_rel") or 1.0, boxes=[{"page_file": pf, "page": b.get("page"), "bbox": [
+                                       round(p[0] / W, 4), round((p[1] - .33 * (p[3] - p[1])) / H, 4), round(p[2] / W, 4), round(p[3] / H, 4)]}])
+                        ns.insert(next(j for j, o in enumerate(ns) if o is n), new)
+                        q[0] = round((row[i + 1][0][0] - 1) / W, 4)
+                        stats["formula_labels"] += 1
+            # a ONE-ROW formula whose letters are one printed row stands on that row: ch04 p018's
+            # `F = IlB sinθ` lay on `F = Il × B`
+            if (r"\\" not in tex and not _plain_re.search(r"\\(?:d?frac|text|sqrt|sum|int|left|begin)|[\u0900-\u097f]", tex)
+                    and not n.get("eq_number")):
+                me = lets(_plain_re.sub(r"\\(?:mathrm|mathbf|boldsymbol|quad|qquad|times|cdot|displaystyle|approx|to|propto)(?![a-z])", "",
+                          _plain_re.sub(r"\\(theta|pi|mu|nu|omega|tau|phi|alpha|beta|lambda|rho|sigma)(?![a-z])",
+                                        lambda g: dict(theta="θ", pi="π", mu="μ", nu="ν", omega="ω", tau="τ", phi="φ", alpha="α", beta="β",
+                                                       **{"lambda": "λ"}, rho="ρ", sigma="σ")[g.group(1)], tex)))
+                hit = [r for r in rows if len(me) > 3 and lets("".join(t for _p, t in r)) == me
+                       and not _plain_re.search("[\u0900-\u097f]", "".join(t for _p, t in r))]
+                if len(hit) == 1:
+                    y0, y1 = min(p[1] for p, _t in hit[0]) / H, max(p[3] for p, _t in hit[0]) / H
+                    if (q[3] - q[1] > 1.6 * (y1 - y0) and abs((y0 + y1) / 2 - (q[1] + q[3]) / 2) < .04):
+                        b["bbox"] = [round(min(p[0] for p, _t in hit[0]) / W, 4), round(y0, 4),
+                                     round(max(p[2] for p, _t in hit[0]) / W, 4), round(y1, 4)]
+        for b, n, _ns in at:
+            t, q = (n.get("body") or "").strip(), b["bbox"]
+            if n.get("kind") in ("para", "box") and 0 < len(t) < 60 and not n.get("line_geom") and not n.get("latex"):
+                hit = [p for r in rows for p, s in r if s == t and abs((p[1] + p[3]) / 2 / H - (q[1] + q[3]) / 2) < .012
+                       and abs(p[0] / W - q[0]) < .012]
+                if len(hit) == 1 and _plain_re.search("[\u0900-\u097f]", t):
+                    b["bbox"] = [q[0], round(hit[0][1] / H, 4), max(q[2], round(hit[0][2] / W, 4)), round(hit[0][3] / H, 4)]
+        # A QUESTION OF FORMULA ROWS, each where it prints: ch04's 4.10
+        for b, n, _ns in at:
+            if n.get("kind") != "question" or n.get("q_line_geom") or len(n.get("boxes") or []) != 1 or not n.get("parts"):
+                continue
+            if "$" not in "".join(p.get("body") or "" for p in n["parts"]):
+                continue
+
+            def bare(t):
+                t = _plain_re.sub(r"\\(?:text|mathrm|mathbf)(?![a-z])", "", t)
+                return _plain_re.sub(r"[^A-Za-z0-9\u0900-\u0963]", "", unicodedata.normalize(
+                    "NFKC", _plain_re.sub(r"\\[A-Za-z]+", "", t)))
+            segs = [str(n.get("number") or "")] + [n.get("body") or ""] + [p.get("body") or "" for p in n["parts"]]
+            full, q = " ".join(segs), b["bbox"]
+            idx = [i for i in range(len(full) + 1)]
+            geom, pos, k = [], 0, 0
+            own = [r for r in rows if q[1] - .006 <= (r[0][0][1] + r[0][0][3]) / 2 / H <= q[3] + .006]
+            own = [[c for c in r if c[0][0] / W >= q[0] - .006] for r in own]
+            rest = full
+            for r in [r for r in own if r]:
+                t = bare("".join(t for _p, t in r))
+                # (the shortest head of what is left that says the row)
+                e = next((i for i in range(1, len(rest) + 1) if bare(rest[:i]) == t), None)
+                if e is None:
+                    geom = None
+                    break
+                while e < len(rest) and not rest[e - 1:e + 1].isspace() and rest[e] not in " ":
+                    e += 1
+                if rest[:e].count("$") % 2:
+                    e = rest.index("$", e) + 1 if "$" in rest[e:] else e
+                geom.append({"from": pos, "row": k, "solo": True, "hyphen": False, "bbox": [
+                    round(min(p[0] for p, _t in r) / W, 4), round(min(p[1] for p, _t in r) / H, 4),
+                    round(max(p[2] for p, _t in r) / W, 4), round(max(p[3] for p, _t in r) / H, 4)]})
+                m_ = _plain_re.match(r"\s*[:;,।–—-]+(?=\s|$)", rest[e:])
+                e += m_.end() if m_ else 0
+                while e < len(rest) and rest[e] == " ":
+                    e += 1
+                pos, rest, k = pos + e, rest[e:], k + 1
+            if geom and not rest.strip():
+                # (the number stands apart from its words)
+                r0 = next(r for r in own if r)
+                w0 = len(segs[0]) + 1
+                if len(r0) > 1 and bare(r0[0][1]) == bare(segs[0]):
+                    g0 = geom[0]
+                    num = dict(g0, solo=False, bbox=[round(v / s, 4) for v, s in zip(r0[0][0], (W, H, W, H))])
+                    g0.update({"from": w0, "solo": False})
+                    g0["bbox"] = [round(r0[1][0][0] / W, 4)] + g0["bbox"][1:]
+                    geom.insert(0, num)
+                n["q_line_geom"] = geom
+                stats["question_rows"] += 1
+
+
+def _lines_by_words(doc, pdf, pf_index, stats):
+    """`_geom_by_text` for every block and caption of a Hindi book that has no measured lines."""
+    tree = doc["tree"]
+    taken = []
+    for n in _walk_nodes(tree):
+        pf = n.get("page_file")
+        if n.get("kind") in ("figure", "table") and n.get("caption"):
+            cb = n.get("caption_box") or {}
+            pf = cb.get("page_file") or pf
+            if cb.get("bbox") and pf in pf_index:
+                page = pdf[pf_index[pf]]
+                g, u = _geom_by_text(page, n["caption"], cb["bbox"], 1)
+                # (...or with fewer rows than the book prints: PHY12LH ch10 p004's Fig. 10.4 ends
+                # `अभिलंब की ओर मुड़ती हैं।` on a fifth line that its box stopped short of)
+                if g and len(g) > len(n.get("caption_line_geom") or []):
+                    n["caption_line_geom"], n["caption_line_count"] = g, len(g)
+                    W, H = page.rect.width, page.rect.height
+                    cb["bbox"] = [round(u[0] / W, 4), round(u[1] / H, 4), round(u[2] / W, 4), round(u[3] / H, 4)]
+                    stats["lines_by_words"] += 1
+                if n.get("caption_line_geom"):
+                    taken.append((pf, {"body": n["caption"]}, n["caption_line_geom"]))
+        for p_ in n.get("parts") or []:
+            if (n.get("kind") == "question" and p_.get("region") and p_.get("body")
+                    and p_.get("page_file") in pf_index and p_["page_file"] != n.get("page_file")):
+                page = pdf[pf_index[p_["page_file"]]]
+                g, u = _geom_by_text(page, p_["body"], p_["region"], 1)
+                if g:
+                    p_["line_geom"] = g
+        # A FIRST ROW FAR ABOVE THE REST is another block's: ch10 p005's `n₁ तथा n₂, क्रमश: ...`
+        # took the `तथा` printed between the two formulas over it as its first line.
+        lg = n.get("line_geom") or []
+        # (...and one or two letters are no printed line: ch05 p010's `M एक सदिश राशि ...` took the
+        # `M` of the formula over it)
+        if (n.get("kind") in ("para", "box") and len(lg) > 1 and len(n.get("boxes") or []) == 1
+                and 0 < (lg[1].get("from") or 0) <= 3 and lg[1]["bbox"][1] > lg[0]["bbox"][3] - .004):
+            lg = n["line_geom"] = [dict(lg[1], **{"from": 0})] + lg[2:]
+            n["line_count"] = len(lg)
+            b = n["boxes"][0]
+            b["bbox"] = [b["bbox"][0], lg[0]["bbox"][1], b["bbox"][2], b["bbox"][3]]
+            if len(lg) == 1:
+                n.pop("line_geom")
+        if n.get("kind") in ("para", "box") and len(lg) > 2 and len(n.get("boxes") or []) == 1:
+            ys = [x["bbox"][1] for x in lg]
+            pitch = sorted(b - a for a, b in zip(ys, ys[1:]))[(len(ys) - 1) // 2]
+            if pitch > 0 and ys[1] - ys[0] > 2.2 * pitch:
+                b = n["boxes"][0]
+                b["bbox"] = [b["bbox"][0], ys[1], b["bbox"][2], b["bbox"][3]]
+                n.pop("line_geom")
+        if (n.get("kind") in ("para", "box", "list") and n.get("body") and not n.get("latex")
+                and not n.get("line_geom") and not n.get("frag_line_geom") and not n.get("rotated")
+                and len(n.get("boxes") or []) == 1 and n["boxes"][0].get("bbox")):
+            b = n["boxes"][0]
+            pf = b.get("page_file") or pf
+            if pf not in pf_index:
+                continue
+            page = pdf[pf_index[pf]]
+            g, u = _geom_by_text(page, n["body"], b["bbox"], 1)
+            if g and len(g) > 1 and 0 < (g[1].get("from") or 0) <= 3 and g[1]["bbox"][1] > g[0]["bbox"][3] - .004:
+                g = [dict(g[1], **{"from": 0})] + g[2:]     # (ch04 p021's `B की दिशा ...`)
+                g = [dict(x, row=i) for i, x in enumerate(g)]
+                W, H = page.rect.width, page.rect.height
+                u = [min(x["bbox"][0] for x in g) * W, g[0]["bbox"][1] * H, max(x["bbox"][2] for x in g) * W, g[-1]["bbox"][3] * H]
+            if g:
+                W, H = page.rect.width, page.rect.height
+                n["line_geom"], n["line_count"] = g, len(g)
+                n.pop("line_starts", None)
+                b["bbox"] = [round(u[0] / W, 4), round(u[1] / H, 4), round(u[2] / W, 4), round(u[3] / H, 4)]
+                stats["lines_by_words"] += 1
+                taken.append((pf, n, g))
+    # a layer piece left beside a block that now prints it is dropped
+    def bare(t):
+        return re.sub(r"[\W_]", "", unicodedata.normalize("NFKC", t or ""))
+
+    def prune(ns):
+        for c in list(ns):
+            prune(c.get("children") or [])
+            bx = (c.get("boxes") or [{}])[0].get("bbox")
+            if c.get("a2_block_n") or c.get("latex") or c.get("kind") not in ("para", "box") or not bx:
+                continue
+            cy, cx = (bx[1] + bx[3]) / 2, (bx[0] + bx[2]) / 2
+            if any(pf == c.get("page_file") and bare(c.get("body")) and bare(c.get("body")) in bare(n.get("body"))
+                   and any(q["bbox"][1] <= cy <= q["bbox"][3] and q["bbox"][0] - .01 <= cx <= q["bbox"][2] + .01
+                           for q in g) for pf, n, g in taken if n is not c):
+                ns.remove(c)
+                stats["layer_pieces_dropped"] += 1
+    if taken:
+        prune(tree)
+
+
 def _finalise_for_consumers(doc, cdir):
     import pymupdf
     src = doc.get("source_pdf") or ""
@@ -6423,20 +10412,141 @@ def _finalise_for_consumers(doc, cdir):
                                     if p.get("belongs", "chapter") == "chapter"]
 
     # 2. per-node fixes that need the PDF
+    _prev_eq = None
     if pdf is not None:
         def page_of(n):
             pf = n.get("page_file")
             return (pdf[pf_index[pf]], pf, pf_to_folio.get(pf)) if pf in pf_index else (None,) * 3
 
+        if re.ACTIVE:
+            _drop_second_chapter_label(doc["tree"])
+            _answer_labels(doc, pdf, pf_index, stats)
+            _last_question_row(doc, pdf, pf_index)
+            _a2_places(doc, pdf, pf_index, stats)
+            _formula_places(doc, pdf, pf_index, stats)
+            _lines_by_words(doc, pdf, pf_index, stats)
+            _join_turnovers(doc, pdf, pf_index)
+            _label_gaps(doc, pdf, pf_index)
+            _web_badges(doc, pdf, pf_index, cdir)
+            _sideways_weight(doc, pdf, pf_index)
+            _a2_places(doc, pdf, pf_index, stats)      # (again: the passes above move blocks)
+            _rows_past_next(doc)
+            _rows_on_sign(doc, pdf, pf_index)
+            _labels_and_stars(doc, pdf, pf_index)
+            _crops_without_panels(doc, cdir)
         for n in _walk_nodes(doc["tree"]):
             if n.get("kind") == "figure":
                 page, pf, folio = page_of(n)
                 if page is not None and _caption_under_photo(n, page, pf, folio, cdir):
                     stats["photo_captions"] += 1
+            # (...or whose LABEL has no ink of its own: PHY11O ch11's `Table 11.2` prints black
+            # before cyan words, the caption carried the words' cyan, and the label went cyan too)
+            if (n.get("kind") in ("table", "figure") and n.get("caption")
+                    and (not n.get("caption_ink")
+                         or not any(mk.get("color") and mk.get("from", 1) <= 0
+                                    for mk in n.get("caption_marks") or []))
+                    and (n.get("caption_box") or {}).get("bbox")):
+                cpf = n["caption_box"].get("page_file") or n.get("page_file")
+                if cpf in pf_index:
+                    _caption_ink_from_pdf(n, pdf[pf_index[cpf]])
+            # A CAPTION'S PRINTED LINES READ OFF THE PAGE where its element kept none: PHY11O ch13
+            # p012's drawn Table 13.2 came with no line boxes, and its caption broke `ca- /
+            # pacities` at the margin where the book hangs `capacities of some gases` under its text
+            if (n.get("kind") in ("table", "figure") and n.get("caption")
+                    and not n.get("caption_line_geom") and (n.get("caption_box") or {}).get("bbox")):
+                cpf = n["caption_box"].get("page_file") or n.get("page_file")
+                if cpf in pf_index:
+                    _pg = pdf[pf_index[cpf]]
+                    _lns = _pdf_lines(_pg, _box_px(n["caption_box"]["bbox"], _pg.rect))
+                    W_, H_ = _pg.rect.width, _pg.rect.height
+                    _rows, _mids = [], []
+                    for ln in sorted(_lns or [], key=lambda l: ((l["bbox"][1] + l["bbox"][3]) / 2, l["bbox"][0])):
+                        t_ = "".join(s.get("text") or "" for s in ln["spans"]).strip()
+                        if not t_:
+                            continue
+                        mid = (ln["bbox"][1] + ln["bbox"][3]) / 2
+                        ri = next((i for i, m in enumerate(_mids) if abs(m - mid) <= 3.0), None)
+                        if ri is None:
+                            _mids.append(mid)
+                            ri = len(_mids) - 1
+                        b_ = ln["bbox"]
+                        _rows.append({"row": ri, "text": t_, "solo": True,
+                                      "bbox": [round(b_[0] / W_, 4), round(b_[1] / H_, 4),
+                                               round(b_[2] / W_, 4), round(b_[3] / H_, 4)]})
+                    for r_ in _rows:
+                        r_["solo"] = sum(1 for q_ in _rows if q_["row"] == r_["row"]) == 1
+                    if len(_mids) >= 2:
+                        _cg = _line_geom(_rows, n["caption"])
+                        if _cg:
+                            n["caption_line_geom"] = _cg
             if n.get("kind") == "list" and n.get("items") and len(n.get("boxes") or []) == 1:
                 page, pf, folio = page_of(n)
                 if page is not None:
                     stats["list_item_marks"] += _list_marks_from_pdf(n, page)
+            if re.ACTIVE and n.get("kind") == "section" and not n.get("number") and n.get("boxes"):
+                # `प्रयोग 6.1`: the word black and slanted, its number light, slanted and grey
+                page, pf, folio = page_of(n)
+                if page is not None:
+                    sp_ = [s for l_ in _pdf_lines(page, _box_px(n["boxes"][0]["bbox"], page.rect)) for s in l_["spans"]
+                           if s["text"].strip()]
+                    if sp_ and all(_is_italic(s) for s in sp_) and re.sub(r"\s", "", "".join(
+                            s["text"] for s in sp_)) == re.sub(r"\s", "", n.get("title") or ""):
+                        n["title_runs"] = [[s["text"].strip(), "#%06x" % s["color"]] for s in sp_]
+            if re.ACTIVE and n.get("kind") == "question" and n.get("number") and n.get("boxes"):
+                # the ink of an exercise's number: ch11 prints them cyan, ch12 and ch13 black
+                page, pf, folio = page_of(n)
+                if page is not None:
+                    for l_ in _pdf_lines(page, _box_px(n["boxes"][0]["bbox"], page.rect)):
+                        s_ = next((s for s in l_["spans"] if s["text"].strip() == str(n["number"])), None)
+                        if s_:
+                            n["num_ink"] = "#%06x" % s_["color"]
+                            break
+            if re.ACTIVE and n.get("latex") and n.get("boxes"):
+                page, pf, folio = page_of(n)
+                if page is not None:
+                    if "\\\\" not in n["latex"]:      # (its box holds the indent: ch10 p005's (10.5))
+                        n["latex"] = _plain_re.sub(r"^(?:\\q?quad(?![a-zA-Z])|\\[,;: ]|~|\s)+", "", n["latex"])
+                    _remark_gaps(n, page)
+                    _row_once(n, _prev_eq)
+                    _prev_eq = n
+                if page is not None and _equation_base(n, page):
+                    stats["eq_base"] += 1
+                    _relation_places(n, page)
+                n.pop("_a2x", None)
+            if (re.ACTIVE and n.get("kind") in ("para", "list", "question") and n.get("body")
+                    and not n.get("latex") and n.get("boxes")):
+                _bx = [(pdf[pf_index[b.get("page_file") or n.get("page_file")]], b["bbox"])
+                       for b in n["boxes"] if b.get("bbox")
+                       and (b.get("page_file") or n.get("page_file")) in pf_index]
+                stats["latin_italics"] = stats.get("latin_italics", 0) + _latin_italics_from_pdf(n, _bx)
+                if _bx and not n.get("parts"):
+                    stats["hindi_italics"] = stats.get("hindi_italics", 0) + _hindi_italics(n, _bx)
+                if n["kind"] == "para" and _bx:
+                    stats["bold_leads"] = stats.get("bold_leads", 0) + _bold_lead(n, _bx)
+            if (re.ACTIVE and n.get("kind") == "figure" and n.get("caption") and not n.get("caption_ink")
+                    and not _plain_re.match(r"\s*चित्र\s*\d", n["caption"]) and (n.get("caption_box") or {}).get("bbox")):
+                cpf = n["caption_box"].get("page_file") or n.get("page_file")
+                if cpf in pf_index:
+                    _cp = pdf[pf_index[cpf]]
+                    _cs = [s for l_ in _pdf_lines(_cp, _box_px(n["caption_box"]["bbox"], _cp.rect)) for s in l_["spans"]
+                           if s["text"].strip()]
+                    if _cs:
+                        n["caption_ink"] = "#%06x" % _cs[0]["color"]
+            if re.ACTIVE and n.get("caption") and (n.get("caption_box") or {}).get("bbox"):
+                cpf = n["caption_box"].get("page_file") or n.get("page_file")
+                if cpf in pf_index:
+                    _cn = {"kind": "caption", "body": n["caption"], "marks": n.get("caption_marks") or []}
+                    if _latin_italics_from_pdf(_cn, [(pdf[pf_index[cpf]], n["caption_box"]["bbox"])]):
+                        n["caption_marks"] = _cn["marks"]
+            # (the unit vectors are drawings in the PDF, bold in every book)
+            if re.ACTIVE:
+                for o_ in [n] + list(n.get("items") or []) + list(n.get("parts") or []):
+                    if o_.get("latex") or not o_.get("body"):
+                        continue
+                    for m_ in _plain_re.finditer("[\u00ee\u0135]|[ijkn]\u0302", o_["body"]):
+                        if not any(x.get("b") and x["from"] <= m_.start() < x["to"] for x in o_.get("marks") or []):
+                            o_["marks"] = sorted((o_.get("marks") or []) + [
+                                {"from": m_.start(), "to": m_.end(), "b": True}], key=lambda x: x["from"])
             if n.get("kind") == "table" and n.get("table_grid") and n.get("boxes"):
                 page, pf, folio = page_of(n)
                 if page is not None and not n.get("cell_italics"):
@@ -6459,6 +10569,58 @@ def _finalise_for_consumers(doc, cdir):
                 page, pf, folio = page_of(grp[0])
                 if page is not None and _question_boxes(grp, page, pf, folio):
                     stats["question_boxes"] += len(grp)
+        # A PHYSICS EXERCISE'S HANG, from its number to its text on the number's own line, where
+        # no turnover line measured it: PHY11O ch15's 15.11 has a one-line stem (`... is given
+        # by`) and its parts under a formula, so the stylesheet's 6.5mm (18pt) set its `where x
+        # and y ...` and `(a)`-`(c)` 18pt left of the book's 36pt, under the number's end.
+        for n in _walk_nodes(doc["tree"]):
+            num = str(n.get("number") or "")
+            # (and the old Class 12 book: PHY12O ch14 p032's 14.9 and 14.10 wrapped their turnover
+            # lines, formula and `where ...` back under the number, the book's 36pt column lost)
+            if (not str(doc.get("book_id") or "").startswith(("PHY11O", "PHY12O"))
+                    or n.get("kind") != "question" or n.get("hang_pt") or not re.fullmatch(r"\d+\.\d+", num)
+                    or len(n.get("boxes") or []) < 1):
+                continue
+            page, pf, folio = page_of(n)
+            if page is None:
+                continue
+            bx = next((b_ for b_ in n["boxes"] if (b_.get("page_file") or n.get("page_file")) == pf), None)
+            if not bx or not bx.get("bbox"):
+                continue
+            a_ = _box_px(bx["bbox"], page.rect)
+            for ln in _pdf_lines(page, [a_[0] - 4, a_[1] - 4, a_[2] + 4, a_[1] + 14]):
+                sps = sorted((s for s in ln.get("spans") or [] if s["text"].strip()),
+                             key=lambda s: s["bbox"][0])
+                if len(sps) > 1 and sps[0]["text"].strip() == num:
+                    hang = sps[1]["bbox"][0] - sps[0]["bbox"][0]
+                    if 10.0 <= hang <= 40.0:
+                        n["hang_pt"] = round(hang, 1)
+                        stats["question_hangs"] = stats.get("question_hangs", 0) + 1
+                    break
+        # A QUESTION WITH PARTS TAKES THE PITCH ITS PRINTED LINES FILL. PHY12O ch10 p034's 10.17
+        # sets 11 lines in 143pt (12pt within a part, 15pt between parts); it inherited 14.8pt
+        # from A2's block, its lines stood apart and the last part ran over the page's foot.
+        for n in _walk_nodes(doc["tree"]):
+            if (not design_lib.phy12_fixes(doc.get("book_id"))
+                    or n.get("kind") != "question" or not n.get("parts")
+                    or not n.get("print_size_pt") or not n.get("line_pitch_pt")):
+                continue
+            page, pf, folio = page_of(n)
+            if page is None:
+                continue
+            bx = next((b_ for b_ in n.get("boxes") or []
+                       if (b_.get("page_file") or n.get("page_file")) == pf), None)
+            if not bx or not bx.get("bbox"):
+                continue
+            a_ = _box_px(bx["bbox"], page.rect)
+            rows = sorted({round(l["bbox"][3]) for l in _pdf_lines(page, a_)
+                           if l["text"].strip()})
+            if len(rows) < 3:
+                continue
+            pitch = (rows[-1] - rows[0]) / (len(rows) - 1)
+            if 0.95 * float(n["print_size_pt"]) <= pitch < 0.95 * float(n["line_pitch_pt"]):
+                n["line_pitch_pt"] = round(pitch, 2)
+                stats["question_pitch_refit"] = stats.get("question_pitch_refit", 0) + 1
         pdf.close()
     # exercise questions all carrying the whole list's boxes get their own
     for n in _walk_nodes(doc["tree"]):
@@ -6471,6 +10633,11 @@ def _finalise_for_consumers(doc, cdir):
     #     crop beside them was a second, combined picture of the same artwork, linked from the
     #     JSON as `image` (BIO11L ch02 Figures 2.4-2.6).
     for n in _walk_nodes(doc["tree"]):
+        # (a Hindi book's panels are cut inside their own labels and arrows: PHY12LH ch10's 10.8,
+        # 10.9, 10.12; its whole picture is measured to hold them, so that is the one kept)
+        if re.ACTIVE and n.get("kind") == "figure" and n.get("image_local") and n.get("panels"):
+            n["panel_labels"] = [q.get("label") for q in n.pop("panels")]
+            continue
         if n.get("kind") == "figure" and len([q for q in n.get("panels") or []
                                                if q.get("image_local") or q.get("image")]) >= 2:
             for k in ("image_local", "image", "image_sha256"):
@@ -6509,11 +10676,16 @@ def _finalise_for_consumers(doc, cdir):
         cap = (n.get("caption") or "").strip()
         m = _CAPTION_LABEL.match(cap)
         if n.get("kind") == "table" and cap and n.get("table_grid"):
-            n["caption_marks"] = [{"from": 0, "to": len(cap), "b": True}]
+            # (keeping the label's measured INK: reset to bold alone, PHY11O ch11's black `Table
+            # 11.2` went the cyan of its words)
+            n["caption_marks"] = [{"from": 0, "to": len(cap), "b": True}] + [
+                x for x in n.get("caption_marks") or [] if x.get("color") and not x.get("b")]
             continue
         if n.get("kind") in ("figure", "table") and m:
             cm = n.get("caption_marks") or []
-            if not any(x.get("b") and x.get("from") == 0 for x in cm):
+            if n.pop("caption_label_light", None):
+                n["caption_marks"] = [x for x in cm if not (x.get("b") and x.get("from") == 0)]
+            elif not any(x.get("b") and x.get("from") == 0 for x in cm):
                 n["caption_marks"] = [{"from": 0, "to": m.end(), "b": True}] + cm
 
     # 5. a list's own marks are its items' marks, at the items' offsets in the list body
@@ -6537,6 +10709,15 @@ def _finalise_for_consumers(doc, cdir):
 
     # 6. one representation of the unit pages: `tree`, tagged `belongs: unit`
     doc.pop("unit_tree", None)
+
+    if re.ACTIVE:
+        for n in _walk_nodes(doc["tree"]):
+            lg = n.get("line_geom") or []
+            if (n.get("kind") == "para" and len(lg) > 1 and 0 < (lg[1].get("from") or 0) <= 3
+                    and len(n.get("boxes") or []) == 1 and lg[1]["bbox"][1] > lg[0]["bbox"][3] - .006):
+                n["line_geom"] = [dict(lg[1], **{"from": 0})] + lg[2:]
+                n["line_count"] = len(lg) - 1
+                n["boxes"][0]["bbox"] = [n["boxes"][0]["bbox"][0], lg[1]["bbox"][1]] + list(n["boxes"][0]["bbox"][2:])
 
     # 7. ids/paths last, after anything moved
     _assign_paths(doc["tree"], doc["book"], doc["chapter"]["number"])
@@ -6807,7 +10988,9 @@ def _drop_equation_twins(doc):
         g = 0.012                                      # about a line of slack
         # (never a line with numbers the formula does not print: PHY11L ch07 p011's `= 6.48 ×
         # 10²³ kg.`, the result A2S left out of (M_m)'s derivation, went as its "scrap")
-        nums = re.findall(r"\d+\.\d+|\d{3,}", re.sub(r"\s", "", body))
+        # (read with the SPACES kept: PHY11O ch02 p005's scrap `9.31 10×` closed up to `9.3110`,
+        # a number the formula does not print, and the copy of `9.31 × 10^-3` stayed on the page)
+        nums = re.findall(r"\d+\.\d+|\d{3,}", body)
         # (covered by the equations TOGETHER: PHY12L ch14 p015's layer block holds the copy of
         # `r_fb = ΔV/ΔI = ...` and the first row of part (b), which A2S read with the next
         # equation -- half in each box, it was in neither, and both rows printed twice)
@@ -7028,7 +11211,21 @@ def _crop_ground(path):
     return "#%02x%02x%02x" % avg
 
 
-def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
+def chapter_folder(book_id, chapter_num, title):
+    """`ch13_nuclei`. A Hindi title has no letters a folder name keeps, so the Hindi chapter
+    takes its English twin's name: same chapter, same folder, under `hindi_medium/`."""
+    if design_lib.medium_of(book_id) == "hindi":
+        subject, klass, edition = design_lib.parse_book_id(book_id)
+        twin = glob.glob(os.path.join(ROOT, "data", f"{EDITION_WORD[edition]}_ncert",
+                                      f"class_{klass}", SUBJECT_WORD[subject],
+                                      f"ch{chapter_num:02d}_*", ""))
+        if twin:
+            return os.path.basename(os.path.dirname(sorted(twin)[0]))
+        return f"ch{chapter_num:02d}"
+    return f"ch{chapter_num:02d}_{slugify(title)}"
+
+
+def write_chapter(book_id, chapter_num, use_agent=True, lang=None):
     """Build one chapter and write chapter.json, chapter.md and figures/ into its folder."""
     doc, layout = build(book_id, chapter_num, use_agent=use_agent, lang=lang)
     # A CROP THAT CONTAINS THE PAGE'S OWN TEXT IS NOT A FIGURE.
@@ -7165,14 +11362,66 @@ def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
 
     _walk(doc["tree"], _unwrap)
 
+    # AN EXERCISE NUMBER IS BOLD WHOLE. PHY12O ch03 p036 prints `3. 13` and `3. 14` (a space in
+    # the number) in Bookman-Demi like `3.12`; the bold was found again in A2's text piece by
+    # piece and only `14` took it, so `3.` printed light. A label at the head of an item that a
+    # bold mark already touches is bold from its first character to its last.
+    def _bold_label(nn, _p):
+        for it in [nn] + list(nn.get("items") or []):
+            body = it.get("body")
+            if not isinstance(body, str):
+                continue
+            # (the number CUT at its space: `3. 13 The number density ...` came through as
+            # item number `3` with body `13 The number ...`, and `3.` printed as a plain list
+            # number -- rejoined as printed, `3. 13`, among siblings labelled `3.12`)
+            if (it is not nn and str(it.get("number") or "") == str(chapter_num)
+                    and re.match(r"\d{1,2}\s", body)):
+                pre = f"{chapter_num}. "
+                it["number"] = None
+                it["body"] = body = pre + body
+                it["marks"] = [{**mk, "from": mk["from"] + len(pre), "to": mk["to"] + len(pre)}
+                               for mk in it.get("marks") or []]
+                for g in it.get("line_geom") or []:
+                    if isinstance(g, dict) and g.get("from"):
+                        g["from"] += len(pre)
+                it["sentences"] = ct.split_sentences(body)
+                if not any(mk.get("b") and mk["from"] == len(pre) for mk in it["marks"]):
+                    it["marks"].insert(0, {"from": len(pre), "to": len(pre) + 2, "b": True})
+            m_ = re.match(r"\s*\d{1,2}\.\s?\d{1,2}\b", body)
+            if not m_:
+                continue
+            it["marks"] = list(it.get("marks") or [])
+            # (...and one run on inside it: A2 read `3.12 ...` and `3. 13 The number density
+            # ...` as one block, and the second label had no mark at all)
+            for mm in re.finditer(r"(?<=[?.!)\]] )(%d\.\s?\d{1,2})(?= [A-Z(])" % chapter_num,
+                                  body[m_.end():]):
+                a2, z2 = m_.end() + mm.start(1), m_.end() + mm.end(1)
+                if not any(mk.get("b") and mk["from"] <= a2 and mk["to"] >= z2
+                           for mk in it["marks"]):
+                    it["marks"] = sorted(it["marks"] + [{"from": a2, "to": z2, "b": True}],
+                                         key=lambda mk: mk["from"])
+                    it["body_md"] = ct.to_body_md(body, it["marks"])
+            marks = it["marks"]
+            a, z = len(body) - len(body.lstrip()), m_.end()
+            if not marks:
+                continue
+            hit = [mk for mk in marks if mk.get("b") and mk["from"] < z and mk["to"] > a]
+            if not hit or any(mk["from"] <= a and mk["to"] >= z for mk in hit):
+                continue
+            keep = [mk for mk in marks if mk not in hit]
+            keep.append({**hit[0], "from": min([a] + [mk["from"] for mk in hit]),
+                         "to": max([z] + [mk["to"] for mk in hit])})
+            it["marks"] = sorted(keep, key=lambda mk: mk["from"])
+            it["body_md"] = ct.to_body_md(body, it["marks"])
+
 
     # LAST WORD ON PROVENANCE. The question-split pass runs after the tree is assembled, so
     # its 5 question nodes reached the file with no `belongs` at all. Re-tagging here, after
     # every pass that can create a node, is the only place that cannot be out-stepped.
     subject, klass, edition = design_lib.parse_book_id(book_id)
-    cdir = os.path.join(ROOT, "data", f"{EDITION_WORD[edition]}_ncert", f"class_{klass}",
-                        SUBJECT_WORD[subject],
-                        f"ch{chapter_num:02d}_{slugify(doc['chapter']['title'])}")
+    cdir = os.path.join(ROOT, "data", f"{EDITION_WORD[edition]}_ncert",
+                        design_lib.medium_dir(book_id), f"class_{klass}", SUBJECT_WORD[subject],
+                        chapter_folder(book_id, chapter_num, doc["chapter"]["title"]))
     os.makedirs(cdir, exist_ok=True)
 
     # Crops are cut from the SAME layout the tree was built from, so a node's `figure_file`
@@ -7279,12 +11528,14 @@ def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
     _walk(doc["tree"], _match_columns)
     _merge_split_captions(doc["tree"])
     _walk(doc["tree"], _fix_numbered_list)
+    _walk(doc["tree"], _bold_label)      # after the items are cut
     _walk(doc["tree"], _clean_text)
     _walk(doc["tree"], _drop_private_glyphs)
     _walk(doc["tree"], _wrap_bare_latex)
     _drop_misplaced_twins(doc["tree"])
     _merge_figure_captions(doc["tree"])
     _drop_shadow_figures(doc)
+    _recut_flagged(doc, cdir)
     _drop_layer_duplicates(doc)
     _table_own_text(doc)
     _nest_unnumbered_subheads(doc["tree"])
@@ -7300,15 +11551,33 @@ def write_chapter(book_id, chapter_num, use_agent=True, lang="EN"):
     _split_label_lines(doc["tree"])
     _drop_furniture_figures(doc)
     _running_head_titles(doc)
+    _borrow_blank_heads(doc)
+    _hindi_heads(doc, layout.get("source_pdf"))
     apply_node_corrections(doc)
     _drop_decor_inside_figures(doc)
     _borrow_furniture_decor(doc)
     _absorb_table_cells(doc["tree"])
+    # A TABLE'S CROP SHORT OF ITS BOX takes the box: PHY11O ch11 p024's 11.15 table joined its
+    # head row `Gas | Molar specific heat (Cv)` (join_agent_special), the head reaches past the
+    # grid's ink, and the crop cut it at `Molar specific h`
+    for t_ in _walk_nodes(doc["tree"]):
+        ib_, bx_ = t_.get("image_bbox"), (t_.get("boxes") or [{}])[0].get("bbox")
+        if (t_.get("kind") == "table" and t_.get("image_local") and ib_ and bx_ and len(ib_) == 4
+                and (bx_[2] > ib_[2] + 0.005 or bx_[1] < ib_[1] - 0.005)):
+            t_["image_bbox"] = [min(ib_[0], bx_[0] - 0.006), min(ib_[1], bx_[1] - 0.005),
+                                max(ib_[2], bx_[2] + 0.006), ib_[3]]
+            t_["_recut"] = True
+    _recut_flagged(doc, cdir)
     _inherit_table_fill(doc["tree"])
     if str(doc.get("book") or "").startswith("PHY11"):
         _class11_label_italics(doc["tree"])
     if doc.get("subject") == "physics":
         _caption_label_ink(doc["tree"])
+        _formula_rows_size(doc["tree"])
+        _clear_running_head(doc)
+        _outdented_numbers(doc["tree"])
+    if re.ACTIVE:
+        _parts_from_body(doc["tree"])
     _apply_line_geom(doc["tree"], physics=doc.get("subject") == "physics")
     _apply_line_geom(doc.get("unit_tree") or [])
     _assign_paths(doc["tree"], doc["book"], doc["chapter"]["number"])
@@ -7412,9 +11681,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("chapter")
     ap.add_argument("--no-agent-text", action="store_true")
-    ap.add_argument("--lang", default="EN")
+    ap.add_argument("--lang", help="default: the book's own (EN, or HI for PHY12LH)")
     a = ap.parse_args()
-    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", a.chapter)
+    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO]H?)-ch(\d+)", a.chapter)
     if not m:
         raise SystemExit("chapter must look like BIO11L-ch01")
     book, num = m.group(1), int(m.group(2))

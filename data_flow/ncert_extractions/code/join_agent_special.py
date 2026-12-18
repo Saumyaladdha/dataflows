@@ -40,7 +40,7 @@ import collections
 import glob
 import json
 import os
-import re
+import hindi_re as re
 import unicodedata
 
 _RUN_PRIORITY = {"adjudicated": 0, "retry3": 1, "retry2": 2, "retry1": 3, "runB": 4, "runA": 5}
@@ -402,6 +402,86 @@ def _a2_block_text(chapter, page_no, block_n, steps_dir):
     return next((b.get("text") or "" for b in data.get("blocks") or [] if b.get("n") == block_n), "")
 
 
+_ROW_WORDS = re.compile("\\\\text\\{([^{}]*[\u0900-\u097f][^{}]*)\\}")
+
+
+def _words_out_of_formula(latex, near):
+    """(latex, words) without the words A2 reads as blocks of their own (`near`: the blocks before
+    and after). PHY12LH ch10 p005 sets `और` and `तथा` on rows between two formulas; A2S took them
+    into both, so each printed two and three times over; p011's (10.13) carried the whole sentence
+    above it. A word on the formula's own row, after it, stays."""
+    def lets(t):
+        return re.sub(r"[\W_]", "", t or "")
+    near = [lets(t) for t in near]
+    m = re.fullmatch(r"\s*\\begin\{(aligned|gathered|align\*?|array)\}(\{[lcr]+\})?(.*)\\end\{\1\}\s*", latex, re.S)
+    words, rows = [], None
+    if m and "\\begin" not in m.group(3):
+        rows = [r for r in re.split(r"\\\\(?:\[[^\]]*\])?", m.group(3)) if r.strip()]
+        keep = []
+        for r in rows:
+            said = "".join(_ROW_WORDS.findall(r))
+            rest = re.sub(r"[\s&,~]|\\[;,!: ]|\\q?quad", "", _ROW_WORDS.sub("", r))
+            w = lets(said)
+            if w and not rest and (w in near or len(said.split()) == 1):
+                words.append(said.strip())
+            elif len(w) >= 20 and rest and any(all(lets(x) in t for x in _ROW_WORDS.findall(r)) for t in near):
+                pass                                  # the sentence above, with its own formula
+            else:
+                keep.append(r)
+        if not keep:
+            return latex, []
+        if len(keep) == len(rows):
+            rows = None
+        elif len(keep) == 1:
+            latex = re.sub(r"^(?:\s|&|\\q?quad)+", "", keep[0]).replace("&", "").strip()
+        else:
+            latex = "\\begin{aligned}%s\\end{aligned}" % " \\\\ ".join(keep)
+    lead = re.match(r"\s*\\text\{\s*([^{}]*[\u0900-\u097f][^{}]*?)\s*\}\s*(?:\\q?quad|\\[;,: ]|~|\s)*", latex)
+    if lead and near and lets(lead.group(1)) == near[0] and latex[lead.end():].strip():
+        words.append(lead.group(1))
+        latex = latex[lead.end():].strip()
+    return latex, words
+
+
+_GREEK_TEX = {c: g for g, names in (
+    ("α", "alpha"), ("β", "beta"), ("γ", "gamma"), ("δ", "delta"), ("ε", "varepsilon epsilon"), ("θ", "theta"),
+    ("λ", "lambda"), ("μ", "mu"), ("ν", "nu"), ("π", "pi"), ("ρ", "rho"), ("σ", "sigma"), ("τ", "tau"),
+    ("φ", "phi varphi"), ("ω", "omega"), ("Φ", "Phi"), ("Δ", "Delta"), ("Ω", "Omega")) for c in names.split()}
+
+
+def _own_rows(latex, later, texts):
+    """A HINDI FORMULA'S OWN ROWS. A2's box for a formula reaches over the next row, and A2S read
+    that too: PHY12LH ch08 p008's `λ = ...` came with `तथा 1/T = ...` and `(b) E₀ = B₀c ...`, the
+    next equation's and the next paragraph's, and all three printed over each other. A row that a
+    later equation (`later`: their LaTeX) or a neighbouring text block has is left to it."""
+    import unicodedata
+
+    def key(t):
+        t = re.sub(r"\\([A-Za-z]+)", lambda m: _GREEK_TEX.get(m.group(1), m.group(0)), t or "")
+        t = unicodedata.normalize("NFKC", _flatten_latex(re.sub(r"\\q?quad|\\sin\b", lambda m: "sin" if "sin" in m.group() else " ", t)))
+        # (ch06 p006's `= 3π × 10⁻⁷ Wb` went as a copy of the next formula's `= -3π × 10⁻⁷ Wb`)
+        t = re.sub(r"[-\u2212\u2013]", "minus", re.sub(r"\\[A-Za-z]+", "", t))
+        return re.sub(r"[\W_]", "", t)
+    m = re.fullmatch(r"\s*\\begin\{(aligned|gathered|align\*?|array)\}(\{[lcr]+\})?(.*)\\end\{\1\}\s*", latex or "", re.S)
+    if not m or "\\begin" in m.group(3):
+        return latex
+    split = lambda t: [r for r in re.split(r"\\\\(?:\[[^\]]*\])?", t) if r.strip()]
+    rows = split(m.group(3))
+    theirs = {key(r) for t in later for r in split(re.sub(r"\\(?:begin|end)\{[a-z*]+\}(?:\{[lcr]+\})?", "", t or ""))}
+    texts = [key(t) for t in texts]
+    keep = [r for i, r in enumerate(rows) if not (len(key(r)) >= 4 and (
+        # (a later formula's rows are read at this one's END: ch01 p026 has two formulas of the same
+        # first row, `= 10\u207b\u2075 C / ...`, and the first lost it)
+        key(r) in theirs and all(key(x) in theirs or len(key(x)) < 4 or any(
+            t.startswith(key(x)) or t.endswith(key(x)) for t in texts) for x in rows[i:])
+        or any(t.startswith(key(r)) or t.endswith(key(r)) for t in texts)))]
+    if not keep or len(keep) == len(rows):
+        return latex
+    if len(keep) == 1:
+        return re.sub(r"^(?:\s|&|\\q?quad)+", "", keep[0]).replace("&", "").strip()
+    return "\\begin{%s}%s%s\\end{%s}" % (m.group(1), m.group(2) or "", " \\\\ ".join(keep), m.group(1))
+
+
 def _strip_prose_lead(latex, prose):
     """`latex` without a leading `\\text{...}` that repeats `prose` (the block before it).
 
@@ -522,6 +602,71 @@ def _end_above_equations(page, stats):
             stats["lines_ended_at_formula"] = stats.get("lines_ended_at_formula", 0) + 1
 
 
+def _rows_read_twice(page, stats):
+    """A display's first or last row that is also the last or first line of the text beside it.
+
+    The text reader ends its block on `= 1.4924 × 10⁻¹⁰ J` and the equation reader, whose crop
+    reaches a line either side, transcribes the same row again: PHY12LH ch13 p006 printed both
+    rows twice, and the fraction between them was squeezed to half size to make room."""
+    import join_agent_text
+    sup = str.maketrans("⁰¹²³⁴⁵⁶⁷⁸⁹₀₁₂₃₄₅₆₇₈₉", "01234567890123456789")
+
+    def plain(t):
+        t = re.sub(r"\\(?:begin|end)\{[a-z*]+\}(?:\{[lrc ]+\})?", "", t or "")
+        t = re.sub(r"\\(?:text|mathrm|mathbf|mathit|textstyle|displaystyle|left|right|[,;:!])", "", t)
+        t = t.replace("\\times", "x").replace("×", "x").translate(sup)
+        # (as a bag: `{}_2^4` and `{}^4_2` are one nuclide written in two orders)
+        return "".join(sorted(c for c in t.lower() if c.isalnum()))
+    order = page["elements_in_reading_order"]
+    texts = [e for e in order if not e.get("latex") and e.get("text_source") == "a2-agent"
+             and e.get("bbox_pt") and (e.get("text") or "").strip()]
+    texts += [e for e in order if e.get("latex") and e.get("bbox_pt") and (e.get("text") or "").strip()]
+    leads = page.pop("_eq_leads", None) or {}
+
+    def bare(t):
+        for w in join_agent_text._EQ_LEADS:
+            t = re.sub(r"^\s*(?:\\text\{\s*)?" + re.escape(w) + r"\s*\}?\\?\s*", "", t)
+        return plain(t)
+    for q in order:
+        tex = q.get("latex") or ""
+        m = re.fullmatch(r"\s*\\begin\{(aligned|gathered|align\*?)\}(.*)\\end\{\1\}\s*", tex, re.S)
+        if not m or not q.get("bbox_pt") or "\\begin" in m.group(2):
+            continue
+        rows = re.split(r"\\\\(?:\[[^\]]*\])?", m.group(2))
+        rows = [r for r in rows if r.strip()]
+        qb = q["bbox_pt"]
+        near = [e for e in texts if e is not q and min(e["bbox_pt"][2], qb[2]) - max(e["bbox_pt"][0], qb[0]) > 0]
+        up = max((e for e in near if e["bbox_pt"][1] < qb[1]), key=lambda e: e["bbox_pt"][3], default=None)
+        dn = min((e for e in near if e["bbox_pt"][1] > qb[1]), key=lambda e: e["bbox_pt"][1], default=None)
+        n0 = len(rows)
+        if up is not None and len(rows) > 1:
+            last = plain(up["text"].strip().split("\n")[-1])
+            if len(last) >= 4 and plain(rows[0]) == last:
+                rows = rows[1:]
+        if dn is not None and len(rows) > 1:
+            first = plain((dn.get("latex") or dn["text"]).strip().split("\n")[0])
+            if len(first) >= 4 and first in (plain(rows[-1]), bare(rows[-1])):
+                rows = rows[:-1]
+        if len(rows) == n0:
+            continue
+        q["latex"] = (rows[0].replace("&", "").strip() if len(rows) == 1 else
+                      "\\begin{%s}%s\\end{%s}" % (m.group(1), " \\\\ ".join(rows), m.group(1)))
+        # (the plain text holds the same rows, one a line)
+        body = (q.get("text") or "").split("\n")
+        if len(body) == n0:
+            cut = 1 if plain(body[0]) != plain(rows[0]) else 0
+            q["text"] = "\n".join(body[cut:cut + len(rows)])
+        stats["equation_rows_read_twice"] = stats.get("equation_rows_read_twice", 0) + n0 - len(rows)
+    for q in order:
+        w = leads.get(q.get("a2_block_n")) if q.get("latex") else None
+        if w and re.ACTIVE:              # (a Hindi book's word keeps its own place, see the build)
+            page.setdefault("_lead_words", []).append((q, w))
+            continue
+        if w and w not in q["latex"] and "\\begin" not in q["latex"]:
+            q["latex"] = "\\text{" + w + " }" + q["latex"]
+            q["text"] = w + " " + (q.get("text") or "")
+
+
 def apply_agent_special(layout, chapter, steps_dir="steps"):
     """Merge A2S transcriptions into `layout`, in place. Returns counts."""
     stats = {"files": 0, "tables": 0, "equations": 0, "figures": 0, "unmatched": 0}
@@ -561,6 +706,16 @@ def apply_agent_special(layout, chapter, steps_dir="steps"):
         # An adjudicated read may carry `box_pt`, the block's true box in points, when A2's box
         # was misplaced (PHY11L ch02 p005 b23 sat on the equation above it); it stands in for A2's.
         kind = (sp.get("kind") or "").lower()
+        # A PARAGRAPH TRANSCRIBED AS AN EQUATION was joined as the paragraph it is
+        # (`join_agent_text.prose_from_latex`, PHY11O ch10 p008's `is the same. If area ...`);
+        # placed again as an equation it printed a second, tiny copy over the first
+        import book_design as _bd
+        import join_agent_text as _jat
+        if (kind == "equation" and not _bd.is_measured(chapter.split("-ch")[0])
+                and (_jat.prose_from_latex(sp.get("latex"))
+                     or _jat.labelled_rows_from_latex(sp.get("latex")))):
+            stats["prose_equations_skipped"] = stats.get("prose_equations_skipped", 0) + 1
+            continue
         # A READ OF PROSE IS NO EQUATION. A2S given a clipped crop under PHY11L ch08 p008's
         # (8.x) transcribed what it saw -- `2 \\ \text{wire} \\ \text{This work is stored in the
         # wire in the form o}` -- and said so ("CLIPPED ... mostly not an equation"); set as the
@@ -826,6 +981,72 @@ def apply_agent_special(layout, chapter, steps_dir="steps"):
         # text above and below: PHY11L ch09 p007's `P = F_1/A_1 = 1.5 × 10^3 N / π(5 × 10^-2)^2 m
         # = 1.9 × 10^5 Pa` is drawn as artwork (no text-layer line), had nothing to land on, and
         # the page printed an empty gap where the book prints it.
+        # AN EQUATION'S ELEMENT IS AT ITS OWN BOX, never a row of ANOTHER equation: PHY11O ch05
+        # p012's `tan θ = 5/6 or θ = tan^-1(5/6) = 40°` (block 6, under `which gives that`) was
+        # handed the layer's `T1 sin θ = 50 N` -- the second row of block 4 -- and was typeset
+        # over it, above its sentence. Such a target is left (as layer text inside block 4's
+        # box, a copy dropped later) and the equation takes a box at A2's own place.
+        if target is not None and kind == "equation" and target.get("bbox_pt"):
+            ab_ = (sp.get("box_pt") or _a2_block_box(chapter, page_no, block_n, steps_dir))
+            tb_ = target["bbox_pt"]
+            if ab_ and min(ab_[3], tb_[3]) - max(ab_[1], tb_[1]) < -4:
+                import join_agent_text as _jat
+                _p = _jat.best_a2_path(chapter, page_no, steps_dir)
+                others = []
+                try:
+                    with open(_p, encoding="utf-8") as fh:
+                        others = [b for b in json.load(fh).get("blocks") or []
+                                  if b.get("kind") == "equation" and b.get("n") != block_n
+                                  and len(b.get("bbox") or []) == 4]
+                except (OSError, TypeError, json.JSONDecodeError):
+                    pass
+                cy_ = (tb_[1] + tb_[3]) / 2
+                if any(ob[1] - 2 <= cy_ <= ob[3] + 2 for ob in
+                       ([v * 72.0 / 200.0 for v in b["bbox"]] for b in others)):
+                    target.pop("a2_block_n", None)
+                    target["text_source"] = "pdf-text-layer"
+                    target = None
+                    stats["equation_targets_moved"] = stats.get("equation_targets_moved", 0) + 1
+                else:
+                    # ...nor the LAST LINE OF THE SENTENCE above it: PHY11O ch07 p016's `L = l_1
+                    # + ... = Σ l_i` is drawn as artwork, and its target was the layer's `is given
+                    # by` -- the second line of `The angular momentum of the ith particle is given
+                    # by`, 16pt below the formula -- so the formula was typeset over that sentence
+                    # and the sentence lost its line. Such a line goes back to its sentence.
+                    _tt = re.sub(r"\s+", " ", (target.get("text") or "")).strip()
+                    order = page["elements_in_reading_order"]
+                    up_ = None
+                    if (_tt and not re.search(r"[=+×\\^_]", _tt)
+                            and len(re.findall(r"[A-Za-z]{2,}", _tt)) >= 2):
+                        for o in order:
+                            ob = o.get("bbox_pt")
+                            if (o is target or not ob or o.get("latex")
+                                    or o.get("role") not in ("paragraph", "list")
+                                    or not (-1 <= tb_[1] - ob[3] <= 6)
+                                    or min(ob[2], tb_[2]) - max(ob[0], tb_[0]) <= 0):
+                                continue
+                            _ot = re.sub(r"\s+", " ", o.get("text") or "").strip()
+                            if _ot.endswith(_tt) and _ot != _tt:
+                                up_ = o
+                                break
+                    if up_ is not None:
+                        ub = up_["bbox_pt"]
+                        nb = [min(ub[0], tb_[0]), ub[1], max(ub[2], tb_[2]), max(ub[3], tb_[3])]
+                        pw, ph = page["page_width_pt"], page["page_height_pt"]
+                        sw, sh = page.get("sheet_pt") or (pw, ph)
+                        dx, dy = page.get("sheet_offset_pt") or (0.0, 0.0)
+                        up_["bbox_pt"] = nb
+                        up_["bbox"] = [round(nb[0] / pw, 4), round(nb[1] / ph, 4),
+                                       round(nb[2] / pw, 4), round(nb[3] / ph, 4)]
+                        up_["bbox_sheet"] = [round((nb[0] + dx) / sw, 4), round((nb[1] + dy) / sh, 4),
+                                             round((nb[2] + dx) / sw, 4), round((nb[3] + dy) / sh, 4)]
+                        for k_ in ("line_boxes_pt", "lines"):
+                            if up_.get(k_) is not None and target.get(k_):
+                                up_[k_] = list(up_[k_]) + list(target[k_])
+                        up_["line_count"] = int(up_.get("line_count") or 1) + int(target.get("line_count") or 1)
+                        order.remove(target)
+                        target = None
+                        stats["equation_targets_moved"] = stats.get("equation_targets_moved", 0) + 1
         if target is None and kind == "equation" and (sp.get("latex") or "").strip():
             box = (sp.get("box_pt") or _a2_block_box(chapter, page_no, block_n, steps_dir))
             if box and page.get("page_width_pt"):
@@ -989,6 +1210,52 @@ def apply_agent_special(layout, chapter, steps_dir="steps"):
         elif kind == "equation" and sp.get("latex"):
             sp = dict(sp, latex=_strip_prose_lead(
                 sp["latex"], _a2_block_text(chapter, page_no, block_n - 1, steps_dir)))
+            if re.ACTIVE:
+                _later = []
+                for _k in range(1, 5):
+                    try:
+                        with open(files[(page_no, block_n + _k)], encoding="utf-8") as fh:
+                            _later.append(json.load(fh).get("latex") or "")
+                    except (KeyError, OSError, json.JSONDecodeError):
+                        pass
+                _was = sp["latex"]
+                sp = dict(sp, latex=_own_rows(_was, _later, [
+                    _a2_block_text(chapter, page_no, block_n + d, steps_dir) for d in (-2, -1, 1, 2, 3)]))
+                # (the formula just above, read again as this one's first row: ch06 p011's `dε = Bv dr अतः,`)
+                for _k in (1, 2):
+                    try:
+                        with open(files[(page_no, block_n - _k)], encoding="utf-8") as fh:
+                            _prev = json.load(fh).get("latex") or ""
+                    except (KeyError, OSError, json.JSONDecodeError):
+                        continue
+                    _rows = re.split(r"\\\\(?:\[[^\]]*\])?", re.sub(
+                        r"\\(?:begin|end)\{aligned\}", "", sp["latex"]))
+                    if (len(_rows) > 1 and "\\\\" not in _prev
+                            and _own_rows("\\begin{aligned}%s\\\\ x_{zz}+y_{zz}\\end{aligned}" % _rows[0], [_prev], [])
+                            == "x_{zz}+y_{zz}"):
+                        sp = dict(sp, latex=re.sub(r"^(?:\s|&)+", "", _rows[1]).replace("&", "").strip() if len(_rows) == 2
+                                  else "\\begin{aligned}%s\\end{aligned}" % " \\\\ ".join(_rows[1:]))
+                if sp["latex"] != _was:
+                    stats["formula_rows_given_back"] = stats.get("formula_rows_given_back", 0) + 1
+                _tex, _ws = _words_out_of_formula(sp["latex"], [
+                    _a2_block_text(chapter, page_no, block_n + d, steps_dir) for d in (-1, 1)])
+                sp = dict(sp, latex=_tex)
+                for _w in _ws:
+                    page.setdefault("_lead_words", []).append((target, _w))
+                # (a word ending the formula's row that A2 also opened the next block with: ch08
+                # p008's `... t) है` and then `है (a) तरंग की ...`)
+                _tl = re.search(r"\\text\{\s*([\u0900-\u097f]+)\s*\}\s*$", _tex)
+                _nx = next((e for e in page["elements_in_reading_order"]
+                            if e.get("a2_block_n") == block_n + 1 and not e.get("latex")), None)
+                if _tl and _nx and re.match(re.escape(_tl.group(1)) + r"\s", _nx.get("text") or ""):
+                    _cut = re.match(re.escape(_tl.group(1)) + r"\s+", _nx["text"]).end()
+                    _nx["text"] = _nx["text"][_cut:]
+                    for _r in list(_nx.get("runs") or []):
+                        _d = min(_cut, len(_r.get("t") or ""))
+                        _r["t"], _cut = (_r.get("t") or "")[_d:], _cut - _d
+                        if not _cut:
+                            break
+                    _nx["runs"] = [_r for _r in _nx.get("runs") or [] if _r.get("t")]
             # AN ITEM'S LABEL IN THE LAYER'S COPY is the formula's head: PHY11L ch09 p006's
             # layer block opens `(b) Pg = 1.03 × ...`; A2S left the label out (an item label,
             # not the equation), and part (b) printed with none.
@@ -1019,6 +1286,25 @@ def apply_agent_special(layout, chapter, steps_dir="steps"):
                     target["_eq_art"] = True
                     stats["equations_drawn_as_art"] = stats.get("equations_drawn_as_art", 0) + 1
             target["latex"] = sp["latex"]
+            target.setdefault("_layer_text", target.get("text") or "")
+            # (A LAYER LINE OPENING ON SPACES starts where its first glyph does, not at the
+            # column's edge: PHY11O ch14 p020's summary formulas `                a (t) = ...` were
+            # boxed from 0.200, A2's own box from 0.29, and printed flush against the margin)
+            _ab = (sp.get("box_pt") or _a2_block_box(chapter, page_no, block_n, steps_dir))
+            _tb = target.get("bbox_pt")
+            if (_ab and _tb and _ab[0] - _tb[0] > 15
+                    and (chapter.startswith("PHY11O")
+                         or any(re.match(r"\s{3,}", (lb.get("text") or ""))
+                                for lb in target.get("line_boxes_pt") or []))
+                    and _ab[0] < _tb[2] - 20):
+                pw, ph = page["page_width_pt"], page["page_height_pt"]
+                sw, sh = page.get("sheet_pt") or (pw, ph)
+                dx, dy = page.get("sheet_offset_pt") or (0.0, 0.0)
+                nb = [_ab[0] - 2, _tb[1], _tb[2], _tb[3]]
+                target["bbox_pt"] = nb
+                target["bbox"] = [round(nb[0] / pw, 4), round(nb[1] / ph, 4), round(nb[2] / pw, 4), round(nb[3] / ph, 4)]
+                target["bbox_sheet"] = [round((nb[0] + dx) / sw, 4), round((nb[1] + dy) / sh, 4),
+                                        round((nb[2] + dx) / sw, 4), round((nb[3] + dy) / sh, 4)]
             target["_eq_a2_box"] = (sp.get("box_pt") or _a2_block_box(chapter, page_no, block_n, steps_dir))
             # The number the book prints beside it (`(7.20)`), which A2S reads apart.
             if (sp.get("number") or "").strip():
@@ -1096,8 +1382,217 @@ def apply_agent_special(layout, chapter, steps_dir="steps"):
         for page in layout["pages"]:
             join_agent_text._move_foot_lines(page, stats)
             _end_above_equations(page, stats)
+            _lead_words_into_equations(page, stats)
+            _paragraph_to_its_leftover(page, stats)
+            _drop_scraps_in_prose(page, stats)
+            _table_head_into_table(page, stats)
+            if re.ACTIVE:
+                _rows_read_twice(page, stats)
+    for page in layout["pages"]:
+        for e in page["elements_in_reading_order"]:
+            e.pop("_layer_text", None)
     layout["special_join"] = stats
     return stats
+
+
+_LEAD_WORD = re.compile(r"(?:Or|or|i\.\s?e\.|Thus|Hence|Then|So|where|and|Since|Now)[,.:]?")
+
+
+def _table_head_into_table(page, stats):
+    """A TABLE'S HEAD ROW LEFT ABOVE ITS BOX IS THE TABLE'S. PHY11O ch11 p024's 11.15 table starts
+    `Gas | Molar specific heat (Cv)` over its unit line `(cal mol⁻¹ K⁻¹)`; A2's box began at the unit
+    line, the head's layer pieces were left above it, joined 11.15 as two parts, and the crop showed
+    the table without its head. A layer piece just above a table, inside its width, whose every
+    word is in the table's grid, joins the table's box."""
+    order = page["elements_in_reading_order"]
+
+    def words(s):
+        return set(w.lower() for w in re.findall(r"[A-Za-z]{2,}", s or ""))
+    gone = []
+    for t in order:
+        tb = t.get("bbox_pt")
+        grid = t.get("table_grid") or {}
+        if t.get("role") != "table" or not tb or not grid.get("cells"):
+            continue
+        soup = set()
+        for row in grid["cells"]:
+            for c in row:
+                soup |= words(c)
+        for e in order:
+            b = e.get("bbox_pt")
+            if (e is t or not b or e.get("latex") or e.get("role") not in ("paragraph", "list")
+                    or e.get("text_source") == "a2-agent" and e.get("a2_block_n") is not None
+                    or any(e is g for g in gone)):
+                continue
+            w = words(e.get("text"))
+            if not w or not w <= soup:
+                continue
+            if not (tb[1] - 30 <= b[3] <= tb[1] + 4 and b[0] >= tb[0] - 10 and b[2] <= tb[2] + 10):
+                continue
+            nb = [min(tb[0], b[0]), min(tb[1], b[1]), max(tb[2], b[2]), tb[3]]
+            pw, ph = page["page_width_pt"], page["page_height_pt"]
+            sw, sh = page.get("sheet_pt") or (pw, ph)
+            dx, dy = page.get("sheet_offset_pt") or (0.0, 0.0)
+            t["bbox_pt"] = tb = nb
+            t["bbox"] = [round(nb[0] / pw, 4), round(nb[1] / ph, 4), round(nb[2] / pw, 4), round(nb[3] / ph, 4)]
+            t["bbox_sheet"] = [round((nb[0] + dx) / sw, 4), round((nb[1] + dy) / sh, 4),
+                               round((nb[2] + dx) / sw, 4), round((nb[3] + dy) / sh, 4)]
+            gone.append(e)
+    if gone:
+        page["elements_in_reading_order"] = [x for x in order if not any(x is g for g in gone)]
+        stats["table_heads_joined"] = stats.get("table_heads_joined", 0) + len(gone)
+
+
+def _drop_scraps_in_prose(page, stats):
+    """A FRACTION'S LOOSE PIECES INSIDE A PARAGRAPH ARE THE PARAGRAPH'S. PHY11O ch10 p007 sets
+    `F₂ = PA₂ = F₁A₂/A₁. By` and `a factor of A₂/A₁` with stacked fractions; the layer left their
+    pieces -- `F A`, `. By`, `1`, `2` -- as text of their own inside the paragraph, and the page
+    printed them as stray marks over its lines. The agent's text already holds them. A layer scrap
+    with no word of three letters, standing inside an agent paragraph's box, goes."""
+    order = page["elements_in_reading_order"]
+    paras = [e["bbox_pt"] for e in order if e.get("text_source") == "a2-agent" and not e.get("latex")
+             and e.get("role") in ("paragraph", "list") and e.get("bbox_pt")
+             and len(e.get("text") or "") > 20]
+    gone = []
+    for e in order:
+        t = (e.get("text") or "").strip()
+        b = e.get("bbox_pt")
+        if (e.get("text_source") != "pdf-text-layer" or e.get("a2_block_n") is not None or not b
+                or e.get("latex") or not t or len(t) > 12 or re.search(r"[A-Za-z]{3,}", t)
+                or not re.search(r"[A-Za-z0-9]", t)):
+            continue
+        cx, cy = (b[0] + b[2]) / 2, (b[1] + b[3]) / 2
+        if any(p[0] - 2 <= cx <= p[2] + 2 and p[1] - 6 <= cy <= p[3] + 2 for p in paras):
+            gone.append(e)
+            continue
+        # (...and one JUST PAST a paragraph's right edge on its row -- PHY11O ch13 p009's `= 0.44
+        # %.` after `Hence difference ΔV/V`, the stacked fraction between them: the paragraph's
+        # line reaches over it)
+        for q in order:
+            p = q.get("bbox_pt")
+            if (q.get("text_source") == "a2-agent" and not q.get("latex") and p
+                    and q.get("role") in ("paragraph", "list") and p[1] - 6 <= cy <= p[3] + 6
+                    and 0 <= b[0] - p[2] <= 40 and re.sub(r"\s", "", t)[:4] in re.sub(r"\s", "", q.get("text") or "")):
+                nb = [p[0], min(p[1], b[1]), max(p[2], b[2]), max(p[3], b[3])]
+                pw, ph = page["page_width_pt"], page["page_height_pt"]
+                sw, sh = page.get("sheet_pt") or (pw, ph)
+                dx, dy = page.get("sheet_offset_pt") or (0.0, 0.0)
+                q["bbox_pt"] = nb
+                q["bbox"] = [round(nb[0] / pw, 4), round(nb[1] / ph, 4), round(nb[2] / pw, 4), round(nb[3] / ph, 4)]
+                q["bbox_sheet"] = [round((nb[0] + dx) / sw, 4), round((nb[1] + dy) / sh, 4),
+                                   round((nb[2] + dx) / sw, 4), round((nb[3] + dy) / sh, 4)]
+                q.pop("line_boxes_pt", None)
+                gone.append(e)
+                break
+    if gone:
+        page["elements_in_reading_order"] = [x for x in order if not any(x is g for g in gone)]
+        stats["scraps_in_prose_dropped"] = stats.get("scraps_in_prose_dropped", 0) + len(gone)
+
+
+def _paragraph_to_its_leftover(page, stats):
+    """A PARAGRAPH SET INSIDE ANOTHER'S BOX, ITS OWN LINE LEFT OVER, MOVES TO THAT LINE.
+
+    PHY11O ch08 p009's `For h/R_E << 1, using binomial expression,` sets a stacked h/R_E in its
+    line, so the layer cut it into pieces; the agent's block was matched to `For h << R_E ,we
+    can` -- a piece of the paragraph above's last line -- and printed shrunk into that line,
+    while its own line (`h << , using binomial expression, R`) printed as loose layer text over
+    (8.15). The paragraph takes the leftover's box when every longer word of the leftover is in
+    its text and its own box lies inside another paragraph's."""
+    order = page["elements_in_reading_order"]
+
+    def inside(a, b):
+        ix = min(a[2], b[2]) - max(a[0], b[0])
+        iy = min(a[3], b[3]) - max(a[1], b[1])
+        ar = max(1e-6, (a[2] - a[0]) * (a[3] - a[1]))
+        return ix > 0 and iy > 0 and ix * iy >= 0.8 * ar
+
+    def longw(s):
+        return [w for w in re.findall(r"[A-Za-z]{3,}", s or "")]
+
+    paras = [e for e in order if e.get("text_source") == "a2-agent" and not e.get("latex")
+             and e.get("role") == "paragraph" and e.get("bbox_pt")]
+    left = [e for e in order if e.get("text_source") == "pdf-text-layer"
+            and e.get("a2_block_n") is None and e.get("bbox_pt") and not e.get("latex")
+            and e.get("role") == "paragraph"
+            and not any(inside(e["bbox_pt"], q["bbox_pt"]) for q in paras)]
+    gone = []
+    for e in paras:
+        host = next((q for q in paras if q is not e and inside(e["bbox_pt"], q["bbox_pt"])), None)
+        if host is None:
+            continue
+        ew = set(w.lower() for w in longw(e.get("text")))
+        for L in left:
+            lw = [w.lower() for w in longw(L.get("text"))]
+            if any(L is g for g in gone) or len(lw) < 2 or not all(w in ew for w in lw):
+                continue
+            for k in ("bbox_pt", "bbox", "bbox_sheet", "line_boxes_pt", "line_count", "lines",
+                      "line_pitch_pt"):
+                if L.get(k) is not None:
+                    e[k] = L[k]
+            # ...across the measure of the paragraph it was set in (the leftover starts at
+            # `h <<`, its `For` and the stacked fraction's pieces elsewhere): one line, as printed,
+            # its depth the leftover's (a fraction's numerator and denominator are not lines)
+            for k in ("bbox_pt", "bbox", "bbox_sheet"):
+                if e.get(k) and host.get(k):
+                    e[k] = [host[k][0], e[k][1], host[k][2], e[k][3]]
+            e["line_count"] = 1
+            e.pop("line_boxes_pt", None)
+            e.pop("lines", None)
+            gone.append(L)
+            stats["paragraphs_to_leftover"] = stats.get("paragraphs_to_leftover", 0) + 1
+            break
+    if gone:
+        page["elements_in_reading_order"] = [x for x in order if not any(x is g for g in gone)]
+
+
+def _lead_words_into_equations(page, stats):
+    """A LEAD WORD ON AN EQUATION'S ROW IS THE EQUATION'S. The book sets `Or,  |Δv| = v|Δr|/R` --
+    the word at the column's edge, the formula after it on one row (PHY11O ch04's centripetal
+    acceleration, `Or,  r = r0 + v0 t + ...`, ch02's `i.e.  a = a_mean ± Δa_mean`). A2 reads the
+    word as a paragraph of its own and A2S the formula without it: the word printed on a line of
+    its own and the formula stood apart, higher, at the right. A one-word paragraph beside an
+    equation, on its row and left of it, goes into the equation as `\\text{Or,}\\qquad ...`."""
+    order = page["elements_in_reading_order"]
+    eqs = [e for e in order if e.get("latex") and e.get("bbox_pt")]
+    # ...and a lead word GATHERED INTO the equation's own text (it stood inside A2's box): PHY11O
+    # ch08 p003's `or  v_p/v_A = r_A/r_p` -- the layer's `or` became one of the formula's pieces,
+    # A2S read the formula alone, and the `or` was lost
+    for e in eqs:
+        m_ = re.search(r"(?:^|\s)(Or,?|or,?)(?=\s|$)", e.get("_layer_text") or "")
+        # (never when the formula already says it, in any face: PHY11O ch05 p014's `tan θmax =
+        # µs \mathit{or} θmax = tan⁻¹ µs` has its `or` mid-row, and it was prefixed a second one)
+        if m_ and not re.search(r"(?<![A-Za-z\\])[Oo]r(?![A-Za-z])", e["latex"]):
+            e["latex"] = "\\text{" + m_.group(1) + "}\\qquad " + e["latex"]
+            stats["lead_words_into_equations"] = stats.get("lead_words_into_equations", 0) + 1
+    gone = []
+    for e in eqs:
+        eb = e["bbox_pt"]
+        for w in order:
+            wb = w.get("bbox_pt")
+            t = (w.get("text") or "").strip()
+            if (w is e or w.get("latex") or not wb or any(w is g for g in gone)
+                    or w.get("role") not in ("paragraph", "side_note")
+                    or not _LEAD_WORD.fullmatch(t)):
+                continue
+            cy = (wb[1] + wb[3]) / 2
+            # (the word STARTS left of the formula: its box may run on over trailing spaces --
+            # ch04 p016's `Or,` ends at 421, its formula starts at 415)
+            if not (eb[1] - 2 <= cy <= eb[3] + 2 and wb[0] < eb[0] - 4 and wb[2] <= eb[0] + 12
+                    and eb[0] - wb[2] < 160):
+                continue
+            if e["latex"].lstrip().startswith("\\text{" + t):
+                gone.append(w)
+                continue
+            e["latex"] = "\\text{" + t + "}\\qquad " + e["latex"]
+            e["bbox_pt"] = [min(eb[0], wb[0]), eb[1], eb[2], eb[3]]
+            for k in ("bbox", "bbox_sheet"):
+                if e.get(k) and w.get(k):
+                    e[k] = [min(e[k][0], w[k][0])] + list(e[k][1:])
+            gone.append(w)
+            stats["lead_words_into_equations"] = stats.get("lead_words_into_equations", 0) + 1
+            break
+    if gone:
+        page["elements_in_reading_order"] = [x for x in order if not any(x is g for g in gone)]
 
 
 def _measure_equation_boxes(layout, chapter, stats):
@@ -1133,8 +1628,28 @@ def _measure_equation_boxes(layout, chapter, stats):
         # (horizontal lines only: PHY12O ch13 p005's sideways `Example 13.1` tab runs down the
         # margin beside the example's formula, was measured as its glyphs, and the equation's
         # box reached down over the paragraph under it, which lost its first two rows)
+        # (each span's box without its LEADING and TRAILING SPACES: PHY11O ch14 p020's summary
+        # formula rows `                        a (t) = ...` are spans opening on two dozen spaces,
+        # and measured whole the formula was boxed from the panel's edge and set flush against it)
+        def _trim(s):
+            t, b = s["text"], list(s["bbox"])
+            n, lead, trail = len(t), len(t) - len(t.lstrip()), len(t) - len(t.rstrip())
+            if n and (lead or trail) and n > lead + trail:
+                w = (b[2] - b[0]) / n
+                b = [b[0] + lead * w, b[1], b[2] - trail * w, b[3]]
+            return tuple(b)
+        for b in _dict:
+            for ln in b.get("lines", []):
+                for s in ln["spans"]:
+                    if s["text"].strip():
+                        s["bbox"] = _trim(s)
+        # (never the page's IMPRINT or folio: PHY12O ch12 p006's (12.2) sits just above `2022-23`
+        # and `419`; measured with them, the formula was set on the imprint's line, tiny)
+        _foot = re.compile(r"^\s*(?:\d{4}-\d{2}|\d{1,4})\s*$")
         spans = [s["bbox"] for b in _dict for ln in b.get("lines", [])
                  if abs((ln.get("dir") or (1, 0))[1]) < 0.1
+                 and not (_foot.match("".join(s_["text"] for s_ in ln["spans"]))
+                          and ln["bbox"][1] > 0.9 * doc[pi].rect.height)
                  for s in ln["spans"] if s["text"].strip()]
         span_text = {tuple(s["bbox"]): s["text"] for b in _dict for ln in b.get("lines", [])
                      for s in ln["spans"] if s["text"].strip()}
@@ -1178,10 +1693,63 @@ def _measure_equation_boxes(layout, chapter, stats):
                 if (min(ob[2], a[2]) - max(ob[0], a[0]) > 0.5 * (ob[2] - ob[0])
                         and min(ob[3], a[3]) - max(ob[1], a[1]) < 0.5 * h
                         and max(ob[1] - a[3], a[1] - ob[3]) <= 48):
-                    e["_eq_a2_box"] = list(ob)
+                    # (the copy is the LAST ROW of a formula whose first row A2's box holds:
+                    # PHY12O ch03 p021's (3.62) prints `V_AC ≡ V(A) – V(C) = ...` over `= (ε1 +
+                    # ε2) – I(r1 + r2) (3.62)`; moved onto the numbered row alone, both rows
+                    # were set in its 17pt and printed tiny -- the box takes both rows)
+                    eb = e.get("bbox_pt")
+                    if (eb and a[1] <= (eb[1] + eb[3]) / 2 <= a[3]
+                            and len(words.findall(e.get("_layer_text") or "")) < 2
+                            and 0 <= ob[1] - eb[3] <= 10):
+                        e["_eq_a2_box"] = [min(eb[0], ob[0]), eb[1], max(eb[2], ob[2]), ob[3]]
+                    else:
+                        e["_eq_a2_box"] = list(ob)
                     e["_eq_on_copy"] = True
                     stats["equations_moved_to_copy"] = stats.get("equations_moved_to_copy", 0) + 1
                     break
+        # ...and an UNNUMBERED equation by its numbers: A2 put PHY12O ch01 p011's `ε0 = 8.854 ×
+        # 10^-12 C^2 N^-1 m^-2` 20pt high, over (1.2)'s denominator; measured there, it took the
+        # `0` of (1.2)'s `ε0` and printed over (1.2), while the layer's own copy of the line,
+        # `ε = 8.854 × 10–12 C2 N–1m–20`, stayed under it as broken text. A layer line, no prose,
+        # within 30pt, holding the formula's numbers in order (one of three digits or more, and
+        # one more), is where it prints -- if A2's box holds no such line already.
+        def _nums(t):
+            # (the significant ones: a lone digit is a script -- `ε0`, `C2` -- on one side only)
+            return [x for x in re.findall(r"\d+(?:\.\d+)?", unicodedata.normalize("NFKC", t or ""))
+                    if len(x) >= 2]
+
+        def _has_seq(big, small):
+            # (a layer number may run on into its flattened power: `10^{4}` prints `104`)
+            it = iter(big)
+            return all(any(y == x or y.startswith(x) and "." not in x for y in it) for x in small)
+        for e in eqs:
+            if e.get("eq_number") or e.get("_eq_on_copy"):
+                continue
+            ln_ = _nums(re.sub(r"\\[A-Za-z]+", " ", e.get("latex") or ""))
+            # (PHY12O ch01 p022's `E_A = E_1A + E_2A = 7.2 × 10^4 N C^-1`, A2's box a line low,
+            # was measured onto the page's imprint and printed over `2022-23`)
+            if len(ln_) < 2 or not any(len(x.replace(".", "")) >= 3 or "." in x for x in ln_):
+                continue
+            a = e["_eq_a2_box"]
+            best = None
+            for o in order:
+                ob = o.get("bbox_pt")
+                if (o is e or not ob or o.get("latex") or o.get("text_source") != "pdf-text-layer"
+                        or len(words.findall(o.get("text") or "")) >= 2
+                        or not _has_seq(_nums(o.get("text")), ln_)
+                        or min(ob[2], a[2]) - max(ob[0], a[0]) <= 0.5 * (ob[2] - ob[0])):
+                    continue
+                inside = (ob[1] + ob[3]) / 2
+                if a[1] <= inside <= a[3]:
+                    best = None
+                    break
+                d_ = max(ob[1] - a[3], a[1] - ob[3])
+                if d_ <= 30 and (best is None or d_ < best[0]):
+                    best = (d_, list(ob))
+            if best:
+                e["_eq_a2_box"] = best[1]
+                e["_eq_on_copy"] = True
+                stats["equations_moved_to_copy"] = stats.get("equations_moved_to_copy", 0) + 1
         # A2 READ ONE EQUATION TWICE: PHY11L ch06 p015's two-line (6.24b)/(6.24c) came as block 9
         # and its first line again as block 8, which was typeset a second time beside it. An
         # equation whose LaTeX lies whole inside another's just beside it is that one's (a
@@ -1196,10 +1764,22 @@ def _measure_equation_boxes(layout, chapter, stats):
                 return fe in fo
             return (fo == fe and (bool(o.get("eq_number")), -eqs.index(o))
                     > (bool(e.get("eq_number")), -eqs.index(e)))
+        # (...nor one with A SENTENCE BETWEEN them: PHY11O ch08 p018 prints `V = -Gm1m2/r +
+        # constant`, `The constant can be given any value ... With this choice`, then `V =
+        # -Gm1m2/r` -- 26pt apart, the second inside the first, and it was dropped)
+        def _prose_between(o, a):
+            b = o["_eq_a2_box"]
+            lo, hi = min(a[3], b[3]), max(a[1], b[1])
+            return any(x.get("text_source") == "a2-agent" and not x.get("latex") and x.get("bbox_pt")
+                       and lo - 1 <= (x["bbox_pt"][1] + x["bbox_pt"][3]) / 2 <= hi + 1
+                       and min(x["bbox_pt"][2], a[2]) - max(x["bbox_pt"][0], a[0]) > 0
+                       and len(re.findall(r"[A-Za-z]{3,}", x.get("text") or "")) >= 3
+                       for x in order)
         for e in list(eqs):
             fe, a = _flat(e.get("latex")), e["_eq_a2_box"]
             if len(fe) >= 10 and any(o is not e and _bigger(o, e, fe)
                                      and max(o["_eq_a2_box"][1] - a[3], a[1] - o["_eq_a2_box"][3]) < 30
+                                     and not _prose_between(o, a)
                                      for o in eqs):
                 eqs.remove(e)
                 order.remove(e)
@@ -1360,15 +1940,28 @@ def _measure_equation_boxes(layout, chapter, stats):
         agent_bl = [x for x in order if x.get("text_source") == "a2-agent" and not x.get("latex")
                     and x.get("bbox_pt") and (x.get("text") or "").strip()]
         for e in order:
-            if e.get("text_source") != "pdf-text-layer" or e.get("latex"):
+            # (an equation's own layer block too: PHY12O ch01 p011's `F = 9 × 10⁹ N` was put on
+            # the layer block whose first row is that sentence's end -- a row its LaTeX lacks)
+            if e.get("latex"):
+                _lf = re.sub(r"\\[A-Za-z]+|[{}\s^_\\]", "", e.get("latex") or "")
+            elif e.get("text_source") != "pdf-text-layer":
                 continue
             for ln in e.get("line_boxes_pt") or ([{"bbox_pt": e["bbox_pt"], "text": e.get("text")}]
-                                                  if e.get("bbox_pt") else []):
-                lb, lt = ln.get("bbox_pt"), re.sub(r"\s+", "", ln.get("text") or "")
+                                                  if e.get("bbox_pt") and not e.get("latex") else []):
+                if e.get("latex") and re.sub(r"\s+", "", unicodedata.normalize(
+                        "NFKC", ln.get("text") or "")) in _lf:
+                    continue
+                # (scripts folded: A2 writes PHY12O ch01 p011's `for q₁ = q₂ = 1 C, r = 1 m`
+                # with subscript digits, the layer `q1 = q2 = 1 C, r = 1 m`; unmatched, the row
+                # went into `F = 9 × 10⁹ N`'s box and the sentence lost its last line)
+                lb = ln.get("bbox_pt")
+                lt = re.sub(r"\s+", "", unicodedata.normalize("NFKC", ln.get("text") or ""))
                 if not lb or len(lt) < 3 or lb in prose:
                     continue
-                if any(re.sub(r"\s+", "", x["text"]).endswith(lt)
-                       and -4 <= lb[1] - x["bbox_pt"][3] <= 20
+                if any(re.sub(r"\s+", "", unicodedata.normalize("NFKC", x["text"])).endswith(lt)
+                       and (-4 <= lb[1] - x["bbox_pt"][3] <= 20
+                            # (or inside the sentence's own box, its last row)
+                            or x["bbox_pt"][1] <= lb[1] and lb[3] <= x["bbox_pt"][3] + 2)
                        and min(lb[2], x["bbox_pt"][2]) - max(lb[0], x["bbox_pt"][0]) > 0
                        for x in agent_bl):
                     prose.append(lb)
@@ -1606,6 +2199,34 @@ def _measure_equation_boxes(layout, chapter, stats):
                             break
                     if "eq_number_at" in e:
                         break
+            # ...and SEVERAL NUMBERS EACH ON A ROW OF ITS OWN, under its formula row: PHY11O ch15
+            # p011 prints `y (x, t) = a sin (kx - ωt) + a sin (kx - ωt + φ)`, `(15.29)` under it at
+            # the right, `= a[2 sin [...] cos φ/2]`, `(15.30)` under that. Held beside the rows,
+            # the numbers took their width and the formula printed at 6pt.
+            _nos = re.findall(r"\(\s*\d+\.\d+\s*[a-z]?\s*\)", e.get("eq_number") or "")
+            if len(_nos) > 1 and y1 > y0:
+                _lines = [(_ln["bbox"], re.sub(r"\s+", "", "".join(s["text"] for s in _ln["spans"])))
+                          for _b in _dict for _ln in _b.get("lines", [])]
+                _at, _own = [], True
+                for _n in _nos:
+                    _n = re.sub(r"\s+", "", _n)
+                    _hit = next((lb for lb, t in _lines if t.endswith(_n) and len(t) <= len(_n) + 2
+                                 and y0 - 4 <= (lb[1] + lb[3]) / 2 <= y1 + 4
+                                 and lb[0] > (x0 + x1) / 2), None)
+                    if _hit is None:
+                        _at = []
+                        break
+                    _at.append(round(min(1.0, max(0.0, ((_hit[1] + _hit[3]) / 2 - y0) / (y1 - y0))), 3))
+                    # its row is its own when no glyph of the formula, left of it, shares the row
+                    _h = _hit[3] - _hit[1]
+                    if any(lb is not _hit and lb[2] <= _hit[0] + 1 and lb[0] >= x0 - 4
+                           and min(lb[3], _hit[3]) - max(lb[1], _hit[1]) > 0.3 * _h
+                           for lb, t in _lines if t and not re.fullmatch(r"\(?\d+\.\d+[a-z]?\)?", t)):
+                        _own = False
+                if _at and _at == sorted(_at):
+                    e["eq_numbers_at"] = _at
+                    if _own:
+                        e["eq_numbers_own_row"] = True
             # A FIRST ROW SET BESIDE PROSE. PHY11L ch03 p018 prints `In component form, we have
             # : a = ax î + ay ĵ + az k̂` as one line and `where, ax = dvx/dt, ...` under it from
             # the margin: one box for both rows starts at the margin, and the formula's first

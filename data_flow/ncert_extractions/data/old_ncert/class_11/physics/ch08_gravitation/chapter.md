@@ -16,7 +16,10 @@
 - *8.10 Energy of an orbiting satellite*
 - *8.11 Geostationary and polar satellites*
 - *8.12 Weightlessness*
-- *Summary Points to ponder Exercises Additional exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises*
 
 **Chapter Eight**
 
@@ -73,6 +76,12 @@ Table 8.1 gives the approximate time periods of revolution of eight* planets aro
 The law of areas can be understood as a consequence of conservation of angular momentum whch is valid for any central force . A central force is such that the force on the planet is along the vector joining the Sun and the planet. Let the Sun be at the origin and let the position and momentum of the planet be denoted by **r** and **p** respectively. Then the area swept out by the planet of mass m in time interval ∆*t* is (Fig. 8.2) ∆**A** given by
 
 $$
+\Delta \mathbf{A} = \frac{1}{2} (\mathbf{r} \times \mathbf{v} \Delta t) \tag{8.1}
+$$
+
+Hence
+
+$$
 \Delta \mathbf{A} / \Delta \mathrm{t} = \frac{1}{2} (\mathbf{r} \times \mathbf{p})/\mathrm{m}, (\text{since } \mathbf{v} = \mathbf{p}/\mathrm{m}) \\ = \mathbf{L} / (2 \mathrm{m}) \tag{8.2}
 $$
 
@@ -86,14 +95,14 @@ where **v** is the velocity, **L** is the angular momentum equal to (**r** × **
 
 ***Example 8.1*** Let the speed of the planet at the perihelion *P* in Fig. 8.1(a) be *v<sub>P</sub>* and the Sun-planet distance SP be *r<sub>P</sub>*. Relate {*r<sub>P</sub>*, v*<sub>P</sub>*} to the corresponding quantities at the aphelion {*r<sub>A</sub>*, *v<sub>A</sub>*}. Will the planet take equal times to traverse *BAC* and *CPB* ?
 
-***Answer*** The magnitude of the angular momentum at *P* is Lₚ = mₚ rₚ vₚ, since inspection tells us that rₚ and vₚ are mutually perpendicula*r*. Similarly, LA = mₚ rA vA. From angula**r** momentum conservation
+***Answer*** The magnitude of the angular momentum at *P* is Lₚ = mₚ rₚ vₚ, since inspection tells us that rₚ and vₚ are mutually perpendicular. Similarly, *L<sub>A</sub>* = mₚ r*<sub>A</sub>* v*<sub>A</sub>*. From angular momentum conservation
 
 $$
 m_{p} r_{p} \upsilon_{p} = m_{p} r_{A} \upsilon_{A}
 $$
 
 $$
-\frac{v_p}{v_A} = \frac{r_A}{r_p}
+\text{or}\qquad \frac{v_p}{v_A} = \frac{r_A}{r_p}
 $$
 
 Since *r<sub>A</sub>* > rₚ, vₚ > v*<sub>A</sub>* .
@@ -133,6 +142,8 @@ An immediate application of the above discussion can be made to the motion of a 
 *Tr is the trejectory of the particle under the central force. At a position P, the force is directed along* **OP**, *O is the centre of the force taken as the origin. In time* ∆*t, the particle moves from* P *to P*′, *arc PP*′ *=* ∆*s = v* ∆*t. The tangent PQ at P to the trajectory gives the direction of the velocity at P. The area swept in* ∆*t is the area of sector POP*′ ≈ (*r* sin α) *PP*′*/*2 *= (r v sin a)* ∆*t/2*.)
 
 This clearly shows that the force due to earth’s gravity decreases with distance. If one assumes that the gravitational force due to the earth decreases in proportion to the inverse square of the distance from the centre of the earth, we will have
+
+earth, we will have *a<sub>m</sub>* α*R* ; *g* α*<sub>m</sub>*<sup>2</sup> *R* and we get*<sub>E</sub>*<sup>2</sup>
 
 $$
 a_{m} \alpha R_{m}^{-2} ; g \alpha R_{E}^{-2}
@@ -210,7 +221,11 @@ For the gravitational force between an extended object (like the earth) and a po
 
 - (1) **The force of attraction between a hollow spherical shell of uniform density and a point mass situated outside is just as if the entire mass of the shell is concentrated at the centre of the shell**. Qualitatively this can be understood as follows: Gravitational forces caused by the various regions of the shell have components along the line joining the point mass to the centre as well as along a direction prependicular to this line. The components prependicular to this line cancel out when summing over all regions of the shell leaving only a resultant force along the line joining the point to the centre. The magnitude of this force works out to be as stated above.
 
-**Newton’s Principia** Kepler had formulated his third law by 1619. The announcement of the underlying universal law of gravitation came about seventy years later with the publication in 1687 of Newton’s masterpiece **Philosophiae Naturalis Principia Mathematica**, often simply called the Principia. Around 1685, Edmund Halley (after whom the famous Halley’s comet is named), came to visit Newton at Cambridge and asked him about the nature of the trajectory of a body moving under the influence of an inverse square law. Without hesitation Newton replied that it had to be an ellipse, and further that he had worked it out long ago around 1665 when he was forced to retire to his farm house from Cambridge on account of a plague outbreak. Unfortunately, Newton had lost his papers. Halley prevailed upon Newton to produce his work in book form and agreed to bear the cost of publication. Newton accomplished this feat in eighteen months of superhuman effort. The Principia is a singular scientific masterpiece and in the words of Lagrange it is “the greatest production of the human mind.” The Indian born astrophysicist and Nobel laureate S. Chandrasekhar spent ten years writing a treatise on the Principia. His book, Newton’s **Principia for the Common Reader** brings into sharp focus the beauty, clarity and breath taking economy of Newton’s methods.
+### Newton’s Principia
+
+Kepler had formulated his third law by 1619. The announcement of the underlying universal law of gravitation came about seventy years later with the publication in 1687 of Newton’s masterpiece **Philosophiae Naturalis Principia Mathematica**, often simply called the **Principia**.
+
+Around 1685, Edmund Halley (after whom the famous Halley’s comet is named), came to visit Newton at Cambridge and asked him about the nature of the trajectory of a body moving under the influence of an inverse square law. Without hesitation Newton replied that it had to be an ellipse, and further that he had worked it out long ago around 1665 when he was forced to retire to his farm house from Cambridge on account of a plague outbreak. Unfortunately, Newton had lost his papers. Halley prevailed upon Newton to produce his work in book form and agreed to bear the cost of publication. Newton accomplished this feat in eighteen months of superhuman effort. The **Principia** is a singular scientific masterpiece and in the words of Lagrange it is “the greatest production of the human mind.” The Indian born astrophysicist and Nobel laureate S. Chandrasekhar spent ten years writing a treatise on the **Principia**. His book, Newton’s **Principia for the Common Reader** brings into sharp focus the beauty, clarity and breath taking economy of Newton’s methods.
 
 (2) **The force of attraction due to a hollow spherical shell of uniform density, on a point mass situated inside it is zero**. Qualitatively, we can again understand this result. Various regions of the spherical shell attract the point mass inside it in various directions. These forces cancel each other completely.
 
@@ -260,8 +275,6 @@ $$
 
 We assume that the entire earth is of uniform density and hence its mass is ME = (4π/3) R*<sub>E</sub>*³ ρ where ME is the mass of the earth *R<sub>E</sub>* is its radius and ρ is the density. On the other hand the mass of the sphere Mᵣ of radius *r* is (4π/3) ρ r³ and hence
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/12112026/ncert/2022-23/PHY11O/ch08/p190_fig03-f273ba45_12112026.png)
-
 $$
 F = G m \left( \frac{4p}{3} r \right) \frac{r^{3}}{r^{2}} = G m \left( \frac{M_{E}}{R_{E}^{3}} \right) \frac{r^{3}}{r^{2}} \\ = \frac{G m M_{\mathrm{E}}}{R_{E}{}^{3}} r \tag{8.10}
 $$
@@ -282,7 +295,7 @@ Acceleration *g* is readily measurable. *R<sub>E</sub>* is a known quantity. The
 
 ## 8.6 ACCELERATION DUE TO GRAVITY BELOW AND ABOVE THE SURFACE OF EARTH
 
-Consider a point mass *m* at a height *h* above the surface of the earth as shown in Fig. 8.8(a). The radius of the earth is denoted by *R<sub>E</sub>*. Since this point is outside the earth, its distance from the centre of the earth is (RE + h). If F(h) denoted the magnitude of the force on the point mass m, we get from Eq. (8.5) :
+Consider a point mass *m* at a height *h* above the surface of the earth as shown in Fig. 8.8(a). The radius of the earth is denoted by *R<sub>E</sub>*. Since this point is outside the earth, its distance from the centre of the earth is (*R<sub>E</sub>* *+ h*). If *F*(h) denoted the magnitude of the force on the point mass *m*, we get from Eq. (8.5) :
 
 ![Fig. 8.8 (a) g at a height h above the surface of the earth.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch08/p190_fig02_06112026.png)
 
@@ -300,17 +313,17 @@ $$
 
 This is clearly less than the value of g on the surface of earth : g = GM<sub>E</sub>/R<sub>E</sub>². For h << R<sub>E</sub>, we can expand the RHS of Eq. (8.14) :
 
-For *h*/R*<sub>E</sub>* << 1, using binomial expression,
-
 $$
 g(h) = \frac{GM_E}{R_E^2 (1 + h / R_E)^2} = g\left(1 + h / R_E\right)^{-2}
 $$
+
+For *h*/R*<sub>E</sub>* << 1, using binomial expression,
 
 $$
 g(h) \cong g\left(1 - \frac{2h}{R_E}\right) . \tag{8.15}
 $$
 
-Equation (8.15) thus tells us that for small heights h above the value of g decreases by a factor (1 – 2h/R<sub>E</sub>).
+Equation (8.15) thus tells us that for small heights h above the value of g decreases by a factor (1 – 2h/R*<sub>E</sub>*).
 
 Now, consider a point mass *m* at a depth *d* below the surface of the earth (Fig. 8.8(b)), so that its distance from the centre of the earth is (R<sub>E</sub> – d) as shown in the figure. The earth can be thought of as being composed of a smaller sphere of radius (R<sub>E</sub> – d) and a spherical shell of thickness d. The force on m due to the outer shell of thickness d is zero because the result quoted in the previous section. As far as the smaller sphere of radius (R<sub>E</sub> – d) is concerned, the point mass is outside it and hence according to the result quoted earlier, the force due to this smaller sphere is just as if the entire mass of the smaller sphere is concentrated at the centre. If Mₛ is the mass of the smaller sphere, then,
 
@@ -322,7 +335,7 @@ Since mass of a sphere is proportional to be cube of its radius.
 
 ![Fig. 8.8 (b) g at a depth d. In this case only the smaller sphere of radius (RE–d) contributes to g.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch08/p191_fig01_06112026.png)
 
-**Fig. 8.8** (b) g at a depth d. In this case only the *smaller sphere of radius (R<sub>E</sub>*–*d) contributes to g*.
+***Fig. 8.8 (b)*** *g at a depth d. In this case only the smaller sphere of radius (R<sub>E</sub>*–*d) contributes to g*.
 
 Thus the force on the point mass is
 
@@ -342,7 +355,7 @@ $$
 g(d) = \frac{F(d)}{m} \text{ is} \\ g(d) = \frac{F(d)}{m} = \frac{GM_E}{R_E^3} (R_E - d) \\ = g \frac{R_E - d}{R_E} = g(1 - d / R_E) \tag{8.19}
 $$
 
-Thus, as we go down below earth’s surface, the acceleration due gravity decreases by a factor (1 – d/R<sub>E</sub>). The remarkable thing about acceleration due to earth’s gravity is that it is maximum on its surface decreasing whether you go up or down.
+Thus, as we go down below earth’s surface, the acceleration due gravity decreases by a factor (1 – *d*/R<sub>E</sub>). The remarkable thing about acceleration due to earth’s gravity is that it is maximum on its surface decreasing whether you go up or down.
 
 ## 8.7 GRAVITATIONAL POTENTIAL ENERGY
 
@@ -366,7 +379,7 @@ $$
 W_{12} = W(h_2) - W(h_1) \tag{8.22}
 $$
 
-The work done in moving the particle is just the difference of potential energy between its final and initial positions. Observe that the constant Wₒ cancels out in Eq. (8.22). Setting h = 0 in the last equation, we get *W* ( *h* = 0 ) = Wₒ. . *h* = 0 means points on the surface of the eart*h*. Thus, Wₒ is the potential energy on the surface of the earth.
+The work done in moving the particle is just the difference of potential energy between its final and initial positions. Observe that the constant Wₒ cancels out in Eq. (8.22). Setting h = 0 in the last equation, we get *W* ( *h* = 0 ) = Wₒ. . *h* = 0 means points on the surface of the earth. Thus, Wₒ is the potential energy on the surface of the earth.
 
 If we consider points at arbitrary distance from the surface of the earth, the result just derived is not valid since the assumption that the gravitational force *mg* is a constant is no longer valid. However, from our discussion we know that a point outside the earth, the force of gravitation on a particle directed towards the centre of the earth is
 
@@ -398,7 +411,7 @@ It should be noted that an isolated system of particles will have the total pote
 
 ***Example 8.3*** Find the potential energy of a system of four particles placed at the vertices of a square of side *l*. Also obtain the potential at the centre of the square.
 
-***Answer*** Consider four masses each of mass m at the corners of a square of side *l*; See Fig. 8.9. We have four mass pairs at distance *l* and two diagona*<sub>l</sub>* pairs at distance √2 l
+***Answer*** Consider four masses each of mass m at the corners of a square of side *l*; See Fig. 8.9. We have four mass pairs at distance *l* and two diagonal pairs at distance √2 *<sub>l</sub>*
 
 Hence,
 
@@ -460,7 +473,11 @@ $$
 (V_i)_{\min} = \sqrt{\frac{2GM_E}{R_E}} \tag{8.31}
 $$
 
-Usin*g* the relation , we get
+$$
+g = GM_E / R_E^2
+$$
+
+Using the relation , we get
 
 $$
 \left(V_i\right)_{\min} = \sqrt{2gR_E} \tag{8.32}
@@ -546,7 +563,7 @@ $$
 V^{2} \quad (h = 0) = GM / R_{E} = gR_{E} \tag{8.36}
 $$
 
-where we have used the relation g = *GM* / R*<sub>E</sub>*². In every orbit, the satellite traverses a distance 2π(*R<sub>E</sub>* + *h*) with speed *V*. Its time period *T* therefore is
+where we have used the relation g = *GM* / R*<sub>E</sub>*². In every orbit, the satellite traverses a distance 2π(R<sub>E</sub> + h) with speed V. Its time period T therefore is
 
 $$
 T = \frac{2\pi(R_E + h)}{V} = \frac{2\pi(R_E + h)^{3/2}}{\sqrt{G M_E}} \tag{8.37}
@@ -678,7 +695,9 @@ $$
 
 The kinetic energy is reduced and it mimics ∆*E*, namely, ∆*K = K<sub>f</sub>* – *K<sub>i</sub>* *=* – 3.13 × 10⁹ J.
 
-The change in potential energy is twice the change in the total energy, namely ∆*V = V<sub>f</sub>* – *V<sub>i</sub>* *=* – 6.25 × 10⁹ J
+The change in potential energy is twice the change in the total energy, namely
+
+∆*V = V<sub>f</sub>* – *V<sub>i</sub>* *=* – 6.25 × 10⁹ J
 
 ## 8.11 GEOSTATIONARY AND POLAR SATELLITES
 
@@ -694,9 +713,9 @@ and for *T* = 24 hours, *h* works out to be 35800 km. which is much larger than 
 
 ***Fig. 8.11*** *A Polar satellite. A strip on earth’s surface (shown shaded) is visible from the satellite during one cycle. For the next revolution of the satellite, the earth has rotated a little on its axis so that an adjacent strip becomes visible*.
 
-It is known that electromagnetic waves above a certain frequency are not reflected from ionosphere. Radio waves used for radio broadcast which are in the frequency range 2 MHz to 10 MHz, are below the critical frequency. They are therefore reflected by the ionosphere.
+It is known that electromagnetic waves above a certain frequency are not reflected from ionosphere. Radio waves used for radio broadcast which are in the frequency range 2 MHz to 10 MHz, are below the critical frequency. They are therefore reflected by the ionosphere. Thus radio waves broadcast from an antenna can be received at points far away where the direct wave fail to reach on account of the curvature of the earth. Waves used in television broadcast or other forms of communication have much higher frequencies and thus cannot be received beyond the line of sight. A Geostationery satellite, appearing fixed above the broadcasting station can however receive these signals and broadcast them back to a wide area on earth. The INSAT group of satellites sent up by India are one such group of Geostationary satellites widely used for telecommunications in India.
 
-**India’s Leap into Space** India started its space programme in 1962 when Indian National Committee for Space Research was set up by the Government of India which was superseded by the Indian Space Research Organisation (ISRO) in 1969. ISRO identified the role and importance of space technology in nation’s development and bringing space to the service of the common man. India launched its first low orbit satellite Aryabhata in 1975, for which the launch vehicle was provided by the erstwhile Soviet Union. ISRO started employing its indigenous launching vehicle in 1979 by sending Rohini series of satellites into space from its main launch site at Satish Dhawan Space Center, Sriharikota, Andhra Pradesh. The tremendous progress in India’s space programme has made ISRO one of the six largest space agencies in the world. ISRO develops and delivers application specific satellite products and tools for broadcasts, communication, weather forecasts, disaster management tools, Geographic Information System, cartography, navigation, telemedicine, dedicated distance education satellite etc. In order to achieve complete self-reliance in these applications, cost effective and reliable Polar Satellite Launch Vehicle (PSLV) was developed in early 1990s. PSLV has thus become a favoured carrier for satellites of various countries, promoting unprecedented international collaboration. In 2001, the Geosynchronous Satellite Launch Vehicle (GSLV) was developed for launching heavier and more demanding Geosynchronous communication satellites. Various research centers and autonomous institutions for remote sensing, astronomy and astrophysics, atmospheric sciences and space research are functioning under the aegis of the Department of Space, Government of India. Success of lunar (Chandrayaan) and inter planetary (Mangalyaan) missions along with other scientific projects has been landmark achievements of ISRO. Future endeavors of ISRO in-clude human space flight projects, the development of heavy lift launchers, reusable launch vehicles, semi-cryogenic engines, single and two stage to orbit (SSTO and TSTO) vehicles, development and use of composite materials for space application etc. In 1984 Rakesh Sharma became the first Indian to go into outer space aboard in a USSR spaceship. (*www.isro.gov.in*) Thus radio waves broadcast from an antenna can be received at points far away where the direct wave fail to reach on account of the curvature of the earth. Waves used in television broadcast or other forms of communication have much higher frequencies and thus cannot be received beyond the line of sight. A Geostationery satellite, appearing fixed above the broadcasting station can however receive these signals and broadcast them back to a wide area on earth. The INSAT group of satellites sent up by India are one such group of Geostationary satellites widely used for telecommunications in India.
+**India’s Leap into Space** India started its space programme in 1962 when Indian National Committee for Space Research was set up by the Government of India which was superseded by the Indian Space Research Organisation (ISRO) in 1969. ISRO identified the role and importance of space technology in nation’s development and bringing space to the service of the common man. India launched its first low orbit satellite Aryabhata in 1975, for which the launch vehicle was provided by the erstwhile Soviet Union. ISRO started employing its indigenous launching vehicle in 1979 by sending Rohini series of satellites into space from its main launch site at Satish Dhawan Space Center, Sriharikota, Andhra Pradesh. The tremendous progress in India’s space programme has made ISRO one of the six largest space agencies in the world. ISRO develops and delivers application specific satellite products and tools for broadcasts, communication, weather forecasts, disaster management tools, Geographic Information System, cartography, navigation, telemedicine, dedicated distance education satellite etc. In order to achieve complete self-reliance in these applications, cost effective and reliable Polar Satellite Launch Vehicle (PSLV) was developed in early 1990s. PSLV has thus become a favoured carrier for satellites of various countries, promoting unprecedented international collaboration. In 2001, the Geosynchronous Satellite Launch Vehicle (GSLV) was developed for launching heavier and more demanding Geosynchronous communication satellites. Various research centers and autonomous institutions for remote sensing, astronomy and astrophysics, atmospheric sciences and space research are functioning under the aegis of the Department of Space, Government of India. Success of lunar (Chandrayaan) and inter planetary (Mangalyaan) missions along with other scientific projects has been landmark achievements of ISRO. Future endeavors of ISRO in-clude human space flight projects, the development of heavy lift launchers, reusable launch vehicles, semi-cryogenic engines, single and two stage to orbit (SSTO and TSTO) vehicles, development and use of composite materials for space application etc. In 1984 Rakesh Sharma became the first Indian to go into outer space aboard in a USSR spaceship. (*www.isro.gov.in*)
 
 Another class of satellites are called the Polar satellites (Fig. 8.11). These are low altitude (*h* ≈ 500 to 800 km) satellites, but they go around the poles of the earth in a north-south direction whereas the earth rotates around its axis in an east-west direction. Since its time period is around 100 minutes it crosses any altitude many times a day. However, since its height h above the earth is about 500-800 km, a camera fixed on it can view only small strips of the earth in one orbit. Adjacent strips are viewed in the next orbit, so that in effect the whole earth can be viewed strip by strip during the entire day. These satellites can view polar and equatorial regions at close distances with good resolution. Information gathered from such satellites is extremely useful for remote sensing, meterology as well as for environmental studies of the earth.
 
@@ -818,6 +837,10 @@ $$
 
 The constant can be given any value. The simplest choice is to take it to be zero. With this choice
 
+$$
+V = -\frac{G m_1 m_2}{r}
+$$
+
 This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of the gravitational energy is the same as choosing the arbitrary constant in the potential energy. Note that the gravitational force is not altered by the choice of this constant. 6. The total mechanical energy of an object is the sum of its kinetic energy (which is always positive) and the potential energy. Relative to infinity (i.e. if we presume that the potential energy of the object at infinity is zero), the gravitational potential energy of an object is negative. The total energy of a satellite is negative. 7. The commonly encountered expression *m g h* for the potential energy is actually an approximation to the difference in the gravitational potential energy discussed in the point 6, above. 8. Although the gravitational force between two particles is central, the force between two finite rigid bodies is not necessarily along the line joining their centre of mass. For a spherically symmetric body however the force on a particle external to the body is as if the mass is concentrated at the centre and this force is therefore central. 9. The gravitational force on a particle inside a spherical shell is zero. However, (unlike a metallic shell which shields electrical forces) the shell does not shield other bodies outside it from exerting gravitational forces on a particle inside. *Gravitational shielding is not possible*.
 
 ## Exercises
@@ -839,6 +862,12 @@ This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of 
    (c) Acceleration due to gravity is independent of mass of the earth/mass of the body.
 
    (d) The formula –G M m(1/r₂ – 1/r₁) is more/less accurate than the formula mg(r₂ – r₁) for the difference of potential energy between two points r₂ and r₁ distance away from the centre of the earth.
+
+**8.3** Suppose there existed a planet that went around the Sun twice as fast as the earth. What would be its orbital size as compared to that of the earth ?
+
+**8.4** Io, one of the satellites of Jupiter, has an orbital period of 1.769 days and the radius of the orbit is 4.22 × 10⁸ m. Show that the mass of Jupiter is about one-thousandth that of the sun.
+
+**8.5** Let us assume that our galaxy consists of 2.5 × 10¹¹ stars each of one solar mass. How long will a star at a distance of 50,000 ly from the galactic centre take to complete one revolution ? Take the diameter of the Milky Way to be 10⁵ ly.
 
 **8.6** Choose the correct alternative:
 
@@ -963,56 +992,6 @@ This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of 
 | 35. | INSAT-3A | Apr. 10, 2003 | Ariane5-V160ᶜ | Climate & Environment, Communication |
 | 36. | GSAT-2 | May 08, 2003 | GSLV-D2/GSAT-2ᵇ | Communication |
 
-1. Aryabhata Apr. 19, 1975 C-1 Intercosmos*<sup>a</sup>* Experimental
-
-2. Bhaskara-I Jun. 07, 1979 C-1 Intercosmos*<sup>a</sup>* Earth Observation, Experimental
-
-3. Rohini Technology Payload (RTP) Aug. 10, 1979 SLV-3E1*<sup>b</sup>* Experimental
-
-4. Rohini Satellite RS-1 Jul. 18, 1980 SLV-3E2*<sup>b</sup>* Experimental
-
-5. Rohini Satellite RS-D1 May 31, 1981 SLV-3D1*<sup>b</sup>* Earth Observation
-
-   7. Bhaskara-II Nov. 20, 1981 C-1 Intercosmosa Earth Observation, Experimental
-
-   8. INSAT-1A Apr. 10, 1982 Deltad Communication
-
-   11. SROSS-1 Mar. 24, 1987 ASLV-D1b Experimental
-
-   12. IRS-1A Mar. 17, 1988 Vostoke Earth Observation
-
-   13. SROSS-2 Jul. 13, 1988 ASLV-D2b Earth Observation, Experimental
-
-   15. INSAT-1D Jun. 12, 1990 Delta 4925d Communication
-
-   16. IRS-1B Aug. 29, 1991 Vostoke Earth Observation
-
-   17. SROSS-C May 20, 1992 ASLV-D3b Experimental
-
-   18. INSAT-2A Jul. 10, 1992 Ariane-44L H10c Communication
-
-   20. IRS-1E Sep. 20, 1993 PSLV-D1b Earth Observation
-
-   21. SROSS-C2 May 04, 1994 ASLV-D4b Experimental
-
-   22. IRS-P2 Oct. 15, 1994 PSLV-D2b Earth Observation
-
-   24. IRS-1C Dec. 28, 1995 Molniyae Earth Observation
-
-   25. IRS-P3 Mar. 21, 1996 PSLV-D3/IRS-P3b Earth Observation
-
-   27. IRS-1D Sep. 29, 1997 PSLV-C1/IRS-1Db Earth Observation
-
-   29. Oceansat (IRS-P4) May 26, 1999 PSLV-C2/IRS-P4b Earth Observation
-
-   30. INSAT-3B Mar. 22, 2000 Ariane-5Gc Communication
-
-   32. The Technology Experiment Oct. 22, 2001 PSLV-C3/TESb Earth Observation Satellite (TES)
-
-   33. INSAT-3C Jan. 24, 2002 Ariane5-V147c Climate & Environment, Communication
-
-   35. INSAT-3A Apr. 10, 2003 Ariane5-V160c Climate & Environment, Communication
-
 ![37. INSAT-3E Sep. 28, 2003 Ariane5-V162c Communication
 38. IRS-P6 / RESOURCESAT-1 Oct. 17, 2003 PSLV-C5/ Earth Observation RESOURCESAT-1b
 39. EDUSAT Sep. 20, 2004 GSLV-F01/ Communication EDUSAT(GSAT-3)b
@@ -1043,7 +1022,7 @@ This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of 
 64. Jugnu Oct. 12, 2011 PSLV-C18/ University/Academic Megha-Tropiquesb Institute
 65. RISAT-1 Apr. 26, 2012 PSLV-C19/RISAT-1b Earth Observation
 66. GSAT-10 Sep. 29, 2012 Ariane-5 VA-209c Communication, Navigation
-67. SARAL Feb. 25, 2013 PSLV-C20/SARALb Climate & Environment, Earth Observation](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch08/p204_table01_06112026.png)
+67. SARAL Feb. 25, 2013 PSLV-C20/SARALb Climate & Environment, Earth Observation](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch08/p204_table01-3ffcd101_07122026_2dd2d162.png)
 
 37. INSAT-3E Sep. 28, 2003 Ariane5-V162*<sup>c</sup>* Communication
 38. IRS-P6 / RESOURCESAT-1 Oct. 17, 2003 PSLV-C5/ Earth Observation RESOURCESAT-1*<sup>b</sup>*
@@ -1077,36 +1056,6 @@ This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of 
 66. GSAT-10 Sep. 29, 2012 Ariane-5 VA-209*<sup>c</sup>* Communication, Navigation
 67. SARAL Feb. 25, 2013 PSLV-C20/SARAL*<sup>b</sup>* Climate & Environment, Earth Observation
 
-| PSLV-C22/IRNSS-1Aᵇ |
-| --- |
-| Ariane-5 VA-214ᶜ |
-| Ariane-5 VA-215ᶜ |
-| PSLV-C25ᵇ |
-| GSLV-D5/GSAT-14ᵇ |
-| PSLV-C24/IRNSS-1Bᵇ |
-| PSLV-C26/IRNSS-1Cᵇ |
-| Ariane-5 VA-221ᶜ |
-| LVM-3/CARE Missionᵇ |
-| PSLV-C27/IRNSS-1Dᵇ |
-| GSLV-D6ᵇ |
-| PSLV-C30ᵇ |
-| Ariane-5 VA-227ᶜ |
-| PSLV-C31/IRNSS-1Eᵇ |
-| PSLV-C32/IRNSS-1Fᵇ |
-| PSLV-C33/IRNSS-1Gᵇ |
-| PSLV-C34/CARTOSAT-2 Series Satelliteᵇ |
-| PSLV-C34/CARTOSAT-2 Series Satelliteᵇ |
-| PSLV-C34/CARTOSAT-2 Series Satelliteᵇ |
-| GSLV-F05/INSAT-3DRᵇ |
-| PSLV-C35/SCATSAT-1ᵇ |
-| PSLV-C35/SCATSAT-1ᵇ |
-| PSLV-C35/SCATSAT-1ᵇ |
-| Ariane-5 VA-231ᶜ |
-| PSLV-C36/RESOURCESAT-2Aᵇ |
-| PSLV-C37/Cartosat -2 Series Satelliteᵇ |
-| PSLV-C37/Cartosat -2 Series Satelliteᵇ |
-| PSLV-C37/Cartosat -2 Series Satelliteᵇ |
-
 ![68. IRNSS-1A Jul. 01, 2013 PSLV-C22/IRNSS-1Aᵇ Navigation
 69. INSAT-3D Jul. 26, 2013 Ariane-5 VA-214ᶜ Climate & Environment, Disaster Management System
 70. GSAT-7 Aug. 30, 2013 Ariane-5 VA-215ᶜ Communication
@@ -1115,7 +1064,7 @@ This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of 
 73. IRNSS-1B Apr. 04, 2014 PSLV-C24/IRNSS-1Bᵇ Navigation
 74. IRNSS-1C Oct. 16, 2014 PSLV-C26/IRNSS-1Cᵇ Navigation
 75. GSAT-16 Dec. 07, 2014 Ariane-5 VA-221ᶜ Communication
-76. Crew module Atmospheric Dec. 18, 2014 LVM-3/CARE Missionᵇ Experimental Reentry Experiment](https://d30lmobgrc5gb8.cloudfront.net/general/07112026/ncert/2022-23/PHY11O/ch08/p205_table02-767f628e_07112026.png)
+76. Crew module Atmospheric Dec. 18, 2014 LVM-3/CARE Missionᵇ Experimental Reentry Experiment](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch08/p205_table01-7781d108_07122026_06c0e724.png)
 
 68. IRNSS-1A Jul. 01, 2013 PSLV-C22/IRNSS-1Aᵇ Navigation
 69. INSAT-3D Jul. 26, 2013 Ariane-5 VA-214ᶜ Climate & Environment, Disaster Management System
@@ -1145,7 +1094,7 @@ This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of 
 92. ResourceSat-2A Dec. 07, 2016 PSLV-C36/ Earth Observation RESOURCESAT-2Aᵇ
 93. Cartosat -2 Series Satellite Feb. 15, 2017 PSLV-C37/Cartosat -2 Earth Observation Series Satelliteᵇ
 94. INS-1A Feb. 15, 2017 PSLV-C37/Cartosat -2 Experimental Series Satelliteᵇ
-95. INS-1B Feb. 15, 2017 PSLV-C37/Cartosat -2 Experimental Series Satelliteᵇ](https://d30lmobgrc5gb8.cloudfront.net/general/11112026/ncert/2022-23/PHY11O/ch08/p205_table03-a459a7a9_11112026.png)
+95. INS-1B Feb. 15, 2017 PSLV-C37/Cartosat -2 Experimental Series Satelliteᵇ](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch08/p205_table02-04a65fef_07122026_fa6db93a.png)
 
 77. IRNSS-1D Mar. 28, 2015 PSLV-C27/IRNSS-1Dᵇ Navigation
 78. GSAT-6 (INSAT-4E) Aug. 27, 2015 GSLV-D6ᵇ Communication
@@ -1166,19 +1115,6 @@ This choice implies that *V* → 0 as *r* → ∞. Choosing location of zero of 
 93. Cartosat -2 Series Satellite Feb. 15, 2017 PSLV-C37/Cartosat -2 Earth Observation Series Satelliteᵇ
 94. INS-1A Feb. 15, 2017 PSLV-C37/Cartosat -2 Experimental Series Satelliteᵇ
 95. INS-1B Feb. 15, 2017 PSLV-C37/Cartosat -2 Experimental Series Satelliteᵇ
-
-96. GSAT-9 May 05, 2017 GSLV-F09/GSAT-9*<sup>b</sup>* Communication
-
-97. GSAT-19 Jun. 05, 2017 GSLV Mk III-D1/ Communication GSAT-19 Mission*<sup>b</sup>*
-98. Cartosat-2 Series Satellite Jun. 23, 2017 PSLV-C38/Cartosat-2 Earth Observation Series Satellite*<sup>b</sup>*
-99. NIUSAT Jun. 23, 2017 PSLV-C38/Cartosat-2 University/ Series Satellite*<sup>b</sup>* Academic Institute
-   100. GSAT-17 Jun. 29, 2017 Ariane-5 VA-238*<sup>c</sup>* Communication
-   101. IRNSS-1H Aug. 31, 2017 PSLV-C39*<sup>/</sup>*IRNSS- Navigation 1H Mission*<sup>b</sup>*
-   102. INS-1C Jan. 12, 2018 PSLV-C40/Cartosat-2 Experimental Series Satellite Mission*<sup>b</sup>*
-   103. Mircosat Jan. 12, 2018 PSLV-C40/Cartosat-2 Experimental Series Satellite Mission*<sup>b</sup>*
-   104. Cartosat-2 Series Satellite Jan. 12, 2018 PSLV-C40/Cartosat-2 Earth Observation Series Satellite Mission*<sup>b</sup>*
-   105. GSAT-6A Mar. 29, 2018 GSLV-F08/GSAT-6A Communication Mission*<sup>b</sup>*
-   106. IRNSS-1I Apr. 12, 2018 PSLV-C41/IRNSS-1I*<sup>b</sup>* Navigation
 
 | 96. | GSAT-9 | May 05, 2017 | GSLV-F09/GSAT-9ᵇ | Communication |
 | --- | --- | --- | --- | --- |

@@ -1,0 +1,16 @@
+{
+  "kind": "table",
+  "header": ["भौतिक राशि", "प्रतीक", "विमाएँ", "मात्रक", "टिप्पणी"],
+  "rows": [
+    ["सदिश क्षेत्रफल-अवयव", "$\\Delta\\mathbf{S}$", "$[\\mathrm{L}^{2}]$", "$\\mathrm{m}^{2}$", "$\\Delta\\mathbf{S} = \\Delta S\\,\\hat{\\mathbf{n}}$"],
+    ["विद्युत क्षेत्र", "$\\mathbf{E}$", "$[\\mathrm{MLT}^{-3}\\mathrm{A}^{-1}]$", "$\\mathrm{V\\,m}^{-1}$", ""],
+    ["वैद्युत फ्लक्स", "$\\phi$", "$[\\mathrm{ML}^{3}\\mathrm{T}^{-3}\\mathrm{A}^{-1}]$", "$\\mathrm{V\\,m}$", "$\\Delta\\phi = \\mathbf{E} . \\Delta\\mathbf{S}$"],
+    ["द्विध्रुव आघूर्ण", "$\\mathbf{p}$", "$[\\mathrm{LTA}]$", "$\\mathrm{C\\,m}$", "ऋणावेश से धनावेश की ओर निर्दिष्ट सदिश"],
+    ["आवेश घनत्व:", "", "", "", ""],
+    ["रैखिक", "$\\lambda$", "$[\\mathrm{L}^{-1}\\mathrm{TA}]$", "$\\mathrm{C\\,m}^{-1}$", "आवेश/लंबाई"],
+    ["पृष्ठीय", "$\\sigma$", "$[\\mathrm{L}^{-2}\\mathrm{TA}]$", "$\\mathrm{C\\,m}^{-2}$", "आवेश/क्षेत्रफल"],
+    ["आयतन", "$\\rho$", "$[\\mathrm{L}^{-3}\\mathrm{TA}]$", "$\\mathrm{C\\,m}^{-3}$", "आवेश/आयतन"]
+  ],
+  "repeated_header": false,
+  "note": "The running header above the table and the grey panel below it are outside the target box and were left out. The row 'आवेश घनत्व:' is a sub-heading for the three rows under it; its other cells are blank as printed. The remark cell of the 'विद्युत क्षेत्र' row is blank as printed."
+}

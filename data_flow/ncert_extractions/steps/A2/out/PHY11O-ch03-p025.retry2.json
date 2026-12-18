@@ -1,0 +1,163 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "To calculate the area under this curve [Fig. 3.31 (ii)], let us employ the following trick. Divide the interval on x-axis from a to b into a large number (N) of small intervals: x₀(=a) to x₁, x₁ to x₂ ; x₂ to x₃, ................................ xN-1 to xN (=b). The area under the curve is thus divided into N strips. Each strip is approximately a rectangle, since the variation of F(x) over a strip is negligible. The area of the iᵗʰ strip shown [Fig. 3.31(ii)] is then approximately",
+   "continues_from_previous": false,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    670,
+    405,
+    1055,
+    445
+   ],
+   "text": ""
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "where ∆x is the width of the strip which we have taken to be the same for all the strips. You may wonder whether we should put F(xᵢ₋₁) or the mean of F(xᵢ) and F(xᵢ₋₁) in the above expression. If we take N to be very very large (N→∞ ), it does not really matter, since then the strip will be so thin that the difference between F(xᵢ) and F(xᵢ₋₁) is vanishingly small. The total area under the curve then is:",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    700,
+    625,
+    1020,
+    725
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "The limit of this sum as N→∞ is known as the integral of F(x) over x from a to b. It is given a special symbol as shown below:",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    775,
+    825,
+    950,
+    930
+   ],
+   "text": ""
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "text": "The integral sign ∫ looks like an elongated S, reminding us that it basically is the limit of the sum of an infinite number of terms.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "A most significant mathematical fact is that integration is, in a sense, an inverse of differentiation.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "Suppose we have a function g (x) whose derivative is f (x), i.e. $\\displaystyle f(x) = \\frac{dg(x)}{dx}$",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "The function g (x) is known as the indefinite integral of f (x) and is denoted as:",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    765,
+    1200,
+    955,
+    1265
+   ],
+   "text": ""
+  },
+  {
+   "n": 13,
+   "kind": "paragraph",
+   "text": "An integral with lower and upper limits is known as a definite integral. It is a number. Indefinite integral has no limits; it is a function.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 14,
+   "kind": "paragraph",
+   "text": "A fundamental theorem of mathematics states that",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 15,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    720,
+    1450,
+    1095,
+    1555
+   ],
+   "text": ""
+  },
+  {
+   "n": 16,
+   "kind": "paragraph",
+   "text": "As an example, suppose f (x) = x² and we wish to determine the value of the definite integral from x =1 to x = 2. The function g (x) whose derivative is x² is x³/3. Therefore,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 17,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    720,
+    1665,
+    1065,
+    1770
+   ],
+   "text": ""
+  },
+  {
+   "n": 18,
+   "kind": "paragraph",
+   "text": "Clearly, to evaluate definite integrals, we need to know the corresponding indefinite integrals. Some common indefinite integrals are",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "MOTION IN A STRAIGHT LINE",
+  "63",
+  "2022-23"
+ ],
+ "note": "Page is the chapter's calculus appendix material (area under a curve, integration). previous_page_last_block was null, so the first block's continuation is judged from the image: it opens with an indented new paragraph. The page ends mid-sentence ('Some common indefinite integrals are'), continuing on the next page. Subscripts N-1 and N in 'xN-1 to xN' are printed as subscripts but Unicode has no subscript capital N, so they are kept as in the text layer. The integral sign glyph in block 7 is printed on the page but missing from the text layer. Seven display/inline equations deferred as needs_special. | retry2: block 10's formula inline at the end of block 9."
+}

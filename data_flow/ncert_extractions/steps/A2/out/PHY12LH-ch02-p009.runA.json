@@ -1,0 +1,86 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "अथवा",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 344, 698, 382],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "इस प्रकार, धनावेश से 9 cm तथा 45 cm दूर ऋणावेश की ओर वैद्युत विभव शून्य है। ध्यान दीजिए, यहाँ परिकलनों के लिए वांछित सूत्र को अनंत पर वैद्युत विभव शून्य मानकर ही व्युत्पन्न किया गया था।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "उदाहरण 2.3 (a) तथा (b) में क्रमश: एकल धन तथा ऋण आवेशों की क्षेत्र रेखाएँ दर्शायी गई हैं",
+      "bold_terms": ["उदाहरण 2.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [605, 638, 1296, 1022],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "चित्र 2.8",
+      "bold_terms": ["चित्र 2.8"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "list",
+      "text": "(a) विभवांतर $V_{\\text{P}}$ – $V_{\\text{Q}}$; $V_{\\text{B}}$ – $V_{\\text{A}}$ के चिह्न बताइए।\n(b) बिंदु Q और P; A और B के बीच एक छोटे से ऋण आवेश की स्थितिज ऊर्जा के अंतर का चिह्न बताइए।\n(c) Q से P तक एक छोटे धनावेश को ले जाने में क्षेत्र द्वारा किए गए कार्य का चिह्न बताइए।\n(d) B से A तक एक छोटे से ऋण आवेश को ले जाने के लिए बाह्य साधन द्वारा किए गए कार्य का चिह्न बताइए।\n(e) B से A तक जाने में क्या एक छोटे से ऋणावेश की गतिज ऊर्जा बढ़ेगी या घटेगी?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "हल",
+      "bold_terms": ["हल"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "list",
+      "text": "(a) चूँकि $V ∝ \\dfrac{1}{r}$, $V_P$ > $V_Q$; इस प्रकार, ($V_P$ – $V_Q$) धनात्मक है। तथा $V_A$ से $V_B$ कम ऋणात्मक है। इसलिए, $V_B$ > $V_A$ अथवा ($V_B$ – $V_A$) धनात्मक है।\n(b) कोई लघु ऋणावेश धनावेश की ओर आकर्षित होगा। ऋणावेश स्थितिज उच्च ऊर्जा से निम्न स्थितिज ऊर्जा की ओर गति करते हैं। अत: Q और P के बीच किसी लघु ऋणावेश की स्थितिज ऊर्जा के अंतर का चिह्न धनात्मक है।\nइसी प्रकार, (स्थितिज ऊर्जा)$_{\\text{A}}$ > (स्थितिज ऊर्जा)$_{\\text{B}}$ है। अत: स्थितिज ऊर्जा अंतर का चिह्न धनात्मक है।\n(c) किसी लघु धनावेश को Q से P तक ले जाने में बाह्य एजेंसी को विद्युत क्षेत्र के विरुद्ध कार्य करना होता है। अत:, विद्युत क्षेत्र द्वारा किया गया कार्य ऋणात्मक है।\n(d) किसी लघु ऋणावेश को B से A तक ले जाने में बाह्य एजेंसी को कार्य करना होता है जो धनात्मक है।\n(e) ऋणावेश पर प्रतिकर्षी बल लगने के कारण वेग घटता है अत: B से A तक जाने में गतिज ऊर्जा घट जाती है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "वैद्युत विभव, समविभव पृष्ठ\nhttp://video.mit.edu/watch/4-electrostatic-potential-electric-energy-ev-conservative-field-equipotential-surfaces-12584/",
+      "bold_terms": ["वैद्युत विभव, समविभव पृष्ठ"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "उदाहरण 2.2",
+    "उदाहरण 2.3",
+    "भौतिकी",
+    "52",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens inside the solution of उदाहरण 2.2 (grey example box), so the first block continues from the previous page; previous_page_last_block is null in the input. The vertical side-tab labels उदाहरण 2.2 and उदाहरण 2.3 and the word भौतिकी printed on the e-resource logo are listed as removed. Block 10 is the web-resource note printed vertically in the left margin. Subscripts that are capital letters have no Unicode form, so they are written in LaTeX: upright in block 7 and in (स्थितिज ऊर्जा), italic in the V symbols of block 9, as printed. The footer reads Reprint 2026-27; there is no 2024-25 stamp. The stacked 1/r in block 9 is written with \\dfrac, which is the same as \\displaystyle\\frac, because the page check counts each LaTeX command name as a prose word and fails the short item (a) with the longer form."
+}

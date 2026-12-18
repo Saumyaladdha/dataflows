@@ -4,6 +4,8 @@
 
 *Printed pages 514–531*
 
+## Chapter Fifteen
+
 ## 15.1 Introduction
 
 *Communication is the act of transmission of information*. Every living creature in the world experiences the need to impart or receive information almost continuously with others in the surrounding world. For communication to be successful, it is essential that the sender and the receiver understand a common *language*. Man has constantly made endeavors to improve the quality of communication with other human beings. Languages and methods used in communication have kept evolving from prehistoric to modern times, to meet the growing demands in terms of speed and complexity of information. It would be worthwhile to look at the major milestones in events that promoted developments in communications, as presented in Table 15.1.
@@ -26,11 +28,7 @@ Modern communication has its roots in the 19ᵗʰ and 20ᵗʰ century in the wor
 
 ## 15.2 Elements of a Communication System
 
-Communication pervades all stages of life of all living creatures. Irrespective of its nature, every communication system has three essential elements-
-
-It is believed that minister Birbal experimented with the arrangement to decide the number of drummers posted between the place where the queen stayed and the place where the king stayed.
-
-WWW may be regarded as the mammoth encyclopedia of knowledge accessible to everyone round the clock throughout the year. transmitter, medium/channel and receiver. The block diagram shown in Fig. 15.1 depicts the general form of a communication system.
+Communication pervades all stages of life of all living creatures. Irrespective of its nature, every communication system has three essential elements-transmitter, medium/channel and receiver. The block diagram shown in Fig. 15.1 depicts the general form of a communication system.
 
 ![FIGURE 15.1 Block diagram of a generalised communication system.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch15/PHY12O-ch15-p515_fig01_13112026.svg)
 
@@ -55,7 +53,11 @@ By now, we have become familiar with some terms like information source, transmi
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch15/p516_fig01_13112026.png)
 
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch15/p516_fig02_08122026_ccdb25d2.png)
+
 **Jagadis Chandra Bose (1858 – 1937)** He developed an apparatus for generating ultrashort electro-magnetic waves and studied their quasi-optical properties. He was said to be the first to employ a semiconductor like galena as a self-recovering detector of electromagnetic waves. Bose published three papers in the British magazine, ‘The Electrician’ of 27 Dec. 1895. His invention was published in the ‘Proceedings of The Royal Society’ on 27 April 1899 over two years before Marconi’s first wireless communication on 13 December 1901. Bose also invented highly sensitive instruments for the detection of minute responses by living organisms to external stimulii and established parallelism between animal and plant tissues.
+
+JAGADIS CHANDRA BOSE (1858 – 1937)
 
 \* In BCD, a digit is usually represented by four binary (0 or 1) bits. For example the numbers 0, 1, 2, 3, 4 in the decimal system are written as 0000, 0001, 0010, 0011 and 0100. 1000 would represent eight.
 
@@ -211,7 +213,7 @@ Similarly, the significant characteristics of a pulse are: pulse amplitude, puls
 
 In amplitude modulation the amplitude of the carrier is varied in accordance with the information signal. Here we explain amplitude modulation process using a sinusoidal signal as the modulating signal.
 
-Let $c(t) = A<sub>c</sub> \sin \omega<sub>c</sub> t$ represent carrier wave and $m(t) = A<sub>m</sub> \sin \omega<sub>m</sub> t$ represent the message or the modulating signal where $\omega<sub>m</sub> = 2\pi f<sub>m</sub>$ is the angular frequency of the message signal. The modulated signal $c<sub>m</sub> (t)$ can be written as
+Let $c(t) = A_c \sin \omega_c t$ represent carrier wave and $m(t) = A_m \sin \omega_m t$ represent the message or the modulating signal where $\omega_m = 2\pi f_m$ is the angular frequency of the message signal. The modulated signal $c_m (t)$ can be written as
 
 $$
 c_m (t) = (A_c + A_m \sin \omega_m t) \sin \omega_c t \\ = A_c \left( 1 + \frac{A_m}{A_c} \sin \omega_m t \right) \sin \omega_c t \tag{15.3}
@@ -251,7 +253,7 @@ Amplitude modulation can be produced by a variety of methods. A conceptually sim
 
 **FIGURE 15.10** Block diagram of a simple modulator for obtaining an AM signal.
 
-Here the modulating signal $A*<sub>m</sub>* \sin ω<sub>m</sub> t$ is added to the carrier signal $A*<sub>c</sub>* \sin ω<sub>c</sub> t$ to produce the signal $*x*(t)$. This signal $*x*(t) = *A<sub>m</sub>* \sin ω<sub>m</sub> t + A*<sub>c</sub>* \sin ω<sub>c</sub> t$ is passed through a square law device which is a non-linear device which produces an output
+Here the modulating signal $A_m \sin ω_m t$ is added to the carrier signal $A_c \sin ω_c t$ to produce the signal $x(t)$. This signal $x(t) = A_m \sin ω_m t + A_c \sin ω_c t$ is passed through a square law device which is a non-linear device which produces an output
 
 $$
 y(t) = B\,x(t) + Cx^{2}(t) \tag{15.6}
@@ -267,9 +269,9 @@ $$
 = BA_m \sin \omega_m t + BA_c \sin \omega_c t \\ + \frac{C A_m^2}{2} + A_c^2 - \frac{C A_m^2}{2} \cos 2\omega_m t - \frac{C A_c^2}{2} \cos 2\omega_c t \\ + CA_m A_c \cos (\omega_c - \omega_m) t - CA_m A_c \cos (\omega_c + \omega_m) t \tag{15.8}
 $$
 
-where the trigonometric relations $\sin^2 A = (1 - \cos 2A)/2$ and the relation for $\sin *A* \sin *B*$ mentioned earlier are used.
+where the trigonometric relations $\sin^2 A = (1 - \cos 2A)/2$ and the relation for $\sin A \sin B$ mentioned earlier are used.
 
-In Eq. (15.8), there is a dc term $*C*/2 (A<sub>m</sub>^2 + A*<sub>c</sub>*^2)$ and sinusoids of frequencies $ω<sub>m</sub>$, $2ω<sub>m</sub>$, $ω<sub>c</sub>$, $2ω<sub>c</sub>$, $ω<sub>c</sub> - ω<sub>m</sub>$ and $ω<sub>c</sub> + ω<sub>m</sub>$. As shown in Fig. 15.10 this signal is passed through a band pass filter***** which rejects dc and the sinusoids of frequencies $ω<sub>m</sub>$, $2ω<sub>m</sub>$ and $2ω<sub>c</sub>$ and retains the frequencies $ω<sub>c</sub>$, $ω<sub>c</sub> - ω<sub>m</sub>$ and $ω<sub>c</sub> + ω<sub>m</sub>$. The output of the band pass filter therefore is of the same form as Eq. (15.5) and is therefore an AM wave.
+In Eq. (15.8), there is a dc term $C/2 (A_m^2 + A_c^2)$ and sinusoids of frequencies $ω_m$, $2ω_m$, $ω_c$, $2ω_c$, $ω_c - ω_m$ and $ω_c + ω_m$. As shown in Fig. 15.10 this signal is passed through a band pass filter***** which rejects dc and the sinusoids of frequencies $ω_m$, $2ω_m$ and $2ω_c$ and retains the frequencies $ω_c$, $ω_c - ω_m$ and $ω_c + ω_m$. The output of the band pass filter therefore is of the same form as Eq. (15.5) and is therefore an AM wave.
 
 It is to be mentioned that the modulated signal cannot be transmitted as such. The modulator is to be followed by a power amplifier which provides the necessary power and then the modulated signal is fed to an antenna of appropriate size for radiation as shown in Fig. 15.11.
 
@@ -281,7 +283,9 @@ It is to be mentioned that the modulated signal cannot be transmitted as such. T
 
 The transmitted message gets attenuated in propagating through the channel. The receiving antenna is therefore to be followed by an amplifier and a detector. In addition, to facilitate further processing, the carrier frequency is usually changed to a lower frequency by what is called an *intermediate frequency (IF) stage* preceding the detection. The detected signal may not be strong enough to be made use of and hence is required
 
-\* A band pass filter rejects low and high frequencies and allows a band of frequencies to pass through. to be amplified. A block diagram of a typical receiver is shown in Fig. 15.12
+\* A band pass filter rejects low and high frequencies and allows a band of frequencies to pass through.
+
+to be amplified. A block diagram of a typical receiver is shown in Fig. 15.12
 
 ![FIGURE 15.12 Block diagram of a receiver.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch15/PHY12O-ch15-p527_fig01_13112026.svg)
 
@@ -324,12 +328,16 @@ The concept of mobile telephony was developed first in 1970’s and it was fully
 7. Pulse modulation could be classified as: Pulse Amplitude Modulation (PAM), Pulse Duration Modulation (PDM) or Pulse Width Modulation (PWM) and Pulse Position Modulation (PPM).
 8. For transmission over long distances, signals are radiated into space using devices called antennas. The radiated signals propagate as electromagnetic waves and the mode of propagation is influenced by the presence of the earth and its atmosphere. Near the surface of the earth, electromagnetic waves propagate as surface waves. Surface wave propagation is useful up to a few MHz frequencies.
 9. Long distance communication between two points on the earth is achieved through reflection of electromagnetic waves by ionosphere. Such waves are called sky waves. Sky wave propagation takes place up to frequency of about 30 MHz. Above this frequency, electromagnetic waves essentially propagate as space waves. Space waves are used for line-of-sight communication and satellite communication.
-10. If an antenna radiates electromagnetic waves from a height h_T, then the range d_T is given by $\sqrt2Rh_T$ where R is the radius of the earth.
-11. Amplitude modulated signal contains frequencies $(\omega_c \quad \omega_m), \omega_c$ and $(\omega_c + \omega_m)$.
+
+$$
+\begin{array}{l}\text{10. If an antenna radiates electromagnetic waves from a height } h_T\text{, then}\\\text{\phantom{10. }the range } d_T \text{ is given by } \sqrt{2Rh_T} \text{ where } R \text{ is the radius of the earth.}\\[4pt]\text{11. Amplitude modulated signal contains frequencies } (\omega_c\ \ \omega_m),\ \omega_c\text{ and}\\ \text{\phantom{11. }}(\omega_c + \omega_m).\end{array}
+$$
+
 12. Amplitude modulated waves can be produced by application of the message signal and the carrier wave to a non-linear device, followed by a band pass filter.
 13. AM detection, which is the process of recovering the modulating signal from an AM waveform, is carried out using a rectifier and an envelope detector.
 
-   POINTS TO PONDER
+### POINTS TO PONDER
+
 1. In the process of transmission of message/ information signal, noise gets added to the signal anywhere between the information source and the receiving end. Can you think of some sources of noise?
 2. In the process of modulation, new frequencies called sidebands are generated on either side (higher and lower than the carrier frequency) of the carrier by an amount equal to the highest modulating frequency. Is it possible to retrieve the message by transmitting (a) only the side bands, (b) only one side band?
 3. In amplitude modulation, modulation index μ ≤ 1 is used. What will happen if μ > 1?
@@ -356,15 +364,9 @@ The concept of mobile telephony was developed first in 1970’s and it was fully
 
    (d) Space waves.
 
-**15.3** Digital signals
+**15.3** Digital signals (i) do not provide a continuous set of values, (ii) represent values as discrete steps, (iii) can utilize binary system, and (iv) can utilize decimal as well as binary systems. Which of the above statements are true? (a) (i) and (ii) only (b) (ii) and (iii) only (c) (i) , (ii) and (iii) but not (iv) (d) All of
 
-   (i) do not provide a continuous set of values,
-
-   (ii) represent values as discrete steps,
-
-   (iii) can utilize binary system, and
-
-   (iv) can utilize decimal as well as binary systems. Which of the above statements are true? (a) (i) and (ii) only (b) (ii) and (iii) only (c) (i) , (ii) and (iii) but not (iv) (d) All of (i) , (ii) , (iii) and (iv) .
+   (i) ,  (ii) ,  (iii) and  (iv) .
 
 **15.4** Is it necessary for a transmitting antenna to be at the same height as that of the receiving antenna for line-of-sight communication? A TV transmitting antenna is 81m tall. How much service area can it cover if the receiving antenna is at the ground level?
 

@@ -1,0 +1,7 @@
+{
+ "kind": "equation",
+ "latex": "\\begin{array}{l}\\text{10. If an antenna radiates electromagnetic waves from a height } h_T\\text{, then}\\\\\\text{\\phantom{10. }the range } d_T \\text{ is given by } \\sqrt{2Rh_T} \\text{ where } R \\text{ is the radius of the earth.}\\\\[4pt]\\text{11. Amplitude modulated signal contains frequencies } (\\omega_c\\ \\ \\omega_m),\\ \\omega_c\\text{ and}\\\\ \\text{\\phantom{11. }}(\\omega_c + \\omega_m).\\end{array}",
+ "number": "",
+ "text": "10. If an antenna radiates electromagnetic waves from a height hT, then the range dT is given by √2RhT where R is the radius of the earth.\n11. Amplitude modulated signal contains frequencies (ωc ωm), ωc and (ωc + ωm).",
+ "note": "The target box holds summary points 10 and 11 (prose with inline math), not a numbered display equation; no equation number is printed, so number is empty. The prose is copied in text and the whole block in latex with \\text{}. In point 11 the first term is printed as (ωc  ωm) with no operator between ωc and ωm (the minus sign appears to be missing in print); kept as printed with a space (\\quad), not corrected. Subscript T in the first hT is upright, in dT and the hT under the root it is italic, kept as printed. Point 9 above and points 12-13 below lie outside the target box and were excluded. | retry2: items 10 and 11 as the book's rows, flush left."
+}

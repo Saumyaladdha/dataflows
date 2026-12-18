@@ -1,0 +1,148 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "स्वप्रेरित विद्युत वाहक बल को विरोधी विद्युत वाहक बल (back emf) भी कहते हैं क्योंकि यह परिपथ में किसी भी धारा-परिवर्तन का विरोध करता है। भौतिक दृष्टि से स्व-प्रेरकत्व जड़त्व का कार्य करता है। यह यांत्रिकी में द्रव्यमान का विद्युतचुंबकीय अनुरूप है। अत:, धारा स्थापित करने के लिए, विरोधी विद्युत वाहक बल (ε) के विरुद्ध कार्य करना पड़ता है। यह किया गया कार्य चुंबकीय स्थितिज ऊर्जा के रूप में संचित हो जाता है। किसी परिपथ में किसी क्षण धारा I के लिए कार्य करने की दर है,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["विरोधी विद्युत वाहक बल (back emf)", "स्व-प्रेरकत्व जड़त्व का कार्य करता है", "ε", "I"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 542, 322, 622],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "यदि हम प्रतिरोधक क्षयों को नगण्य मान लें तथा केवल प्रेरणिक प्रभाव पर ही विचार करें, तब समीकरण (6.14) का उपयोग करने पर,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 728, 364, 808],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "धारा I स्थापित करने में किया गया कुल कार्य है,",
+      "bold_terms": [],
+      "italic_terms": ["I"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [176, 846, 452, 934],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "अत:, धारा I स्थापित करने में आवश्यक ऊर्जा होगी,",
+      "bold_terms": [],
+      "italic_terms": ["I"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1026, 1132, 1102],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "यह व्यंजक हमें m द्रव्यमान के किसी कण की गतिज ऊर्जा (यांत्रिक) के व्यंजक mv²/2 की याद दिलाता है तथा दर्शाता है कि L, m के अनुरूप है (अर्थात L विद्युत जड़त्व है तथा किसी परिपथ में जिसमें यह संयोजित है, धारा के बढ़ने तथा घटने का विरोध करता है)।",
+      "bold_terms": [],
+      "italic_terms": ["m", "mv", "L"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "दो समीपस्थ कुंडलियों में साथ-साथ प्रवाहित होने वाली धाराओं की सामान्य स्थिति पर विचार करें। एक कुंडली के साथ संबद्ध फ्लक्स, स्वतंत्र रूप से विद्यमान दो फ्लक्सों के योग के बराबर होगा। समीकरण (6.7) निम्न रूप में रूपातंरित हो जाएगी।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1362, 474, 1412],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "यहाँ M₁₁ उसी कुंडली के प्रेरकत्व को निरूपित करता है।",
+      "bold_terms": [],
+      "italic_terms": ["M"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "अत:, फैराडे का नियम उपयोग करने पर,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1512, 502, 1590],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "M₁₁ स्व-प्रेरकत्व है तथा इसे L₁ द्वारा लिखा जाता है। इसलिए,",
+      "bold_terms": [],
+      "italic_terms": ["M", "L"]
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1644, 482, 1722],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "उदाहरण 6.9 (a) परिनालिका में संचित चुंबकीय ऊर्जा का व्यंजक परिनालिका के चुंबकीय क्षेत्र B, क्षेत्रफल A तथा लंबाई l के पदों में ज्ञात कीजिए। (b) यह चुंबकीय ऊर्जा तथा संधारित्र में संचित स्थिरवैद्युत ऊर्जा किस रूप में तुलनीय है?",
+      "bold_terms": ["उदाहरण 6.9"],
+      "italic_terms": ["B", "A", "l"]
+    },
+    {
+      "n": 18,
+      "kind": "box",
+      "text": "हल\n(a) समीकरण (6.17) से, चुंबकीय ऊर्जा है",
+      "bold_terms": ["हल"],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [220, 1970, 368, 2042],
+      "text": "",
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "वैद्युतचुंबकीय प्रेरण",
+    "167",
+    "उदाहरण 6.9",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 6.9' is the vertical side tab beside the example box, a repeat of the label that opens block 17. The example's solution breaks off after the displayed equation of part (a) and goes on to the next page. The integral equation (block 6) is absent from the text layer. 'रूपातंरित' is spelt as printed."
+}

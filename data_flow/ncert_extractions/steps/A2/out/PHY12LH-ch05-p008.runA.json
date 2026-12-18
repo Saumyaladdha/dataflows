@@ -1,0 +1,56 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "चुंबकत्व के लिए गाउस का नियम है—",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "किसी भी बंद सतह से गुज़रने वाला कुल चुंबकीय फ्लक्स हमेशा शून्य होता है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "किसी भी बंद सतह से गुज़रने वाला कुल चुंबकीय फ्लक्स हमेशा शून्य होता है"
+      ]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "उदाहरण 5.3 नीचे दिए गए चित्रों में से कई में चुंबकीय क्षेत्र रेखाएँ गलत दर्शायी गई हैं [चित्रों में मोटी रेखाएँ]। पहचानिए कि उनमें गलती क्या है? इनमें से कुछ में वैद्युत क्षेत्र रेखाएँ ठीक-ठीक दर्शायी गई हैं। बताइए, वे कौन से चित्र हैं?",
+      "bold_terms": [
+        "उदाहरण 5.3"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        454,
+        552,
+        1424,
+        1988
+      ],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "चित्र 5.6"
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "142",
+    "उदाहरण 5.3",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 5.3' is the vertical side-tab label of the example panel, printed separately from the bold lead-in kept in block 3. The example's हल is not on this page, so the example panel carries on to the next page although the last block (the caption) is complete. 'मुक्त आकाश' is a label inside figure part (b)."
+}

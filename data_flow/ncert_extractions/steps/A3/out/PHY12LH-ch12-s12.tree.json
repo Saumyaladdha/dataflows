@@ -1,0 +1,11 @@
+{
+  "passages": [
+    [1, 2, 3],
+    [4, 5],
+    [6, 7],
+    [8, 9, 10],
+    [11],
+    [12, 13]
+  ],
+  "note": "Blocks 2, 11 and 12 each hold several numbered points in one block, so they cannot be cut further by block number. Block 12 restarts numbering at 1 after summary point 9 in block 11; it looks like a separate list whose heading is not in this section's input."
+}

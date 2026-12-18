@@ -1,0 +1,34 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "(a) जब विद्युत धारा पूर्व से पश्चिम की ओर प्रवाहित होती है, तब", "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [222, 343, 322, 377], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "अत:", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [218, 416, 632, 482], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "यह ऐम्पियर की परिभाषा में वर्णित बल के मान 2×10⁻⁷ Nm⁻¹ से बड़ा है। अत: ऐम्पियर का मानकीकरण करने के लिए पृथ्वी के चुंबकीय क्षेत्र तथा अन्य भूले-भटके क्षेत्रों के प्रभावों को समाप्त करना महत्वपूर्ण है। बल की दिशा अधोमुखी है।", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "इस दिशा को ‘सदिशों के सदिश गुणनफल’ के दैशिक गुण के द्वारा प्राप्त किया जा सकता है।", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "(b) जब विद्युत धारा के प्रवाह की दिशा दक्षिण से उत्तर की ओर है, तो", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [218, 722, 304, 790], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "अत: चालक पर कोई बल कार्य नहीं करता।", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "heading", "text": "4.9 विद्युत धारा पाश पर बल आघूर्ण, चुंबकीय द्विध्रुव"},
+    {"n": 11, "kind": "heading", "text": "4.9.1 एकसमान चुंबकीय क्षेत्र में आयताकार विद्युत धारा पाश पर बल आघूर्ण"},
+    {"n": 12, "kind": "paragraph", "text": "अब हम आपको यह दिखाएँगे कि एकसमान चुंबकीय क्षेत्र में स्थित कोई आयताकार पाश जिससे अपरिवर्ती विद्युत धारा I प्रवाहित हो रही है, एक बल आघूर्ण का अनुभव करता है। इस पर कोई नेट बल आरोपित नहीं होता। यह व्यवहार उस द्विध्रुव के व्यवहार के समरूपी है जो यह एकसमान विद्युत क्षेत्र में दर्शाता है (अनुभाग 1.11 देखिए)।", "bold_terms": [], "italic_terms": ["I"]},
+    {"n": 13, "kind": "paragraph", "text": "पहले हम उस सरल प्रकरण पर विचार करते हैं जिसमें आयताकार पाश इस प्रकार स्थित है कि एकसमान चुंबकीय क्षेत्र B पाश के तल में है। इसे चित्र 4.18 (a) में दर्शाया गया है।", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "paragraph", "text": "चुंबकीय क्षेत्र पाश की दो भुजाओं AD तथा BC पर कोई बल आरोपित नहीं करता। यह पाश की भुजा AB के लंबवत है तथा इस पर बल F₁ आरोपित करता है जिसकी दिशा पाश के तल में भीतर की ओर है। इस बल का परिमाण है :", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [170, 1560, 312, 1604], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "इसी प्रकार, चुंबकीय क्षेत्र भुजा CD पर एक बल F₂ आरोपित करता है जो पाश के तल के बाहर की ओर है। इस बल का परिमाण है :", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [170, 1702, 376, 1744], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "इसी प्रकार पाश पर आरोपित नेट बल शून्य है। बलों F₁ तथा F₂ के युगल के कारण पाश पर एक बल आघूर्ण कार्य करता है। चित्र 4.18 (b) में AD सिरे से पाश का एक दृश्य दिखाया गया है। यह स्पष्ट करता है कि यह बल आघूर्ण पाश में वामावर्त घूर्णन की प्रवृत्ति उत्पन्न करता है। इस बल आघूर्ण का परिमाण है :", "bold_terms": [], "italic_terms": ["नेट बल शून्य"]},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [176, 1962, 384, 2036], "text": ""},
+    {"n": 20, "kind": "figure", "needs_special": true, "bbox": [928, 968, 1444, 1772], "text": ""},
+    {"n": 21, "kind": "figure_caption", "text": "चित्र 4.18 (a) एकसमान चुंबकीय क्षेत्र में स्थित कोई विद्युत धारावाही आयताकार कुंडली। चुंबकीय आघूर्ण m अधोमुखी संकेत करता है। बल आघूर्ण τ अक्ष के अनुदिश है तथा इसकी प्रवृत्ति कुंडली को वामावर्त घूर्णन कराने की है। (b) कुंडली पर बल युग्म कार्य करते हुए।", "bold_terms": ["चित्र 4.18"], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "गतिमान आवेश और चुंबकत्व",
+    "उदाहरण 4.9",
+    "123",
+    "Reprint 2026-27"
+  ],
+  "note": "Blocks 1-9 are the rest of the shaded solution box of उदाहरण 4.9 (the page starts mid-box, at a new item (a), not mid-sentence); 'उदाहरण 4.9' is only the vertical side tab of that box. The left column ends with equation n=19, which has no closing full stop and may go on next page; the last block in reading order is the complete caption of the margin figure. Bold vector symbols (B, F₁, F₂ in the text; m, which is bold italic, and τ in the caption) are left out of bold_terms as the brief says."
+}

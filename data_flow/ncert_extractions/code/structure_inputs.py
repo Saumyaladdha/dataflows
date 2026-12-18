@@ -25,7 +25,7 @@ the first heading), then every heading node with the content directly under it.
 
 import json
 import os
-import re
+import hindi_re as re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -129,7 +129,7 @@ def write_a4(cid):
                 heads.append({"number": n.get("number"), "text": n.get("title") or n.get("body")})
             rec(n.get("children") or [])
     rec(doc["tree"])
-    key = f"{doc['book']}-CH{doc['chapter']['number']:02d}"
+    key = jas.subtopic_key(doc)
     work = os.path.join(ROOT, "steps", "A4", "work")
     os.makedirs(work, exist_ok=True)
     path = os.path.join(work, f"{key}.{RUN}.input.json")

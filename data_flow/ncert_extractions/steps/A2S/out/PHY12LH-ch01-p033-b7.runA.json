@@ -1,0 +1,21 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "P₁",
+    "P'",
+    "O",
+    "r",
+    "P",
+    "P''",
+    "P₂",
+    "(a)",
+    "P",
+    "r",
+    "E",
+    "l",
+    "r",
+    "(b)"
+  ],
+  "note": "The printed caption (चित्र 1.26) sits just below target_box_in_crop, so it belongs to another block and is excluded; the body text at the left and the page number are excluded for the same reason. Two-part figure: labels up to \"(a)\" belong to part (a), the rest to part (b); the flat list cannot show this grouping. P, r are printed more than once and listed each time. The repeated \"+\" charge signs along the wire in both parts are drawn marks and are not listed as labels. r and l are printed in italic, E in bold."
+}

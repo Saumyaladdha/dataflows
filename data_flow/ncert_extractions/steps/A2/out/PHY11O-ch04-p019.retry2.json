@@ -1,0 +1,232 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "as ∆t tends to zero :",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    376,
+    267,
+    621,
+    343
+   ],
+   "text": ""
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "It can be written in unit vector notation as :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    376,
+    340,
+    1046,
+    401
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "When position of an object is plotted on a coordinate system, v is always tangent to the curve representing the path of the object.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "14. If the velocity of an object changes from v to v′in time ∆t, then its average acceleration is given by: $\\displaystyle \\overline{\\mathbf{a}} = \\frac{\\mathbf{v} - \\mathbf{v}'}{\\Delta t} = \\frac{\\Delta \\mathbf{v}}{\\Delta t}$",
+   "bold_terms": [],
+   "italic_terms": [
+    "average acceleration"
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "The acceleration a at any time t is the limiting value of a̅ as ∆t →0 :",
+   "bold_terms": [],
+   "italic_terms": [
+    "acceleration"
+   ]
+  },
+  {
+   "n": 9,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    627,
+    610,
+    867,
+    698
+   ],
+   "text": ""
+  },
+  {
+   "n": 10,
+   "kind": "paragraph",
+   "text": "In component form, we have :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    376,
+    709,
+    992,
+    820
+   ],
+   "text": ""
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "15. If an object is moving in a plane with constant acceleration $a = |\\mathbf{a}| = \\sqrt{a_x^2 + a_y^2}$ and its position vector at time t = 0 is rₒ, then at any other time t, it will be at a point given by:",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 15,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    469,
+    959,
+    719,
+    1030
+   ],
+   "text": ""
+  },
+  {
+   "n": 16,
+   "kind": "paragraph",
+   "text": "and its velocity is given by :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 17,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    467,
+    1068,
+    605,
+    1095
+   ],
+   "text": ""
+  },
+  {
+   "n": 18,
+   "kind": "paragraph",
+   "text": "where vₒ is the velocity at time t = 0",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 19,
+   "kind": "paragraph",
+   "text": "In component form :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 20,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    469,
+    1161,
+    752,
+    1433
+   ],
+   "text": ""
+  },
+  {
+   "n": 21,
+   "kind": "paragraph",
+   "text": "Motion in a plane can be treated as superposition of two separate simultaneous one-dimensional motions along two perpendicular directions",
+   "bold_terms": [],
+   "italic_terms": [
+    "Motion in a plane can be treated as superposition of two separate simultaneous one-dimensional motions along two perpendicular directions"
+   ]
+  },
+  {
+   "n": 22,
+   "kind": "paragraph",
+   "text": "16. An object that is in flight after being projected is called a projectile.  If an object is projected with initial velocity vₒ making an angle θₒ with x-axis and if we assume its initial position to coincide with the origin of the coordinate system, then the position and velocity of the projectile at time t are given by :",
+   "bold_terms": [],
+   "italic_terms": [
+    "projectile"
+   ]
+  },
+  {
+   "n": 23,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    463,
+    1651,
+    785,
+    1793
+   ],
+   "text": ""
+  },
+  {
+   "n": 24,
+   "kind": "paragraph",
+   "text": "The path of a projectile is parabolic and is given by :",
+   "bold_terms": [],
+   "italic_terms": [
+    "parabolic"
+   ]
+  },
+  {
+   "n": 25,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    512,
+    1837,
+    883,
+    1924
+   ],
+   "text": ""
+  },
+  {
+   "n": 26,
+   "kind": "paragraph",
+   "text": "The maximum height that a projectile attains is :",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": [
+    "maximum height"
+   ]
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "MOTION IN A PLANE",
+  "83",
+  "2022-23"
+ ],
+ "note": "Whole page sits inside the chapter-end summary panel (points 13-16). previous_page_last_block was null although page is 19; page visibly starts mid-point 13 ('as ∆t tends to zero :'), so first block marked as continuing. Page ends with 'The maximum height that a projectile attains is :' whose formula is on the next page. Inline expression a = |a| = √(ax² + ay²) in point 15 deferred as equation (block 13) to keep the radical. Bold single-letter vectors excluded from bold_terms; italic scalar symbols excluded from italic_terms. | retry2: item 15's formula (block 13) inline between 12 and 14."
+}

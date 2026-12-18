@@ -14,7 +14,9 @@
 - *2.8 Dimensions of physical quantities*
 - *2.9 Dimensional formulae and dimensional equations*
 - *2.10 Dimensional analysis and its applications*
-- *Summary Exercises Additional exercises*
+- *Summary*
+- *Exercises*
+- *Additional exercises*
 
 **Chapter Two**
 
@@ -36,7 +38,7 @@ The system of units which is at present internationally accepted for measurement
 
 ![Fig. 2.1 Description of (a) plane angle dθ and (b) solid angle dΩ.](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch02/PHY11O-ch02-p017_fig01_02112026.svg)
 
-***Fig. 2.1*** *Description of (a) plane angle d*θ *and (b) solid angle* dΩ.
+***Fig. 2.1*** *Description of (a) plane angle d*θ and (b) solid angle dΩ.
 
 In SI, there are seven base units as given in Table 2.1. Besides the seven base units, there are two more units that are defined for (a) plane angle dθ as the ratio of length of arc d*s* to the radius *r* and (b) solid angle dΩ as the ratio of the intercepted area d*A* of the spherical surface, described about the apex O as the centre, to the square of its radius *r*, as shown in Fig. 2.1(a) and (b) respectively. The unit for plane angle is radian with the symbol rad and the unit for the solid angle is steradian with the symbol sr. Both these are dimensionless quantities.
 
@@ -117,15 +119,11 @@ The angle α can be measured from the same location on the earth. It is the angl
 
 ***Example 2.2*** A man wishes to estimate the distance of a nearby tower from him. He stands at a point A in front of the tower C and spots a very distant object O in line with AC. He then walks perpendicular to AC up to B, a distance of 100 m, and looks at O and C again. Since O is very distant, the direction BO is practically the same as AO; but he finds the line of sight of C shifted from the original line of sight by an angle θ = 40° (θ is known as ‘parallax’) estimate the distance of the tower C from his original position A.
 
-![Fig. 2.3 Answer We have, parallax angle θ = 40°
-From Fig. 2.3, AB = AC tan θ
-AC = AB/tanθ = 100 m/tan 40°
-= 100 m/0.8391 = 119 m](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch02/PHY11O-ch02-p019_fig02_02112026.svg)
+![Fig. 2.3](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch02/PHY11O-ch02-p019_fig02_02112026.svg)
 
-***Fig. 2.3 Answer*** We have, parallax angle θ = 40°
-From Fig. 2.3, AB = AC tan θ
-AC = AB/tanθ = 100 m/tan 40°
-= 100 m/0.8391 = 119 m
+***Fig. 2.3***
+
+***Answer*** We have, parallax angle θ = 40° From Fig. 2.3, AB = AC tan θ AC = AB/tanθ = 100 m/tan 40° = 100 m/0.8391 = 119 m
 
 ***Example 2.3*** The moon is observed from two diametrically opposite points A and B on Earth. The angle θ subtended at the moon by the two directions of observation is 1° 54′. Given the diameter of the Earth to be about 1.276 × 10⁷ m, compute the distance of the moon from the Earth.
 
@@ -146,8 +144,10 @@ $$
 ***Answer*** Sun’s angular diameter α
 
 $$
-= 1920'' \\ = 1920 \times 4.85 \times 10^{-6} \mathrm{rad} \\ = 9.31 \times 10^{-3} \mathrm{rad}
+\begin{aligned} &= 1920'' \\ &= 1920 \times 4.85 \times 10^{-6}\ \mathrm{rad} \\ &= 9.31 \times 10^{-3}\ \mathrm{rad} \end{aligned}
 $$
+
+Sun’s diameter
 
 $$
 \begin{aligned} d &= \alpha D \\ &= \left(9.31 \times 10^{-3}\right) \times \left(1.496 \times 10^{11}\right) \mathrm{m} \\ &= 1.39 \times 10^{9} \mathrm{m} \end{aligned}
@@ -161,13 +161,7 @@ A simple method for estimating the molecular size of oleic acid is given below. 
 
 The idea is to first form mono-molecular layer of oleic acid on water surface.
 
-We dissolve 1 cm³ of oleic acid in alcohol to make a solution of 20 cm³. Then we take 1 cm³ of this solution and dilute it to 20 cm³, using alcohol. So, the concentration of the solution is equal to
-
-$$
-\left(\frac{1}{20 \times 20}\right)
-$$
-
-cm³ of oleic acid/cm³ of solution. Next we lightly sprinkle some lycopodium powder on the surface of water in a large trough and we put one drop of this solution in the water. The oleic acid drop spreads into a thin, large and roughly circular film of molecular thickness on water surface. Then, we quickly measure the diameter of the thin film to get its area A. Suppose we have dropped n drops in the water. Initially, we determine the approximate volume of each drop (V cm³).
+We dissolve 1 cm³ of oleic acid in alcohol to make a solution of 20 cm³. Then we take 1 cm³ of this solution and dilute it to 20 cm³, using alcohol. So, the concentration of the solution is equal to $\displaystyle \left(\frac{1}{20 \times 20}\right)$ cm³ of oleic acid/cm³ of solution. Next we lightly sprinkle some lycopodium powder on the surface of water in a large trough and we put one drop of this solution in the water. The oleic acid drop spreads into a thin, large and roughly circular film of molecular thickness on water surface. Then, we quickly measure the diameter of the thin film to get its area A. Suppose we have dropped n drops in the water. Initially, we determine the approximate volume of each drop (V cm³).
 
 Volume of *n* drops of solution
 
@@ -327,7 +321,7 @@ Using instruments of higher precision, improving experimental techniques, etc., 
 
 ### 2.6.1 Absolute Error, Relative Error and Percentage Error
 
-(a) Suppose the values obtained in several measurements are *a*₁, a₂, a₃...., *a*ₙ. The arithmetic mean of these values is taken as the best possible value of the quantity under the given conditions of measurement as :
+(a) Suppose the values obtained in several measurements are *a*₁, *a₂, a₃...., a*ₙ. The arithmetic mean of these values is taken as the best possible value of the quantity under the given conditions of measurement as :
 
 $$
 a_{mean} = (a_{1}+a_{2}+a_{3}+...+a_{n}) / n \tag{2.4}
@@ -363,6 +357,10 @@ $$
 
 If we do *a* single measurement, the value we get may be in the range aₘₑₐₙ ± ∆aₘₑₐₙ
 
+$$
+\text{i.e.}\qquad a = a_{mean} \pm \Delta a_{mean}
+$$
+
 or,
 
 $$
@@ -371,7 +369,7 @@ $$
 
 This implies that any measurement of the physical quantity *a* is likely to lie between (aₘₑₐₙ+ ∆aₘₑₐₙ) and (aₘₑₐₙ− ∆aₘₑₐₙ).
 
-(c) Instead of the absolute error, we often use the **relative error** or the **percentage error** (δ*a*). ***T*****he relative error is the ratio of the mean absolute error** ∆aₘₑₐₙ to the ***<sub>mean</sub>*** value aₘₑₐₙ of the quantity measured.
+(c) Instead of the absolute error, we often use the **relative error** or the **percentage error** (δ*a*). ***T*****he relative error is the ratio of the mean absolute error** ∆aₘₑₐₙ to the mean value aₘₑₐₙ of the quantity measured.
 
 $$
 \text{Relative error} = \Delta a_{mean} / a_{mean} \tag{2.9}
@@ -447,11 +445,27 @@ $$
 
 ### 2.6.2 Combination of Errors
 
-If we do an experiment involving several measurements, we must know how the errors in all the measurements combine. For example, **How will you measure the length of a line**? What a naïve question, at this stage, you might say! But what if it is not a straight line? Draw a zigzag line in your copy, or on the blackboard. Well, not too difficult again. You might take a thread, place it along the line, open up the thread, and measure its length. Now imagine that you want to measure the length of a national highway, a river, the railway track between two stations, or the boundary between two states or two nations. If you take a string of length 1 metre or 100 metre, keep it along the line, shift its position every time, the arithmetic of man-hours of labour and expenses on the project is not commensurate with the outcome. Moreover, errors are bound to occur in this enormous task. There is an interesting fact about this. France and Belgium share a common international boundary, whose length mentioned in the official documents of the two countries differs substantially! Go one step beyond and imagine the coastline where land meets sea. Roads and rivers have fairly mild bends as compared to a coastline. Even so, all documents, including our school books, contain information on the length of the coastline of Gujarat or Andhra Pradesh, or the common boundary between two states, etc. Railway tickets come with the distance between stations printed on them. We have ‘milestones’ all along the roads indicating the distances to various towns. So, how is it done? One has to decide how much error one can tolerate and optimise cost-effectiveness. If you want smaller errors, it will involve high technology and high costs. Suffice it to say that it requires fairly advanced level of physics, mathematics, engineering and technology. It belongs to the areas of fractals, which has lately become popular in theoretical physics. Even then one doesn’t know how much to rely on the figure that props up, as is clear from the story of France and Belgium. Incidentally, this story of the France-Belgium discrepancy appears on the first page of an advanced Physics book on the subject of fractals and chaos! mass density is obtained by deviding mass by the volume of the substance. If we have errors in the measurement of mass and of the sizes or dimensions, we must know what the error will be in the density of the substance. To make such estimates, we should learn how errors combine in various mathematical operations. For this, we use the following procedure.
+If we do an experiment involving several measurements, we must know how the errors in all the measurements combine. For example,
+
+#### How will you measure the length of a line?
+
+What a naïve question, at this stage, you might say! But what if it is not a straight line? Draw a zigzag line in your copy, or on the blackboard. Well, not too difficult again. You might take a thread, place it along the line, open up the thread, and measure its length.
+
+Now imagine that you want to measure the length of a national highway, a river, the railway track between two stations, or the boundary between two states or two nations. If you take a string of length 1 metre or 100 metre, keep it along the line, shift its position every time, the arithmetic of man-hours of labour and expenses on the project is not commensurate with the outcome. Moreover, errors are bound to occur in this enormous task. There is an interesting fact about this. France and Belgium share a common international boundary, whose length mentioned in the official documents of the two countries differs substantially!
+
+Go one step beyond and imagine the coastline where land meets sea. Roads and rivers have fairly mild bends as compared to a coastline. Even so, all documents, including our school books, contain information on the length of the coastline of Gujarat or Andhra Pradesh, or the common boundary between two states, etc. Railway tickets come with the distance between stations printed on them. We have ‘milestones’ all along the roads indicating the distances to various towns. So, how is it done?
+
+One has to decide how much error one can tolerate and optimise cost-effectiveness. If you want smaller errors, it will involve high technology and high costs. Suffice it to say that it requires fairly advanced level of physics, mathematics, engineering and technology. It belongs to the areas of fractals, which has lately become popular in theoretical physics. Even then one doesn’t know how much to rely on the figure that props up, as is clear from the story of France and Belgium. Incidentally, this story of the France-Belgium discrepancy appears on the first page of an advanced Physics book on the subject of fractals and chaos!
+
+mass density is obtained by deviding mass by the volume of the substance. If we have errors in the measurement of mass and of the sizes or dimensions, we must know what the error will be in the density of the substance. To make such estimates, we should learn how errors combine in various mathematical operations. For this, we use the following procedure.
 
 #### (a) Error of a sum or a difference
 
 Suppose two physical quantities *A* and *B* have measured values *A* ± ∆*A, B* ± ∆*B* respectively where ∆*A* and ∆*B* are their absolute errors. We wish to find the error ∆*Z* in the sum
+
+$$
+Z = A + B.
+$$
 
 We have by addition, *Z* ± ∆*Z*
 
@@ -475,7 +489,7 @@ The maximum value of the error ∆*Z* is again ∆*A* + ∆*B*.
 
 **Hence the rule** : **When two quantities are added or subtracted, the absolute error in the final result is the sum of the absolute errors in the individual quantities**.
 
-***Example 2.8*** The temperatures of two bodies measured by a thermometer are *t*₁ = 20 °C ± <sup>0</sup>.5 °C and t₂ = 50 °C ± <sup>0</sup>.5 °C. Calculate the temperature difference and the error theirin.
+***Example 2.8*** The temperatures of two bodies measured by a thermometer are *t*₁ = 20 °C ± 0.5 °C and *t*₂ = 50 °C ± 0.5 °C. Calculate the temperature difference and the error theirin.
 
 $$
 \begin{aligned} t' &= t_2 - t_1 = (50\,^{0}\mathrm{C} \pm 0.5\,^{0}\mathrm{C}) - (20^{0}\mathrm{C} \pm 0.5\,^{0}\mathrm{C}) \\ t' &= 30\,^{0}\mathrm{C} \pm 1\,^{0}\mathrm{C} \end{aligned}
@@ -511,11 +525,7 @@ You can easily verify that this is true for division also.
 
 ***Answer*** The percentage error in *V* is 5% and in *I* it is 2%. The total error in *R* would therefore be 5% + 2% = 7%.
 
-***Example 2.10*** Two resistors of resistances *R*₁ = 100 ±3 ohm and *R*₂ = 200 ± 4 ohm are connected (a) in series, (b) in parallel. Find the equivalent resistance of the (a) series combination, (b) parallel combination. Use for (a) the relation *R = R*₁ *+ R*₂, and for (b)
-
-$$
-\frac{1}{R'} = \frac{1}{R_1} + \frac{1}{R_2} \text{ and } \frac{\Delta R'}{R'^2} = \frac{\Delta R_1}{R_1^2} + \frac{\Delta R_2}{R_2^2}
-$$
+***Example 2.10*** Two resistors of resistances *R*₁ = 100 ±3 ohm and *R*₂ = 200 ± 4 ohm are connected (a) in series, (b) in parallel. Find the equivalent resistance of the (a) series combination, (b) parallel combination. Use for (a) the relation *R = R*₁ *+ R*₂, and for (b) $\displaystyle \frac{1}{R'} = \frac{1}{R_1} + \frac{1}{R_2}$ and $\displaystyle \frac{\Delta R'}{R'^{2}} = \frac{\Delta R_1}{R_1^{2}} + \frac{\Delta R_2}{R_2^{2}}$
 
 ***Answer*** (a) The equivalent resistance of series combination *R = R*₁ *+ R*₂ = (100 ± 3) ohm + (200 ± 4) ohm = 300 ± 7 ohm.
 
@@ -543,11 +553,7 @@ Then, *R*′ = 66.7 ±1.8 ohm
 
 Suppose *Z* = *A*², Then, ∆ Z/Z = (∆*A*/*A*) + (∆*A*/*A*) = 2 (∆*A*/*A*). Hence, the relative error in *A*² is two times the error in *A*.
 
-In general, if
-
-$$
-Z = A^{p} B^{q}/C^{r}
-$$
+In general, if $Z = A^{p} B^{q}/C^{r}$
 
 Then,
 
@@ -555,11 +561,7 @@ Then,
 
 **Hence the rule** : **The relative error in a physical quantity raised to the power k is the k times the relative error in the individual quantity**.
 
-***Example 2.11*** Find the relative error in *Z*, if
-
-$$
-Z = A^{4}B^{1/3}/CD^{3/2}
-$$
+***Example 2.11*** Find the relative error in *Z*, if $Z = A^{4}B^{1/3}/CD^{3/2}$.
 
 ***Answer*** The relative error in *Z* is ∆*Z*/*Z* = 4(∆*A*/*A*) +(1/3) (∆*B/B*) + (∆*C*/*C*) + (3/2) (∆D/*D*).
 
@@ -595,7 +597,6 @@ The example gives the following rules :
 - **All the zeros between two non-zero digits are significant, no matter where the decimal point is, if at all**.
 - **If the number is less than 1, the zero(s) on the right of decimal point but to the left of the first non-zero digit are not significant**. [In 0.00 2308, the underlined zeroes are not significant].
 - **The terminal or trailing zero(s) in a number without a decimal point are not significant**. [Thus 123 m = 12300 cm = 123000 mm has *three* significant figures, the trailing zero(s) being not significant.] However, you can also see the next observation.
-- •
 - **The trailing zero(s) in a number with a decimal point are significant**. [The numbers 3.500 or 0.06900 have four significant figures each.]
 
 (2) There can be some confusion regarding the trailing zero(s). Suppose a length is reported to be 4.700 m. It is evident that the zeroes here are meant to convey the precision of measurement and are, therefore, significant. [If these were not, it would be superfluous to write them explicitly, the reported measurement would have been simply 4.7 m]. Now suppose we change units, then
@@ -625,9 +626,7 @@ Thus, in the scientific notation, no confusion arises about the trailing zero(s)
 
 (5) The digit 0 conventionally put on the left of a decimal for a number less than 1 (like 0.1250) is never significant. However, the zeroes at the end of such number are significant in a measurement.
 
-(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in r = d/2 or s = 2πr, the factor 2 is an exact number and it can be written as 2.0, 2.00 or 2.0000 as required. Similarly, in T = t/n, n is an exact number.
-
-*T* = *t* , *n* is *n*
+(6) The multiplying or dividing factors which are neither rounded numbers nor numbers representing measured values are exact and have infinite number of significant digits. For example in $\displaystyle r = \frac{d}{2}$ or s = 2π*r*, the factor 2 is an exact number and it can be written as 2.0, 2.00 or 2.0000 as required. Similarly, in $\displaystyle T = \frac{t}{n}$, n is an exact number.
 
 ### 2.7.1 Rules for Arithmetic Operations with Significant Figures
 
@@ -655,13 +654,7 @@ Note that we should not use the *rule* (1) applicable for multiplication and div
 
 The result of computation with approximate numbers, which contain more than one uncertain digit, should be rounded off. The rules for rounding off numbers to the appropriate significant figures are obvious in most cases. A number 2.746 rounded off to three significant figures is 2.75, while the number 2.743 would be 2.74. The *rule* by convention is that the **preceding digit is raised by 1 if the insignificant digit to be dropped (the underlined digit in this case) is more than 5, and is left unchanged if the latter is less than 5**. But what if the number is 2.745 in which the insignificant digit is 5. Here, the convention is that **if the preceding digit is even, the insignificant digit is simply dropped and, if it is odd, the preceding digit is raised by** 1. Then, the number 2.745 rounded off to three significant figures becomes 2.74. On the other hand, the number 2.735 rounded off to three significant figures becomes 2.74 since the preceding digit is odd.
 
-In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 2.99792458 × 10⁸ m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10⁸ m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like
-
-have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.
-
-$$
-T = 2\pi\sqrt{\frac{L}{g}}
-$$
+In any involved or complex multi-step calculation, you should retain, in intermediate steps, one digit more than the significant digits and round off to proper significant figures at the end of the calculation. Similarly, a number known to be within many significant figures, such as in 2.99792458 × 10⁸ m/s for the speed of light in vacuum, is rounded off to an approximate value 3 × 10⁸ m/s , which is often employed in computations. Finally, remember that exact numbers that appear in formulae like 2π in $\displaystyle T = 2\pi\sqrt{\frac{L}{g}}$, have a large (infinite) number of significant figures. The value of π = 3.1415926.... is known to a large number of significant figures. You may take the value as 3.142 or 3.14 for π, with limited number of significant figures as required in specific cases.
 
 ***Example 2.13*** Each side of a cube is measured to be 7.203 m. What are the total surface area and the volume of the cube to appropriate significant figures?
 
@@ -742,7 +735,7 @@ In mechanics, all the physical quantities can be written in terms of the dimensi
 Similarly, force, as the product of mass and acceleration, can be expressed as
 
 $$
-\text{Force} = \text{mass} \times \text{acceleration} \\ = \text{mass} \times (\text{length})/(\text{time})^{2}
+\begin{aligned} \text{Force} &= \text{mass} \times \text{acceleration} \\ &= \text{mass} \times (\text{length})/(\text{time})^{2} \end{aligned}
 $$
 
 The dimensions of force are [M] [L]/[T]² = [M L T⁻²]. Thus, the force has one dimension in mass, one dimension in length, and –2 dimensions in time. The dimensions in all other base quantities are zero.
@@ -964,7 +957,7 @@ A number of exercises at the end of this chapter will help you develop skill in 
 
 **2.13** A physical quantity *P* is related to four observables *a, b, c* and *d* as follows :
 
-   $P = a^3b^2/(\sqrtc d)$
+   $\displaystyle P = a^{3}b^{2}/\left(\sqrt{c}\ d\right)$
 
    The percentage errors of measurement in *a, b, c* and d are 1%, 3%, 4% and 2%, respectively. What is the percentage error in the quantity *P* ? If the value of *P* calculated using the above relation turns out to be 3.763, to what value should you round off the result ?
 
@@ -976,13 +969,13 @@ A number of exercises at the end of this chapter will help you develop skill in 
 
    (c) y = (a/T) sin t/a
 
-   $y = (a\sqrt2) (\sin 2π t / T + \cos 2π t / T)$
+   $\displaystyle \text{(d)}\quad y = (a\sqrt{2}) (\sin 2\pi t / T + \cos 2\pi t / T)$
 
    (*a* = maximum displacement of the particle, *v* = speed of the particle. *T* = time-period of motion). Rule out the wrong formulas on dimensional grounds.
 
 **2.15** A famous relation in physics relates ‘moving mass’ *m* to the ‘rest mass’ mₒ of a particle in terms of its speed *v* and the speed of light, *c*. (This relation first arose as a consequence of special relativity due to Albert Einstein). A boy recalls the relation almost correctly but forgets where to put the constant c. He writes :
 
-   $m = \fracm_0(1 - v^2)^1/2 .$
+   $\displaystyle m = \frac{m_0}{\left(1 - v^2\right)^{1/2}} .$
 
    Guess where to put the missing *c*.
 
@@ -1024,9 +1017,9 @@ A number of exercises at the end of this chapter will help you develop skill in 
 
 **2.28** The unit of length convenient on the nuclear scale is a fermi : 1 f = 10⁻¹⁵ m. Nuclear sizes obey roughly the following empirical relation :
 
-   *r = r_0 A^1/3*
+   $\displaystyle r = r_0 A^{1/3}$
 
-   where *r* is the radius of the nucleus, *A* its mass numbe*r*, and rₒ is a constant equal to about, 1.2 f. Show that the rule implies that nuclear mass density is nearly constant for different nuclei. Estimate the mass density of sodium nucleus. Compare it with the average mass density of a sodium atom obtained in Exercise. 2.27.
+   where *r* is the radius of the nucleus, *A* its mass number, and rₒ is a constant equal to about, 1.2 f. Show that the rule implies that nuclear mass density is nearly constant for different nuclei. Estimate the mass density of sodium nucleus. Compare it with the average mass density of a sodium atom obtained in Exercise. 2.27.
 
 **2.29** A LASER is a source of very intense, monochromatic, and unidirectional beam of light. These properties of a laser light can be exploited to measure long distances. The distance of the Moon from the Earth has been already determined very precisely using a laser as a source of light. A laser light beamed at the Moon takes 2.56 s to
 

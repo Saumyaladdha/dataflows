@@ -1,0 +1,105 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "question",
+   "text": "where x and y are in cm and t in s. Calculate the phase difference between oscillatory motion of two points separated by a distance of\n(a) 4 m,\n(b) 0.5 m,\n(c) λ/2,\n(d) 3λ/4",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "question",
+   "text": "15.11 The transverse displacement of a string (clamped at its both ends) is given by",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    500,
+    545,
+    965,
+    630
+   ],
+   "text": ""
+  },
+  {
+   "n": 4,
+   "kind": "question",
+   "text": "where x and y are in m and t in s. The length of the string is 1.5 m and its mass is 3.0 ×10⁻² kg.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 101,
+   "kind": "question",
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "Answer the following :\n(a) Does the function represent a travelling wave or a stationary wave?\n(b) Interpret the wave as a superposition of two waves travelling in opposite directions. What is the wavelength, frequency, and speed of each wave ?\n(c) Determine the tension in the string."
+  },
+  {
+   "n": 5,
+   "kind": "question",
+   "text": "15.12 (i) For the wave on a string described in Exercise 15.11, do all the points on the string oscillate with the same (a) frequency, (b) phase, (c) amplitude? Explain your answers. (ii) What is the amplitude of a point 0.375 m away from one end?",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "question",
+   "text": "15.13 Given below are some functions of x and t to represent the displacement (transverse or longitudinal) of an elastic wave. State which of these represent (i) a travelling wave, (ii) a stationary wave or (iii) none at all:\n(a) y = 2 cos (3x) sin (10t)\n(b) y = 2√(x − vt)\n(c) y = 3 sin (5x – 0.5t) + 4 cos (5x – 0.5t)\n(d) y = cos x sin t + cos 2x sin 2t",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "question",
+   "text": "15.14 A wire stretched between two rigid supports vibrates in its fundamental mode with a frequency of 45 Hz. The mass of the wire is 3.5 × 10⁻² kg and its linear mass density is 4.0 × 10⁻² kg m⁻¹. What is (a) the speed of a transverse wave on the string, and (b) the tension in the string?",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "question",
+   "text": "15.15 A metre-long tube open at one end, with a movable piston at the other end, shows resonance with a fixed frequency source  (a tuning fork of frequency 340 Hz) when the tube length is 25.5 cm or 79.3 cm. Estimate the speed of sound in air at the temperature of the experiment. The edge effects may be neglected.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "question",
+   "text": "15.16 A steel rod 100 cm long is clamped at its middle. The fundamental frequency of longitudinal vibrations of the rod are given to be 2.53 kHz. What is the speed of sound in steel?",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "question",
+   "text": "15.17 A pipe 20 cm long is closed at one end. Which harmonic mode of the pipe is resonantly excited by a 430 Hz source ? Will the same source be in resonance with the pipe if both ends are open? (speed of sound in air is 340 m s⁻¹).",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "question",
+   "text": "15.18 Two sitar strings A and B playing the note ‘Ga’ are slightly out of tune and produce beats of frequency 6 Hz. The tension in the string A is slightly reduced and the",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": [
+    "Ga"
+   ]
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "PHYSICS",
+  "392",
+  "2022-23"
+ ],
+ "note": "Exercises page. Block 1 is the tail of exercise 15.10 continued from the previous page (previous_page_last_block was null, but the page plainly opens mid-question). Exercise 15.11's displayed equation y(x, t) = 0.06 sin(2πx/3) cos(120 πt) has a stacked fraction scrambled in the text layer, so it is deferred as needs_special block 3 and the rest of 15.11 continues in block 4. In 15.13(b) the radical's vinculum spans x − vt; written as 2√(x − vt) with the parentheses standing for the vinculum. Question 15.18 runs onto the next page. Single-letter italic scalars (x, y, t, v) not listed in italic_terms. | retry2: `Answer the following :` and 15.11's parts are block 101."
+}

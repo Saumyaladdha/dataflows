@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "द्विध्रुव अक्ष पर केंद्र से r दूरी पर द्विध्रुव विद्युत क्षेत्र", "continues_from_previous": true, "bold_terms": [], "italic_terms": ["r"]},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [425, 365, 835, 532], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "इस तथ्य पर ध्यान देना चाहिए कि किसी द्विध्रुव का विद्युत क्षेत्र 1/r³ पर निर्भर होता है, जबकि किसी बिंदु आवेश के कारण विद्युत क्षेत्र 1/r² पर निर्भर होता है।", "bold_terms": [], "italic_terms": ["r"]},
+    {"n": 4, "kind": "paragraph", "text": "13. किसी एकसमान विद्युत क्षेत्र E में कोई वैद्युत द्विध्रुव एक बल आघूर्ण τ का अनुभव करता है।", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [418, 703, 556, 740], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "परंतु किसी नेट बल का अनुभव नहीं करता।", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "14. विद्युत क्षेत्र E का किसी लघु क्षेत्रफल-अवयव ∆S से गुजरने वाला फ्लक्स ∆φ = E .∆S", "bold_terms": [], "italic_terms": ["φ"]},
+    {"n": 8, "kind": "paragraph", "text": "सदिश क्षेत्रफल-अवयव ∆S = ∆S n̂", "bold_terms": [], "italic_terms": ["S"]},
+    {"n": 9, "kind": "paragraph", "text": "यहाँ ∆S क्षेत्रफल-अवयव का परिमाण तथा n̂ क्षेत्रफल-अवयव के लंबवत त्रिज्य एकांक सदिश है जिसे काफी छोटे क्षेत्र के लिए समतलीय माना जा सकता है। किसी बंद पृष्ठ के क्षेत्रफल-अवयव के लिए, n̂ को परिपाटी के अनुसार बहिर्मुखी अभिलंब की दिशा माना जा सकता है।", "bold_terms": [], "italic_terms": ["S"]},
+    {"n": 10, "kind": "paragraph", "text": "15. गाउस नियम : किसी बंद पृष्ठ S से होकर गुज़रने वाले किसी विद्युत क्षेत्र का फ्लक्स उस पृष्ठ S द्वारा परिबद्ध कुल आवेश का 1/ε₀ गुना होता है। यह नियम विद्युत क्षेत्र के निर्धारण में विशेष रूप से तब उपयोगी होता है जबकि आवेश वितरण में सरल सममिति हो।", "bold_terms": [], "italic_terms": ["गाउस नियम", "S", "ε"]},
+    {"n": 11, "kind": "paragraph", "text": "(i) एकसमान रैखिक आवेश घनत्व λ का पतला अनंत लंबाई का सीधा तार", "bold_terms": [], "italic_terms": ["एकसमान रैखिक आवेश घनत्व λ का पतला अनंत लंबाई का सीधा तार"]},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [325, 1242, 496, 1320], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "यहाँ r बिंदु की तार से लंबवत दूरी है तथा n उस बिंदु से गुज़रने वाले तार के अभिलंबवत तल में त्रिज्य एकांक सदिश है।", "bold_terms": [], "italic_terms": ["r"]},
+    {"n": 14, "kind": "paragraph", "text": "(ii) एकसमान पृष्ठीय आवेश घनत्व σ की पतली अनंत समतल चादर", "bold_terms": [], "italic_terms": ["एकसमान पृष्ठीय आवेश घनत्व σ की पतली अनंत समतल चादर"]},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [325, 1460, 463, 1533], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "यहाँ n̂ समतल के अभिलंबवत पार्श्व के दोनों ओर बहिर्मुखी एकांक सदिश है।", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "paragraph", "text": "(iii) एकसमान पृष्ठीय आवेश घनत्व σ के पतले गोलीय खोल (या कोश)", "bold_terms": [], "italic_terms": ["एकसमान पृष्ठीय आवेश घनत्व σ के पतले गोलीय खोल"]},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [325, 1632, 652, 1711], "text": ""},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [325, 1713, 640, 1748], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "यहाँ r गोलीय खोल के केंद्र से बिंदु की दूरी तथा R खोल की त्रिज्या है। खोल का कुल आवेश q है। जहाँ q = 4πR²σ है।", "bold_terms": [], "italic_terms": ["r", "R", "q", "σ"]},
+    {"n": 21, "kind": "paragraph", "text": "खोल के बाहर किसी बिंदु पर आवेशित खोल के कारण विद्युत क्षेत्र इस प्रकार होता है जैसे कि समस्त आवेश खोल के केंद्र पर ही केंद्रित है। यही परिणाम किसी एकसमान आयतन आवेश घनत्व के ठोस गोले के लिए भी सत्य होता है। खोल के अंदर सभी बिंदुओं पर विद्युत क्षेत्र शून्य होता है।", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["वैद्युत आवेश तथा क्षेत्र", "39", "Reprint 2026-27"],
+  "note": "Page is the tinted summary box, opening inside summary item 12 (a new line of that item, not mid-sentence); previous_page_last_block was null. In n=8 the first S is the bold vector and only the second S (after '=') is the italic scalar. In n=13 the page prints n without a hat. The condition '(r >> a के लिए)' printed beside the second line of the first formula is inside the bbox of n=2."
+}

@@ -2,7 +2,7 @@
 content (spec 5.7), e.g. B3 vs B4. This is for comparison only, never for display: it never
 changes a digit, sign, letter or their order.
 """
-import re
+import hindi_re as re
 
 _UNICODE_MAP = {
     "Ω": r"\Omega",

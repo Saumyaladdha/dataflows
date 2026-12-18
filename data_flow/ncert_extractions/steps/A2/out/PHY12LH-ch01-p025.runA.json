@@ -1,0 +1,81 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "इस महत्वपूर्ण तथ्य पर ध्यान दीजिए कि द्विध्रुव क्षेत्र अधिक दूरियों पर 1/r² के रूप में नहीं वरन्1/r³ के रूप में मंद होता है। इसके अतिरिक्त द्विध्रुव क्षेत्र का परिमाण तथा दिशा केवल दूरी r पर ही निर्भर नही ंहै वरन् ये सदिश r तथा द्विध्रुव आघूर्ण p के बीच के कोण पर भी निर्भर करते है।",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["r", "कोण"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "हम उसके बारे में सोच सकते हैं- जब द्विध्रुव आमाप 2a शून्य की ओर अग्रसर होता जाता है, तब आवेश q अनंत की ओर अग्रसर इस प्रकार होता जाता है कि गुणनफल p = q × 2a एक नियत परिमित संख्या होती है। इस प्रकार के द्विध्रुव को बिंदु द्विध्रुव कहते हैं। किसी बिंदु द्विध्रुव के लिए समीकरण (1.20) तथा (1.21) r के सभी मानों के लिए सत्य तथा यथार्थ हैं।",
+      "bold_terms": [],
+      "italic_terms": ["a", "q", "p", "बिंदु द्विध्रुव", "r"]
+    },
+    {
+      "n": 3,
+      "kind": "heading",
+      "text": "1.10.2 द्विध्रुवों की भौतिक सार्थकता"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "अधिकांश अणुओं में धनावेशों तथा ऋणावेशों* के केंद्र एक ही स्थान पर होते हैं। इसीलिए इनके द्विध्रुव आघूर्ण शून्य होते हैं। CO₂ तथा CH₄ अणु इसी प्रकार के हैं। विद्युत क्षेत्र आरोपित किए जाने पर ये द्विध्रुव आघूर्ण विकसित कर लेते हैं परंतु कुछ अणुओं में धनावेशों तथा ऋणावेशों के केंद्र संपाती नहीं होते। अत: विद्युत क्षेत्र की अनुपस्थिति में भी इनका अपना स्थायी द्विध्रुव आघूर्ण होता है। इस प्रकार के अणुओं को ध्रुवित अणु कहते हैं। जल का अणु, H₂O, इस प्रकार के अणुओं का एक उदाहरण है। विविध पदार्थ विद्युत क्षेत्र की उपस्थिति अथवा अनुपस्थिति में रोचक गुण तथा महत्वपूर्ण अनुप्रयोग प्रस्तुत करते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["ध्रुवित अणु"]
+    },
+    {
+      "n": 5,
+      "kind": "box",
+      "text": "उदाहरण 1.9 ±10 µC के दो आवेश एक-दूसरे से 5.0 mm दूरी पर स्थित हैं। (a) इस द्विध्रुव के अक्ष पर द्विध्रुव के केंद्र O से चित्र 1.18(a) में दर्शाए अनुसार, धनावेश की ओर 15 cm दूरी पर स्थित किसी बिंदु P पर तथा (b) द्विध्रुव के अक्ष के अभिलंबवत O से, चित्र 1.18(b) में दर्शाए अनुसार गुजरने वाली रेखा से 15 cm दूरी पर स्थित किसी बिंदु Q पर विद्युत क्षेत्र ज्ञात कीजिए।",
+      "bold_terms": ["उदाहरण 1.9"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [295, 1232, 1025, 1792],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "चित्र 1.18"
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "हल : (a) बिंदु P पर आवेश +10 µC के कारण क्षेत्र",
+      "continues_on_next": true,
+      "bold_terms": ["हल :"],
+      "italic_terms": ["µ"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "* धनात्मक बिंदु आवेशों के संग्रह को केंद्र की परिभाषा संहति केंद्र की ही भाँति की जाती है जिसके अनुसार",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [160, 1942, 320, 2040],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "25",
+    "वैद्युत आवेश तथा क्षेत्र",
+    "उदाहरण 1.9",
+    "Reprint 2026-27"
+  ],
+  "note": "Blocks 9-10 are the page-bottom footnote for the * in block 4 and are complete. The continuation onto the next page belongs to block 8: the उदाहरण 1.9 solution box is cut mid-sentence before its equation. The removed 'उदाहरण 1.9' is the vertical side tab beside the box; the label inside the box is kept in block 5. In block 1 the italic r is the scalar in 1/r² and 1/r³ only; the other r (twice) and p are bold vectors. 'नही ंहै' in block 1 is copied from the text layer, and the page also prints the anusvara displaced."
+}

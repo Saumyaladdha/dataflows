@@ -16,7 +16,10 @@
 - *6.10 Various forms of energy : the law of conservation of energy*
 - *6.11 Power*
 - *6.12 Collisions*
-- *Summary Points to ponder Exercises Additional exercises Appendix 6.1*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises Appendix 6.1*
 
 **Chapter Six**
 
@@ -54,6 +57,10 @@ $$
 \mathbf{A} \cdot (\mathbf{B} + \mathbf{C}) = \mathbf{A} \cdot \mathbf{B} + \mathbf{A} \cdot \mathbf{C}
 $$
 
+$$
+\mathbf{A} \cdot (\lambda \mathbf{B}) = \lambda (\mathbf{A} \cdot \mathbf{B})
+$$
+
 Further,
 
 where λ is a real number.
@@ -85,7 +92,7 @@ $$
 $$
 
 $$
-A^{2} = A_{x}^{2} + A_{y}^{2} + A_{z}^{2} \tag{6.1c}
+\text{Or,}\qquad A^{2} = A_{x}^{2} + A_{y}^{2} + A_{z}^{2} \tag{6.1c}
 $$
 
 since **A.A** = |**A** ||**A**| cos 0 = *A*².
@@ -288,7 +295,7 @@ where ‘*lim*’ stands for the limit of the sum when ∆*x* tends to zero. Thu
 
 ***Example 6.5*** A woman pushes a trunk on a railway platform which has a rough surface. She applies a force of 100 N over a distance of 10 m. Thereafter, she gets progressively tired and her applied force reduces linearly with distance to 50 N. The total distance through which the trunk has been moved is 20 m. Plot the force applied by the woman and the frictional force, which is 50 N versus displacement. Calculate the work done by the two forces over 20 m.
 
-![Fig. 6.4 Plot of the force F applied by the woman and the opposing frictional force f versus displacement.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch06/p119_fig02_06112026.png)
+![Fig. 6.4 Plot of the force F applied by the woman and the opposing frictional force f versus displacement.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch06/p119_fig02-b048caf2_07122026_7741a24a.png)
 
 ***Fig. 6.4*** *Plot of the force F applied by the woman and the opposing frictional force f* versus displacement.
 
@@ -333,7 +340,7 @@ $$
 where, Kᵢ and K*<sub>f</sub>* are the initial and final kinetic energies corresponding to *x*ᵢ and x<sub>f</sub>.
 
 $$
-K_f - K_i = \int_{x_i}^{x_f} F\mathrm{d}x \tag{6.8a}
+\text{or}\qquad K_f - K_i = \int_{x_i}^{x_f} F\mathrm{d}x \tag{6.8a}
 $$
 
 From Eq. (6.7), it follows that
@@ -392,9 +399,9 @@ $$
 
 which shows that the gravitational potential energy of the object at height *h*, when the object is released, manifests itself as kinetic energy of the object on reaching the ground.
 
-Physically, the notion of potential energy is applicable only to the class of forces where work done against the force gets ‘stored up’ as energy. When external constraints are removed, it manifests itself as kinetic energy. Mathematically, (for simplicity, in one dimension) the potential
+Physically, the notion of potential energy is applicable only to the class of forces where work done against the force gets ‘stored up’ as energy. When external constraints are removed, it manifests itself as kinetic energy. Mathematically, (for simplicity, in one dimension) the potential energy *V*(*x*) is defined if the force *F*(*x*) can be written as
 
-**\*** *The variation of g with height is discussed in Chapter 8 on Gravitation*. energy *V*(*x*) is defined if the force *F*(*x*) can be written as
+**\*** *The variation of g with height is discussed in Chapter 8 on Gravitation*.
 
 $$
 F\left(x\right) = -\frac{\mathrm{d}V}{\mathrm{d}x}
@@ -479,6 +486,10 @@ a result that was obtained in section 3.7 for a freely falling body.
 
 Further,
 
+$$
+E_{H} = E_{h}
+$$
+
 which implies,
 
 $$
@@ -491,7 +502,7 @@ At the height *H*, the energy is purely potential. It is partially converted to 
 
 ***Example 6.7*** A bob of mass *m* is suspended by a light string of length *L* . It is imparted a horizontal velocity vₒ at the lowest point A such that it completes a semi-circular trajectory in the vertical plane with the string becoming slack only on reaching the topmost point, C. This is shown in Fig. 6.6. Obtain an expression for (i) vₒ; (ii) the speeds at points B and C; (iii) the ratio of the kinetic energies (*K<sub>B</sub>/K<sub>C</sub>*) at B and C. Comment on the nature of the trajectory of the bob after it reaches the point C.
 
-![Fig. 6.6](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch06/p122_fig01_06112026.png)
+![Fig. 6.6](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch06/p122_fig01-b5a725c7_07122026_3c892ddb.png)
 
 ***Fig. 6.6***
 
@@ -524,13 +535,17 @@ $$
 
 (ii) It is clear from Eq. (6.14)
 
+$$
+v_C = \sqrt{gL}
+$$
+
 At B, the energy is
 
 $$
 E = \frac{1}{2} m v_B^2 + mgL
 $$
 
-Equating this to the energy at A and employing the result from (i), namely v₀² = 5gL ,
+Equating this to the energy at A and employing the result from (i), namely *v*₀² = 5*gL* ,
 
 $$
 \frac{1}{2} m v_B^2 + mgL = \frac{1}{2} m v_0^2 \\ = \frac{5}{2} m\, g\, L
@@ -572,7 +587,7 @@ $$
 
 ![Fig. 6.7 Illustration of the spring force with a block attached to the free end of the spring. (a) The spring force Fₛ is zero when the displacement x from the equilibrium position is zero. (b) For the stretched spring x > 0 and Fₛ < 0 (c) For the compressed spring x < 0 and Fₛ > 0.(d) The plot of Fₛ versus x. The area of the shaded triangle represents the work done by the spring force. Due to the opposing signs of Fₛ and x, this work done is negative, Wₛ = −kxₘ²/2.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch06/p123_fig01_06112026.png)
 
-***Fig. 6.7*** *Illustration of the spring force with a block attached to the free end of the spring. (a) The spring force F*ₛ *is zero when the displacement x from the equilibrium position is zero. (b) For the stretched spring x > 0 and F*ₛ < 0 (c) For the compressed spring x < 0 and Fₛ *> 0.(d) The plot of F*ₛ *versus x. The area of the shaded triangle represents the work done by the spring force. Due to the opposing signs of F*ₛ *and x, this work done is negative, W*ₛ = −kxₘ²*/*2.
+***Fig. 6.7*** *Illustration of the spring force with a block attached to the free end of the spring. (a) The spring force F*ₛ *is zero when the displacement x from the equilibrium position is zero. (b) For the stretched spring x > 0 and F*ₛ < 0 (c) For the compressed spring x < 0 and Fₛ *> 0.(d) The plot of F*ₛ *versus x. The area of the shaded triangle represents the work done by the spring force. Due to the opposing signs of F*ₛ *and x, this work done is* negative, Wₛ = −kxₘ²/2.
 
 The same is true when the spring is compressed with a displacement *x<sub>c</sub>* (< 0). The spring force does work Wₛ = −kx*<sub>c</sub>*²/2 while the external force F does work + kxc² / *<sup>2</sup>*. If the block is moved from an initial displacement xᵢ to a final displacement *x<sub>f</sub>* , the work done by the spring force Wₛ is
 
@@ -877,10 +892,6 @@ In physics we study motion (change in position). At the same time, we try to dis
 
 Consider two masses *m*₁ and *m*₂. The particle *m*₁ is moving with speed *v*₁ᵢ , the subscript ‘*i*’ implying initial. We can cosider *m*₂ to be at rest. No loss of generality is involved in making such a selection. In this situation the mass *m*₁ collides with the stationary mass *m*₂ and this is depicted in Fig. 6.10.
 
-![Fig. 6.10 also depicts the collision of a moving mass m₁ with the stationary mass m₂. Linear momentum is conserved in such a collision. Since momentum is a vector this implies three equations for the three directions {x, y, z}. Consider the plane determined by the final velocity directions of m₁ and m₂ and choose it to be the x-y plane. The conservation of the z-component of the linear momentum implies that the entire collision is in the x-y plane. The x- and y-component equations are](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch06/018_vec01_06112026.png)
-
-**Fig. 6.10** also depicts the collision of a moving mass *m*₁ with the stationary mass *m*₂. Linear momentum is conserved in such a collision. Since momentum is a vector this implies three equations for the three directions {*x, y, z*}. Consider the plane determined by the final velocity directions of *m*₁ and *m*₂ and choose it to be the *x-y* plane. The conservation of the *z*-component of the linear momentum implies that the entire collision is in the *x-y* plane. The *x*- and *y-*component equations are
-
 ![Fig. 6.10 Collision of mass m₁, with a stationary mass m₂.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch06/p129_fig01_06112026.png)
 
 ***Fig. 6.10*** *Collision of mass m*₁, *with a stationary mass m*₂.
@@ -919,7 +930,9 @@ $$
 \Delta K = \frac{1}{2} m_1 v_{1i}^2 - \frac{1}{2} (m_1 + m_2) v_f^2 \\ = \frac{1}{2} m_1 v_{1i}^2 - \frac{1}{2} \frac{m_1^2}{m_1 + m_2} v_{1i}^2 \quad \text{[using Eq. (6.23)]} \\ = \frac{1}{2} m_1 v_{1i}^2 \left[ 1 - \frac{m_1}{m_1 + m_2} \right]
 $$
 
-**An experiment on head-on collision** In performing an experiment on collision on a horizontal surface, we face three difficulties. One, there will be friction and bodies will not travel with uniform velocities. Two, if two bodies of different sizes collide on a table, it would be difficult to arrange them for a head-on collision unless their centres of mass are at the same height above the surface. Three, it will be fairly difficult to measure velocities of the two bodies just before and just after collision. By performing this experiment in a vertical direction, all the three difficulties vanish. Take two balls, one of which is heavier (basketball/football/volleyball) and the other lighter (tennis ball/rubber ball/table tennis ball). First take only the heavier ball and drop it vertically from some height, say 1 m. Note to which it rises. This gives the velocities near the floor or ground, just before and just after the bounce (by using v² = 2gh). Hence you will get the coefficient of restitution. Now take the big ball and a small ball and hold them in your hands one over the other, with the heavier ball below the lighter one, as shown here. Drop them together, taking care that they remain together while falling, and see what happens. You will find that the heavier ball rises less than when it was dropped alone, while the lighter one shoots up to about 3 m. With practice, you will be able to hold the ball properly so that the lighter ball rises vertically up and does not fly sideways. This is head-on collision. You can try to find the best combination of balls which gives you the best effect. You can measure the masses on a standard balance. We leave it to you to think how you can determine the initial and final velocities of the balls.
+#### An experiment on head-on collision
+
+In performing an experiment on collision on a horizontal surface, we face three difficulties. One, there will be friction and bodies will not travel with uniform velocities. Two, if two bodies of different sizes collide on a table, it would be difficult to arrange them for a head-on collision unless their centres of mass are at the same height above the surface. Three, it will be fairly difficult to measure velocities of the two bodies just before and just after collision. By performing this experiment in a vertical direction, all the three difficulties vanish. Take two balls, one of which is heavier (basketball/football/volleyball) and the other lighter (tennis ball/rubber ball/table tennis ball). First take only the heavier ball and drop it vertically from some height, say 1 m. Note to which it rises. This gives the velocities near the floor or ground, just before and just after the bounce (by using *v*² = 2*gh*). Hence you will get the coefficient of restitution. Now take the big ball and a small ball and hold them in your hands one over the other, with the heavier ball below the lighter one, as shown here. Drop them together, taking care that they remain together while falling, and see what happens. You will find that the heavier ball rises less than when it was dropped alone, while the lighter one shoots up to about 3 m. With practice, you will be able to hold the ball properly so that the lighter ball rises vertically up and does not fly sideways. This is head-on collision. You can try to find the best combination of balls which gives you the best effect. You can measure the masses on a standard balance. We leave it to you to think how you can determine the initial and final velocities of the balls.
 
 $$
 = \frac{1}{2} \frac{m_1 m_2}{m_1 + m_2} v_{1i}^2
@@ -994,7 +1007,7 @@ $$
 f_1 = \frac{K_{1f}}{K_{1i}} = \left( \frac{m_1 - m_2}{m_1 + m_2} \right)^2
 $$
 
-while the fractional kinetic energy gained by the moderating nuclei $*K<sub>2f</sub>*/K<sub>1i</sub>$ is
+while the fractional kinetic energy gained by the moderating nuclei $K_{2f}/K_{1i}$ is
 
 $$
 f_2 = 1 - f_1 \text{ (elastic collision)} \\ = \frac{4m_1 m_2}{\left(m_1 + m_2\right)^2}
@@ -1008,12 +1021,14 @@ If the initial velocities and final velocities of both the bodies are along the 
 
 ### 6.12.3 Collisions in Two Dimensions
 
+Fig. 6.10 also depicts the collision of a moving mass *m*₁ with the stationary mass *m*₂. Linear momentum is conserved in such a collision. Since momentum is a vector this implies three equations for the three directions {*x, y, z*}. Consider the plane determined by the final velocity directions of *m*₁ and *m*₂ and choose it to be the *x-y* plane. The conservation of the *z*-component of the linear momentum implies that the entire collision is in the *x-y* plane. The *x*- and *y-*component equations are
+
 $$
 m_1 v_{1i} = m_1 v_{1f} \cos \theta_1 + m_2 v_{2f} \cos \theta_2 \\ 0 = m_1 v_{1f} \sin \theta_1 - m_2 v_{2f} \sin \theta_2
 $$
 (6.29), (6.30)
 
-One knows {*m*₁, m₂, v₁ᵢ} in most situations. There are thus four unknowns {$v<sub>1f</sub>$, $v<sub>2</sub>*<sub>f</sub>*$, θ₁ *and* θ₂}, and only two equations. If θ₁ *=* θ₂ *=* 0, we regain Eq. (6.24) for one dimensional collision.
+One knows {*m*₁, m₂, v₁ᵢ} in most situations. There are thus four unknowns {$v_{1f}$, $v_{2f}$, θ₁ *and* θ₂}, and only two equations. If θ₁ *=* θ₂ *=* 0, we regain Eq. (6.24) for one dimensional collision.
 
 If, further the collision is elastic,
 
@@ -1021,7 +1036,7 @@ $$
 \frac{1}{2}m_1 v_{1i}^{2} = \frac{1}{2}m_1 v_{1f}^{2} + \frac{1}{2}m_2 v_{2f}^{2} \tag{6.31}
 $$
 
-We obtain an additional equation. That still leaves us one equation short. At least one of the four unknowns, say θ₁, must be made known for the problem to be solvable. For example, θ₁ can be determined by moving a detector in an angular fashion from the x to the y axis. Given {m₁, m₂, v₁ᵢ, θ₁} we can determine {$v<sub>1f</sub>$, $v<sub>2f</sub>$, θ₂} fro*m* Eqs. (6.29)-(6.31).
+We obtain an additional equation. That still leaves us one equation short. At least one of the four unknowns, say θ₁, must be made known for the problem to be solvable. For example, θ₁ can be determined by moving a detector in an angular fashion from the x to the y axis. Given {m₁, m₂, v₁ᵢ, θ₁} we can determine {$v_{1f}$, $v_{2f}$, θ₂} from Eqs. (6.29)-(6.31).
 
 ***Example 6.13*** Consider the collision depicted in Fig. 6.10 to be between two billiard balls with equal masses *m*₁ *= m*₂. The first ball is called the cue while the second ball is called the target. The billiard player wants to ‘sink’ the target ball in a corner pocket, which is at an angle θ₂ *=* 37°. Assume that the collision is elastic and that friction and rotational motion are not important. Obtain θ₁.
 
@@ -1053,7 +1068,8 @@ The matter simplifies greatly if we consider spherical masses with smooth surfac
 
 In our everyday world, collisions take place only when two bodies touch each other. But consider a comet coming from far distances to the sun, or alpha particle coming towards a nucleus and going away in some direction. Here we have to deal with forces involving action at a distance. Such an event is called scattering. The velocities and directions in which the two particles go away depend on their initial velocities as well as the type of interaction between them, their masses, shapes and sizes.
 
-   **SUMMARY**
+## Summary
+
 1. The *work-energy theorem* states that the change in kinetic energy of a body is the work done by the net force on the body.
 
 $$
@@ -1067,7 +1083,7 @@ F(x) = -\frac{\mathrm{d}V(x)}{\mathrm{d}x}
 $$
 
 $$
-V_i - V_f = \int_{x_i}^{x_f} F\left(x\right) \mathrm{d}x
+\text{or}\qquad V_i - V_f = \int_{x_i}^{x_f} F\left(x\right) \mathrm{d}x
 $$
 
 4. The principle of conservation of mechanical energy states that the total mechanical energy of a body remains constant if the only forces that act on the body are conservative.
@@ -1095,7 +1111,17 @@ Scalar products obey the commutative and the distributive laws.
 | Spring constant | $k$ | $[\mathrm{MT}^{-2}]$ | $\mathrm{N\ m}^{-1}$ | $F = - kx$ $V(x) = \frac{1}{2} kx^{2}$ |
 | Power | $P$ | $[\mathrm{ML}^{2}\mathrm{T}^{-3}]$ | W | $\mathrm{P} = \mathbf{F.v}$ $\mathrm{P} = \frac{\mathrm{d}W}{\mathrm{d}t}$ |
 
-**POINTS TO PONDER** 1. The phrase ‘calculate the work done’ is incomplete. We should refer (or imply clearly by context) to the work done by a specific force or a group of forces on a given body over a certain displacement. 2. Work done is a scalar quantity. It can be positive or negative unlike mass and kinetic energy which are positive scalar quantities. The work done by the friction or viscous force on a moving body is negative. 3. For two bodies, the sum of the mutual forces exerted between them is zero from Newton’s Third Law, F₁₂ + F₂₁ = 0 But the sum of the work done by the two forces need not *always cancel, i.e*. W₁₂ + W₂₁ ≠ 0 However, it *may sometimes be true*. 4. The work done by a force can be calculated sometimes even if the exact nature of the force is not known. This is clear from Example 6.2 where the WE theorem is used in such a situation. 5. The WE theorem is not independent of Newton’s Second Law. The WE theorem may be viewed as a scalar form of the Second Law. The principle of conservation of mechanical energy may be viewed as a consequence of the WE theorem for conservative forces. 6. The WE theorem holds in all inertial frames. It can also be extended to non-inertial frames provided we include the pseudoforces in the calculation of the net force acting on the body under consideration. 7. The potential energy of a body subjected to a conservative force is always undetermined upto a constant. For example, the point where the potential energy is zero is a matter of choice. For the gravitational potential energy *m*g*h*, the zero of the potential energy is chosen to be the ground. For the spring potential energy *kx*²*/*2 , the zero of the potential energy is the equilibrium position of the oscillating mass. 8. Every force encountered in mechanics does not have an associated potential energy. For example, work done by friction over a closed path is not zero and no potential energy can be associated with friction. 9. During a collision : (a) the total linear momentum is conserved at each instant of the collision ; (b) the kinetic energy conservation (even if the collision is elastic) applies after the collision is over and does not hold at every instant of the collision. In fact the two colliding objects are deformed and may be momentarily at rest with respect to each other.
+### POINTS TO PONDER
+
+1. The phrase ‘calculate the work done’ is incomplete. We should refer (or imply clearly by context) to the work done by a specific force or a group of forces on a given body over a certain displacement.
+2. Work done is a scalar quantity. It can be positive or negative unlike mass and kinetic energy which are positive scalar quantities. The work done by the friction or viscous force on a moving body is negative.
+3. For two bodies, the sum of the mutual forces exerted between them is zero from Newton’s Third Law, F₁₂ + F₂₁ = 0 But the sum of the work done by the two forces need not *always cancel, i.e*. W₁₂ + W₂₁ ≠ 0 However, it *may sometimes be true*.
+4. The work done by a force can be calculated sometimes even if the exact nature of the force is not known. This is clear from Example 6.2 where the WE theorem is used in such a situation.
+5. The WE theorem is not independent of Newton’s Second Law. The WE theorem may be viewed as a scalar form of the Second Law. The principle of conservation of mechanical energy may be viewed as a consequence of the WE theorem for conservative forces.
+6. The WE theorem holds in all inertial frames. It can also be extended to non-inertial frames provided we include the pseudoforces in the calculation of the net force acting on the body under consideration.
+7. The potential energy of a body subjected to a conservative force is always undetermined upto a constant. For example, the point where the potential energy is zero is a matter of choice. For the gravitational potential energy *m*g*h*, the zero of the potential energy is chosen to be the ground. For the spring potential energy *kx*²*/*2 , the zero of the potential energy is the equilibrium position of the oscillating mass.
+8. Every force encountered in mechanics does not have an associated potential energy. For example, work done by friction over a closed path is not zero and no potential energy can be associated with friction.
+9. During a collision : (a) the total linear momentum is conserved at each instant of the collision ; (b) the kinetic energy conservation (even if the collision is elastic) applies after the collision is over and does not hold at every instant of the collision. In fact the two colliding objects are deformed and may be momentarily at rest with respect to each other.
 
 ## Exercises
 
@@ -1179,27 +1205,15 @@ Scalar products obey the commutative and the distributive laws.
 
 **6.9** A body is initially at rest. It undergoes one-dimensional motion with constant acceleration. The power delivered to it at time t is proportional to
 
-   (i) t¹ᐟ²
-
-   (ii) t
-
-   (iii) t³ᐟ²
-
-   (iv) t²
+   (i) t¹ᐟ²  (ii) t  (iii) t³ᐟ²  (iv) t²
 
 **6.10** A body is moving unidirectionally under the influence of a source of constant power. Its displacement in time t is proportional to
 
-   (i) t¹ᐟ²
-
-   (ii) t
-
-   (iii) t³ᐟ²
-
-   (iv) t²
+   (i) t¹ᐟ²  (ii) t  (iii) t³ᐟ²  (iv) t²
 
 **6.11** A body constrained to move along the z-axis of a coordinate system is subject to a constant force **F** given by
 
-   $F = -\hat{i} + 2 \hat{j} + 3 \hat{k} N$
+   $\displaystyle \mathbf{F} = -\hat{\mathbf{i}} + 2\,\hat{\mathbf{j}} + 3\,\hat{\mathbf{k}}\ \mathrm{N}$
 
    where î, ĵ, **k**̂ are unit vectors along the *x*-, *y*- and *z*-axis of the system respectively. What is the work done by this force in moving the body a distance of 4 m along the *z*-axis ?
 
@@ -1253,7 +1267,7 @@ Scalar products obey the commutative and the distributive laws.
 
 **6.24** A bullet of mass 0.012 kg and horizontal speed 70 m s⁻¹ strikes a block of wood of mass 0.4 kg and instantly comes to rest with respect to the block. The block is suspended from the ceiling by means of thin wires. Calculate the height to which the block rises. Also, estimate the amount of heat produced in the block.
 
-**6.25** Two inclined frictionless tracks, one gradual and the other steep meet at A from where two stones are allowed to slide down from rest, one on eac*h* track (Fig. 6.16). Will the stones reach the bottom at the same time? Will they reach there with the same speed? Explain. Given θ₁ = 30°, θ₂ = 60°, and h = 10 m, what are the speeds and times taken by the two stones ?
+**6.25** Two inclined frictionless tracks, one gradual and the other steep meet at A from where two stones are allowed to slide down from rest, one on each track (Fig. 6.16). Will the stones reach the bottom at the same time? Will they reach there with the same speed? Explain. Given θ₁ = 30°, θ₂ = 60°, and *h* = 10 m, what are the speeds and times taken by the two stones ?
 
 ![Fig. 6.16](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch06/p137_fig02_06112026.png)
 
@@ -1289,16 +1303,9 @@ Scalar products obey the commutative and the distributive laws.
 
 The table below lists the approximate power expended by an adult human of mass 60 kg.
 
-![Table 6.4 Approximate power consumption](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch06/p140_table01_06112026.png)
+![Table 6.4 Approximate power consumption](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch06/p140_table01-64557fd9_07122026_c0d89c76.png)
 
 **Table 6.4** Approximate power consumption
-
-| Activity | Power (W) |
-| --- | --- |
-| Sleeping | 75 |
-| Slow Walking | 200 |
-| Bicycling | 500 |
-| Heart beat | 1.2 |
 
 Consider a person walking with constant speed *v*₀. The mechanical work he does may be estimated simply with the help of the work-energy theorem. Assume :
 
@@ -1313,13 +1320,13 @@ As we can see in Fig. 6.20, in each stride the leg is brought from rest to a spe
 
 ***Fig. 6.20*** *An illustration of a single stride in walking. While the first leg is maximally off the round, the second leg is on the ground and vice-versa*
 
-The work done by one leg in each stride is mₗ v₀² by the work-energy theore*m*. Here mₗ is the mass of the leg. Note mₗ *v*₀²/2 energy is expended by one set of leg muscles to bring the foot fro*m* rest to speed *v*₀ while an additional mₗ *v*₀²/2 is expended by a complementary set of leg muscles to bring the foot to rest fro*m* speed *v*₀. Hence work done by both legs in one stride is (study Fig. 6.20 carefully)
+The work done by one leg in each stride is mₗ *v*₀² by the work-energy theorem. Here mₗ is the mass of the leg. Note mₗ *v*₀²/2 energy is expended by one set of leg muscles to bring the foot from rest to speed *v*₀ while an additional mₗ *v*₀²/2 is expended by a complementary set of leg muscles to bring the foot to rest from speed *v*₀. Hence work done by both legs in one stride is (study Fig. 6.20 carefully)
 
 $$
 W_s = 2 m_l v_0^2 \tag{6.34}
 $$
 
-Assuming mass of the leg mₗ= 10 kg and slow running with a speed of 10 k*m* in a hour which translates to approximately 3 m s⁻¹, we obtain
+Assuming mass of the leg mₗ= 10 kg and slow running with a speed of 10 km in a hour which translates to approximately 3 *m* s⁻¹, we obtain
 
 $$
 W_{s} = 180 \text{ J / stride}

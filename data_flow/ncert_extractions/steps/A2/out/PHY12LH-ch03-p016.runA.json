@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [130, 284, 534, 530], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "चित्र 3.14 दो सेलों का पार्श्व संयोजन\nA तथा C के बीच इस संयोजन को आंतरिक प्रतिरोध $r_{eq}$ तथा विद्युत वाहक बल $\\varepsilon_{eq}$ (जिनके मान समीकरण (3.54 तथा (3.55) में दिए गए हैं) के किसी एकल सेल से प्रतिस्थापित कर सकते हैं।", "bold_terms": ["चित्र 3.14"], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "चित्र 3.13 में हमने पहले सेल के ऋणात्मक इलैक्ट्रोड को दूसरे सेल के धनात्मक इलैक्ट्रोड से संबद्ध किया है। इसके स्थान पर यदि हम दोनों सेलों के ऋणात्मक टर्मिनलों को संबद्ध करें, तो समीकरण (3.42) से $V_{BC}$ = –ε₂–Ir₂", "continues_from_previous": false, "bold_terms": [], "italic_terms": ["ε₂", "Ir₂"]},
+    {"n": 4, "kind": "paragraph", "text": "और हमें प्राप्त होता है:", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [606, 460, 1452, 506], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "स्पष्टत: श्रेणी संयोजन के नियम को सेलों की किसी भी संख्या के लिए विस्तारित किया जा सकता है:", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "list", "text": "(i) n सेलों के श्रेणी संयोजन का तुल्य विद्युत वाहक बल उनके व्यष्टिगत विद्युत वाहक बलों का योग मात्र है, तथा\n(ii) n सेल के श्रेणी संयोजन का तुल्य आंतरिक प्रतिरोध उनके आंतरिक प्रतिरोधों का योग मात्र है।", "bold_terms": [], "italic_terms": ["n"]},
+    {"n": 8, "kind": "paragraph", "text": "ऐसा तब है, जब धारा प्रत्येक सेल के धनात्मक इलैक्ट्रोड से निकलती है। यदि इस संयोजन में धारा किसी सेल के ऋणात्मक इलैक्ट्रोड से निकले तो $\\varepsilon_{eq}$ के व्यंजक में, सेल का विद्युत वाहक बल ऋणात्मक चिह्न के साथ सम्मिलित होता है, जैसा कि समीकरण (3.47) में हुआ है।", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "paragraph", "text": "अब हम सेलों के पार्श्व संयोजन पर विचार करते हैं। I₁ तथा I₂ सेल के धनात्मक इलैक्ट्रोड से निकलने वाली धाराएँ हैं। दो विद्युत धाराएँ I₁ तथा I₂ बिंदु B₁ पर प्रवेश करती हैं जबकि इस बिंदु से I धारा बाहर निकलती है।", "bold_terms": [], "italic_terms": ["I₁", "I₂", "B₁", "I"]},
+    {"n": 10, "kind": "paragraph", "text": "चूँकि उतने ही आवेश अन्दर प्रवाहित होते हैं जितने कि बाहर, हमें प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [490, 1104, 1452, 1150], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "मान लीजिए बिंदुओं B₁ तथा B₂ पर विभव क्रमश: V (B₁) तथा V (B₂) हैं। तब पहले सेल पर विचार करने पर इसके टर्मिनलों के मध्य विभवांतर V (B₁) – V (B₂) होगा। अत: समीकरण (3.38) से", "bold_terms": [], "italic_terms": ["V"]},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [494, 1296, 1452, 1344], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "बिंदु B₁ तथा B₂ इसी प्रकार ठीक-ठीक दूसरे सेल से भी संबद्ध हैं। अत: यहाँ दूसरे सेल पर विचार करने से हमें प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [494, 1450, 1452, 1500], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "पिछले तीनों समीकरणों को संयोजित करने पर", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [494, 1564, 1452, 1712], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "इस प्रकार V का मान है", "bold_terms": [], "italic_terms": ["V"]},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [494, 1780, 1452, 1868], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "यदि सेलों के इस संयोजन को हम बिंदु B₁ और B₂ के बीच किसी ऐसे एकल सेल से प्रतिस्थापित करें जिसका विद्युत वाहक बल $\\varepsilon_{eq}$ तथा आंतरिक प्रतिरोध $r_{eq}$ हो तो हमें प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [490, 1972, 1452, 2020], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["94", "भौतिकी", "Reprint 2026-27"],
+  "note": "The caption prints \"(3.54 तथा (3.55)\" with no closing bracket after 3.54; kept as printed. Symbols with the subscripts eq and BC are written as inline LaTeX because Unicode has no such subscript letters. The footer stamp on this page is \"Reprint 2026-27\"."
+}

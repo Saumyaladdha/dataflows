@@ -14,7 +14,7 @@ Maxwell formulated a set of equations involving electric and magnetic fields, an
 
 The most important prediction to emerge from Maxwell’s equations is the existence of electromagnetic waves, which are (coupled) time-varying electric and magnetic fields that propagate in space. The speed of the waves, according to these equations, turned out to be very close to the speed of light( 3 ×10⁸ m/s), obtained from optical measurements. This led to the remarkable conclusion that light is an electromagnetic wave. Maxwell’s work thus unified the domain of electricity, magnetism and light. Hertz, in 1885, experimentally demonstrated the existence of electromagnetic waves. Its technological use by Marconi and others led in due course to the revolution in communication that we are witnessing today.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch08/p270_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch08/p270_fig01-6fe8065e_08122026_c9a6420d.png)
 
 In this chapter, we first discuss the need for displacement current and its consequences. Then we present a descriptive account of electromagnetic waves. The broad spectrum of electromagnetic waves, stretching from γ rays (wavelength ~10⁻¹² m) to long radio waves (wavelength ~10⁶ m) is described. How the electromagnetic waves are sent and received for communication is discussed in Chapter 15.
 
@@ -23,6 +23,8 @@ In this chapter, we first discuss the need for displacement current and its cons
 ## 8.2 Displacement Current
 
 We have seen in Chapter 4 that an electrical current produces a magnetic field around it. Maxwell showed that for logical consistency, a changing electric field *must also* produce a magnetic field. This effect is of great importance because it explains the existence of radio waves, gamma rays and visible light, as well as all other forms of electromagnetic waves.
+
+JAMES CLERK MAXWELL (1831–1879)
 
 To see how a changing electric field gives rise to a magnetic field, let us consider the process of charging of a capacitor and apply Ampere’s circuital law given by (Chapter 4)
 
@@ -62,9 +64,13 @@ This implies that for consistency,
 
 a circuit through
 
+which a time dependent current *i* (*t*) flows, (a) a loop of
+
 $$
 \varepsilon_0 \left( \frac{\mathrm{d}\Phi_E}{\mathrm{d}t} \right) = i \tag{8.4}
 $$
+
+radius *r*, to determine
 
 This is the missing term in Ampere’s circuital law. If we generalise this law by adding to the total current carried by conductors through the surface, another term which is ε₀ times the rate of change of electric flux through the same surface, the *total* has the same value of current *i* for all surfaces. If this is done, there is no contradiction in the value of *B* obtained anywhere using the generalised Ampere’s law. *B* at the point P is non-zero no matter which surface is used for calculating it. *B* at a point P outside the plates [Fig. 8.1(a)] is the same as at a point M just inside, as it should be. The current carried by conductors due to flow of charges is called *conduction current*. The current, given by Eq. (8.4), is a new term, and is due to changing electric field (or electric *displacement*, an old term still used sometimes). It is, therefore, called *displacement current* or Maxwell’s displacement current. Figure 8.2 shows the electric and magnetic fields inside the parallel plate capacitor discussed above.
 
@@ -73,6 +79,14 @@ magnetic field at a point P on the loop;
 (b) a pot-shaped
 
 surface passing through the interior between the capacitor
+
+plates with the loop
+
+shown in (a) as its
+
+rim; (c) a tiffinshaped surface with
+
+the circular loop as
 
 its rim and a flat circular bottom *S* between the capacitor
 
@@ -104,9 +118,9 @@ and is known as Ampere-Maxwell law.
 
 In all respects, the displacement current has the same physical effects as the conduction current. In some cases, for example, steady electric fields in a conducting wire, the displacement current may be zero since the electric field **E** does not change with time. In other cases, for example, the charging capacitor above, both conduction and displacement currents may be present in different regions of space. In most of the cases, they both may be present in the same region of space, as there exist no perfectly conducting or perfectly insulating medium. Most interestingly, there may be large regions of space where there is *no* conduction current, but there is only a displacement current due to time-varying electric fields. In such a region, we expect a magnetic field, though there is no (conduction) current source nearby! The prediction of such a displacement current can be verified experimentally. For example, a *magnetic* field (say at point M) between the plates of the capacitor in Fig. 8.2(a) can be measured and is seen to be the same as that just outside (at P).
 
-The displacement current has (literally) far reaching consequences. One thing we immediately notice is that the laws of electricity and magnetism are now more symmetrical*****. Faraday’s law of induction states that there is an induced emf *equal to the rate of* change of magnetic flux. Now, since the emf between two points 1 and 2 is the work done per unit charge in taking it from 1 to 2, the existence of an emf implies the existence of an electric field. So, we can rephrase Faraday’s law of electromagnetic induction by saying that a *magnetic field*, changing with time, gives rise to an *electric field*. Then, the fact that an *electric field* changing with time gives rise to a *magnetic field*, is the symmetrical counterpart, and is
+The displacement current has (literally) far reaching consequences. One thing we immediately notice is that the laws of electricity and magnetism are now more symmetrical*****. Faraday’s law of induction states that there is an induced emf *equal to the rate of* change of magnetic flux. Now, since the emf between two points 1 and 2 is the work done per unit charge in taking it from 1 to 2, the existence of an emf implies the existence of an electric field. So, we can rephrase Faraday’s law of electromagnetic induction by saying that a *magnetic field*, changing with time, gives rise to an *electric field*. Then, the fact that an *electric field* changing with time gives rise to a *magnetic field*, is the symmetrical counterpart, and is a consequence of the displacement current being a source of a magnetic field. Thus, time- dependent electric and magnetic fields give rise to each other! Faraday’s law of electromagnetic induction and Ampere-Maxwell law give a quantitative expression of this statement, with the current being the total current, as in Eq. (8.5). One very important consequence of this symmetry is the existence of electromagnetic waves, which we discuss qualitatively in the next section.
 
-**\*** They are still not perfectly symmetrical; there are no known sources of magnetic field (magnetic monopoles) analogous to electric charges which are sources of electric field. a consequence of the displacement current being a source of a magnetic field. Thus, time- dependent electric and magnetic fields give rise to each other! Faraday’s law of electromagnetic induction and Ampere-Maxwell law give a quantitative expression of this statement, with the current being the total current, as in Eq. (8.5). One very important consequence of this symmetry is the existence of electromagnetic waves, which we discuss qualitatively in the next section.
+**\*** They are still not perfectly symmetrical; there are no known sources of magnetic field (magnetic monopoles) analogous to electric charges which are sources of electric field.
 
 ### Maxwell’s equations in Vacuum
 
@@ -142,7 +156,7 @@ $$
 
  **Example 8.1**
 
-a*t t* = 10⁻³s. Now, applying Ampere-Maxwell law to the loop, we get
+at *t* = 10⁻³s. Now, applying Ampere-Maxwell law to the loop, we get
 
 $$
 B \times 2\pi \times \left(\frac{1}{2}\right) = \mu_0 \left(i_c + i_d\right) = \mu_0 \left(0 + i_d\right) = 0.5\times10^{-6}\ \mu_0\exp(-1)
@@ -160,13 +174,15 @@ From the preceding discussion, it might appear easy to test the prediction that 
 
 Hertz’s successful experimental test of Maxwell’s theory created a sensation and sparked off other important works in this field. Two important achievements in this connection deserve mention. Seven years after Hertz, Jagdish Chandra Bose, working at Calcutta (now Kolkata), succeeded in producing and observing electromagnetic waves of much shorter wavelength (25 mm to 5 mm). His experiment, like that of Hertz’s, was confined to the laboratory.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch08/p275_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch08/p275_fig01-ded4a3b2_08122026_b3f22d6c.png)
 
 At around the same time, Guglielmo Marconi in Italy followed Hertz’s work and succeeded in transmitting electromagnetic waves over distances of many kilometres. Marconi’s experiment marks the beginning of the field of communication using electromagnetic waves.
 
 ### 8.3.2 Nature of electromagnetic waves
 
 It can be shown from Maxwell’s equations that electric and magnetic fields in an electromagnetic wave are perpendicular to each other, *and* to the direction of propagation. It appears reasonable, say from our discussion of the displacement current. Consider Fig. 8.2. The electric field inside the plates of the capacitor is directed perpendicular to the plates. The magnetic field this gives rise to via the displacement current is along the perimeter of a circle parallel to the capacitor plates. So **B** and **E** are perpendicular in this case. This is a general feature.
+
+HEINRICH RUDOLF HERTZ (1857–1894)
 
 **Heinrich Rudolf Hertz (1857 – 1894)** German physicist who was the first to broadcast and receive radio waves. He produced electro-magnetic waves, sent them through space, and measured their wave-length and speed. He showed that the nature of their vibration, reflection and refraction was the same as that of light and heat waves, establishing their identity for the first time. He also pioneered research on discharge of electricity through gases, and discovered the photoelectric effect.
 
@@ -254,8 +270,6 @@ $$
 
  **Example 8.3**
 
-(b) *E*<sub>0</sub> = *B*<sub>0</sub>*c* = 2×10<sup>–7</sup> T × 3 × 10<sup>8</sup> m/s = 6 × 10<sup>1</sup> V/m
-
 - (b) *E*₀ = *B*₀*c* = 2×10⁻⁷ T × 3 × 10⁸ m/s = 6 × 10¹ V/m The electric field component is perpendicular to the direction of propagation and the direction of magnetic field. Therefore, the electric field component along the z-axis is obtained as *E<sub>z</sub>* = 60 sin (0.5 × 10³*x* + 1.5 × 10¹¹ *t*) V/m
 
 **Example 8.4** Light with an energy flux of 18 W/cm² falls on a non-reflecting surface at normal incidence. If the surface has an area of 20 cm², find the average force exerted on the surface during a 30 minute time span.
@@ -294,8 +308,6 @@ $$
 \frac{1}{2} I = \frac{1}{2}\left(\varepsilon_0 E_{rms}^2 c\right) \\ = \frac{1}{2}\left(0.022\,\mathrm{W/m^2}\right) \\ E_{rms} = \sqrt{\frac{0.022}{\left(8.85 \times 10^{-12}\right)\left(3 \times 10^{8}\right)}}\ \mathrm{V/m} \\ = 2.9\ \mathrm{V/m}
 $$
 
-## 0.022 *Erms* = (8.85 10−12 )(3 108) V/m
-
 The value of *E* found above is the root mean square value of the electric field. Since the electric field in a light beam is sinusoidal, the peak electric field, *E*₀ is
 
  **Example 8.5**
@@ -318,11 +330,13 @@ Again, since the field in the light beam is sinusoidal, the peak magnetic field 
 
 At the time Maxwell predicted the existence of electromagnetic waves, the only familiar electromagnetic waves were the visible light waves. The existence of ultraviolet and infrared waves was barely established. By the end of the nineteenth century, X-rays and gamma rays had also been discovered. We now know that, electromagnetic waves include visible light waves, X-rays, gamma rays, radio waves, microwaves, ultraviolet and infrared waves. The classification of em waves according to frequency is the electromagnetic spectrum (Fig. 8.5). *There is no sharp division between one kind of wave and the next*. The classification is based roughly on how the waves are produced and/or detected.
 
-![FIGURE 8.5 The electromagnetic spectrum, with common names for various part of it. The various regions do not have sharply defined boundaries.
-Electromagnetic spectrum http://imagine.gsfc.nasa.gov/docs/science/ http://www.fnal.gov/pub/inquiring/more/light](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch08/PHY12O-ch08-p280_fig01_13112026.svg)
+http://www.fnal.gov/pub/inquiring/more/light http://imagine.gsfc.nasa.gov/docs/science/
+
+**Electromagnetic spectrum**
+
+![FIGURE 8.5 The electromagnetic spectrum, with common names for various part of it. The various regions do not have sharply defined boundaries.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch08/PHY12O-ch08-p280_fig01_13112026.svg)
 
 **FIGURE 8.5** The electromagnetic spectrum, with common names for various part of it. The various regions do not have sharply defined boundaries.
-Electromagnetic spectrum http://imagine.gsfc.nasa.gov/docs/science/ http://www.fnal.gov/pub/inquiring/more/light
 
 We briefly describe these different types of electromagnetic waves, in order of decreasing wavelengths.
 
@@ -336,7 +350,15 @@ Microwaves (short-wavelength radio waves), with frequencies in the gigahertz (GH
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch08/p281_fig01_13112026.png)
 
-Microwave oven The spectrum of *electromagnetic radiation* contains a part known as *microwaves*. These waves have frequency and energy smaller than visible light and wavelength larger than it. What is the principle of a **Microwave oven** and how does it work? Our objective is to cook food or warm it up. All food items such as fruit, vegetables, meat, cereals, etc., contain water as a constituent. Now, what does it mean when we say that a certain object has become warmer? When the temperature of a body rises, the energy of the random motion of atoms and molecules increases and the molecules travel or vibrate or rotate with higher energies. The frequency of rotation of water molecules is about 2.45 gigahertz (GHz). If water receives microwaves of this frequency, its molecules absorb this radiation, which is equivalent to heating up water. These molecules share this energy with neighbouring food molecules, heating up the food. One should use porcelain vessels and not metal containers in a microwave oven because of the danger of getting a shock from accumulated electric charges. Metals may also melt from heating. The porcelain container remains unaffected and cool, because its large molecules vibrate and rotate with much smaller frequencies, and thus cannot absorb microwaves. Hence, they do not get heated up. Thus, the basic principle of a microwave oven is to generate microwave radiation of appropriate frequency in the working space of the oven where we keep food. This way energy is not wasted in heating up the vessel. In the conventional heating method, the vessel on the burner gets heated first, and then the food inside gets heated because of transfer of energy from the vessel. In the microwave oven, on the other hand, energy is directly delivered to water molecules which is shared by the entire food.
+#### Microwave oven
+
+The spectrum of *electromagnetic radiation* contains a part known as *microwaves*. These waves have frequency and energy smaller than visible light and wavelength larger than it. What is the principle of a microwave oven and how does it work?
+
+Our objective is to cook food or warm it up. All food items such as fruit, vegetables, meat, cereals, etc., contain water as a constituent. Now, what does it mean when we say that a certain object has become warmer? When the temperature of a body rises, the energy of the random motion of atoms and molecules increases and the molecules travel or vibrate or rotate with higher energies. The frequency of rotation of water molecules is about 2.45 gigahertz (GHz). If water receives *microwaves* of this frequency, its molecules absorb this radiation, which is equivalent to heating up water. These molecules share this energy with neighbouring food molecules, heating up the food.
+
+One should use porcelain vessels and not metal containers in a microwave oven because of the danger of getting a shock from accumulated electric charges. Metals may also melt from heating. The porcelain container remains unaffected and cool, because its large molecules vibrate and rotate with much smaller frequencies, and thus cannot absorb *microwaves*. Hence, they do not get heated up.
+
+Thus, the basic principle of a microwave oven is to generate microwave radiation of appropriate frequency in the working space of the oven where we keep food. This way energy is not wasted in heating up the vessel. In the conventional heating method, the vessel on the burner gets heated first, and then the food inside gets heated because of transfer of energy from the vessel. In the microwave oven, on the other hand, energy is directly delivered to water molecules which is shared by the entire food.
 
 ### 8.4.3 Infrared waves
 
@@ -443,88 +465,50 @@ Electromagnetic waves transport momentum as well. When these waves strike a surf
 
 **FIGURE 8.6**
 
-**8.2** A parallel plate capacitor (Fig. 8.7) made of circular plates each of radius R = 6.0 cm has a capacitance C = 100 pF. The capacitor is connected to a 230 V ac supply with a (angular) frequency of 300 rad s⁻¹.
-
-   (a) What is the rms value of the conduction current?
-
-   (b) Is the conduction current equal to the displacement current?
-
-   (c) Determine the amplitude of B at a point 3.0 cm from the axis between the plates.
+- **8.2** A parallel plate capacitor (Fig. 8.7) made of circular plates each of radius *R* = 6.0 cm has a capacitance *C* = 100 pF. The capacitor is connected to a 230 V ac supply with a (angular) frequency of 300 rad s⁻¹.
+- (a) What is the rms value of the conduction current?
+- (b) Is the conduction current equal to the displacement current?
+- (c) Determine the amplitude of **B** at a point 3.0 cm from the axis between the plates.
 
 ![FIGURE 8.7](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch08/PHY12O-ch08-p286_fig02_13112026.svg)
 
 **FIGURE 8.7**
 
-**8.3** What physical quantity is the same for X-rays of wavelength 10⁻¹⁰ m, red light of wavelength 6800 Å and radiowaves of wavelength 500m?
+- **8.3** What physical quantity is the same for X-rays of wavelength 10⁻¹⁰ m, red light of wavelength 6800 Å and radiowaves of wavelength 500m?
+- **8.4** A plane electromagnetic wave travels in vacuum along *z*-direction. What can you say about the directions of its electric and magnetic field vectors? If the frequency of the wave is 30 MHz, what is its wavelength?
+- **8.5** A radio can tune in to any station in the 7.5 MHz to 12 MHz band. What is the corresponding wavelength band?
+- **8.6** A charged particle oscillates about its mean equilibrium position with a frequency of 10⁹ Hz. What is the frequency of the electromagnetic waves produced by the oscillator?
+- **8.7** The amplitude of the magnetic field part of a harmonic electromagnetic wave in vacuum is *B*₀ = 510 nT. What is the amplitude of the electric field part of the wave?
+- **8.8** Suppose that the electric field amplitude of an electromagnetic wave is *E*₀ = 120 N/C and that its frequency is ν = 50.0 MHz. (a) Determine, *B*₀,ω, *k*, and λ. (b) Find expressions for **E** and **B**.
+- **8.9** The terminology of different parts of the electromagnetic spectrum is given in the text. Use the formula *E* = *h*ν (for energy of a quantum of radiation: photon) and obtain the photon energy in units of eV for different parts of the electromagnetic spectrum. In what way are the different scales of photon energies that you obtain related to the sources of electromagnetic radiation?
+- **8.10** In a plane electromagnetic wave, the electric field oscillates sinusoidally at a frequency of 2.0 × 10¹⁰ Hz and amplitude 48 V m⁻¹.
 
-**8.4** A plane electromagnetic wave travels in vacuum along *z*-direction. What can you say about the directions of its electric and magnetic field vectors? If the frequency of the wave is 30 MHz, what is its wavelength?
-
-**8.5** A radio can tune in to any station in the 7.5 MHz to 12 MHz band. What is the corresponding wavelength band?
-
-**8.6** A charged particle oscillates about its mean equilibrium position with a frequency of 10⁹ Hz. What is the frequency of the electromagnetic waves produced by the oscillator?
-
-**8.7** The amplitude of the magnetic field part of a harmonic electromagnetic wave in vacuum is *B*₀ = 510 nT. What is the amplitude of the electric field part of the wave?
-
-**8.8** Suppose that the electric field amplitude of an electromagnetic wave is E₀ = 120 N/C and that its frequency is ν = 50.0 MHz.
-
-   (a) Determine, B₀,ω, k, and λ.
-
-   (b) Find expressions for E and B.
-
-**8.9** The terminology of different parts of the electromagnetic spectrum is given in the text. Use the formula *E* = *h*ν (for energy of a quantum of radiation: photon) and obtain the photon energy in units of eV for different parts of the electromagnetic spectrum. In what way are the different scales of photon energies that you obtain related to the sources of electromagnetic radiation?
-
-**8.10** In a plane electromagnetic wave, the electric field oscillates sinusoidally at a frequency of 2.0 × 10¹⁰ Hz and amplitude 48 V m⁻¹.
-
-   (a) What is the wavelength of the wave?
-
-   (b) What is the amplitude of the oscillating magnetic field?
-
-   (c) Show that the average energy density of the E field equals the average energy density of the B field. [c = 3 × 10⁸ m s⁻¹.]
+- (a) What is the wavelength of the wave?
+- (b) What is the amplitude of the oscillating magnetic field?
+- (c) Show that the average energy density of the **E** field equals the average energy density of the **B** field. [*c* = 3 × 10⁸ m s⁻¹.]
 
 ### ADDITIONAL EXERCISES
 
-**8.11** Suppose that the electric field part of an electromagnetic wave in vacuum is E = {(3.1 N/C) cos [(1.8 rad/m) y + (5.4 × 10⁶ rad/s)t]} î .
-
-   (a) What is the direction of propagation?
-
-   (b) What is the wavelength λ ?
-
-   (c) What is the frequency ν ?
-
-   (d) What is the amplitude of the magnetic field part of the wave?
-
-   (e) Write an expression for the magnetic field part of the wave.
-
-**8.12** About 5% of the power of a 100 W light bulb is converted to visible radiation. What is the average intensity of visible radiation
-
-   (a) at a distance of 1m from the bulb?
-
-   (b) at a distance of 10 m? Assume that the radiation is emitted isotropically and neglect reflection.
-
-**8.13** Use the formula λₘ *T* = 0.29 cm K to obtain the characteristic temperature ranges for different parts of the electromagnetic spectrum. What do the numbers that you obtain tell you?
-
-**8.14** Given below are some famous numbers associated with electromagnetic radiations in different contexts in physics. State the part of the electromagnetic spectrum to which each belongs.
-
-   (a) 21 cm (wavelength emitted by atomic hydrogen in interstellar space).
-
-   (b) 1057 MHz (frequency of radiation arising from two close energy levels in hydrogen; known as Lamb shift).
-
-   (c) 2.7 K [temperature associated with the isotropic radiation filling all space-thought to be a relic of the ‘big-bang’ origin of the universe].
-
-   (d) 5890 Å - 5896 Å [double lines of sodium]
-
-   (e) 14.4 keV [energy of a particular transition in ⁵⁷Fe nucleus associated with a famous high resolution spectroscopic method (Mössbauer spectroscopy)].
-
-**8.15** Answer the following questions:
-
-   (a) Long distance radio broadcasts use short-wave bands. Why?
-
-   (b) It is necessary to use satellites for long distance TV transmission. Why?
-
-   (c) Optical and radiotelescopes are built on the ground but X-ray astronomy is possible only from satellites orbiting the earth. Why?
-
-   (d) The small ozone layer on top of the stratosphere is crucial for human survival. Why?
-
-   (e) If the earth did not have an atmosphere, would its average surface temperature be higher or lower than what it is now?
-
-   (f) Some scientists have predicted that a global nuclear war on the earth would be followed by a severe ‘nuclear winter’ with a devastating effect on life on earth. What might be the basis of this prediction?
+- **8.11** Suppose that the electric field part of an electromagnetic wave in vacuum is **E** = {(3.1 N/C) cos [(1.8 rad/m) *y* + (5.4 × 10⁶ rad/s)*t*]} î .
+- (a) What is the direction of propagation?
+- (b) What is the wavelength λ ?
+- (c) What is the frequency ν ?
+- (d) What is the amplitude of the magnetic field part of the wave?
+- (e) Write an expression for the magnetic field part of the wave.
+- **8.12** About 5% of the power of a 100 W light bulb is converted to visible radiation. What is the average intensity of visible radiation
+- (a) at a distance of 1m from the bulb?
+- (b) at a distance of 10 m? Assume that the radiation is emitted isotropically and neglect reflection.
+- **8.13** Use the formula λₘ *T* = 0.29 cm K to obtain the characteristic temperature ranges for different parts of the electromagnetic spectrum. What do the numbers that you obtain tell you?
+- **8.14** Given below are some famous numbers associated with electromagnetic radiations in different contexts in physics. State the part of the electromagnetic spectrum to which each belongs.
+- (a) 21 cm (wavelength emitted by atomic hydrogen in interstellar space).
+- (b) 1057 MHz (frequency of radiation arising from two close energy levels in hydrogen; known as Lamb shift).
+- (c) 2.7 K [temperature associated with the isotropic radiation filling all space-thought to be a relic of the ‘big-bang’ origin of the universe].
+- (d) 5890 Å - 5896 Å [double lines of sodium]
+- (e) 14.4 keV [energy of a particular transition in ⁵⁷Fe nucleus associated with a famous high resolution spectroscopic method (Mössbauer spectroscopy)].
+- **8.15** Answer the following questions:
+- (a) Long distance radio broadcasts use short-wave bands. Why?
+- (b) It is necessary to use satellites for long distance TV transmission. Why?
+- (c) Optical and radiotelescopes are built on the ground but X-ray astronomy is possible only from satellites orbiting the earth. Why?
+- (d) The small ozone layer on top of the stratosphere is crucial for human survival. Why?
+- (e) If the earth did not have an atmosphere, would its average surface temperature be higher or lower than what it is now?
+- (f) Some scientists have predicted that a global nuclear war on the earth would be followed by a severe ‘nuclear winter’ with a devastating effect on life on earth. What might be the basis of this prediction?

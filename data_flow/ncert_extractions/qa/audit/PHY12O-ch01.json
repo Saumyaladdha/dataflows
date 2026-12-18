@@ -1,0 +1,219 @@
+{
+ "chapter_id": "PHY12O-ch01",
+ "pages": 50,
+ "book_pages": 50,
+ "counts": {
+  "missing_words": 8,
+  "overlap": 1,
+  "line_end": 11,
+  "size": 5,
+  "missing": 5,
+  "extra": 1
+ },
+ "by_page": {
+  "p01": {
+   "missing_words": [
+    "ntroduction"
+   ],
+   "overlap": [
+    [
+     "Chapter One",
+     "Chapter One"
+    ]
+   ]
+  },
+  "p03": {
+   "line_end": [
+    {
+     "book": "U NIFICATION OF ELECTRICITY AND MAGNETISM",
+     "render": "U nifica t ion of elec tr ici ty and magne t i s m",
+     "y": 232
+    }
+   ],
+   "size": [
+    {
+     "book": "U NIFICATION OF ELECTRICITY AND MAGNETISM",
+     "book_pt": 9.1,
+     "render_pt": 11.3,
+     "y": 232
+    }
+   ]
+  },
+  "p05": {
+   "line_end": [
+    {
+     "book": "1.3  C ONDUCTORS AND I NSULATORS",
+     "render": "1.3 C ond u c t o rs and I n su la t o rs",
+     "y": 242
+    }
+   ],
+   "size": [
+    {
+     "book": "1.3  C ONDUCTORS AND I NSULATORS",
+     "book_pt": 11.2,
+     "render_pt": 14.6,
+     "y": 242
+    }
+   ]
+  },
+  "p07": {
+   "missing": [
+    {
+     "book": "http://www.physicsclassroom.com/mmedia/estatics/itsn.cfm Interactive animation on charging a two-sphere system by induction:",
+     "y": 253
+    }
+   ]
+  },
+  "p13": {
+   "missing": [
+    {
+     "book": "Interactive animation on Coulomb’s law:",
+     "y": 232
+    },
+    {
+     "book": "http://webphysics.davidson.edu/physlet_resources/bu_semester2/menu_semester2.html",
+     "y": 232
+    }
+   ]
+  },
+  "p15": {
+   "line_end": [
+    {
+     "book": "1.7  F ORCES BETWEEN M ULTIPLE C HARGES",
+     "render": "1.7 F o r ce s be tw een M u l t i p le C ha r ge s",
+     "y": 336
+    }
+   ],
+   "size": [
+    {
+     "book": "1.7  F ORCES BETWEEN M ULTIPLE C HARGES",
+     "book_pt": 11.2,
+     "render_pt": 14.7,
+     "y": 336
+    }
+   ],
+   "missing_words": [
+    "xample"
+   ]
+  },
+  "p17": {
+   "line_end": [
+    {
+     "book": "parallelogram law. Therefore, the total force on Q = 4 π ε l",
+     "render": "3 Qq r ^ r ^ ) = 0 , where",
+     "y": 257
+    }
+   ]
+  },
+  "p18": {
+   "missing_words": [
+    "xample"
+   ]
+  },
+  "p23": {
+   "line_end": [
+    {
+     "book": "1.9  E LECTRIC F IELD L INES",
+     "render": "1.9 E lec tr ic F ield L ine s",
+     "y": 409
+    }
+   ],
+   "size": [
+    {
+     "book": "1.9  E LECTRIC F IELD L INES",
+     "book_pt": 11.2,
+     "render_pt": 15.0,
+     "y": 409
+    }
+   ],
+   "missing_words": [
+    "xample"
+   ]
+  },
+  "p26": {
+   "line_end": [
+    {
+     "book": "* It will not be proper to say that the number of field lines is equal to E ∆ S . The",
+     "render": "* It will not be proper to say that the number of field lines is equal to E ∆ S . The number of field lines is",
+     "y": 692
+    },
+    {
+     "book": "number of field lines is after all, a matter of how many field lines we choose to",
+     "render": "after all, a matter of how many field lines we choose to draw. What is physically significant is the",
+     "y": 703
+    },
+    {
+     "book": "draw. What is physically significant is the relative number of field lines crossing",
+     "render": "relative number of field lines crossing a given area at different points.",
+     "y": 714
+    }
+   ],
+   "missing": [
+    {
+     "book": "a given area at different points.",
+     "y": 725
+    }
+   ]
+  },
+  "p31": {
+   "missing_words": [
+    "xample"
+   ],
+   "extra": [
+    "qae"
+   ]
+  },
+  "p32": {
+   "line_end": [
+    {
+     "book": "1.13  C ONTINUOUS C HARGE D ISTRIBUTION",
+     "render": "1.13 C on t in u o us C ha r ge D i str ib ut ion",
+     "y": 179
+    }
+   ],
+   "size": [
+    {
+     "book": "1.13  C ONTINUOUS C HARGE D ISTRIBUTION",
+     "book_pt": 11.2,
+     "render_pt": 14.6,
+     "y": 179
+    }
+   ]
+  },
+  "p33": {
+   "missing_words": [
+    "auss"
+   ]
+  },
+  "p37": {
+   "missing_words": [
+    "pplications"
+   ]
+  },
+  "p41": {
+   "missing_words": [
+    "operations"
+   ]
+  },
+  "p42": {
+   "line_end": [
+    {
+     "book": "is the constant of proportionality.",
+     "render": "is the constant of proportionality. In SI units, the unit of charge is",
+     "y": 538
+    },
+    {
+     "book": "In SI units, the unit of charge is coulomb. The experimental value of",
+     "render": "coulomb. The experimental value of the constant ε 0 is ε 0 = 8.854 × 10 -12",
+     "y": 551
+    }
+   ],
+   "missing": [
+    {
+     "book": "The approximate value of k is",
+     "y": 589
+    }
+   ]
+  }
+ }
+}

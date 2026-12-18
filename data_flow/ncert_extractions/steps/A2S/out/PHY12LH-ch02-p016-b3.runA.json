@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} &\\text{(a)}\\quad U = \\frac{1}{4\\pi\\varepsilon_{o}} \\frac{q_1 q_2}{r} = 9 \\times 10^{9} \\times \\frac{7 \\times (-2) \\times 10^{-12}}{0.18} = -0.7\\ \\mathrm{J} \\\\ &\\text{(b)}\\quad W = U_2 - U_1 = 0 - U = 0 - (-0.7) = 0.7\\ \\mathrm{J} \\end{aligned}",
+  "number": "",
+  "note": "Two display rows, printed with part labels (a) and (b); no equation number is printed. The prose line end 'करें।' and the heading 'हल' also fall inside the target box above the equations; they are page text, not part of the equation, and are left out of the LaTeX. The subscript of epsilon is printed as a letter o."
+}

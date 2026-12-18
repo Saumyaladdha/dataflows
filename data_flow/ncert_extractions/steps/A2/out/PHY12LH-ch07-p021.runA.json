@@ -1,0 +1,174 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "$X_L$ को प्रेरणिक प्रतिघात कहते हैं। प्रेरक में धारा वोल्टता से π/2 रेडियन से पीछे होती है। एक पूरे चक्र में किसी प्रेरिक को आपूर्ति माध्य शक्ति शून्य होती है।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["$X_L$", "प्रेरणिक प्रतिघात"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "4. किसी संधारित्र के सिरों पर प्रयुक्त ac वोल्टता v = vₘ sinωt उसमें i = iₘ sin (ωt + π/2) धारा संचालित करता है। यहाँ",
+      "bold_terms": [],
+      "italic_terms": ["v", "vₘ", "ωt", "i", "iₘ"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [508, 480, 775, 562],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "$X_C$ को धारिता प्रतिघात कहते हैं। संधारित्र में प्रवाहित धारा प्रयुक्त वोल्टता से π/2 रेडियन आगे होती है। प्रेरक के समान ही एक पूरे चक्र में संधारित्र को आपूर्त माध्य शक्ति शून्य होती है।",
+      "bold_terms": [],
+      "italic_terms": ["$X_C$", "धारिता प्रतिघात"]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "5. वोल्टता v = vₘ sinωt, द्वारा संचालित किसी श्रेणीबद्ध LCR परिपथ में धारा का मान निम्नलिखित व्यंजक से दिया जाता है,",
+      "bold_terms": [],
+      "italic_terms": ["v", "vₘ", "ωt", "LCR"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "यहाँ",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [558, 762, 845, 848],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "तथा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [558, 862, 790, 938],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "होता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [508, 986, 782, 1044],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "को परिपथ की प्रतिबाधा कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["प्रतिबाधा"]
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "एक पूरे चक्र में माध्य शक्ति क्षय को निम्न सूत्र से व्यक्त करते हैं,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [652, 1094, 824, 1127],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "पद cosφ को शक्ति गुणांक कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["φ", "शक्ति गुणांक"]
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "6. किसी विशुद्ध प्रेरणिक अथवा धारिता परिपथ के लिए cosφ = 0। ऐसे परिपथ में यद्यपि धारा तो प्रवाहित होती है तथापि शक्ति क्षय नहीं होता है। ऐसे उदाहरणों में धारा को वाटहीन (Wattless) धारा कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["φ", "वाटहीन"]
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "7. किसी ac परिपथ में धारा व वोल्टता के मध्य कला के संबंध को सुगमता से व्यक्त किया जा सकता है। इसमें वोल्टता तथा धारा को घूर्णी सदिशों से निरूपित करते हैं। घूर्णी सदिश को फेजर कहते हैं। फेजर एक सदिश के समान है जो ω चाल से मूल बिंदु के चतुर्दिश घूर्णन करता है। फेजर का परिमाण फेजर द्वारा निरूपित राशि (वोल्टता या धारा) के आयाम या शिखर मान को व्यक्त करता है।",
+      "bold_terms": [],
+      "italic_terms": ["फेजर", "ω"]
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "फेजर-आरेख के उपयोग से किसी ac परिपथ का विश्लेषण आसान हो जाता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "8. ट्रांसफार्मर में एक लोहे का क्रोड होता है जिसमें फेरों की संख्या Nₚ की एक प्राथमिक कुंडली तथा फेरों की संख्या Nₛ की एक द्वितीयक कुंडली लिपटी रहती है। यदि प्राथमिक कुंडली को किसी ac स्रोत से जोड़ दें, तो प्राथमिक एवं द्वितीयक वोल्टता निम्नलिखित व्यंजक द्वारा संबंधित होती हैं,",
+      "bold_terms": [],
+      "italic_terms": ["Nₚ", "Nₛ"]
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [656, 1645, 830, 1736],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "तथा दोनों धाराओं के मध्य के संबंध को निम्नलिखित सूत्र से व्यक्त करते हैं",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [656, 1795, 816, 1878],
+      "text": ""
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "यदि प्राथमिक की तुलना में द्वितीयक कुंडली में फेरों की संख्या अधिक है तो वोल्टता उच्च हो जाती है (Vₛ > Vₚ)। इस प्रकार की युक्ति को उच्चायी ट्रांसफार्मर कहते हैं। किंतु यदि प्राथमिक की तुलना में द्वितीयक में फेरों की संख्या कम है तो ट्रांसफार्मर अपचयी होता है।",
+      "bold_terms": [],
+      "italic_terms": ["Vₛ", "Vₚ", "उच्चायी ट्रांसफार्मर", "ट्रांसफार्मर अपचयी"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "194",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "Chapter summary page (items 4-8). previous_page_last_block is null, but the page opens inside summary item 3 (unnumbered, indented text before item 4), so the first block is flagged as continuing. The formula for Z (n=11) and the words after it (n=12) are printed on one row."
+}

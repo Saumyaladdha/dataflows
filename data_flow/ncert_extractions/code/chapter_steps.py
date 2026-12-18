@@ -36,6 +36,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 
 import runner_core as rc        # noqa: E402
+import book_design as design_lib  # noqa: E402
 import step_plugins as sp       # noqa: E402
 from lib import io as lib_io    # noqa: E402
 from lib import pdf as lib_pdf  # noqa: E402
@@ -47,7 +48,7 @@ STRUCTURE_RUN = "tree"
 
 def parse_cid(cid):
     import re
-    m = re.fullmatch(r"(([A-Z]{3})(\d{2})([LO]))-ch(\d+)", cid)
+    m = re.fullmatch(r"(([A-Z]{3})(\d{2})([LO])H?)-ch(\d+)", cid)
     if not m:
         raise SystemExit(f"bad chapter id {cid!r}; expected like PHY11L-ch01")
     return m.group(1), m.group(2), int(m.group(3)), m.group(4), int(m.group(5))
@@ -55,7 +56,8 @@ def parse_cid(cid):
 
 def chapter_pdf(cid):
     _book, subj, klass, ed, num = parse_cid(cid)
-    return os.path.join(ROOT, "source_pdfs", "new" if ed == "L" else "old", f"class_{klass}",
+    return os.path.join(ROOT, "source_pdfs", "new" if ed == "L" else "old",
+                        design_lib.medium_dir(cid), f"class_{klass}",
                         SUBJECT_DIR[subj], f"Chapter_{num}.pdf")
 
 
@@ -270,6 +272,10 @@ def list_figp(cid):
     are queued -- each a figure we can redraw and prove against the print."""
     _book, subj, _k, _e, _n = parse_cid(cid)
     if subj != "PHY":
+        return []
+    # A Hindi book keeps the printed crops: they carry the book's own Hindi labels, and the page
+    # shows the crop wherever there is one, so a redraw would only be a second copy to proof-read.
+    if design_lib.medium_of(cid) == "hindi":
         return []
     cdir, doc = _chapter_doc(cid)
     pdf = chapter_pdf(cid)

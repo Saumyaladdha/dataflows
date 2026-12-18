@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} \\mathbf{E} &= \\mathbf{E}_{+q} + \\mathbf{E}_{-q} = \\frac{q}{4\\pi\\varepsilon_{o}} \\left[ \\frac{1}{(r-a)^{2}} - \\frac{1}{(r+a)^{2}} \\right] \\hat{\\mathbf{p}} \\\\ &= \\frac{q}{4\\pi\\varepsilon_{o}} \\frac{4ar}{(r^{2}-a^{2})^{2}} \\hat{\\mathbf{p}} \\end{aligned}",
+  "number": "(1.14)",
+  "note": "The line 'r >> a के लिए' and the partial equation below it are outside the target box and were left out."
+}

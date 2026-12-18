@@ -12,7 +12,10 @@
 - *15.6 Reflection of waves*
 - *15.7 Beats*
 - *15.8 Doppler effect*
-- *Summary Points to ponder Exercises Additional exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises*
 
 ## Chapter Fifteen
 
@@ -56,7 +59,7 @@ Fig.15.2 shows the propagation of a single pulse along a string, resulting from 
 
 ![Fig. 15.2 When a pulse travels along the length of a stretched string (x-direction), the elements of the string oscillate up and down (y-direction)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p369_fig02_06112026.svg)
 
-***Fig. 15.2*** *When a pulse travels along the length of a* stretched string (x-direction), the elements of the string oscillate up and down (y-direction)
+***Fig. 15.2*** When a pulse travels along the length of a stretched string (x-direction), the elements of the string oscillate up and down (y-direction)
 
 ![Fig. 15.3 A harmonic (sinusoidal) wave travelling along a stretched string is an example of a transverse wave. An element of the string in the region of the wave oscillates about its equilibrium position perpendicular to the direction of wave propagation.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p369_fig01_06112026.svg)
 
@@ -76,7 +79,11 @@ In transverse waves, the particle motion is normal to the direction of propagati
 
 It is found that, generally, transverse and longitudinal waves travel with different speed in the same medium.
 
-Example 15.1 Given below are some examples of wave motion. State in each case if the wave motion is transverse, longitudinal or a combination of both: (a) Motion of a kink in a longitudinal spring produced by displacing one end of the spring sideways. (b) Waves produced in a cylinder containing a liquid by moving its piston back and forth. (c) Waves produced by a motorboat sailing in water. (d) Ultrasonic waves in air produced by a vibrating quartz crystal. ***Answer*** (a) Transverse and longitudinal (b) Longitudinal (c) Transverse and longitudinal (d) Longitudinal
+***Example 15.1*** Given below are some examples of wave motion. State in each case if the wave motion is transverse, longitudinal or a combination of both: (a) Motion of a kink in a longitudinal spring produced by displacing one end of the spring sideways. (b) Waves produced in a cylinder containing a liquid by moving its piston back and forth. (c) Waves produced by a motorboat sailing in water. (d) Ultrasonic waves in air produced by a vibrating quartz crystal.
+
+***Answer***
+
+(a) Transverse and longitudinal (b) Longitudinal (c) Transverse and longitudinal (d) Longitudinal
 
 ## 15.3 DISPLACEMENT RELATION IN A PROGRESSIVE WAVE
 
@@ -145,6 +152,10 @@ $$
 
 That is the displacements at points *x* and at
 
+$$
+x + \frac{2n\pi}{k}
+$$
+
 are the same, where *n*=1,2,3,... The 1east distance between points with the same displacement (at any given instant of time) is obtained by taking *n* = 1. λ is then given by
 
 $$
@@ -195,7 +206,7 @@ where *s*(*x, t*) is the displacement of an element of the medium in the directi
 
 \* *Here again, ‘radian’ could be dropped and the units could be written merely as m*⁻¹. *Thus, k represents 2*π *times the number of waves (or the total phase difference) that can be accommodated per unit length, with SI units m*⁻¹.
 
-Example 15.2 A wave travelling along a string is described by, *y(x, t)* = 0.005 sin (80.0 *x* – 3.0 *t*), in which the numerical constants are in SI units (0.005 m, 80.0 rad m⁻¹, and 3.0 rad s⁻¹). Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave. Also, calculate the displacement *y* of the wave at a distance *x =* 30.0 cm and time *t =* 20 s ?
+***Example 15.2*** A wave travelling along a string is described by, *y(x, t)* = 0.005 sin (80.0 *x* – 3.0 *t*), in which the numerical constants are in SI units (0.005 m, 80.0 rad m⁻¹, and 3.0 rad s⁻¹). Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave. Also, calculate the displacement *y* of the wave at a distance *x =* 30.0 cm and time *t =* 20 s ?
 
 ***Answer*** On comparing this displacement equation with Eq. (15.2),
 
@@ -227,7 +238,7 @@ $$
 
 ## 15.4 THE SPEED OF A TRAVELLING WAVE
 
-To determine the speed of propagation of a travelling wave, we can fix our attention on any particular point on the wave (characterised by some value of the phase) and see how that point moves in time. It is convenient to look at the motion of the crest of the wave. Fig. 15.8 gives the shape of the wave at two instants of time, which differ by a small time internal ∆*t*. The entire wave pattern is seen to shift to the right (positive direction of *x*-axis) by a distance ∆*x*. In particular, the crest shown by a dot (• ) moves a distance ∆x in time ∆t. The speed of the wave is then ∆x/∆t. We can put the dot (• ) on a point with any other phase. It will move with the same speed v (otherwise the wave pattern will not remain fixed). The motion of a fixed phase point on the wave is given by distance ∆*x* in time ∆*t*. The speed of the wave is then ∆*x/*∆*t*. We can put the dot (• ) on a point with any other phase. It will move with the same speed *v* (otherwise the wave pattern will not remain fixed). The motion of a fixed phase point on the wave is given by
+To determine the speed of propagation of a travelling wave, we can fix our attention on any particular point on the wave (characterised by some value of the phase) and see how that point moves in time. It is convenient to look at the motion of the crest of the wave. Fig. 15.8 gives the shape of the wave at two instants of time, which differ by a small time internal ∆*t*. The entire wave pattern is seen to shift to the right (positive direction of *x*-axis) by a distance ∆*x*. In particular, the crest shown by a dot (• ) moves a distance ∆*x* in time ∆*t*. The speed of the wave is then ∆*x/*∆*t*. We can put the dot (• ) on a point with any other phase. It will move with the same speed *v* (otherwise the wave pattern will not remain fixed). The motion of a fixed phase point on the wave is given by
 
 ![Fig. 15.8 Progression of a harmonic wave from time t to t + ∆t. where ∆t is a small interval. The wave pattern as a whole shifts to the right. The crest of the wave (or a point with any fixed phase) moves right by the distance ∆x in time ∆t.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p373_fig01_06112026.svg)
 
@@ -283,15 +294,19 @@ $$
 
 Note the important point that the speed *v* depends only on the properties of the medium *T* and µ (*T* is a property of the stretched string arising due to an external force). It does not depend on wavelength or frequency of the wave itself. In higher studies, you will come across waves whose speed is not independent of frequency of the wave. Of the two parameters λ and ν the source of disturbance determines the frequency of the wave generated. Given the
 
-**Propagation of a pulse on a rope** You can easily see the motion of a pulse on a rope. You can also see its reflection from a rigid boundary and measure its velocity of travel. You will need a rope of diameter 1 to 3 cm, two hooks and some weights. You can perform this experiment in your classroom or laboratory. Take a long rope or thick string of diameter 1 to 3 cm, and tie it to hooks on opposite walls in a hall or laboratory. Let one end pass on a hook and hang some weight (about 1 to 5 kg) to it. The walls may be about 3 to 5 m apart. Take a stick or a rod and strike the rope hard at a point near one end. This creates a pulse on the rope which now travels on it. You can see it reaching the end and reflecting back from it. You can check the phase relation between the incident pulse and reflected pulse. You can easily watch two or three reflections before the pulse dies out. You can take a stopwatch and find the time for the pulse to travel the distance between the walls, and thus measure its velocity. Compare it with that obtained from Eq. (15.14). This is also what happens with a thin metallic string of a musical instrument. The major difference is that the velocity on a string is fairly high because of low mass per unit length, as compared to that on a thick rope. The low velocity on a rope allows us to watch the motion and make measurements beautifully. speed of the wave in the medium and the frequency Eq. (15.12) then fixes the wavelength
+#### Propagation of a pulse on a rope
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/p374_fig01_06112026.png)
+
+You can easily see the motion of a pulse on a rope. You can also see its reflection from a rigid boundary and measure its velocity of travel. You will need a rope of diameter 1 to 3 cm, two hooks and some weights. You can perform this experiment in your classroom or laboratory. Take a long rope or thick string of diameter 1 to 3 cm, and tie it to hooks on opposite walls in a hall or laboratory. Let one end pass on a hook and hang some weight (about 1 to 5 kg) to it. The walls may be about 3 to 5 m apart. Take a stick or a rod and strike the rope hard at a point near one end. This creates a pulse on the rope which now travels on it. You can see it reaching the end and reflecting back from it. You can check the phase relation between the incident pulse and reflected pulse. You can easily watch two or three reflections before the pulse dies out. You can take a stopwatch and find the time for the pulse to travel the distance between the walls, and thus measure its velocity. Compare it with that obtained from Eq. (15.14). This is also what happens with a thin metallic string of a musical instrument. The major difference is that the velocity on a string is fairly high because of low mass per unit length, as compared to that on a thick rope. The low velocity on a rope allows us to watch the motion and make measurements beautifully.
+
+speed of the wave in the medium and the frequency Eq. (15.12) then fixes the wavelength
 
 $$
 \lambda = \frac{\upsilon}{\nu} \tag{15.15}
 $$
 
-Example 15.3 A steel wire 0.72 m long has a mass of 5.0 ×10⁻³ kg. If the wire is under a tension of 60 N, what is the speed of transverse waves on the wire ?
+***Example 15.3*** A steel wire 0.72 m long has a mass of 5.0 ×10⁻³ kg. If the wire is under a tension of 60 N, what is the speed of transverse waves on the wire ?
 
 ***Answer*** Mass per unit length of the wire,
 
@@ -391,13 +406,11 @@ $$
 
 This relation was first given by Newton and is known as Newton’s formula.
 
-Example 15.4 Estimate the speed of sound in air at standard temperature and pressure. The mass of 1 mole of air is 29.0 ×10⁻³ kg.
+***Example 15.4*** Estimate the speed of sound in air at standard temperature and pressure. The mass of 1 mole of air is 29.0 ×10⁻³ kg.
 
 ***Answer*** We know that 1 mole of any gas occupies 22.4 litres at STP. Therefore, density of air at STP is:
 
-ρₒ = (mass of one mole of air)/ (volume of one
-
-mole of air at STP)
+ρₒ = (mass of one mole of air)/ (volume of one mole of air at STP)
 
 $$
 = \frac{29.0 \times 10^{-3}\ \mathrm{kg}}{22.4 \times 10^{-3}\ \mathrm{m}^{3}} \\ = 1.29\ \mathrm{kg\ m}^{-3}
@@ -620,7 +633,7 @@ $$
 \nu = \frac{nv}{2L}, \text{ for } n = 1, 2, 3, \tag{15.42}
 $$
 
-We have thus obtained the natural frequencies - the normal modes of oscillation of the system. The lowest possible natural frequency of a system is called its **fundamental mode** or the **first harmonic**. For the stretched string fixed at either end it is given by *v* = *v*/2L, corresponding to n = 1 of Eq. (15.42). Here v is the speed of wave determined by the properties of the medium. The n = 2 frequency is called the second harmonic; n = 3 is the third harmonic and so o*n*. We can label the various harmonics by the symbol νₙ ( n = 1, 2, ...).
+We have thus obtained the natural frequencies - the normal modes of oscillation of the system. The lowest possible natural frequency of a system is called its **fundamental mode** or the **first harmonic**. For the stretched string fixed at either end it is given by *v* = *v*/2L, corresponding to n = 1 of Eq. (15.42). Here v is the speed of wave determined by the properties of the medium. The n = 2 frequency is called the second harmonic; n = 3 is the third harmonic and so on. We can label the various harmonics by the symbol νₙ ( *n* = 1, 2, ...).
 
 ![Fig. 15.13 The first six harmonics of vibrations of a stretched string fixed at both ends.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p381_fig01_06112026.svg)
 
@@ -646,7 +659,7 @@ $$
 \nu = \left(n + \frac{1}{2}\right) \frac{v}{2L} ; n = 0, 1, 2, 3, ... \tag{15.44}
 $$
 
-The fundamental frequency corresponds to *n* = 0, and is given by v/4L . The higher frequencies are **odd harmonics**, i.e., odd multiples of the fundamental frequency : 3 v/4L, 5 v/4L, etc. Fig. 15.14 shows the first six **odd harmonics** of air column with one end closed and the other open. For a pipe open at both ends, each end is an antinode. It is then easily seen that an open air column at both ends generates all harmonics (See Fig. 15.15).
+The fundamental frequency corresponds to *n* = 0, and is given by $\frac{v}{4L}$. The higher frequencies are odd harmonics, i.e., odd multiples of the fundamental frequency : $3\frac{v}{4L}$, $5\frac{v}{4L}$, etc. Fig. 15.14 shows the first six **odd harmonics** of air column with one end closed and the other open. For a pipe open at both ends, each end is an antinode. It is then easily seen that an open air column at both ends generates all harmonics (See Fig. 15.15).
 
 ![Fig. 15.15 Standing waves in an open pipe, first four harmonics are depicted.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p383_fig01_06112026.svg)
 
@@ -656,7 +669,7 @@ The systems above, strings and air columns, can also undergo forced oscillations
 
 Normal modes of a circular membrane rigidly clamped to the circumference as in a tabla are determined by the boundary condition that no point on the circumference of the membrane vibrates. Estimation of the frequencies of normal modes of this system is more complex. This problem involves wave propagation in two dimensions. However, the underlying physics is the same.
 
-Example 15.5 A pipe, 30.0 cm long, is open at both ends. Which harmonic mode of the pipe resonates a 1.1 kHz source? Will resonance with the same source be observed if one end of the pipe is closed ? Take the speed of sound in air as 330 m s⁻¹.
+***Example 15.5*** A pipe, 30.0 cm long, is open at both ends. Which harmonic mode of the pipe resonates a 1.1 kHz source? Will resonance with the same source be observed if one end of the pipe is closed ? Take the speed of sound in air as 330 m s⁻¹.
 
 ***Answer*** The first harmonic frequency is given by
 
@@ -688,6 +701,10 @@ Clearly, a source of frequency 1.1 kHz will resonate at *v*₂, i.e. the **secon
 
 Now if one end of the pipe is closed (Fig. 15.15), it follows from Eq. (14.50) that the fundamental frequency is
 
+$$
+\nu_{1} = \frac{v}{\lambda_{1}} = \frac{v}{4L} \quad \text{(pipe closed at one end)}
+$$
+
 and only the odd numbered harmonics are present :
 
 $$
@@ -700,7 +717,7 @@ For *L* = 30 cm and *v* = 330 m s⁻¹, the fundamental frequency of the pipe cl
 
 ‘Beats’ is an interesting phenomenon arising from interference of waves. When two harmonic sound waves of close (but not equal) frequencies are heard at the same time, we hear a sound of similar frequency (the average of two close frequencies), but we hear something else also. We hear audibly distinct waxing and waning of the intensity of the sound, with a frequency equal to the difference in the two close frequencies. Artists use this phenomenon often while tuning their instruments with each other. They go on tuning until their sensitive ears do not detect any beats.
 
-To see thi*s* mathematically, let us consider two harmonic sound waves of nearly equal angular frequency ω₁ and ω₂ and fix the location to be x = 0 for convenience. Eq. (15.2) with *a* suitable choice of phase (φ = π/2 for each) and, assuming equal amplitude*s*, gives
+To see this mathematically, let us consider two harmonic sound waves of nearly equal angular frequency ω₁ and ω₂ and fix the location to be x = 0 for convenience. Eq. (15.2) with a suitable choice of phase (φ = π/2 for each) and, assuming equal amplitudes, gives
 
 $$
 s_1 = a \cos \omega_1 t \quad \text{and} \quad s_2 = a \cos \omega_2 t \tag{15.45}
@@ -724,13 +741,13 @@ $$
 s = [2\, a \, \cos \, \omega_b t] \cos \omega_a t \tag{15.47}
 $$
 
-If |ω₁ – ω₂| <<ω₁, ω₂, ω<sub>a</sub> >> ω*<sub>b</sub>*, th where
+If |ω₁ – ω₂| <<ω₁, ω₂, ω*<sub>a</sub>* *>>* ω*<sub>b</sub>*, th where
 
 $$
 \omega_b = \frac{(\omega_1 - \omega_2)}{2} \text{ and } \omega_a = \frac{(\omega_1 + \omega_2)}{2}
 $$
 
-Now if we assume |ω₁ – ω₂| <<ω₁, which means ω*<sub>a</sub>* *>>* ω*<sub>b</sub>*, we can interpret Eq. (15.47) as follows. The resultant wave is oscillating with the average angular frequency ω<sub>a</sub>; however its amplitude is **not** constant in time, unlike a pure harmonic wave. The amplitude is the largest when the term *cos* ω*<sub>b</sub>* *t* takes its limit +1 or –1. In other words, the intensity of the resultant wave waxes and wanes with a frequency which is 2ω<sub>b</sub> = ω₁ –
+Now if we assume |ω₁ – ω₂| <<ω₁, which means ω*<sub>a</sub>* *>>* ω*<sub>b</sub>*, we can interpret Eq. (15.47) as follows. The resultant wave is oscillating with the average angular frequency ω<sub>a</sub>; however its amplitude is **not** constant in time, unlike a pure harmonic wave. The amplitude is the largest when the term *cos* ω*<sub>b</sub>* *t* takes its limit +1 or –1. In other words, the intensity of the resultant wave waxes and wanes with a frequency which is 2ω<sub>b</sub> = ω₁ – ω₂. Since ω *=* 2πν, the beat frequency ν*<sub>beat</sub>*, is given by
 
 **Musical Pillars** Temples often have some pillars portraying human figures playing musical instruments, but seldom do these pillars themselves produce music. At the Nellaiappar temple in Tamil Nadu, gentle taps on a cluster of pillars carved out of a single piece of rock produce the basic notes of Indian classical music, viz. Sa, Re, Ga, Ma, Pa, Dha, Ni, Sa. Vibrations of these pillars depend on elasticity of the stone used, its density and shape.
 
@@ -740,7 +757,7 @@ Musical pillars are categorised into three types: The first is called the **Shru
 
 Archaeologists date the Nelliappar temple to the 7th century and claim it was built by successive rulers of the Pandyan dynasty.
 
-The musical pillars of Nelliappar and several other temples in southern India like those at Hampi (picture), Kanyakumari, and Thiruvananthapuram are unique to the country and have no parallel in any other part of the world. ω₂. Since ω *=* 2πν, the *<sub>beat</sub>* frequency νbeat, is given by
+The musical pillars of Nelliappar and several other temples in southern India like those at Hampi (picture), Kanyakumari, and Thiruvananthapuram are unique to the country and have no parallel in any other part of the world.
 
 $$
 \nu_{beat} = \nu_{1} - \nu_{2} \tag{15.48}
@@ -748,15 +765,17 @@ $$
 
 Fig. 15.16 illustrates the phenomenon of beats for two harmonic waves of frequencies 11 Hz and 9 Hz. The amplitude of the resultant wave shows beats at a frequency of 2 Hz.
 
-**Reflection of sound in an open pipe** When a high pressure pulse of air travelling down an open pipe reaches the other end, its momentum drags the air out into the open, where pressure falls rapidly to the atmospheric pressure. As a result the air following after it in the tube is pushed out. The low pressure at the end of the tube draws air from further up the tube. The air gets drawn towards the open end forcing the low pressure region to move upwards. As a result a pulse of *high* pressure air travelling *down* the tube turns into a pulse of *low* pressure air travelling *up* the tube. We say a pressure wave has been reflected at the open end with a change in phase of 180°. Standing waves in an open pipe organ like the flute is a result of this phenomenon. Compare this with what happens when a pulse of high pressure air arrives at a closed end: it collides and as a result pushes the air back in the opposite direction. Here, we say that the pressure wave is reflected, with no change in phase.
-
-![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/p384_fig01_06112026.png)
-
 ![Fig. 15.16 Superposition of two harmonic waves, one of frequency 11 Hz (a), and the other of frequency 9Hz (b), giving rise to beats of frequency 2 Hz, as shown in (c).](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p384_fig02_06112026.svg)
 
 ***Fig. 15.16*** *Superposition of two harmonic waves, one of frequency 11 Hz (a), and the other of frequency 9Hz (b), giving rise to beats of frequency 2 Hz, as shown in (c)*.
 
-Example 15.6 Two sitar strings A and B playing the note ‘*Dha*’ are slightly out of tune and produce beats of frequency 5 Hz. The tension of the string B is slightly increased and the beat frequency is found to decrease to 3 Hz. What is the original frequency of B if the frequency of A is 427 Hz ?
+### Reflection of sound in an open pipe
+
+When a high pressure pulse of air travelling down an open pipe reaches the other end, its momentum drags the air out into the open, where pressure falls rapidly to the atmospheric pressure. As a result the air following after it in the tube is pushed out. The low pressure at the end of the tube draws air from further up the tube. The air gets drawn towards the open end forcing the low pressure region to move upwards. As a result a pulse of *high* pressure air travelling *down* the tube turns into a pulse of *low* pressure air travelling *up* the tube. We say a pressure wave has been reflected at the open end with a change in phase of 180°. Standing waves in an open pipe organ like the flute is a result of this phenomenon.
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/p384_fig01_06112026.png)
+
+***Example 15.6*** Two sitar strings A and B playing the note ‘*Dha*’ are slightly out of tune and produce beats of frequency 5 Hz. The tension of the string B is slightly increased and the beat frequency is found to decrease to 3 Hz. What is the original frequency of B if the frequency of A is 427 Hz ?
 
 ***Answer*** Increase in the tension of a string increases its frequency. If the original frequency of B (ν*<sub>B</sub>*) were greater than that of A (ν*<sub>A</sub>* ), further increase in ν*<sub>B</sub>* should have resulted in an increase in the beat frequency. But the beat frequency is found to decrease. This shows that ν*<sub>B</sub>* < ν*<sub>A</sub>*. Since ν*<sub>A</sub>* – ν*<sub>B</sub>* = 5 Hz, and ν*<sub>A</sub>* = 427 Hz, we get ν*<sub>B</sub>* = 422 Hz.
 
@@ -764,13 +783,15 @@ Example 15.6 Two sitar strings A and B playing the note ‘*Dha*’ are slightly
 
 It is an everyday experience that the pitch (or frequency) of the whistle of a fast moving train
 
+Compare this with what happens when a pulse of *high* pressure air arrives at a closed end: it collides and as a result pushes the air back in the opposite direction. Here, we say that the pressure wave is reflected, with no change in phase.
+
 decreases as it recedes away. When we approach a stationary source of sound with high speed, the pitch of the sound heard appears to be higher than that of the source. As the observer recedes away from the source, the observed **pitch** (or frequency) becomes lower than that of the source. This motion-related frequency change is called **Doppler effect**. The Austrian physicist Johann Christian Doppler first proposed the effect in 1842. Buys Ballot in Holland tested it experimentally in 1845. Doppler effect is a wave phenomenon, it holds not only for sound waves but also for electromagnetic waves. However, here we shall consider only sound waves.
 
 We shall analyse changes in frequency under three different situations: (1) observer is stationary but the source is moving, (2) observer is moving but the source is stationary, and (3) both the observer and the source are moving. The situations (1) and (2) differ from each other because of the absence or presence of relative motion between the observer and the medium. Most waves require a medium for their propagation; however, electromagnetic waves do not require any medium for propagation. If there is no medium present, the Doppler shifts are same irrespective of whether the source moves or the observer moves, since there is no way of distinction between the two situations.
 
 ### 15.8.1 Source Moving ; Observer Stationary
 
-#### 
+**Let us choose the convention to take the direction from the observer to the source as the positive direction of velocity**. Consider a source S moving with velocity vₛ and an observer who is stationary in a frame in which the medium is also at rest. Let the speed of a wave of angular frequency ω and period T₀, both measured by an observer at rest with respect to the medium, be *v*. We assume that the observer has a detector that counts every time a wave crest reaches it. As shown in Fig. 15.17, at time t = 0 the source is at point S₁, located at a distance L from the observer, and emits a crest. This reaches the observer at time t₁ = L/v. At time t = *T*₀ the source has moved a distance vₛT₀ and is at point S₂, located at a distance (*L* + vₛT₀) from the observer. At S₂, the source emits a second crest. This reaches the observer at
 
 ![Fig. 15.17 Doppler effect (change in frequency of wave) detected when the source is moving and the observer is at rest in the medium.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p385_fig01_06112026.svg)
 
@@ -842,13 +863,21 @@ If *v*₀/*v* is small, the Doppler shift is almost same whether it is the obser
 
 ### 15.8.3 Both Source and Observer Moving
 
-We will now derive a general expression for Doppler shift when both the source and the observer are moving. As before, let us take the direction from the observer to the source as the positive direction. Let the source and the observer be moving with velocities vₛ and vₒ respectively as shown in Fig.15.18. Suppose at time t = 0, the observer is at O₁ and the source is at S₁, O₁ being to the left of S₁. The source emits a wave of velocity *v*, of frequency *v* and period T₀ all measured by an observer at rest with respect to the medium. Let L be the distance between O₁ and S₁ at t = 0, when the source emits the first crest. Now, since the observer is moving, the velocity of the wave relative to the observer is v+v₀. Therefore, the first crest reaches the observer at time *t*₁ = L/ (*v*+*v*₀). At time t = *T*₀, both the observer and the source have moved to their new positions O₂ and S₂ respectively. The new distance between the observer and the source, O₂ S₂, would be *L*+(vₛ–v₀) T₀]. A*t S*₂, the source emits a second crest.
+We will now derive a general expression for Doppler shift when both the source and the observer are moving. As before, let us take the direction from the observer to the source as the positive direction. Let the source and the observer be moving with velocities vₛ and vₒ respectively as shown in Fig.15.18. Suppose at time t = 0, the observer is at O₁ and the source is at S₁, O₁ being to the left of S₁. The source emits a wave of velocity *v*, of frequency *v* and period T₀ all measured by an observer at rest with respect to the medium. Let L be the distance between O₁ and S₁ at t = 0, when the source emits the first crest. Now, since the observer is moving, the velocity of the wave relative to the observer is v+v₀. Therefore, the first crest reaches the observer at time *t*₁ = L/ (*v*+*v*₀). At time t = *T*₀, both the observer and the source have moved to their new positions O₂ and S₂ respectively. The new distance between the observer and the source, O₂ S₂, would be *L*+(vₛ–*v*₀) T₀]. At *S*₂, the source emits a second crest.
 
 ![Fig. 15.18 Doppler effect when both the source and observer are moving with different velocities.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch15/PHY11O-ch15-p386_fig01_06112026.svg)
 
 ***Fig. 15.18*** *Doppler effect when both the source and observer are moving with different velocities*.
 
-**Application of Doppler effect** The change in frequency caused by a moving object due to Doppler effect is used to measure their velocities in diverse areas such as military, medical science, astrophysics, etc. It is also used by police to check over-speeding of vehicles. A sound wave or electromagnetic wave of known frequency is sent towards a moving object. Some part of the wave is reflected from the object and its frequency is detected by the monitoring station. This change in frequency is called **Doppler shift**. It is used at airports to guide aircraft, and in the military to detect enemy aircraft. Astrophysicists use it to measure the velocities of stars. Doctors use it to study heart beats and blood flow in different parts of the body. Here they use ulltrasonic waves, and in common practice, it is called **sonography**. Ultrasonic waves enter the body of the person, some of them are reflected back, and give information about motion of blood and pulsation of heart valves, as well as pulsation of the heart of the foetus. In the case of heart, the picture generated is called **echocardiogram**.
+#### Application of Doppler effect
+
+The change in frequency caused by a moving object due to Doppler effect is used to measure their velocities in diverse areas such as military, medical science, astrophysics, etc. It is also used by police to check over-speeding of vehicles.
+
+A sound wave or electromagnetic wave of known frequency is sent towards a moving object. Some part of the wave is reflected from the object and its frequency is detected by the monitoring station. This change in frequency is called **Doppler shift**.
+
+It is used at airports to guide aircraft, and in the military to detect enemy aircraft. Astrophysicists use it to measure the velocities of stars.
+
+Doctors use it to study heart beats and blood flow in different parts of the body. Here they use ulltrasonic waves, and in common practice, it is called **sonography**. Ultrasonic waves enter the body of the person, some of them are reflected back, and give information about motion of blood and pulsation of heart valves, as well as pulsation of the heart of the foetus. In the case of heart, the picture generated is called **echocardiogram**.
 
 This reaches the observer at time.
 
@@ -884,7 +913,7 @@ Consider a passenger sitting in a train moving on a straight track. Suppose she 
 
 Note that we have defined the direction from the observer to the source as the positive direction. Therefore, if the observer is moving towards the source, *v*₀ has a positive (numerical) value whereas if O is moving away from S, *v*₀ has a negative value. On the other hand, if S is moving away from O, vₛ has a positive value whereas if it is moving towards O, vₛ has a negative value. The sound emitted by the source travels in all directions. It is that part of sound coming towards the observer which the observer receives and detects. Therefore, the relative velocity of sound with respect to the observer is *v* + *v*₀ in all cases.
 
-Example 15.7 A rocket is moving at a speed of 200 m s⁻¹ towards a stationary target. While moving, it emits a wave of frequency 1000 Hz. Some of the sound reaching the target gets reflected back to the rocket as an echo. Calculate (1) the frequency of the sound as detected by the target and (2) the frequency of the echo as detected by the rocket.
+***Example 15.7*** A rocket is moving at a speed of 200 m s⁻¹ towards a stationary target. While moving, it emits a wave of frequency 1000 Hz. Some of the sound reaching the target gets reflected back to the rocket as an echo. Calculate (1) the frequency of the sound as detected by the target and (2) the frequency of the echo as detected by the rocket.
 
 ***Answer*** (1) The observer is at rest and the source is moving with a speed of 200 m s⁻¹. Since this is comparable with the velocity of sound, 330 m s⁻¹, we must use Eq. (15.50) and not the approximate Eq. (15.51). Since the source is approaching a stationary target, vₒ = 0, and vₛ must be replaced by –vₛ. Thus, we have
 
@@ -1032,7 +1061,15 @@ here *v* is the speed of sound through the medium, vₒ is the velocity of obser
 | Wave speed | υ | [LT⁻¹] | m s⁻¹ | υ = νλ |
 | Beat frequency | ν<sub>b</sub>eat | [T⁻¹] | s⁻¹ | Difference of two close frequencies of superposing waves. |
 
-**POINTS TO PONDER** 1. A wave is not motion of matter as a whole in a medium. A wind is different from the sound wave in air. The former involves motion of air from one place to the other. The latter involves compressions and rarefactions of layers of air. 2. In a wave, energy and *not the matter* is transferred from one point to the other. 3. In a mechanical wave, energy transfer takes place because of the coupling through elastic forces between neighbouring oscillating parts of the medium. 4. Transverse waves can propagate only in medium with shear modulus of elasticity, Longitudinal waves need bulk modulus of elasticity and are therefore, possible in all media, solids, liquids and gases. 5. In a harmonic progressive wave of a given frequency, all particles have the same amplitude but different phases at a given instant of time. In a stationary wave, all particles between two nodes have the same phase at a given instant but have different amplitudes. 6. Relative to an observer at rest in a medium the speed of a mechanical wave in that medium (*v*) depends only on elastic and other properties (such as mass density) of the medium. It does not depend on the velocity of the source. 7. For an observer moving with velocity vₒ relative to the medium, the speed of a wave is obviously different from *v* and is given by *v* ± vₒ.
+### POINTS TO PONDER
+
+1. A wave is not motion of matter as a whole in a medium. A wind is different from the sound wave in air. The former involves motion of air from one place to the other. The latter involves compressions and rarefactions of layers of air.
+2. In a wave, energy and *not the matter* is transferred from one point to the other.
+3. In a mechanical wave, energy transfer takes place because of the coupling through elastic forces between neighbouring oscillating parts of the medium.
+4. Transverse waves can propagate only in medium with shear modulus of elasticity, Longitudinal waves need bulk modulus of elasticity and are therefore, possible in all media, solids, liquids and gases.
+5. In a harmonic progressive wave of a given frequency, all particles have the same amplitude but different phases at a given instant of time. In a stationary wave, all particles between two nodes have the same phase at a given instant but have different amplitudes.
+6. Relative to an observer at rest in a medium the speed of a mechanical wave in that medium (*v*) depends only on elastic and other properties (such as mass density) of the medium. It does not depend on the velocity of the source.
+7. For an observer moving with velocity vₒ relative to the medium, the speed of a wave is obviously different from *v* and is given by *v* ± vₒ.
 
 ## Exercises
 
@@ -1042,8 +1079,7 @@ here *v* is the speed of sound through the medium, vₒ is the velocity of obser
 
 **15.3** A steel wire has a length of 12.0 m and a mass of 2.10 kg. What should be the tension in the wire so that speed of a transverse wave on the wire equals the speed of sound in dry air at 20 <sup>°</sup>C = 343 m s⁻¹.
 
-**15.4** Use the formula v = √(γP/ρ)
-to explain why the speed of sound in air
+**15.4** Use the formula $v = \sqrt{\frac{\gamma P}{\rho}}$ to explain why the speed of sound in air
 
    (a) is independent of pressure,
 
@@ -1094,33 +1130,63 @@ to explain why the speed of sound in air
 
 **15.11** The transverse displacement of a string (clamped at its both ends) is given by
 
-   $y(x, t) = 0.06 \sin ( 2π/3 x ) \cos (120 π t)$
+   $\displaystyle y(x, t) = 0.06 \sin \left( \frac{2\pi}{3} x \right) \cos (120 \pi t)$
 
-- where *x* and *y* are in m and *t* in s. The length of the string is 1.5 m and its mass is 3.0 ×10⁻² kg. Answer the following :
-- (a) Does the function represent a travelling wave or a stationary wave?
-- (b) Interpret the wave as a superposition of two waves travelling in opposite directions. What is the wavelength, frequency, and speed of each wave ?
-- (c) Determine the tension in the string.
-- **15.12** (i) For the wave on a string described in Exercise 15.11, do all the points on the string oscillate with the same (a) frequency, (b) phase, (c) amplitude? Explain your answers. (ii) What is the amplitude of a point 0.375 m away from one end?
-- **15.13** Given below are some functions of *x* and *t* to represent the displacement (transverse or longitudinal) of an elastic wave. State which of these represent (i) a travelling wave, (ii) a stationary wave or (iii) none at all:
-- (a) *y* = 2 cos (3*x*) sin (10*t*)
-- (b) *y* = 2√(*x* − *vt*)
-- (c) *y* = 3 sin (5*x* – 0.5*t*) + 4 cos (5*x* – 0.5*t*)
-- (d) *y* = cos *x* sin *t* + cos 2*x* sin 2*t*
-- **15.14** A wire stretched between two rigid supports vibrates in its fundamental mode with a frequency of 45 Hz. The mass of the wire is 3.5 × 10⁻² kg and its linear mass density is 4.0 × 10⁻² kg m⁻¹. What is (a) the speed of a transverse wave on the string, and (b) the tension in the string?
-- **15.15** A metre-long tube open at one end, with a movable piston at the other end, shows resonance with a fixed frequency source (a tuning fork of frequency 340 Hz) when the tube length is 25.5 cm or 79.3 cm. Estimate the speed of sound in air at the temperature of the experiment. The edge effects may be neglected.
-- **15.16** A steel rod 100 cm long is clamped at its middle. The fundamental frequency of longitudinal vibrations of the rod are given to be 2.53 kHz. What is the speed of sound in steel?
-- **15.17** A pipe 20 cm long is closed at one end. Which harmonic mode of the pipe is resonantly excited by a 430 Hz source ? Will the same source be in resonance with the pipe if both ends are open? (speed of sound in air is 340 m s⁻¹).
-- **15.18** Two sitar strings A and B playing the note ‘*Ga*’ are slightly out of tune and produce beats of frequency 6 Hz. The tension in the string A is slightly reduced and the
+   where x and y are in m and t in s. The length of the string is 1.5 m and its mass is 3.0 ×10⁻² kg.
 
-- beat frequency is found to reduce to 3 Hz. If the original frequency of A is 324 Hz, what is the frequency of B?
-- **15.19** Explain why (or how):
-- (a) in a sound wave, a displacement node is a pressure antinode and vice versa,
-- (b) bats can ascertain distances, directions, nature, and sizes of the obstacles without any “eyes”,
-- (c) a violin note and sitar note may have the same frequency, yet we can distinguish between the two notes,
-- (d) solids can support both longitudinal and transverse waves, but only longitudinal waves can propagate in gases, and
-- (e) the shape of a pulse gets distorted during propagation in a dispersive medium.
-- **15.20** A train, standing at the outer signal of a railway station blows a whistle of frequency 400 Hz in still air. (i) What is the frequency of the whistle for a platform observer when the train (a) approaches the platform with a speed of 10 m s⁻¹, (b) recedes from the platform with a speed of 10 m s⁻¹? (ii) What is the speed of sound in each case ? The speed of sound in still air can be taken as 340 m s⁻¹.
-- **15.21** A train, standing in a station-yard, blows a whistle of frequency 400 Hz in still air. The wind starts blowing in the direction from the yard to the station with a speed of 10 m s⁻¹. What are the frequency, wavelength, and speed of sound for an observer standing on the station’s platform? Is the situation exactly identical to the case when the air is still and the observer runs towards the yard at a speed of 10 m s⁻¹? The speed of sound in still air can be taken as 340 m s⁻¹
+   Answer the following :
+
+   (a) Does the function represent a travelling wave or a stationary wave?
+
+   (b) Interpret the wave as a superposition of two waves travelling in opposite directions. What is the wavelength, frequency, and speed of each wave ?
+
+   (c) Determine the tension in the string.
+
+**15.12** (i) For the wave on a string described in Exercise 15.11, do all the points on the string oscillate with the same (a) frequency, (b) phase, (c) amplitude? Explain your answers. (ii) What is the amplitude of a point 0.375 m away from one end?
+
+**15.13** Given below are some functions of x and t to represent the displacement (transverse or longitudinal) of an elastic wave. State which of these represent
+
+   (i) a travelling wave,
+
+   (ii) a stationary wave or
+
+   (iii) none at all: (a) y = 2 cos (3x) sin (10t) (b) y = 2√(x − vt) (c) y = 3 sin (5x – 0.5t) + 4 cos (5x – 0.5t) (d) y = cos x sin t + cos 2x sin 2t
+
+**15.14** A wire stretched between two rigid supports vibrates in its fundamental mode with a frequency of 45 Hz. The mass of the wire is 3.5 × 10⁻² kg and its linear mass density is 4.0 × 10⁻² kg m⁻¹. What is
+
+   (a) the speed of a transverse wave on the string, and
+
+   (b) the tension in the string?
+
+**15.15** A metre-long tube open at one end, with a movable piston at the other end, shows resonance with a fixed frequency source (a tuning fork of frequency 340 Hz) when the tube length is 25.5 cm or 79.3 cm. Estimate the speed of sound in air at the temperature of the experiment. The edge effects may be neglected.
+
+**15.16** A steel rod 100 cm long is clamped at its middle. The fundamental frequency of longitudinal vibrations of the rod are given to be 2.53 kHz. What is the speed of sound in steel?
+
+**15.17** A pipe 20 cm long is closed at one end. Which harmonic mode of the pipe is resonantly excited by a 430 Hz source ? Will the same source be in resonance with the pipe if both ends are open? (speed of sound in air is 340 m s⁻¹).
+
+**15.18** Two sitar strings A and B playing the note ‘*Ga*’ are slightly out of tune and produce beats of frequency 6 Hz. The tension in the string A is slightly reduced and the
+
+   beat frequency is found to reduce to 3 Hz. If the original frequency of A is 324 Hz, what is the frequency of B?
+
+**15.19** Explain why (or how):
+
+   (a) in a sound wave, a displacement node is a pressure antinode and vice versa,
+
+   (b) bats can ascertain distances, directions, nature, and sizes of the obstacles without any “eyes”,
+
+   (c) a violin note and sitar note may have the same frequency, yet we can distinguish between the two notes,
+
+   (d) solids can support both longitudinal and transverse waves, but only longitudinal waves can propagate in gases, and
+
+   (e) the shape of a pulse gets distorted during propagation in a dispersive medium.
+
+**15.20** A train, standing at the outer signal of a railway station blows a whistle of frequency 400 Hz in still air.
+
+   (i) What is the frequency of the whistle for a platform observer when the train (a) approaches the platform with a speed of 10 m s⁻¹, (b) recedes from the platform with a speed of 10 m s⁻¹?
+
+   (ii) What is the speed of sound in each case ? The speed of sound in still air can be taken as 340 m s⁻¹.
+
+**15.21** A train, standing in a station-yard, blows a whistle of frequency 400 Hz in still air. The wind starts blowing in the direction from the yard to the station with a speed of 10 m s⁻¹. What are the frequency, wavelength, and speed of sound for an observer standing on the station’s platform? Is the situation exactly identical to the case when the air is still and the observer runs towards the yard at a speed of 10 m s⁻¹? The speed of sound in still air can be taken as 340 m s⁻¹
 
 ### Additional Exercises
 

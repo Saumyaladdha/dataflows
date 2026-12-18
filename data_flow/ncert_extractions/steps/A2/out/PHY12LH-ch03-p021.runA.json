@@ -1,0 +1,130 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "प्राप्त हो जाते हैं। उसके बाद, हम बंद पाशों ADBA तथा CBDC पर किरखोफ के पाश नियम को अनुप्रयुक्त करते हैं। पहले पाश से प्राप्त होता है",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 382, 1130, 430],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "तथा I₃ = I₁, I₄ = I₂ को उपयोग करने पर द्वितीय पाश से प्राप्त होता है",
+      "bold_terms": [],
+      "italic_terms": ["I₃", "I₁", "I₄", "I₂"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 494, 1130, 542],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "समीकरण (3.62) से हम प्राप्त करते हैं",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 600, 286, 682],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "जबकि समीकरण (3.63) से हम प्राप्त करते हैं",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 740, 286, 822],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "अत: हम प्रतिबंध प्राप्त करते हैं।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 880, 1130, 962],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "चार प्रतिरोधकों में संबंध दिखलाने वाले समीकरण [3.64(a)] को गैल्वेनोमीटर में शून्य अथवा नगण्य विक्षेप के लिए संतुलन प्रतिबंध कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["संतुलन प्रतिबंध"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "व्हीटस्टोन सेतु तथा इसका संतुलन प्रतिबंध अज्ञात प्रतिरोध के निर्धारण के लिए एक प्रायोगिक विधि देता है। कल्पना कीजिए कि हमारे पास कोई अज्ञात प्रतिरोध है जिसे हम चौथी भुजा में लगाते हैं; इस प्रकार R₄ ज्ञात नहीं है। ज्ञात प्रतिरोधकों R₁ तथा R₂ को सेतु की पहली तथा दूसरी भुजा में रखते हुए, हम R₃ को तब तक परिवर्तित करते जाते हैं जब तक गैल्वेनोमीटर नगण्य विक्षेप नहीं दिखलाता है। सेतु तब संतुलित है तथा संतुलन प्रतिबंध से अज्ञात प्रतिरोध R₄ का मान प्राप्त होता है,",
+      "bold_terms": [],
+      "italic_terms": ["R₄", "R₁", "R₂", "R₃"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1250, 1130, 1332],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "इस सिद्धांत को उपयोग करने वाली प्रायोगिक युक्ति मीटर सेतु कहलाती है।",
+      "bold_terms": [],
+      "italic_terms": ["मीटर सेतु"]
+    },
+    {
+      "n": 15,
+      "kind": "box",
+      "text": "उदाहरण 3.7 व्हीटस्टोन सेतु की चार भुजाओं (चित्र 3.19) के प्रतिरोध निम्नवत हैं:\nAB = 100 Ω, BC = 10 Ω, CD = 5 Ω तथा DA = 60 Ω।",
+      "bold_terms": ["उदाहरण 3.7"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [375, 1490, 860, 1970],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "figure_caption",
+      "text": "चित्र 3.19"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "विद्युत धारा",
+    "99",
+    "Reprint 2026-27"
+  ],
+  "note": "The rotated side tab 'उदाहरण 3.7' in the right margin is a decorative repeat of the example label and was dropped; the label itself is kept in block 15. The page ends inside the example 3.7 box (its question and हल are not on this page), so last_block_continues_on_next is true for the box, not for the caption text. The reprint stamp printed here is 'Reprint 2026-27'."
+}

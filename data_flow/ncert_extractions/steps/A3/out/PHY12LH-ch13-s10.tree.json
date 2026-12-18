@@ -1,0 +1,9 @@
+{
+  "passages": [
+    [1, 3],
+    [2],
+    [4, 5],
+    [6, 7, 8]
+  ],
+  "note": "Block 2 is labelled 'figure' but its text is a full body paragraph that opens with a reference to Fig. 13.1, not a caption. It is about binding energy per nucleon, fission and fusion, not radioactivity, so it looks misplaced in section 13.6 (possibly belongs to the nuclear energy section). Kept as its own passage; heading block 1 joined to block 3, the first radioactivity paragraph."
+}

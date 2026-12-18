@@ -1,0 +1,6 @@
+{
+ "kind": "equation",
+ "latex": "{\\color{#00aeef}\\text{**}}\\;\\; < \\cos 2\\omega t > = \\frac{1}{T}\\int_{0}^{T} \\cos 2\\omega t \\, dt = \\frac{1}{T}\\left[\\frac{\\sin 2\\omega t}{2\\omega}\\right]_{0}^{T} = \\frac{1}{2\\omega T}\\left[\\sin 2\\omega T - 0\\right] = 0",
+ "number": "",
+ "note": "No equation number printed. The blue '**' footnote marker printed at the left of the equation (inside the target box) is a footnote reference, not part of the equation, so it is left out of latex. The line above (text ending 'is given by ...') and the '2022-23' stamp below are outside the target box and excluded. | retry2: the `**` footnote marker heads the row, as printed."
+}

@@ -2,9 +2,9 @@
 
 *Physics · Class 12 · old NCERT · chapter 13 · reprint 2022-23*
 
-*Printed pages 438–466*
+*Printed pages 439–466*
 
-## Chapter Thirteen NUCLEI
+## Chapter Thirteen
 
 ## 13.1 Introduction
 
@@ -63,7 +63,7 @@ $$
 
 One also uses the term nucleon for a proton or a neutron. Thus the number of nucleons in an atom is its mass number A.
 
-Nuclear species or nuclides are shown by the notation $<sup>A</sup><sub>Z</sub>\mathrm{X}$ where X is the chemical symbol of the species. For example, the nucleus of gold is denoted by $<sup>197</sup><sub>79</sub>\mathrm{Au}$. It contains <sup>197</sup> nucleons, of which <sub>79</sub> are protons and the rest118 are neutrons.
+Nuclear species or nuclides are shown by the notation $^{A}_{Z}\mathrm{X}$ where X is the chemical symbol of the species. For example, the nucleus of gold is denoted by $^{197}_{79}\mathrm{Au}$. It contains 197 nucleons, of which 79 are protons and the rest118 are neutrons.
 
 The composition of isotopes of an element can now be readily explained. The nuclei of isotopes of a given element contain the same number of protons, but differ from each other in their number of neutrons. Deuterium, ²₁H, which is an isotope of hydrogen, contains one proton and one neutron. Its other isotope tritium, ³₁H, contains one proton and two neutrons. The element gold has 32 isotopes, ranging from *A* =173 to *A* = 204. We have already mentioned that chemical properties of elements depend on their electronic structure. As the atoms of isotopes have identical electronic structure they have identical chemical behaviour and are placed in the same location in the periodic table.
 
@@ -91,6 +91,8 @@ $$
 \begin{aligned} & m_{\text{Fe}} = 55.85, \quad \text{u} = 9.27 \times 10^{-26}\ \text{kg} \\ & \text{Nuclear density} = \frac{\text{mass}}{\text{volume}} = \frac{9.27 \times 10^{-26}}{(4\pi / 3)(1.2 \times 10^{-15})^{3}} \times \frac{1}{56} \\ & \qquad = 2.29 \times 10^{17}\ \text{kg m}^{-3} \end{aligned}
 $$
 
+ **Example 13.1**
+
 The density of matter in neutron stars (an astrophysical object) is comparable to this density. This shows that matter in these objects has been compressed to such an extent that they resemble a *big nucleus*.
 
 ## 13.4 Mass-Energy and Nuclear Binding Energy
@@ -115,15 +117,15 @@ Experimental verification of the Einstein’s mass-energy relation has been achi
 
 ### 13.4.2 Nuclear binding energy
 
-In Section 13.2 we have seen that the nucleus is made up of neutrons and protons. Therefore it may be expected that the mass of the nucleus is equal to the total mass of its individual protons and neutrons. However, the nuclear mass *M* is found to be always less than this. For example, let us consider ¹⁶₈O ; a nucleus which has <sub>8</sub> neutrons and 8 protons. We have
+In Section 13.2 we have seen that the nucleus is made up of neutrons and protons. Therefore it may be expected that the mass of the nucleus is equal to the total mass of its individual protons and neutrons. However, the nuclear mass *M* is found to be always less than this. For example, let us consider ¹⁶₈O ; a nucleus which has 8 neutrons and 8 protons. We have
 
 Mass of 8 neutrons = 8 × 1.00866 u Mass of 8 protons = 8 × 1.00727 u Mass of 8 electrons = 8 × 0.00055 u
 
-Therefore the expected mass of ¹⁶₈O nucleus = 8 × 2.01593 u = <sup>16</sup>.12744 u.
+Therefore the expected mass of ¹⁶₈O nucleus = 8 × 2.01593 u = 16.12744 u.
 
-The atomic mass of ¹⁶₈O found from mass spectroscopy experiments is seen to be 15.99493 u. Substracting the mass of <sub>8</sub> electrons (8 × 0.00055 u) from this, we get the experimental mass of ¹⁶₈O nucleus to be 15.99053 u.
+The atomic mass of ¹⁶₈O found from mass spectroscopy experiments is seen to be 15.99493 u. Substracting the mass of 8 electrons (8 × 0.00055 u) from this, we get the experimental mass of ¹⁶₈O nucleus to be 15.99053 u.
 
-Thus, we find that the mass of the ¹⁶₈O nucleus is less than the total mass of its constituents by 0.13691u. The difference in mass of a nucleus and its constituents, ∆M, is called the *mass defect*, and is given by
+Thus, we find that the mass of the ¹⁶₈O nucleus is less than the total mass of its constituents by 0.13691u. The difference in mass of a nucleus and its constituents, ∆*M*, is called the *mass defect*, and is given by
 
 $$
 \Delta M = [Z m_p + (A - Z) m_n] - M \tag{13.7}
@@ -135,7 +137,29 @@ $$
 E_{b} = \Delta M c^{2} \tag{13.8}
 $$
 
-**Example 13.3** Find the energy equivalent of one atomic mass unit, first in Joules and then in MeV. Using this, express the mass defect of ¹⁶₈O in MeV/*c*². **Solution** 1u = 1.6605 × 10⁻²⁷ kg To convert it into energy units, we multiply it by *c*² and find that energy equivalent = 1.6605 × 10⁻²⁷ × (2.9979 × 10⁸)² kg m²/s² = 1.4924 × 10⁻¹⁰ J = (1.4924×10⁻¹⁰)/(1.602×10⁻¹⁹) eV = 0.9315 × 10⁹ eV = 931.5 MeV or, 1u = 931.5 MeV/*c*² For ¹⁶₈O, ∆*M* = 0.13691 u = 0.13691×931.5 MeV/*c*² = 127.5 MeV/*c*² The energy needed to separate ¹⁶₈O into its constituents is thus 127.5 MeV/*c*².
+**Example 13.3** Find the energy equivalent of one atomic mass unit, first in Joules and then in MeV. Using this, express the mass defect of ¹⁶₈O in MeV/*c*².
+
+**Solution**
+
+1u = 1.6605 × 10⁻²⁷ kg
+
+To convert it into energy units, we multiply it by *c*² and find that
+
+energy equivalent = 1.6605 × 10⁻²⁷ × (2.9979 × 10⁸)² kg m²/s²
+
+$$
+\begin{aligned} &= 1.4924\times10^{-10}\ \text{J} \\ &= \dfrac{1.4924\times10^{-10}}{1.602\times10^{-19}}\ \text{eV} \\ &= 0.9315\times10^{9}\ \text{eV} \\ &= 931.5\ \text{MeV}\end{aligned}
+$$
+
+ **Example 13.3**
+
+or, 1u = 931.5 MeV/*c*²
+
+For ¹⁶₈O, ∆*M* = 0.13691 u = 0.13691×931.5 MeV/*c*²
+
+= 127.5 MeV/*c*²
+
+The energy needed to separate ¹⁶₈O into its constituents is thus 127.5 MeV/*c*².
 
 If a certain number of neutrons and protons are brought together to form a nucleus of a certain charge and mass, an energy *E<sub>b</sub>* will be released in the process. The energy *E<sub>b</sub>* is called the *binding energy* of the nucleus. If we separate a nucleus into its nucleons, we would have to supply a total energy equal to *E<sub>b</sub>*, to those particles. Although we cannot tear apart a nucleus in this way, the nuclear binding energy is still a convenient measure of how well a nucleus is held together. A more useful measure of the binding between the constituents of the nucleus is the *binding energy per nucleon, E<sub>bn</sub>*, which is the ratio of the binding energy *E<sub>b</sub>* of a nucleus to the number of the nucleons, A, in that nucleus:
 
@@ -202,7 +226,7 @@ $$
 $$
 
 $$
-\Delta N/\Delta t = \lambda N, \tag{13.10}
+\text{or,}\qquad \Delta N/\Delta t = \lambda N, \tag{13.10}
 $$
 
 where λ is called the radioactive *decay constant* or *disintegration constant*.
@@ -226,7 +250,7 @@ $$
 $$
 
 $$
-\ln N - \ln N_0 = -\lambda (t - t_0) \tag{13.12}
+\text{or,}\qquad \ln N - \ln N_0 = -\lambda (t - t_0) \tag{13.12}
 $$
 
 Here *N*₀ is the number of radioactive nuclei in the sample at some arbitrary time *t*₀ and *N* is the number of radioactive nuclei at any subsequent time *t*. Setting *t*₀ = 0 and rearranging Eq. (13.12) gives us
@@ -262,7 +286,7 @@ R = \lambda N_0 \, e^{-\lambda t}
 $$
 
 $$
-R = R_0 e^{-\lambda t} \tag{13.15}
+\text{or,}\qquad R = R_0 e^{-\lambda t} \tag{13.15}
 $$
 
 This is equivalant to the law of radioactivity decay, since you can integrate Eq. (13.15) to get back Eq. (13.14). Clearly, *R*₀ = λ*N*₀ is the decay rate at *t* = 0. The decay rate *R* at a certain time *t* and the number of undecayed nuclei *N* at the same time are related by
@@ -281,9 +305,9 @@ $$
 
 Different radionuclides differ greatly in their rate of decay. A common way to characterize this feature is through the notion of *half-life*. Half-life of a radionuclide (denoted by *T*₁/₂) is the time it takes for a sample that has initially, say *N*₀ radionuclei to reduce to *N*₀/2. Putting *N* = *N*₀/2 and *t* = *T*₁/₂ in Eq. (13.14), we get
 
-MARIE SKLODOWSKA CURIE (1867-1934)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch13/p448_fig01_08122026_267b2a3e.png)
 
-**Marie Sklodowska Curie (1867-1934)** Born in Poland. She is recognised both as a physicist and as a chemist. The discovery of radioactivity by Henri Becquerel in 1896 inspired Marie and her husband Pierre Curie in their researches and analyses which led to the isolation of radium and polonium elements. She was the first person to be awarded two Nobel Prizes- for Physics in 1903 and for Chemistry in 1911.
+**MARIE SKLODOWSKA CURIE (1867-1934)**
 
 $$
 T_{1/2} = \frac{\ln 2}{\lambda} = \frac{0.693}{\lambda} \tag{13.17}
@@ -292,6 +316,8 @@ $$
 Clearly if *N*₀ reduces to half its value in time *T*₁/₂, *R*₀ will also reduce to half its value in the same time according to Eq. (13.16).
 
 Another related measure is the *average* or *mean life* τ. This again can be obtained from Eq. (13.14). The number of nuclei which decay in the time interval *t* to *t* + ∆*t* is *R*(*t*)∆*t* (= λ*N*₀e<sup>–λ</sup>*<sup>t</sup>*∆*t*). Each of them has lived for time *t*. Thus the total life of all these nuclei would be *t* λ*N*₀e<sup>–λ</sup>*<sup>t</sup>* ∆t. It is clear that some nuclei may live for a short time while others may live longer. Therefore to obtain the mean life, we have to sum (or integrate) this expression over all times from 0 to ∞, and divide by the total number N₀ of nuclei at t = 0. Thus,
+
+**Marie Sklodowska Curie (1867-1934)** Born in Poland. She is recognised both as a physicist and as a chemist. The discovery of radioactivity by Henri Becquerel in 1896 inspired Marie and her husband Pierre Curie in their researches and analyses which led to the isolation of radium and polonium elements. She was the first person to be awarded two Nobel Prizes- for Physics in 1903 and for Chemistry in 1911.
 
 $$
 \tau = \frac{\lambda N_0 \int_0^\infty t e^{-\lambda t} \mathrm{d}t}{N_0} = \lambda \int_0^\infty t e^{-\lambda t} \mathrm{d}t
@@ -359,9 +385,7 @@ $$
 
 *Q* is also the net kinetic energy gained in the process or, if the initial nucleus X is at rest, the kinetic energy of the products. Clearly, *Q*> 0 for exothermic processes such as α-decay.
 
-**Example 13.6** We are given the following atomic masses: ²³⁸₉₂U = <sup>238</sup>.05079 u ⁴₂He = <sup>4</sup>.00260 u ²³⁴₉₀Th = <sup>234</sup>.04363 u ¹₁H= **<sub>1</sub>**.00783 u ²³⁷₉₁Pa = <sup>237</sup>.05121 u Here the symbol Pa is for the element protactinium (*Z* = 91). (a) Calculate the energy released during the alpha decay of ²³⁸₉₂U. (b) Show that ²³⁸₉₂U can not spontaneously emit a proton. **Solution** (a) The alpha decay of ²³⁸₉₂U is given by Eq. (13.20). The energy released in this process is given by
-
-92U.
+**Example 13.6** We are given the following atomic masses: ²³⁸₉₂U = 238.05079 u ⁴₂He = 4.00260 u ²³⁴₉₀Th = 234.04363 u ¹₁H= 1.00783 u ²³⁷₉₁Pa = 237.05121 u Here the symbol Pa is for the element protactinium (*Z* = 91). (a) Calculate the energy released during the alpha decay of ²³⁸₉₂U. (b) Show that ²³⁸₉₂U can not spontaneously emit a proton. **Solution** (a) The alpha decay of ²³⁸₉₂U is given by Eq. (13.20). The energy released in this process is given by
 
 $$
 Q = (m_{\mathrm{U}} - m_{\mathrm{Th}} - m_{\mathrm{He}})\, c^{2}
@@ -373,9 +397,11 @@ $$
 = (m_{\mathrm{U}} - m_{\mathrm{Pa}} - m_{\mathrm{H}}) c^{2}
 $$
 
+= (238.05079 – 237.05121 – 1.00783) u × *c*²
+
  **Example 13.6**
 
-= (238.05079 – 237.05121 – 1.00783) u × *c*² = (– 0.00825 u) *c*² = – (0.00825 u)(931.5 MeV/u) = – 7.68 MeV Thus, the *Q* of the process is negative and therefore it cannot proceed spontaneously. We will have to supply an energy of 7.68 MeV to a ²³⁸₉₂U nucleus to make it emit a proton.
+= (– 0.00825 u) *c*² = – (0.00825 u)(931.5 MeV/u) = – 7.68 MeV Thus, the *Q* of the process is negative and therefore it cannot proceed spontaneously. We will have to supply an energy of 7.68 MeV to a ²³⁸₉₂U nucleus to make it emit a proton.
 
 ### 13.6.3 Beta decay
 
@@ -459,33 +485,35 @@ The disintegration energy in fission events first appears as the kinetic energy 
 
 ### 13.7.2 Nuclear reactor
 
-Notice one fact of great importance in the fission reactions given in Eqs. (13.26) to (13.28). There is a release of *extra* neutron (s) in the fission process. Averagely, 2½ neutrons are released per fission of uranium nucleus. It is a fraction since in some fission events 2 neutrons are **India’s atomic energy programme** The atomic energy programme in India was launched around the time of independence under the leadership of Homi J. Bhabha (1909-1966). An early historic achievement was the design and construction of the first nuclear reactor in India (named Apsara) which went critical on August 4, 1956. It used enriched uranium as fuel and water as moderator. Following this was another notable landmark: the construction of CIRUS (Canada India Research U.S.) reactor in 1960. This 40 MW reactor used natural uranium as fuel and heavy water as moderator. Apsara and CIRUS spurred research in a wide range of areas of basic and applied nuclear science. An important milestone in the first two decades of the programme was the indigenous design and construction of the plutonium plant at Trombay, which ushered in the technology of fuel reprocessing (separating useful fissile and fertile nuclear materials from the spent fuel of a reactor) in India. Research reactors that have been subsequently commissioned include ZERLINA, PURNIMA (I, II and III), DHRUVA and KAMINI. KAMINI is the country’s first large research reactor that uses U-233 as fuel. As the name suggests, the primary objective of a research reactor is not generation of power but to provide a facility for research on different aspects of nuclear science and technology. Research reactors are also an excellent source for production of a variety of radioactive isotopes that find application in diverse fields: industry, medicine and agriculture. The main objectives of the Indian Atomic Energy programme are to provide safe and reliable electric power for the country’s social and economic progress and to be self-reliant in all aspects of nuclear technology. Exploration of atomic minerals in India undertaken since the early fifties has indicated that India has limited reserves of uranium, but fairly abundant reserves of thorium. Accordingly, our country has adopted a three-stage strategy of nuclear power generation. The first stage involves the use of natural uranium as a fuel, with heavy water as moderator. The Plutonium-239 obtained from reprocessing of the discharged fuel from the reactors then serves as a fuel for the second stage — the fast breeder reactors. They are so called because they use fast neutrons for sustaining the chain reaction (hence no moderator is needed) and, besides generating power, also breed more fissile species (plutonium) than they consume. The third stage, most significant in the long term, involves using fast breeder reactors to produce fissile Uranium-233 from Thorium-232 and to build power reactors based on them. India is currently well into the second stage of the programme and considerable work has also been done on the third — the thorium utilisation — stage. The country has mastered the complex technologies of mineral exploration and mining, fuel fabrication, heavy water production, reactor design, construction and operation, fuel reprocessing, etc. Pressurised Heavy Water Reactors (PHWRs) built at different sites in the country mark the accomplishment of the first stage of the programme. India is now more than self-sufficient in heavy water production. Elaborate safety measures both in the design and operation of reactors, as also adhering to stringent standards of radiological protection are the hallmark of the Indian Atomic Energy Programme. produced, in some 3, etc. The extra neutrons in turn can initiate fission processes, producing still more neutrons, and so on. This leads to the possibility of a chain reaction, as was first suggested by Enrico Fermi. If the chain reaction is controlled suitably, we can get a steady energy output. This is what happens in a nuclear reactor. If the chain reaction is uncontrolled, it leads to explosive energy output, as in a nuclear bomb.
+Notice one fact of great importance in the fission reactions given in Eqs. (13.26) to (13.28). There is a release of *extra* neutron (s) in the fission process. Averagely, 2½ neutrons are released per fission of uranium nucleus. It is a fraction since in some fission events 2 neutrons are
 
-## 
+#### India’s atomic energy programme
 
-There is, however, a hurdle in sustaining a chain reaction, as described here. It is known experimentally that slow neutrons (thermal neutrons) are much more likely to cause fission in <sup>235</sup>
+The atomic energy programme in India was launched around the time of independence under the leadership of Homi J. Bhabha (1909-1966). An early historic achievement was the design and construction of the first nuclear reactor in India (named Apsara) which went critical on August 4, 1956. It used enriched uranium as fuel and water as moderator. Following this was another notable landmark: the construction of CIRUS (Canada India Research U.S.) reactor in 1960. This 40 MW reactor used natural uranium as fuel and heavy water as moderator. Apsara and CIRUS spurred research in a wide range of areas of basic and applied nuclear science. An important milestone in the first two decades of the programme was the indigenous design and construction of the plutonium plant at Trombay, which ushered in the technology of fuel reprocessing (separating useful fissile and fertile nuclear materials from the spent fuel of a reactor) in India. Research reactors that have been subsequently commissioned include ZERLINA, PURNIMA (I, II and III), DHRUVA and KAMINI. KAMINI is the country’s first large research reactor that uses U-233 as fuel. As the name suggests, the primary objective of a research reactor is not generation of power but to provide a facility for research on different aspects of nuclear science and technology. Research reactors are also an excellent source for production of a variety of radioactive isotopes that find application in diverse fields: industry, medicine and agriculture.
 
-<sub>92</sub> U than fast neutrons. Also fast neutrons liberated in fission would escape instead of causing another fission reaction.
+The main objectives of the Indian Atomic Energy programme are to provide safe and reliable electric power for the country’s social and economic progress and to be self-reliant in all aspects of nuclear technology. Exploration of atomic minerals in India undertaken since the early fifties has indicated that India has limited reserves of uranium, but fairly abundant reserves of thorium. Accordingly, our country has adopted a three-stage strategy of nuclear power generation. The first stage involves the use of natural uranium as a fuel, with heavy water as moderator. The Plutonium-239 obtained from reprocessing of the discharged fuel from the reactors then serves as a fuel for the second stage — the fast breeder reactors. They are so called because they use fast neutrons for sustaining the chain reaction (hence no moderator is needed) and, besides generating power, also breed more fissile species (plutonium) than they consume. The third stage, most significant in the long term, involves using fast breeder reactors to produce fissile Uranium-233 from Thorium-232 and to build power reactors based on them.
 
-The average energy of a neutron produced in fission of <sup>235</sup>
+India is currently well into the second stage of the programme and considerable work has also been done on the third — the thorium utilisation — stage. The country has mastered the complex technologies of mineral exploration and mining, fuel fabrication, heavy water production, reactor design, construction and operation, fuel reprocessing, etc. Pressurised Heavy Water Reactors (PHWRs) built at different sites in the country mark the accomplishment of the first stage of the programme. India is now more than self-sufficient in heavy water production. Elaborate safety measures both in the design and operation of reactors, as also adhering to stringent standards of radiological protection are the hallmark of the Indian Atomic Energy Programme.
 
-<sub>92</sub> U is 2 MeV. These neutrons unless slowed down will escape from the reactor without interacting with the uranium nuclei, unless a very large amount of fissionable material is used for sustaining the chain reaction. What one needs to do is to slow down the fast neutrons by elastic scattering with light nuclei. In fact, Chadwick’s experiments showed that in an elastic collision with hydrogen the neutron almost comes to rest and proton carries away the energy. This is the same situation as when a marble hits head-on an identical marble at rest. Therefore, in reactors, light nuclei called *moderators* are provided along with the fissionable nuclei for slowing down fast neutrons. The moderators commonly used are water, heavy water (D<sub>2</sub>O) and graphite. The Apsara reactor at the Bhabha Atomic Research Centre (BARC), Mumbai, uses water as moderator. The other Indian reactors, which are used for power production, use heavy water as moderator.
+produced, in some 3, etc. The extra neutrons in turn can initiate fission processes, producing still more neutrons, and so on. This leads to the possibility of a chain reaction, as was first suggested by Enrico Fermi. If the chain reaction is controlled suitably, we can get a steady energy output. This is what happens in a nuclear reactor. If the chain reaction is uncontrolled, it leads to explosive energy output, as in a nuclear bomb.
+
+There is, however, a hurdle in sustaining a chain reaction, as described here. It is known experimentally that slow neutrons (thermal neutrons) are much more likely to cause fission in ²³⁵₉₂U than fast neutrons. Also fast neutrons liberated in fission would escape instead of causing another fission reaction.
+
+The average energy of a neutron produced in fission of ²³⁵₉₂U is 2 MeV. These neutrons unless slowed down will escape from the reactor without interacting with the uranium nuclei, unless a very large amount of fissionable material is used for sustaining the chain reaction. What one needs to do is to slow down the fast neutrons by elastic scattering with light nuclei. In fact, Chadwick’s experiments showed that in an elastic collision with hydrogen the neutron almost comes to rest and proton carries away the energy. This is the same situation as when a marble hits head-on an identical marble at rest. Therefore, in reactors, light nuclei called *moderators* are provided along with the fissionable nuclei for slowing down fast neutrons. The moderators commonly used are water, heavy water (D₂O) and graphite. The Apsara reactor at the Bhabha Atomic Research Centre (BARC), Mumbai, uses water as moderator. The other Indian reactors, which are used for power production, use heavy water as moderator.
 
 Because of the use of moderator, it is possible that the ratio, *K*, of number of fission produced by a given generation of neutrons to the number of fission of the preceeding generation may be greater than one. This ratio is called the *multiplication factor*; it is the measure of the growth rate of the neutrons in the reactor. For *K* = 1, the operation of the reactor is said to be *critical*, which is what we wish it to be for steady power operation. If *K* becomes greater than one, the reaction rate and the reactor power increases exponentially. Unless the factor *K* is brought down very close to unity, the reactor will become supercritical and can even explode. The explosion of the Chernobyl reactor in Ukraine in 1986 is a sad reminder that accidents in a nuclear reactor can be catastrophic.
 
 The reaction rate is controlled through control-rods made out of neutron-absorbing material such as cadmium. In addition to control rods, reactors are provided with *safety rods* which, when required, can be inserted into the reactor and *K* can be reduced rapidly to less than unity.
 
-The more abundant isotope <sup>238</sup>
+The more abundant isotope ²³⁸₉₂U in naturally occurring uranium is non-fissionable. When it captures a neutron, it produces the highly radioactive plutonium through these reactions
 
-<sub>92</sub> U in naturally occurring uranium is non-fissionable. When it captures a neutron, it produces the highly radioactive plutonium through these reactions
+$$
+\begin{array}{l}{}^{238}_{92}\text{U} + n \rightarrow {}^{239}_{92}\text{U} \rightarrow {}^{239}_{93}\text{Np} + e^{-} + \bar{\nu} \\[8pt] {}^{239}_{93}\text{Np} \rightarrow {}^{239}_{94}\text{Pu} + e^{-} + \bar{\nu}\end{array} \tag{13.29}
+$$
 
-23892 U+ n → 23992 U → 23993 Np+ *e* – +ν
-
-23993 Np → 23994 Pu+ *e* – +ν (13.29)
+Plutonium undergoes fission with slow neutrons.
 
 Figure 13.5 shows the schematic diagram of a nuclear reactor based on thermal neutron fission. The *core* of the reactor is the site of nuclear fission. It contains the fuel elements in suitably fabricated form. The fuel may be say enriched uranium (i.e., one that has greater abundance of ²³⁵₉₂U than naturally occurring uranium). The core contains a moderator to slow down the neutrons. The core is surrounded by a *reflector* to reduce leakage. The energy (heat) released in fission is continuously removed by a suitable *coolant*. A containment vessel prevents the escape of radioactive fission products. The whole assembly is shielded to check harmful radiation from coming out. The reactor can be shut down by means of rods (made of, for example, cadmium) that have high absorption of neutrons. The coolant transfers heat to a working fluid which in turn may produce stream. The steam drives turbines and generates electricity.
-
-## •
 
 ![FIGURE 13.5 Schematic diagram of a nuclear reactor based on thermal neutron fission.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch13/PHY12O-ch13-p455_fig01_13112026.svg)
 
@@ -535,7 +563,9 @@ Helium is not the only element that can be synthesized in the interior of a star
 
 The age of the sun is about 5×10⁹ y and it is estimated that there is enough hydrogen in the sun to keep it going for another 5 billion years. After that, the hydrogen burning will stop and the sun will begin to cool and will start to collapse under gravity, which will raise the core temperature. The outer envelope of the sun will expand, turning it into the so called *red giant*.
 
-NUCLEAR HOLOCAUST In a single uranium fission about 0.9×<sup>235</sup> MeV (≈200 MeV) of energy is liberated. If each nucleus of about 50 kg of ²³⁵U undergoes fission the amount of energy involved is about 4 × 10¹⁵J. This energy is equivalent to about 20,000 tons of TNT, enough for a superexplosion. Uncontrolled release of large nuclear energy is called an atomic explosion. On August 6, 1945 an atomic device was used in warfare for the first time. The US dropped an atom bomb on Hiroshima, Japan. The explosion was equivalent to 20,000 tons of TNT. Instantly the radioactive products devastated 10 sq km of the city which had 3,43,000 inhabitants. Of this number 66,000 were killed and 69,000 were injured; more than 67% of the city’s structures were destroyed.
+#### Nuclear holocaust
+
+In a single uranium fission about 0.9×<sup>235</sup> MeV (≈200 MeV) of energy is liberated. If each nucleus of about 50 kg of ²³⁵U undergoes fission the amount of energy involved is about 4 × 10¹⁵J. This energy is equivalent to about 20,000 tons of TNT, enough for a superexplosion. Uncontrolled release of large nuclear energy is called an atomic explosion. On August 6, 1945 an atomic device was used in warfare for the first time. The US dropped an atom bomb on Hiroshima, Japan. The explosion was equivalent to 20,000 tons of TNT. Instantly the radioactive products devastated 10 sq km of the city which had 3,43,000 inhabitants. Of this number 66,000 were killed and 69,000 were injured; more than 67% of the city’s structures were destroyed.
 
 High temperature conditions for fusion reactions can be created by exploding a fission bomb. Super-explosions equivalent to 10 megatons of explosive power of TNT were tested in 1954. Such bombs which involve fusion of isotopes of hydrogen, deuterium and tritium are called hydrogen bombs. It is estimated that a nuclear arsenal sufficient to destroy every form of life on this planet several times over is in position to be triggered by the press of a button. Such a nuclear holocaust will not only destroy the life that exists now but its radioactive fallout will make this planet unfit for life for all times. Scenarios based on theoretical calculations predict a long *nuclear winter*, as the radioactive waste will hang like a cloud in the earth’s atmosphere and will absorb the sun’s radiation.
 
@@ -543,27 +573,7 @@ High temperature conditions for fusion reactions can be created by exploding a f
 
 The natural thermonuclear fusion process in a star is replicated in a thermonuclear fusion device. In controlled fusion reactors, the aim is to generate steady power by heating the nuclear fuel to a temperature in the range of 10⁸ K. At these temperatures, the fuel is a mixture of positive ions and electrons (plasma). The challenge is to confine this plasma, since no container can stand such a high temperature. Several countries around the world including India are developing techniques in this connection. If successful, fusion reactors will hopefully supply almost unlimited power to humanity.
 
-**Example 13.7** Answer the following questions: (a) Are the equations of nuclear reactions (such as those given in
-
-Section 13.7) ‘balanced’ in the sense a chemical equation (e.g., 2H<sub>2</sub> + O<sub>2</sub>→ 2 H<sub>2</sub>O) is? If not, in what sense are they balanced on both sides? (b) If both the number of protons and the number of neutrons are
-
-conserved in each nuclear reaction, in what way is mass converted into energy (or vice-versa) in a nuclear reaction? (c) A general impression exists that mass-energy interconversion
-
-takes place only in nuclear reaction and never in chemical reaction. This is strictly speaking, incorrect. Explain.
-
-- (a) A chemical equation is balanced in the sense that the number of
-
-atoms of each element is the same on both sides of the equation. A chemical reaction merely alters the original combinations of atoms. In a nuclear reaction, elements may be transmuted. Thus, the number of atoms of each element is not necessarily conserved in a nuclear reaction. However, the number of protons and the number of neutrons are both separately conserved in a nuclear reaction. [Actually, even this is not strictly true in the realm of very high energies – what is strictly conserved is the total charge and total ‘baryon number’. We need not pursue this matter here.]
-
-In nuclear reactions (e.g., Eq. 13.26), the number of protons and the number of neutrons are the same on the two sides of the equation.
-
-- (b) We know that the binding energy of a nucleus gives a negative
-
-contribution to the mass of the nucleus (mass defect). Now, since proton number and neutron number are conserved in a nuclear reaction, the total rest mass of neutrons and protons is the same on either side of a reaction. But the total binding energy of nuclei on the left side need not be the same as that on the right hand side. The difference in these binding energies appears as energy released or absorbed in a nuclear reaction. Since binding energy contributes to mass, we say that the difference in the total mass of nuclei on the two sides get converted into energy or vice-versa. It is in these sense that a nuclear reaction is an example of massenergy interconversion.
-
-- (c) From the point of view of mass-energy interconversion, a chemical
-
-reaction is similar to a nuclear reaction *in principle*. The energy released or absorbed in a chemical reaction can be traced to the difference in chemical (not nuclear) binding energies of atoms and molecules on the two sides of a reaction. Since, strictly speaking, chemical binding energy also gives a negative contribution (mass defect) to the total mass of an atom or molecule, we can equally well say that the difference in the total mass of atoms or molecules, on the two sides of the chemical reaction gets converted into energy or vice-versa. However, the mass defects involved in a chemical reaction are almost a million times smaller than those in a nuclear reaction. This is the reason for the general impression, (which is *incorrect*) that mass-energy interconversion does not take place in a chemical reaction.
+**Example 13.7** Answer the following questions: (a) Are the equations of nuclear reactions (such as those given in Section 13.7) ‘balanced’ in the sense a chemical equation (e.g., 2H₂ + O₂→ 2 H₂O) is? If not, in what sense are they balanced on both sides? (b) If both the number of protons and the number of neutrons are conserved in each nuclear reaction, in what way is mass converted into energy (or vice-versa) in a nuclear reaction? (c) A general impression exists that mass-energy interconversion takes place only in nuclear reaction and never in chemical reaction. This is strictly speaking, incorrect. Explain. **Solution** (a) A chemical equation is balanced in the sense that the number of atoms of each element is the same on both sides of the equation. A chemical reaction merely alters the original combinations of atoms. In a nuclear reaction, elements may be transmuted. Thus, the number of atoms of each element is not necessarily conserved in a nuclear reaction. However, the number of protons and the number of neutrons are both separately conserved in a nuclear reaction. [Actually, even this is not strictly true in the realm of very high energies – what is strictly conserved is the total charge and total ‘baryon number’. We need not pursue this matter here.] In nuclear reactions (e.g., Eq. 13.26), the number of protons and the number of neutrons are the same on the two sides of the equation. (b) We know that the binding energy of a nucleus gives a negative contribution to the mass of the nucleus (mass defect). Now, since proton number and neutron number are conserved in a nuclear reaction, the total rest mass of neutrons and protons is the same on either side of a reaction. But the total binding energy of nuclei on the left side need not be the same as that on the right hand side. The difference in these binding energies appears as energy released or absorbed in a nuclear reaction. Since binding energy contributes to mass, we say that the difference in the total mass of nuclei on the two sides get converted into energy or vice-versa. It is in these sense that a nuclear reaction is an example of mass-energy interconversion. (c) From the point of view of mass-energy interconversion, a chemical reaction is similar to a nuclear reaction *in principle*. The energy released or absorbed in a chemical reaction can be traced to the difference in chemical (not nuclear) binding energies of atoms and molecules on the two sides of a reaction. Since, strictly speaking, chemical binding energy also gives a negative contribution (mass defect) to the total mass of an atom or molecule, we can equally well say that the difference in the total mass of atoms or molecules, on the two sides of the chemical reaction gets converted into energy or vice-versa. However, the mass defects involved in a chemical reaction are almost a million times smaller than those in a nuclear reaction. This is the reason for the general impression, (which is *incorrect*) that mass-energy interconversion does not take place in a chemical reaction.
 
  **Example 13.7**
 
@@ -572,13 +582,9 @@ reaction is similar to a nuclear reaction *in principle*. The energy released or
 1. An atom has a nucleus. The nucleus is positively charged. The radius of the nucleus is smaller than the radius of an atom by a factor of 10⁴. More than 99.9% mass of the atom is concentrated in the nucleus.
 2. On the atomic scale, mass is measured in atomic mass units (u). By definition, 1 atomic mass unit (1u) is 1/<sup>12</sup>ᵗʰ mass of one atom of ¹²C; 1u = 1.660563 × 10⁻²⁷ kg.
 3. A nucleus contains a neutral particle called neutron. Its mass is almost the same as that of proton
-4. The atomic number *Z* is the number of protons in the atomic nucleus of an element. The mass number *A* is the total number of protons and neutrons in the atomic nucleus; *A = Z+N*; Here *N* denotes the number of neutrons in the nucleus. *A* nuclear species or a nuclide is represented as
+4. The atomic number *Z* is the number of protons in the atomic nucleus of an element. The mass number *A* is the total number of protons and neutrons in the atomic nucleus; *A = Z+N*; Here *N* denotes the number of neutrons in the nucleus. *A* nuclear species or a nuclide is represented as ${}^{A}_{Z}\mathrm{X}$, where X is the chemical symbol of the species.
 
-$$
-{}_{Z}^{A}\mathrm{X}
-$$
-
-, where X is the chemical symbol of the species. Nuclides with the same atomic number *Z*, but different neutron number *N* are called *isotopes*. Nuclides with the same *A* are *isobars* and those with the same *N* are *isotones*. Most elements are mixtures of two or more isotopes. The atomic mass of an element is a weighted average of the masses of its isotopes and calculated in accordance to the relative abundances of the isotopes. 5. *A* nucleus can be considered to be spherical in shape and assigned a radius. Electron scattering experiments allow determination of the nuclear radius; it is found that radii of nuclei fit the formula
+Nuclides with the same atomic number *Z*, but different neutron number *N* are called *isotopes*. Nuclides with the same *A* are *isobars* and those with the same *N* are *isotones*. Most elements are mixtures of two or more isotopes. The atomic mass of an element is a weighted average of the masses of its isotopes and calculated in accordance to the relative abundances of the isotopes. 5. *A* nucleus can be considered to be spherical in shape and assigned a radius. Electron scattering experiments allow determination of the nuclear radius; it is found that radii of nuclei fit the formula
 
 $$
 R = R_0 A^{1/3},
@@ -592,11 +598,11 @@ $$
 
 The energy ∆*E<sub>b</sub>* represents the *binding energy* of the nucleus. In the mass number range *A* = 30 to 170, the binding energy per nucleon is nearly constant, about 8 MeV/nucleon. 8. Energies associated with nuclear processes are about a million times larger than chemical process. 9. The *Q*-value of a nuclear process is *Q* = final kinetic energy – initial kinetic energy. Due to conservation of mass-energy, this is also, *Q* = (sum of initial masses – sum of final masses)*c*² 10. Radioactivity is the phenomenon in which nuclei of a given species transform by giving out α or β or γ rays; α-rays are helium nuclei; β-rays are electrons. γ-rays are electromagnetic radiation of wavelengths shorter than *X*-rays;
 
+11. Law of radioactive decay :
+
 $$
 N(t) = N(0)\, e^{-\lambda t}
 $$
-
-11. Law of radioactive decay :
 
 where λ is the decay constant or disintegration constant. The half-life *T*₁/₂ of a radionuclide is the time in which *N* has been reduced to one-half of its initial value. The mean life τ is the time at which *N* has been reduced to *e*⁻¹ of its initial value
 
@@ -621,8 +627,6 @@ $$
 | Mean life | $\tau$ | [T] | s | Time at which number of nuclei has been reduced to e$^{-1}$ of its initial value |
 | Activity of a radioactive sample | $R$ | [T$^{-1}$] | Bq | Measure of the activity of a radioactive source. |
 
-Atomic mass unit [M] u Unit of mass for expressing atomic or nuclear masses. One atomic mass unit equals 1/12<sup>th</sup> of the mass of <sup>12</sup>C atom. Disintegration or λ [T <sup>–1</sup>] s<sup>–1</sup>
-
 ### POINTS TO PONDER
 
 1. The density of nuclear matter is independent of the size of the nucleus. The mass density of the atom does not follow this rule.
@@ -630,21 +634,13 @@ Atomic mass unit [M] u Unit of mass for expressing atomic or nuclear masses. One
 
 This is because electron scattering senses the charge distribution of the nucleus, whereas alpha and similar particles sense the nuclear matter. 3. After Einstein showed the equivalence of mass and energy, *E = mc*², we cannot any longer speak of separate laws of conservation of mass and conservation of energy, but we have to speak of a unified law of conservation of mass and energy. The most convincing evidence that this principle operates in nature comes from nuclear physics. It is central to our understanding of nuclear energy and harnessing it as a source of power. Using the principle, *Q* of a nuclear process (decay or reaction) can be expressed also in terms of initial and final masses. <sup>4</sup>. The nature of the binding energy (per nucleon) curve shows that exothermic nuclear reactions are possible, when two light nuclei fuse or when a heavy nucleus undergoes fission into nuclei with intermediate mass. 5. For fusion, the light nuclei must have sufficient initial energy to overcome the coulomb potential barrier. That is why fusion requires very high temperatures. 6. Although the binding energy (per nucleon) curve is smooth and slowly varying, it shows peaks at nuclides like ⁴He, ¹⁶O etc. This is considered as evidence of atom-like shell structure in nuclei. 7. Electrons and positron are a particle-antiparticle pair. They are identical in mass; their charges are equal in magnitude and opposite. (It is found that when an electron and a positron come together, they annihilate each other giving energy in the form of gamma-ray photons.) 8. In â⁻-decay (electron emission), the particle emitted along with electron is anti-neutrino (ν̄). On the other hand, the particle emitted in β⁺-decay (positron emission) is neutrino (ν). Neutrino and anti-neutrino are a particle-antiparticle pair. There are anti particles associated with every particle. What should be antiproton which is the anti particle of the proton? 9. A free neutron is unstable (n → p + *e*⁻ + ν̄). But a similar free proton decay is not possible, since a proton is (slightly) lighter than a neutron. 10. Gamma emission usually follows alpha or beta emission. A nucleus in an excited (higher) state goes to a lower state by emitting a gamma photon. A nucleus may be left in an excited state after alpha or beta emission. Successive emission of gamma rays from the same nucleus (as in case of ⁶⁰Ni, Fig. 13.4) is a clear proof that nuclei also have discrete energy levels as do the atoms. 11. Radioactivity is an indication of the instability of nuclei. Stability requires the ratio of neutron to proton to be around 1:1 for light nuclei. This ratio increases to about 3:2 for heavy nuclei. (More neutrons are required to overcome the effect of repulsion among the protons.) Nuclei which are away from the stability ratio, i.e., nuclei which have an excess of neutrons or protons are unstable. In fact, only about 10% of knon isotopes (of all elements), are stable. Others have been either artificially produced in the laboratory by bombarding α, p, d, n or other particles on targets of stable nuclear species or identified in astronomical observations of matter in the universe.
 
-![FIGURE 13.4 β-decay of 28](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch13/PHY12O-ch13-p451_fig01_13112026.svg)
+![FIGURE 13.4 β-decay of ⁶⁰₂₈Ni nucleus followed by emission of two γ rays from deexcitation of the daughter nucleus ⁶⁰₂₈Ni .](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch13/PHY12O-ch13-p451_fig01_13112026.svg)
 
-**FIGURE 13.4** β-decay of <sub>28</sub>
+**FIGURE 13.4** β-decay of ⁶⁰₂₈Ni nucleus followed by emission of two γ rays from deexcitation of the daughter nucleus ⁶⁰₂₈Ni .
 
 ## Exercises
 
 You may find the following data useful in solving the exercises:
-
-*e* = 1.6×10<sup>–19</sup>C *N* = 6.023×10<sup>23</sup> per mole 1/(4πε<sub>0</sub>) = 9 × 10<sup>9</sup> N m<sup>2</sup>/C<sup>2</sup> *k* = 1.381×10<sup>–23</sup>J K<sup>–1</sup>
-
-1. MeV = 1.6×10<sup>–13</sup>J 1 u = 931.5 MeV/*c*<sup>2</sup>
-
-   1 year = 3.154×10<sup>7</sup> s
-
-   *m*<sub>H</sub> = 1.007825 u *m*<sub>n</sub> = 1.008665 u
 
 | $e = 1.6\times10^{-19}$C | $N = 6.023\times10^{23}$ per mole |
 | --- | --- |
@@ -654,42 +650,33 @@ You may find the following data useful in solving the exercises:
 | $m_{\mathrm{H}}$ = 1.007825 u | $m_{\mathrm{n}}$ = 1.008665 u |
 | $m({}^{4}_{2}\mathrm{He})$ = 4.002603 u | $m_{\mathrm{e}}$ = 0.000548 u |
 
-**13.1** (a) Two stable isotopes of lithium ⁶₃Li and ⁷₃Li have respective abundances of 7.5% and 92.5%. These isotopes have masses <sup>6</sup>.01512 u and <sup>7</sup>.01600 u, respectively. Find the atomic mass of lithium.
-(b) Boron has two stable isotopes, ¹⁰₅B and ¹¹₅B. Their respective masses are <sup>10</sup>.01294 u and <sup>11</sup>.00931 u, and the atomic mass of boron is <sup>10</sup>.811 u. Find the abundances of ¹⁰₅B and ¹¹₅B.
+- **13.1** (a) Two stable isotopes of lithium ⁶₃Li and ⁷₃Li have respective abundances of 7.5% and 92.5%. These isotopes have masses 6.01512 u and 7.01600 u, respectively. Find the atomic mass of lithium.
+- (b) Boron has two stable isotopes, ¹⁰₅B and ¹¹₅B. Their respective masses are 10.01294 u and 11.00931 u, and the atomic mass of boron is 10.811 u. Find the abundances of ¹⁰₅B and ¹¹₅B.
+- **13.2** The three stable isotopes of neon: ²⁰₁₀Ne, ²¹₁₀Ne and ²²₁₀Ne have respective abundances of 90.51%, 0.27% and 9.22%. The atomic masses of the three isotopes are 19.99 u, 20.99 u and 21.99 u, respectively. Obtain the average atomic mass of neon.
+- **13.3** Obtain the binding energy (in MeV) of a nitrogen nucleus (¹⁴₇N), given *m* (¹⁴₇N)=14.00307 u
+- **13.4** Obtain the binding energy of the nuclei ⁵⁶₂₆Fe and ²⁰⁹₈₃Bi in units of MeV from the following data: *m* (⁵⁶₂₆Fe) = 55.934939 u *m* (²⁰⁹₈₃Bi) = 208.980388 u
+- **13.5** A given coin has a mass of 3.0 g. Calculate the nuclear energy that would be required to separate all the neutrons and protons from each other. For simplicity assume that the coin is entirely made of ⁶³₂₉Cu atoms (of mass 62.92960 u).
+- **13.6** Write nuclear reaction equations for
+- (i) α-decay of ²²⁶₈₈Ra
+- (ii) α-decay of ²⁴²₉₄Pu
+- (iii) β⁻-decay of ³²₁₅P
+- (iv) β⁻-decay of ²¹⁰₈₃Bi
+- (v) β⁺-decay of ¹¹₆C
+- (vi) β⁺-decay of ⁹⁷₄₃Tc
+- (vii) Electron capture of ¹²⁰₅₄Xe
+- **13.7** A radioactive isotope has a half-life of *T* years. How long will it take the activity to reduce to a) 3.125%, b) 1% of its original value?
+- **13.8** The normal activity of living carbon-containing matter is found to be about 15 decays per minute for every gram of carbon. This activity arises from the small proportion of radioactive ¹⁴₆C present with the stable carbon isotope ¹²₆C. When the organism is dead, its interaction with the atmosphere (which maintains the above equilibrium activity) ceases and its activity begins to drop. From the known half-life (5730 years) of ¹⁴₆C, and the measured activity, the age of the specimen can be approximately estimated. This is the principle of ¹⁴₆C dating
 
-**13.2** The three stable isotopes of neon: ²⁰₁₀Ne, ²¹₁₀Ne and ²²₁₀Ne have respective abundances of 90.51%, 0.27% and 9.22%. The atomic masses of the three isotopes are 19.99 u, <sup>20</sup>.99 u and 21.99 u, respectively. Obtain the average atomic mass of neon.
+- used in archaeology. Suppose a specimen from Mohenjodaro gives an activity of 9 decays per minute per gram of carbon. Estimate the approximate age of the Indus-Valley civilisation.
+- **13.9** Obtain the amount of ⁶⁰₂₇Co necessary to provide a radioactive source of 8.0 mCi strength. The half-life of ⁶⁰₂₇Co is 5.3 years.
+- **13.10** The half-life of ⁹⁰₃₈Sr is 28 years. What is the disintegration rate of 15 mg of this isotope?
+- **13.11** Obtain approximately the ratio of the nuclear radii of the gold isotope ¹⁹⁷₇₉Au and the silver isotope ¹⁰⁷₄₇Ag.
+- **13.12** Find the Q-value and the kinetic energy of the emitted α-particle in the α-decay of (a) ²²⁶₈₈Ra and (b) ²²⁰₈₆Rn. Given *m* (²²⁶₈₈Ra) = 226.02540 u, *m* (²²²₈₆Rn) = 222.01750 u, m (²²⁰₈₆Rn) = 220.01137 u, *m* (²¹⁶₈₄Po) = 216.00189 u.
+- **13.13** The radionuclide ¹¹C decays according to
 
-**13.3** Obtain the binding energy (in MeV) of a nitrogen nucleus (¹⁴₇N), given *m* (¹⁴₇N)=14.00307 u
-
-**13.4** Obtain the binding energy of the nuclei ⁵⁶₂₆Fe and ²⁰⁹₈₃Bi in units of MeV fro*m* the following data: m (⁵⁶₂₆Fe) = 55.934939 u *m* (²⁰⁹₈₃Bi) = 208.980388 u
-
-**13.5** A given coin has a mass of 3.0 g. Calculate the nuclear energy that would be required to separate all the neutrons and protons from each other. For simplicity assume that the coin is entirely made of ⁶³₂₉Cu atoms (of mass 62.92960 u).
-
-**13.6** Write nuclear reaction equations for
-
-   (i) α-decay of ²²⁶₈₈Ra  (ii) α-decay of ²⁴²₉₄Pu  (iii) β⁻-decay of ³²₁₅P  (iv) β⁻-decay of ²¹⁰₈₃Bi  (v) β⁺-decay of ¹¹₆C  (vi) β⁺-decay of ⁹⁷₄₃Tc  (vii) Electron capture of ¹²⁰₅₄Xe
-
-**13.7** A radioactive isotope has a half-life of *T* years. How long will it take the activity to reduce to a) 3.125%, b) 1% of its original value?
-
-**13.8** The normal activity of living carbon-containing matter is found to be about 15 decays per minute for every gram of carbon. This activity arises from the small proportion of radioactive ¹⁴₆C present with the stable carbon isotope ¹²₆C. When the organism is dead, its interaction with the atmosphere (which maintains the above equilibrium activity) ceases and its activity begins to drop. From the known half-life (5730 years) of ¹⁴₆C, and the measured activity, the age of the specimen can be approximately estimated. This is the principle of ¹⁴₆C dating
-
-   used in archaeology. Suppose a specimen from Mohenjodaro gives an activity of 9 decays per minute per gram of carbon. Estimate the approximate age of the Indus-Valley civilisation.
-
-**13.9** Obtain the amount of ⁶⁰₂₇Co necessary to provide a radioactive source of 8.0 mCi strength. The half-life of ⁶⁰₂₇Co is 5.3 years.
-
-**13.10** The half-life of ⁹⁰₃₈Sr is 28 years. What is the disintegration rate of 15 mg of this isotope?
-
-**13.11** Obtain approximately the ratio of the nuclear radii of the gold isotope ¹⁹⁷₇₉Au and the silver isotope ¹⁰⁷₄₇Ag.
-
-**13.12** Find the Q-value and the kinetic energy of the emitted α-particle in the α-decay of
-
-   (a) ²²⁶₈₈Ra and
-
-   (b) ²²⁰₈₆Rn. Given m (²²⁶₈₈Ra) = 226.02540 u, m (²²²₈₆Rn) = 222.01750 u, m (²²⁰₈₆Rn) = 220.01137 u, m (²¹⁶₈₄Po) = 216.00189 u.
-
-**13.13** The radionuclide ¹¹C decays according to
-
-   ${}^{11}_{6}\mathrm{C} \rightarrow {}^{11}_{5}\mathrm{B} + e^{+} + \nu : \quad T_{1/2} = 20.3 \text{ min}$
+$$
+{}^{11}_{6}\mathrm{C} \rightarrow {}^{11}_{5}\mathrm{B} + e^{+} + \nu : \quad T_{1/2} = 20.3 \text{ min}
+$$
 
 - The maximum energy of the emitted positron is 0.960 MeV. Given the mass values: *m* (¹¹₆C) = 11.011434 u and *m* (¹¹₆B) = 11.009305 u, calculate *Q* and compare it with the maximum energy of the positron emitted.
 - **13.14** The nucleus ²³₁₀Ne decays by β⁻ emission. Write down the β-decay equation and determine the maximum kinetic energy of the electrons emitted. Given that: *m* (²³₁₀Ne) = 22.994466 u *m* (²³₁₁Na) = 22.989770 u.
@@ -701,7 +688,7 @@ $$
 
 - where the masses refer to the respective nuclei. Determine from the given data the *Q*-value of the following reactions and state whether the reactions are exothermic or endothermic.
 - (i) ¹₁H+³₁H →²₁H+²₁H
-- (ii) ¹²₆C+¹²₆C →²⁰₁₀Ne+⁴₂He Atomic masses are given to be m (²₁H) = 2.014102 u m (³₁H) = 3.016049 u m (¹²₆C) = <sup>12</sup>.000000 u *m* (²⁰₁₀Ne) = 19.992439 u
+- (ii) ¹²₆C+¹²₆C →²⁰₁₀Ne+⁴₂He Atomic masses are given to be *m* (²₁H) = 2.014102 u *m* (³₁H) = 3.016049 u *m* (¹²₆C) = 12.000000 u *m* (²⁰₁₀Ne) = 19.992439 u
 - **13.16** Suppose, we think of fission of a ⁵⁶₂₆Fe nucleus into two equal fragments, ²⁸₁₃Al. Is the fission energetically possible? Argue by working out *Q* of the process. Given *m* (⁵⁶₂₆Fe) = 55.93494 u and *m* (²⁸₁₃Al) = 27.98191 u.
 - **13.17** The fission properties of ²³⁹₉₄Pu are very similar to those of ²³⁵₉₂U. The average energy released per fission is 180 MeV. How much energy,
 
@@ -713,45 +700,44 @@ $$
 {}_{1}^{2}\mathrm{H}+{}_{1}^{2}\mathrm{H} \rightarrow {}_{2}^{3}\mathrm{He}+\mathrm{n}+3.27\ \mathrm{MeV}
 $$
 
-**13.20** Calculate the height of the potential barrier for a head on collision of two deuterons. (Hint: The height of the potential barrier is given by the Coulomb repulsion between the two deuterons when they just touch each other. Assume that they can be taken as hard spheres of radius 2.0 fm.)
+- **13.20** Calculate the height of the potential barrier for a head on collision of two deuterons. (Hint: The height of the potential barrier is given by the Coulomb repulsion between the two deuterons when they just touch each other. Assume that they can be taken as hard spheres of radius 2.0 fm.)
+- **13.21** From the relation *R* = *R*₀*A*¹/³, where *R*₀ is a constant and *A* is the mass number of a nucleus, show that the nuclear matter density is nearly constant (i.e. independent of *A*).
+- **13.22** For the β⁺ (positron) emission from a nucleus, there is another competing process known as electron capture (electron from an inner orbit, say, the K–shell, is captured by the nucleus and a neutrino is emitted).
 
-**13.21** From the relation *R* = *R*₀*A*¹/³, where *R*₀ is a constant and *A* is the mass number of a nucleus, show that the nuclear matter density is nearly constant (i.e. independent of *A*).
+$$
+e^{+} + {}_{Z}^{A}X \to {}_{Z-1}^{A}Y + \nu
+$$
 
-**13.22** For the β⁺ (positron) emission from a nucleus, there is another competing process known as electron capture (electron from an inner orbit, say, the K–shell, is captured by the nucleus and a neutrino is emitted).
-
-   $e^+ + _Z^AX \to _Z-1^AY + \nu$
-
-   Show that if β⁺ emission is energetically allowed, electron capture is necessarily allowed but not vice–versa.
+Show that if β⁺ emission is energetically allowed, electron capture is necessarily allowed but not vice–versa.
 
 ### ADDITIONAL EXERCISES
 
-**13.23** In a periodic table the average atomic mass of magnesium is given as <sup>24</sup>.312 u. The average value is based on their relative natural abundance on earth. The three isotopes and their masses are ²⁴₁₂Mg (23.98504u), ²⁵₁₂Mg (24.98584u) and ²⁶₁₂Mg (<sup>25</sup>.98259u). The natural abundance of ²⁴₁₂Mg is 78.99% by mass. Calculate the abundances of other two isotopes.
+- **13.23** In a periodic table the average atomic mass of magnesium is given as 24.312 u. The average value is based on their relative natural abundance on earth. The three isotopes and their masses are ²⁴₁₂Mg (23.98504u), ²⁵₁₂Mg (24.98584u) and ²⁶₁₂Mg (25.98259u). The natural abundance of ²⁴₁₂Mg is 78.99% by mass. Calculate the abundances of other two isotopes.
+- **13.24** The neutron separation energy is defined as the energy required to remove a neutron from the nucleus. Obtain the neutron separation energies of the nuclei ⁴¹₂₀Ca and ²⁷₁₃Al from the following data: *m*(⁴⁰₂₀Ca) = 39.962591 u *m*(⁴¹₂₀Ca) = 40.962278 u *m*(²⁶₁₃Al) = 25.986895 u *m*(²⁷₁₃Al) = 26.981541 u
+- **13.25** A source contains two phosphorous radio nuclides ³²₁₅P (*T*₁/₂ = 14.3d) and ³³₁₅P (*T*₁/₂ = 25.3d). Initially, 10% of the decays come from ³³₁₅P. How long one must wait until 90% do so?
+- **13.26** Under certain circumstances, a nucleus can decay by emitting a particle more massive than an α-particle. Consider the following decay processes:
 
-**13.24** The neutron separation energy is defined as the energy required to remove a neutron fro*m* the nucleus. Obtain the neutron separation energies of the nuclei ⁴¹₂₀Ca and ²⁷₁₃Al from the following data: m(⁴⁰₂₀Ca) = 39.962591 u m(⁴¹₂₀Ca) = <sup>40</sup>.962278 u *m*(²⁶₁₃Al) = 25.986895 u *m*(²⁷₁₃Al) = <sup>26</sup>.981541 u
-
-**13.25** A source contains two phosphorous radio nuclides ³²₁₅P (*T*₁/₂ = 14.3d) and ³³₁₅P (*T*₁/₂ = 25.3d). Initially, 10% of the decays come from ³³₁₅P. How long one must wait until 90% do so?
-
-**13.26** Under certain circumstances, a nucleus can decay by emitting a particle more massive than an α-particle. Consider the following decay processes:
-
-   ²²³₈₈Ra → ²⁰⁹₈₂Pb + ¹⁴₆C
+$$
+{}^{223}_{88}\mathrm{Ra} \rightarrow {}^{209}_{82}\mathrm{Pb} + {}^{14}_{6}\mathrm{C}
+$$
 
 $$
 {}^{223}_{88}\mathrm{Ra} \rightarrow {}^{219}_{86}\mathrm{Rn} + {}^{4}_{2}\mathrm{He}
 $$
 
 - Calculate the *Q*-values for these decays and determine that both are energetically allowed.
-- **13.27** Consider the fission of ²³⁸₉₂U by fast neutrons. In one fission event, no neutrons are emitted and the final end products, after the beta decay of the primary fragments, are ¹⁴⁰₅₈Ce and ⁹⁹₄₄Ru. Calculate Q for this fission process. The relevant atomic and particle masses are m( ²³⁸₉₂U ) =<sup>238</sup>.05079 u *m*( ¹⁴⁰₅₈Ce ) =139.90543 u *m*( ⁹⁹₄₄Ru ) = 98.90594 u
+- **13.27** Consider the fission of ²³⁸₉₂U by fast neutrons. In one fission event, no neutrons are emitted and the final end products, after the beta decay of the primary fragments, are ¹⁴⁰₅₈Ce and ⁹⁹₄₄Ru. Calculate Q for this fission process. The relevant atomic and particle masses are *m*( ²³⁸₉₂U ) =238.05079 u *m*( ¹⁴⁰₅₈Ce ) =139.90543 u *m*( ⁹⁹₄₄Ru ) = 98.90594 u
 - **13.28** Consider the D–T reaction (deuterium–tritium fusion)
 
 $$
 {}_{1}^{2}\mathrm{H} + {}_{1}^{3}\mathrm{H} \rightarrow {}_{2}^{4}\mathrm{He} + \mathrm{n}
 $$
 
-- (a) Calculate the energy released in MeV in this reaction from the data: *m*( ²₁H )=<sup>2</sup>.014102 u *m*( ³₁H ) =<sup>3</sup>.016049 u
-- (b) Consider the radius of both deuterium and tritium to be approximately 2.0 fm. What is the kinetic energy needed to overcome the coulomb repulsion between the two nuclei? To what temperature must the gas be heated to initiate the reaction? (Hint: Kinetic energy required for one fusion event =average thermal kinetic energy available with the interacting particles = 2(3*kT*/2); *k* = Boltzman’s constant, *T* = absolute temperature.)
+- (a) Calculate the energy released in MeV in this reaction from the data: *m*( ²₁H )=2.014102 u m( ³₁H ) =3.016049 u
+- (b) Consider the radius of both deuterium and tritium to be approximately 2.0 fm. What is the kinetic energy needed to overcome the coulomb repulsion between the two nuclei? To what temperature must the gas be heated to initiate the reaction? (Hint: Kinetic energy required for one fusion event =average thermal kinetic energy available with the interacting particles = <sup>2</sup>(<sup>3</sup>*kT*/2); *k* = Boltzman’s constant, *T* = absolute temperature.)
 - **13.29** Obtain the maximum kinetic energy of β-particles, and the radiation frequencies of γ decays in the decay scheme shown in Fig. 13.6. You are given that *m*(¹⁹⁸Au) = 197.968233 u *m*(¹⁹⁸Hg) =197.966760 u
 
-![FIGURE13.6](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch13/p465_fig01_13112026.png)
+![FIGURE13.6](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch13/p465_fig01-3bdd0037_08122026_b630c559.png)
 
 **FIGURE13.6**
 

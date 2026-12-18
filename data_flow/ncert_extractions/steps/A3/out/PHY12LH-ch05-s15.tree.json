@@ -1,0 +1,12 @@
+{
+  "passages": [
+    [1, 2, 3],
+    [4, 5],
+    [6, 7, 8, 9],
+    [10, 11, 12, 13, 14],
+    [15],
+    [16],
+    [17, 18]
+  ],
+  "note": "Blocks 2, 15, 17 and 18 each hold several numbered points in one block, so they cannot be cut finer by block number. Block 17 ends mid-sentence and block 18 continues it, so they are one passage. Block 16 (table) has empty text in the input. Blocks 17-18 restart numbering at 1 and look like a separate list of points to ponder with no heading block of its own in this section."
+}

@@ -1,0 +1,102 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "table",
+      "needs_special": true,
+      "bbox": [130, 282, 1455, 676],
+      "text": "",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "उदाहरण 5.2 चित्र 5.4 में O बिंदु पर रखी गई एक छोटी चुंबकीय सुई P दिखाई गई है। तीर इसके चुंबकीय आघूर्ण की दिशा दर्शाता है। अन्य तीर, दूसरी समरूप चुंबकीय सुई Q की विभिन्न स्थितियों (एवं चुंबकीय आघूर्ण के दिक्विन्यासों) को प्रदर्शित करते हैं।",
+      "bold_terms": ["उदाहरण 5.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "list",
+      "text": "(a) किस विन्यास में यह निकाय संतुलन में नहीं होगा?\n(b) किस विन्यास में निकाय (i) स्थायी (ii) अस्थायी संतुलन में होंगे?\n(c) दिखाए गए सभी विन्यासों में किसमें न्यूनतम स्थितिज ऊर्जा है?",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [732, 934, 1142, 1338],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "चित्र 5.4"
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "हल\nकिसी विन्यास की स्थितिज ऊर्जा, एक चुंबकीय द्विध्रुव (माना Q) की, दूसरे चुंबकीय द्विध्रुव (माना P) के चुंबकीय क्षेत्र के कारण उत्पन्न स्थितिज ऊर्जा है। आप समीकरण (5.4) एवं (5.5) द्वारा व्यक्त निम्नलिखित परिणाम प्रयोग में ला सकते हैं—",
+      "bold_terms": ["हल"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [476, 1546, 932, 1618],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [476, 1622, 804, 1694],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "जहाँ mP द्विध्रुव P का चुंबकीय आघूर्ण है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "संतुलन तब स्थायी होगा जब mQ एवं BP एक-दूसरे के समांतर होंगी और संतुलन अस्थायी तब होगा जब वे प्रतिसमांतर होंगी।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "उदाहरणार्थ, विन्यास Q₃ में, जिसके लिए Q द्विध्रुव P के लंब समद्विभाजक के अनुदिश है, Q का चुंबकीय आघूर्ण, स्थिति 3 में, चुंबकीय क्षेत्र के समांतर है, अत: Q₃ स्थायी है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "इस प्रकार,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "list",
+      "text": "(a) PQ₁ एवं PQ₂\n(b) (i) PQ₃, PQ₆ (स्थायी); (ii) PQ₅, PQ₄ (अस्थायी)\n(c) PQ₆",
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "140",
+    "Reprint 2026-27"
+  ],
+  "note": "Table bbox (n=1) includes its printed title bar 'सारणी 5.1 द्विध्रुवों की सादृश्यता'. Equation bboxes n=7 and n=8 include the printed remarks (लंब समद्विभाजक पर) and (अक्ष पर). In n=9 and n=10, mP, mQ and BP print as bold vectors m, m, B with subscript capitals P, Q, P, which have no Unicode subscript form. The vertical side tab of the example box (repeating its label 'उदाहरण 5.2') was left out as decoration; it is not listed as removed because the same label opens n=2. n=11 is printed without a closing danda. O, P and Q print upright, not italic."
+}

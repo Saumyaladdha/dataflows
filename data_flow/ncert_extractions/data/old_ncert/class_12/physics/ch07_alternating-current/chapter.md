@@ -4,6 +4,8 @@
 
 *Printed pages 234–268*
 
+## Chapter Seven
+
 ## 7.1 Introduction
 
 We have so far considered direct current (dc) sources and circuits with dc sources. These currents do not change direction with time. But voltages and currents that vary with time are very common. The electric mains supply in our homes and offices is a voltage that varies like a sine function with time. Such a voltage is called *alternating voltage* (ac voltage) and the current driven by it in a circuit is called the *alternating current* (ac current)*****. Today, most of the electrical devices we use require ac voltage. This is mainly because most of the electrical energy sold by power companies is transmitted and distributed as alternating current. The main reason for preferring use of ac voltage over dc voltage is that ac voltages can be easily and efficiently converted from one voltage to the other by means of transformers. Further, electrical energy can also be transmitted economically over long distances. AC circuits exhibit characteristics which are exploited in many devices of daily use. For example, whenever we tune our radio to a favourite station, we are taking advantage of a special property of ac circuits – one of many that you will study in this chapter.
@@ -14,19 +16,21 @@ We have so far considered direct current (dc) sources and circuits with dc sourc
 
 Figure 7.1 shows a resistor connected to a source ε of ac voltage. The symbol for an ac source in a circuit diagram is ∿. We consider a source which produces sinusoidally varying potential difference across its terminals. Let this potential difference, also called ac voltage, be given by
 
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p234_fig01-5b452d41_07122026_e743184e.png)
+
 $$
 v = v_m \sin \omega t \tag{7.1}
 $$
 
 where vₘ is the amplitude of the oscillating potential difference and ω is its angular frequency.
 
-![FIGURE 7.1 AC voltage applied to a resistor.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p234_fig01_13112026.png)
+![FIGURE 7.1 AC voltage applied to a resistor.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p234_fig02-1046de8b_07122026_032c7f68.png)
 
 **FIGURE 7.1** AC voltage applied to a resistor.
 
-NICOLA TESLA (1856 – 1943)
-
 **Nicola Tesla (1856 – 1943)** Serbian-American scientist, inventor and genius. He conceived the idea of the rotating magnetic field, which is the basis of practically all alternating current machinery, and which helped usher in the age of electric power. He also invented among other things the induction motor, the polyphase system of ac power, and the high frequency induction coil (the Tesla coil) used in radio and television sets and other electronic equipment. The SI unit of magnetic field is named in his honour.
+
+**NICOLA TESLA (1856 – 1943)**
 
 To find the value of current through the resistor, we apply Kirchhoff’s loop rule ∑*ε*(t) = 0 (refer to Section 3.13), to the circuit shown in Fig. 7.1 to get
 
@@ -35,7 +39,7 @@ v_m \sin \omega t = i R
 $$
 
 $$
-i = \frac{v_m}{R} \sin \omega t
+\text{or}\qquad i = \frac{v_m}{R} \sin \omega t
 $$
 
 Since *R* is a constant, we can write this equation as
@@ -46,7 +50,7 @@ $$
 
 where the current amplitude iₘ is given by
 
-![FIGURE 7.2 In a pure resistor, the voltage and current are in phase. The minima, zero and maxima occur at the same respective times.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p234_fig02_13112026.png)
+![FIGURE 7.2 In a pure resistor, the voltage and current are in phase. The minima, zero and maxima occur at the same respective times.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p234_fig03_07122026_9ba72cd0.png)
 
 **FIGURE 7.2** In a pure resistor, the voltage and current are in phase. The minima, zero and maxima occur at the same respective times.
 
@@ -58,7 +62,7 @@ Equation (7.3) is Ohm’s law, which for resistors, works equally well for both 
 
 We see that, like the applied voltage, the current varies sinusoidally and has corresponding positive and negative values during each cycle. Thus, the sum of the instantaneous current values over one complete cycle is zero, and the average current is zero. The fact that the average current is zero, however, does not mean that the average power consumed is zero and that there is no dissipation of electrical energy. As you know, Joule heating is given by *i*²*R* and depends on *i*² (which is always positive whether *i* is positive or negative) and not on *i*. Thus, there is Joule heating and dissipation of electrical energy when an ac current passes through a resistor.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p235_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p235_fig01-f6851e63_07122026_a1239964.png)
 
 The instantaneous power dissipated in the resistor is
 
@@ -98,18 +102,12 @@ To express ac power in the same form as dc power (*P* = *I*²*R*), a special val
 
 ![FIGURE 7.3 The rms current I is related to the peak current iₘ by I = iₘ/√2 = 0.707 iₘ.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p235_fig02-d912bc86_13112026.png)
 
-**FIGURE 7.3** The rms current *I* is related to the peak current iₘ by I = iₘ/√2 = 0.707 iₘ.
+**FIGURE 7.3** The rms current *I* is related to the peak current iₘ by *I =* iₘ/√2 = 0.707 iₘ.
 
-peak current *i<sub>m</sub>* by *I =* *<sub>m</sub>i* / 2 = 0.707 *i<sub>m</sub>*.
-
-$$
-\langle F(t) \rangle = \frac{1}{T} \int_{0}^{T} F(t) \, \mathrm{d}t
-$$
-
-**\*** The average value of a function *F* (*t*) over a period *T* is given by
+**\*** The average value of a function *F* (*t*) over a period *T* is given by $\langle F(t) \rangle = \dfrac{1}{T} \int_{0}^{T} F(t)\, \mathrm{d}t$
 
 $$
-< \cos 2\omega t > = \frac{1}{T}\int_{0}^{T} \cos 2\omega t \, dt = \frac{1}{T}\left[\frac{\sin 2\omega t}{2\omega}\right]_{0}^{T} = \frac{1}{2\omega T}\left[\sin 2\omega T - 0\right] = 0
+{\color{#00aeef}\text{**}}\;\; < \cos 2\omega t > = \frac{1}{T}\int_{0}^{T} \cos 2\omega t \, dt = \frac{1}{T}\left[\frac{\sin 2\omega t}{2\omega}\right]_{0}^{T} = \frac{1}{2\omega T}\left[\sin 2\omega T - 0\right] = 0
 $$
 
 It is defined by
@@ -160,6 +158,8 @@ $$
 
 - (b) The peak voltage of the source is
 
+ **Example 7.1**
+
 $$
 v_m = \sqrt{2}V = 311\,\text{V}
 $$
@@ -178,7 +178,7 @@ In the previous section, we learnt that the current through a resistor is in pha
 
 **FIGURE 7.4** (a) A phasor diagram for the circuit in Fig 7.1. (b) Graph of *v* and *i* versus ω*t*.
 
-The analysis of an ac circuit is facilitated by the use of a phasor diagram. A phasor***** is a vector which rotates about the origin with angular speed ω, as shown in Fig. 7.4. The vertical components of phasors **V** and **I** represent the sinusoidally varying quantities *v* and *i*. The magnitudes of phasors **V** and **I** represent the amplitudes or the peak values vₘ and iₘ of these oscillating quantities. Figure 7.4(a) shows the voltage and current phasors and their relationship at time t₁ for the case of an ac source connected to a resistor *i*.e., corresponding to the circui*t* shown in Fig. 7.1. The projection of voltage and curren*t* phasors on vertical axis, *i*.e., vₘ sinω *t* and iₘ sinω t, respectively represent the value of voltage and current at that instant. As they rotate with frequency ω, curves in Fig. 7.4(b) are generated.
+The analysis of an ac circuit is facilitated by the use of a phasor diagram. A phasor***** is a vector which rotates about the origin with angular speed ω, as shown in Fig. 7.4. The vertical components of phasors **V** and **I** represent the sinusoidally varying quantities *v* and *i*. The magnitudes of phasors **V** and **I** represent the amplitudes or the peak values vₘ and iₘ of these oscillating quantities. Figure 7.4(a) shows the voltage and current phasors and their relationship at time t₁ for the case of an ac source connected to a resistor *i*.e., corresponding to the circuit shown in Fig. 7.1. The projection of voltage and current phasors on vertical axis, i.e., vₘ sinω *t* and iₘ sinω *t*, respectively represent the value of voltage and current at that instant. As they rotate with frequency ω, curves in Fig. 7.4(b) are generated.
 
 From Fig. 7.4(a) we see that phasors **V** and **I** for the case of a resistor are in the same direction. This is so for all times. This means that the phase angle between the voltage and the current is zero.
 
@@ -194,9 +194,9 @@ $$
 v - L \frac{\mathrm{d}i}{\mathrm{d}t} = 0 \tag{7.10}
 $$
 
-where the second term is the self-induced Faraday emf in the inductor; and *L* is the self-inductance of
+where the second term is the self-induced Faraday emf in the inductor; and *L* is the self-inductance of the inductor. The negative sign follows from Lenz’s law (Chapter 6). Combining Eqs. (7.1) and (7.10), we have
 
-**\*** Though voltage and current in ac circuit are represented by phasors – rotating vectors, they are not vectors themselves. They are scalar quantities. It so happens that the amplitudes and phases of harmonically varying scalars combine mathematically in the same way as do the projections of rotating vectors of corresponding magnitudes and directions. The *rotating vectors* that *represent* harmonically varying scalar quantities are introduced only to provide us with a simple way of adding these quantities using a rule that we already know. the inductor. The negative sign follows from Lenz’s law (Chapter 6). Combining Eqs. (7.1) and (7.10), we have
+**\*** Though voltage and current in ac circuit are represented by phasors – rotating vectors, they are not vectors themselves. They are scalar quantities. It so happens that the amplitudes and phases of harmonically varying scalars combine mathematically in the same way as do the projections of rotating vectors of corresponding magnitudes and directions. The *rotating vectors* that *represent* harmonically varying scalar quantities are introduced only to provide us with a simple way of adding these quantities using a rule that we already know.
 
 $$
 \frac{\mathrm{d}i}{\mathrm{d}t} = \frac{v}{L} = \frac{v_m}{L} \sin \omega t \tag{7.11}
@@ -218,23 +218,19 @@ $$
 
 The integration constant has the dimension of current and is time-independent. Since the source has an emf which oscillates symmetrically about zero, the current it sustains also oscillates symmetrically about zero, so that no constant or time-independent component of the current exists. Therefore, the integration constant is zero.
 
+http://www.animations.physics.unsw.edu.au//jw/AC.html
+
 Using
 
 $$
--\cos(\omega t) = \sin\left(\omega t - \frac{\pi}{2}\right)
+-\cos(\omega t) = \sin\left(\omega t - \frac{\pi}{2}\right), \text{ we have}
 $$
 
 $$
 i = i_m \sin\left(\omega t - \frac{\pi}{2}\right) \tag{7.12}
 $$
 
-$$
-i_m = \frac{v_m}{\omega L}
-$$
-
-is the amplitude of the current. The quantity ω *L* is analogous to the resistance and is called *inductive reactance*, denoted by XL:
-
-where
+where $i_m = \dfrac{v_m}{\omega L}$ is the amplitude of the current. The quantity ω *L* is analogous to the resistance and is called *inductive reactance*, denoted by *X<sub>L</sub>*:
 
 $$
 X_L = \omega L \tag{7.13}
@@ -251,7 +247,7 @@ The dimension of inductive reactance is the same as that of resistance and its S
 A comparison of Eqs. (7.1) and (7.12) for the source voltage and the current in an inductor shows that the current lags the voltage by π/2 or one-quarter (1/4) cycle. Figure 7.6 (a) shows the voltage and the current phasors in the present case at instant *t*₁. The current phasor **I** is π/2 behind the voltage phasor **V**. When rotated with frequency ω counter-clockwise, they generate the voltage and current given by Eqs. (7.1) and (7.12), respectively and as shown in Fig. 7.6(b).
 
 ![FIGURE 7.6 (a) A Phasor diagram for the circuit in Fig. 7.5.
-(b) Graph of v and i versus ωt.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p239_fig01_13112026.png)
+(b) Graph of v and i versus ωt.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p239_fig01-cd73a0a2_07122026_f46bf2cc.png)
 
 **FIGURE 7.6** (a) A Phasor diagram for the circuit in Fig. 7.5.
 (b) Graph of *v* and *i* versus ω*t*.
@@ -280,11 +276,9 @@ since the average of sin (2ω*t*) over a complete cycle is zero.
 
 Thus, the *average power supplied to an inductor over one complete cycle is zero*.
 
+Figure 7.7 explains it in detail.
+
 **Example 7.2** A pure inductor of 25.0 mH is connected to a source of 220 V. Find the inductive reactance and rms current in the circuit if the frequency of the source is 50 Hz. **Solution** The inductive reactance,
-
-![Figure 7.7 explains it in detail.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p239_fig02-2f95baac_13112026.png)
-
-**Figure 7.7** explains it in detail.
 
 $$
 X_L = 2 \pi \nu L = 2 \times 3.14 \times 50 \times 25 \times 10^{-3} \, \Omega \\ = 7.85 \Omega
@@ -326,7 +320,7 @@ Figure 7.8 shows an ac source ε generating ac voltage *v* = vₘ sin ωt connec
 
 When a capacitor is connected to a voltage source in a dc circuit, current will flow for the short time required to charge the capacitor. As charge accumulates on the capacitor plates, the voltage across them increases, opposing the current. That is, a capacitor in a dc circuit will limit or oppose the current as it charges. When the capacitor is fully charged, the current in the circuit falls to zero.
 
-![FIGURE 7.8 An ac source connected to a capacitor.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p241_fig01_13112026.png)
+![FIGURE 7.8 An ac source connected to a capacitor.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p241_fig01-7da23a2c_07122026_144351f9.png)
 
 **FIGURE 7.8** An ac source connected to a capacitor.
 
@@ -352,11 +346,7 @@ $$
 i = \frac{\mathrm{d}}{\mathrm{d}t}\left(v_m C \sin \omega t\right) = \omega C v_m \cos(\omega t)
 $$
 
-$$
-\cos(\omega t) = \sin\left(\omega t + \frac{\pi}{2}\right)
-$$
-
-Using the relation, , we have
+Using the relation, $\cos(\omega t) = \sin\left(\omega t + \dfrac{\pi}{2}\right)$, we have
 
 $$
 i = i_m \sin\left( \omega t + \frac{\pi}{2} \right) \tag{7.16}
@@ -404,7 +394,11 @@ since <sin (2ω*t*)> = 0 over a complete cycle. Figure 7.10 explains it in detai
 
 **Example 7.3** A lamp is connected in series with a capacitor. Predict your observations for dc and ac connections. What happens in each case if the capacitance of the capacitor is reduced? **Solution** When a dc source is connected to a capacitor, the capacitor gets charged and after charging no current flows in the circuit and the lamp will not glow. There will be no change even if *C* is reduced. With ac source, the capacitor offers capacitative reactance (1/ω*C*) and the current flows in the circuit. Consequently, the lamp will shine. Reducing *C* will increase reactance and the lamp will shine less brightly than before.
 
+ **Example 7.3**
+
 **Example 7.4** A 15.0 µF capacitor is connected to a 220 V, 50 Hz source. Find the capacitive reactance and the current (rms and peak) in the circuit. If the frequency is doubled, what happens to the capacitive reactance and the current? **Solution** The capacitive reactance is
+
+ **Example 7.4**
 
 $$
 X_C = \frac{1}{2 \pi \nu C} = \frac{1}{2\pi (50 \mathrm{Hz})(15.0 \times 10^{-6} \mathrm{F})} = 212 \, \Omega
@@ -444,17 +438,21 @@ $$
 i_m = \sqrt{2}I = (1.41)(1.04\ A) = 1.47A
 $$
 
+ **Example 7.4**
+
 This current oscillates between +1.47A and –1.47 A, and is ahead of the voltage by π/2. If the frequency is doubled, the capacitive reactance is halved and consequently, the current is doubled.
 
 **Example 7.5** A light bulb and an open coil inductor are connected to an ac source through a key as shown in Fig. 7.11.
 
-![FIGURE 7.11](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p244_fig01_13112026.png)
+![FIGURE 7.11](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p244_fig01-f04c8c52_07122026_088f8592.png)
 
 **FIGURE 7.11**
 
 The switch is closed and after sometime, an iron rod is inserted into the interior of the inductor. The glow of the light bulb (a) increases; (b) decreases; (c) is unchanged, as the iron rod is inserted. Give your answer with reasons.
 
 **Solution** As the iron rod is inserted, the magnetic field inside the coil magnetizes the iron increasing the magnetic field inside it. Hence, the inductance of the coil increases. Consequently, the inductive reactance of the coil increases. As a result, a larger fraction of the applied ac voltage appears across the inductor, leaving less voltage across the bulb. Therefore, the glow of the light bulb decreases.
+
+ **Example 7.5**
 
 ## 7.6 AC Voltage Applied to a Series LCR Circuit
 
@@ -519,7 +517,7 @@ v_m^2 = (i_m R)^2 + (i_m X_C - i_m X_L)^2 \\ = i_m^2 \left[ R^2 + (X_C - X_L)^2 
 $$
 
 $$
-i_m = \frac{v_m}{\sqrt{R^2 + (X_C - X_L)^2}} \tag{7.25}
+\text{or,}\qquad i_m = \frac{v_m}{\sqrt{R^2 + (X_C - X_L)^2}} \tag{7.25}
 $$
 
 By analogy to the resistance in a circuit, we introduce the *impedance Z* in an ac circuit:
@@ -562,7 +560,7 @@ Thus, we have obtained the amplitude and phase of current for an *LCR* series ci
 (b) Graphs of v and i versus ω t for a series LCR circuit where XC > XL.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p246_fig02_13112026.png)
 
 **FIGURE 7.15** (a) Phasor diagram of **V** and **I**.
-(b) Graphs of *v* and *i* versus ω *t* for a series *LCR* circuit where XC > XL.
+(b) Graphs of *v* and *i* versus ω *t* for a series *LCR* circuit where *X<sub>C</sub>* > *X<sub>L</sub>*.
 
 ### 7.6.2 Analytical solution
 
@@ -657,7 +655,7 @@ $$
 
 At resonant frequency, the current amplitude is maximum; iₘ = vₘ/R.
 
-Figure 7.16 shows the variation of iₘ with ω in a RLC series circuit with L = 1.00 mH, C = 1.00 nF for two values of R: (*i*) R = 100 Ω and (ii) R = 200 Ω. For the source applied vₘ = 100 V. ω₀ for this case is 1/√L*C* = 1.00×10⁶ rad/s.
+Figure 7.16 shows the variation of iₘ with ω in a RLC series circuit with L = 1.00 mH, C = 1.00 nF for two values of R: (*i*) *R* = 100 Ω and (ii) *R* = 200 Ω. For the source applied vₘ = 100 V. ω₀ for this case is 1/√LC = 1.00×10⁶ rad/s.
 
 ![FIGURE 7.16 Variation of iₘ with ω for two cases: (i) R = 100 Ω, (ii) R = 200 Ω, L = 1.00 mH.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p248_fig01_13112026.png)
 
@@ -687,7 +685,9 @@ $$
 \omega_1 = \omega_0 + \Delta\omega \\ \omega_2 = \omega_0 - \Delta\omega
 $$
 
-The difference ω₁ – ω₂ = 2∆ω is often called the *bandwidth* of the circuit. The quantity (ω₀ / 2∆ω) is regarded as a measure of the sharpness of resonance. The smaller the ∆ω, the sharper or narrower is the resonance. To get an expression for ∆ω, we note that the current amplitude iₘ is (1/√2)iₘᵐᵃˣ for ω₁ = ω₀ + ∆ω. Therefore,
+The difference ω₁ – ω₂ = 2∆ω is often called the *bandwidth* of the circuit. The quantity (ω₀ / 2∆ω) is regarded as a measure of the sharpness of resonance. The smaller the ∆ω, the sharper or narrower is the resonance. To get an expression for ∆ω, we note that the current amplitude iₘ is
+
+(1/√2)iₘᵐᵃˣ for ω₁ = ω₀ + ∆ω. Therefore,
 
 $$
 \text{at } \omega_1, \quad i_m = \frac{v_m}{\sqrt{R^2 + \left(\omega_1 L - \frac{1}{\omega_1 C}\right)^2}} = \frac{i_m^{\max}}{\sqrt{2}} = \frac{v_m}{R\sqrt{2}}
@@ -698,7 +698,11 @@ $$
 $$
 
 $$
-R^2 + \left( \omega_1 L - \frac{1}{\omega_1 C} \right)^2 = 2R^2
+\text{or}\qquad R^2 + \left( \omega_1 L - \frac{1}{\omega_1 C} \right)^2 = 2R^2
+$$
+
+$$
+\omega_1 L - \frac{1}{\omega_1 C} = R
 $$
 
 which may be written as,
@@ -717,7 +721,7 @@ $$
 \omega_0 L\left(1+\frac{\Delta\omega}{\omega_0}\right)-\frac{\omega_0 L}{\left(1+\frac{\Delta\omega}{\omega_0}\right)}=R
 $$
 
-We can approximate (1 + Δω/ω₀)⁻¹ as (1 <sup>−</sup> Δ*ω*/ω₀) since Δω/ω₀ <<<sup>1</sup>. Therefore,
+We can approximate (1 + Δω/ω₀)⁻¹ as (1 <sup>−</sup> Δω/*ω*₀) since Δω/ω₀ <<<sup>1</sup>. Therefore,
 
 $$
 \omega_0 L\left(1+\frac{\Delta\omega}{\omega_0}\right)-\omega_0 L\left(1-\frac{\Delta\omega}{\omega_0}\right)=R
@@ -821,7 +825,9 @@ So, the average power dissipated depends not only on the voltage and current but
 
  **Example 7.7**
 
-**Example 7.7** (a) For circuits used for transporting electric power, a low power factor implies large power loss in transmission. Explain. (b) Power factor can often be improved by the use of a capacitor of appropriate capacitance in the circuit. Explain. **Solution** (a) We know that *P* = *I V* cosφ where cosφ is the power factor. To supply a given power at a given voltage, if cosφ is small, we have to increase current accordingly. But this will lead to large power loss (*I*²*R*) in transmission.
+**Example 7.7** (a) For circuits used for transporting electric power, a low power factor implies large power loss in transmission. Explain. (b) Power factor can often be improved by the use of a capacitor of appropriate capacitance in the circuit. Explain.
+
+**Solution** (a) We know that *P* = *I V* cosφ where cosφ is the power factor. To supply a given power at a given voltage, if cosφ is small, we have to increase current accordingly. But this will lead to large power loss (*I*²*R*) in transmission.
 
 (b)Suppose in a circuit, current *I* lags the voltage by an angle φ. Then power factor cosφ =*R/Z*.
 
@@ -849,21 +855,15 @@ $$
 = \frac{1}{2 \times 3.14 \times 50 \times 796 \times 10^{-6}} = 4 \Omega
 $$
 
+Therefore,
+
 $$
 Z = \sqrt{R^2 + (X_L - X_C)^2} = \sqrt{3^2 + (8-4)^2} \\ = 5\ \Omega
 $$
 
 $$
-\phi = \tan^{-1} \frac{X_C - X_L}{R}
+\text{(b) Phase difference, } \phi = \tan^{-1} \frac{X_C - X_L}{R} \\ = \tan^{-1} \left( \frac{4 - 8}{3} \right) = -53.1^{\circ}
 $$
-
-(b) Phase difference,
-
-$$
-= \tan^{-1} \left( \frac{4 - 8}{3} \right) = -53.1^{\circ}
-$$
-
-53 1. °
 
 Since φ is negative, the current in the circuit lags the voltage across the source.
 
@@ -931,7 +931,7 @@ We know that a capacitor and an inductor can store electrical and magnetic energ
 
 **FIGURE 7.18** At the instant shown, the current is increasing; so the polarity of induced emf in the inductor is as shown.
 
-Le*t* a capacitor be charged qₘ (at t = 0) and connected to an inductor as shown in Fig. 7.18.
+Let a capacitor be charged qₘ (at *t* = 0) and connected to an inductor as shown in Fig. 7.18.
 
 The moment the circuit is completed, the charge on the capacitor starts decreasing, giving rise to current in the circuit. Let *q* and *i* be the charge and current in the circuit at time *t*. Since d*i*/d*t* is positive, the induced emf in *L* will have polarity as shown, i.e., *v<sub>b</sub>* < *v<sub>a</sub>*. According to Kirchhoff’s loop rule,
 
@@ -945,7 +945,7 @@ $$
 \frac{\mathrm{d}^2 q}{\mathrm{d}t^2} + \frac{1}{LC} q = 0 \tag{7.40}
 $$
 
-This equation has the form d²*x*/d*t*² + ω₀²x = 0 for a simple harmonic oscillator. The charge on the capacitor, therefore, oscillates with a natural frequency
+This equation has the form d²x/dt² + ω₀²x = 0 for a simple harmonic oscillator. The charge on the capacitor, therefore, oscillates with a natural frequency
 
 $$
 \omega_0 = \frac{1}{\sqrt{LC}} \tag{7.41}
@@ -957,7 +957,7 @@ $$
 q = q_m \cos\left(\omega_0 t + \phi\right) \tag{7.42}
 $$
 
-where qₘ is the maximum value of *q* and φ is a phase constant. Since *q* = qₘ a*t* t = 0, we have cos φ =1 or φ = 0. Therefore, in the present case,
+where qₘ is the maximum value of *q* and φ is a phase constant. Since *q* = qₘ at *t* = 0, we have cos φ =1 or φ = 0. Therefore, in the present case,
 
 $$
 q = q_m \cos(\omega_0 t) \tag{7.43}
@@ -983,7 +983,7 @@ $$
 
 **FIGURE 7.19** The oscillations in an *LC* circuit are analogous to the oscillation of a block at the end of a spring. The figure depicts one-half of a cycle.
 
-At *t* = 0, the switch is closed and the capacitor starts to discharge [Fig. 7.19(b)]. As the current increases, it sets up a magnetic field in the inductor and thereby, some energy gets stored in the inductor in the form of magnetic energy: *U<sub>B</sub>* = (1/2) *Li*². As the curren*t* reaches its maximum value iₘ, (at t = *T*/4) as in Fig. 7.19(c), all the energy is stored in the magnetic field: *U<sub>B</sub>* = (1/2) *Li*ₘ². You can easily check that the maximu*<sub>m</sub>* electrical energy equals the maximum magnetic energy. The capacitor now has no charge and hence no energy. The current now starts charging the capacitor, as in Fig. 7.19(d). This process continues till the capacitor is fully charged (at *t* = *T*/2) [Fig. 7.19(e)]. But it is charged with a polarity opposite to its initial state in Fig. 7.19(a). The whole process just described will now repeat itself till the system reverts to its original state. Thus, the energy in the system oscillates between the capacitor and the inductor.
+At *t* = 0, the switch is closed and the capacitor starts to discharge [Fig. 7.19(b)]. As the current increases, it sets up a magnetic field in the inductor and thereby, some energy gets stored in the inductor in the form of magnetic energy: *U<sub>B</sub>* = (1/2) *Li*². As the current reaches its maximum value iₘ, (at *t* = *T*/4) as in Fig. 7.19(c), all the energy is stored in the magnetic field: *U<sub>B</sub>* = (1/2) *Li*ₘ². You can easily check that the maximum electrical energy equals the maximum magnetic energy. The capacitor now has no charge and hence no energy. The current now starts charging the capacitor, as in Fig. 7.19(d). This process continues till the capacitor is fully charged (at *t* = *T*/2) [Fig. 7.19(e)]. But it is charged with a polarity opposite to its initial state in Fig. 7.19(a). The whole process just described will now repeat itself till the system reverts to its original state. Thus, the energy in the system oscillates between the capacitor and the inductor.
 
 The *LC* oscillation is similar to the mechanical oscillation of a block attached to a spring. The lower part of each figure in Fig. 7.19 depicts the corresponding stage of a mechanical system (a block attached to a spring). As noted earlier, for a block of a mass *m* oscillating with frequency ω₀, the equation is
 
@@ -991,7 +991,7 @@ $$
 \frac{d^{2}x}{dt^{2}} + \omega_{0}^{2} x = 0
 $$
 
-Here, ω₀ = √(k/m) , and k is the spring constant. So, *x* corresponds to q. In case of a mechanical system F = ma = m (dv/d*t*) = m (d²x/dt²). For an electrical system, ε = –L (di/dt) = –L (d²q/dt²). Comparing these two equations, we see that L is analogous to mass m: L is a measure of resistance to change in current. In case of LC circuit, ω₀ = 1/√LC and for mass on a spring, ω₀ = √(*k*/m) . So, 1/C is analogous to *k*. The constant k (=F/*x*) tells us the (external) force required to produce a unit displacement whereas 1/C (=V/*q*) tells us the potential difference required to store a unit charge. Table 7.1 gives the analogy between mechanical and electrical quantities.
+Here, ω₀ = √(k/m) , and k is the spring constant. So, *x* corresponds to q. In case of a mechanical system F = ma = m (dv/dt) = m (d²x/dt²). For an electrical system, ε = –L (di/dt) = –L (d²q/dt²). Comparing these two equations, we see that L is analogous to mass m: L is a measure of resistance to change in current. In case of LC circuit, ω₀ = 1/√LC and for mass on a spring, ω₀ = √(*k*/m) . So, 1/C is analogous to *k*. The constant k (=F/*x*) tells us the (external) force required to produce a unit displacement whereas 1/C (=V/*q*) tells us the potential difference required to store a unit charge. Table 7.1 gives the analogy between mechanical and electrical quantities.
 
 **Table 7.1 Analogies between mechanical and ELECTRICAL QUANTITIES**
 
@@ -1072,7 +1072,7 @@ For many purposes, it is necessary to change (or transform) an alternating volta
 
 A transformer consists of two sets of coils, insulated from each other. They are wound on a soft-iron core, either one on top of the other as in Fig. 7.20(a) or on separate limbs of the core as in Fig. 7.20(b). One of the coils called the *primary coil* has Nₚ turns. The other coil is called the *secondary coil*; it has Nₛ turns. Often the primary coil is the input coil and the secondary coil is the output coil of the transformer.
 
-![FIGURE 7.20 Two arrangements for winding of primary and secondary coil in a transformer: (a) two coils on top of each other, (b) two coils on separate limbs of the core.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch07/p260_fig01_13112026.png)
+![FIGURE 7.20 Two arrangements for winding of primary and secondary coil in a transformer: (a) two coils on top of each other, (b) two coils on separate limbs of the core.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch07/p260_fig01-afe25a78_07122026_f37fb053.png)
 
 **FIGURE 7.20** Two arrangements for winding of primary and secondary coil in a transformer: (a) two coils on top of each other, (b) two coils on separate limbs of the core.
 
@@ -1149,8 +1149,8 @@ The large scale transmission and distribution of electrical energy over long dis
 
 ## Summary
 
-1. An alternating voltage *v* = vₘ sin ω*t* applied to a resistor *R* drives a *current i* = iₘ sinωt in the resistor, iₘ = vₘ/*R*. The current is in phase with the applied voltage.
-2. For an alternating current i = iₘ sin ωt passing through a resistor R, the average power loss P (averaged over a cycle) due to joule heating is ( 1/2 )iₘ²R. To express it in the same for*m* as the dc power (P = I²*R*), a special value of current is used. It is called *root mean square* (rms) current and is donoted by *I*:
+1. An alternating voltage *v* = vₘ sin ω*t* applied to a resistor *R* drives a current *i* = iₘ sinωt in the resistor, iₘ = vₘ/*R*. The current is in phase with the applied voltage.
+2. For an alternating current *i* = iₘ sin ω*t* passing through a resistor *R*, the average power loss *P* (averaged over a cycle) due to joule heating is ( 1/2 )*i*ₘ²R. To express it in the same form as the dc power (*P* = *I*²R), a special value of current is used. It is called *root mean square* (rms) *current* and is donoted by *I*:
 
 $$
 I = \frac{i_m}{\sqrt{2}} = 0.707\, i_m
@@ -1162,16 +1162,20 @@ $$
 V = \frac{v_m}{\sqrt{2}} = 0.707\, v_m
 $$
 
-We have *P = IV = I*²*R* 3. An ac voltage *v* = vₘ sin ωt applied to a pure inductor L, drives a current in the inductor i = iₘ sin (ωt – π/2), where iₘ = vₘ/X<sub>L</sub>. X<sub>L</sub> = ωL is called inductive reactance. The current in the inductor lags the voltage by π/2. The average power supplied to an inductor over one complete cycle is zero. 4. An ac voltage *v* = vₘ sinωt applied to a capacitor drives a current in the capacitor: i = iₘ sin (ω*t* + π/2). Here,
+We have *P = IV = I*²*R*
+
+3. An ac voltage *v* = vₘ sin ω*t* applied to a pure inductor *L*, drives a current in the inductor *i = i*ₘ sin (ω*t* – π/2), where iₘ = vₘ/X*<sub>L</sub>*. X<sub>L</sub> = ω*L* is called *inductive reactance*. The current in the inductor lags the voltage by π/2. The average power supplied to an inductor over one complete cycle is zero.
+
+4. An ac voltage *v* = vₘ sinω*t* applied to a capacitor drives a current in the capacitor: *i = i*ₘ sin (ω*t* + π/2). Here,
+
+$i_m = \dfrac{v_m}{X_C},\; X_C = \dfrac{1}{\omega C}$ is called *capacitive reactance*.
+
+The current through the capacitor is π/2 ahead of the applied voltage. As in the case of inductor, the average power supplied to a capacitor over one complete cycle is zero.
+
+5. For a series *RLC* circuit driven by voltage *v = v*ₘ sin ω*t*, the current is given by *i = i*ₘ sin (ω*t* + φ)
 
 $$
-i_m = \frac{v_m}{X_C}, \; X_C = \frac{1}{\omega C}
-$$
-
-is called *capacitive reactance*. The current through the capacitor is π/2 ahead of the applied voltage. As in the case of inductor, the average power supplied to a capacitor over one complete cycle is zero. 5. For a series *RLC* circuit driven by voltage *v = v*ₘ sin ω*t*, the current is given by *i = i*ₘ sin (ω*t* + φ) where
-
-$$
-i_m = \frac{v_m}{\sqrt{R^2 + (X_C - X_L)^2}}
+\text{where}\qquad i_m = \frac{v_m}{\sqrt{R^2 + (X_C - X_L)^2}}
 $$
 
 $$
@@ -1227,7 +1231,14 @@ If the secondary coil has a greater number of turns than the primary, the voltag
 | Quality factor | $Q$ | Dimensionless |  | $Q = \frac{\omega_0 L}{R} = \frac{1}{\omega_0 C R}$ for a series $*RLC*$ circuit. |
 | Power factor |  | Dimensionless |  | $= \cos\phi$, $\phi$ is the phase difference between voltage applied and current in the circuit. |
 
-**POINTS TO PONDER** 1. When a value is given for ac voltage or current, it is ordinarily the rms value. The voltage across the terminals of an outlet in your room is normally 240 V. This refers to the *rms* value of the voltage. The amplitude of this voltage is vₘ = √2*V* = √2(240) = 340 V 2. The power rating of an element used in ac circuits refers to its average power rating. 3. The power consumed in an ac circuit is never negative. 4. Both alternating current and direct current are measured in amperes. But how is the ampere defined for an alternating current? It cannot be derived from the mutual attraction of two parallel wires carrying ac currents, as the dc ampere is derived. An ac current changes direction with the source frequency and the attractive force would average to zero. Thus, the ac ampere must be defined in terms of some property that is independent of the direction of the current. Joule heating is such a property, and there is one ampere of *rms* value of alternating current in a circuit if the current produces the same average heating effect as one ampere of dc current would produce under the same conditions.
+### POINTS TO PONDER
+
+1. When a value is given for ac voltage or current, it is ordinarily the rms value. The voltage across the terminals of an outlet in your room is normally 240 V. This refers to the *rms* value of the voltage. The amplitude of this voltage is vₘ = √2*V* = √2(240) = 340 V
+2. The power rating of an element used in ac circuits refers to its average power rating.
+3. The power consumed in an ac circuit is never negative.
+4. Both alternating current and direct current are measured in amperes. But how is the ampere defined for an alternating current? It cannot be derived from the mutual attraction of two parallel wires carrying ac currents, as the dc ampere is derived. An ac current changes direction
+
+with the source frequency and the attractive force would average to zero. Thus, the ac ampere must be defined in terms of some property that is independent of the direction of the current. Joule heating is such a property, and there is one ampere of *rms* value of alternating current in a circuit if the current produces the same average heating effect as one ampere of dc current would produce under the same conditions.
 
 5. In an ac circuit, while adding voltages across different elements, one should take care of their phases properly. For example, if *V<sub>R</sub>* and *V<sub>C</sub>* are voltages across *R* and *C*, respectively in an *RC* circuit, then the total voltage across *RC* combination is
 

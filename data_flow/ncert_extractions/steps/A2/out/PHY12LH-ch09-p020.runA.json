@@ -1,0 +1,24 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "इन दोनों समीकरणों की तुलना करने पर, हमें प्राप्त होगा", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [490, 336, 1456, 384], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "कुल विचलन δ दोनों फलकों पर विचलनों का योग है:", "bold_terms": [], "italic_terms": ["δ"]},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [490, 438, 775, 486], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "अर्थात,", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [572, 494, 1456, 536], "text": ""},
+    {"n": 7, "kind": "figure", "needs_special": true, "bbox": [635, 545, 1265, 1055], "text": ""},
+    {"n": 8, "kind": "figure_caption", "text": "चित्र 9.22 किसी त्रिभुजाकार प्रिज़्म के लिए आपतन कोण (i) तथा विचलन कोण (δ) के बीच एक ग्राफ़।", "bold_terms": ["चित्र 9.22"], "italic_terms": ["i", "δ"]},
+    {"n": 9, "kind": "paragraph", "text": "इस प्रकार विचलन कोण आपतन कोण पर निर्भर करता है। चित्र 9.22 में आपतन कोण तथा विचलन कोण के बीच ग्राफ़ दर्शाया गया है। आप यह देख सकते हैं कि व्यापक रूप से, केवल i = e को छोड़कर, प्रत्येक विचलन कोण δ के तदनुरूपी i के तथा इस प्रकार e के दो मान हैं। यह तथ्य समीकरण (9.35) में i तथा e की सममिति से अपेक्षित है, अर्थात, यदि i तथा e को आपस में बदल दिया जाए तो δ अपरिवर्तित रहता है। भौतिक रूप में यह इस तथ्य से संबंधित है कि चित्र 9.21 में प्रकाश किरण के पथ को वापस आरेखित करने पर वही विचलन कोण प्राप्त होता है। न्यूनतम विचलन Dₘ पर, प्रिज़्म के अंदर अपवर्तित किरण इसके आधार के समांतर हो जाती है। हमें प्राप्त होता है", "bold_terms": [], "italic_terms": ["i", "e", "δ", "Dₘ"]},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [490, 1548, 995, 1600], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "समीकरण (9.34) से हमें प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [490, 1670, 1456, 1755], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "इसी प्रकार समीकरण (9.35) से हमें प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [490, 1825, 1456, 1875], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "यदि प्रिज़्म के पदार्थ का अपवर्तनांक n₂₁ है तो", "bold_terms": [], "italic_terms": ["n"]},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [490, 1965, 1456, 2052], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["240", "भौतिकी", "Reprint 2026-27"],
+  "note": "Blocks 10, 12 and 14 are displayed formula lines with Hindi words printed between their parts (जिसका तात्पर्य है कि; अथवा; अथवा), deferred whole as equations. In block 9 the first δ prints italic and the second (बदल दिया जाए तो δ) prints upright."
+}

@@ -1,0 +1,13 @@
+{
+  "passages": [
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "note": "Blocks 3 and 4 are both kind 'table' and carry identical text (the paragraph introducing Table 8.1, not the table's rows), so they are kept together as one passage about Table 8.1. The duplicate text looks like an upstream problem."
+}

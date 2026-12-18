@@ -1,0 +1,147 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "सिरों के मध्य विभवांतर V है, तब दूसरी सिल्ली के सिरों के मध्य भी विभवांतर V होगा, क्योंकि दूसरी सिल्ली पहली के समान है और दोनों से समान धारा प्रवाहित हो रही है। स्पष्टतया संयोजन के सिरों के मध्य विभवांतर, दो पृथक सिल्लियों के मध्य विभवांतरों का योग है, अत: 2V के बराबर है। संयोजन से होकर प्रवाहित धारा I है तब समीकरण (3.3) से संयोजन का प्रतिरोध $R_{\\mathrm{C}}$",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["V", "I"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [710, 560, 1452, 638],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "चूँकि V/I = R, दोनों में से किसी एक सिल्ली का प्रतिरोध है। इस प्रकार चालक की लंबाई दोगुनी करने पर इसका प्रतिरोध दोगुना हो जाता है। तब व्यापक रूप से प्रतिरोध लंबाई के अनुक्रमानुपाती होता है",
+      "bold_terms": [],
+      "italic_terms": ["V", "I", "R"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [710, 776, 1452, 818],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [278, 343, 545, 734],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "box",
+      "text": "जॉर्ज साइमन ओम (1787–1854)\nजर्मन भौतिकविज्ञानी, म्यूनिख में प्रोफ़ेसर थे। ओम ने अपने नियम की खोज ऊष्मा-चालन से सदृश्य के आधार पर की— विद्युत क्षेत्र ताप-प्रवणता के तुल्य है और विद्युत धारा ऊष्मा-प्रवाह के।",
+      "bold_terms": ["जॉर्ज साइमन ओम (1787–1854)"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "इसके बाद इस सिल्ली को लंबाई में दो समान भागों में विभाजित करने की कल्पना कीजिए जिससे कि सिल्ली को लंबाई l की दो सर्वसम सिल्लियों जिनमें प्रत्येक का अनुप्रस्थ काट क्षेत्रफल A/2 है, के संयोजन जैसा समझा जा सके [चित्र 3.2 (c)]।",
+      "bold_terms": [],
+      "italic_terms": ["l", "A"]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "सिल्ली के सिरों के मध्य दिए गए विभवांतर V के लिए यदि पूरी सिल्ली से प्रवाहित होने वाली धारा I है तो स्पष्टता प्रत्येक आधी सिल्ली से प्रवाहित होने वाली धारा I/2 होगी। चूँकि आधी सिल्ली के सिरों के मध्य विभवांतर V है, अर्थात उतना ही है जितना कि पूरी सिल्ली के सिरों के मध्य विभवांतर है, इसलिए प्रत्येक आधी सिल्ली का प्रतिरोध R₁ इस प्रकार व्यक्त किया जा सकता है",
+      "bold_terms": [],
+      "italic_terms": ["V", "I", "R"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [492, 1228, 1452, 1308],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "इस प्रकार चालक की अनुप्रस्थ काट के क्षेत्रफल को आधा करने पर प्रतिरोध दोगुना हो जाता है। व्यापक रूप से तब प्रतिरोध R, अनुप्रस्थ काट क्षेत्रफल (A) के व्युत्क्रमानुपाती होता है, अर्थात",
+      "bold_terms": [],
+      "italic_terms": ["R", "A"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [492, 1408, 1452, 1486],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "समीकरण (3.5) और (3.7) के संयोजन से",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [492, 1548, 1452, 1628],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "अत:, किसी दिए गए चालक के लिए",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [492, 1692, 1452, 1772],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "यहाँ ρ एक आनुपातिकता स्थिरांक है जो चालक के पदार्थ की प्रकृति पर निर्भर करता है, इसके विस्तार पर नहीं। ρ को प्रतिरोधकता कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["ρ", "प्रतिरोधकता"]
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "समीकरण (3.9) का प्रयोग करने पर, ओम के नियम को इस प्रकार व्यक्त कर सकते हैं",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [492, 1918, 1452, 1998],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "विद्युत धारा प्रति एकांक क्षेत्र (धारा के अभिलंबवत ली गई) I/A धारा घनत्व कहलाता है और",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["I", "A", "धारा घनत्व"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "82",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "The biography panel (portrait n=5 and box n=6) stands in the left margin beside the main text; it is placed at the paragraph break after equation (3.5). The vertical blue side strip repeats the box title 'जॉर्ज साइमन ओम (1787–1854)' and is not given a second block. 'स्पष्टता' in n=8 is as printed. previous_page_last_block is null, but the page plainly starts mid-sentence."
+}

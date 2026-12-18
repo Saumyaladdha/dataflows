@@ -1,0 +1,117 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "नियम के समीकरण के दक्षिण पक्ष में पद q केवल S के भीतर के कुल आवेशों को निरूपित करता है।\n(iv) गाउस नियम के अनुप्रयोग के लिए चयन किए जाने वाले पृष्ठ को गाउसीय पृष्ठ कहते हैं। आप किसी भी गाउसीय पृष्ठ का चयन करके गाउस नियम लागू कर सकते हैं। तथापि, सावधान रहिए गाउसीय पृष्ठ को किसी भी विविक्त आवेश से नहीं गुजरना चाहिए। इसका कारण यह है कि विविक्त आवेशों के निकाय के कारण विद्युत क्षेत्र को किसी भी आवेश की अवस्थिति पर भलीभाँति परिभाषित नहीं किया गया है। (जैसे ही आप किसी आवेश के निकट जाते हैं, विद्युत क्षेत्र सभी मर्यादाओं से बाहर विकसित होता जाता है) परंतु गाउसीय पृष्ठ संतत आवेश वितरण से गुजर सकता है।\n(v) जब निकाय में कुछ सममिति होती है तो विद्युत क्षेत्र के परिकलन को अधिक आसान बनाने के लिए गाउस नियम प्राय: उपयोगी होता है। उचित गाउसीय पृष्ठ का चयन इसे सुविधाजनक बना देता है।\n(vi) अंत में, गाउस नियम कूलॉम नियम में अंतर्निहित दूरी पर व्युत्क्रम वर्ग निर्भरता पर आधारित है। गाउस नियम का कोई उल्लंघन व्युत्क्रम वर्ग नियम से विचलन को संकेत करेगा।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["q", "S", "जब निकाय में कुछ सममिति होती है"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "उदाहरण 1.10 चित्र 1.24 में विद्युत क्षेत्र अवयव $E_x = \\alpha x^{1/2}$, $E_y = E_z = 0$ है, जिसमें α = 800 N/C $\\mathrm{m}^{1/2}$ है। (a) घन से गुजरने वाला फ्लक्स, तथा (b) घन के भीतर आवेश परिकलित कीजिए। a = 0.1 m मानिए।",
+      "bold_terms": ["उदाहरण 1.10"],
+      "italic_terms": ["α", "a"]
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [345, 988, 930, 1372],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "चित्र 1.24"
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "हल",
+      "bold_terms": ["हल"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "(a) चूँकि विद्युत क्षेत्र का केवल x अवयव ही है, x दिशा के लंबवत फलकों के लिए, E तथा ∆S के बीच के कोण ± π/2 हैं। अत: फ्लक्स φ = E.∆S घन के केवल दो छायांकित फलकों को छोड़कर शेष सभी फलकों के लिए पृथक-पृथक रूप से शून्य है। अब, बाएँ फलक पर विद्युत क्षेत्र का परिमाण",
+      "bold_terms": [],
+      "italic_terms": ["x", "φ"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [222, 1594, 460, 1636],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "(चूँकि बाएँ फलक पर x = a)",
+      "bold_terms": [],
+      "italic_terms": ["x", "a"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "दाएँ फलक पर विद्युत क्षेत्र का परिमाण",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [222, 1708, 512, 1750],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "(चूँकि दाएँ फलक पर x = 2a )",
+      "bold_terms": [],
+      "italic_terms": ["x", "a"]
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "इनके तद्नुरूपी फ्लक्स हैं",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [222, 1826, 980, 1910],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [222, 1910, 820, 1988],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "घन से गुजरने वाला नेट फ्लक्स",
+      "bold_terms": [],
+      "italic_terms": [],
+      "continues_on_next": true
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "वैद्युत आवेश तथा क्षेत्र",
+    "31",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens inside item (iii) of a numbered list begun on the previous page. The blue side tab repeating the example label (उदाहरण 1.10, rotated) was removed as furniture; it is not in the removed list because the same words open block 2. In block 6 the vectors E and S print bold; left out of bold_terms as vector notation. The trailing clauses 'चूँकि θ = 180°' and 'चूँकि θ = 0°' are on the rows of the equations in blocks 13 and 14 and lie inside their bboxes."
+}

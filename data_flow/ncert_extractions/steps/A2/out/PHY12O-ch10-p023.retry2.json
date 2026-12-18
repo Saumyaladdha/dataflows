@@ -1,0 +1,152 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "where f is the focal length of the lens and 2a is the diameter of the circular aperture or the diameter of the lens, whichever is smaller. Typically if\nλ ≈ 0.5 µm, f ≈ 20 cm and a ≈ 5 cm\nwe have\nr₀ ≈ 1.2 µm",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "Although the size of the spot is very small, it plays an important role in determining the limit of resolution of optical instruments like a telescope or a microscope. For the two stars to be just resolved",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    223,
+    643,
+    491,
+    719
+   ],
+   "text": ""
+  },
+  {
+   "n": 4,
+   "kind": "paragraph",
+   "text": "implying",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    223,
+    768,
+    1172,
+    845
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "Thus Δθ will be small if the diameter of the objective is large. This implies that the telescope will have better resolving power if a is large. It is for this reason that for better resolution, a telescope must have a large diameter objective.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "kind": "box",
+   "n": 101,
+   "text": "Example 10.6 Assume that light of wavelength 6000Å is coming from a star. What is the limit of resolution of a telescope whose objective has a diameter of 100 inch?",
+   "bold_terms": [
+    "Example 10.6"
+   ],
+   "italic_terms": []
+  },
+  {
+   "kind": "box",
+   "n": 102,
+   "text": "Solution A 100 inch telescope implies that 2a = 100 inch = 254 cm. Thus if,",
+   "bold_terms": [
+    "Solution"
+   ],
+   "italic_terms": []
+  },
+  {
+   "kind": "box",
+   "n": 103,
+   "text": "λ ≈ 6000Å = 6×10⁻⁵ cm",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "kind": "box",
+   "n": 104,
+   "text": "then",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 105,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    378,
+    1289,
+    867,
+    1364
+   ]
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "We can apply a similar argument to the objective lens of a microscope. In this case, the object is placed slightly beyond f, so that a real image is formed at a distance v [Fig. 10.20]. The magnification (ratio of image size to object size) is given by m ≈ v/f. It can be seen from Fig. 10.20 that",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    223,
+    1580,
+    1172,
+    1615
+   ],
+   "text": ""
+  },
+  {
+   "n": 10,
+   "kind": "paragraph",
+   "text": "where 2β is the angle subtended by the diameter of the objective lens at the focus of the microscope.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    316,
+    1733,
+    1019,
+    1995
+   ],
+   "text": ""
+  },
+  {
+   "n": 12,
+   "kind": "figure_caption",
+   "text": "FIGURE 10.20 Real image formed by the objective lens of the microscope."
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "Wave Optics",
+  "373",
+  "EXAMPLE 10.6",
+  "2022-23"
+ ],
+ "note": "previous_page_last_block is null, but the page opens with 'where f is the focal length...', explaining symbols of an equation on the previous page, so first block is marked as continuing. Text layer drops the ≈ in 'm ≈ v/f' and 'D/f ≈ 2 tan β'; image shows ≈. Exponents in Example 10.6 written as real superscripts (10⁻⁵, 10⁻⁷) per image; layer shows '10–5'. The final fraction in Example 10.6 is written inline inside the box. Running header 'Wave Optics', page number '373', side tab 'EXAMPLE 10.6' and stamp '2022-23' removed. | retry2: Example 10.6's lines apart, as printed."
+}

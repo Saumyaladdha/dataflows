@@ -5,7 +5,6 @@
 *Printed pages 94–131*
 
 ## Chapter Three
-CURRENT ELECTRICITY
 
 ## 3.1 Introduction
 
@@ -61,7 +60,7 @@ Consider a conductor satisfying Eq. (3.3) to be in the form of a slab of length 
 
 **FIGURE 3.2** Illustrating the relation R = ρ*l*/*A* for a rectangular slab of length *l* and area of cross-section *A*.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch03/p096_fig01-11489ebf_14112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p096_fig01-84e28018_07122026_d5210c1a.png)
 
 GEORG SIMON OHM (1787–1854)
 
@@ -144,13 +143,13 @@ $$
 \mathbf{a} = \frac{-e\,\mathbf{E}}{m} \tag{3.15}
 $$
 
-where –*e* is the charge and ***m*** is the mass of an electron. Consider again the iᵗʰ electron at a given time ***t***. This electron would have had its last collision some time before *t*, and le*t* tᵢ be the time elapsed after its last collision. If vᵢ was its velocity immediately after the last collision, then its velocity Vᵢ at time *t* is
+where –*e* is the charge and ***m*** is the mass of an electron. Consider again the iᵗʰ electron at a given time ***t***. This electron would have had its last collision some time before *t*, and let tᵢ be the time elapsed after its last collision. If vᵢ was its velocity immediately after the last collision, then its velocity Vᵢ at time *t* is
 
 $$
 \mathbf{V}_i = \mathbf{v}_i + \frac{-e\mathbf{E}}{m} t_i \tag{3.16}
 $$
 
-since starting with its las*t* collision it was accelerated (Fig. 3.3) with an acceleration given by Eq. (3.15) for a time interval tᵢ. The average velocity of the electrons at time *t* is the average of all the Vᵢ’s. The average of vᵢ’s is zero [Eq. (3.14)] since immediately after any collision, the direction of the velocity of an electron is completely random. The collisions of the electrons do not occur at regular intervals but at random times. Let us denote by τ, the average time between successive collisions. Then at a given time, some of the electrons would have spent time more than τ and some less than τ. In other words, the time tᵢ in Eq. (3.16) will be less than τ for some and more than τ for others as we go through the values of i = 1, 2 ..... N. The average value of tᵢ then is τ (known as relaxation time). Thus, averaging Eq. (3.16) over the N-electrons a***t*** any given time *t* gives us for the average velocity **v*****<sub>d</sub>***
+since starting with its last collision it was accelerated (Fig. 3.3) with an acceleration given by Eq. (3.15) for a time interval tᵢ. The average velocity of the electrons at time *t* is the average of all the Vᵢ’s. The average of vᵢ’s is zero [Eq. (3.14)] since immediately after any collision, the direction of the velocity of an electron is completely random. The collisions of the electrons do not occur at regular intervals but at random times. Let us denote by τ, the average time between successive collisions. Then at a given time, some of the electrons would have spent time more than τ and some less than τ. In other words, the time tᵢ in Eq. (3.16) will be less than τ for some and more than τ for others as we go through the values of i = 1, 2 ..... N. The average value of tᵢ then is τ (known as relaxation time). Thus, averaging Eq. (3.16) over the N-electrons at any given time ***t*** gives us for the average velocity **v*****<sub>d</sub>***
 
 $$
 \begin{aligned} \mathbf{v}_d &\equiv \left(\mathbf{V}_i\right)_{average} = \left(\mathbf{v}_i\right)_{average} - \frac{e\mathbf{E}}{m}\left(t_i\right)_{average} \\ &= 0 - \frac{e\mathbf{E}}{m}\tau = -\frac{e\mathbf{E}}{m}\tau \end{aligned} \tag{3.17}
@@ -158,7 +157,7 @@ $$
 
 This last result is surprising. It tells us that the electrons move with an average velocity which is independent of time, although electrons are accelerated. This is the phenomenon of drift and the velocity **v*****<sub>d</sub>*** in Eq. (3.17) is called the ***drift velocity***.
 
-![FIGURE 3.4 Current in a metallic conductor. The magnitude of current density in a metal is the magnitude of charge contained in a cylinder of unit area and length vd.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p098_fig01_13112026.png)
+![FIGURE 3.4 Current in a metallic conductor. The magnitude of current density in a metal is the magnitude of charge contained in a cylinder of unit area and length vd.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p098_fig01-43f3b84c_07122026_01dc0528.png)
 
 **FIGURE 3.4** Current in a metallic conductor. The magnitude of current density in a metal is the magnitude of charge contained in a cylinder of unit area and length *v<sub>d</sub>*.
 
@@ -212,11 +211,19 @@ $$
 v_d = \frac{1.5}{8.5 \times 10^{28} \times 1.6 \times 10^{-19} \times 1.0 \times 10^{-7}} \\ = 1.1 \times 10^{-3} \text{ m s}^{-1} = 1.1 \text{ mm s}^{-1}
 $$
 
-- (b) (i) At a temperature *T*, the thermal speed***** of a copper atom of mass *M* is obtained from [<(1/2) *Mv*² > = (3/2) *k*<sub>B</sub>*T* ] and is thus typically of the order of √(kBT/M), where *k<sub>B</sub>* is the Boltzmann constant. For copper at 300 K, this is about 2 × 10² m/s. This figure indicates the random vibrational speeds of copper atoms in a conductor. Note that the drift speed of electrons is much smaller, about 10⁻⁵ times the typical thermal speed at ordinary temperatures. (ii) An electric field travelling along the conductor has a speed of an electromagnetic wave, namely equal to 3.0 × 10⁸ m s⁻¹ (You will learn about this in Chapter 8). The drift speed is, in comparison, extremely small; smaller by a factor of 10⁻¹¹.
+- (b) (i) At a temperature *T*, the thermal speed***** of a copper atom of mass *M* is obtained from [<(1/2) *Mv*² > = (3/2) *k*<sub>B</sub>*T* ] and is thus typically of the order of $\sqrt{k_B T/M}$, where *k<sub>B</sub>* is the Boltzmann constant. For copper at 300 K, this is about 2 × 10² m/s. This figure indicates the random vibrational speeds of copper atoms in a conductor. Note that the drift speed of electrons is much smaller, about 10⁻⁵ times the typical thermal speed at ordinary temperatures. (ii) An electric field travelling along the conductor has a speed of an electromagnetic wave, namely equal to 3.0 × 10⁸ m s⁻¹ (You will learn about this in Chapter 8). The drift speed is, in comparison, extremely small; smaller by a factor of 10⁻¹¹.
+
+ **Example 3.1**
 
 **\*** See Eq. (13.23) of Chapter 13 from Class XI book.
 
-**Example 3.2** (a) In Example 3.1, the electron drift speed is estimated to be only a few mm s⁻¹ for currents in the range of a few amperes? How then is current established almost the instant a circuit is closed? (b) The electron drift arises due to the force experienced by electrons in the electric field inside the conductor. But force should cause acceleration. Why then do the electrons acquire a steady average drift speed? (c) If the electron drift speed is so small, and the electron’s charge is small, how can we still obtain large amounts of current in a conductor? (d) When electrons drift in a metal from lower to higher potential, does it mean that all the ‘free’ electrons of the metal are moving in the same direction? (e) Are the paths of electrons straight lines between successive collisions (with the positive ions of the metal) in the (i) absence of electric field, (ii) presence of electric field? **Solution** (a) Electric field is established throughout the circuit, almost instantly (with the speed of light) causing at every point a *local electron drift*. Establishment of a current does not have to wait for electrons from one end of the conductor travelling to the other end. However, it does take a little while for the current to reach its steady value. (b) Each ‘free’ electron does accelerate, increasing its drift speed until it collides with a positive ion of the metal. It loses its drift speed after collision but starts to accelerate and increases its drift speed again only to suffer a collision again and so on. On the average, therefore, electrons acquire only a drift speed. (c) Simple, because the electron number density is enormous, ~10²⁹ m⁻³. (d) By no means. The drift velocity is superposed over the large random velocities of electrons. (e) In the absence of electric field, the paths are straight lines; in the presence of electric field, the paths are, in general, curved.
+- **Example 3.2**
+- (a) In Example 3.1, the electron drift speed is estimated to be only a few mm s⁻¹ for currents in the range of a few amperes? How then is current established almost the instant a circuit is closed?
+- (b) The electron drift arises due to the force experienced by electrons in the electric field inside the conductor. But force should cause acceleration. Why then do the electrons acquire a steady average drift speed?
+- (c) If the electron drift speed is so small, and the electron’s charge is small, how can we still obtain large amounts of current in a conductor?
+- (d) When electrons drift in a metal from lower to higher potential, does it mean that all the ‘free’ electrons of the metal are moving in the same direction?
+- (e) Are the paths of electrons straight lines between successive collisions (with the positive ions of the metal) in the (i) absence of electric field, (ii) presence of electric field? **Solution** (a) Electric field is established throughout the circuit, almost instantly (with the speed of light) causing at every point a *local electron drift*. Establishment of a current does not have to wait for electrons from one end of the conductor travelling to the other end. However, it does take a little while for the current to reach its steady value. (b) Each ‘free’ electron does accelerate, increasing its drift speed until it collides with a positive ion of the metal. It loses its drift speed after collision but starts to accelerate and increases its drift speed again only to suffer a collision again and so on. On the average, therefore, electrons acquire only a drift speed. (c) Simple, because the electron number density is enormous, ~10²⁹ m⁻³. (d) By no means. The drift velocity is superposed over the large random velocities of electrons.
+- (e) In the absence of electric field, the paths are straight lines; in the presence of electric field, the paths are, in general, curved.
 
  **Example 3.2**
 
@@ -254,7 +261,7 @@ Although Ohm’s law has been found valid over a large class of materials, there
 
 - (a) *V* ceases to be proportional to *I* (Fig. 3.5).
 - (b) The relation between *V* and *I* depends on the sign of *V*. In other words, if *I* is the current for a certain *V*, then reversing the direction of *V* keeping its magnitude fixed, does not produce a current of the same magnitude as *I* in the opposite direction (Fig. 3.6). This happens, for example, in a diode which we will study in Chapter 14.
-- (c) The relation between *V* and *I* is not unique, i.e., there is more than one value of V for the same current I (Fig. 3.7). A material exhibiting such behaviour is GaAs.
+- (c) The relation between *V* and *I* is not unique, i.e., there is more than one value of *V* for the same current *I* (Fig. 3.7). A material exhibiting such behaviour is GaAs.
 
 ![FIGURE 3.6 Characteristic curve of a diode. Note the different scales for negative and positive values of the voltage and current.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p101_fig02_13112026.png)
 
@@ -295,25 +302,9 @@ The resistivities of various common materials are listed in Table 3.1. The mater
 | NaCl | ~10¹⁴ |  |
 | Fused Quartz | ~10¹⁶ |  |
 
-**Conductors** Silver 1.6 × 10<sup>–8</sup> 0.0041 Copper 1.7 × 10<sup>–8</sup> 0.0068 Aluminium 2.7 × 10<sup>–8</sup> 0.0043 Tungsten 5.6 × 10<sup>–8</sup> 0.0045 Iron 10 × 10<sup>–8</sup> 0.0065 Platinum 11 × 10<sup>–8</sup> 0.0039 Mercury 98 × 10<sup>–8</sup> 0.0009 Nichrome ~100 × 10<sup>–8</sup> 0.0004 (alloy of Ni, Fe, Cr) Manganin (alloy) 48 × 10<sup>–8</sup> 0.002 × 10<sup>–3</sup>
-
-**Semiconductors** Carbon (graphite) 3.5 × 10<sup>–5</sup> – 0.0005 Germanium 0.46 – 0.05 Silicon 2300 – 0.07
-
-**Insulators** Pure Water 2.5 × 10<sup>5</sup>
-
-Glass 10<sup>10</sup> – 10<sup>14</sup>
-
-Hard Rubber 10<sup>13</sup> – 10<sup>16</sup>
-
-NaCl ~10<sup>14</sup>
-
-Fused Quartz ~10<sup>16</sup>
-
 Commercially produced resistors for domestic use or in laboratories are of two major types: *wire bound resistors* and *carbon resistors*. Wire bound resistors are made by winding the wires of an alloy, viz., manganin, constantan, nichrome or similar ones. The choice of these materials is dictated mostly by the fact that their resistivities are relatively insensitive to temperature. These resistances are typically in the range of a fraction of an ohm to a few hundred ohms.
 
 Resistors in the higher range are made mostly from carbon. Carbon resistors are compact, inexpensive and thus find extensive use in electronic circuits. Carbon resistors are small in size and hence their values are given using a colour code.
-
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p103_fig01_13112026.png)
 
 **Table 3.2 Resistor colour codes**
 
@@ -332,6 +323,8 @@ Resistors in the higher range are made mostly from carbon. Carbon resistors are 
 | Gold |  | 10⁻¹ | 5 |
 | Silver |  | 10⁻² | 10 |
 | No colour |  |  | 20 |
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p103_fig02_07122026_d94d980f.png)
 
 The resistors have a set of co-axial coloured rings on them whose significance are listed in Table 3.2. The first two *bands* from the end indicate the first two significant figures of the resistance in ohms. The third band indicates the decimal multiplier (as listed in Table 3.2). The last band stands for tolerance or possible variation in percentage about the indicated values. Sometimes, this last band is absent and that indicates a tolerance of 20% (Fig. 3.8). For example, if the four colours are orange, blue, yellow and gold, the resistance value is 36 × 10⁴ Ω, with a tolerence value of 5%.
 
@@ -365,7 +358,7 @@ Equation (3.26) thus, can be used approximately over a limited range of *T* arou
 
 ![FIGURE 3.10 Resistivity ρT of nichrome as a function of absolute temperature T.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch03/p104_fig02-cc7fbed8_14112026.png)
 
-**FIGURE 3.10** Resistivity ρT of nichrome as a function of absolute temperature T.
+**FIGURE 3.10** Resistivity ρ*<sub>T</sub>* of nichrome as a function of absolute temperature *T*.
 
 ![FIGURE 3.11 Temperature dependence of resistivity for a typical semiconductor.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p104_fig03_13112026.png)
 
@@ -407,6 +400,8 @@ $$
 T_2 - T_1 = \frac{(85.8 - 75.3)}{(75.3) \times 1.70 \times 10^{-4}} = 820\ ^{\circ}\mathrm{C}
 $$
 
+ **Example 3.3**
+
 that is, *T*₂ = (820 + 27.0) °C = 847 °C Thus, the steady temperature of the heating element (when heating effect due to the current equals heat loss to the surroundings) is 847 °C.
 
 **Example 3.4** The resistance of the platinum wire of a platinum resistance thermometer at the ice point is 5 Ω and at steam point is 5.23 Ω. When the thermometer is inserted in a hot bath, the resistance of the platinum wire is 5.795 Ω. Calculate the temperature of the bath.
@@ -418,6 +413,8 @@ $$
 $$
 \text{Now,} \quad t = \frac{R_t - R_0}{R_{100} - R_0} \times 100, \qquad R_t = R_0 (1 + \alpha t) \\ = \frac{5.795 - 5}{5.23 - 5} \times 100 \\ = \frac{0.795}{0.23} \times 100 = 345.65 \ ^{\circ}\text{C}
 $$
+
+ **Example 3.4**
 
 ## 3.9 Electrical Energy, Power
 
@@ -567,7 +564,7 @@ $$
 
 We can easily see how this extends to three resistors in parallel (Fig. 3.16).
 
-![FIGURE 3.16 Parallel combination of three resistors R₁, R₂ and R₃.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p108_fig01_13112026.png)
+![FIGURE 3.16 Parallel combination of three resistors R₁, R₂ and R₃.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p108_fig01-9c65d30d_07122026_0af00e57.png)
 
 **FIGURE 3.16** Parallel combination of three resistors *R*₁, *R*₂ and *R*₃.
 
@@ -589,7 +586,7 @@ $$
 I = I_1 + I_2 + I_3 = V \left( \frac{1}{R_1} + \frac{1}{R_2} + \frac{1}{R_3} \right) \tag{3.48}
 $$
 
-An equivalent resistance $R*<sub>eq</sub>*$ that replaces the combination, would be such that
+An equivalent resistance $R_{eq}$ that replaces the combination, would be such that
 
 $$
 I = \frac{V}{R_{eq}} \tag{3.49}
@@ -607,11 +604,11 @@ $$
 \frac{1}{R_{eq}} = \frac{1}{R_1} + \frac{1}{R_2} + \ldots + \frac{1}{R_n} \tag{3.51}
 $$
 
-These formulae for equivalent resistances can be used to find out currents and voltages in more complicated circuits. Consider for example, the circuit in Fig. (3.17), where there are three resistors *R*₁, *R*₂ and *R*₃. *R*₂ and *R*₃ are in parallel and hence we can replace them by an equivalent $*R<sub>eq</sub>*<sup>23</sup>$ between point B and C with
+These formulae for equivalent resistances can be used to find out currents and voltages in more complicated circuits. Consider for example, the circuit in Fig. (3.17), where there are three resistors *R*₁, *R*₂ and *R*₃. *R*₂ and *R*₃ are in parallel and hence we can replace them by an equivalent $R_{eq}^{23}$ between point B and C with
 
-![FIGURE 3.17 A combination of three resistors R₁, R₂ and R₃. R₂, R₃ are in parallel with an equivalent resistance $Req23$. R₁ and $Req23$ are in series with an equivalent resistance $Req123$.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p109_fig01_13112026.png)
+![FIGURE 3.17 A combination of three resistors R₁, R₂ and R₃. R₂, R₃ are in parallel with an equivalent resistance $R_{eq}^{23}$. R₁ and $R_{eq}^{23}$ are in series with an equivalent resistance $R_{eq}^{123}$.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p109_fig01_13112026.png)
 
-**FIGURE 3.17** A combination of three resistors *R*₁, *R*₂ and *R*₃. *R*₂, *R*₃ are in parallel with an equivalent resistance $R<sub>eq</sub><sup>23</sup>$. *R*₁ and $R*<sub>eq</sub>*<sup>23</sup>$ are in series with an equivalent resistance $R*<sub>eq</sub>*<sup>123</sup>$.
+**FIGURE 3.17** A combination of three resistors *R*₁, *R*₂ and *R*₃. *R*₂, *R*₃ are in parallel with an equivalent resistance $R_{eq}^{23}$. *R*₁ and $R_{eq}^{23}$ are in series with an equivalent resistance $R_{eq}^{123}$.
 
 $$
 \frac{1}{R_{eq}^{23}} = \frac{1}{R_2} + \frac{1}{R_3}
@@ -621,7 +618,7 @@ $$
 \text{or,}\quad \mathrm{R}_{eq}^{23} = \frac{R_2 R_3}{R_2 + R_3} \tag{3.52}
 $$
 
-The circuit now has *R*₁ and $R*<sub>eq</sub>*<sup>23</sup>$ in series and hence their combination can be replaced by an equivalent resistance with
+The circuit now has *R*₁ and $R_{eq}^{23}$ in series and hence their combination can be replaced by an equivalent resistance with
 
 $$
 R_{eq}^{123} = R_{eq}^{23} + R_1 \tag{3.53}
@@ -683,7 +680,15 @@ $$
 
 The maximum current that can be drawn from a cell is for *R* = 0 and it is Iₘₐₓ = ε/*r*. However, in most cells the maximum allowed current is much lower than this to prevent permanent damage to the cell.
 
-**Charges in clouds** In olden days lightning was considered as an atmospheric flash of supernatural origin. It was believed to be the great weapon of Gods. But today the phenomenon of lightning can be explained scientifically by elementary principles of physics. Atmospheric electricity arises due to the separation of electric charges. In the ionosphere and magnetosphere strong electric current is generated from the solar-terrestrial interaction. In the lower atmosphere, the current is weaker and is maintained by thunderstorm. There are ice particles in the clouds, which grow, collide, fracture and break apart. The smaller particles acquire positive charge and the larger ones negative charge. These charged particles get separated by updrifts in the clouds and gravity. The upper portion of the cloud becomes positively charged and the middle negatively charged, leading to dipole structure. Sometimes a very weak positive charge is found near the base of the cloud. The ground is positively charged at the time of thunderstorm development. Also, cosmic and radioactive radiations ionise air into positive and negative ions and the air becomes (weakly) electrically conductive. The separation of charges produce tremendous amount of electrical potential within the cloud, as well, as between the cloud and ground. This can amount to millions of volts and eventually the electrical resistance in the air breaks down and lightning flash begins and thousands of amperes of current flows. The electric field is of the order of 10⁵ V/m. A lightning flash is composed of a series of strokes with an average of about four and the duration of each flash is about 30 seconds. The average peak power per stroke is about 10¹² watts. During fair weather also there is charge in the atmosphere. The fair weather electric field arises due to the existence of a surface charge density at ground and an atmospheric conductivity, as well as, due to the flow of current from the ionosphere to the earth’s surface, which is of the order of picoampere / square metre. The surface charge density at ground is negative; the electric field is directed downward. Over land the average electric field is about 120 V/m, which corresponds to a surface charge density of –1.2 × 10⁻⁹ C/m². Over the entire earth’s surface, the total negative charge amount to about 600 kC. An equal positive charge exists in the atmosphere. This electric field is not noticeable in daily life. The reason why it is not noticed is that virtually everything, including our bodies, is conductor compared to air.
+### Charges in clouds
+
+In olden days lightning was considered as an atmospheric flash of supernatural origin. It was believed to be the great weapon of Gods. But today the phenomenon of lightning can be explained scientifically by elementary principles of physics.
+
+Atmospheric electricity arises due to the separation of electric charges. In the ionosphere and magnetosphere strong electric current is generated from the solar-terrestrial interaction. In the lower atmosphere, the current is weaker and is maintained by thunderstorm.
+
+There are ice particles in the clouds, which grow, collide, fracture and break apart. The smaller particles acquire positive charge and the larger ones negative charge. These charged particles get separated by updrifts in the clouds and gravity. The upper portion of the cloud becomes positively charged and the middle negatively charged, leading to dipole structure. Sometimes a very weak positive charge is found near the base of the cloud. The ground is positively charged at the time of thunderstorm development. Also, cosmic and radioactive radiations ionise air into positive and negative ions and the air becomes (weakly) electrically conductive. The separation of charges produce tremendous amount of electrical potential within the cloud, as well, as between the cloud and ground. This can amount to millions of volts and eventually the electrical resistance in the air breaks down and lightning flash begins and thousands of amperes of current flows. The electric field is of the order of 10⁵ V/m. A lightning flash is composed of a series of strokes with an average of about four and the duration of each flash is about 30 seconds. The average peak power per stroke is about 10¹² watts.
+
+During fair weather also there is charge in the atmosphere. The fair weather electric field arises due to the existence of a surface charge density at ground and an atmospheric conductivity, as well as, due to the flow of current from the ionosphere to the earth’s surface, which is of the order of picoampere / square metre. The surface charge density at ground is negative; the electric field is directed downward. Over land the average electric field is about 120 V/m, which corresponds to a surface charge density of –1.2 × 10⁻⁹ C/m². Over the entire earth’s surface, the total negative charge amount to about 600 kC. An equal positive charge exists in the atmosphere. This electric field is not noticeable in daily life. The reason why it is not noticed is that virtually everything, including our bodies, is conductor compared to air.
 
 **Example 3.5** A network of resistors is connected to a 16 V battery with internal resistance of 1Ω, as shown in Fig. 3.19: (a) Compute the equivalent resistance of the network. (b) Obtain the current in each resistor. (c) Obtain the voltage drops *V<sub>AB</sub>*, *V<sub>BC</sub>* and *V<sub>CD</sub>*.
 
@@ -709,6 +714,8 @@ $$
 
 that is, the current in the 12 Ω resistor is (2/3) A, while the current in the 6 Ω resistor is (4/3) A. (c) The voltage drop across AB is *Vab* = *I*₁ × 4 = 1 A × 4 Ω = 4 V, This can also be obtained by multiplying the total current between A and B by the equivalent resistance between A and B, that is,
 
+ **Example 3.5**
+
 *Vab* = 2 A × 2 Ω = 4 V The voltage drop across BC is *Vbc* = 2 A × 1 Ω = 2 V Finally, the voltage drop across CD is
 
 $$
@@ -716,6 +723,8 @@ V_{CD} = 12\ \Omega \times I_3 = 12\ \Omega \times \left(\frac{2}{3}\right) \mat
 $$
 
 This can alternately be obtained by multiplying total current between C and D by the equivalent resistance between C and D, that is,
+
+ **Example 3.5**
 
 *Vcd* = 2 A × 4 Ω = 8 V
 
@@ -725,17 +734,13 @@ Note that the total voltage drop across AD is 4 V + 2 V + 8 V = 14 V. Thus, the 
 
 Like resistors, cells can be combined together in an electric circuit. And like resistors, one can, for calculating currents and voltages in a circuit, replace a combination of cells by an equivalent cell.
 
-![FIGURE 3.20 Two cells of emf’s ε1 and ε2 in the series. r1, r2 are their internal resistances. For connections across A and C, the combination](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p113_fig01_13112026.png)
+![FIGURE 3.20 Two cells of emf’s ε1 and ε2 in the series. r1, r2 are their internal resistances. For connections across A and C, the combination can be considered as one cell of emf εeq and an internal resistance req.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p113_fig01_13112026.png)
 
-**FIGURE 3.20** Two cells of emf’s ε<sub>1</sub> and ε<sub>2</sub> in the series. *r*<sub>1</sub>, *r*<sub>2</sub> are their internal resistances. For connections across A and C, the combination
-
-can be considered as one cell of emf ε*<sub>eq</sub>* and an internal resistance *r<sub>eq</sub>*.
+**FIGURE 3.20** Two cells of emf’s ε<sub>1</sub> and ε<sub>2</sub> in the series. *r*<sub>1</sub>, *r*<sub>2</sub> are their internal resistances. For connections across A and C, the combination can be considered as one cell of emf ε*<sub>eq</sub>* and an internal resistance *r<sub>eq</sub>*.
 
 Consider first two cells in series (Fig. 3.20), where one terminal of the two cells is joined together leaving the other terminal in either cell free. ε₁, ε₂ are the emf’s of the two cells and *r*₁, *r*₂ their internal resistances, respectively.
 
 Let *V* (A), *V* (B), *V* (C) be the potentials at points A, B and C shown in Fig. 3.20. Then *V* (A) – *V* (B) is the potential difference between the positive and negative terminals of the first cell. We have already calculated it in Eq. (3.57) and hence,
-
-Eq. (3.57) and hence,
 
 $$
 V_{AB} \equiv V(\mathrm{A}) - V(\mathrm{B}) = \varepsilon_1 - I r_1 \tag{3.60}
@@ -829,7 +834,9 @@ $$
 \varepsilon_{eq} = \frac{\varepsilon_1 r_2 + \varepsilon_2 r_1}{r_1 + r_2} \tag{3.73}
 $$
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch03/p115_fig01-d5797bc4_14112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p115_fig01-2f6b64b9_07122026_5fd9c3af.png)
+
+GUSTAV ROBERT KIRCHHOFF (1824 – 1887)
 
 $$
 r_{eq} = \frac{r_1 r_2}{r_1 + r_2} \tag{3.74}
@@ -883,9 +890,11 @@ The proof of this rule follows from the fact that when currents are steady, ther
 
 **Example 3.6** A battery of 10 V and negligible internal resistance is connected across the diagonally opposite corners of a cubical network consisting of 12 resistors each of resistance 1 Ω (Fig. 3.23). Determine the equivalent resistance of the network and the current along each edge of the cube.
 
-![FIGURE 3.23](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch03/p116_fig02-9cc49607_14112026.png)
+![FIGURE 3.23](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p116_fig02-a299910d_07122026_2c9f829c.png)
 
 **FIGURE 3.23**
+
+ **Example 3.6**
 
 **Solution** The network is not reducible to a simple series and parallel combinations of resistors. There is, however, a clear symmetry in the problem which we can exploit to obtain the equivalent resistance of the network. The paths AA′, AD and AB are obviously symmetrically placed in the network. Thus, the current in each must be the same, say, *I*. Further, at the corners A′, B and D, the incoming current *I* must split equally into the two outgoing branches. In this manner, the current in all the 12 edges of the cube are easily written down in terms of *I*, using Kirchhoff’s first rule and the symmetry in the problem. Next take a closed loop, say, ABCC′EA, and apply Kirchhoff’s second rule:
 
@@ -913,9 +922,11 @@ It should be noted that because of the symmetry of the network, the great power 
 
 **Example 3.7** Determine the current in each branch of the network shown in Fig. 3.24.
 
-![FIGURE 3.24](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch03/p117_fig01-6b2beb9d_14112026.png)
+![FIGURE 3.24](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p117_fig01-0cc9f4cf_07122026_232b7995.png)
 
 **FIGURE 3.24**
+
+ **Example 3.7**
 
 **Solution** Each branch of the network is assigned an unknown current to be determined by the application of Kirchhoff’s rules. To reduce the number of unknowns at the outset, the first rule of Kirchhoff is used at every junction to assign the unknown current in each branch. We then have three unknowns *I*₁, *I*₂ and *I*₃ which can be found by applying the second rule of Kirchhoff to three different closed loops. Kirchhoff’s second rule for the closed loop ADCA gives,
 
@@ -949,6 +960,8 @@ $$
 
 It is easily verified that Kirchhoff’s second rule applied to the remaining closed loops does not provide any additional independent equation, that is, the above values of currents satisfy the second rule for every closed loop of the network. For example, the total voltage drop over the closed loop BADEB
 
+ **Example 3.7**
+
 $$
 5\text{ V}+\left(\frac{5}{8}\times 4\right)\text{V}-\left(\frac{15}{8}\times 4\right)\text{V}
 $$
@@ -961,7 +974,7 @@ As an application of Kirchhoff’s rules consider the circuit shown in Fig. 3.25
 
 For simplicity, we assume that the cell has no internal resistance. In general there will be currents flowing across all the resistors as well as a current *I*<sub>g</sub> through G. Of special interest, is the case of a *balanced* bridge where the resistors are such that *I*<sub>g</sub> = 0. We can easily get the balance condition, such that there is no current through G. In this case, the Kirchhoff’s junction rule applied to junctions D and B (see the figure) immediately gives us the relations *I*₁ = *I*₃ and *I*₂ = *I*₄. Next, we apply Kirchhoff’s loop rule to closed loops ADBA and CBDC. The first loop gives
 
-![FIGURE 3.25](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p119_fig01_13112026.png)
+![FIGURE 3.25](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p119_fig01-445ba10b_07122026_df4b2d75.png)
 
 **FIGURE 3.25**
 
@@ -1045,6 +1058,8 @@ $$
 63I_g – 2I_2 = 0 \\ I_2 = 31.5I_g \tag{3.84}
 $$
 
+ **Example 3.8**
+
 Substituting the value of *I*₂ into Eq. [3.84(c)], we get
 
 $$
@@ -1094,6 +1109,8 @@ and hence the new balance condition now gives
 $$
 \frac{51.9}{48.1} = \frac{R}{S_{eq}} = \frac{R\left(S+12\right)}{12S} \tag{3.88}
 $$
+
+ **Example 3.9**
 
 Substituting the value of *R*/*S* from Eq. (3.87), we get
 
@@ -1189,13 +1206,15 @@ $$
 I = \frac{V}{R_1 + R_0/2} = \frac{2V}{2R_1 + R_0}
 $$
 
+ **Example 3.10**
+
 The voltage *V*₁ taken from the potentiometer will be the product of current *I* and resistance *R*₁,
 
 $$
 V_1 = I R_1 = \left( \frac{2V}{2R_1 + R_0} \right) \times R_1
 $$
 
-× Substituting for *R*₁, we have a
+Substituting for *R*₁, we have a
 
 $$
 V_1 = \frac{2V}{2\left(\frac{R_0 \times R}{R_0 + 2R}\right) + R_0} \times \frac{R_0 \times R}{R_0 + 2R} \\ V_1 = \frac{2VR}{2R + R_0 + 2R} \\ \text{or} \quad V_1 = \frac{2VR}{R_0 + 4R} .
@@ -1253,6 +1272,8 @@ $$
 V_{ext} = IR = \frac{\varepsilon}{R + r} R
 $$
 
+- ε
+
 where *r* is the *internal resistance* of the source.
 
 12. (a) Total resistance *R* of *n* resistors connected in *series* is given by
@@ -1294,52 +1315,48 @@ using which the value of one resistance can be determined, knowing the other thr
 | Current density | j | [L⁻² A] | A m⁻² | current/area |
 | Mobility | μ | [M L³ T⁻⁴ A⁻¹] | m² V⁻¹ s⁻¹ | v<sub>d</sub> /E |
 
-**POINTS TO PONDER** 1. Current is a scalar although we represent current with an arrow. Currents do not obey the law of vector addition. That current is a scalar also follows from it’s definition. The current *I* through an area of cross-section is given by the scalar product of two vectors: *I* = j · ∆**S** where j and ∆S are vectors. 2. Refer to V-I curves of a resistor and a diode as drawn in the text. A resistor obeys *Ohm’s* law while a diode does not. The assertion that V = IR is a statement of Ohm’s law is not true. This equation defines resistance and it may be applied to all conducting devices whether they obey Ohm’s law or not. The Ohm’s law asserts that the plot of I versus V is linear i.e., R is independent of V. Equation E = ρ j leads to another statement of Ohm’s law, i.e., a conducting material obeys Ohm’s law when the resistivity of the material does not depend on the magnitude and direction of applied electric field. 3. Homogeneous conductors like silver or semiconductors like pure germanium or germanium containing impurities obey Ohm’s law within some range of electric field values. If the field becomes too strong, there are departures from Ohm’s law in all cases. 4. Motion of conduction electrons in electric field E is the sum of (i) motion due to random collisions and (ii) that due to E. The motion due to random collisions averages to zero and does not contribute to *v<sub>d</sub>* (Chapter 11, Textbook of Class XI). *v<sub>d</sub>* , thus is only due to applied electric field on the electron. 5. The relation **j** = ρ **v** should be applied to each type of charge carriers separately. In a conducting wire, the total current and charge density arises from both positive and negative charges: **j** = ρ₊ **v**₊ + ρ₋ **v**₋ ρ *=* ρ₊ + ρ₋ Now in a neutral wire carrying electric current, ρ₊ = – ρ₋ Further, *v*₊ ~ 0 which gives ρ = 0 **j** = ρ₋ **v** Thus, the relation **j** = ρ **v** does not apply to the total current charge density. 6. Kirchhoff’s junction rule is based on conservation of charge and the outgoing currents add up and are equal to incoming current at a junction. Bending or reorienting the wire does not change the validity of Kirchhoff’s junction rule.
+### POINTS TO PONDER
+
+1. Current is a scalar although we represent current with an arrow. Currents do not obey the law of vector addition. That current is a scalar also follows from it’s definition. The current *I* through an area of cross-section is given by the scalar product of two vectors: *I* = j · ∆**S** where **j** and ∆**S** are vectors.
+2. Refer to *V-I* curves of a resistor and a diode as drawn in the text. A resistor obeys Ohm’s law while a diode does not. The assertion that *V* = *IR* is a statement of Ohm’s law is not true. This equation defines resistance and it may be applied to all conducting devices whether they obey Ohm’s law or not. The Ohm’s law asserts that the plot of *I* versus *V* is linear i.e., *R* is independent of *V*. Equation **E** = ρ **j** leads to another statement of *Ohm’s* law, i.e., a conducting material obeys Ohm’s law when the resistivity of the material does not depend on the magnitude and direction of applied electric field.
+3. Homogeneous conductors like silver or semiconductors like pure germanium or germanium containing impurities obey Ohm’s law within some range of electric field values. If the field becomes too strong, there are departures from Ohm’s law in all cases.
+4. Motion of conduction electrons in electric field **E** is the sum of (i) motion due to random collisions and (ii) that due to **E**. The motion
+
+due to random collisions averages to zero and does not contribute to *v<sub>d</sub>* (Chapter 11, Textbook of Class XI). *v<sub>d</sub>* , thus is only due to applied electric field on the electron. 5. The relation **j** = ρ **v** should be applied to each type of charge carriers separately. In a conducting wire, the total current and charge density arises from both positive and negative charges: **j** = ρ₊ **v**₊ + ρ₋ **v**₋ ρ *=* ρ₊ + ρ₋ Now in a neutral wire carrying electric current, ρ₊ = – ρ₋ Further, *v*₊ ~ 0 which gives ρ = 0 **j** = ρ₋ **v** Thus, the relation **j** = ρ **v** does not apply to the total current charge density. 6. Kirchhoff’s junction rule is based on conservation of charge and the outgoing currents add up and are equal to incoming current at a junction. Bending or reorienting the wire does not change the validity of Kirchhoff’s junction rule.
 
 ## Exercises
 
-**3.1** The storage battery of a car has an emf of 12 V. If the internal resistance of the battery is 0.4 Ω, what is the maximum current that can be drawn from the battery?
+- **3.1** The storage battery of a car has an emf of 12 V. If the internal resistance of the battery is 0.4 Ω, what is the maximum current that can be drawn from the battery?
+- **3.2** A battery of emf 10 V and internal resistance 3 Ω is connected to a resistor. If the current in the circuit is 0.5 A, what is the resistance of the resistor? What is the terminal voltage of the battery when the circuit is closed?
+- **3.3** (a) Three resistors 1 Ω, 2 Ω, and 3 Ω are combined in series. What is the total resistance of the combination?
+- (b) If the combination is connected to a battery of emf 12 V and negligible internal resistance, obtain the potential drop across each resistor.
+- **3.4** (a) Three resistors 2 Ω, 4 Ω and 5 Ω are combined in parallel. What is the total resistance of the combination?
+- (b) If the combination is connected to a battery of emf 20 V and negligible internal resistance, determine the current through each resistor, and the total current drawn from the battery.
+- **3.5** At room temperature (27.0 °C) the resistance of a heating element is 100 Ω. What is the temperature of the element if the resistance is found to be 117 Ω, given that the temperature coefficient of the material of the resistor is 1.70 × 10⁻⁴ °C⁻¹.
+- **3.6** A negligibly small current is passed through a wire of length 15 m and uniform cross-section 6.0 × 10⁻⁷ m², and its resistance is measured to be 5.0 Ω. What is the resistivity of the material at the temperature of the experiment?
+- **3.7** A silver wire has a resistance of 2.1 Ω at 27.5 °C, and a resistance of 2.7 Ω at 100 °C. Determine the temperature coefficient of resistivity of silver.
+- **3.8** A heating element using nichrome connected to a 230 V supply draws an initial current of 3.2 A which settles after a few seconds to
 
-**3.2** A battery of emf 10 V and internal resistance 3 Ω is connected to a resistor. If the current in the circuit is 0.5 A, what is the resistance of the resistor? What is the terminal voltage of the battery when the circuit is closed?
-3.3
+- a steady value of 2.8 A. What is the steady temperature of the heating element if the room temperature is 27.0 °C? Temperature coefficient of resistance of nichrome averaged over the temperature range involved is 1.70 × 10⁻⁴ °C⁻¹.
+- **3.9** Determine the current in each branch of the network shown in Fig. 3.30:
 
-   (a) Three resistors 1 Ω, 2 Ω, and 3 Ω are combined in series. What is the total resistance of the combination?
-
-   (b) If the combination is connected to a battery of emf 12 V and negligible internal resistance, obtain the potential drop across each resistor.
-3.4 (a) Three resistors 2 Ω, 4 Ω and 5 Ω are combined in parallel. What is the total resistance of the combination? (b) If the combination is connected to a battery of emf 20 V and negligible internal resistance, determine the current through each resistor, and the total current drawn from the battery.
-
-**3.5** At room temperature (27.0 °C) the resistance of a heating element is 100 Ω. What is the temperature of the element if the resistance is found to be 117 Ω, given that the temperature coefficient of the material of the resistor is 1.70 × 10⁻⁴ °C⁻¹.
-
-**3.6** A negligibly small current is passed through a wire of length 15 m and uniform cross-section 6.0 × 10⁻⁷ m², and its resistance is measured to be 5.0 Ω. What is the resistivity of the material at the temperature of the experiment?
-
-**3.7** A silver wire has a resistance of 2.1 Ω at 27.5 °C, and a resistance of 2.7 Ω at 100 °C. Determine the temperature coefficient of resistivity of silver.
-
-**3.8** A heating element using nichrome connected to a 230 V supply draws an initial current of 3.2 A which settles after a few seconds to
-
-   a steady value of 2.8 A. What is the steady temperature of the heating element if the room temperature is 27.0 °C? Temperature coefficient of resistance of nichrome averaged over the temperature range involved is 1.70 × 10⁻⁴ °C⁻¹.
-
-**3.9** Determine the current in each branch of the network shown in Fig. 3.30:
-
-![FIGURE 3.30](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p128_fig01_13112026.png)
+![FIGURE 3.30](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p128_fig01-2f182153_07122026_fc7561b1.png)
 
 **FIGURE 3.30**
 
-**3.10** (a) In a meter bridge [Fig. 3.27], the balance point is found to be at 39.5 cm from the end *A*, when the resistor *S* is of 12.5 Ω. Determine the resistance of *R*. Why are the connections between resistors in a Wheatstone or meter bridge made of thick copper strips?
-(b) Determine the balance point of the bridge above if *R* and *S* are interchanged.
-(c) What happens if the galvanometer and cell are interchanged at the balance point of the bridge? Would the galvanometer show any current?
-
-**3.11** A storage battery of emf 8.0 V and internal resistance 0.5 Ω is being charged by a 120 V dc supply using a series resistor of 15.5 Ω. What is the terminal voltage of the battery during charging? What is the purpose of having a series resistor in the charging circuit?
-
-**3.12** In a potentiometer arrangement, a cell of emf 1.25 V gives a balance point at 35.0 cm length of the wire. If the cell is replaced by another cell and the balance point shifts to 63.0 cm, what is the emf of the second cell?
-3. 13 The number density of free electrons in a copper conductor estimated in Example 3.1 is 8.5 × 10²⁸ m⁻³. How long does an electron take to drift from one end of a wire 3.0 m long to its other end? The area of cross-section of the wire is 2.0 × 10⁻⁶ m² and it is carrying a current of 3.0 A.
+   **3.10** (a) In a meter bridge [Fig. 3.27], the balance point is found to be at 39.5 cm from the end *A*, when the resistor *S* is of 12.5 Ω. Determine the resistance of *R*. Why are the connections between resistors in a Wheatstone or meter bridge made of thick copper strips?
+   (b) Determine the balance point of the bridge above if *R* and *S* are interchanged.
+   (c) What happens if the galvanometer and cell are interchanged at the balance point of the bridge? Would the galvanometer show any current?
+   **3.11** A storage battery of emf 8.0 V and internal resistance 0.5 Ω is being charged by a 120 V dc supply using a series resistor of 15.5 Ω. What is the terminal voltage of the battery during charging? What is the purpose of having a series resistor in the charging circuit?
+   **3.12** In a potentiometer arrangement, a cell of emf 1.25 V gives a balance point at 35.0 cm length of the wire. If the cell is replaced by another cell and the balance point shifts to 63.0 cm, what is the emf of the second cell?
+   **3. 13** The number density of free electrons in a copper conductor estimated in Example 3.1 is 8.5 × 10²⁸ m⁻³. How long does an electron take to drift from one end of a wire 3.0 m long to its other end? The area of cross-section of the wire is 2.0 × 10⁻⁶ m² and it is carrying a current of 3.0 A.
 
 ### ADDITIONAL EXERCISES
 
-3. **14** The earth’s surface has a negative surface charge density of 10⁻⁹ C m⁻². The potential difference of 400 kV between the top of the atmosphere and the surface results (due to the low conductivity of the lower atmosphere) in a current of only 1800 A over the entire globe. If there were no mechanism of sustaining atmospheric electric
+   **3. 14** The earth’s surface has a negative surface charge density of 10⁻⁹ C m⁻². The potential difference of 400 kV between the top of the atmosphere and the surface results (due to the low conductivity of the lower atmosphere) in a current of only 1800 A over the entire globe. If there were no mechanism of sustaining atmospheric electric
 
 - field, how much time (roughly) would be required to neutralise the earth’s surface? (This never happens in practice because there is a mechanism to replenish electric charges, namely the continual thunderstorms and lightning in different parts of the globe). (Radius of earth = 6.37 × 10⁶ m.)
-- **3.15**
-- (a) Six lead-acid type of secondary cells each of emf 2.0 V and internal resistance 0.015 Ω are joined in series to provide a supply to a resistance of 8.5 Ω. What are the current drawn from the supply and its terminal voltage?
+- **3.15** (a) Six lead-acid type of secondary cells each of emf 2.0 V and internal resistance 0.015 Ω are joined in series to provide a supply to a resistance of 8.5 Ω. What are the current drawn from the supply and its terminal voltage?
 - (b) A secondary cell after long use has an emf of 1.9 V and a large internal resistance of 380 Ω. What maximum current can be drawn from the cell? Could the cell drive the starting motor of a car?
 - **3.16** Two wires of equal length, one of aluminium and the other of copper have the same resistance. Which of the two wires is lighter? Hence explain why aluminium wires are preferred for overhead power cables. (ρ<sub>Al</sub> = 2.63 × 10⁻⁸ Ω m, ρ<sub>Cu</sub> = 1.72 × 10⁻⁸ Ω m, Relative density of Al = 2.7, of Cu = 8.9.)
 - **3.17** What conclusion can you draw from the following observations on a resistor made of alloy manganin?
@@ -1353,42 +1370,38 @@ using which the value of one resistance can be determined, knowing the other thr
 | 1.0 | 19.7 | 7.0 | 138.2 |
 | 2.0 | 39.4 | 8.0 | 158.0 |
 
-**3.18** Answer the following questions:
+- **3.18** Answer the following questions:
+- (a) A steady current flows in a metallic conductor of non-uniform cross-section. Which of these quantities is constant along the conductor: current, current density, electric field, drift speed?
+- (b) Is Ohm’s law universally applicable for all conducting elements? If not, give examples of elements which do not obey Ohm’s law.
+- (c) A low voltage supply from which one needs high currents must have very low internal resistance. Why?
+- (d) A high tension (HT) supply of, say, 6 kV must have a very large internal resistance. Why?
+- **3.19** Choose the correct alternative:
+- (a) Alloys of metals usually have (greater/less) resistivity than that of their constituent metals.
+- (b) Alloys usually have much (lower/higher) temperature coefficients of resistance than pure metals.
+- (c) The resistivity of the alloy manganin is nearly independent of/ increases rapidly with increase of temperature.
+- (d) The resistivity of a typical insulator (e.g., amber) is greater than that of a metal by a factor of the order of (10²²/10²³).
+- **3.20** (a) Given *n* resistors each of resistance *R*, how will you combine them to get the (i) maximum (ii) minimum effective resistance? What is the ratio of the maximum to minimum resistance?
+- (b) Given the resistances of 1 Ω, 2 Ω, 3 Ω, how will be combine them to get an equivalent resistance of (i) (11/3) Ω (ii) (11/5) Ω, (iii) 6 Ω, (iv) (6/11) Ω?
+- (c) Determine the equivalent resistance of networks shown in Fig. 3.31.
 
-   (a) A steady current flows in a metallic conductor of non-uniform cross-section. Which of these quantities is constant along the conductor: current, current density, electric field, drift speed?
-
-   (b) Is Ohm’s law universally applicable for all conducting elements? If not, give examples of elements which do not obey Ohm’s law.
-
-   (c) A low voltage supply from which one needs high currents must have very low internal resistance. Why?
-
-   (d) A high tension (HT) supply of, say, 6 kV must have a very large internal resistance. Why?
-
-**3.19** Choose the correct alternative:
-
-   (a) Alloys of metals usually have (greater/less) resistivity than that of their constituent metals.
-
-   (b) Alloys usually have much (lower/higher) temperature coefficients of resistance than pure metals.
-
-   (c) The resistivity of the alloy manganin is nearly independent of/ increases rapidly with increase of temperature.
-
-   (d) The resistivity of a typical insulator (e.g., amber) is greater than that of a metal by a factor of the order of (10²²/10²³).
-3.20 (a) Given n resistors each of resistance R, how will you combine them to get the (i) maximum (ii) minimum effective resistance? What is the ratio of the maximum to minimum resistance? (b) Given the resistances of 1 Ω, 2 Ω, 3 Ω, how will be combine them to get an equivalent resistance of (i) (11/3) Ω (ii) (11/5) Ω, (iii) 6 Ω, (iv) (6/11) Ω? (c) Determine the equivalent resistance of networks shown in Fig. 3.31.
-
-![FIGURE 3.31](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p130_fig01_13112026.png)
+![FIGURE 3.31](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch03/p130_fig01-768f467b_07122026_295dcdcf.png)
 
 **FIGURE 3.31**
 
-**3.21** Determine the current drawn from a 12V supply with internal resistance 0.5Ω by the infinite network shown in Fig. 3.32. Each resistor has 1Ω resistance.
+- **3.21** Determine the current drawn from a 12V supply with internal resistance 0.5Ω by the infinite network shown in Fig. 3.32. Each resistor has 1Ω resistance.
 
 ![FIGURE 3.32](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p130_fig02_13112026.png)
 
 **FIGURE 3.32**
 
-**3.22** Figure 3.33 shows a potentiometer with a cell of 2.0 V and internal resistance 0.40 Ω maintaining a potential drop across the resistor wire AB. A standard cell which maintains a constant emf of 1.02 V (for very moderate currents upto a few mA) gives a balance point at 67.3 cm length of the wire. To ensure very low currents drawn from the standard cell, a very high resistance of 600 kΩ is put in series with it, which is shorted close to the balance point. The standard cell is then replaced by a cell of unknown emf ε and the balance point found similarly, turns out to be at 82.3 cm length of the wire.
+- **3.22** Figure 3.33 shows a potentiometer with a cell of 2.0 V and internal resistance 0.40 Ω maintaining a potential drop across the resistor wire AB. A standard cell which maintains a constant emf of 1.02 V (for very moderate currents upto a few mA) gives a balance point at 67.3 cm length of the wire. To ensure very low currents drawn from the standard cell, a very high resistance of 600 kΩ is put in series with it, which is shorted close to the balance point. The standard cell is then replaced by a cell of unknown emf ε and the balance point found similarly, turns out to be at 82.3 cm length of the wire.
 
-![FIGURE 3.33 (a) What is the value ε? (b) What purpose does the high resistance of 600 kΩ have?](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p130_fig03_13112026.png)
+![FIGURE 3.33](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch03/p130_fig03_13112026.png)
 
-**FIGURE 3.33** (a) What is the value ε? (b) What purpose does the high resistance of 600 kΩ have?
+**FIGURE 3.33**
+
+- (a) What is the value ε?
+- (b) What purpose does the high resistance of 600 kΩ have?
 
 - (c) Is the balance point affected by this high resistance?
 - (d) Would the method work in the above situation if the driver cell of the potentiometer had an emf of 1.0V instead of 2.0V?

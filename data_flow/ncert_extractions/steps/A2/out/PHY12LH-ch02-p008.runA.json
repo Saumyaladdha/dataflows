@@ -1,0 +1,125 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "यदि हमारे पास आवेश घनत्व ρ के अभिलाक्षणिक गुण का कोई संतत आवेश वितरण है तो पहले की भाँति उसे हम ∆v साइज़ के ρ∆v आवेशयुक्त लघु आयतन अवयवों में विभाजित कर सकते हैं। तब हम प्रत्येक आयतन अवयव के कारण विभव निर्धारित करके और समस्त योगदानों का योग करके (सही शब्दों में, समाकलित करके) समस्त आवेश वितरण के कारण विभव ज्ञात कर सकते हैं।",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["ρ", "v"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "अध्याय 1 में हम अध्ययन कर चुके हैं कि किसी एकसमान आवेशित गोलीय खोल के कारण किसी बाहर स्थित बिंदु के लिए विद्युत क्षेत्र इस प्रकार होता है, मानो खोल का समस्त आवेश उसके केंद्र पर संकेंद्रित हो। अत: खोल के बाहर स्थित किसी बिंदु पर आवेशित कोश के कारण विभव",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 612, 1132, 698],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "यहाँ q गोलीय खोल पर समस्त आवेश तथा R गोलीय कोश की त्रिज्या है। कोश के भीतर विद्युत क्षेत्र शून्य होता है। इससे यह ध्वनित होता है (देखिए अनुभाग 2.6) कि खोल के भीतर विभव नियत रहता है (क्योंकि खोल के भीतर आवेश को गति कराने से कोई कार्य नहीं होता), और, इसीलिए यह खोल के पृष्ठ के विभव के समान होता है।",
+      "bold_terms": [],
+      "italic_terms": ["q", "R"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 870, 1132, 955],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "उदाहरण 2.2 3 × 10⁻⁸C तथा –2 × 10⁻⁸C के दो आवेश एक-दूसरे से 15 cm दूरी पर रखे हैं। इन दोनों आवेशों को मिलाने वाली रेखा के किस बिंदु पर वैद्युत विभव शून्य है? अनंत पर वैद्युत विभव शून्य लीजिए।",
+      "bold_terms": ["उदाहरण 2.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "हल मान लीजिए धनावेश मूल बिंदु O पर रखा है। दोनों आवेशों को मिलाने वाली रेखा x-अक्ष है; तथा ऋणावेश मूल बिंदु के दाईं ओर रखा है (चित्र 2.7 देखिए)।",
+      "bold_terms": ["हल"],
+      "italic_terms": ["x"]
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [325, 1275, 930, 1372],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "चित्र 2.7"
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "मान लीजिए x-अक्ष पर वह वांछित बिंदु P है जहाँ वैद्युत विभव शून्य है। यदि बिंदु P का x-निर्देशांक x है, तो स्पष्ट रूप से x धनात्मक होना चाहिए। (x < 0 के लिए यह संभव नहीं हो सकता कि दो आवेशों के कारण वैद्युत विभव जुड़कर शून्य हो जाए।) यदि x मूल बिंदु O तथा A के बीच कहीं स्थित है, तो",
+      "bold_terms": [],
+      "italic_terms": ["x"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [158, 1620, 642, 1712],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "यहाँ x को cm में लिया गया है। अर्थात",
+      "bold_terms": [],
+      "italic_terms": ["x"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [224, 1768, 414, 1844],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "अथवा x = 9 cm",
+      "bold_terms": [],
+      "italic_terms": ["x"]
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "यदि बिंदु x विस्तारित रेखा OA पर है, तो वांछित शर्त के अनुसार",
+      "bold_terms": [],
+      "italic_terms": ["x"]
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [158, 1944, 346, 2020],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "51",
+    "स्थिरवैद्युत विभव",
+    "तथा धारिता",
+    "उदाहरण 2.2",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed \"उदाहरण 2.2\" is the vertical side tab beside the example box; the same label opening block 6 is the example's own printed label and is kept. The example 2.2 box runs on to the next page after the last equation. The last equation's denominator is printed x – 15 in the image, while the text layer's token order suggests 15 – x."
+}

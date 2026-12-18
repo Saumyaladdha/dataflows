@@ -1,0 +1,12 @@
+{
+  "kind": "table",
+  "header": ["राशि", "प्रतीक", "मात्रक", "विमाएँ", "समीकरण"],
+  "rows": [
+    ["चुंबकीय फ्लक्स", "$\\Phi_{\\mathrm{B}}$", "Wb (वेबर)", "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-1}}]$", "$\\Phi_{\\mathrm{B}} = \\mathbf{B}\\;\\;\\mathbf{A}$"],
+    ["विद्युत वाहक बल (emf)", "$\\varepsilon$", "V (वोल्ट)", "$[\\mathrm{M\\,L^{2}\\,T^{-3}\\,A^{-1}}]$", "$\\varepsilon = -\\mathrm{d}(N\\Phi_{\\mathrm{B}})/\\mathrm{d}t$"],
+    ["अन्योन्य प्रेरकत्व", "$M$", "H (हेनरी)", "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-2}}]$", "$\\varepsilon_{1} = -M_{12}\\left(\\mathrm{d}I_{2}/\\mathrm{d}t\\right)$"],
+    ["स्व-प्रेरकत्व", "$L$", "H (हेनरी)", "$[\\mathrm{M\\,L^{2}\\,T^{-2}\\,A^{-2}}]$", "$\\varepsilon = -L\\left(\\mathrm{d}I/\\mathrm{d}t\\right)$"]
+  ],
+  "repeated_header": false,
+  "note": "Row 1, last column: the crop shows only a blank gap between bold B and bold A, with no dot or other operator visible; copied as printed. The text above the table and the section below it (विचारणीय विषय) are outside the target box and were left out, as was the diagonal grey watermark."
+}

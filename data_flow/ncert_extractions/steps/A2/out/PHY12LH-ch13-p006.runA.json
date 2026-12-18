@@ -1,0 +1,92 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "¹⁶₈O को लें। इसमें 8 प्रोटॉन एवं 8 न्यूट्रॉन हैं। अत:,\n8 न्यूट्रॉनों का द्रव्यमान = 8 × 1.00866 u\n8 प्रोटॉनों का द्रव्यमान = 8 × 1.00727 u\n8 इलेक्ट्रॉनों का द्रव्यमान = 8 × 0.00055 u",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "इसलिए ¹⁶₈O के नाभिक का अपेक्षित द्रव्यमान = 8 × 2.01593 u = 16.12744 u",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "द्रव्यमान वर्णक्रममापी के प्रयोगों द्वारा प्राप्त ¹⁶₈O का परमाणु द्रव्यमान 15.99493 u है। इसमें से 8 इलेक्ट्रॉनों का द्रव्यमान (8 × 0.00055 u) घटाने पर ¹⁶₈O के नाभिक का प्रायोगिक मान 15.99053 u है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "अत: हम पाते हैं कि ऑक्सीजन ¹⁶₈O नाभिक का द्रव्यमान, इसके घटकों के कुल द्रव्यमान से 0.13691u कम है। नाभिक के द्रव्यमान एवं इसके घटकों के द्रव्यमान के अंतर ∆M, को द्रव्यमान क्षति कहते हैं, और इसका मान इस प्रकार व्यक्त किया जाता है :",
+      "bold_terms": [],
+      "italic_terms": ["द्रव्यमान क्षति"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 848, 1132, 898],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "द्रव्यमान-क्षति का अर्थ क्या है? यहीं पर आइंस्टाइन का द्रव्यमान-ऊर्जा समतुल्यता सिद्धांत अपनी भूमिका निभाता है। चूँकि, ऑक्सीजन नाभिक का द्रव्यमान इसके घटकों के द्रव्यमानों के योग (अबंधित अवस्था में 8 प्रोटॉन एवं 8 न्यूट्रॉन का) से कम होता है, ऑक्सीजन नाभिक की समतुल्य ऊर्जा इसके घटकों की समतुल्य ऊर्जाओं के योग से कम होती है। यदि आप ऑक्सीजन नाभिक को 8 प्रोटॉनों एवं 8 न्यूट्रॉनों में विखंडित करना चाहें तो आपको यह अतिरिक्त ऊर्जा, ∆M c², इस नाभिक को प्रदान करनी होगी। इसके लिए आवश्यक यह ऊर्जा E_b, द्रव्यमान क्षति से निम्नलिखित समीकरण द्वारा संबंधित होती है :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1222, 1132, 1274],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "box",
+      "text": "उदाहरण 13.3 एक परमाणु द्रव्यमान मात्रक के समतुल्य ऊर्जा का मान पहले जूल और फिर MeV में ज्ञात कीजिए। इसका उपयोग करके ¹⁶₈O की द्रव्यमान क्षति MeV/c² में व्यक्त कीजिए।\nहल\n1u = 1.6605 × 10⁻²⁷ kg\nइसको ऊर्जा के मात्रकों में परिवर्तित करने के लिए हम इसको c² से गुणा करते हैं एवं पाते हैं कि इसके\nसमतुल्य ऊर्जा = 1.6605 × 10⁻²⁷ × (2.9979 × 10⁸)² kg m²/s²\n= 1.4924 × 10⁻¹⁰ J",
+      "bold_terms": ["उदाहरण 13.3", "हल"],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [272, 1618, 545, 1702],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "box",
+      "text": "= 0.9315 × 10⁹ eV\n= 931.5 MeV\nअथवा 1u = 931.5 MeV/c²\n¹⁶₈O के लिए ∆M = 0.13691 u = 0.13691×931.5 MeV/c²\n= 127.5 MeV/c²\n∴ ¹⁶₈O को इसके घटकों में विभाजित करने के लिए आवश्यक ऊर्जा 127.5 MeV/c² है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "यदि कुछ न्यूट्रॉनों एवं प्रोटॉनों को पास-पास लाकर, निश्चित आवेश एवं द्रव्यमान वाला एक नाभिक बनाया जाए तो इस प्रक्रिया में ∆E_b ऊर्जा मुक्त होगी। यह ऊर्जा ∆E_b नाभिक की",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "नाभिक",
+    "311",
+    "उदाहरण 13.3",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 13.3' is the vertical side tab beside the example box, not the box's own bold lead-in, which is kept in n=8. The example box is one printed box: n=8, n=9 (its stacked fraction line, deferred) and n=10 belong together. previous_page_last_block is null; the first line is set flush left without the paragraph indent used elsewhere on the page, so it is marked as continuing. E_b stands for E with subscript b, which has no Unicode subscript character."
+}

@@ -52,7 +52,7 @@ def slugify(s):
 def chapter_dir(book_id, chapter_num, title):
     subject, klass, edition = design_lib.parse_book_id(book_id)
     return os.path.join(
-        ROOT, "data", f"{EDITION_WORD[edition]}_ncert", f"class_{klass}",
+        ROOT, "data", f"{EDITION_WORD[edition]}_ncert", design_lib.medium_dir(book_id), f"class_{klass}",
         SUBJECT_WORD[subject], f"ch{chapter_num:02d}_{slugify(title)}")
 
 
@@ -243,7 +243,7 @@ def main():
 
     jobs = []
     for c in a.chapters:
-        m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", c)
+        m = re.fullmatch(r"([A-Z]{3}\d{2}[LO]H?)-ch(\d+)", c)
         if not m:
             raise SystemExit(f"bad chapter id {c!r}; expected like BIO11L-ch03")
         jobs.append((m.group(1), int(m.group(2))))

@@ -1,0 +1,13 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "G",
+    "R_G",
+    "G",
+    "R_G",
+    "R",
+    "वोल्टमीटर"
+  ],
+  "note": "No caption is printed inside target_box_in_crop; the caption text starting 'चित्र 4.22' lies below the box and is excluded, as are the previous figure's caption above and the body text at left. R_G is printed as italic R with subscript G. The first G and R_G belong to the upper circuit; an arrow points down to the lower circuit (dashed box) holding the second G, R_G and R, with वोल्टमीटर printed under it; a flat list cannot show this grouping."
+}

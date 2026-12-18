@@ -1,0 +1,17 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "(a)",
+    "(e)",
+    "मुक्त आकाश",
+    "(b)",
+    "(f)",
+    "(c)",
+    "N",
+    "S",
+    "(d)",
+    "(g)"
+  ],
+  "note": "No caption is printed inside target_box_in_crop. The caption line \"चित्र 5.6\" is printed just below the box (outside it), so it is excluded from caption. Also excluded as outside the box: the example text above (उदाहरण 5.3), the side-strip text and the footer. The figure has seven sub-figures (a) to (g) in two columns; labels are listed top-left to bottom-right. The flat list does not show that \"मुक्त आकाश\" belongs to sub-figure (b) and that N and S belong to sub-figure (g)."
+}

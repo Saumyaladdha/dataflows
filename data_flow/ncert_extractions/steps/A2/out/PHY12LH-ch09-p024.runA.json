@@ -1,0 +1,83 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [545, 282, 1370, 850],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "चित्र 9.24 संयुक्त सूक्ष्मदर्शी द्वारा प्रतिबिंब बनने का किरण आरेख।",
+      "bold_terms": ["चित्र 9.24"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "दूसरे लेंस के लिए बिंब का कार्य करता है। इस दूसरे लेंस को नेत्रिका (eye-piece) कहते हैं, जो वास्तविक रूप से सरल सूक्ष्मदर्शी अथवा आवर्धक के रूप में कार्य करके अंतिम आवर्धित आभासी प्रतिबिंब बनाता है। इस प्रकार पहला उलटा प्रतिबिंब नेत्रिका के फोकस बिंदु के निकट (फ़ोकस पर या इसके अंदर) होता है, यह नेत्रिका से इतनी दूरी पर होता है जो अंतिम प्रतिबिंब को अनंत पर बनाने के लिए उपयुक्त होती है तथा उस स्थिति के भी काफ़ी निकट होती है जिस पर यदि प्रतिबिंब स्थित हो तो अंतिम निकट बिंदु पर बने। स्पष्टत:, अंतिम प्रतिबिंब मूल बिंब के सापेक्ष उलटा बनता है।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "अब हम संयुक्त सूक्ष्मदर्शी के कारण आवर्धन प्राप्त करेंगे। चित्र 9.24 का किरण आरेख यह दर्शाता है कि अभिदृश्यक के कारण (रैखिक) आवर्धन, अर्थात h′/h, बराबर है",
+      "bold_terms": [],
+      "italic_terms": ["h′", "h"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 1378, 1108, 1466],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "यहाँ हमने इस परिमाण का उपयोग किया है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 1522, 780, 1612],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "यहाँ h′ पहले प्रतिबिंब का साइज़ है तथा बिंब का साइज़ h एवं अभिदृश्यक की फ़ोकस दूरी f₀ है। पहला प्रतिबिंब नेत्रिका के फ़ोकस बिंदु के निकट बनता है। दूरी L, अर्थात, अभिदृश्यक के द्वितीय फ़ोकस बिंदु तथा नेत्रिका (फ़ोकस दूरी fₑ) के पहले फ़ोकस बिंदु के बीच की दूरी को संयुक्त सूक्ष्मदर्शी की ट्यूब लंबाई कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["h′", "h", "f₀", "L", "fₑ"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "क्योंकि पहला उलटा प्रतिबिंब नेत्रिका के फ़ोकस बिंदु के निकट बनता है, उपरोक्त चर्चा से प्राप्त परिणाम का उपयोग हम सरल सूक्ष्मदर्शी के लिए करके इसके कारण (कोणीय) आवर्धन mₑ प्राप्त करते हैं [समीकरण 9.39], जबकि अंतिम प्रतिबिंब किसी निकट बिंदु पर बनता है। यह है",
+      "bold_terms": [],
+      "italic_terms": ["mₑ"]
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 1936, 1456, 2024],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "244",
+    "Reprint 2026-27"
+  ],
+  "note": "The figure is printed at the top of the page; the prose that continues from the previous page is block n=3, below the figure and its caption. previous_page_last_block was null, so the continuation is judged from the page itself, which starts mid-sentence."
+}

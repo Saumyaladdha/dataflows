@@ -1,0 +1,32 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "इसीलिए इस स्थिति में M₂₁ की गणना भी अत्यंत कठिन होगी। ऐसी स्थितियों में M₁₂=M₂₁ जैसी समानता अत्यंत लाभकारी होगी।", "continues_from_previous": true, "bold_terms": [], "italic_terms": ["M"]},
+    {"n": 2, "kind": "paragraph", "text": "उपरोक्त उदाहरण की व्याख्या हमने यह मान कर की है कि परिनालिकाओं के अंदर माध्यम वायु है। इसके स्थान पर यदि µᵣ सापेक्ष चुंबकशीलता का माध्यम मौजूद होता तो अन्योन्य प्रेरकत्व का मान होता", "bold_terms": [], "italic_terms": ["µ"]},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [170, 506, 425, 556], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "यह जानना भी महत्वपूर्ण है कि कुंडलियों, परिनालिकाओं आदि के युग्म का अन्योन्य प्रेरकत्व उनके पृथक्करण एवं साथ-ही-साथ उनके सापेक्ष दिक्विन्यास (orientation) पर निर्भर है।", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "box", "text": "उदाहरण 6.8 दो संकेन्द्री वृत्ताकार कुंडलियाँ, एक कम त्रिज्या r₁ की तथा दूसरी अधिक त्रिज्या r₂ की, ऐसी कि r₁ << r₂, समाक्षी रखी हैं तथा दोनों के केन्द्र संपाती हैं। इस व्यवस्था के लिए अन्योन्य प्रेरकत्व ज्ञात कीजिए।", "bold_terms": ["उदाहरण 6.8"], "italic_terms": ["r"]},
+    {"n": 6, "kind": "box", "text": "हल माना कि बाह्य वृत्ताकार कुंडली में से I₂ धारा प्रवाहित होती है। कुंडली के केन्द्र पर चुंबकीय क्षेत्र है B₂ = µ₀I₂ / 2r₂ । क्योंकि दूसरी समाक्षी कुंडली की त्रिज्या अत्यंत अल्प है, उसके अनुप्रस्थ काट क्षेत्रफल पर B₂ का मान स्थिर माना जा सकता है। अत:,", "bold_terms": ["हल"], "italic_terms": ["I", "B", "µ", "r"]},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [170, 938, 350, 1110], "text": ""},
+    {"n": 8, "kind": "box", "text": "इस प्रकार,", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [172, 1156, 338, 1238], "text": ""},
+    {"n": 10, "kind": "box", "text": "समीकरण (6.12) से", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [172, 1298, 436, 1388], "text": ""},
+    {"n": 12, "kind": "box", "text": "ध्यान दीजिए कि हमने M₁₂ की गणना Φ₁ के सन्निकट मान से यह मानते हुए की है कि चुंबकीय क्षेत्र B₂ का मान क्षेत्रफल π r₁² पर एकसमान है। तथापि, हम इस मान को स्वीकार कर सकते हैं क्योंकि r₁ << r₂ ।", "bold_terms": [], "italic_terms": ["M", "Φ", "B", "r"]},
+    {"n": 13, "kind": "paragraph", "text": "अब, अनुच्छेद 6.2 के प्रयोग 6.3 को स्मरण करें। उस प्रयोग में, जब भी कुंडली C₂ में धारा परिवर्तित होती है, कुंडली C₁ में विद्युत वाहक बल प्रेरित होता है। मान लीजिए कुंडली C₁ (माना N₁ फेरों वाली) में फ्लक्स Φ₁ है, जबकि कुंडली C₂ में धारा I₂ है।", "bold_terms": [], "italic_terms": ["C", "N", "Φ", "I"]},
+    {"n": 14, "kind": "paragraph", "text": "तब समीकरण (6.7) से हमें प्राप्त होगा", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [170, 1730, 328, 1770], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "समय के साथ परिवर्तनशील धाराओं के लिए", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [172, 1820, 428, 1906], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "क्योंकि कुंडली C₁ में प्रेरक विद्युत वाहक बल का मान है", "bold_terms": [], "italic_terms": ["C"]},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [172, 1966, 378, 2052], "text": ""}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "वैद्युतचुंबकीय प्रेरण",
+    "165",
+    "उदाहरण 6.8",
+    "Reprint 2026-27"
+  ],
+  "note": "The first line is set flush left (other paragraphs on the page are indented), so it is read as the continuation of a paragraph from the previous page; previous_page_last_block was null. The page ends on a displayed equation inside an unfinished 'क्योंकि ...' sentence. 'उदाहरण 6.8' in the removed list is the vertical label on the blue side tab, not the bold lead-in of block 5."
+}

@@ -41,7 +41,7 @@ from lib import quote_verify
 _ELLIPSES = ("...", "…")
 # A book id is {SUBJ}{CLASS}{EDITION-LETTER} (spec 6.1), and a passage id starts with it:
 # "BIO11O-CH10-P05" -> edition letter "O". "L" = latest, "O" = older, "M" = lab manual.
-_PASSAGE_ID_RE = re.compile(r"^([A-Z]{3})(\d{2})([LOM])-")
+_PASSAGE_ID_RE = re.compile(r"^([A-Z]{3})(\d{2})([LOM])H?-")
 
 
 def _edition_letter(passage_id):

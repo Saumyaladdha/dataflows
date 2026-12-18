@@ -22,7 +22,7 @@ import argparse
 import glob
 import json
 import os
-import re
+import hindi_re as re
 import shutil
 import subprocess
 import sys

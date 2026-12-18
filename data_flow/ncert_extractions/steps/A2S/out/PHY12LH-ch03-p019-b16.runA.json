@@ -1,0 +1,27 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "B",
+    "4Ω",
+    "I₃",
+    "2Ω",
+    "I₂",
+    "I₂ + I₃",
+    "10 V",
+    "ε",
+    "I₁",
+    "I₁",
+    "C",
+    "A",
+    "5 V",
+    "1Ω",
+    "I₁–I₂",
+    "I₂ + I₃ - I₁",
+    "2Ω",
+    "I₃",
+    "4Ω",
+    "D"
+  ],
+  "note": "The printed caption line 'चित्र 3.17' lies below target_box_in_crop, so caption is left empty; the example heading line above the box and the watermark are also excluded. Circuit diagram: the flat label list cannot show which branch each resistor, cell or current belongs to. Repeated labels (I₁, I₃, 2Ω, 4Ω) are each printed twice."
+}

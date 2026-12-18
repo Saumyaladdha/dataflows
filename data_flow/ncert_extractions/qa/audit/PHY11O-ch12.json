@@ -1,0 +1,47 @@
+{
+ "chapter_id": "PHY11O-ch12",
+ "pages": 20,
+ "book_pages": 20,
+ "counts": {
+  "missing_words": 1,
+  "line_end": 2,
+  "missing": 1,
+  "extra": 1
+ },
+ "by_page": {
+  "p01": {
+   "missing_words": [
+    "welve"
+   ]
+  },
+  "p05": {
+   "line_end": [
+    {
+     "book": "∆ Q = Heat supplied to the system by the",
+     "render": "∆ Q = Heat supplied to the system by the surroundings",
+     "y": 142
+    }
+   ],
+   "missing": [
+    {
+     "book": "∆ W = Work done by the system on the",
+     "y": 169
+    }
+   ]
+  },
+  "p06": {
+   "extra": [
+    "some"
+   ]
+  },
+  "p07": {
+   "line_end": [
+    {
+     "book": "term mechanical equivalent is now",
+     "render": "term mechanical | equivalent",
+     "y": 604
+    }
+   ]
+  }
+ }
+}

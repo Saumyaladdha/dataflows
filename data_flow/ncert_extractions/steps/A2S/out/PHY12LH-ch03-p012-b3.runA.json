@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{array}{l} R_{0} = 5\\ \\Omega,\\ R_{100} = 5.23\\ \\Omega \\text{ तथा } R_{\\mathrm{t}} = 5.795\\ \\Omega \\\\ \\text{अब,} \\qquad t = \\frac{R_{t} - R_{o}}{R_{100} - R_{o}} \\times 100, \\qquad R_{t} = R_{o} (1 + \\alpha\\, t) \\end{array}",
+  "number": "",
+  "note": "Two printed rows. The denominator of the fraction in the second row hangs just below the target box but belongs to this row, so it is included. Subscripts are as printed: zero in R_0 in the first row, letter o in R_o in the second row. The word 'अब,' is printed inside the box at the start of the second row and is kept. Excluded as outside the target box: the word 'हल' to the left of the first row, the problem statement above, and the two '=' rows below."
+}

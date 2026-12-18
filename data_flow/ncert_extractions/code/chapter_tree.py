@@ -36,7 +36,7 @@ NCERT had written them.
 """
 
 import hashlib
-import re
+import hindi_re as re
 
 # Prefixes are part of the id, so an id says what it is without a lookup: `p_7Kq2xP` is a
 # paragraph, `s_qwULfF` a section. Matches the schema's examples.
@@ -333,7 +333,10 @@ _FURNITURE = {"page_furniture", "running_header", "page_number", "reprint_line",
 
 _SECTION_RE = re.compile(r"^\s*(\d+(?:\.\d+){0,3})\s+(\S.*)$")
 _UNNUMBERED = {"summary": "summary", "exercises": "exercises", "exercise": "exercises",
-               "glossary": "summary"}
+               "glossary": "summary",
+               # (the Hindi books' own headings: unknown, `अभ्यास` was one more section under
+               # 13.7.3 and its exercises one list, not questions)
+               "सारांश": "summary", "अभ्यास": "exercises"}
 
 
 def classify_heading(text):

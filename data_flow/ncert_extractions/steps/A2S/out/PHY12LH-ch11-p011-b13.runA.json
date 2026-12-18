@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} \\lambda &= hc/(eV_{\\mathrm{o}} + \\phi_0) \\\\ &= \\frac{(6.63 \\times 10^{-34}\\,\\mathrm{J\\,s}) \\times (3 \\times 10^{8}\\,\\mathrm{m/s})}{(0.60\\,\\mathrm{eV} + 2.14\\,\\mathrm{eV})} \\\\ &= \\frac{19.89 \\times 10^{-26}\\,\\mathrm{J\\,m}}{(2.74\\,\\mathrm{eV})} \\end{aligned}",
+  "number": "",
+  "note": "Three printed lines inside the target box. The subscript of V in the first line is printed as the letter o, not the digit 0 (the line above the box prints V with digit 0); copied as printed. Excluded as outside the target box: the word 'अथवा' to the left of the first line, the equation line above (eV_0 = h\\nu - \\phi_0 = ...) and the line below (\\lambda = ... = 454 nm). No equation number is printed."
+}

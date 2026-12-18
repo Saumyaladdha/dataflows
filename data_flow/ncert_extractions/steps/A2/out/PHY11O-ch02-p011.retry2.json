@@ -1,0 +1,240 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "mass density is obtained by deviding mass by the volume of the substance. If we have errors in the measurement of mass and of the sizes or dimensions, we must know what the error will be in the density of the substance. To make such estimates, we should learn how errors combine in various mathematical operations. For this, we use the following procedure.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "text": "How will you measure the length of a line?",
+   "bold_terms": [
+    "How will you measure the length of a line?"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 21,
+   "kind": "box",
+   "text": "What a naïve question, at this stage, you might say! But what if it is not a straight line? Draw a zigzag line in your copy, or on the blackboard. Well, not too difficult again. You might take a thread, place it along the line, open up the thread, and measure its length.\nNow imagine that you want to measure the length of a national highway, a river, the railway track between two stations, or the boundary between two states or two nations. If you take a string of length 1 metre or 100 metre, keep it along the line, shift its position every time, the arithmetic of man-hours of labour and expenses on the project is not commensurate with the outcome. Moreover, errors are bound to occur in this enormous task. There is an interesting fact about this. France and Belgium share a common international boundary, whose length mentioned in the official documents of the two countries differs substantially!\nGo one step beyond and imagine the coastline where land meets sea. Roads and rivers have fairly mild bends as compared to a coastline. Even so, all documents, including our school books, contain information on the length of the coastline of Gujarat or Andhra Pradesh, or the common boundary between two states, etc. Railway tickets come with the distance between stations printed on them. We have ‘milestones’ all along the roads indicating the distances to various towns. So, how is it done?\nOne has to decide how much error one can tolerate and optimise cost-effectiveness. If you want smaller errors, it will involve high technology and high costs. Suffice it to say that it requires fairly advanced level of physics, mathematics, engineering and technology. It belongs to the areas of fractals, which has lately become popular in theoretical physics. Even then one doesn’t know how much to rely on the figure that props up, as is clear from the story of France and Belgium. Incidentally, this story of the France-Belgium discrepancy appears on the first page of an advanced Physics book on the subject of fractals and chaos!",
+   "continues_from_previous": false,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "heading",
+   "text": "(a) Error of a sum or a difference"
+  },
+  {
+   "n": 4,
+   "kind": "paragraph",
+   "text": "Suppose two physical quantities A and B have measured values A ± ∆A, B ± ∆B respectively where ∆A and ∆B are their absolute errors. We wish to find the error ∆Z in the sum",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1135,
+    392,
+    1290,
+    428
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "We have by addition, Z ± ∆Z",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1135,
+    456,
+    1445,
+    493
+   ],
+   "text": ""
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "The maximum possible error in Z",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1135,
+    523,
+    1340,
+    558
+   ],
+   "text": ""
+  },
+  {
+   "n": 10,
+   "kind": "paragraph",
+   "text": "For the difference Z = A – B,  we have",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    984,
+    592,
+    1550,
+    727
+   ],
+   "text": ""
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "The maximum value of the error ∆Z  is again ∆A + ∆B.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 13,
+   "kind": "paragraph",
+   "text": "Hence the rule : When two quantities are added or subtracted, the absolute error in the final result is the sum of the absolute errors in the individual quantities.",
+   "bold_terms": [
+    "Hence the rule : When two quantities are added or subtracted, the absolute error in the final result is the sum of the absolute errors in the individual quantities"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 14,
+   "kind": "box",
+   "text": "Example 2.8  The temperatures of two bodies measured by a thermometer are t₁ = 20 °C ± 0.5 °C and t₂ = 50 °C ± 0.5 °C. Calculate the temperature difference and the error theirin.",
+   "bold_terms": [
+    "Example 2.8"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 15,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    984,
+    1170,
+    1632,
+    1262
+   ],
+   "text": ""
+  },
+  {
+   "n": 16,
+   "kind": "heading",
+   "text": "(b) Error of a product or a quotient"
+  },
+  {
+   "n": 17,
+   "kind": "paragraph",
+   "text": "Suppose Z = AB and the measured values of A and B are A ± ∆A and B ± ∆B. Then",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 18,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1060,
+    1382,
+    1562,
+    1468
+   ],
+   "text": ""
+  },
+  {
+   "n": 19,
+   "kind": "paragraph",
+   "text": "Dividing LHS by Z and RHS by AB we have,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 20,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    984,
+    1512,
+    1632,
+    1553
+   ],
+   "text": ""
+  },
+  {
+   "n": 21,
+   "kind": "paragraph",
+   "text": "Since ∆A and ∆B are small, we shall ignore their product.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 22,
+   "kind": "paragraph",
+   "text": "Hence the maximum relative error",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 23,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    984,
+    1677,
+    1340,
+    1716
+   ],
+   "text": ""
+  },
+  {
+   "n": 24,
+   "kind": "paragraph",
+   "text": "You can easily verify that this is true for division also.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 25,
+   "kind": "paragraph",
+   "text": "Hence the rule : When two quantities are multiplied or divided, the relative error in the result is the sum of the relative errors in the multipliers.",
+   "bold_terms": [
+    "Hence the rule : When two quantities are multiplied or divided, the relative error in the result is the sum of the relative errors in the multipliers"
+   ],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "26",
+  "PHYSICS",
+  "2022-23"
+ ],
+ "note": "previous_page_last_block is null although page is 11; the left-column paragraph 'mass density is obtained by deviding mass by...' begins mid-sentence (lower case) and clearly continues the previous page's main text, so it is placed first as n=1 with continues_from_previous true, ahead of the floating sidebar box 'How will you measure the length of a line?' which is printed above it in the left column. Display equations (incl. the Example 2.8 Answer lines with the bold 'Answer' label) are deferred as needs_special. The book prints a raised 0 for the degree sign in Example 2.8; written as °. Misprints 'deviding' and 'theirin' kept as printed. The reprint stamp on this page reads 2022-23 (not 2024-25). | retry2: the box's title and body are two blocks."
+}

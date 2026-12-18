@@ -18,7 +18,10 @@
 - *7.12 Dynamics of rotational motion about a fixed axis*
 - *7.13 Angular momentum in case of rotation about a fixed axis*
 - *7.14 Rolling motion*
-- *Summary Points to Ponder Exercises Additional exercises*
+- *Summary*
+- *Points to Ponder*
+- *Exercises*
+- *Additional exercises*
 
 **Chapter Seven**
 
@@ -58,7 +61,7 @@ In order to understand what this ‘something else’ is, let us take a rigid bo
 (a) A ceiling fan
 (b) A potter’s wheel*.
 
-Let us try to understand what rotation is, what characterises rotation. You may notice that **in rotation of a rigid body about a fixed axis, every particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has its centre on the axis**. Fig. 7.4 shows the rotational motion of a rigid body about a fixed axis (the *z*-axis of the frame of reference). Let P₁ be a particle of the rigid body, arbitrarily chosen and at a distance *r*₁ from fixed axis. The particle P₁ describes a circle of radius *r*₁ with its centre C₁ on the fixed axis. The circle lies in a plane perpendicular to the axis. The figure also shows another particle P₂ of the rigid body, P₂ is at a distance *r*₂ from the fixed axis. The particle P₂ moves in a circle of radius *r*₂ and with centre C₂ on the axis. This circle, too, lies in a plane perpendicula*r* to the axis. Note that the circles described by P₁ and P₂ may lie in different planes; both these planes, however, are perpendicular to the fixed axis. For any particle on the axis like P₃, r = 0. Any such particle remains stationary while the body rotates. This is expected since the axis of rotation is fixed.
+Let us try to understand what rotation is, what characterises rotation. You may notice that **in rotation of a rigid body about a fixed axis, every particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has its centre on the axis**. Fig. 7.4 shows the rotational motion of a rigid body about a fixed axis (the *z*-axis of the frame of reference). Let P₁ be a particle of the rigid body, arbitrarily chosen and at a distance *r*₁ from fixed axis. The particle P₁ describes a circle of radius *r*₁ with its centre C₁ on the fixed axis. The circle lies in a plane perpendicular to the axis. The figure also shows another particle P₂ of the rigid body, P₂ is at a distance *r*₂ from the fixed axis. The particle P₂ moves in a circle of radius *r*₂ and with centre C₂ on the axis. This circle, too, lies in a plane perpendicular to the axis. Note that the circles described by P₁ and P₂ may lie in different planes; both these planes, however, are perpendicular to the fixed axis. For any particle on the axis like P₃, *r* = 0. Any such particle remains stationary while the body rotates. This is expected since the axis of rotation is fixed.
 
 ![Fig. 7.5 (a) A spinning top (The point of contact of the top with the ground, its tip O, is fixed.)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p143_fig01_06112026.png)
 
@@ -162,9 +165,9 @@ $$
 \text{and} \quad Z = \frac{\sum m_i z_i}{M} \tag{7.4c}
 $$
 
-Here M = ∑mᵢ is the total mass of the system. The index *i* runs from 1 to *n; m*ᵢ is the mass of the iᵗʰ particle and the position of the iᵗʰ particle is given b*y* (xᵢ, yᵢ, zᵢ).
+Here M = ∑mᵢ is the total mass of the system. The index *i* runs from 1 to *n; m*ᵢ is the mass of the iᵗʰ particle and the position of the iᵗʰ particle is given by (xᵢ, yᵢ, zᵢ).
 
-Eqs. (7.4a), (7.4b) and (7.4c) can be combined into one equation using the notation of position vectors. Let rᵢ be the position vector of the iᵗʰ particle and R be the position vector of the centre of mass:
+Eqs. (7.4a), (7.4b) and (7.4c) can be combined into one equation using the notation of position vectors. Let rᵢ be the position vector of the iᵗʰ particle and **R** be the position vector of the centre of mass:
 
 $$
 \mathbf{r}_i = x_i \hat{\mathbf{i}} + y_i \hat{\mathbf{j}} + z_i \hat{\mathbf{k}}
@@ -182,7 +185,7 @@ The sum on the right hand side is a vector sum.
 
 Note the economy of expressions we achieve by use of vectors. If the origin of the frame of reference (the coordinate system) is chosen to be the centre of mass then ∑mᵢrᵢ = 0 for the given system of particles.
 
-A rigid body, such as a metre stick or a flywheel, is a system of closely packed particles; Eqs. (7.4a), (7.4b), (7.4c) and (7.4d) are therefore, applicable to a rigid body. The number of particles (atoms or molecules) in such a body is so large that it is impossible to carry out the summations over individual particles in these equations. Since the spacing of the particles is small, we can treat the body as a continuous distribution of mass. We subdivide the body into *n* small elements of mass; ∆*m*₁, ∆*m*₂... ∆mₙ; the iᵗʰ element ∆mᵢ is taken to be located about the point (xᵢ, yᵢ, zᵢ). The coordinates of the centre of mass are then approximatel*y* given by
+A rigid body, such as a metre stick or a flywheel, is a system of closely packed particles; Eqs. (7.4a), (7.4b), (7.4c) and (7.4d) are therefore, applicable to a rigid body. The number of particles (atoms or molecules) in such a body is so large that it is impossible to carry out the summations over individual particles in these equations. Since the spacing of the particles is small, we can treat the body as a continuous distribution of mass. We subdivide the body into *n* small elements of mass; ∆*m*₁, ∆*m*₂... ∆mₙ; the iᵗʰ element ∆mᵢ is taken to be located about the point (xᵢ, yᵢ, zᵢ). The coordinates of the centre of mass are then approximately given by
 
 $$
 X = \frac{\sum (\Delta m_i) x_i}{\sum \Delta m_i}, Y = \frac{\sum (\Delta m_i) y_i}{\sum \Delta m_i}, Z = \frac{\sum (\Delta m_i) z_i}{\sum \Delta m_i}
@@ -226,7 +229,7 @@ The same symmetry argument will apply to homogeneous rings, discs, spheres, or e
 
 ***Example 7.1*** Find the centre of mass of three particles at the vertices of an equilateral triangle. The masses of the particles are 100g, 150g, and 200g respectively. Each side of the equilateral triangle is 0.5m long.
 
-### Answer
+### *Answer*
 
 ![Fig. 7.9](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p146_fig01_06112026.png)
 
@@ -280,7 +283,7 @@ $$
 M \frac{\mathrm{d}\mathbf{R}}{\mathrm{d}t} = m_1 \frac{\mathrm{d}\mathbf{r}_1}{\mathrm{d}t} + m_2 \frac{\mathrm{d}\mathbf{r}_2}{\mathrm{d}t} + ... + m_n \frac{\mathrm{d}\mathbf{r}_n}{dt} \\ \text{or} \\ M \mathbf{V} = m_1 \mathbf{v}_1 + m_2 \mathbf{v}_2 + ... + m_n \mathbf{v}_n \tag{7.8}
 $$
 
-where **v**₁ (= d**r**₁ /d*t*) is the velocity of the first particle **v**₂ (= dr₂/dt) is the velocity of the secon*d* particle etc. and V = dR/*dt* is the velocity of the centre of mass. Note that we assumed the masses *m*₁, *m*₂, ... etc. do not change in time. We have therefore, treated them as constants in differentiating the equations with respect to time.
+where **v**₁ (= d**r**₁ /d*t*) is the velocity of the first particle **v**₂ (= d**r**₂/*dt*) is the velocity of the second particle etc. and **V** = d**R**/dt is the velocity of the centre of mass. Note that we assumed the masses *m*₁, *m*₂, ... etc. do not change in time. We have therefore, treated them as constants in differentiating the equations with respect to time.
 
 Differentiating Eq.(7.8) with respect to time, we obtain
 
@@ -380,10 +383,10 @@ $$
 P_x = c_1, P_y = c_2 \text{ and } P_z = c_3 \tag{7.18b}
 $$
 
-Here P<sub>x</sub>, P<sub>y</sub> and P<sub>z</sub> are the components of the total linear momentum vector *P* along the x–, y– and z–axes respectively; *c*₁, *c*₂ and *c*₃ are constants.
+Here *P<sub>x</sub>*, *P<sub>y</sub>* and *P<sub>z</sub>* are the components of the total linear momentum vector **P** along the *x–, y–* and *z–*axes respectively; *c*₁, *c*₂ and *c*₃ are constants.
 
 ![Fig. 7.13 (a) A heavy nucleus radium (Ra) splits into a lighter nucleus radon (Rn) and an alpha particle (nucleus of helium atom). The CM of the system is in uniform motion.
-(b) The same spliting of the heavy nucleus radium (Ra) with the centre of mass at rest. The two product particles fly back to back.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p150_fig02_06112026.png)
+(b) The same spliting of the heavy nucleus radium (Ra) with the centre of mass at rest. The two product particles fly back to back.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch07/p150_fig02-97921710_07122026_92abb6f6.png)
 
 ***Fig. 7.13 (a)*** *A heavy nucleus radium (Ra) splits into a lighter nucleus radon (Rn) and an alpha particle (nucleus of helium atom). The CM of the system is in uniform motion*.
 (***b***) *The same spliting of the heavy nucleus radium (Ra) with the centre of mass at rest. The two product particles fly back to back*.
@@ -396,7 +399,7 @@ If we observe the decay from the frame of reference in which the centre of mass 
 
 ![Figure 7.14 (b)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p150_fig01b_06112026.png)
 
-***Fig. 7.14 (a)*** *Trajectories of two stars, S*₁ (*dotted line) and S*₂ *(solid line) forming a binary system with their centre of mass C in uniform motion*.
+***Fig. 7.14 (a)*** *Trajectories of two stars, S*₁ *(dotted line) and S*₂ *(solid line) forming a binary system with their centre of mass C in uniform motion*.
 (***b***) *The same binary system, with the centre of mass C at rest*.
 
 In many problems on the system of particles, as in the above radioactive decay problem, it is convenient to work in the centre of mass frame rather than in the laboratory frame of reference.
@@ -413,7 +416,7 @@ We shall now define another product of two vectors. This product is a vector. Tw
 
 ### Definition of Vector Product
 
-A vector product of two vectors **a** and **b** is a vector **c** such that (i) magnitude of **c** = *c* = *ab* sin θ where a and b are magnitudes of **a** and **b** and θ is the angle between the two vectors. (ii) **c** is perpendicular to the plane containing a and b. (iii) if we take a right handed screw with its head lying in the plane of a and b and the screw perpendicular to this plane, and if we turn the head in the direction from a to b, then the tip of the screw advances in the direction of c. This right handed screw rule is illustrated in Fig. 7.15a.
+A vector product of two vectors **a** and **b** is a vector **c** such that (i) magnitude of **c** = *c* = *ab* sin θ where a and b are magnitudes of **a** and **b** and θ is the angle between the two vectors. (ii) **c** is perpendicular to the plane containing **a** and **b**. (iii) if we take a right handed screw with its head lying in the plane of **a** and **b** and the screw perpendicular to this plane, and if we turn the head in the direction from **a** to **b**, then the tip of the screw advances in the direction of **c**. This right handed screw rule is illustrated in Fig. 7.15a.
 
 Alternately, if one curls up the fingers of right hand around a line perpendicular to the plane of the vectors **a** and **b** and if the fingers are curled up in the direction from **a** to **b**, then the stretched thumb points in the direction of **c**, as shown in Fig. 7.15b.
 
@@ -516,7 +519,7 @@ $$
 
 In this section we shall study what is angular velocity and its role in rotational motion. We have seen that every particle of a rotating body moves in a circle. The linear velocity of the particle is related to the angular velocity. The relation between these two quantities involves a vector product which we learnt about in the last section.
 
-Let us go back to Fig. 7.4. As said above, in rotational motion of a rigid body about a fixed axis, every particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has its centre on the axis. In Fig. 7.16 we redraw Fig. 7.4, showing a typical particle (at a point P) of the rigid body rotating about a fixed axis (taken as the z-axis). The particle describes which lies in a plane perpendicular to the axis and has its centre on the axis. In Fig. 7.16 we redraw Fig. 7.4, showing a typical particle (at a point P) of the rigid body rotating about a fixed axis (taken as the *z*-axis). The particle describes a circle with a centre C on the axis. The radius of the circle is *r*, the perpendicular distance of the point P from the axis. We also show the linear velocity vector **v** of the particle at P. It is along the tangent at P to the circle.
+Let us go back to Fig. 7.4. As said above, in rotational motion of a rigid body about a fixed axis, every particle of the body moves in a circle, which lies in a plane perpendicular to the axis and has its centre on the axis. In Fig. 7.16 we redraw Fig. 7.4, showing a typical particle (at a point P) of the rigid body rotating about a fixed axis (taken as the *z*-axis). The particle describes a circle with a centre C on the axis. The radius of the circle is *r*, the perpendicular distance of the point P from the axis. We also show the linear velocity vector **v** of the particle at P. It is along the tangent at P to the circle.
 
 ![Fig. 7.16 Rotation about a fixed axis. (A particle (P) of the rigid body rotating about the fixed (z-) axis moves in a circle with centre (C) on the axis.)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p152_fig01_06112026.png)
 
@@ -524,7 +527,7 @@ Let us go back to Fig. 7.4. As said above, in rotational motion of a rigid body 
 
 Let P′ be the position of the particle after an interval of time ∆*t* (Fig. 7.16). The angle PCP′ describes the angular displacement ∆θ of the particle in time ∆*t*. The average angular velocity of the particle over the interval ∆*t* is ∆θ/∆*t*. As ∆*t* tends to zero (i.e. takes smaller and smaller values), the ratio ∆θ/∆*t* approaches a limit which is the instantaneous angular velocity dθ/d*t* of the particle at the position P. We denote the **instantaneous angular velocity** by ω (the Greek letter omega). We know from our study of circular motion that the magnitude of linear velocity *v* of a particle moving in a circle is related to the angular velocity of the particle ω by the simple relation v = ωr, where *r* is the radius of the circle.
 
-We observe that at any given instant the relation *v* = ω*r* applies to all particles of the rigid body. Thus fo*r* a particle at a perpendicular distance rᵢ from the fixed axis, the linear velocity at a given instant vᵢ is given by
+We observe that at any given instant the relation *v* = ω*r* applies to all particles of the rigid body. Thus for a particle at a perpendicular distance rᵢ from the fixed axis, the linear velocity at a given instant vᵢ is given by
 
 $$
 v_i = \omega r_i \tag{7.19}
@@ -540,7 +543,7 @@ Note that we use the same angular velocity ω for all the particles. **We theref
 
 In our discussion so far the angular velocity appears to be a scalar. In fact, it is a vector. We shall not justify this fact, but we shall accept it. For rotation about a fixed axis, the angular velocity vector lies along the axis of rotation, and points out in the direction in which a right handed screw would advance, if the head of the screw is rotated with the body. (See Fig. 7.17a).
 
-The magnitude of this vector is ω = dθ/dt referre*d* as above.
+The magnitude of this vector is ω = dθ/*dt* referred as above.
 
 ![Fig. 7.17 (a) If the head of a right handed screw rotates with the body, the screw advances in the direction of the angular velocity ω. If the sense (clockwise or anticlockwise) of rotation of the body changes, so does the direction of ω.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p153_fig01_06112026.png)
 
@@ -556,7 +559,7 @@ $$
 \begin{array}{ll} \text{Now} & \boldsymbol{\omega} \times \mathbf{r} = \boldsymbol{\omega} \times \mathbf{OP} = \boldsymbol{\omega} \times (\mathbf{OC} + \mathbf{CP}) \\ \text{But} & \boldsymbol{\omega} \times \mathbf{OC} = 0 \text{ as } \boldsymbol{\omega} \text{ is along } \mathbf{OC} \\ \text{Hence} & \boldsymbol{\omega} \times \mathbf{r} = \boldsymbol{\omega} \times \mathbf{CP} \end{array}
 $$
 
-The vector ω × **CP** is perpendicular to ω, i.e. to the *z*-axis and also to **CP**, the radius of the circle described by the particle at P. It is therefore, along the tangent to the circle at P. Also, the magnitude of ω × **CP** is ω (CP) since ω and **CP** are perpendicular to each other. We shall denote **CP** by r<sub>⊥</sub> and not by **r**, as we did earlier.
+The vector ω × **CP** is perpendicular to ω, i.e. to the *z*-axis and also to **CP**, the radius of the circle described by the particle at P. It is therefore, along the tangent to the circle at P. Also, the magnitude of ω × **CP** is ω (CP) since ω and **CP** are perpendicular to each other. We shall denote **CP** by r⊥ and not by **r**, as we did earlier.
 
 Thus, ω × **r** is a vector of magnitude ω*r*<sub>⊥</sub> and is along the tangent to the circle described by the particle at P. The linear velocity vector **v** at P has the same magnitude and direction. Thus,
 
@@ -592,9 +595,9 @@ We have learnt that the motion of a rigid body, in general, is a combination of 
 
 The rotational analogue of force in linear motion is **moment of force**. It is also referred to as **torque** or **couple**. (We shall use the words moment of force and torque interchangeably.) We shall first define the moment of force for the special case of a single particle. Later on we shall extend the concept to systems of particles including rigid bodies. We shall also relate it to a change in the state of rotational motion, i.e. is angular acceleration of a rigid body.
 
-![Fig. 7.18 r × F, τττττis perpendicular to the plane τ = containing r and F, and its direction is given by the right handed screw rule.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p155_fig01_06112026.png)
+![Fig. 7.18 r × F, τττττ is perpendicular to the plane τ = containing r and F, and its direction is given by the right handed screw rule.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p155_fig01_06112026.png)
 
-**Fig. 7.18** r × F, τττττis perpendicular to the plane τ = containing r and F, and its direction is given by the right handed screw rule.
+**Fig. 7.18** r × F, τττττ is perpendicular to the plane τ = containing r and F, and its direction is given by the right handed screw rule.
 
 If a force acts on a single particle at a point P whose position with respect to the origin O is given by the position vector **r** (Fig. 7.18), the moment of the force acting on the particle with respect to the origin O is defined as the vector product
 
@@ -685,25 +688,31 @@ Thus, the time rate of change of the angular momentum of a particle is equal to 
 
 To get the total angular momentum of a system of particles about a given point we need to add vectorially the angular momenta of individual particles. Thus, for a system of *n* particles,
 
-The angular momentum of the *i*<sup>th</sup> particle is given by
-
 $$
 \mathbf{L} = \boldsymbol{l}_1 + \boldsymbol{l}_2 + \ldots + \boldsymbol{l}_n = \sum_{i=1}^{n} \boldsymbol{l}_i
 $$
+
+The angular momentum of the *i*<sup>th</sup> particle is given by
 
 $$
 \boldsymbol{l}_i = \mathbf{r}_i \times \mathbf{p}_i
 $$
 
-where rᵢ is the position vecto**r** of the iᵗʰ particle with respect to a given origin and **p** = (mᵢvᵢ) is the linear momentum of the particle. (The
+where rᵢ is the position vector of the iᵗʰ particle with respect to a given origin and **p** = (mᵢvᵢ) is the linear momentum of the particle. (The
 
-**An experiment with the bicycle rim** Take a bicycle rim and extend its axle on both sides. Tie two stringsat both ends A and B, as shown in the adjoiningfigure. Hold both the stringstogether in one hand such that the rim is vertical. If you leave one string, the rim will tilt. Now keeping the rim in vertical position with both the strings in one hand, put the wheel in fast rotation around the axle with the other hand. Then leave one string, say B, from your hand, and observe what happens. The rim keeps rotating in a vertical plane and the plane of rotation turns around the string A which you are holding. We say that the axis of rotation of the rim or equivalently its angular momentum precesses about the string A. The rotating rim gives rise to an angular momentum. Determine the direction of this angular momentum. When you are holding the rotating rim with string A, a torque is generated. (We leave it to you to find out how the torque is generated and what its direction is.) The effect of the torque on the angular momentum is to make it precess around an axis perpendicular to both the angular momentum and the torque. Verify all these statements.
+#### An experiment with the bicycle rim
+
+Take a bicycle rim and extend its axle on both sides. Tie two strings at both ends A and B, as shown in the adjoining figure. Hold both the strings together in one hand such that the rim is vertical. If you leave one string, the rim will tilt. Now keeping the rim in vertical position with both the strings in one hand, put the wheel in fast rotation around the axle with the other hand. Then leave one string, say B, from your hand, and observe what happens.
 
 ![Figure Initially](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p156_fig01a_06112026.png)
 
 ![Figure After](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p156_fig01b_06112026.png)
 
-particle has mass mᵢ and velocity vᵢ) We may write the total angular momentu*m* of a system of particles as
+The rim keeps rotating in a vertical plane and the plane of rotation turns around the string A which you are holding. We say that the axis of rotation of the rim or equivalently its angular momentum precesses about the string A.
+
+The rotating rim gives rise to an angular momentum. Determine the direction of this angular momentum. When you are holding the rotating rim with string A, a torque is generated. (We leave it to you to find out how the torque is generated and what its direction is.) The effect of the torque on the angular momentum is to make it precess around an axis perpendicular to both the angular momentum and the torque. Verify all these statements.
+
+particle has mass mᵢ and velocity vᵢ) We may write the total angular momentum of a system of particles as
 
 $$
 \mathbf{L} = \sum \boldsymbol{l}_i = \sum_i \mathbf{r}_i \times \mathbf{p}_i \tag{7.25b}
@@ -755,8 +764,6 @@ Note that like Eq.(7.17), Eq.(7.28b) holds good for any system of particles, whe
 
 #### Conservation of angular momentum
 
-If τₑₓₜ = **0**, Eq. (7.28b) reduces to
-
 $$
 \frac{\mathrm{d}\mathbf{L}}{\mathrm{d}t} = 0 \\ \text{or} \quad \mathbf{L} = \text{constant.} \tag{7.29a}
 $$
@@ -767,13 +774,17 @@ $$
 L_x = K_1, L_y = K_2 \; \mathit{and} \; L_z = K_3 \tag{7.29b}
 $$
 
-Here K₁, K₂ and K₃ are constants; Lx, Ly and Lz are the components of the total angular momentum vector *L* along the *x,y* and *z* axes respectively. The statement that the total angular momentum is conserved means that each of these three components is conserved.
+Here *K*₁, *K*₂ and *K*₃ are constants; *L<sub>x</sub>*, *L<sub>y</sub>* and *L<sub>z</sub>* are the components of the total angular momentum vector **L** along the *x,y* and *z* axes respectively. The statement that the total angular momentum is conserved means that each of these three components is conserved.
 
 Eq. (7.29a) is the rotational analogue of Eq. (7.18a), i.e. the conservation law of the total linear momentum for a system of particles. Like Eq. (7.18a), it has applications in many practical situations. We shall look at a few of the interesting applications later on in this chapter.
 
 ***Example 7.5*** Find the torque of a force 7î + 3ĵ – 5k̂ about the origin. The force acts on a particle whose position vector is î – ĵ + k̂.
 
-***Answer*** Here **r** = î − ĵ + **k**̂ and F = 7î + 3ĵ − 5k̂ . We shall use the determinant rule to find the torque τ = r × F
+***Answer*** Here **r** = î − ĵ + **k**̂
+
+and **F** = 7î + 3ĵ − 5**k**̂ .
+
+We shall use the determinant rule to find the torque **τ** = **r** × **F**
 
 $$
 \tau = \begin{vmatrix} \hat{\mathbf{i}} & \hat{\mathbf{j}} & \hat{\mathbf{k}} \\ 1 & -1 & 1 \\ 7 & 3 & -5 \end{vmatrix} = (5-3)\hat{\mathbf{i}} - (-5-7)\hat{\mathbf{j}} + (3-(-7))\hat{\mathbf{k}} \\ \text{or } \boldsymbol{\tau} = 2\hat{\mathbf{i}} + 12\hat{\mathbf{j}} + 10\hat{\mathbf{k}}
@@ -835,9 +846,7 @@ $$
 \sum_{i=1}^{n} \tau_{ix} = 0 , \sum_{i=1}^{n} \tau_{iy} = 0 \text{ and } \sum_{i=1}^{n} \tau_{iz} = 0 \tag{7.31b}
 $$
 
-$$
-\text{where } \tau_{ix}, \tau_{iy} \text{ and } \tau_{iz} \text{ are respectively the } x, y \text{ and } z \text{ components of the torque } \boldsymbol{\tau}_i .
-$$
+where $\tau_{ix}, \tau_{iy}$ and $\tau_{iz}$ are respectively the $x, y$ and $z$ components of the torque $\boldsymbol{\tau}_i .$
 
 Eq. (7.31a) and (7.31b) give six independent conditions to be satisfied for mechanical equilibrium of a rigid body. In a number of problems all the forces acting on the body are coplanar. Then we need only three conditions to be satisfied for mechanical equilibrium. Two of these conditions correspond to translational equilibrium; the sum of the components of the forces along any two perpendicular axes in the plane must be zero. The third condition corresponds to rotational equilibrium. The sum of the components of the torques along any axis perpendicular to the plane of the forces must be zero.
 
@@ -873,7 +882,7 @@ When we open the lid of a bottle by turning it, our fingers are applying a coupl
 
 ***Example 7.7*** Show that moment of a couple does not depend on the point about which you take the moments.
 
-### Answer
+### *Answer*
 
 ![Fig. 7.22](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p160_fig03_06112026.png)
 
@@ -895,7 +904,7 @@ Clearly this is independent of the origin, the point about which we took the mom
 
 ### 7.8.1 Principle of moments
 
-An ideal lever is essentially a light (i.e. of negligible mass) rod pivoted at a point along its length. This point is called the fulcrum. A see-saw on the children’s playground is a typical example of a lever. Two forces *F*₁ and *F*₂, parallel to each other and usually perpendicular to the lever, as shown here, act on the lever at distances *d*₁ an*d* d₂ respectively from the fulcrum as shown in Fig. 7.23.
+An ideal lever is essentially a light (i.e. of negligible mass) rod pivoted at a point along its length. This point is called the fulcrum. A see-saw on the children’s playground is a typical example of a lever. Two forces *F*₁ and *F*₂, parallel to each other and usually perpendicular to the lever, as shown here, act on the lever at distances *d*₁ and *d*₂ respectively from the fulcrum as shown in Fig. 7.23.
 
 ![Fig. 7.23](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p160_fig02_06112026.png)
 
@@ -910,7 +919,7 @@ $$
 For considering rotational equilibrium we take the moments about the fulcrum; the sum of moments must be zero,
 
 $$
-d_1 F_1 - d_2 F_2 = 0
+\text{(ii)}\quad d_1 F_1 - d_2 F_2 = 0
 $$
 
 Normally the anticlockwise (clockwise) moments are taken to be positive (negative). Note *R* acts at the fulcrum itself and has zero moment about the fulcrum.
@@ -945,7 +954,7 @@ Many of you may have the experience of balancing your notebook on the tip of a f
 
 The CG of the cardboard is so located that the total torque on it due to the forces *m*₁**g**, *m*₂**g** …. etc. is zero.
 
-If rᵢ is the position vecto**r** of the *i*th particle of an extended body with respect to its CG, then the torque about the CG, due to the force of gravity on the particle is τᵢ = rᵢ × mᵢ **g**. The total gravitational torque about the CG is zero, i.e.
+If rᵢ is the position vector of the *i*th particle of an extended body with respect to its CG, then the torque about the CG, due to the force of gravity on the particle is τᵢ = rᵢ × mᵢ **g**. The total gravitational torque about the CG is zero, i.e.
 
 $$
 \boldsymbol{\tau}_g = \sum \boldsymbol{\tau}_i = \sum \mathbf{r}_i \times m_i \mathbf{g} = \mathbf{0} \tag{7.33}
@@ -953,7 +962,7 @@ $$
 
 We may therefore, define the CG of a body as that point where the total gravitational torque on the body is zero.
 
-We notice that in Eq. (7.33), **g** is the same for all particles, and hence it comes out of the summation. This gives, since **g** is non-zero, ∑mᵢrᵢ = 0. Remember that the position vectors (rᵢ) are taken with respect to the CG. Now, in accordance with the reasoning given below Eq. (7.4a) in Sec. 7.2, if the su*m* is zero, the origin must be the centre of mass of the body. Thus, the centre of gravity of the body coincides with the centre of mass in uniform gravity or gravity-free space. We note that this is true because the body being small, **g** does not vary from one point of the body to the other. If the body is so extended that **g** varies from part to part of the body, then the centre of gravity and centre of mass will not coincide. Basically, the two are different concepts. The centre of mass has nothing to do with gravity. It depends only on the distribution of mass of the body.
+We notice that in Eq. (7.33), **g** is the same for all particles, and hence it comes out of the summation. This gives, since **g** is non-zero, ∑mᵢrᵢ = **0**. Remember that the position vectors (rᵢ) are taken with respect to the CG. Now, in accordance with the reasoning given below Eq. (7.4a) in Sec. 7.2, if the sum is zero, the origin must be the centre of mass of the body. Thus, the centre of gravity of the body coincides with the centre of mass in uniform gravity or gravity-free space. We note that this is true because the body being small, **g** does not vary from one point of the body to the other. If the body is so extended that **g** varies from part to part of the body, then the centre of gravity and centre of mass will not coincide. Basically, the two are different concepts. The centre of mass has nothing to do with gravity. It depends only on the distribution of mass of the body.
 
 ![Fig. 7.25 Determining the centre of gravity of a body of irregular shape. The centre of gravity G lies on the vertical AA₁ through the point of suspension of the body A.](https://d30lmobgrc5gb8.cloudfront.net/general/12112026/ncert/2022-23/PHY11O/ch07/p161_fig01-aa551c8d_12112026.png)
 
@@ -965,7 +974,7 @@ Figure 7.25 illustrates another way of determining the CG of an irregular shaped
 
 ***Example 7.8*** A metal bar 70 cm long and 4.00 kg in mass supported on two knife-edges placed 10 cm from each end. A 6.00 kg load is suspended at 30 cm from one end. Find the reactions at the knife-edges. (Assume the bar to be of uniform cross section and homogeneous.)
 
-#### Answer
+#### *Answer*
 
 ![Fig. 7.26](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch07/p162_fig01-e7e1b98f_14112026.png)
 
@@ -978,7 +987,7 @@ Note the weight of the rod W acts at its centre of gravity G. The rod is uniform
 For translational equilibrium of the rod,
 
 $$
-R_1 + R_2 - W_1 - W = 0
+\text{(i)}\quad R_1 + R_2 - W_1 - W = 0
 $$
 
 Note W₁ and W act vertically down and *R*₁ and R₂ act vertically up.
@@ -988,7 +997,7 @@ For considering rotational equilibrium, we take moments of the forces. A conveni
 For rotational equilibrium,
 
 $$
--R_{1}\,(K_{1}G) + W_{1}\,(PG) + R_{2}\,(K_{2}G) = 0
+\text{(ii)}\quad -R_{1}\,(K_{1}G) + W_{1}\,(PG) + R_{2}\,(K_{2}G) = 0
 $$
 
 It is given that *W* = 4.00*g* N and *W*₁ = 6.00*g* N, where *g* = acceleration due to gravity. We take *g* = 9.8 m/s².
@@ -1007,7 +1016,7 @@ Thus the reactions of the support are about 55 N at K₁ and 43 N at K₂.
 
 ***Fig. 7.27***
 
-#### Answer
+#### *Answer*
 
 The ladder AB is 3 m long, its foot A is at distance AC = 1 m from the wall. From Pythagoras theorem, BC = 2√2 m. The forces on the ladder are its weight W acting at its centre of gravity D, reaction forces *F*₁ and *F*₂ of the wall and the floor respectively. Force *F*₁ is perpendicular to the wall, since the wall is frictionless. Force *F*₂ is resolved into two components, the normal reaction *N* and the force of friction *F*. Note that *F* prevents the ladder from sliding away from the wall and is therefore directed toward the wall.
 
@@ -1020,7 +1029,7 @@ $$
 Taking the forces in the horizontal direction,
 
 $$
-F - F_1 = 0
+\text{(ii)}\quad F - F_1 = 0
 $$
 
 For rotational equilibrium, taking the moments of the forces about A,
@@ -1047,7 +1056,7 @@ $$
 k_i = \frac{1}{2} m_i v_i^2 = \frac{1}{2} m_i r_i^2 \omega^2
 $$
 
-where mᵢ is the mass of the particle. The total kinetic energy K of the body is then given by the su*m* of the kinetic energies of individual particles,
+where mᵢ is the mass of the particle. The total kinetic energy *K* of the body is then given by the sum of the kinetic energies of individual particles,
 
 $$
 K = \sum_{i=1}^{n} k_i = \frac{1}{2} \sum_{i=1}^{n} (m_i r_i^2 \omega^2)
@@ -1142,7 +1151,7 @@ These are two useful theorems relating to moment of inertia. We shall first disc
 
 This theorem is applicable to bodies which are planar. In practice this means the theorem applies to flat bodies whose thickness is very small compared to their other dimensions (e.g. length, breadth or radius). Fig. 7.29 illustrates the theorem. It states that **the moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two perpendicular axes concurrent with perpendicular axis and lying in the plane of the body**.
 
-![Fig. 7.29 Theorem of perpendicular axes applicable to a planar body; x and y axes are two perpendicular axes in the plane and the z-axis is perpendicular to the plane.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p166_fig01_06112026.png)
+![Fig. 7.29 Theorem of perpendicular axes applicable to a planar body; x and y axes are two perpendicular axes in the plane and the z-axis is perpendicular to the plane.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch07/p166_fig01-035bbf7c_07122026_fceb8e12.png)
 
 ***Fig. 7.29*** *Theorem of perpendicular axes applicable to a planar body; x and y axes are two perpendicular axes in the plane and the z-axis is perpendicular to the plane*.
 
@@ -1301,7 +1310,7 @@ $$
 
 ## 7.12 DYNAMICS OF ROTATIONAL MOTION ABOUT A FIXED AXIS
 
-Table 7.2 lists quantities associated with linear motion and their analogues in rotational motion. We have already compared kinematics of the two motions. Also, we know that in rotational motion moment of inertia and torque play the same role as mass and force respectively in linear motion. Given this we should be able to guess what the other analogues indicated in the table are. For example, we know that in linear motion, work done is given by *F dx*, in rotational motion about a fixe*d* axis it should be τdθ, since we already know the correspondence d*x* → dθ and *F* → τ. It is, however, necessary that these correspondences are established on sound dynamical considerations. This is what we now turn to.
+Table 7.2 lists quantities associated with linear motion and their analogues in rotational motion. We have already compared kinematics of the two motions. Also, we know that in rotational motion moment of inertia and torque play the same role as mass and force respectively in linear motion. Given this we should be able to guess what the other analogues indicated in the table are. For example, we know that in linear motion, work done is given by *F dx*, in rotational motion about a fixed axis it should be τdθ, since we already know the correspondence d*x* → dθ and *F* → τ. It is, however, necessary that these correspondences are established on sound dynamical considerations. This is what we now turn to.
 
 **Table 7.2 Comparison of Translational and Rotational Motion**
 
@@ -1329,7 +1338,7 @@ Before we begin, we note *a* **simplification that arises in the case of rotatio
 
 Figure 7.34 shows a cross-section of a rigid body rotating about a fixed axis, which is taken as the *z*-axis (perpendicular to the plane of the page; see Fig. 7.33). As said above we need to consider only those forces which lie in planes perpendicular to the axis. Let **F**₁ be one such typical force acting as shown on a particle of the body at point P₁ with its line of action in a plane perpendicular to the axis. For convenience we call this to be the *x*′–y′ plane (coincident with the plane of the page). The particle at P₁ describes a circular path of radius *r*₁ with centre C on the axis; CP₁ *= r*₁.
 
-In time ∆*t*, the point moves to the position P₁′. The displacement of the particle ds₁, therefore, has magnitude ds₁ = r₁dθ an*d* direction tangential at P₁ to the circula*r* path as shown. Here dθ is the angular displacement of the particle, dθ = ∠P₁CP₁′.The work done by the force on the particle is
+In time ∆*t*, the point moves to the position P₁′. The displacement of the particle d**s**₁, therefore, has magnitude d*s*₁ = *r*₁dθ and direction tangential at P₁ to the circular path as shown. Here dθ is the angular displacement of the particle, dθ = ∠P₁CP₁′.The work done by the force on the particle is
 
 $$
 \mathrm{d}W_1 = \mathbf{F}_1 . \mathrm{d}\mathbf{s}_1 = F_1 \mathrm{d}s_1 \cos\phi_1 = F_1 (r_1 \mathrm{d}\theta) \sin\alpha_1
@@ -1371,6 +1380,10 @@ $$
 
 This is the instantaneous power. Compare this expression for power in the case of rotational motion about a fixed axis with that of power in the case of linear motion,
 
+$$
+P = Fv
+$$
+
 In a perfectly rigid body there is no internal motion. The work done by external torques is therefore, not dissipated and goes on to increase the kinetic energy of the body. The rate at which work is done on the body is given by Eq. (7.42). This is to be equated to the rate at which kinetic energy increases. The rate of increase of kinetic energy is
 
 $$
@@ -1405,11 +1418,13 @@ Just as force produces acceleration, torque produces angular acceleration in a b
 
 ***Example 7.15*** A cord of negligible mass is wound round the rim of a fly wheel of mass 20 kg and radius 20 cm. A steady pull of 25 N is applied on the cord as shown in Fig. 7.35. The flywheel is mounted on a horizontal axle with frictionless bearings. (a) Compute the angular acceleration of the wheel. (b) Find the work done by the pull, when 2m of the cord is unwound. (c) Find also the kinetic energy of the wheel at this point. Assume that the wheel starts from rest. (d) Compare answers to parts (b) and (c).
 
-![Fig. 7.35 (a) We use I α = τ the torque τ = F R = 25 × 0.20 Nm (as R = 0.20m) = 5.0 Nm](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p171_fig01_06112026.png)
+![Fig. 7.35](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch07/p171_fig01_06112026.png)
 
-***Fig. 7.35*** (a) We use *I* α *=* τ the torque τ *= F R* = 25 × 0.20 Nm (as *R* = 0.20m) = 5.0 Nm
+***Fig. 7.35***
 
-### Answer
+### *Answer*
+
+(a) We use *I* α *=* τ the torque τ *= F R* = 25 × 0.20 Nm (as *R* = 0.20m) = 5.0 Nm
 
 *I* = Moment of inertia of flywheel about its axis
 
@@ -1479,7 +1494,11 @@ We note that ***l****<sub>z</sub>* is parallel to the fixed axis, but ***l*** is
 
 For computing the total angular momentum of the whole rigid body, we add up the contribution of each particle of the body. Thus
 
-We denote by **L**<sub>⊥</sub> and Lz the components of **L** respectively perpendicular to the *z*-axis and along the *z*-axis;
+$$
+\mathbf{L} = \sum \boldsymbol{l}_i = \sum \boldsymbol{l}_{iz} + \sum \mathbf{OC}_i \times m_i \mathbf{v}_i
+$$
+
+We denote by **L**⊥ and Lz the components of **L** respectively perpendicular to the *z*-axis and along the *z*-axis;
 
 $$
 \mathbf{L}_{\perp} = \sum \mathbf{OC}_{i} \times m_{i} \mathbf{v}_{i} \tag{7.44a}
@@ -1491,7 +1510,7 @@ $$
 \text{and} \quad \mathbf{L}_z = \sum \boldsymbol{l}_{iz} = \left( \sum_{i} m_i r_i^2 \right) w \mathbf{k} \\ \text{or} \quad \mathbf{L}_z = I \omega \hat{\mathbf{k}} \tag{7.44b}
 $$
 
-The last step follows since the perpendicula*r* distance of the iᵗʰ particle from the axis is rᵢ; and by definition the moment of inertia of the body about the axis of rotation is *I* = ∑mᵢrᵢ² .
+The last step follows since the perpendicular distance of the iᵗʰ particle from the axis is rᵢ; and by definition the moment of inertia of the body about the axis of rotation is *I* = ∑mᵢrᵢ² .
 
 $$
 \text{Note} \quad \mathbf{L} = \mathbf{L}_z + \mathbf{L}_\perp \tag{7.44c}
@@ -1578,7 +1597,7 @@ We have remarked earlier that rolling motion is a combination of rotation and tr
 
 ***Fig. 7.37*** *The rolling motion (without slipping) of a disc on a level surface. Note at any instant, the point of contact P*₀ *of the disc with the surface is at rest; the centre of mass of the disc moves with velocity, v<sub>cm</sub>. The disc rotates with angular velocity* ω *about its axis which passes through C; v<sub>cm</sub>* *=R*ω, *where R is the radius of the disc*.
 
-Let **v***<sub>cm</sub>* be the velocity of the centre of mass and therefore the translational velocity of the disc. Since the centre of mass of the rolling disc is at its geometric centre C (Fig. 7. 37), **v***<sub>cm</sub>* is the velocity of C. It is parallel to the level surface. The rotational motion of the disc is about its symmetry axis, which passes through C. Thus, the velocity of any point of the disc, like P₀, P₁ or P₂, consists of two parts, one is the translational velocity **v***<sub>cm</sub>* and the other is the linear velocity vᵣ on account of rotation. The magnitude of vᵣ is vᵣ = rω, where ω is the angular velocity of the rotation of the disc about the axis and r is the distance of the point from the axis (i.e. from C). The velocity vᵣ is directed perpendicular to the radius vector of the given point with respect to C. In Fig. 7.37, the velocity of the point P₂ (**v**₂) and its components vᵣ and vcm are shown; vᵣ here is perpendicula*r* to CP₂ . It is easy to show that **v**<sub>z</sub> is perpendicular to the line PₒP₂. Therefore the line passing through Pₒ and parallel to ω is called the instantaneous axis of rotation.
+Let **v***<sub>cm</sub>* be the velocity of the centre of mass and therefore the translational velocity of the disc. Since the centre of mass of the rolling disc is at its geometric centre C (Fig. 7. 37), **v***<sub>cm</sub>* is the velocity of C. It is parallel to the level surface. The rotational motion of the disc is about its symmetry axis, which passes through C. Thus, the velocity of any point of the disc, like P₀, P₁ or P₂, consists of two parts, one is the translational velocity **v***<sub>cm</sub>* and the other is the linear velocity vᵣ on account of rotation. The magnitude of vᵣ is vᵣ = rω, where ω is the angular velocity of the rotation of the disc about the axis and r is the distance of the point from the axis (i.e. from C). The velocity vᵣ is directed perpendicular to the radius vector of the given point with respect to C. In Fig. 7.37, the velocity of the point P₂ (**v**₂) and its components vᵣ and v*<sub>cm</sub>* are shown; vᵣ here is perpendicular to CP₂ . It is easy to show that **v**<sub>z</sub> is perpendicular to the line PₒP₂. Therefore the line passing through Pₒ and parallel to ω is called the instantaneous axis of rotation.
 
 At Pₒ, the linear velocity, vᵣ, due to rotation is directed exactly opposite to the translational velocity **v***<sub>cm</sub>*. Further the magnitude of vᵣ here is *R*ω, where *R* is the radius of the disc. The condition that Pₒ is instantaneously at rest requires *v<sub>cm</sub>* *= R*ω. Thus for the disc the condition for rolling without slipping is
 
@@ -1620,6 +1639,12 @@ $$
 
 where v is the final velocity of (the centre of mass of) the body. Equating *K* and *mgh*,
 
+![Fig.7.38](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch07/p175_fig01-42b30c7f_07122026_8a406566.png)
+
+***Fig.7.38***
+
+## Summary
+
 $$
 mgh = \frac{1}{2} m v^{2} \left( 1 + \frac{k^{2}}{R^{2}} \right)
 $$
@@ -1643,12 +1668,6 @@ v_{disc} = \sqrt{\frac{2gh}{1+1/2}} \\ = \sqrt{\frac{4gh}{3}}
 $$
 
 For a solid sphere *k*² = 2*R*²/5
-
-![Fig.7.38](https://d30lmobgrc5gb8.cloudfront.net/general/12112026/ncert/2022-23/PHY11O/ch07/p175_fig01-ea8b1fd8_12112026.png)
-
-***Fig.7.38***
-
-## Summary
 
 $$
 v_{sphere} = \sqrt{\frac{2gh}{1+2/5}} \\ = \sqrt{\frac{10gh}{7}}
@@ -1693,7 +1712,7 @@ $$
 
 11. A rigid body is in mechanical equilibrium if (1) it is in translational equilibrium, i.e., the total external force on it is zero : ∑Fᵢ = **0** , and (2) it is in rotational equilibrium, i.e. the total external torque on it is zero : ∑τᵢ = ∑rᵢ × Fᵢ = **0** .
 12. The centre of gravity of an extended body is that point where the total gravitational torque on the body is zero.
-13. The moment of intertia of a rigid body about an axis is defined by the formula *I* = ∑mᵢrᵢ² where rᵢ is the perpendicula*r* distance of the *i*th point of the body from the axis. The kinetic energy of rotation is
+13. The moment of intertia of a rigid body about an axis is defined by the formula *I* = ∑mᵢrᵢ² where rᵢ is the perpendicular distance of the *i*th point of the body from the axis. The kinetic energy of rotation is
 
 $$
 K = \frac{1}{2} \ I\omega^{2} .
@@ -1722,7 +1741,16 @@ $$
 | Torque | τ | [ML² T ⁻²] | N m | τ = r × F |
 | Moment of inertia | I | [ML²] | kg m² | I = ∑mᵢrᵢ² |
 
-**POINTS TO PONDER** 1. To determine the motion of the centre of mass of a system no knowledge of internal forces of the system is required. For this purpose we need to know only the external forces on the body. 2. Separating the motion of a system of particles as the motion of the centre of mass, (i.e., the translational motion of the system) and motion about (i.e. relative to) the centre of mass of the system is a useful technique in dynamics of a system of particles. One example of this technique is separating the kinetic energy of a system of particles *K* as the kinetic energy of the system about its centre of mass *K*′ and the kinetic energy of the centre of mass *MV*²/2, *K* = *K*′ *+ MV*²/2 3. Newton’s Second Law for finite sized bodies (or systems of particles) is based in Newton’s Second Law and also Newton’s Third Law for particles. 4. To establish that the time rate of change of the total angular momentum of a system of particles is the total external torque in the system, we need not only Newton’s second law for particles, but also Newton’s third law with the provision that the forces between any two particles act along the line joining the particles. 5. The vanishing of the total external force and the vanishing of the total external torque are independent conditions. We can have one without the other. In a couple, total external force is zero, but total torque is non-zero. 6. The total torque on a system is independent of the origin if the total external force is zero. 7. The centre of gravity of a body coincides with its centre of mass only if the gravitational field does not vary from one part of the body to the other. 8. The angular momentum **L** and the angular velocity ω are not necessarily parallel vectors. However, for the simpler situations discussed in this chapter when rotation is about a fixed axis which is an axis of symmetry of the rigid body, the relation **L** *= I*ω holds good, where *I* is the moment of the inertia of the body about the rotation axis.
+### POINTS TO PONDER
+
+1. To determine the motion of the centre of mass of a system no knowledge of internal forces of the system is required. For this purpose we need to know only the external forces on the body.
+2. Separating the motion of a system of particles as the motion of the centre of mass, (i.e., the translational motion of the system) and motion about (i.e. relative to) the centre of mass of the system is a useful technique in dynamics of a system of particles. One example of this technique is separating the kinetic energy of a system of particles *K* as the kinetic energy of the system about its centre of mass *K*′ and the kinetic energy of the centre of mass *MV*²/2, *K* = *K*′ *+ MV*²/2
+3. Newton’s Second Law for finite sized bodies (or systems of particles) is based in Newton’s Second Law and also Newton’s Third Law for particles.
+4. To establish that the time rate of change of the total angular momentum of a system of particles is the total external torque in the system, we need not only Newton’s second law for particles, but also Newton’s third law with the provision that the forces between any two particles act along the line joining the particles.
+5. The vanishing of the total external force and the vanishing of the total external torque are independent conditions. We can have one without the other. In a couple, total external force is zero, but total torque is non-zero.
+6. The total torque on a system is independent of the origin if the total external force is zero.
+7. The centre of gravity of a body coincides with its centre of mass only if the gravitational field does not vary from one part of the body to the other.
+8. The angular momentum **L** and the angular velocity ω are not necessarily parallel vectors. However, for the simpler situations discussed in this chapter when rotation is about a fixed axis which is an axis of symmetry of the rigid body, the relation **L** *= I*ω holds good, where *I* is the moment of the inertia of the body about the rotation axis.
 
 ## Exercises
 
@@ -1756,11 +1784,9 @@ $$
 **7.11** Torques of equal magnitude are applied to a hollow cylinder and a solid sphere, both having the same mass and radius. The cylinder is free to rotate about its standard axis of symmetry, and the sphere is free to rotate about an axis passing through its centre. Which of the two will acquire a greater angular speed after a given time.
 
 **7.12** A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s⁻¹. The radius of the cylinder is 0.25 m. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?
-7.13
 
-   (a) A child stands at the centre of a turntable with his two arms outstretched. The turntable is set rotating with an angular speed of 40 rev/min. How much is the angular speed of the child if he folds his hands back and thereby reduces his moment of inertia to 2/5 times the initial value ? Assume that the turntable rotates without friction.
-
-   (b) Show that the child’s new kinetic energy of rotation is more than the initial kinetic energy of rotation. How do you account for this increase in kinetic energy?
+**7.13** (a) A child stands at the centre of a turntable with his two arms outstretched. The turntable is set rotating with an angular speed of 40 rev/min. How much is the angular speed of the child if he folds his hands back and thereby reduces his moment of inertia to 2/5 times the initial value ? Assume that the turntable rotates without friction.
+(b) Show that the child’s new kinetic energy of rotation is more than the initial kinetic energy of rotation. How do you account for this increase in kinetic energy?
 
 **7.14** A rope of negligible mass is wound round a hollow cylinder of mass 3 kg and radius 40 cm. What is the angular acceleration of the cylinder if the rope is pulled with a force of 30 N ? What is the linear acceleration of the rope ? Assume that there is no slipping.
 
@@ -1813,9 +1839,11 @@ $$
 **7.26** (a) Prove the theorem of perpendicular axes. (Hint : Square of the distance of a point (*x, y*) in the *x–y* plane from an axis through the origin and perpendicular to the plane is *x*²*+y*²).
 (b) Prove the theorem of parallel axes. (Hint : If the centre of mass of a system of *n* particles is chosen to be the origin ∑ mᵢrᵢ = 0 ).
 
+   ∑*m<sub>i i</sub>***r** = 0 ).
+
 **7.27** Prove the result that the velocity *v* of translation of a rolling body (like a ring, disc, cylinder or sphere) at the bottom of an inclined plane of a height *h* is given by
 
-   v² = 2gh/((1 + k² / R²))
+   $\displaystyle v^{2} = \frac{2gh}{\left(1 + k^{2} / R^{2}\right)}$
 
    using dynamical consideration (i.e. by consideration of forces and torques). Note *k* is the radius of gyration of the body about its symmetry axis, and R is the radius of the body. The body starts from rest at the top of the plane.
 
@@ -1863,7 +1891,7 @@ $$
 
    (c) Show L = L′ + R × MV where L′ = ∑r′ᵢ × p′ᵢ is the angular momentum of the system about the centre of mass with
 
-- velocities taken relative to the centre of mass. Remembe**r** rᵢ′ = rᵢ – R ; rest of the notation is the standard notation used in the chapte**r**. Note L′ and M**R** × **V** can be said to be angular momenta, respectively, about and of the centre of mass of the system of particles.
+- velocities taken relative to the centre of mass. Remember rᵢ′ = rᵢ – **R** ; rest of the notation is the standard notation used in the chapter. Note **L**′ and MR × **V** can be said to be angular momenta, respectively, about and of the centre of mass of the system of particles.
 
 $$
 \frac{d\mathbf{L}'}{dt} = \sum \mathbf{r}_i' \times \frac{d\mathbf{p}'}{dt}
@@ -1879,24 +1907,8 @@ $$
 
 where τ′ₑₓₜ is the sum of all external torques acting on the system about the centre of mass. (Hint : Use the definition of centre of mass and third law of motion. Assume the internal forces between any two particles act along the line joining the particles.)
 
-Pluto - A Dwarf Planet The International Astronomical Union (IAU) at the IAU 2006 General Assembly held on August 24, 2006, in Prague in Czech Republic, adopted a new definition of planets in our Solar System. According to the new definition, Pluto is no longer a planet. This means that the Solar System consists of eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. According to the IAU usage, the ‘planet’ and ‘other bodies’ in our Solar System, except satellites, are to be defined into three distinct categories of celestial objects in the following way:
+### Pluto - A Dwarf Planet
 
-1. A ‘planet’ is a celestial body that
+The International Astronomical Union (IAU) at the IAU 2006 General Assembly held on August 24, 2006, in Prague in Czech Republic, adopted a new definition of planets in our Solar System. According to the new definition, Pluto is no longer a planet. This means that the Solar System consists of eight planets: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. According to the IAU usage, the ‘planet’ and ‘other bodies’ in our Solar System, except satellites, are to be defined into three distinct categories of celestial objects in the following way: 1. A ‘planet’ is a celestial body that (a) is in orbit around the Sun, (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape, and (c) has cleared the neighbourhood around its orbit. 2. A ‘dwarf planet’ is a celestial body that (a) is in orbit around the Sun, (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape, (c) has not cleared the neighbourhood around its orbit, and (d) is not a satellite. 3. All ‘other objects’, except satellites, orbiting the Sun, shall be referred to collectively as ‘Small Solar-System Bodies’. Unlike other eight planets in the Solar System, Pluto’s orbital path overlaps with ‘other objects’ and the planet Neptune. The ‘other objects’ currently include most of the Solar System asteroids, most of the Trans-Neptunian Objects (TNOs), comets, and other small bodies.
 
-   (a) is in orbit around the Sun,
-
-   (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape, and
-
-   (c) has cleared the neighbourhood around its orbit.
-
-2. A ‘dwarf planet’ is a celestial body that
-
-   (a) is in orbit around the Sun,
-
-   (b) has sufficient mass for its self-gravity to overcome rigid body forces so that it assumes a hydrostatic equilibrium (nearly round) shape,
-
-   (c) has not cleared the neighbourhood around its orbit, and
-
-   (d) is not a satellite.
-
-3. All ‘other objects’, except satellites, orbiting the Sun, shall be referred to collectively as ‘Small Solar-System Bodies’. Unlike other eight planets in the Solar System, Pluto’s orbital path overlaps with ‘other objects’ and the planet Neptune. The ‘other objects’ currently include most of the Solar System asteroids, most of the Trans-Neptunian Objects (TNOs), comets, and other small bodies. Pluto is a ‘dwarf planet’ by the above definition and is recognised as the prototype of a new category of Trans-Neptunian Objects.
+Pluto is a ‘dwarf planet’ by the above definition and is recognised as the prototype of a new category of Trans-Neptunian Objects.

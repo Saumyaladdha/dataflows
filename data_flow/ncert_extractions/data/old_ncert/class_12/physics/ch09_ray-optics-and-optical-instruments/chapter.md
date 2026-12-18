@@ -2,7 +2,9 @@
 
 *Physics · Class 12 · old NCERT · chapter 9 · reprint 2022-23*
 
-*Printed pages 310–350*
+*Printed pages 310–348*
+
+## Chapter Nine
 
 ## 9.1 Introduction
 
@@ -14,7 +16,13 @@ The intuitive notion that light travels in a straight line seems to contradict w
 
 In this chapter, we consider the phenomena of reflection, refraction and dispersion of light, using the ray picture of light. Using the basic laws of reflection and refraction, we shall study the image formation by plane and spherical reflecting and refracting surfaces. We then go on to describe the construction and working of some important optical instruments, including the human eye.
 
-**Particle model of light** Newton’s fundamental contributions to mathematics, mechanics, and gravitation often blind us to his deep experimental and theoretical study of light. He made pioneering contributions in the field of optics. He further developed the corpuscular model of light proposed by Descartes. It presumes that light energy is concentrated in tiny particles called *corpuscles*. He further assumed that corpuscles of light were massless elastic particles. With his understanding of mechanics, he could come up with a simple model of reflection and refraction. It is a common observation that a ball bouncing from a smooth plane surface obeys the laws of reflection. When this is an elastic collision, the magnitude of the velocity remains the same. As the surface is smooth, there is no force acting parallel to the surface, so the component of momentum in this direction also remains the same. Only the component perpendicular to the surface, i.e., the normal component of the momentum, gets reversed in reflection. Newton argued that smooth surfaces like mirrors reflect the corpuscles in a similar manner. In order to explain the phenomena of refraction, Newton postulated that the speed of the corpuscles was greater in water or glass than in air. However, later on it was discovered that the speed of light is less in water or glass than in air. In the field of optics, Newton – the experimenter, was greater than Newton – the theorist. He himself observed many phenomena, which were difficult to understand in terms of particle nature of light. For example, the colours observed due to a thin film of oil on water. Property of partial reflection of light is yet another such example. Everyone who has looked into the water in a pond sees image of the face in it, but also sees the bottom of the pond. Newton argued that some of the corpuscles, which fall on the water, get reflected and some get transmitted. But what property could distinguish these two kinds of corpuscles? Newton had to postulate some kind of unpredictable, chance phenomenon, which decided whether an individual corpuscle would be reflected or not. In explaining other phenomena, however, the corpuscles were presumed to behave as if they are identical. Such a dilemma does not occur in the wave picture of light. An incoming wave can be divided into two weaker waves at the boundary between air and water.
+### Particle model of light
+
+Newton’s fundamental contributions to mathematics, mechanics, and gravitation often blind us to his deep experimental and theoretical study of light. He made pioneering contributions in the field of optics. He further developed the corpuscular model of light proposed by Descartes. It presumes that light energy is concentrated in tiny particles called *corpuscles*. He further assumed that corpuscles of light were massless elastic particles. With his understanding of mechanics, he could come up with a simple model of reflection and refraction. It is a common observation that a ball bouncing from a smooth plane surface obeys the laws of reflection. When this is an elastic collision, the magnitude of the velocity remains the same. As the surface is smooth, there is no force acting parallel to the surface, so the component of momentum in this direction also remains the same. Only the component perpendicular to the surface, i.e., the normal component of the momentum, gets reversed in reflection. Newton argued that smooth surfaces like mirrors reflect the corpuscles in a similar manner.
+
+In order to explain the phenomena of refraction, Newton postulated that the speed of the *corpuscles* was greater in water or glass than in air. However, later on it was discovered that the speed of light is less in water or glass than in air.
+
+In the field of optics, Newton – the experimenter, was greater than Newton – the theorist. He himself observed many phenomena, which were difficult to understand in terms of particle nature of light. For example, the colours observed due to a thin film of oil on water. Property of partial reflection of light is yet another such example. Everyone who has looked into the water in a pond sees image of the face in it, but also sees the bottom of the pond. Newton argued that some of the *corpuscles*, which fall on the water, get reflected and some get transmitted. But what property could distinguish these two kinds of corpuscles? Newton had to postulate some kind of unpredictable, chance phenomenon, which decided whether an individual corpuscle would be reflected or not. In explaining other phenomena, however, the corpuscles were presumed to behave as if they are identical. Such a dilemma does not occur in the wave picture of light. An incoming wave can be divided into two weaker waves at the boundary between air and water.
 
 ## 9.2 Reflection of Light by Spherical Mirrors
 
@@ -30,7 +38,7 @@ We have already studied that the geometric centre of a spherical mirror is calle
 
 To derive the relevant formulae for reflection by spherical mirrors and refraction by spherical lenses, we must first adopt a sign convention for measuring distances. In this book, we shall follow the *Cartesian sign convention*. According to this convention, all distances are measured from the pole of the mirror or the optical centre of the lens. The distances measured in the same direction as the incident light are taken as positive and those measured in the direction opposite to the direction of incident light are taken as negative (Fig. 9.2). The heights measured upwards with respect to *x*-axis and normal to the principal axis (*x*-axis) of the mirror/ lens are taken as positive (Fig. 9.2). The heights measured downwards are taken as negative.
 
-![FIGURE 9.2 The Cartesian Sign Convention.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p311_fig02_13112026.png)
+![FIGURE 9.2 The Cartesian Sign Convention.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p311_fig02-63632546_08122026_90fd5d2d.png)
 
 **FIGURE 9.2** The Cartesian Sign Convention.
 
@@ -40,7 +48,7 @@ With a common accepted convention, it turns out that a single formula for spheri
 
 Figure 9.3 shows what happens when a parallel beam of light is incident on (a) a concave mirror, and (b) a convex mirror. We assume that the rays are *paraxial*, i.e., they are incident at points close to the pole P of the mirror and make small angles with the principal axis. The reflected rays converge at a point F on the principal axis of a concave mirror [Fig. 9.3(a)]. For a convex mirror, the reflected rays appear to diverge from a point F on its principal axis [Fig. 9.3(b)]. The point F is called the *principal focus* of the mirror. If the parallel paraxial beam of light were incident, making some angle with the principal axis, the reflected rays would converge (or appear to diverge) from a point in a plane through F normal to the principal axis. This is called the *focal plane* of the mirror [Fig. 9.3(c)].
 
-![FIGURE 9.3 Focus of a concave and convex mirror.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p312_fig01_13112026.png)
+![FIGURE 9.3 Focus of a concave and convex mirror.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p312_fig01-eb9d0433_08122026_2ea47c46.png)
 
 **FIGURE 9.3** Focus of a concave and convex mirror.
 
@@ -161,11 +169,13 @@ $$
 
 We have derived here the mirror equation, Eq. (9.7), and the magnification formula, Eq. (9.9), for the case of real, inverted image formed by a concave mirror. With the proper use of sign convention, these are, in fact, valid for all the cases of reflection by a spherical mirror (concave or convex) whether the image formed is real or virtual. Figure 9.6 shows the ray diagrams for virtual image formed by a concave and convex mirror. You should verify that Eqs. (9.7) and (9.9) are valid for these cases as well.
 
-![FIGURE 9.6 Image formation by (a) a concave mirror with object between P and F, and (b) a convex mirror.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p314_fig01_13112026.png)
+![FIGURE 9.6 Image formation by (a) a concave mirror with object between P and F, and (b) a convex mirror.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p314_fig01-0181699c_08122026_4de70560.png)
 
 **FIGURE 9.6** Image formation by (a) a concave mirror with object between P and F, and (b) a convex mirror.
 
 **Example 9.1** Suppose that the lower half of the concave mirror’s reflecting surface in Fig. 9.5 is covered with an opaque (non-reflective) material. What effect will this have on the image of an object placed in front of the mirror? **Solution** You may think that the image will now show only half of the object, but taking the laws of reflection to be true for all points of the remaining part of the mirror, the image will be that of the whole object. However, as the area of the reflecting surface has been reduced, the intensity of the image will be low (in this case, half).
+
+ **Example 9.1**
 
 **Example 9.2** A mobile phone lies along the principal axis of a concave mirror, as shown in Fig. 9.7. Show by suitable diagram, the formation of its image. Explain why the magnification is not uniform. Will the distortion of image depend on the location of the phone with respect to the mirror?
 
@@ -183,13 +193,19 @@ $$
 \frac{1}{v} + \frac{1}{-10} = \frac{1}{-7.5} \\ \text{or} \quad v = \frac{10 \times 7.5}{-2.5} = -30 \text{ cm}
 $$
 
+ **Example 9.3**
+
 The image is 30 cm from the mirror on the same side as the object.
 
 $$
 \text{Also, magnification } m = -\frac{v}{u} = -\frac{(-30)}{(-10)} = -3
 $$
 
-The image is magnified, real and inverted. (ii) The object distance *u* = –5 cm. Then from Eq. (9.7),
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p315_fig02_08122026_e2263c75.png)
+
+The image is magnified, real and inverted.
+
+(ii) The object distance *u* = –5 cm. Then from Eq. (9.7),
 
 $$
 \frac{1}{v}+\frac{1}{-5}=\frac{1}{-7.5}
@@ -198,6 +214,8 @@ $$
 $$
 \text{or} \quad v = \frac{5 \times 7.5}{(7.5 - 5)} = 15 \text{ cm}
 $$
+
+ **Example 9.3**
 
 This image is formed at 15 cm behind the mirror. It is a virtual image.
 
@@ -236,6 +254,8 @@ $$
 $$
 
 Although the jogger has been moving with a constant speed, the speed of his/her image appears to increase substantially as he/she moves closer to the mirror. This phenomenon can be noticed by any person sitting in a stationary car or a bus. In case of moving vehicles, a similar phenomenon could be observed if the vehicle in the rear is moving closer with a constant speed.
+
+ **Example 9.4**
 
 ## 9.3 Refraction
 
@@ -290,9 +310,13 @@ The refraction of light through the atmosphere is responsible for many interesti
 
  **Example 9.5**
 
-**The drowning child, lifeguard and Snell’s law** Consider a rectangular swimming pool PQSR; see figure here. A lifeguard sitting at G outside the pool notices a child drowning at a point C. The guard wants to reach the child in the shortest possible time. Let SR be the side of the pool between G and C. Should he/she take a straight line path GAC between G and C or GBC in which the path BC in water would be the shortest, or some other path GXC? The guard knows that his/her running speed *v*₁ on ground is higher than his/her swimming speed *v*₂. Suppose the guard enters water at X. Let GX =*l*₁ and XC =*l*₂. Then the time taken to reach from G to C would be
+### The drowning child, lifeguard and Snell’s law
+
+Consider a rectangular swimming pool PQSR; see figure here. A lifeguard sitting at G outside the pool notices a child drowning at a point C. The guard wants to reach the child in the shortest possible time. Let SR be the side of the pool between G and C. Should he/she take a straight line path GAC between G and C or GBC in which the path BC in water would be the shortest, or some other path GXC? The guard knows that his/her running speed *v*₁ on ground is higher than his/her swimming speed *v*₂.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p319_fig01_13112026.png)
+
+Suppose the guard enters water at X. Let GX =*l*₁ and XC =*l*₂. Then the time taken to reach from G to C would be
 
 $$
 t = \frac{l_1}{v_1} + \frac{l_2}{v_2}
@@ -314,7 +338,7 @@ When light travels from an optically denser medium to a rarer medium at the inte
 
 When a ray of light enters from a denser medium to a rarer medium, it bends away from the normal, for example, the ray AO₁ B in Fig. 9.12. The incident ray AO₁ is partially reflected (O₁C) and partially transmitted (O₁B) or refracted, the angle of refraction (*r*) being larger than the angle of incidence (*i*). As the angle of incidence increases, so does the angle of refraction, till for the ray AO₃, the angle of refraction is π/2. The refracted ray is bent so much away from the normal that it grazes the surface at the interface between the two media. This is shown by the ray AO₃ D in Fig. 9.12. If the angle of incidence is increased still further (e.g., the ray AO₄), refraction is not possible, and the incident ray is totally reflected.
 
-![FIGURE 9.12 Refraction and internal reflection of rays from a point A in the denser medium (water) incident at different angles at the interface with a rarer medium (air).](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p320_fig01_13112026.png)
+![FIGURE 9.12 Refraction and internal reflection of rays from a point A in the denser medium (water) incident at different angles at the interface with a rarer medium (air).](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p320_fig01-b0aae261_08122026_750ef85f.png)
 
 **FIGURE 9.12** Refraction and internal reflection of rays from a point A in the denser medium (water) incident at different angles at the interface with a rarer medium (air).
 
@@ -361,7 +385,7 @@ Take care not to look into the laser beam directly and not to point it at anybod
 
 **FIGURE 9.14** (a) A tree is seen by an observer at its place when the air above the ground is at uniform temperature, (b) When the layers of air close to the ground have varying temperature with hottest layers near the ground, light from a distant tree may undergo total internal reflection, and the apparent image of the tree may create an illusion to the observer that the tree is near a pool of water.
 
-![FIGURE 9.15 Prisms designed to bend rays by 90° and 180° or to invert image without changing its size make use of total internal reflection.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p322_fig01_13112026.png)
+![FIGURE 9.15 Prisms designed to bend rays by 90° and 180° or to invert image without changing its size make use of total internal reflection.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p322_fig01-f84cff85_08122026_b2bfc7a9.png)
 
 **FIGURE 9.15** Prisms designed to bend rays by 90° and 180° or to invert image without changing its size make use of total internal reflection.
 
@@ -399,7 +423,11 @@ $$
 \begin{aligned} \tan \angle NOM &= \frac{MN}{OM} \\ \tan \angle NCM &= \frac{MN}{MC} \\ \tan \angle NIM &= \frac{MN}{MI} \end{aligned}
 $$
 
-Light sources and photometry It is known that a body above absolute zero temperature emits electromagnetic radiation. The wavelength region in which the body emits the radiation depends on its absolute temperature. Radiation emitted by a hot body, for example, a tungsten filament lamp having temperature 2850 K are partly invisible and mostly in infrared (or heat) region. As the temperature of the body increases radiation emitted by it is in visible region. The sun with temperature of about 5500 K emits radiation whose energy versus wavelength graph peaks approximately at 550 nm corresponding to green light and is almost in the middle of the visible region. The energy versus wavelength distribution graph for a given body peaks at some wavelength, which is inversely proportional to the absolute temperature of that body. The measurement of light as perceived by human eye is called *photometry*. Photometry is measurement of a physiological phenomenon, being the stimulus of light as received by the human eye, transmitted by the optic nerves and analysed by the brain. The main physical quantities in photometry are (i) the *luminous intensity* of the source, (ii) the *luminous flux* or flow of light from the source, and (iii) *illuminance* of the surface. The SI unit of *luminous intensity* (*I* ) is candela (cd). The candela is the luminous intensity, in a given direction, of a source that emits monochromatic radiation of frequency 540 × 10¹² Hz and that has a radiant intensity in that direction of 1/683 watt per steradian. If a light source emits one candela of luminous intensity into a solid angle of one steradian, the total luminous flux emitted into that solid angle is one *lumen* (lm). A standard 100 watt incadescent light bulb emits approximately 1700 lumens. In photometry, the only parameter, which can be measured directly is *illuminance*. It is defined as luminous f*lux* incident per unit area on a surface (lm/m² or lux). Most light meters measure this quantity. The illuminance *E*, produced by a source of luminous intensity *I*, is given by *E* = *I*/*r*², where *r* is the normal distance of the surface from the source. A quantity named *luminance* (*L*), is used to characterise the brightness of emitting or reflecting flat surfaces. Its unit is cd/m² (sometimes called ‘nit’ in industry). A good LCD computer monitor has a brightness of about 250 nits.
+#### Light sources and photometry
+
+It is known that a body above absolute zero temperature emits electromagnetic radiation. The wavelength region in which the body emits the radiation depends on its absolute temperature. Radiation emitted by a hot body, for example, a tungsten filament lamp having temperature 2850 K are partly invisible and mostly in infrared (or heat) region. As the temperature of the body increases radiation emitted by it is in visible region. The sun with temperature of about 5500 K emits radiation whose energy versus wavelength graph peaks approximately at 550 nm corresponding to green light and is almost in the middle of the visible region. The energy versus wavelength distribution graph for a given body peaks at some wavelength, which is inversely proportional to the absolute temperature of that body.
+
+The measurement of light as perceived by human eye is called *photometry*. Photometry is measurement of a physiological phenomenon, being the stimulus of light as received by the human eye, transmitted by the optic nerves and analysed by the brain. The main physical quantities in photometry are (i) the *luminous intensity* of the source, (ii) the *luminous flux* or flow of light from the source, and (iii) *illuminance* of the surface. The SI unit of *luminous intensity* (*I* ) is candela (cd). The candela is the luminous intensity, in a given direction, of a source that emits monochromatic radiation of frequency 540 × 10¹² Hz and that has a radiant intensity in that direction of 1/683 watt per steradian. If a light source emits one candela of luminous intensity into a solid angle of one steradian, the total luminous flux emitted into that solid angle is one *lumen* (lm). A standard 100 watt incadescent light bulb emits approximately 1700 lumens. In photometry, the only parameter, which can be measured directly is *illuminance*. It is defined as luminous f*lux* incident per unit area on a surface (lm/m² or lux). Most light meters measure this quantity. The illuminance *E*, produced by a source of luminous intensity *I*, is given by *E* = *I*/*r*², where *r* is the normal distance of the surface from the source. A quantity named *luminance* (*L*), is used to characterise the brightness of emitting or reflecting flat surfaces. Its unit is cd/m² (sometimes called ‘nit’ in industry). A good LCD computer monitor has a brightness of about 250 nits.
 
 Now, for ∆NOC, *i* is the exterior angle. Therefore, *i* = ∠NOM + ∠NCM
 
@@ -473,7 +501,7 @@ $$
 
 \* Note that now the refractive index of the medium on the right side of ADC is *n*₁ while on its left it is *n*₂. Further DI₁ is negative as the distance is measured against the direction of incident light.
 
-![FIGURE 9.18 (a) The position of object, and the image formed by a double convex lens, (b) Refraction at the first spherical surface and (c) Refraction at the second spherical surface.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p326_fig01_13112026.png)
+![FIGURE 9.18 (a) The position of object, and the image formed by a double convex lens, (b) Refraction at the first spherical surface and (c) Refraction at the second spherical surface.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p326_fig01-31ada237_08122026_ee5100d8.png)
 
 **FIGURE 9.18** (a) The position of object, and the image formed by a double convex lens, (b) Refraction at the first spherical surface and (c) Refraction at the second spherical surface.
 
@@ -517,7 +545,7 @@ It is worth mentioning that the two foci, F and F′, of a double convex or conc
 
 To find the image of an object by a lens, we can, in principle, take any two rays emanating from a point on an object; trace their paths using the laws of refraction and find the point where the refracted rays meet (or appear to meet). In practice, however, it is convenient to choose any two of the following rays:
 
-![FIGURE 9.19 Tracing rays through (a) convex lens (b) concave lens.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p327_fig01_13112026.png)
+![FIGURE 9.19 Tracing rays through (a) convex lens (b) concave lens.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p327_fig01-d6a336ad_08122026_470bcb8c.png)
 
 **FIGURE 9.19** Tracing rays through (a) convex lens (b) concave lens.
 
@@ -545,9 +573,9 @@ When we apply the sign convention, we see that, for erect (and virtual) image fo
 
 ### 9.5.3 Power of a lens
 
-Power of a lens is a measure of the convergence or divergence, which a lens introduces in the light falling on it. Clearly, a lens of shorter focal length bends the incident light more, while converging it in case of a convex lens and diverging it in case of a concave lens. The *power P* of a lens is defined as the tangent of the angle by whic*h* it converges or diverges a beam of light parallel to the principal axis falling at unit distance from the optical centre (Fig. 9.20).
+Power of a lens is a measure of the convergence or divergence, which a lens introduces in the light falling on it. Clearly, a lens of shorter focal length bends the incident light more, while converging it in case of a convex lens and diverging it in case of a concave lens. The *power P* of a lens is defined as the tangent of the angle by which it converges or diverges a beam of light parallel to the principal axis falling at unit distance from the optical centre (Fig. 9.20).
 
-![FIGURE 9.20 Power of a lens.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p328_fig01_13112026.png)
+![FIGURE 9.20 Power of a lens.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p328_fig01-1677f61f_08122026_73b59628.png)
 
 **FIGURE 9.20** Power of a lens.
 
@@ -727,7 +755,7 @@ $$
 
 Thus, the angle of deviation depends on the angle of incidence. A plot between the angle of deviation and angle of incidence is shown in Fig. 9.24. You can see that, in general, any given value of δ, except for *i* = *e*, corresponds to two values *i* and hence of *e*. This, in fact, is expected from the symmetry of *i* and *e* in Eq. (9.35), i.e., δ remains the same if *i* and *e* are interchanged. Physically, this is related to the fact that the path of ray in Fig. 9.23 can be traced back, resulting in the same angle of deviation. At the minimum deviation Dₘ, the refracted ray inside the prism becomes parallel to its base. We have
 
-![FIGURE 9.24 Plot of angle of deviation (δ) versus angle of incidence (i) for a triangular prism.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p331_fig02_13112026.png)
+![FIGURE 9.24 Plot of angle of deviation (δ) versus angle of incidence (i) for a triangular prism.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p331_fig02-086603ca_08122026_550e7b1e.png)
 
 **FIGURE 9.24** Plot of angle of deviation (δ) versus angle of incidence (*i*) for a triangular prism.
 
@@ -882,7 +910,7 @@ This is one less than the magnification when the image is at the near point, Eq.
 
 A simple microscope has a limited maximum magnification (≤ 9) for realistic focal lengths. For much larger magnifications, one uses two lenses, one compounding the effect of the other. This is known as a *compound microscope*. A schematic diagram of a compound microscope is shown in Fig. 9.28. The lens nearest the object, called the *objective*, forms a real, inverted, magnified image of the object. This serves as the object for the second lens, the *eyepiece*, which functions essentially like a simple microscope or magnifier, produces the final image, which is enlarged and virtual. The first inverted image is thus near (at or within) the focal plane of the eyepiece, at a distance appropriate for final image formation at infinity, or a little closer for image formation at the near point. Clearly, the final image is inverted with respect to the original object.
 
-![FIGURE 9.28 Ray diagram for the formation of image by a compound microscope.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p338_fig01_13112026.png)
+![FIGURE 9.28 Ray diagram for the formation of image by a compound microscope.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch09/p338_fig01-c106369c_08122026_d7b73b46.png)
 
 **FIGURE 9.28** Ray diagram for the formation of image by a compound microscope.
 
@@ -898,9 +926,9 @@ $$
 \tan \beta = \left( \frac{h}{f_o} \right) = \left( \frac{h'}{L} \right)
 $$
 
-Here *h*′ is the size of the first image, the object size being *h* and fₒ being the focal length o*f* the objective. The first image is formed near the focal point of the eyepiece. The distance *L*, i.e., the distance between the second focal point o*f* the objective and the first focal point of the eyepiece (focal length fₑ) is called the tube length of the compound microscope.
+Here *h*′ is the size of the first image, the object size being *h* and fₒ being the focal length of the objective. The first image is formed near the focal point of the eyepiece. The distance *L*, i.e., the distance between the second focal point of the objective and the first focal point of the eyepiece (focal length fₑ) is called the tube length of the compound microscope.
 
-As the first inverted image is near the focal point of the eyepiece, we use the result fro*m* the discussion above for the simple microscope to obtain the (angular) magnification mₑ due to it [Eq. (9.39)], when the final image is formed at the near point, is
+As the first inverted image is near the focal point of the eyepiece, we use the result from the discussion above for the simple microscope to obtain the (angular) magnification mₑ due to it [Eq. (9.39)], when the final image is formed at the near point, is
 
 $$
 m_e = \left( 1 + \frac{D}{f_e} \right) \tag{9.44}
@@ -920,7 +948,7 @@ $$
 
 Clearly, to achieve a large magnification of a *small* object (hence the name microscope), the objective and eyepiece should have small focal lengths. In practice, it is difficult to make the focal length much smaller than 1 cm. Also large lenses are required to make L large.
 
-For example, with an objective with fₒ = 1.0 cm, and an eyepiece with focal length fₑ = 2.0 cm, and a tube length o*f* 20 cm, the magnification is
+For example, with an objective with fₒ *=* 1.0 cm, and an eyepiece with focal length fₑ *=* 2.0 cm, and a tube length of 20 cm, the magnification is
 
 $$
 m = m_o m_e = \left( \frac{L}{f_o} \right) \left( \frac{D}{f_e} \right) \\ = \frac{20}{1} \times \frac{25}{2} = 250
@@ -940,7 +968,7 @@ $$
 m \approx \frac{\beta}{\alpha} \approx \frac{h}{f_e} . \frac{f_o}{h} = \frac{f_o}{f_e} \tag{9.46}
 $$
 
-In this case, the length o*f* the telescope tube is fₒ + fₑ.
+In this case, the length of the telescope tube is fₒ + fₑ.
 
 Terrestrial telescopes have, in addition, a pair of inverting lenses to make the final image erect. Refracting telescopes can be used both for terrestrial and astronomical observations. For example, consider a telescope whose objective has a focal length of 100 cm and the eyepiece a focal length of 1 cm. The magnifying power of this telescope is m = 100/1 = 100.
 
@@ -1020,7 +1048,7 @@ $$
 m = \frac{L}{f_o} \times \frac{D}{f_e}
 $$
 
-where fₒ and fₑ are the focal lengths o*f* the objective and eyepiece, respectively, and *L* is the distance between their focal points.
+where fₒ and fₑ are the focal lengths of the objective and eyepiece, respectively, and *L* is the distance between their focal points.
 
 9. *Magnifying power m of a telescope* is the ratio of the angle β subtended at the eye by the image to the angle α subtended at the eye by the object.
 
@@ -1028,7 +1056,7 @@ $$
 m = \frac{\beta}{\alpha} = \frac{f_o}{f_e}
 $$
 
-where *f*₀ and fₑ are the focal lengths o*f* the objective and eyepiece, respectively.
+where *f*₀ and fₑ are the focal lengths of the objective and eyepiece, respectively.
 
 ### POINTS TO PONDER
 
@@ -1054,19 +1082,11 @@ where *f*₀ and fₑ are the focal lengths o*f* the objective and eyepiece, res
 
 **FIGURE 9.31**
 
-**9.5** A small bulb is placed at the bottom of a tank containing water to a depth of 80cm. What is the area of the surface of water through which light from the bulb can emerge out? Refractive index of water is 1.33. (Consider the bulb to be a point source.)
-
-**9.6** A prism is made of glass of unknown refractive index. A parallel beam of light is incident on a face of the prism. The angle of minimum deviation is measured to be 40°. What is the refractive index of the material of the prism? The refracting angle of the prism is 60°. If the prism is placed in water (refractive index 1.33), predict the new angle of minimum deviation of a parallel beam of light.
-
-**9.7** Double-convex lenses are to be manufactured from a glass of refractive index 1.55, with both faces of the same radius of curvature. What is the radius of curvature required if the focal length is to be 20cm?
-
-**9.8** A beam of light converges at a point P. Now a lens is placed in the path of the convergent beam 12cm from P. At what point does the beam converge if the lens is
-
-   (a) a convex lens of focal length 20cm, and
-
-   (b) a concave lens of focal length 16cm?
-
-**9.9** An object of size 3.0cm is placed 14cm in front of a concave lens of focal length 21cm. Describe the image produced by the lens. What happens if the object is moved further away from the lens?
+- **9.5** A small bulb is placed at the bottom of a tank containing water to a depth of 80cm. What is the area of the surface of water through which light from the bulb can emerge out? Refractive index of water is 1.33. (Consider the bulb to be a point source.)
+- **9.6** A prism is made of glass of unknown refractive index. A parallel beam of light is incident on a face of the prism. The angle of minimum deviation is measured to be 40°. What is the refractive index of the material of the prism? The refracting angle of the prism is 60°. If the prism is placed in water (refractive index 1.33), predict the new angle of minimum deviation of a parallel beam of light.
+- **9.7** Double-convex lenses are to be manufactured from a glass of refractive index 1.55, with both faces of the same radius of curvature. What is the radius of curvature required if the focal length is to be 20cm?
+- **9.8** A beam of light converges at a point P. Now a lens is placed in the path of the convergent beam 12cm from P. At what point does the beam converge if the lens is (a) a convex lens of focal length 20cm, and (b) a concave lens of focal length 16cm?
+- **9.9** An object of size 3.0cm is placed 14cm in front of a concave lens of focal length 21cm. Describe the image produced by the lens. What happens if the object is moved further away from the lens?
 
 **9.10** What is the focal length of a convex lens of focal length 30cm in contact with a concave lens of focal length 20cm? Is the system a converging or a diverging lens? Ignore thickness of the lenses.
 
@@ -1079,11 +1099,9 @@ where *f*₀ and fₑ are the focal lengths o*f* the objective and eyepiece, res
 **9.12** A person with a normal near point (25 cm) using a compound microscope with objective of focal length 8.0 mm and an eyepiece of focal length 2.5cm can bring an object placed at 9.0mm from the objective in sharp focus. What is the separation between the two lenses? Calculate the magnifying power of the microscope,
 
 **9.13** A small telescope has an objective lens of focal length 144cm and an eyepiece of focal length 6.0cm. What is the magnifying power of the telescope? What is the separation between the objective and the eyepiece?
-9.14
 
-   (a) A giant refracting telescope at an observatory has an objective lens of focal length 15m. If an eyepiece of focal length 1.0cm is used, what is the angular magnification of the telescope?
-
-   (b) If this telescope is used to view the moon, what is the diameter of the image of the moon formed by the objective lens? The diameter of the moon is 3.48 × 10⁶m, and the radius of lunar orbit is 3.8 × 10⁸m.
+**9.14** (a) A giant refracting telescope at an observatory has an objective lens of focal length 15m. If an eyepiece of focal length 1.0cm is used, what is the angular magnification of the telescope?
+(b) If this telescope is used to view the moon, what is the diameter of the image of the moon formed by the objective lens? The diameter of the moon is 3.48 × 10⁶m, and the radius of lunar orbit is 3.8 × 10⁸m.
 
 **9.15** Use the mirror equation to deduce that:
 
@@ -1096,29 +1114,39 @@ where *f*₀ and fₑ are the focal lengths o*f* the objective and eyepiece, res
    (d) an object placed between the pole and focus of a concave mirror produces a virtual and enlarged image. [Note: This exercise helps you deduce algebraically properties of images that one obtains from explicit ray diagrams.]
 
 **9.16** A small pin fixed on a table top is viewed from above from a distance of 50cm. By what distance would the pin appear to be raised if it is viewed from the same point through a 15cm thick glass slab held parallel to the table? Refractive index of glass = 1.5. Does the answer depend on the location of the slab?
-**9.17**
-(a) Figure 9.32 shows a cross-section of a ‘light pipe’ made of a glass fibre of refractive index 1.68. The outer covering of the pipe is made of a material of refractive index 1.44. What is the range of the angles of the incident rays with the axis of the pipe for which total reflections inside the pipe take place, as shown in the figure.
+
+**9.17** (a) Figure 9.32 shows a cross-section of a ‘light pipe’ made of a glass fibre of refractive index 1.68. The outer covering of the pipe is made of a material of refractive index 1.44. What is the range of the angles of the incident rays with the axis of the pipe for which total reflections inside the pipe take place, as shown in the figure.
+
+   (b) What is the answer if there is no outer covering of the pipe?
 
 ![FIGURE 9.32](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p345_fig01_13112026.png)
 
 **FIGURE 9.32**
 
-- (b) What is the answer if there is no outer covering of the pipe?
-- **9.18** Answer the following questions:
-- (a) You have learnt that plane and convex mirrors produce virtual images of objects. Can they produce real images under some circumstances? Explain.
-- (b) A virtual image, we always say, cannot be caught on a screen. Yet when we ‘see’ a virtual image, we are obviously bringing it on to the ‘screen’ (i.e., the retina) of our eye. Is there a contradiction?
-- (c) A diver under water, looks obliquely at a fisherman standing on the bank of a lake. Would the fisherman look taller or shorter to the diver than what he actually is?
-- (d) Does the apparent depth of a tank of water change if viewed obliquely? If so, does the apparent depth increase or decrease?
-- (e) The refractive index of diamond is much greater than that of ordinary glass. Is this fact of some use to a diamond cutter?
-- **9.19** The image of a small electric bulb fixed on the wall of a room is to be obtained on the opposite wall 3m away by means of a large convex lens. What is the maximum possible focal length of the lens required for the purpose?
-- **9.20** A screen is placed 90cm from an object. The image of the object on the screen is formed by a convex lens at two different locations separated by 20cm. Determine the focal length of the lens.
-- **9.21** (a) Determine the ‘effective focal length’ of the combination of the two lenses in Exercise 9.10, if they are placed 8.0cm apart with their principal axes coincident. Does the answer depend on which side of the combination a beam of parallel light is incident? Is the notion of effective focal length of this system useful at all?
-- (b) An object 1.5 cm in size is placed on the side of the convex lens in the arrangement (a) above. The distance between the object and the convex lens is 40 cm. Determine the magnification produced by the two-lens system, and the size of the image.
-- **9.22** At what angle should a ray of light be incident on the face of a prism of refracting angle 60° so that it just suffers total internal reflection at the other face? The refractive index of the material of the prism is 1.524.
-- **9.23** A card sheet divided into squares each of size 1 mm² is being viewed at a distance of 9 cm through a magnifying glass (a converging lens of focal length 9 cm) held close to the eye.
-- (a) What is the magnification produced by the lens? How much is the area of each square in the virtual image?
-- (b) What is the angular magnification (magnifying power) of the lens?
-- (c) Is the magnification in (a) equal to the magnifying power in (b)? Explain.
+**9.18** Answer the following questions:
+
+   (a) You have learnt that plane and convex mirrors produce virtual images of objects. Can they produce real images under some circumstances? Explain.
+
+   (b) A virtual image, we always say, cannot be caught on a screen. Yet when we ‘see’ a virtual image, we are obviously bringing it on to the ‘screen’ (i.e., the retina) of our eye. Is there a contradiction?
+
+   (c) A diver under water, looks obliquely at a fisherman standing on the bank of a lake. Would the fisherman look taller or shorter to the diver than what he actually is?
+
+   (d) Does the apparent depth of a tank of water change if viewed obliquely? If so, does the apparent depth increase or decrease?
+
+   (e) The refractive index of diamond is much greater than that of ordinary glass. Is this fact of some use to a diamond cutter?
+
+**9.19** The image of a small electric bulb fixed on the wall of a room is to be obtained on the opposite wall 3m away by means of a large convex lens. What is the maximum possible focal length of the lens required for the purpose?
+
+**9.20** A screen is placed 90cm from an object. The image of the object on the screen is formed by a convex lens at two different locations separated by 20cm. Determine the focal length of the lens.
+
+**9.21** (a) Determine the ‘effective focal length’ of the combination of the two lenses in Exercise 9.10, if they are placed 8.0cm apart with their principal axes coincident. Does the answer depend on which side of the combination a beam of parallel light is incident? Is the notion of effective focal length of this system useful at all?
+(b) An object 1.5 cm in size is placed on the side of the convex lens in the arrangement (a) above. The distance between the object and the convex lens is 40 cm. Determine the magnification produced by the two-lens system, and the size of the image.
+
+**9.22** At what angle should a ray of light be incident on the face of a prism of refracting angle 60° so that it just suffers total internal reflection at the other face? The refractive index of the material of the prism is 1.524.
+
+**9.23** A card sheet divided into squares each of size 1 mm² is being viewed at a distance of 9 cm through a magnifying glass (a converging lens of focal length 9 cm) held close to the eye. (a) What is the magnification produced by the lens? How much is the area of each square in the virtual image? (b) What is the angular magnification (magnifying power) of the lens? (c) Is the magnification in
+
+   (a) equal to the magnifying power in  (b) ? Explain.
 
 **9.24** (a) At what distance should the lens be held from the figure in Exercise 9.29 in order to view the squares distinctly with the maximum possible magnifying power?
 (b) What is the magnification in this case?
@@ -1146,8 +1174,11 @@ where *f*₀ and fₑ are the focal lengths o*f* the objective and eyepiece, res
 
    (b) the final image is formed at the least distance of distinct vision (25cm)?
 
-**9.29** (a) For the telescope described in Exercise 9.28 (a), what is the separation between the objective lens and the eyepiece?
-(b) If this telescope is used to view a 100 m tall tower 3 km away, what is the height of the image of the tower formed by the objective lens?
+**9.29** (a) For the telescope described in Exercise 9.28
+
+   (a) , what is the separation between the objective lens and the eyepiece?
+
+   (b) If this telescope is used to view a 100 m tall tower 3 km away, what is the height of the image of the tower formed by the objective lens?
 
    (c) What is the height of the final image of the tower if it is formed at 25cm?
 
@@ -1159,12 +1190,12 @@ where *f*₀ and fₑ are the focal lengths o*f* the objective and eyepiece, res
 
 **FIGURE 9.33**
 
-**9.32** Figure 9.34 shows an equiconvex lens (of refractive index 1.50) in contact with a liquid layer on top of a plane mirror. A small needle with its tip on the principal axis is moved along the axis until its inverted image is found at the position of the needle. The distance of the needle from the lens is measured to be 45.0cm. The liquid is removed and the experiment is repeated. The new distance is measured to be 30.0cm. What is the refractive index of the liquid?
+- **9.32** Figure 9.34 shows an equiconvex lens (of refractive index 1.50) in contact with a liquid layer on top of a plane mirror. A small needle with its tip on the principal axis is moved along the axis until its inverted image is found at the position of the needle. The distance of the needle from the lens is measured to be 45.0cm. The liquid is removed and the experiment is repeated. The new distance is measured to be 30.0cm. What is the refractive index of the liquid?
 
 ![FIGURE 9.34](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch09/p348_fig02_13112026.png)
 
 **FIGURE 9.34**
 
-### Notes
+## **Notes**
 
-### Notes
+## **Notes**

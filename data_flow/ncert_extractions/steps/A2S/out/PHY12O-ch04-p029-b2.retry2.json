@@ -1,0 +1,6 @@
+{
+ "kind": "equation",
+ "latex": "\\begin{array}{l}\\displaystyle \\mathcal{I} \\int_{0}^{\\omega_f} \\omega \\, d\\omega = mB \\int_{0}^{\\pi/2} \\sin\\theta \\, d\\theta \\\\[16pt] \\displaystyle \\mathcal{I} \\frac{\\omega_f^2}{2} = -m B \\cos\\theta \\Big|_{0}^{\\pi/2} = m B \\\\[16pt] \\displaystyle \\omega_f = \\left( \\frac{2 mB}{\\mathcal{I}} \\right)^{1/2} = \\left( \\frac{2 \\times 20}{10^{-1}} \\right)^{1/2} = 20 \\mathrm{s.}^{-1}\\end{array}",
+ "number": "",
+ "note": "Three display lines inside Example 4.11 (the Example 4.11 side label is outside the target box); no equation number printed. The line 'Integrating from θ = 0 to θ = π/2,' sits above the target box and is excluded. The script I symbol (moment of inertia) is written as \\mathcal{I}. The final value prints with a stray dot between 's' and the superscript '-1' ('20s.^{-1}'); kept as printed. | retry2: rows flush left, as printed."
+}

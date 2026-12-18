@@ -1,0 +1,13 @@
+{
+  "passages": [
+    [1, 2, 3, 4, 5, 6],
+    [7, 8],
+    [9, 10],
+    [11, 12, 13, 14, 15],
+    [16, 17, 18],
+    [19, 20],
+    [21],
+    [22, 23, 24]
+  ],
+  "note": "Blocks 23 and 24 are one list split mid-sentence by a page break, so they stay together with their lead-in (22). Blocks 19 and 20 have kind 'figure' but hold body text (the lead-in and the two listed features of the graph); only block 21 is the figure caption. In the solution of Example 13.3, the line '= 1.4924 × 10⁻¹⁰ J' appears in both blocks 12 and 13, and '= 0.9315 × 10⁹ eV' in both 13 and 14. Block 15 is only the example's label."
+}

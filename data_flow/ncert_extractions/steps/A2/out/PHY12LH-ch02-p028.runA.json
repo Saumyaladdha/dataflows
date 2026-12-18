@@ -1,0 +1,42 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "हम इस संयोजन को एक ऐसा प्रभावी संधारित्र मान सकते हैं जिस पर आवेश Q तथा जिसके सिरों के बीच विभवांतर V हो। तब संयोजन की प्रभावी धारिता—", "continues_from_previous": false, "bold_terms": [], "italic_terms": ["Q", "V", "प्रभावी धारिता"]},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [172, 384, 832, 462], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "समीकरण (2.57) की समीकरण (2.56) से तुलना करने पर हमें निम्नलिखित संबंध प्राप्त होता है—", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [172, 546, 832, 632], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "स्पष्ट है कि इस व्युत्पत्ति को हम कितने भी संधारित्र लेकर, उन्हें इसी प्रकार संयोजित करके n संधारित्रों के लिए समीकरण (2.55) का व्यापकीकरण कर सकते हैं—", "bold_terms": [], "italic_terms": ["n"]},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [172, 768, 832, 852], "text": ""},
+    {"n": 7, "kind": "figure", "needs_special": true, "bbox": [838, 372, 1448, 710], "text": ""},
+    {"n": 8, "kind": "figure_caption", "text": "चित्र 2.27 n संधारित्रों का श्रेणीक्रम संयोजन।", "bold_terms": ["चित्र 2.27"], "italic_terms": ["n"]},
+    {"n": 9, "kind": "paragraph", "text": "जिन चरणों का हमने दो संधारित्रों के प्रकरण में उपयोग किया था, उन्हीं चरणों का उपयोग n संधारित्रों के संयोजन के लिए करके, हम n संधारित्रों के श्रेणीक्रम संयोजन के लिए प्रभावी धारिता का व्यापक सूत्र प्राप्त कर सकते हैं :", "bold_terms": [], "italic_terms": ["n"]},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [172, 1000, 908, 1084], "text": ""},
+    {"n": 11, "kind": "heading", "text": "2.14.2 संधारित्रों का पार्श्वक्रम संयोजन"},
+    {"n": 12, "kind": "paragraph", "text": "चित्र 2.28(a) में दो संधारित्र पार्श्वक्रम में संयोजित दर्शाए गए हैं। इस प्रकरण में दोनों संधारित्रों पर समान विभवांतर अनुप्रयुक्त किया गया है। परंतु संधारित्र 1 की पट्टिकाओं पर आवेश (± Q₁ ) का परिमाण संधारित्र 2 की पट्टिकाओं पर आवेश (± Q₂ ) के समान होना आवश्यक नहीं है :", "bold_terms": [], "italic_terms": ["Q₁", "Q₂"]},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [172, 1344, 908, 1386], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "यदि इस संयोजन के तुल्य किसी संधारित्र पर आवेश", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [172, 1424, 908, 1466], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "तथा विभवांतर V है :", "bold_terms": [], "italic_terms": ["V"]},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [172, 1503, 908, 1544], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "तो समीकरण (2.63) से प्रभावी धारिता C", "bold_terms": [], "italic_terms": ["C"]},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [172, 1581, 908, 1622], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "n संधारित्रों के पार्श्वक्रम संयोजन के लिए प्रभावी धारिता C के लिए व्यापक सूत्र, इसी प्रकार प्राप्त किया जा सकता है [चित्र 2.28(b)] :", "bold_terms": [], "italic_terms": ["n", "C"]},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [172, 1702, 908, 1744], "text": ""},
+    {"n": 22, "kind": "paragraph", "text": "अर्थात,", "bold_terms": [], "italic_terms": []},
+    {"n": 23, "kind": "equation", "needs_special": true, "bbox": [252, 1744, 908, 1785], "text": ""},
+    {"n": 24, "kind": "paragraph", "text": "इससे प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 25, "kind": "equation", "needs_special": true, "bbox": [172, 1826, 908, 1868], "text": ""},
+    {"n": 26, "kind": "figure", "needs_special": true, "bbox": [946, 862, 1444, 1744], "text": ""},
+    {"n": 27, "kind": "figure_caption", "text": "चित्र 2.28 (a) दो संधारित्रों, (b) n संधारित्रों का पार्श्वक्रम संयोजन।", "bold_terms": ["चित्र 2.28"], "italic_terms": ["n"]},
+    {"n": 28, "kind": "paragraph", "text": "उदाहरण 2.9 चित्र 2.29 में दर्शाए अनुसार 10 µF के चार संधारित्रों के किसी नेटवर्क को 500 V के स्रोत से संयोजित किया गया है। (a) नेटवर्क की तुल्य धारिता, तथा (b) प्रत्येक संधारित्र पर आवेश ज्ञात कीजिए। (नोट: किसी संधारित्र पर आवेश उसकी उच्च", "continues_on_next": true, "bold_terms": ["उदाहरण 2.9"], "italic_terms": ["संधारित्र पर आवेश"]}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "स्थिरवैद्युत विभव",
+    "तथा धारिता",
+    "71",
+    "उदाहरण 2.9",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 2.9' is the vertical blue margin tab beside the example, a second printing of the label that opens block 28. In block 28 only the SECOND occurrence of 'संधारित्र पर आवेश' (after 'नोट: किसी') is italic; the first (after 'प्रत्येक') is upright."
+}

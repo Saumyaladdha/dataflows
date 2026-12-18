@@ -1,0 +1,132 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "व्यवहार में वैद्युत द्विध्रुव के विद्युत क्षेत्र से बहुत कुछ समान होता है। अनुभाग 4.5 में हमने R त्रिज्या के वृत्ताकार पाश जिससे अपरिवर्ती विद्युत धारा I प्रवाहित हो रही है, के कारण पाश के अक्ष चुंबकीय क्षेत्र का मूल्यांकन किया था। इस चुंबकीय क्षेत्र का परिमाण [समीकरण (4.11)],",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["R", "I"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 412, 436, 514],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "तथा इसकी दिशा अक्ष के अनुदिश थी जिसे दक्षिण हस्त अंगुष्ठ नियम द्वारा प्राप्त किया गया था (चित्र 4.10)। यहाँ पर x पाश के केंद्र से उसके अक्ष के अनुदिश दूरी है। यदि x >> R है, तो हम उपरोक्त व्यंजक के हर से R² की उपेक्षा कर सकते हैं। इस प्रकार",
+      "bold_terms": [],
+      "italic_terms": ["x", "R"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 648, 320, 736],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "ध्यान दीजिए, पाश का क्षेत्रफल A = πR², इस प्रकार",
+      "bold_terms": [],
+      "italic_terms": ["A", "R"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 792, 320, 874],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "जैसा कि पहले हमने चुंबकीय आघूर्ण m के परिमाण की परिभाषा\nm = I A के रूप में की थी",
+      "bold_terms": [],
+      "italic_terms": ["I"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 976, 1134, 1158],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "समीकरण [4.25(a)] का यह व्यंजक किसी स्थिरवैद्युत द्विध्रुव के विद्युत क्षेत्र के लिए पहले प्राप्त किए जा चुके व्यंजक से काफ़ी मेल खाता है। इस समानता को देखने के लिए हम प्रतिस्थापित करते हैं",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1298, 520, 1442],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "तब हमें प्राप्त होता है,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1494, 362, 1580],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "जो कि यथार्थ रूप से किसी वैद्युत द्विध्रुव का उसके अक्ष पर विद्युत क्षेत्र है। इसके विषय में हमने अध्याय 1 अनुभाग 1.9 [समीकरण (1.20)] में अध्ययन किया था।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "यह दर्शाया जा सकता है कि उपरोक्त सदृशता को आगे भी ले जाया जा सकता है। हमने यह पाया था कि द्विध्रुव के लंबवत द्विविभाजक पर विद्युत क्षेत्र [समीकरण (1.21) देखिए]",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1758, 346, 1842],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "यहाँ x द्विध्रुव से दूरी है। यदि हम उपरोक्त संबंध में p → m तथा µ₀ → 1/ε₀ से प्रतिस्थापित करें, तो हमें पाश के तल में किसी बिंदु जिसकी केंद्र से दूरी x है, के लिए B के परिणाम प्राप्त हो सकते हैं। x >> R के लिए",
+      "bold_terms": [],
+      "italic_terms": ["x", "µ", "ε", "पाश के तल में किसी बिंदु", "R"]
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1968, 1134, 2050],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "गतिमान आवेश और चुंबकत्व",
+    "127",
+    "Reprint 2026-27"
+  ],
+  "note": "previous_page_last_block is null, but the page opens mid-sentence, so the first block is marked as continuing. In block 8 (equation 4.25(a)) the page prints no sign between B and the first fraction (a blank gap where '=' would stand). Block 10 is one three-line group of substitutions; its second and third lines end with the Hindi glosses (स्थिरवैद्युत द्विध्रुव) and (स्थिरवैद्युतीय क्षेत्र)."
+}

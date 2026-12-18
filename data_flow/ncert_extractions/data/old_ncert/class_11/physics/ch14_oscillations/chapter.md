@@ -14,7 +14,10 @@
 - *14.8 Some systems executing simple harmonic motion*
 - *14.9 Damped simple harmonic motion*
 - *14.10 Forced oscillations and resonance*
-- *Summary Points to ponder Exercises Additional Exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional Exercises*
 
 ## Chapter Fourteen
 
@@ -72,7 +75,7 @@ $$
 
 Note, that the frequency, ν, is not necessarily an integer.
 
-Example 14.1 On an average, a human heart is found to beat 75 times in a minute. Calculate its frequency and period.
+***Example 14.1*** On an average, a human heart is found to beat 75 times in a minute. Calculate its frequency and period.
 
 ***Answer*** The beat frequency of heart = 75/(1 min) = 75/(60 s) = 1.25 s⁻¹ = 1.25 Hz The time period *T* = 1/(1.25 s⁻¹) = 0.8 s
 
@@ -132,9 +135,11 @@ $$
 
 The great importance of periodic sine and cosine functions is due to a remarkable result proved by the French mathematician, Jean Baptiste Joseph Fourier (1768–1830): **Any periodic function can be expressed as a superposition of sine and cosine functions of different time periods with suitable coefficients**.
 
-Example 14.2 Which of the following functions of time represent (a) periodic and (b) non-periodic motion? Give the period for each case of periodic motion [ω is any positive constant]. (i) sin ω*t* + cos ω*t* (ii) sin ω*t* + cos 2 ω*t* + sin 4 ω*t* (iii) e<sup>–ω</sup>*<sup>t</sup>* (iv) log (ω*t*)
+***Example 14.2*** Which of the following functions of time represent (a) periodic and (b) non-periodic motion? Give the period for each case of periodic motion [ω is any positive constant]. (i) sin ω*t* + cos ω*t* (ii) sin ω*t* + cos 2 ω*t* + sin 4 ω*t* (iii) e<sup>–ω</sup>*<sup>t</sup>*
 
-#### Answer
+(iv) log (ω*t*)
+
+#### *Answer*
 
 - (i) sin ω*t* + cos ω*t* is a periodic function, it can also be written as √2 sin (ω*t* + π/4). Now √2 sin (ω*t* + π/4)= √2 sin (ω*t* + π/4+2π) = √2 sin [ω (t + 2π/ω) + π/4]
 - The periodic time of the function is 2π/ω.
@@ -209,7 +214,7 @@ $$
 
 ***Fig. 14.8*** *Plots of Eq. (14.4) for* φ = 0 *for two different periods*.
 
-Example 14.3 Which of the following functions of time represent (a) simple harmonic motion and (b) periodic but not simple harmonic? Give the period for each case. (1) sin ω*t* – cos ω*t* (2) sin² ω*t*
+***Example 14.3*** Which of the following functions of time represent (a) simple harmonic motion and (b) periodic but not simple harmonic? Give the period for each case. (1) sin ω*t* – cos ω*t* (2) sin² ω*t*
 
 ***Answer*** (a) sin ω*t* – cos ω*t* = sin ω*t* – sin (π/2 – ω*t*) = 2 cos (π/4) sin (ω*t* – π/4) = √2 sin (ω*t* – π/4)
 
@@ -219,7 +224,7 @@ This function represents a simple harmonic motion having a period *T* = 2π/ω a
 
 In this section, we show that the projection of uniform circular motion on a diameter of the circle follows simple harmonic motion. A simple experiment (Fig. 14.9) helps us visualise this connection. Tie a ball to the end of a string and make it move in a horizontal plane about a fixed point with a constant angular speed. The ball would then perform a uniform circular motion in the horizontal plane. Observe the ball sideways or from the front, fixing your attention in the plane of motion. The ball will appear to execute to and fro motion along a horizontal line with the point of rotation as the midpoint. You could alternatively observe the shadow of the ball on a wall which is perpendicular to the plane of the circle. In this process what we are observing is the motion of the ball on a diameter of the circle normal to the direction of viewing.
 
-![Fig. 14.9 Circular motion of a ball in a plane viewed edge-on is SHM.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p346_fig02_06112026.png)
+![Fig. 14.9 Circular motion of a ball in a plane viewed edge-on is SHM.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch14/p346_fig02-d8ce2a96_07122026_d8862e6e.png)
 
 ***Fig. 14.9*** *Circular motion of a ball in a plane viewed edge-on is SHM*.
 
@@ -245,11 +250,11 @@ which is also an SHM of the same amplitude as that of the projection on *x*-axis
 
 In spite of this connection between circular motion and SHM, the force acting on a particle in linear simple harmonic motion is very different from the centripetal force needed to keep a particle in uniform circular motion.
 
-Example 14.4 The figure given below depicts two circular motions. The radius of the circle, the period of revolution, the initial position and the sense of revolution are indicated in the figures. Obtain the simple harmonic motions of the *x*-projection of the radius vector of the rotating particle P in each case.
+***Example 14.4*** The figure given below depicts two circular motions. The radius of the circle, the period of revolution, the initial position and the sense of revolution are indicated in the figures. Obtain the simple harmonic motions of the *x*-projection of the radius vector of the rotating particle P in each case.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch14/p347_fig02-ace8ad3d_14112026.png)
 
-### Answer
+### *Answer*
 
 (a) At *t* = 0, OP makes an angle of 45° = π/4 rad with the (positive direction of) *x*-axis. After time t, it covers an angle
 
@@ -275,7 +280,9 @@ $$
 
 which is a SHM of amplitude *A*, period 4 s, and an initial phase* = π/4.
 
-**\*** *The natural unit of angle is radian, defined through the ratio of arc to radius. Angle is a dimensionless quantity. Therefore it is not always necessary to mention the unit ‘radian’ when we use* π, *its multiples or submultiples. The conversion between radian and degree is not similar to that between metre and centimetre or mile. If the argument of a trigonometric function is stated without units, it is understood that the unit is radian. On the other hand, if degree is to be used as the unit of angle, then it must be shown explicitly. For example, sin(15*°) *means sine of 15 degree, but sin(15) means sine of 15 radians. Hereafter, we will often drop ‘rad’ as the unit, and it should be understood that whenever angle is mentioned as a numerical value, without units, it is to be taken as radians*. (b) In this case at *t* = 0, OP makes an angle of 90° = π/2 with the *x*-axis. After a time *t*, it covers an angle of (2*π*/T)t in the clockwise sense and makes an angle of (π/2 − (2π/T)t) with the *x*-axis. The projection of OP on the *x*-axis at time *t* is given by
+**\*** *The natural unit of angle is radian, defined through the ratio of arc to radius. Angle is a dimensionless quantity. Therefore it is not always necessary to mention the unit ‘radian’ when we use* π, *its multiples or submultiples. The conversion between radian and degree is not similar to that between metre and centimetre or mile. If the argument of a trigonometric function is stated without units, it is understood that the unit is radian. On the other hand, if degree is to be used as the unit of angle, then it must be shown explicitly. For example, sin(15*°) *means sine of 15 degree, but sin(15) means sine of 15 radians. Hereafter, we will often drop ‘rad’ as the unit, and it should be understood that whenever angle is mentioned as a numerical value, without units, it is to be taken as radians*.
+
+(b) In this case at *t* = 0, OP makes an angle of 90° = π/2 with the *x*-axis. After a time *t*, it covers an angle of (2*π*/T)t in the clockwise sense and makes an angle of (π/2 − (2π/T)t) with the *x*-axis. The projection of OP on the *x*-axis at time *t* is given by
 
 $$
 x(t) = B \cos \left( \frac{\pi}{2} - \frac{2\pi}{T} t \right) \\ = B \sin \left( \frac{2\pi}{T} t \right)
@@ -333,11 +340,11 @@ We note from Eq. (14.11) the important property that acceleration of a particle 
 
 For simplicity, let us put φ = 0 and write the expression for *x* (*t*), *v* (*t*) and *a*(*t*) *x*(*t*) = A cos ω*t, v*(*t*) = – ω Asin ω*t, a*(*t*)=–ω² A cos ω*t* The corresponding plots are shown in Fig. 14.13. All quantities vary sinusoidally with time; only their maxima differ and the different plots differ in phase. *x* varies between –*A* to *A*; *v*(*t*) varies from –ω*A* to ω*A* and *a*(*t*) from –ω²*A* to ω²A. With respect to displacement plot, velocity plot has a phase difference of π/2 and acceleration plot has a phase difference of π.
 
-![Fig. 14.13 Displacement, velocity and acceleration of a particle in simple harmonic motion have the same period T, but they differ in phase](https://d30lmobgrc5gb8.cloudfront.net/general/07112026/ncert/2022-23/PHY11O/ch14/p349_fig01-2d269f19_07112026.png)
+![Fig. 14.13 Displacement, velocity and acceleration of a particle in simple harmonic motion have the same period T, but they differ in phase](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch14/p349_fig01-6086f4c8_07122026_8e908d42.png)
 
 ***Fig. 14.13*** *Displacement, velocity and acceleration of a particle in simple harmonic motion have the same period T, but they differ in phase*
 
-Example 14.5 A body oscillates with SHM according to the equation (in SI units), *x =* 5 cos [2π *t* + π/4]. At *t* = 1.5 s, calculate the (a) displacement, (b) speed and (c) acceleration of the body.
+***Example 14.5*** A body oscillates with SHM according to the equation (in SI units), *x =* 5 cos [2π *t* + π/4]. At *t* = 1.5 s, calculate the (a) displacement, (b) speed and (c) acceleration of the body.
 
 ***Answer*** The angular frequency ω of the body = 2π s⁻¹ and its time period *T* = 1 s. At *t* = 1.5 s (a) displacement = (5.0 m) cos [(2π s⁻¹) × 1.5 s + π/4] = (5.0 m) cos [(3π + π/4)] = –5.0 × 0.707 m = –3.535 m
 
@@ -358,13 +365,13 @@ Like acceleration, force is always directed towards the mean position—hence it
 
 Note that the force in Eq. (14.13) is linearly proportional to *x*(*t*). A particle oscillating under such a force is, therefore, calling a linear harmonic oscillator. In the real world, the force may contain small additional terms proportional to *x*², *x*³, etc. These then are called non-linear oscillators.
 
-Example 14.6 Two identical springs of spring constant *k* are attached to a block of mass *m* and to fixed supports as shown in Fig. 14.14. Show that when the mass is displaced from its equilibrium position on either side, it executes a simple harmonic motion. Find the period of oscillations.
+***Example 14.6*** Two identical springs of spring constant *k* are attached to a block of mass *m* and to fixed supports as shown in Fig. 14.14. Show that when the mass is displaced from its equilibrium position on either side, it executes a simple harmonic motion. Find the period of oscillations.
 
 ![Fig. 14.14](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p350_fig01_06112026.png)
 
 ***Fig. 14.14***
 
-***Answer*** Let the mass be displaced by a small distance *x* to the right side of the equilibrium position, as shown in Fig. 14.15. Under this situation the spring on the left side gets elongated by a length equal to x and that on the right side gets compressed by the same length. The forces acting on the mass are then, elongated by a length equal to *x* and that on the right side gets compressed by the same length. The forces acting on the mass are then,
+***Answer*** Let the mass be displaced by a small distance *x* to the right side of the equilibrium position, as shown in Fig. 14.15. Under this situation the spring on the left side gets elongated by a length equal to *x* and that on the right side gets compressed by the same length. The forces acting on the mass are then,
 
 ![Fig. 14.15](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p350_fig02_06112026.png)
 
@@ -426,13 +433,13 @@ $$
 
 The total mechanical energy of a harmonic oscillator is thus independent of time as expected for motion under any conservative force. The time and displacement dependence of the potential and kinetic energies of a linear simple harmonic oscillator are shown in Fig. 14.16.
 
-![Fig. 14.16 Kinetic energy, potential energy and total energy as a function of time [shown in (a)] and displacement [shown in (b)] of a particle in SHM. The kinetic energy and potential energy both repeat after a period T/2. The total energy remains constant at all t or x.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p351_fig01_06112026.png)
+![Fig. 14.16 Kinetic energy, potential energy and total energy as a function of time [shown in (a)] and displacement [shown in (b)] of a particle in SHM. The kinetic energy and potential energy both repeat after a period T/2. The total energy remains constant at all t or x.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch14/p351_fig01-2bb6c387_07122026_565151ae.png)
 
 ***Fig. 14.16*** *Kinetic energy, potential energy and total energy as a function of time [shown in (a)] and displacement [shown in (b)] of a particle in SHM. The kinetic energy and potential energy both repeat after a period T/2. The total energy remains constant at all t or x*.
 
 Observe that both kinetic energy and potential energy in SHM are seen to be always positive in Fig. 14.16. Kinetic energy can, of course, be never negative, since it is proportional to the square of speed. Potential energy is positive by choice of the undermined constant in potential energy. Both kinetic energy and potential energy peak twice during each period of SHM. For *x* = 0, the energy is kinetic; at the extremes *x* = ±*A*, it is all potential energy. In the course of motion between these limits, kinetic energy increases at the expense of potential energy or vice-versa.
 
-Example 14.7 A block whose mass is 1 kg is fastened to a spring. The spring has a spring constant of 50 N m⁻¹. The block is pulled to a distance *x* = 10 cm from its equilibrium position at *x* = 0 on a frictionless surface from rest at *t* = 0. Calculate the kinetic, potential and total energies of the block when it is 5 cm away from the mean position.
+***Example 14.7*** A block whose mass is 1 kg is fastened to a spring. The spring has a spring constant of 50 N m⁻¹. The block is pulled to a distance *x* = 10 cm from its equilibrium position at *x* = 0 on a frictionless surface from rest at *t* = 0. Calculate the kinetic, potential and total energies of the block when it is 5 cm away from the mean position.
 
 ***Answer*** The block executes SHM, its angular frequency, as given by Eq. (14.14b), is
 
@@ -498,7 +505,7 @@ There are no physical examples of absolutely pure **simple harmonic motion**. In
 
 The simplest observable example of simple harmonic motion is the small oscillations of a block of mass *m* fixed to a spring, which in turn is fixed to a rigid wall as shown in Fig. 14.17. The block is placed on a frictionless horizontal surface. If the block is pulled on one side and is released, it then executes a to and fro motion about the mean position. Let *x* = 0, indicate the position of the centre of the block when the spring is in equilibrium. The positions marked as –*A* and +*A* indicate the maximum displacements to the left and the right of the mean position. We have already learnt that springs have special properties, which were first discovered by the English physicist Robert Hooke. He had shown that such a system when deformed, is subject to a restoring force, the magnitude of which is proportional to the deformation or the displacement and acts in opposite direction. This is known as Hooke’s law (Chapter 9). It holds good for displacements small in comparison to the length of the spring. At any time *t*, if the displacement of the block from its mean position is *x*, the restoring force *F* acting on the block is,
 
-![Fig. 14.17 A linear simple harmonic oscillator consisting of a block of mass m attached to a spring. The block moves over a frictionless surface. The box, when pulled or pushed and released, executes simple harmonic motion.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p352_fig01_06112026.png)
+![Fig. 14.17 A linear simple harmonic oscillator consisting of a block of mass m attached to a spring. The block moves over a frictionless surface. The box, when pulled or pushed and released, executes simple harmonic motion.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch14/p352_fig01-2b721079_07122026_d67d44ac.png)
 
 ***Fig. 14.17*** *A linear simple harmonic oscillator consisting of a block of mass m attached to a spring. The block moves over a frictionless surface. The box, when pulled or pushed and released, executes simple harmonic motion*.
 
@@ -520,7 +527,7 @@ $$
 
 Stiff springs have high value of *k* (spring constant). A block of small mass *m* attached to a stiff spring will have, according to Eq. (14.20), large oscillation frequency, as expected physically.
 
-Example 14.8 A 5 kg collar is attached to a spring of spring constant 500 N m⁻¹. It slides without friction over a horizontal rod. The collar is displaced from its equilibrium position by 10.0 cm and released. Calculate (a) the period of oscillation, (b) the maximum speed and (c) maximum acceleration of the collar.
+***Example 14.8*** A 5 kg collar is attached to a spring of spring constant 500 N m⁻¹. It slides without friction over a horizontal rod. The collar is displaced from its equilibrium position by 10.0 cm and released. Calculate (a) the period of oscillation, (b) the maximum speed and (c) maximum acceleration of the collar.
 
 ***Answer*** (a) The period of oscillation as given by Eq. (14.21) is,
 
@@ -610,7 +617,11 @@ $$
 
 In Table 14.1, we have listed the angle θ in degrees, its equivalent in radians, and the value
 
-**SHM - how small should the amplitude be**? When you perform the experiment to determine the time period of a simple pendulum, your teacher tells you to keep the amplitude small. But have you ever asked how small is small? Should the amplitude to 5°, 2°, 1°, or 0.5°? Or could it be 10°, 2<sup>0</sup>°, or 30°? To appreciate this, it would be better to measure the time period for different amplitudes, up to large amplitudes. Of course, for large oscillations, you will have to take care that the pendulum oscillates in a vertical plane. Let us denote the time period for small-amplitude oscillations as *T* (0) and write the time period for amplitude θ₀ as *T*(θ₀) = *cT* (0), where *c* is the multiplying factor. If you plot a graph of *c* versus θ₀, you will get values somewhat like this:
+#### SHM - how small should the amplitude be?
+
+When you perform the experiment to determine the time period of a simple pendulum, your teacher tells you to keep the amplitude small. But have you ever asked how small is small? Should the amplitude to 5°, 2°, 1°, or 0.5°? Or could it be 10°, 2<sup>0</sup>°, or 30°?
+
+To appreciate this, it would be better to measure the time period for different amplitudes, up to large amplitudes. Of course, for large oscillations, you will have to take care that the pendulum oscillates in a vertical plane. Let us denote the time period for small-amplitude oscillations as *T* (0) and write the time period for amplitude θ₀ as *T*(θ₀) = *cT* (0), where *c* is the multiplying factor. If you plot a graph of *c* versus θ₀, you will get values somewhat like this:
 
 | θ₀ | : | 20⁰ | 45⁰ | 50⁰ | 70⁰ | 90⁰ |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -618,7 +629,9 @@ In Table 14.1, we have listed the angle θ in degrees, its equivalent in radians
 
 This means that the error in the time period is about 2% at an amplitude of 20°, 5% at an amplitude of 50°, and 10% at an amplitude of 70° and 18% at an amplitude of 90°.
 
-In the experiment, you will never be able to measure *T* (0) because this means there are no oscillations. Even theoretically, sin θ is exactly equal to θ only for θ = 0. There will be some inaccuracy for all other values of θ . The difference increases with increasing θ . Therefore we have to decide how much error we can tolerate. No measurement is ever perfectly accurate. You must also consider questions like these: What is the accuracy of the stopwatch? What is your own accuracy in starting and stopping the stopwatch? You will realise that the accuracy in your measurements at this level is never better than 5% or 10%. Since the above table shows that the time period of the pendulum increases hardly by 5% at an amplitude of 50° over its low amplitude value, you could very well keep the amplitude to be 50° in your experiments. of the function sin θ . From this table it can be seen that for θ as large as 20 degrees, sin θ is nearly the same as θ **expressed in radians**.
+In the experiment, you will never be able to measure *T* (0) because this means there are no oscillations. Even theoretically, sin θ is exactly equal to θ only for θ = 0. There will be some inaccuracy for all other values of θ . The difference increases with increasing θ . Therefore we have to decide how much error we can tolerate. No measurement is ever perfectly accurate. You must also consider questions like these: What is the accuracy of the stopwatch? What is your own accuracy in starting and stopping the stopwatch? You will realise that the accuracy in your measurements at this level is never better than 5% or 10%. Since the above table shows that the time period of the pendulum increases hardly by 5% at an amplitude of 50° over its low amplitude value, you could very well keep the amplitude to be 50° in your experiments.
+
+of the function sin θ . From this table it can be seen that for θ as large as 20 degrees, sin θ is nearly the same as θ **expressed in radians**.
 
 **Table 14.1 sin θ as a function of angle θ**
 
@@ -648,9 +661,7 @@ $$
 T = 2\pi \sqrt{\frac{L}{g}} \tag{14.29}
 $$
 
-Example 14.9 What is the length of a
-
-simple pendulum, which ticks seconds ?
+***Example 14.9*** What is the length of a simple pendulum, which ticks seconds ?
 
 ***Answer*** From Eq. (14.29), the time period of a simple pendulum is given by,
 
@@ -659,6 +670,12 @@ T = 2\pi \sqrt{\frac{L}{g}}
 $$
 
 From this relation one gets,
+
+$$
+L = \frac{gT^2}{4\pi^2}
+$$
+
+The time period of a simple pendulum, which ticks seconds, is 2 s. Therefore, for *g* = 9.8 m s⁻² and *T* = 2 s, *L* is
 
 $$
 = \frac{9.8(\mathrm{m\ s^{-2}}) \times 4(\mathrm{s^{2}})}{4\pi^{2}} \\ = 1\ \mathrm{m}
@@ -670,17 +687,11 @@ We know that the motion of a simple pendulum, swinging in air, dies out eventual
 
 However, in practice, the surrounding medium (air) will exert a damping force on the motion of the block and the mechanical energy of the block-spring system will decrease. The energy loss will appear as heat of the surrounding medium (and the block also) [Fig. 14.19].
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p355_fig02_06112026.png)
-
-![Fig. 14.19 The viscous surrounding medium exerts a damping force on an oscillating spring, eventually bringing it to rest.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p355_fig03_06112026.png)
+![Fig. 14.19 The viscous surrounding medium exerts a damping force on an oscillating spring, eventually bringing it to rest.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p355_fig02_06112026.png)
 
 ***Fig. 14.19*** *The viscous surrounding medium exerts a damping force on an oscillating spring, eventually bringing it to rest*.
 
-$$
-L = \frac{gT^2}{4\pi^2}
-$$
-
-The time period of a simple pendulum, which ticks seconds, is 2 s. Therefore, for *g* = 9.8 m s⁻² and *T* = 2 s, *L* is The damping force depends on the nature of the surrounding medium. If the block is immersed in a liquid, the magnitude of damping will be much greater and the dissipation of energy much faster. The damping force is generally proportional to velocity of the bob. [Remember Stokes’ Law, Eq. (10.19)] and acts opposite to the direction of velocity. If the damping force is denoted by **F<sub>d</sub>**, we have
+The damping force depends on the nature of the surrounding medium. If the block is immersed in a liquid, the magnitude of damping will be much greater and the dissipation of energy much faster. The damping force is generally proportional to velocity of the bob. [Remember Stokes’ Law, Eq. (10.19)] and acts opposite to the direction of velocity. If the damping force is denoted by **F<sub>d</sub>**, we have
 
 $$
 \mathbf{F}_d = -b\,\mathbf{v} \tag{14.30}
@@ -736,7 +747,7 @@ Equation (14.35) shows that the total energy of the system decreases exponential
 
 Of course, as expected, if we put b = 0, all equations of a damped oscillator in this section reduce to the corresponding equations of an undamped oscillator.
 
-Example 14.10 For the damped oscillator shown in Fig. 14.19, the mass *m* of the block is 200 g, *k =* 90 N m⁻¹ and the damping constant *b* is 40 g s⁻¹. Calculate (a) the period of oscillation, (b) time taken for its amplitude of vibrations to drop to half of its initial value, and (c) the time taken for its mechanical energy to drop to half its initial value.
+***Example 14.10*** For the damped oscillator shown in Fig. 14.19, the mass *m* of the block is 200 g, *k =* 90 N m⁻¹ and the damping constant *b* is 40 g s⁻¹. Calculate (a) the period of oscillation, (b) time taken for its amplitude of vibrations to drop to half of its initial value, and (c) the time taken for its mechanical energy to drop to half its initial value.
 
 ***Answer*** (a) We see that *km* = 90×0.2 = 18 kg N m⁻¹ = kg² s⁻²; therefore √*km* = 4.243 kg s⁻¹, and *b* = 0.04 kg s⁻¹. Therefore, *b* is much less than √*km* . Hence, the time period *T* from Eq. (14.34) is given by
 
@@ -828,15 +839,18 @@ This makes it clear that the maximum possible amplitude for a given driving freq
 
 In our daily life, we encounter phenomena which involve resonance. Your experience with swings is a good example of resonance. You might have realised that the skill in swinging to greater heights lies in the synchronisation of the rhythm of pushing against the ground with the natural frequency of the swing.
 
-To illustrate this point further, let us consider a set of five simple pendulums of assorted lengths suspended from a common rope as shown in Fig. 14.22. The pendulums 1 and 4 have the same lengths and the others have different lengths. Now, let us set pendulum 1 into motion. The energy from this pendulum gets transferred to other pendulums through the connecting rope and they start oscillating. The driving force is provided through the connecting rope. The frequency of this force is the frequency with which pendulum 1 oscillates. If we observe the response of pendulums 2, 3 and 5, they first start oscillating with their natural frequencies of oscillations and different amplitudes, but this motion is gradually damped and not sustained. Their frequencies of oscillation gradually change, and ultimately, they oscillate with the frequency of pendulum 1, i.e., the frequency of the driving force but with different amplitudes. They oscillate with small amplitudes. The response of pendulum 4 is in contrast to this set of pendulums. It oscillates with the same frequency as that of pendulum 1 and its amplitude gradually picks up and becomes very large. A resonance-like response is seen. This happens because in this the condition for resonance is satisfied, i.e. the natural frequency of the system coincides with that of the driving force.
+To illustrate this point further, let us consider a set of five simple pendulums of assorted lengths suspended from a common rope as shown in Fig. 14.22. The pendulums 1 and 4 have the same lengths and the others have different lengths. Now, let us set pendulum 1 into motion. The energy from this pendulum gets transferred to other pendulums through the connecting rope and they start oscillating. The driving force is provided through the connecting rope. The frequency of this force is the frequency with which pendulum 1 oscillates. If we observe the response of pendulums 2, 3 and 5, they first start oscillating with their natural frequencies of oscillations and different amplitudes, but this
 
 ![Fig. 14.22 Five simple pendulums of different lengths suspended from a common support.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p359_fig01_06112026.png)
 
 ***Fig. 14.22*** *Five simple pendulums of different lengths suspended from a common support*.
 
+## Summary
+
+motion is gradually damped and not sustained. Their frequencies of oscillation gradually change, and ultimately, they oscillate with the frequency of pendulum 1, i.e., the frequency of the driving force but with different amplitudes. They oscillate with small amplitudes. The response of pendulum 4 is in contrast to this set of pendulums. It oscillates with the same frequency as that of pendulum 1 and its amplitude gradually picks up and becomes very large. A resonance-like response is seen. This happens because in this the condition for resonance is satisfied, i.e. the natural frequency of the system coincides with that of the driving force.
+
 We have so far considered oscillating systems which have just one natural frequency. In general, a system may have several natural frequencies. You will see examples of such systems (vibrating strings, air columns, etc.) in the next chapter. Any mechanical structure, like a building, a bridge, or an aircraft may have several possible natural frequencies. An external periodic force or disturbance will set the system in forced oscillation. If, accidentally, the forced frequency ω<sub>d</sub> happens to be close to one of the natural frequencies of the system, the amplitude of oscillation will shoot up (resonance), resulting in possible damage. This is why, soldiers go out of step while crossing a bridge. For the same reason, an earthquake will not cause uniform damage to all buildings in an affected area, even if they are built with the same strength and material. The natural frequencies of a building depend on its height, other size parameters, and the nature of building material. The one with its natural frequency close to the frequency of seismic wave is likely to be damaged more.
 
-   **SUMMARY**
 1. The motion that repeats itself is called *periodic motion*.
 2. The *period T* is the time required for one complete oscillation, or cycle. It is related to the frequency ν by,
 
@@ -928,7 +942,12 @@ a condition called *resonance*.
 | Phase constant | ϕ | Dimensionless | rad | Initial value of phase of displacement in SHM |
 | Force constant | k | [MT⁻²] | N m⁻¹ | Simple harmonic motion F = −k x |
 
-**POINTS TO PONDER** 1. The period *T* is the *least time* after which motion repeats itself. Thus, motion repeats itself after *nT* where *n* is an integer. 2. Every periodic motion is not simple harmonic motion. Only that periodic motion governed by the force law *F = – k x* is simple harmonic. 3. Circular motion can arise due to an inverse-square law force (as in planetary motion) as well as due to simple harmonic force in two dimensions equal to: –mω²*r*. In the latter case, the phases of motion, in two perpendicular directions (*x* and *y*) must differ by π/2. Thus, for example, a particle subject to a force –mω²*r* with initial position (0, *A*) and velocity (ω*A*, 0) will move uniformly in a circle of radius *A*. 4. For linear simple harmonic motion with a given ω, two initial conditions are necessary and sufficient to determine the motion completely. The initial conditions may be (i) initial position and initial velocity or (ii) amplitude and phase or (iii) energy and phase.
+### POINTS TO PONDER
+
+1. The period *T* is the *least time* after which motion repeats itself. Thus, motion repeats itself after *nT* where *n* is an integer.
+2. Every periodic motion is not simple harmonic motion. Only that periodic motion governed by the force law *F = – k x* is simple harmonic.
+3. Circular motion can arise due to an inverse-square law force (as in planetary motion) as well as due to simple harmonic force in two dimensions equal to: –mω²*r*. In the latter case, the phases of motion, in two perpendicular directions (*x* and *y*) must differ by π/2. Thus, for example, a particle subject to a force –mω²*r* with initial position (0, *A*) and velocity (ω*A*, 0) will move uniformly in a circle of radius *A*.
+4. For linear simple harmonic motion with a given ω, two initial conditions are necessary and sufficient to determine the motion completely. The initial conditions may be (i) initial position and initial velocity or (ii) amplitude and phase or (iii) energy and phase.
 
 5. From point 4 above, given amplitude or energy, phase of motion is determined by the initial position or initial velocity.
 6. A combination of two simple harmonic motions with arbitrary amplitudes and phases is not necessarily periodic. It is periodic only if frequency of one motion is an integral multiple of the other’s frequency. However, a periodic motion can always be expressed as a sum of infinite number of harmonic motions with appropriate amplitudes.
@@ -967,9 +986,9 @@ a condition called *resonance*.
 
 ***Fig. 14.23***
 
-**14.4** Which of the following functions of time represent
+**14.4** Which of the following functions of time represent (a) simple harmonic, (b) periodic but not simple harmonic, and (c) non-periodic motion? Give period for each case of periodic motion (ω is any positive constant):
 
-   (a) simple harmonic,  (b) periodic but not simple harmonic, and  (c) non-periodic motion? Give period for each case of periodic motion (ω is any positive constant): (a) sin ωt – cos ωt (b) sin³ ωt (c) 3 cos (π/4 – 2ωt)  (d) cos ωt + cos 3ωt + cos 5ωt  (e) exp (–ω²t²)  (f) 1 + ωt + ω²t²
+   (a) sin ωt – cos ωt  (b) sin³ ωt  (c) 3 cos (π/4 – 2ωt)  (d) cos ωt + cos 3ωt + cos 5ωt  (e) exp (–ω²t²)  (f) 1 + ωt + ω²t²
 
 **14.5** A particle is in linear simple harmonic motion between two points, A and B, 10 cm apart. Take the direction from A to B as the positive direction and give the signs of velocity, acceleration and force on the particle when it is
 
@@ -1035,11 +1054,11 @@ Obtain the corresponding simple harmonic motions of the *x*-projection of the ra
 
    (d) x = 2 cos πt
 
-**14.13** Figure 14.26
+**14.13** Figure 14.26 (a) shows a spring of force constant k clamped rigidly at one end and a mass m attached to its free end. A force F applied at the free end stretches the spring. Figure 14.26 (b) shows the same spring with both ends free and attached to a mass m at either end. Each end of the spring in Fig. 14.26 (b) is stretched by the same force F. (a) What is the maximum extension of the spring in the two cases ? (b) If the mass in Fig.
 
-   (a) shows a spring of force constant k clamped rigidly at one end and a mass m attached to its free end. A force F applied at the free end stretches the spring. Figure 14.26
+   (a) and the two masses in Fig.
 
-   (b) shows the same spring with both ends free and attached to a mass m at either end. Each end of the spring in Fig. 14.26 (b) is stretched by the same force F. (a) What is the maximum extension of the spring in the two cases ? (b) If the mass in Fig. (a) and the two masses in Fig. (b) are released, what is the period of oscillation in each case ?
+   (b) are released, what is the period of oscillation in each case ?
 
 ![Fig. 14.26](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch14/p365_fig01_06112026.png)
 
@@ -1063,7 +1082,7 @@ Obtain the corresponding simple harmonic motions of the *x*-projection of the ra
 
 **14.18** A cylindrical piece of cork of density of base area *A* and height *h* floats in a liquid of density ρₗ. The cork is depressed slightly and then released. Show that the cork oscillates up and down simple harmonically with a period
 
-   $T = 2π \sqrth\rho/\rho_1 g$
+   $\displaystyle T = 2\pi \sqrt{\frac{h\rho}{\rho_1 g}}$
 
    where ρ is the density of cork. (Ignore damping due to viscosity of the liquid).
 

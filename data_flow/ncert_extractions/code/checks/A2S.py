@@ -3,7 +3,7 @@ counts; LaTeX parses; caption non-empty for figures.
 
 Convention: def check(data, context) -> (bool, str); see scripts/checks/S0.py's docstring.
 """
-import re
+import hindi_re as re
 
 _BALANCED_PAIRS = {"{": "}", "(": ")", "[": "]"}
 _CLOSERS = {v: k for k, v in _BALANCED_PAIRS.items()}

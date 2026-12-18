@@ -1,0 +1,184 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "अब हमारी चिह्न परिपाटी के अनुसार v ऋणात्मक है तथा परिमाण में D के बराबर है। अत: आवर्धन,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": [
+        "v",
+        "D"
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        172,
+        385,
+        1132,
+        476
+      ],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "क्योंकि D लगभग 25 cm है। अत: आवर्धन 6 प्राप्त करने के लिए फ़ोकस दूरी f = 5 cm के उत्तल लेंस की आवश्यकता होती है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "D",
+        "f"
+      ]
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "ध्यान दीजिए, m = h′/h, यहाँ h बिंब का साइज़ तथा h′ प्रतिबिंब का साइज़ है। यह प्रतिबिंब द्वारा अंतरित कोण तथा बिंब द्वारा अंतरित कोण का भी अनुपात होता है, जबकि उन्हें आराम से देखने के लिए D पर रखा जाता है। (नोट कीजिए कि यह वास्तव में बिंब द्वारा नेत्र पर अंतरित कोण नहीं है, जिसे h/u द्वारा व्यक्त किया गया है।) एकल-लेंस सरल आवर्धक की उपलब्धि यह है कि वस्तु को D की तुलना में काफ़ी निकट रखकर देखना संभव हो जाता है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "m",
+        "h′",
+        "h",
+        "D",
+        "u"
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "अब जब प्रतिबिंब अनंत पर बनता है तो हम आवर्धन ज्ञात करेंगे। इस स्थिति में हमें कोणीय आवर्धन का परिकलन करना होगा। मान लीजिए बिंब की ऊँचाई h है। इस बिंब द्वारा नेत्र पर अंतरित अधिकतम कोण, जबकि बिंब स्पष्ट भी दिखाई देता हो (बिना किसी लेंस के), तब होता है जब हम बिंब को निकट अर्थात दूरी D पर रखते हैं। तब अंतरित कोण प्राप्त होगा",
+      "bold_terms": [],
+      "italic_terms": [
+        "h",
+        "D"
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        172,
+        1010,
+        1132,
+        1092
+      ],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "अब हम प्रतिबिंब द्वारा नेत्र पर अंतरित कोण, जबकि बिंब u पर रखा है, ज्ञात करते हैं।",
+      "bold_terms": [],
+      "italic_terms": [
+        "u"
+      ]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "संबंध",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        240,
+        1154,
+        402,
+        1236
+      ],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "से प्रतिबिंब द्वारा नेत्र पर अंतरित कोण",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        130,
+        1246,
+        517,
+        1330
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "; बिंब द्वारा अंतरित कोण, जबकि बिंब अब u = –f पर है",
+      "bold_terms": [],
+      "italic_terms": [
+        "u",
+        "f"
+      ]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        222,
+        1346,
+        1132,
+        1436
+      ],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "जैसा कि चित्र 9.23 (c) से स्पष्ट है। अत: कोणीय आवर्धन (आवर्धन क्षमता) है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        222,
+        1502,
+        1132,
+        1594
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "यह उस स्थिति के आवर्धन की तुलना में एक कम है, जिसमें प्रतिबिंब निकट बिंदु पर बनता है, समीकरण (9.39), परंतु प्रतिबिंब देखना अपेक्षाकृत अधिक आरामदायक होता है तथा आवर्धन में अंतर भी अपेक्षाकृत कम है। प्रकाशिक यंत्रों (सूक्ष्मदर्शी तथा दूरबीन) से संबंधित आगामी चर्चाओं में हम यह मानेंगे कि प्रतिबिंब अनंत पर बने हैं।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "वास्तविक फ़ोकस दूरियों के लेंसों के लिए किसी सरल सूक्ष्मदर्शी का अधिकतम आवर्धन (≤ 9) होता है। अधिक आवर्धन के लिए दो लेंसों का उपयोग किया जाता है, जिनमें एक लेंस दूसरे लेंस के प्रभाव को संयुक्त (बढ़ाता) करता है। इसे संयुक्त सूक्ष्मदर्शी कहते हैं। चित्र 9.24 में संयुक्त सूक्ष्मदर्शी का व्यवस्था आरेख दर्शाया गया है। बिंब के सबसे निकट के लेंस को अभिदृश्यक (objective) कहते हैं जो बिंब का वास्तविक, उलटा, आवर्धित प्रतिबिंब बनाता है। यह प्रतिबिंब",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "किरण प्रकाशिकी एवं",
+    "प्रकाशिक यंत्र",
+    "243",
+    "Reprint 2026-27"
+  ],
+  "note": "Two printed rows mix a stacked-fraction formula with running prose, and the text layer scrambles both formulas beyond matching, so each formula is deferred as needs_special. Blocks 8, 9, 10 are ONE printed row (word, inline formula, rest of the sentence). Blocks 11, 12 are the next printed row (tan theta_i formula, then the prose after it, starting with the semicolon)."
+}

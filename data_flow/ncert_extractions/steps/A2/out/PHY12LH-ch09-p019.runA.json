@@ -1,0 +1,146 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "लेंस के लिए आभासी बिंब का कार्य करता है। अर्थात इससे दूसरे लेंस के लिए किरणें आती हुई प्रतीत होती हैं।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [184, 388, 358, 464],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "या",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [246, 474, 336, 512],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "यह आभासी प्रतिबिंब दूसरे लेंस के बायीं ओर अनंत दूरी पर बनता है। यह तीसरे लेंस के लिए बिंब की भाँति कार्य करता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [184, 602, 346, 678],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "अथवा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [258, 686, 412, 762],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "या",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [246, 764, 400, 804],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "अंतिम प्रतिबिंब तीसरे लेंस के दायीं ओर 30 cm दूरी पर बनता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "heading",
+      "text": "9.6 प्रिज़्म में अपवर्तन"
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "चित्र 9.21 में किसी प्रिज़्म ABC से प्रकाश किरण को गुज़रते हुए दर्शाया गया है। पहले फलक AB पर आपतन कोण तथा अपवर्तन कोण क्रमश: i तथा r₁ हैं, जबकि दूसरे फलक (काँच से वायु में) AC पर आपतन कोण r₂ तथा अपवर्तन कोण या निर्गत कोण e हैं। निर्गत किरण RS तथा आपतित किरण की दिशा PQ के बीच के कोण को विचलन कोण δ कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["i", "r₁", "r₂", "e", "विचलन कोण δ"]
+    },
+    {
+      "n": 14,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [164, 1164, 1080, 1686],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "figure_caption",
+      "text": "चित्र 9.21 काँच के त्रिभुजाकार प्रिज़्म से किसी प्रकाश किरण का गुज़रना।",
+      "bold_terms": ["चित्र 9.21"],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "चतुर्भुज AQNR में दो कोण (Q तथा R शीर्षों पर) समकोण हैं। इसलिए इस भुजा के अन्य दो कोणों का योग 180° है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1880, 452, 1924],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "त्रिभुज QNR से",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [222, 1990, 540, 2038],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "किरण प्रकाशिकी एवं",
+    "प्रकाशिक यंत्र",
+    "उदाहरण 9.8",
+    "239",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens mid-sentence inside the solution of example 9.8 (grey box, blocks 1-11); 'उदाहरण 9.8' is the vertical side tab of that box, removed as furniture. The footer stamp printed is 'Reprint 2026-27'. previous_page_last_block was null in the input; the continuation is judged from the page itself."
+}

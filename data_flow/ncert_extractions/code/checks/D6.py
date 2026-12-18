@@ -50,7 +50,7 @@ import re
 from lib import quote_verify
 from lib import text_normalise
 
-_PASSAGE_ID_RE = re.compile(r"^([A-Z]{3})(\d{2})([LOM])-")
+_PASSAGE_ID_RE = re.compile(r"^([A-Z]{3})(\d{2})([LOM])H?-")
 
 # spec 3.1, "The five reason-note templates (D6/D7)" -- seven rows. `_Q` is one quoted line:
 # greedy, because an NCERT line can itself contain a straight quote character. `_P` is the

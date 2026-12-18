@@ -1,0 +1,14 @@
+{
+  "passages": [
+    [1, 2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7, 8, 9, 10, 11, 12, 13],
+    [14],
+    [15],
+    [16, 17, 18, 19]
+  ],
+  "note": "Blocks 7 and 8 repeat text that is also in block 9, and block 19 repeats block 17 (upstream duplicates). Block 10 opens with the last word of the sentence in block 9, so the bright and dark fringe conditions are kept as one passage. Block 16 is a figure with no text; it is placed with the Thomas Young box on the assumption that it is his portrait."
+}

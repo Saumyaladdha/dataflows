@@ -20,6 +20,8 @@ const ROOT = args.root || 'C:/Users/ATM/Desktop/NCERT_Pipeline/data_flow/ncert_e
 const CID = args.chapter_id
 const PDF = args.pdf || null
 const MAX_RETRIES = 1
+// args.no_cdn: publish without uploading (the CDN login has expired); figures stay local until a later run
+const NO_CDN = args.no_cdn ? ' --no-cdn' : ''
 const PY = '../.venv/Scripts/python.exe -X utf8'
 
 // How each agent checks its own output before it reports (the same checks chapter_steps runs).
@@ -41,6 +43,14 @@ const TRAPS = {
   A3: 'Ignore the input key `_fingerprints`.',
   A4: '',
 }
+
+// A Hindi-medium book's id ends in H (PHY12LH-ch13). What its agents must know on top.
+const HINDI = /^[A-Z]{3}\d{2}[LO]H-/.test(CID || '') ? {
+  A2: 'THIS PAGE IS IN HINDI. Write Devanagari in Unicode exactly as printed, never translated or transliterated. The `text_layer` is already converted to Unicode and its SPELLING is exact: copy the words (and the danda) from it, also where a spelling looks unusual or wrong; use the image for reading order, superscripts/subscripts, nuclides (mass number above, atomic number below, BEFORE the element: write ⁵⁶₂₆Fe), and equations. Copy `bold_terms` / `italic_terms` character for character from your own `text`. The printed labels are Hindi: चित्र (figure), सारणी (table), उदाहरण (example), हल (solution), सारांश, विचारणीय विषय, अभ्यास; keep the number with its label and put each example, its हल, each numbered summary item and each exercise as the brief says for the English ones. Running heads here are भौतिकी or the chapter name with the page number. DATA SET IN ALIGNED COLUMNS (`name = value` pairs side by side, e.g. the constants given before the exercises) is ONE `equation` block with `needs_special` true and a bbox round all of it, never a list. A displayed formula is always its own `equation` block, also between two lines of one exercise or example. In running text put every single-letter symbol the page prints italic (m, A, R, Q ...) in `italic_terms`. A fraction the page STACKS inside a sentence (numerator over a bar over denominator) is written `$\\displaystyle\\frac{h}{p}$`, never `½` or `h/p`; a fraction printed on the line with a slash stays `h/p`. A word printed on the same row left of a displayed formula (अथवा, इसलिए, तथा) is its own `paragraph` block just before that `equation` block, and is not repeated in any other block.',
+  A2S: 'THIS CROP IS IN HINDI. Copy captions, labels, table cells and words inside equations in Unicode Devanagari exactly as printed, never translated. In LaTeX put Hindi words inside \\text{...}. A nuclide has its mass number above and its atomic number below, before the element: {}^{56}_{26}\\mathrm{Fe}. Figure labels set in Latin letters or numbers stay as printed. A connecting word printed left of the first row of a formula (अथवा, इसलिए, तथा, अतः) belongs to the page text: leave it out of the LaTeX.',
+  A3: 'The text is Hindi. You only reply with block numbers, as the brief says.',
+  A4: 'The chapter is in Hindi. Write the subtopic names in Hindi, in the book\'s own words (Unicode Devanagari); keep symbols and formulae as the book prints them.',
+} : {}
 
 const RUN = {
   type: 'object',
@@ -86,6 +96,7 @@ function dispatch(step, lines, phaseName) {
     'Write it with the Write tool, never through a shell heredoc: Git Bash halves backslashes and corrupts LaTeX and JSON.',
     `Any relative path inside the input file (images, the PDF) is relative to ${ROOT}. Use the Read tool to look at image files.`,
     TRAPS[step] ? `Known traps for this step: ${TRAPS[step]}` : '',
+    HINDI[step] || '',
     'If the input carries PREVIOUS OUTPUT / PREVIOUS ATTEMPT FAILED (or previous_attempt_failed), fix exactly what the failure names and keep the rest.',
     `Then check your output from ${ROOT}: ${SELF_CHECK[step](line.output, line.input)}`,
     'If the check fails, fix what it names and check again (at most 3 rounds). Report the final check result.',
@@ -141,7 +152,7 @@ report.push(await step('A4', 'Structure'))
 
 phase('Publish')
 const publish = await runner('final build', [
-  `set -a && . <(tr -d "\\r" < ../.venv/arivihan.env) && set +a && ${PY} code/run_chapter.py ${CID} --allow-unmeasured`,
+  `set -a && . <(tr -d "\\r" < ../.venv/arivihan.env) && set +a && ${PY} code/run_chapter.py ${CID} --allow-unmeasured${NO_CDN}`,
   `${PY} code/chapter_steps.py status ${CID}`,
 ], 'Publish')
 

@@ -1,0 +1,109 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "निर्दिष्ट किया जाता है, तो F₁₂ को समीकरण (1.3) द्वारा अन्य आवेशों की उपस्थिति होते हुए भी इस प्रकार व्यक्त किया जाता है :",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 375, 808, 458],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "इसी प्रकार q₃ के कारण q₁ पर लगा कूलॉम बल जिसे F₁₃ द्वारा निर्दिष्ट करते हैं तथा जिसे लिख सकते हैं",
+      "bold_terms": [],
+      "italic_terms": ["q₃", "q₁"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 554, 756, 637],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "यह भी q₃ के कारण q₁ पर लगा कूलॉम बल ही है, जबकि अन्य आवेश q₂ उपस्थित हैं।",
+      "bold_terms": [],
+      "italic_terms": ["q₃", "q₁", "q₂"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "इस प्रकार q₁ पर दो आवेशों q₂ तथा q₃ के कारण कुल बल F₁ है",
+      "bold_terms": [],
+      "italic_terms": ["q₁", "q₂", "q₃"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 741, 1452, 825],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "चित्र 1.5(b) में दर्शाए अनुसार तीन से अधिक आवेशों के निकाय के लिए उपरोक्त परिकलन का व्यापकीकरण किया जा सकता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "अध्यारोपण के सिद्धांत के अनुसार आवेशों q₁, q₂, ..., qₙ के किसी निकाय में आवेश q₁ पर q₂ द्वारा लगा बल कूलॉम नियम द्वारा लगे बल के समान होता है, अर्थात यह अन्य आवेशों q₃, q₄, ..., qₙ की उपस्थिति से प्रभावित नहीं होता। आवेश q₁ पर सभी आवेशों द्वारा लगा कुल बल F₁ तब F₁₂, F₁₃, ..., F₁ₙ का सदिश योग होगा। अत:",
+      "bold_terms": [],
+      "italic_terms": ["q₁", "q₂", "qₙ", "q₃", "q₄"]
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 1118, 1452, 1328],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "सदिशों के संयोजन की सामान्य विधि, समांतर चतुर्भुज के नियम द्वारा सदिश योग प्राप्त किया जाता है। वास्तव में मूल रूप से समस्त स्थिरवैद्युतिकी कूलॉम नियम तथा अध्यारोपण के सिद्धांत का एक परिणाम है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "box",
+      "text": "उदाहरण 1.5 तीन आवेशों q₁, q₂, q₃ पर विचार कीजिए जिनमें प्रत्येक q के बराबर है तथा l भुजा वाले समबाहु त्रिभुज के शीर्षों पर स्थित है। त्रिभुज के केंद्रक पर चित्र 1.6 में दर्शाए अनुसार स्थित आवेश Q (जो q का सजातीय) पर कितना परिणामी बल लग रहा है?",
+      "bold_terms": ["उदाहरण 1.5"],
+      "italic_terms": ["q₁", "q₂", "q₃", "q", "l", "Q"]
+    },
+    {
+      "n": 13,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [680, 1597, 1202, 2015],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "figure_caption",
+      "text": "चित्र 1.6"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "12",
+    "Reprint 2026-27"
+  ],
+  "note": "The vertical side tab of the example box repeats the label 'उदाहरण 1.5'; it is dropped as decoration and not listed as removed because the same label opens block 12. The example's हल is not on this page. Equation block 10 is one equation printed on two rows, numbered (1.5). The footer stamp on this page reads 'Reprint 2026-27'."
+}

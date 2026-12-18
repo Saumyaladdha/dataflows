@@ -6,6 +6,8 @@
 
 ## Chapter One
 
+## Chapter One
+
 ## 1.1 Introduction
 
 All of us have the experience of seeing a spark or hearing a crackle when we take off our synthetic clothes or sweater, particularly in dry weather. This is almost inevitable with ladies garments like a polyester saree. Have you ever tried to find any explanation for this phenomenon? Another common example of electric discharge is the lightning that we see in the sky during thunderstorms. We also experience a sensation of an electric shock either while opening the door of a car or holding the iron bar of a bus after sliding from our seat. The reason for these experiences is discharge of electric charges through our body, which were accumulated due to rubbing of insulating surfaces. You might have also heard that this is due to generation of static electricity. This is precisely the topic we are going to discuss in this and the next chapter. Static means anything that does not move or change with time. *Electrostatics deals with the study of forces, fields and potentials arising from static charges*.
@@ -14,7 +16,7 @@ All of us have the experience of seeing a spark or hearing a crackle when we tak
 
 Historically the credit of discovery of the fact that amber rubbed with wool or silk cloth attracts light objects goes to Thales of Miletus, Greece, around 600 BC. The name electricity is coined from the Greek word *elektron* meaning *amber*. Many such pairs of materials were known which on rubbing could attract light objects like straw, pith balls and bits of papers. You can perform the following activity at home to experience such an effect. Cut out long thin strips of white paper and lightly iron them. Take them near a TV screen or computer monitor. You will see that the strips get attracted to the screen. In fact they remain stuck to the screen for a while.
 
-![FIGURE 1.1 Rods and pith balls: like charges repel and unlike charges attract each other.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p002_fig01-48e269eb_13112026.png)
+![FIGURE 1.1 Rods and pith balls: like charges repel and unlike charges attract each other.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p002_fig01-a72a63b6_07122026_1a31fe0a.png)
 
 **FIGURE 1.1** Rods and pith balls: like charges repel and unlike charges attract each other.
 
@@ -28,7 +30,13 @@ When a glass rod is rubbed with silk, the rod acquires one kind of charge and th
 
 Thus, the charges acquired after rubbing are lost when the charged bodies are brought in contact. What can you conclude from these observations? It just tells us that unlike charges acquired by the objects neutralise or nullify each other’s effect. Therefore, the charges were named as *positive* and *negative* by the American scientist Benjamin Franklin. We know that when we add a positive number to a negative number of the same magnitude, the sum is zero. This might have been the philosophy in naming the charges as positive and negative. By convention, the charge on glass rod or cat’s fur is called positive and that on plastic rod or silk is termed negative. If an object possesses an electric charge, it is said to be electrified or charged. When it has no charge it is said to be electrically neutral.
 
-**Unification of electricity and magnetism** In olden days, electricity and magnetism were treated as separate subjects. Electricity dealt with charges on glass rods, cat’s fur, batteries, lightning, etc., while magnetism described interactions of magnets, iron filings, compass needles, etc. In 1820 Danish scientist Oersted found that a compass needle is deflected by passing an electric current through a wire placed near the needle. Ampere and Faraday supported this observation by saying that electric charges in motion produce magnetic fields and moving magnets generate electricity. The unification was achieved when the Scottish physicist Maxwell and the Dutch physicist Lorentz put forward a theory where they showed the interdependence of these two subjects. This field is called electromagnetism. Most of the phenomena occurring around us can be described under electromagnetism. Virtually every force that we can think of like friction, chemical force between atoms holding the matter together, and even the forces describing processes occurring in cells of living organisms, have its origin in electromagnetic force. Electromagnetic force is one of the fundamental forces of nature. Maxwell put forth four equations that play the same role in classical electromagnetism as Newton’s equations of motion and gravitation law play in mechanics. He also argued that light is electromagnetic in nature and its speed can be found by making purely electric and magnetic measurements. He claimed that the science of optics is intimately related to that of electricity and magnetism. The science of electricity and magnetism is the foundation for the modern technological civilisation. Electric power, telecommunication, radio and television, and a wide variety of the practical appliances used in daily life are based on the principles of this science. Although charged particles in motion exert both electric and magnetic forces, in the frame of reference where all the charges are at rest, the forces are purely electrical. You know that gravitational force is a long-range force. Its effect is felt even when the distance between the interacting particles is very large because the force decreases inversely as the square of the distance between the interacting bodies. We will learn in this chapter that electric force is also as pervasive and is in fact stronger than the gravitational force by several orders of magnitude (refer to Chapter 1 of Class XI Physics Textbook).
+### Unification of electricity and magnetism
+
+In olden days, electricity and magnetism were treated as separate subjects. Electricity dealt with charges on glass rods, cat’s fur, batteries, lightning, etc., while magnetism described interactions of magnets, iron filings, compass needles, etc. In 1820 Danish scientist Oersted found that a compass needle is deflected by passing an electric current through a wire placed near the needle. Ampere and Faraday supported this observation by saying that electric charges in motion produce magnetic fields and moving magnets generate electricity. The unification was achieved when the Scottish physicist Maxwell and the Dutch physicist Lorentz put forward a theory where they showed the interdependence of these two subjects. This field is called *electromagnetism*. Most of the phenomena occurring around us can be described under electromagnetism. Virtually every force that we can think of like friction, chemical force between atoms holding the matter together, and even the forces describing processes occurring in cells of living organisms, have its origin in electromagnetic force. Electromagnetic force is one of the fundamental forces of nature.
+
+Maxwell put forth four equations that play the same role in classical electromagnetism as Newton’s equations of motion and gravitation law play in mechanics. He also argued that light is electromagnetic in nature and its speed can be found by making purely electric and magnetic measurements. He claimed that the science of optics is intimately related to that of electricity and magnetism.
+
+The science of electricity and magnetism is the foundation for the modern technological civilisation. Electric power, telecommunication, radio and television, and a wide variety of the practical appliances used in daily life are based on the principles of this science. Although charged particles in motion exert both electric and magnetic forces, in the frame of reference where all the charges are at rest, the forces are purely electrical. You know that gravitational force is a long-range force. Its effect is felt even when the distance between the interacting particles is very large because the force decreases inversely as the square of the distance between the interacting bodies. We will learn in this chapter that electric force is also as pervasive and is in fact stronger than the gravitational force by several orders of magnitude (refer to Chapter 1 of Class XI Physics Textbook).
 
 A simple apparatus to detect charge on a body is the *gold-leaf electroscope* [Fig. 1.2(a)]. It consists of a vertical metal rod housed in a box, with two thin gold leaves attached to its bottom end. When a charged object touches the metal knob at the top of the rod, charge flows on to the leaves and they diverge. The degree of divergance is an indicator of the amount of charge.
 
@@ -58,9 +66,9 @@ When some charge is transferred to a conductor, it readily gets distributed over
 
 This property of the materials tells you why a nylon or plastic comb gets electrified on combing dry hair or on rubbing, but a metal article like spoon does not. The charges on metal leak through our body to the ground as both are conductors of electricity.
 
-When we bring a charged body in contact with the earth, all the excess charge on the body disappears by causing a momentary current to pass to the ground through the connecting conductor (such as our body). This process of sharing the charges with the earth is called *grounding or earthing*. Earthing provides a safety measure for electrical circuits and appliances. A thick metal plate is buried deep into the earth and thick wires are drawn from this plate; these are used in buildings for the purpose of earthing near the mains supply. The electric wiring in our houses has three wires: live, neutral and earth. The first two carry
+When we bring a charged body in contact with the earth, all the excess charge on the body disappears by causing a momentary current to pass to the ground through the connecting conductor (such as our body). This process of sharing the charges with the earth is called *grounding or earthing*. Earthing provides a safety measure for electrical circuits and appliances. A thick metal plate is buried deep into the earth and thick wires are drawn from this plate; these are used in buildings for the purpose of earthing near the mains supply. The electric wiring in our houses has three wires: live, neutral and earth. The first two carry electric current from the power station and the third is earthed by connecting it to the buried metal plate. Metallic bodies of the electric appliances such as electric iron, refrigerator, TV are connected to the earth wire. When any fault occurs or live wire touches the metallic body, the charge flows to the earth without damaging the appliance and without causing any injury to the humans; this would have otherwise been unavoidable since the human body is a conductor of electricity.
 
-**\*** There is a third category called *semiconductors*, which offer resistance to the movement of charges which is intermediate between the conductors and insulators. electric current from the power station and the third is earthed by connecting it to the buried metal plate. Metallic bodies of the electric appliances such as electric iron, refrigerator, TV are connected to the earth wire. When any fault occurs or live wire touches the metallic body, the charge flows to the earth without damaging the appliance and without causing any injury to the humans; this would have otherwise been unavoidable since the human body is a conductor of electricity.
+**\*** There is a third category called *semiconductors*, which offer resistance to the movement of charges which is intermediate between the conductors and insulators.
 
 ## 1.4 Charging by Induction
 
@@ -89,6 +97,8 @@ Interactive animation on charging a two-sphere system by induction: http://www.p
 
 In this experiment, the metal sphere gets charged by the process of induction and the rod does not lose any of its charge.
 
+ **Example 1.1**
+
 Similar steps are involved in charging a metal sphere negatively by induction, by bringing a positively charged rod near it. In this case the electrons will flow from the ground to the sphere when the sphere is connected to the ground with a wire. Can you explain why?
 
 ## 1.5 Basic Properties of Electric Charge
@@ -115,7 +125,7 @@ $$
 q = ne
 $$
 
-where *n* is any integer, positiv*e* or negative. This basic unit of charge is the charge that an electron or proton carries. By convention, the charge on an electron is taken to be negative; therefore charge on an electron is written as –e and that on a proton as *+e*.
+where *n* is any integer, positive or negative. This basic unit of charge is the charge that an electron or proton carries. By convention, the charge on an electron is taken to be negative; therefore charge on an electron is written as –*e* and that on a proton as *+e*.
 
 The fact that electric charge is always an integral multiple of *e* is termed as *quantisation of charge*. There are a large number of situations in physics where certain physical quantities are quantised. The quantisation of charge was first suggested by the experimental laws of electrolysis discovered by English experimentalist Faraday. It was experimentally demonstrated by Millikan in 1912.
 
@@ -137,7 +147,11 @@ At the macroscopic level, one deals with charges that are enormous compared to t
 
 **Example 1.2** If 10<sup>9</sup> electrons move out of a body to another body every second, how much time is required to get a total charge of 1 C on the other body? **Solution** In one second 10<sup>9</sup> electrons move out of the body. Therefore the charge given out in one second is 1.6 × 10<sup>–19</sup> × 10<sup>9</sup> C *=* 1.6 × 10<sup>–10</sup> C. The time required to accumulate a charge of 1 C can then be estimated to be 1 C ÷ (1.6 × 10<sup>–10</sup> C/s) = 6.25 × 10<sup>9</sup> s *=* 6.25 × 10<sup>9</sup> ÷ (365 × 24 × 3600) years = 198 years. Thus to collect a charge of one coulomb, from a body from which 10<sup>9</sup> electrons move out every second, we will need approximately 200 years. One coulomb is, therefore, a very large unit for many practical purposes. It is, however, also important to know what is roughly the number of electrons contained in a piece of one cubic centimetre of a material. A cubic piece of copper of side 1 cm contains about 2.5 × 10<sup>24</sup> electrons.
 
+ **Example 1.2**
+
 **Example 1.3** How much positive and negative charge is there in a cup of water? **Solution** Let us assume that the mass of one cup of water is 250 g. The molecular mass of water is 18g. Thus, one mole (= 6.02 × 10<sup>23</sup> molecules) of water is 18 g. Therefore the number of molecules in one cup of water is (250/18) × 6.02 × 10<sup>23</sup>. Each molecule of water contains two hydrogen atoms and one oxygen atom, i.e., 10 electrons and 10 protons. Hence the total positive and total negative charge has the same magnitude. It is equal to (250/18) × 6.02 × 10<sup>23</sup> × 10 × 1.6 × 10<sup>–19</sup> C = 1.34 × 10<sup>7</sup> C.
+
+ **Example 1.3**
 
 ## 1.6 Coulomb’s Law
 
@@ -147,11 +161,11 @@ $$
 F = k \frac{|q_1\ q_2|}{r^2} \tag{1.1}
 $$
 
-How did Coulomb arrive at this law from his experiments? Coulomb used a torsion balance***** for measuring the force between two charged metallic
+How did Coulomb arrive at this law from his experiments? Coulomb used a torsion balance***** for measuring the force between two charged metallic spheres. When the separation between two spheres is much larger than the radius of each sphere, the charged spheres may be regarded as point charges. However, the charges on the spheres were unknown, to begin with. How then could he discover a relation like Eq. (1.1)? Coulomb thought of the following simple way: Suppose the charge on a metallic sphere is *q*. If the sphere is put in contact with an identical uncharged sphere, the charge will spread over the two spheres. By symmetry, the charge on each sphere will be *q*/2*****. Repeating this process, we can get charges *q*/2, *q*/4, etc. Coulomb varied the distance for a fixed pair of charges and measured the force for different separations. He then varied the charges in pairs, keeping the distance fixed for each pair. Comparing forces for different pairs of charges at different distances, Coulomb arrived at the relation, Eq. (1.1).
 
-**\*** A torsion balance is a sensitive device to measure force. It was also used later by Cavendish to measure the very feeble gravitational force between two objects, to verify Newton’s Law of Gravitation. spheres. When the separation between two spheres is much larger than the radius of each sphere, the charged spheres may be regarded as point charges. However, the charges on the spheres were unknown, to begin with. How then could he discover a relation like Eq. (1.1)? Coulomb thought of the following simple way: Suppose the charge on a metallic sphere is *q*. If the sphere is put in contact with an identical uncharged sphere, the charge will spread over the two spheres. By symmetry, the charge on each sphere will be *q*/2*****. Repeating this process, we can get charges *q*/2, *q*/4, etc. Coulomb varied the distance for a fixed pair of charges and measured the force for different separations. He then varied the charges in pairs, keeping the distance fixed for each pair. Comparing forces for different pairs of charges at different distances, Coulomb arrived at the relation, Eq. (1.1).
+**\*** A torsion balance is a sensitive device to measure force. It was also used later by Cavendish to measure the very feeble gravitational force between two objects, to verify Newton’s Law of Gravitation.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p011_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p011_fig01-87ec18dd_07122026_068d38ce.png)
 
 CHARLES AUGUSTIN DE COULOMB (1736 –1806)
 
@@ -179,13 +193,11 @@ $$
 F = \frac{1}{4 \pi \varepsilon_0} \; \frac{\left|q_1 \, q_2\right|}{r^2} \tag{1.2}
 $$
 
+ε₀ is called the *permittivity of free space* . The value of ε₀ in SI units is
+
 $$
 \varepsilon_0 = 8.854 \times 10^{-12}\ \mathrm{C}^2\ \mathrm{N}^{-1}\mathrm{m}^{-2}
 $$
-
-ε₀ is called the *permittivity of free space* . The value of ε₀ in SI units is
-
-ε = 8.854 × 10<sup>–12</sup> C<sup>2</sup> N<sup>–1</sup>m<sup>–2</sup><sub>0</sub>
 
 **\*** Implicit in this is the assumption of additivity of charges and conservation: two charges (*q*/2 each) add up to make a total charge *q*.
 
@@ -219,7 +231,7 @@ $$
 
 Some remarks on Eq. (1.3) are relevant:
 
-- Equation (1.3) is valid for any sign of *q*<sub>1</sub> and *q*<sub>2</sub> whether positive or negative. If *q*<sub>1</sub> and *q*<sub>2</sub> are of the same sign (either both positive or both negative), **F**<sub>21</sub> is along ˆ**r** <sub>21</sub>, which denotes repulsion, as it should be for like charges. If *q*<sub>1</sub> and *q*<sub>2</sub> are of opposite signs, **F**<sub>21</sub> is along – ˆr <sub>21</sub>(= ˆr <sub>12</sub>), which denotes attraction, as expected for unlike charges. Thus, we do not have to write separate equations for the cases of like and unlike charges. Equation (1.3) takes care of both cases correctly [Fig. 1.6(b)].
+- Equation (1.3) is valid for any sign of *q*<sub>1</sub> and *q*<sub>2</sub> whether positive or negative. If *q*<sub>1</sub> and *q*<sub>2</sub> are of the same sign (either both positive or both negative), **F**<sub>21</sub> is along $\hat{\mathbf{r}}_{21}$, which denotes repulsion, as it should be for like charges. If *q*<sub>1</sub> and *q*<sub>2</sub> are of opposite signs, **F**<sub>21</sub> is along – $\hat{\mathbf{r}}$ <sub>21</sub>(= $\hat{\mathbf{r}}_{12}$), which denotes attraction, as expected for unlike charges. Thus, we do not have to write separate equations for the cases of like and unlike charges. Equation (1.3) takes care of both cases correctly [Fig. 1.6(b)].
 - The force **F**<sub>12</sub> on charge *q*<sub>1</sub> due to charge *q*<sub>2</sub>, is obtained from Eq. (1.3), by simply interchanging 1 and 2, i.e.,
 
 $$
@@ -232,7 +244,7 @@ Thus, Coulomb’s law agrees with the Newton’s third law.
 
 **Example 1.4** Coulomb’s law for electrostatic force between two point charges and Newton’s law for gravitational force between two stationary point masses, both have inverse-square dependence on the distance between the charges and masses respectively. (a) Compare the strength of these forces by determining the ratio of their magnitudes (i) for an electron and a proton and (ii) for two protons. (b) Estimate the accelerations of electron and proton due to the electrical force of their mutual attraction when they are 1 Å (= 10<sup>-10</sup> m) apart? (*m<sub>p</sub>* = 1.67 × 10<sup>–27</sup> kg, *m<sub>e</sub>* = 9.11 × 10<sup>–31</sup> kg)
 
-**Solution** (a) (i) The electric force between an electron and a proton at a distance r apart is:
+**Solution** (a) (i) The electric force between an electron and a proton at a distance *r* apart is:
 
 Interactive animation on Coulomb’s law: http://webphysics.davidson.edu/physlet_resources/bu_semester2/menu_semester2.html
 
@@ -261,7 +273,7 @@ $$
 However, it may be mentioned here that the signs of the two forces are different. For two protons, the gravitational force is attractive in nature and the Coulomb force is repulsive. The actual values of these forces between two protons inside a nucleus (distance between two protons is ~ 10<sup>-15</sup> m inside a nucleus) are *F*<sub>e</sub> ~ 230 N, whereas, *F*<sub>G</sub> ~ 1.9 × 10<sup>–34</sup> N. The (dimensionless) ratio of the two forces shows that electrical forces are enormously stronger than the gravitational forces. (b) The electric force **F** exerted by a proton on an electron is same in magnitude to the force exerted by an electron on a proton; however, the masses of an electron and a proton are different. Thus, the magnitude of force is
 
 $$
-|\mathbf{F}| = \frac{1}{4\pi\varepsilon_0}\frac{e^2}{r^2} = 8.987 \times 10^9\ \text{Nm}^2/\text{C}^2 \times (1.6 \times 10^{-19}\text{C})^2 / (10^{-10}\text{m})^2 = 2.3 \times 10^{-8}\ \text{N}
+|\mathbf{F}| = \frac{1}{4\pi\varepsilon_0}\frac{e^2}{r^2} = 8.987 \times 10^9\ \text{Nm}^2/\text{C}^2 \times (1.6 \times 10^{-19}\text{C})^2 / (10^{-10}\text{m})^2  \\ = 2.3 \times 10^{-8}\ \text{N}
 $$
 
 Using Newton’s second law of motion, *F* **=** *ma*, the acceleration that an electron will undergo is
@@ -280,7 +292,7 @@ $$
 
 **Example 1.5** A charged metallic sphere A is suspended by a nylon thread. Another charged metallic sphere B held by an insulating handle is brought close to A such that the distance between their centres is 10 cm, as shown in Fig. 1.7(a). The resulting repulsion of A is noted (for example, by shining a beam of light and measuring the deflection of its shadow on a screen). Spheres A and B are touched by uncharged spheres C and D respectively, as shown in Fig. 1.7(b). C and D are then removed and B is brought closer to A to a distance of 5.0 cm between their centres, as shown in Fig. 1.7(c). What is the expected repulsion of A on the basis of Coulomb’s law? Spheres A and C and spheres B and D have identical sizes. Ignore the sizes of A and B in comparison to the separation between their centres.
 
-![FIGURE 1.7](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p014_fig01-ea005acb_13112026.png)
+![FIGURE 1.7](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p014_fig01-a73219ba_07122026_85e06bab.png)
 
 **FIGURE 1.7**
 
@@ -293,6 +305,8 @@ F = \frac{1}{4\pi\varepsilon_0}\frac{qq'}{r^2}
 $$
 
 neglecting the sizes of spheres A and B in comparison to *r*. When an identical but uncharged sphere C touches A, the charges redistribute on A and C and, by symmetry, each sphere carries a charge *q*/2. Similarly, after D touches B, the redistributed charge on each is *q*′/2. Now, if the separation between A and B is halved, the magnitude of the electrostatic force on each is
+
+ **Example 1.5**
 
 $$
 F' = \frac{1}{4\pi\varepsilon_0}\frac{(q/2)(q'/2)}{(r/2)^2} = \frac{1}{4\pi\varepsilon_0}\frac{(qq')}{r^2} = F
@@ -313,7 +327,7 @@ Experimentally, it is verified that *force on any charge due to a number of othe
 To better understand the concept, consider a system of three charges *q*<sub>1</sub>, *q*<sub>2</sub> and *q*<sub>3</sub>, as shown in Fig. 1.8(a). The force on one charge, say *q*<sub>1</sub>, due to two other charges *q*<sub>2</sub>, *q*<sub>3</sub> can therefore be obtained by performing a vector addition of the forces due to each one of these charges. Thus, if the force on *q*<sub>1</sub> due to *q*<sub>2</sub> is denoted by **F**<sub>12</sub>, **F**<sub>12</sub> is given by Eq. (1.3) even though other charges are present.
 
 $$
-\mathbf{F}_{12} = \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r_{12}^2}\hat{\mathbf{r}}_{12}
+\text{Thus,}\quad \mathbf{F}_{12} = \frac{1}{4\pi\varepsilon_0}\frac{q_1 q_2}{r_{12}^2}\hat{\mathbf{r}}_{12}
 $$
 
 In the same way, the force on *q*<sub>1</sub> due to *q*<sub>3</sub>, denoted by **F**<sub>13</sub>, is given by
@@ -344,17 +358,19 @@ The vector sum is obtained as usual by the parallelogram law of addition of vect
 
 **Example 1.6** Consider three charges *q*<sub>1</sub>, *q*<sub>2</sub>, *q*<sub>3</sub> each equal to *q* at the vertices of an equilateral triangle of side *l*. What is the force on a charge *Q* (with the same sign as *q*) placed at the centroid of the triangle, as shown in Fig. 1.9?
 
-![FIGURE 1.9](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch01/p016_fig01-f2824d13_14112026.png)
+![FIGURE 1.9](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p016_fig01-70d64c07_07122026_83e5f04b.png)
 
 **FIGURE 1.9**
 
-**Solution** In the given equilateral triangle ABC of sides of length *l*, if we draw a perpendicular AD to the side BC, AD = AC cos 30º = ( 3 /2 ) *l* and the distance AO of the centroid O from A is (2/3) AD = (1/ 3 ) *l*. By symmatry AO = BO = CO. Thus,
+ **Example 1.6**
+
+**Solution** In the given equilateral triangle ABC of sides of length *l*, if we draw a perpendicular AD to the side BC, AD = AC cos 30º = $(\sqrt{3}/2)\, l$ and the distance AO of the centroid O from A is (2/3) AD = $(1/\sqrt{3})\, l$. By symmatry AO = BO = CO. Thus,
 
 $$
 \begin{array}{l}\text{Force } \mathbf{F}_1 \text{ on } Q \text{ due to charge } q \text{ at A } = \frac{3}{4\pi\varepsilon_0}\frac{Qq}{l^2} \text{ along AO} \\ \text{Force } \mathbf{F}_2 \text{ on } Q \text{ due to charge } q \text{ at B } = \frac{3}{4\pi\varepsilon_0}\frac{Qq}{l^2} \text{ along BO} \\ \text{Force } \mathbf{F}_3 \text{ on } Q \text{ due to charge } q \text{ at C } = \frac{3}{4\pi\varepsilon_0}\frac{Qq}{l^2} \text{ along CO} \end{array}
 $$
 
-The resultant of forces **F<sub>2</sub>** and **F<sub>3</sub>** is 3/4πε0 Qq/l2 along OA, by the parallelogram law. Therefore, the total force on *Q* = 3/4πε0 Qq/l2 (ˆ**r** – ˆr) = 0, where ˆr is the unit vector along OA. It is clear also by symmetry that the three forces will sum to zero. Suppose that the resultant force was non-zero but in some direction. Consider what would happen if the system was rotated through 60° about O.
+The resultant of forces **F**₂ and **F**₃ is $\dfrac{3}{4\pi\varepsilon_0}\dfrac{Qq}{l^2}$ along OA, by the parallelogram law. Therefore, the total force on $Q = \dfrac{3}{4\pi\varepsilon_0}\dfrac{Qq}{l^2}(\hat{\mathbf{r}} - \hat{\mathbf{r}}) = 0$, where $\hat{\mathbf{r}}$ is the unit vector along OA. It is clear also by symmetry that the three forces will sum to zero. Suppose that the resultant force was non-zero but in some direction. Consider what would happen if the system was rotated through 60° about O.
 
  **Example 1.6**
 
@@ -364,15 +380,15 @@ The resultant of forces **F<sub>2</sub>** and **F<sub>3</sub>** is 3/4πε0 Qq/l
 
 **FIGURE 1.10**
 
-**Solution** The forces acting on charge *q* at A due to charges *q* at B and –*q* at C are **F**<sub>12</sub> along BA and **F**<sub>13</sub> along AC respectively, as shown in Fig. 1.10. By the parallelogram law, the total force **F**<sub>1</sub> on the charge *q* at A is given by **F**<sub>1</sub> = *F* ˆr<sub>1</sub> where ˆr<sub>1</sub> is a unit vector along BC. The force of attraction or repulsion for each pair of charges has the same magnitude
+**Solution** The forces acting on charge *q* at A due to charges *q* at B and –*q* at C are **F**<sub>12</sub> along BA and **F**<sub>13</sub> along AC respectively, as shown in Fig. 1.10. By the parallelogram law, the total force **F**<sub>1</sub> on the charge *q* at A is given by **F**<sub>1</sub> = *F* $\hat{\mathbf{r}}$<sub>1</sub> where $\hat{\mathbf{r}}$<sub>1</sub> is a unit vector along BC. The force of attraction or repulsion for each pair of charges has the same magnitude
+
+ **Example 1.7**
 
 $$
 F = \frac{q^2}{4\pi\varepsilon_0 l^2}
 $$
 
- **Example 1.7**
-
-The total force **F**<sub>2</sub> on charge *q* at B is thus **F<sub>2</sub>** = *F* ˆ**r** <sub>2</sub>, where ˆ**r** <sub>2</sub> is a unit vector along AC. Similarly the total force on charge –*q* at C is **F**<sub>3</sub> = 3 *F* ˆ**n** , where ˆ**n** is the unit vector along the direction bisecting the ∠BCA. It is interesting to see that the sum of the forces on the three charges is zero, i.e.,
+The total force **F**<sub>2</sub> on charge *q* at B is thus **F<sub>2</sub>** = *F* $\hat{\mathbf{r}}_{2}$, where $\hat{\mathbf{r}}_{2}$ is a unit vector along AC. Similarly the total force on charge –*q* at C is **F**₃ = √3 *F* $\hat{\mathbf{n}}$ , where $\hat{\mathbf{n}}$ is the unit vector along the direction bisecting the ∠BCA. It is interesting to see that the sum of the forces on the three charges is zero, i.e.,
 
  **Example 1.7**
 
@@ -394,7 +410,7 @@ $$
 \mathbf{E}\left(\mathbf{r}\right) = \frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\hat{\mathbf{r}} = \frac{1}{4\pi\varepsilon_0}\frac{Q}{r^2}\hat{\mathbf{r}} \tag{1.6}
 $$
 
-where ˆr = **r**/**r**, is a unit vector from the origin to the point **r**. Thus, Eq.(1.6) specifies the value of the electric field for each value of the position vector **r**. The word “field” signifies how some distributed quantity (which could be a scalar or a vector) varies with position. The effect of the charge has been incorporated in the existence of the electric field. We obtain the force **F** exerted by a charge *Q* on a charge *q*, as
+where $\hat{\mathbf{r}}$ = **r**/**r**, is a unit vector from the origin to the point **r**. Thus, Eq.(1.6) specifies the value of the electric field for each value of the position vector **r**. The word “field” signifies how some distributed quantity (which could be a scalar or a vector) varies with position. The effect of the charge has been incorporated in the existence of the electric field. We obtain the force **F** exerted by a charge *Q* on a charge *q*, as
 
 $$
 \mathbf{F} = \frac{1}{4\pi\varepsilon_0}\frac{Qq}{r^2}\hat{\mathbf{r}} \tag{1.7}
@@ -440,7 +456,7 @@ $$
 \mathbf{E}_1 = \dfrac{1}{4\pi\varepsilon_0}\dfrac{q_1}{r_{1P}^2}\hat{\mathbf{r}}_{1P}
 $$
 
-where ˆ**r**1P is a unit vector in the direction from *q*<sub>1</sub> to P, and *r*<sub>1P</sub> is the distance between *q*<sub>1</sub> and P.
+where $\hat{\mathbf{r}}$1P is a unit vector in the direction from *q*<sub>1</sub> to P, and *r*<sub>1P</sub> is the distance between *q*<sub>1</sub> and P.
 
 In the same manner, electric field **E**<sub>2</sub> at **r** due to *q*<sub>2</sub> at **r**<sub>2</sub> is
 
@@ -448,7 +464,7 @@ $$
 \mathbf{E}_2 = \dfrac{1}{4\pi\varepsilon_0}\dfrac{q_2}{r_{2P}^2}\hat{\mathbf{r}}_{2P}
 $$
 
-where ˆ**r**<sub>2P</sub> is a unit vector in the direction from *q*<sub>2</sub> to P and *r*<sub>2P</sub> is the distance between *q<sub>2</sub>* and P. Similar expressions hold good for fields **E**<sub>3</sub>, **E**<sub>4</sub>, ..., **E***<sub>n</sub>* due to charges *q*<sub>3</sub>, *q*<sub>4</sub>, ..., *q<sub>n</sub>*.
+where $\hat{\mathbf{r}}$2P is a unit vector in the direction from *q*<sub>2</sub> to P and *r*<sub>2P</sub> is the distance between *q<sub>2</sub>* and P. Similar expressions hold good for fields **E**<sub>3</sub>, **E**<sub>4</sub>, ..., **E***<sub>n</sub>* due to charges *q*<sub>3</sub>, *q*<sub>4</sub>, ..., *q<sub>n</sub>*.
 
 By the superposition principle, the electric field **E** at **r** due to the system of charges is (as shown in Fig. 1.12)
 
@@ -487,7 +503,7 @@ t_e = \sqrt{\frac{2h}{a_e}} = \sqrt{\frac{2h m_e}{eE}}
 $$
 
 $$
-\text{For } e = 1.6 \times 10^{-19}\text{C},\ m_e = 9.11 \times 10^{-31}\ \text{kg},\ E = 2.0 \times 10^{4}\ \text{N C}^{-1},\ h = 1.5 \times 10^{-2}\ \text{m},\ t_e = 2.9 \times 10^{-9}\text{s}
+\begin{array}{l}\text{For } e = 1.6 \times 10^{-19}\text{C},\ m_e = 9.11 \times 10^{-31}\ \text{kg}, \\ \quad E = 2.0 \times 10^{4}\ \text{N C}^{-1},\ h = 1.5 \times 10^{-2}\ \text{m}, \\ \quad t_e = 2.9 \times 10^{-9}\text{s}\end{array}
 $$
 
 In Fig. 1.13 (b), the field is downward, and the positively charged proton experiences a downward force of magnitude *eE*. The acceleration of the proton is
@@ -530,15 +546,11 @@ The electric field vector **E**₂A at A due to the negative charge *q*₂ point
 
  **Example 1.9**
 
-*E*a = *E*<sub>1A</sub> + *E*<sub>2A</sub> = 7.2 × 10<sup>4</sup> N C<sup>–1</sup>
-
-**E**A is directed toward the right.
-
 $$
 E_{A} = E_{1A} + E_{2A} = 7.2 \times 10^{4}~\text{N C}^{-1}
 $$
 
-The electric field vector **E**<sub>1B</sub> at B due to the positive charge *q*<sub>1</sub> points towards the left and has a magnitude
+EA is directed toward the right. The electric field vector **E**<sub>1B</sub> at B due to the positive charge *q*<sub>1</sub> points towards the left and has a magnitude
 
 $$
 E_{1B} = \frac{(9 \times 10^{9}\,\mathrm{N}\mathrm{m}^{2}\mathrm{C}^{-2}) \times (10^{-8}\,\mathrm{C})}{(0.05\,\mathrm{m})^{2}} = 3.6 \times 10^{4}\ \mathrm{N}\ \mathrm{C}^{-1}
@@ -550,13 +562,13 @@ $$
 E_{2B} = \frac{(9 \times 10^{9}\,\mathrm{N}\mathrm{m}^{2}\mathrm{C}^{-2}) \times (10^{-8}\,\mathrm{C})}{(0.15\,\mathrm{m})^{2}} = 4 \times 10^{3}\ \mathrm{N}\ \mathrm{C}^{-1}
 $$
 
-Th*E* magnitude of the total electric field at B is
+The magnitude of the total electric field at B is
 
 $$
 E_{B} = E_{1B} - E_{2B} = 3.2 \times 10^{4}\ \mathrm{N}\ \mathrm{C}^{-1}
 $$
 
-**E**B is directed towards the left. The magnitude of each electric field vector at point C, due to charge *q*<sub>1</sub> and *q*<sub>2</sub> is
+EB is directed towards the left. The magnitude of each electric field vector at point C, due to charge *q*<sub>1</sub> and *q*<sub>2</sub> is
 
 $$
 E_{1C} = E_{2C} = \frac{(9 \times 10^{9}\,\mathrm{N}\mathrm{m}^{2}\mathrm{C}^{-2}) \times (10^{-8}\,\mathrm{C})}{(0.10\,\mathrm{m})^{2}} = 9 \times 10^{3}\ \mathrm{N}\ \mathrm{C}^{-1}
@@ -570,7 +582,7 @@ $$
 E_C = E_{1c} \cos \frac{\pi}{3} + E_{2c} \cos \frac{\pi}{3} = 9 \times 10^{3}\ \mathrm{N}\ \mathrm{C}^{-1}
 $$
 
-**E**C points towards the right.
+EC points towards the right.
 
 ## 1.9 Electric Field Lines
 
@@ -582,27 +594,21 @@ We have studied electric field in the last section. It is a vector quantity and 
 
 Another person may draw more lines. But the number of lines is not important. In fact, an infinite number of lines can be drawn in any region. It is the relative density of lines in different regions which is important.
 
-![FIGURE 1.16 Dependence of](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p024_fig01-43e01c9f_13112026.png)
+![FIGURE 1.16 Dependence of electric field strength on the distance and its relation to the number of field lines.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p024_fig01-ca2e5fba_07122026_6ee4bc97.png)
 
-**FIGURE 1.16** Dependence of
+**FIGURE 1.16** Dependence of electric field strength on the distance and its relation to the number of field lines.
 
 We draw the figure on the plane of paper, *i.e*., in two-dimensions but we live in three-dimensions. So if one wishes to estimate the density of field lines, one has to consider the number of lines per unit cross-sectional area, perpendicular to the lines. Since the electric field decreases as the square of the distance from a point charge and the area enclosing the charge increases as the square of the distance, the number of field lines crossing the enclosing area remains constant, whatever may be the distance of the area from the charge.
 
 We started by saying that the field lines carry information about the direction of electric field at different points in space. Having drawn a certain set of field lines, the relative density (i.e., closeness) of the field lines at different points indicates the relative strength of electric field at those points. The field lines crowd where the field is strong and are spaced apart where it is weak. Figure 1.16 shows a set of field lines. We can imagine two equal and small elements of area placed at points R and S normal to the field lines there. The number of field lines in our picture cutting the area elements is proportional to the magnitude of field at these points. The picture shows that the field at R is stronger than at S.
 
-electric field strength on the distance and its relation to the
-
-To understand the dependence of the field lines on the area, or rather the *solid angle* subtended by an area element, let us try to relate the area with the solid angle, a generalisation of angle to three dimensions. Recall how a (plane) angle is defined in two-dimensions. Let a small transverse line element ∆*l* be placed at a distance *r* from a point O. Then the angle subtended by ∆*l* at O can be approximated as ∆θ = ∆*l*/*r*. Likewise, in three-dimensions the solid angle***** subtended by a small perpendicular plane area ∆*S*, at a distance *r*, can be written as ∆Ω = ∆*S*/*r*². We know that in a given solid angle the number of radial field lines is the same. In Fig. 1.16, for two points P₁ and P₂ at distances *r*₁ and *r*₂ from the charge, the element of area subtending the solid angle ∆Ω is r₁² ∆Ω at P₁ and an element of area r₂² ∆Ω at P₂, respectively. The number of lines (say n) cutting these area elements are the same. Since n and ∆Ω are common, the strength of the field clearly has a <sub>1</sub>/*r*² dependence.
-
-$$
-The number of field lines, cutting unit area element is therefore $n/(r_1^2\,\Delta\Omega)$ at $\mathrm{P}_1$ and $n/(r_2^2\,\Delta\Omega)$ at $\mathrm{P}_2$, respectively.
-$$
+To understand the dependence of the field lines on the area, or rather the *solid angle* subtended by an area element, let us try to relate the area with the solid angle, a generalisation of angle to three dimensions. Recall how a (plane) angle is defined in two-dimensions. Let a small transverse line element ∆*l* be placed at a distance *r* from a point O. Then the angle subtended by ∆*l* at O can be approximated as ∆θ = ∆*l*/*r*. Likewise, in three-dimensions the solid angle***** subtended by a small perpendicular plane area ∆*S*, at a distance *r*, can be written as ∆Ω = ∆*S*/*r*². We know that in a given solid angle the number of radial field lines is the same. In Fig. 1.16, for two points P₁ and P₂ at distances *r*₁ and *r*₂ from the charge, the element of area subtending the solid angle ∆Ω is r₁² ∆Ω at P₁ and an element of area r₂² ∆Ω at P₂, respectively. The number of lines (say n) cutting these area elements are the same. The number of field lines, cutting unit area element is therefore $n/(r_1^2\,\Delta\Omega)$ at P₁ and $n/(r_2^2\,\Delta\Omega)$ at P₂, respectively. Since *n* and ∆Ω are common, the strength of the field clearly has a <sub>1</sub>/*r*² dependence.
 
 The picture of field lines was invented by Faraday to develop an intuitive non-mathematical way of visualising electric fields around charged configurations. Faraday called them *lines of force. This term is somewhat misleading, especially in case of magnetic fields. The more appropriate term is field lines (electric or magnetic) that we have adopted in this book*.
 
-Electric field lines are thus a way of pictorially mapping the electric field around a configuration of charges. An electric field line is, in general,
+Electric field lines are thus a way of pictorially mapping the electric field around a configuration of charges. An electric field line is, in general, a curve drawn in such a way that the tangent to it at each point is in the direction of the net field at that point. An arrow on the curve is obviously necessary to specify the direction of electric field from the two possible directions indicated by a tangent to the curve. A field line is a space curve, i.e., a curve in three dimensions.
 
-**\*** Solid angle is a measure of a cone. Consider the intersection of the given cone with a sphere of radius *R*. The solid angle ∆Ω of the cone is defined to be equal to ∆*S/R*², where ∆*S* is the area on the sphere cut out by the cone. a curve drawn in such a way that the tangent to it at each point is in the direction of the net field at that point. An arrow on the curve is obviously necessary to specify the direction of electric field from the two possible directions indicated by a tangent to the curve. A field line is a space curve, i.e., a curve in three dimensions.
+**\*** Solid angle is a measure of a cone. Consider the intersection of the given cone with a sphere of radius *R*. The solid angle ∆Ω of the cone is defined to be equal to ∆*S/R*², where ∆*S* is the area on the sphere cut out by the cone.
 
 ![FIGURE 1.17 Field lines due to some simple charge configurations.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p025_fig01-46031974_13112026.png)
 
@@ -617,11 +623,11 @@ Figure 1.17 shows the field lines around some simple charge configurations. As m
 
 ## 1.10 Electric Flux
 
-Consider flow of a liquid with velocity **v**, through a small flat surface d*S*, in a direction normal to the surface. The rate of flow of liquid is given by the volume crossing the area per unit time *v* d*S* and represents the flux of liquid flowing across the plane. If the normal to the surface is not parallel to the direction of flow of liquid, *i.e*., to **v**, but makes an angle θ with it, the projected area in a plane perpendicular to **v** is δ d*S* cos θ. Therefore, the flux going out of the surface d*S* is **v**. ˆ**n** d*S*. For the case of the electric field, we define an analogous quantity and call it *electric flux*. We should, however, note that there is no *flow* of a physically observable quantity unlike the case of liquid flow.
+Consider flow of a liquid with velocity **v**, through a small flat surface d*S*, in a direction normal to the surface. The rate of flow of liquid is given by the volume crossing the area per unit time *v* d*S* and represents the flux of liquid flowing across the plane. If the normal to the surface is not parallel to the direction of flow of liquid, *i.e*., to **v**, but makes an angle θ with it, the projected area in a plane perpendicular to **v** is δ d*S* cos θ. Therefore, the flux going out of the surface d*S* is **v**. $\hat{\mathbf{n}}$ d*S*. For the case of the electric field, we define an analogous quantity and call it *electric flux*. We should, however, note that there is no *flow* of a physically observable quantity unlike the case of liquid flow.
 
 In the picture of electric field lines described above, we saw that the number of field lines crossing a unit area, placed normal to the field at a point is a measure of the strength of electric field at that point. This means that if we place a small planar element of area ∆*S* normal to **E** at a point, the number of field lines crossing it is proportional***** to *E* ∆*S*. Now suppose we tilt the area element by angle θ. Clearly, the number of field lines crossing the area element will be smaller. The projection of the area element normal to *E* is ∆*S* cosθ. Thus, the number of field lines crossing ∆*S* is proportional to *E* ∆*S* cosθ. When θ = 90°, field lines will be parallel to ∆*S* and will not cross it at all (Fig. 1.18).
 
-![FIGURE 1.18 Dependence of flux on the inclination θ between E and ˆn .](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p026_fig01-27410073_13112026.png)
+![FIGURE 1.18 Dependence of flux on the inclination θ between E and ˆn .](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p026_fig01-79ed9abc_07122026_bf3ab3af.png)
 
 **FIGURE 1.18** Dependence of flux on the inclination θ between **E** and ˆ**n** .
 
@@ -633,7 +639,7 @@ The orientation of area element and not merely its magnitude is important in man
 
 How to associate a vector to the area of a curved surface? We imagine dividing the surface into a large number of very small area elements. Each small area element may be treated as planar and a vector associated with it, as explained before.
 
-Notice one ambiguity here. The direction of an area element is along its normal. But a normal can point in two directions. Which direction do we choose as the direction of the vector associated with the area element? This problem is resolved by some convention appropriate to the given context. For the case of a closed surface, this convention is very simple. The vector associated with every area element of a closed surface is taken to be in the direction of the *outward* normal. This is the convention used in Fig. 1.19. Thus, the area element vector ∆**S** at a point on a closed surface equals ∆*S* ˆ**n** where ∆*S* is the magnitude of the area element and ˆ**n** is a unit vector in the direction of outward normal at that point.
+Notice one ambiguity here. The direction of an area element is along its normal. But a normal can point in two directions. Which direction do we choose as the direction of the vector associated with the area element? This problem is resolved by some convention appropriate to the given context. For the case of a closed surface, this convention is very simple. The vector associated with every area element of a closed surface is taken to be in the direction of the *outward* normal. This is the convention used in Fig. 1.19. Thus, the area element vector ∆**S** at a point on a closed surface equals ∆*S* $\hat{\mathbf{n}}$ where ∆*S* is the magnitude of the area element and $\hat{\mathbf{n}}$ is a unit vector in the direction of outward normal at that point.
 
 We now come to the definition of electric flux. Electric flux ∆φ through an area element ∆**S** is defined by
 
@@ -641,9 +647,9 @@ $$
 \Delta\phi = \mathbf{E}\cdot\Delta\mathbf{S} = E\,\Delta S\,\cos\theta \tag{1.11}
 $$
 
-which, as seen before, is proportional to the number of field lines cutting the area element. The angle θ here is the angle between **E** and ∆**S**. For a closed surface, with the convention stated already, θ is the angle between **E** and the outward normal to the area element. Notice we could look at the expression *E* ∆*S* cosθ in two ways: E (∆*S* cosθ ) i.e., *E* times the
+which, as seen before, is proportional to the number of field lines cutting the area element. The angle θ here is the angle between **E** and ∆**S**. For a closed surface, with the convention stated already, θ is the angle between **E** and the outward normal to the area element. Notice we could look at the expression *E* ∆*S* cosθ in two ways: E (∆*S* cosθ ) i.e., *E* times the projection of area normal to **E**, or *E*<sub>⊥</sub> ∆*S*, i.e., component of **E** along the normal to the area element times the magnitude of the area element. The unit of electric flux is N C<sup>–1</sup> m<sup>2</sup>.
 
-**\*** It will not be proper to say that the number of field lines is equal to *E*∆*S*. The number of field lines is after all, a matter of how many field lines we choose to draw. What is physically significant is the relative number of field lines crossing a given area at different points. projection of area normal to **E**, or *E*<sub>⊥</sub> ∆*S*, i.e., component of **E** along the normal to the area element times the magnitude of the area element. The unit of electric flux is N C<sup>–1</sup> m<sup>2</sup>.
+**\*** It will not be proper to say that the number of field lines is equal to *E*∆*S*. The number of field lines is after all, a matter of how many field lines we choose to draw. What is physically significant is the relative number of field lines crossing a given area at different points.
 
 The basic definition of electric flux given by Eq. (1.11) can be used, in principle, to calculate the total flux through any given surface. All we have to do is to divide the surface into small area elements, calculate the flux at each element and add them up. Thus, the total flux φ through a surface *S* is
 
@@ -671,17 +677,17 @@ $$
 \mathbf{E}_{-q} = -\dfrac{q}{4\pi\varepsilon_0(r+a)^2}\hat{\mathbf{p}} \tag{1.13}
 $$
 
-where ˆ**p** is the unit vector along the dipole axis (from –*q* to *q*). Also
+where $\hat{\mathbf{p}}$ is the unit vector along the dipole axis (from –*q* to *q*). Also
 
 $$
 \mathbf{E}_{+q} = \dfrac{q}{4\pi\varepsilon_0(r-a)^2}\hat{\mathbf{p}} \tag{1.13}
 $$
 
-![FIGURE 1.20 Electric field of a dipole at (a) a point on the axis, (b) a point on the equatorial plane of the dipole. p is the dipole moment vector of magnitude p = q × 2a and directed from –q to q.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p028_fig01-50428cbb_13112026.png)
+The total field at P is
+
+![FIGURE 1.20 Electric field of a dipole at (a) a point on the axis, (b) a point on the equatorial plane of the dipole. p is the dipole moment vector of magnitude p = q × 2a and directed from –q to q.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p028_fig01-8b3bf98e_07122026_adbadd24.png)
 
 **FIGURE 1.20** Electric field of a dipole at (a) a point on the axis, (b) a point on the equatorial plane of the dipole. **p** is the dipole moment vector of magnitude *p* = *q* × 2*a* and directed from –*q* to *q*.
-
-The total field at P is
 
 $$
 \mathbf{E} = \mathbf{E}_{+q} + \mathbf{E}_{-q} = \dfrac{q}{4\pi\varepsilon_0}\left[\dfrac{1}{(r-a)^2} - \dfrac{1}{(r+a)^2}\right]\hat{\mathbf{p}} \\ = \dfrac{q}{4\pi\varepsilon_0}\ \dfrac{4ar}{(r^2-a^2)^2}\ \hat{\mathbf{p}} \tag{1.14}
@@ -707,7 +713,7 @@ $$
 
 and are equal.
 
-The directions of **E**<sub>+</sub>*<sub>q</sub>* and **E**<sub>–</sub>*<sub>q</sub>* are as shown in Fig. 1.20(b). Clearly, the components normal to the dipole axis cancel away. The components along the dipole axis add up. The total electric field is opposite to ˆ**p**. We have
+The directions of **E**<sub>+</sub>*<sub>q</sub>* and **E**<sub>–</sub>*<sub>q</sub>* are as shown in Fig. 1.20(b). Clearly, the components normal to the dipole axis cancel away. The components along the dipole axis add up. The total electric field is opposite to $\hat{\mathbf{p}}$. We have
 
 $$
 \begin{aligned}
@@ -752,15 +758,15 @@ In most molecules, the centres of positive charges and of negative charges***** 
 
 **Example 1.10** Two charges ±10 µC are placed 5.0 mm apart. Determine the electric field at (a) a point P on the axis of the dipole 15 cm away from its centre O on the side of the positive charge, as shown in Fig. 1.21(a), and (b) a point Q, 15 cm away from O on a line passing through O and normal to the axis of the dipole, as shown in Fig. 1.21(b).
 
-![FIGURE 1.21](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch01/p029_fig01-440345f1_14112026.png)
+![FIGURE 1.21](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch01/p029_fig01-ab43e91a_07122026_3b896c05.png)
 
 **FIGURE 1.21**
 
  **Example 1.10**
 
-**\*** Centre of a collection of positive point charges is defined much the same way
+**\*** Centre of a collection of positive point charges is defined much the same way as the centre of mass: $\mathbf{r}_{cm} = \dfrac{\sum_i q_i \mathbf{r}_i}{\sum_i q_i}$ .
 
-as the centre of mass: rcm = (Σi qi ri)/(Σi qi) .
+*i*
 
 **Solution** (a) Field at P due to charge +10 µC
 
@@ -882,9 +888,9 @@ $$
 
 where ∆*Q* is the charge included in the macroscopically small volume element ∆*V* that includes a large number of microscopic charged constituents. The units for ρ are C/m<sup>3</sup>.
 
-The notion of continuous charge distribution is similar to that we adopt for continuous mass distribution in mechanics. When we refer to
+The notion of continuous charge distribution is similar to that we adopt for continuous mass distribution in mechanics. When we refer to the density of a liquid, we are referring to its macroscopic density. We regard it as a continuous fluid and ignore its discrete molecular constitution.
 
-**\*** At the microscopic level, charge distribution is discontinuous, because they are discrete charges separated by intervening space where there is no charge. the density of a liquid, we are referring to its macroscopic density. We regard it as a continuous fluid and ignore its discrete molecular constitution.
+**\*** At the microscopic level, charge distribution is discontinuous, because they are discrete charges separated by intervening space where there is no charge.
 
 The field due to a continuous charge distribution can be obtained in much the same way as for a system of discrete charges, Eq. (1.10). Suppose a continuous charge distribution in space has a charge density ρ. Choose any convenient origin O and let the position vector of any point in the charge distribution be **r**. The charge density ρ may vary from point to point, i.e., it is a function of **r**. Divide the charge distribution into small volume elements of size ∆*V*. The charge in a volume element ∆*V* is ρ∆*V*.
 
@@ -894,13 +900,13 @@ $$
 \Delta \mathbf{E} = \frac{1}{4\pi \varepsilon_0} \frac{\rho \Delta V}{r'^2} \hat{\mathbf{r}}' \tag{1.26}
 $$
 
-where *r*′ is the distance between the charge element and P, and ˆ**r**′ is a unit vector in the direction from the charge element to P. By the superposition principle, the total electric field due to the charge distribution is obtained by summing over electric fields due to different volume elements:
+where *r*′ is the distance between the charge element and P, and $\hat{\mathbf{r}}'$ is a unit vector in the direction from the charge element to P. By the superposition principle, the total electric field due to the charge distribution is obtained by summing over electric fields due to different volume elements:
 
 $$
 \mathbf{E} \cong \frac{1}{4\pi \varepsilon_0} \sum_{all\ \Delta V} \frac{\rho \Delta V}{r'^2} \hat{\mathbf{r}}' \tag{1.27}
 $$
 
-Note that ρ, *r*′, ˆ′**r** all can vary from point to point. In a strict mathematical method, we should let ∆*V*→0 and the sum then becomes an integral; but we omit that discussion here, for simplicity. In short, using Coulomb’s law and the superposition principle, electric field can be determined for any charge distribution, discrete or continuous or part discrete and part continuous.
+Note that ρ, *r*′, $\hat{\mathbf{r}}'$ all can vary from point to point. In a strict mathematical method, we should let ∆*V*→0 and the sum then becomes an integral; but we omit that discussion here, for simplicity. In short, using Coulomb’s law and the superposition principle, electric field can be determined for any charge distribution, discrete or continuous or part discrete and part continuous.
 
 ## 1.14 Gauss’s Law
 
@@ -916,19 +922,21 @@ $$
 \Delta \phi = \mathbf{E} \cdot \Delta \mathbf{S} = \frac{q}{4\pi \varepsilon_0\, r^2} \hat{\mathbf{r}} \cdot \Delta \mathbf{S} \tag{1.28}
 $$
 
-where we have used Coulomb’s law for the electric field due to a single charge *q*. The unit vector ˆ**r** is along the radius vector from the centre to the area element. Now, since the normal to a sphere at every point is along the radius vector at that point, the area element ∆**S** and ˆ**r** have the same direction. Therefore,
+where we have used Coulomb’s law for the electric field due to a single charge *q*. The unit vector $\hat{\mathbf{r}}$ is along the radius vector from the centre to the area element. Now, since the normal to a sphere at every point is along the radius vector at that point, the area element ∆**S** and $\hat{\mathbf{r}}$ have the same direction. Therefore,
 
 $$
 \Delta \phi = \frac{q}{4\pi \varepsilon_0\, r^2} \Delta S \tag{1.29}
 $$
 
+enclosing a point charge *q* at its centre.
+
 since the magnitude of a unit vector is 1.
 
 The total flux through the sphere is obtained by adding up flux through all the different area elements:
 
-![FIGURE 1.26 Calculation of the](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p034_fig01-90250c54_13112026.png)
+![FIGURE 1.26 Calculation of the flux of uniform electric field through the surface of a cylinder.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p034_fig01-90250c54_13112026.png)
 
-**FIGURE 1.26** Calculation of the
+**FIGURE 1.26** Calculation of the flux of uniform electric field through the surface of a cylinder.
 
 $$
 \phi = \sum_{all\ \Delta S} \frac{q}{4 \pi \varepsilon_0\ r^2} \Delta S
@@ -972,13 +980,13 @@ The great significance of Gauss’s law Eq. (1.31), is that it is true in genera
 - (v) Gauss’s law is often useful towards a much easier calculation of the electrostatic field *when the system has some symmetry*. This is facilitated by the choice of a suitable Gaussian surface.
 - (vi) Finally, Gauss’s law is based on the inverse square dependence on distance contained in the Coulomb’s law. Any violation of Gauss’s law will indicate departure from the inverse square law.
 
-**Example 1.11** The electric field components in Fig. 1.27 are *E<sub>x</sub>* = α*x*<sup>1/2</sup>, *E<sub>y</sub>* = *E<sub>z</sub>* = 0, in which α = 800 N/C m<sup>1/2</sup>. Calculate (a) the flux through the cube, and (b) the charge within the cube. Assume that *a* = 0.1 m.
+**Example 1.11** The electric field components in Fig. 1.27 are $E_x = \alpha x^{1/2}$, $E_y = E_z = 0$, in which α = 800 N/C $\mathrm{m}^{1/2}$. Calculate (a) the flux through the cube, and (b) the charge within the cube. Assume that *a* = 0.1 m.
 
 ![FIGURE 1.27](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p035_fig01_13112026.png)
 
 **FIGURE 1.27**
 
-**Solution** (a) Since the electric field has only an *x* component, for faces perpendicular to *x* direction, the angle between **E** and ∆**S** is ± π/2. Therefore, the flux φ = **E**.∆**S** is separat*El*y zero for each face of the cube except the two shaded ones. Now the magnitude of the electric field at the left face is EL = α*x*<sup>1/2</sup> = α*a*<sup>1/2</sup> (*x* = *a* at the left face). The magnitude of electric field at the right face is *Er* = α *x*<sup>1/2</sup> = α (2*a*)<sup>1/2</sup> (*x* = 2*a* at the right face). The corresponding fluxes are
+**Solution** (a) Since the electric field has only an *x* component, for faces perpendicular to *x* direction, the angle between **E** and ∆**S** is ± π/2. Therefore, the flux φ = **E**.∆**S** is separately zero for each face of the cube except the two shaded ones. Now the magnitude of the electric field at the left face is $E_L = \alpha x^{1/2} = \alpha a^{1/2}$ (x = a at the left face). The magnitude of electric field at the right face is $E_R = \alpha x^{1/2} = \alpha (2a)^{1/2}$ (x = 2a at the right face). The corresponding fluxes are
 
  **Example 1.11**
 
@@ -996,7 +1004,7 @@ $$
 
 - (b) We can use Gauss’s law to find the total charge *q* inside the cube. We have φ *= q/*ε<sub>0</sub> or *q =* φε<sub>0</sub>. Therefore, *q* = 1.05 × 8.854 × 10<sup>–12</sup> C = 9.27 × 10<sup>–12</sup> C.
 
-**Example 1.12** An electric field is uniform, and in the positive *x* direction for positive *x*, and uniform with the same magnitude but in the negative *x* direction for negative *x*. It is given that **E** = 200 ˆ**i** N/C for *x* > 0 and **E** = –200 ˆ**i** N/C for *x* < 0. A right circular cylinder of length 20 cm and radius 5 cm has its centre at the origin and its axis along the *x-*axis so that one face is at *x* = +10 cm and the other is at *x* = –10 cm (Fig. 1.28). (a) What is the net outward flux through each flat face? (b) What is the flux through the side of the cylinder? (c) What is the net outward flux through the cylinder? (d) What is the net charge inside the cylinder?
+**Example 1.12** An electric field is uniform, and in the positive *x* direction for positive *x*, and uniform with the same magnitude but in the negative *x* direction for negative *x*. It is given that **E** = 200 $\hat{\mathbf{i}}$ N/C for *x* > 0 and **E** = –200 $\hat{\mathbf{i}}$ N/C for *x* < 0. A right circular cylinder of length 20 cm and radius 5 cm has its centre at the origin and its axis along the *x-*axis so that one face is at *x* = +10 cm and the other is at *x* = –10 cm (Fig. 1.28). (a) What is the net outward flux through each flat face? (b) What is the flux through the side of the cylinder? (c) What is the net outward flux through the cylinder? (d) What is the net charge inside the cylinder?
 
 - **Solution**
 - (a) We can see from the figure that on the left face **E** and ∆**S** are parallel. Therefore, the outward flux is
@@ -1049,9 +1057,9 @@ $$
 \mathbf{E} = \frac{\lambda}{2\pi\varepsilon_0 r}\ \hat{\mathbf{n}} \tag{1.32}
 $$
 
-where ˆ**n** is the radial unit vector in the plane normal to the wire passing through the point. **E** is directed outward if λ is positive and inward if λ is negative.
+where $\hat{\mathbf{n}}$ is the radial unit vector in the plane normal to the wire passing through the point. **E** is directed outward if λ is positive and inward if λ is negative.
 
-Note that when we write a vector **A** as a scalar multiplied by a unit vector, i.e., as **A** = *A* ˆ**a** , the scalar *A* is an algebraic number. It can be negative or positive. The direction of **A** will be the same as that of the unit vector ˆ**a** if *A* > 0 and opposite to ˆ**a** if *A* < 0. When we want to restrict to non-negative values, we use the symbol **A** and call it the modulus of **A**. Thus, 0 ≥ **A** .
+Note that when we write a vector **A** as a scalar multiplied by a unit vector, i.e., as **A** = *A* $\hat{\mathbf{a}}$ , the scalar *A* is an algebraic number. It can be negative or positive. The direction of **A** will be the same as that of the unit vector $\hat{\mathbf{a}}$ if *A* > 0 and opposite to $\hat{\mathbf{a}}$ if *A* < 0. When we want to restrict to non-negative values, we use the symbol |**A**| and call it the modulus of **A**. Thus, |**A**| ≥ 0.
 
 Also note that though only the charge enclosed by the surface (λ*l*) was included above, the electric field **E** is due to the charge on the entire wire. Further, the assumption that the wire is infinitely long is crucial. Without this assumption, we cannot take **E** to be normal to the curved part of the cylindrical Gaussian surface. However, Eq. (1.32) is approximately true for electric field around the central portions of a long wire, where the end effects may be ignored.
 
@@ -1071,7 +1079,7 @@ $$
 \mathbf{E} = \frac{\sigma}{2\varepsilon_0}\hat{\mathbf{n}} \tag{1.33}
 $$
 
-where ˆ**n** is a unit vector normal to the plane and going away from it.
+where $\hat{\mathbf{n}}$ is a unit vector normal to the plane and going away from it.
 
 **E** is directed away from the plate if σ is positive and toward the plate if σ is negative. Note that the above application of the Gauss’ law has brought out an additional fact: *E* is independent of *x* also.
 
@@ -1095,7 +1103,7 @@ $$
 \text{Or,}\quad E = \frac{\sigma\,R^2}{\varepsilon_0\,r^2} = \frac{q}{4\,\pi\,\varepsilon_0\,r^2}
 $$
 
-where *q* = 4 π *R*2 σ is the total charge on the spherical shell. Vectorially,
+where *q* = 4 π *R*² σ is the total charge on the spherical shell. Vectorially,
 
 $$
 \mathbf{E} = \frac{q}{4\pi\varepsilon_0 r^2} \hat{\mathbf{r}} \tag{1.34}
@@ -1103,9 +1111,7 @@ $$
 
 The electric field is directed outward if *q* > 0 and inward if *q* < 0. This, however, is exactly the field produced by a charge *q* placed at the centre O. Thus for points outside the shell, the field due to a uniformly charged shell is as if the entire charge of the shell is concentrated at its centre.
 
-(**ii**) ***Field inside the shell***: In Fig. 1.31(b), the point P is inside the
-
-shell. The Gaussian surface is again a sphere through P centred at O.
+(**ii**) ***Field inside the shell***: In Fig. 1.31(b), the point P is inside the shell. The Gaussian surface is again a sphere through P centred at O.
 
 The flux through the Gaussian surface, calculated as before, is *E* × 4 π *r*². However, in this case, the Gaussian surface encloses no charge. Gauss’s law then gives *E* × 4 π *r*² = 0 i.e., *E* = 0 (*r* < *R* ) (1.35) that is, the field due to a uniformly charged thin shell is zero at all points inside the shell*****. This important result is a direct consequence of Gauss’s law which follows from Coulomb’s law. The experimental verification of this result confirms the 1/*r*² dependence in Coulomb’s law.
 
@@ -1122,17 +1128,21 @@ $$
 $$
 
 $$
-\rho = -\frac{3 Ze}{4 \pi R^{3}}
+\text{or}\qquad \rho = -\frac{3 Ze}{4 \pi R^{3}}
 $$
 
 To find the electric field E(r) at a point P which is a distance r away from the nucleus, we use Gauss’s law. Because of the spherical symmetry of the charge distribution, the magnitude of the electric field E(r) depends only on the radial distance, no matter what the direction of r. Its direction is along (or opposite to) the radius vector r from the origin to the point P. The obvious Gaussian surface is a spherical surface centred at the nucleus. We consider two situations, namely, r < *R* and r > R. (i) r < R : The electric flux φ enclosed by the spherical surface is φ = **E** (**r**) × 4 π *r*² where **E** (**r**) is the magnitude of the electric field at **r**. This is because
 
-**\*** Compare this with a uniform mass shell discussed in Section 8.5 of Class XI Textbook of Physics. the field at any point on the spherical Gaussian surface has the same direction as the normal to the surface there, and has the same magnitude at all points on the surface.
+ **Example 1.13**
+
+**\*** Compare this with a uniform mass shell discussed in Section 8.5 of Class XI Textbook of Physics.
+
+the field at any point on the spherical Gaussian surface has the same direction as the normal to the surface there, and has the same magnitude at all points on the surface.
 
 The charge *q* enclosed by the Gaussian surface is the positive nuclear charge and the negative charge within the sphere of radius *r*,
 
 $$
-q = Ze + \frac{4\pi r^3}{3}\rho
+\text{i.e.,}\quad q = Ze + \frac{4\pi r^3}{3}\rho
 $$
 
 Substituting for the charge density ρ obtained earlier, we have
@@ -1153,7 +1163,15 @@ The electric field is directed radially outward.
 
  **Example 1.13**
 
-On symmetry operations In Physics, we often encounter systems with various symmetries. Consideration of these symmetries helps one arrive at results much faster than otherwise by a straightforward calculation. Consider, for example an infinite uniform sheet of charge (surface charge density σ) along the *y-z* plane. This system is unchanged if (a) translated parallel to the *y-z* plane in any direction, (b) rotated about the *x*-axis through any angle. As the system is unchanged under such symmetry operation, so must its properties be. In particular, in this example, the electric field **E** must be unchanged. Translation symmetry along the *y*-axis shows that the electric field must be the same at a point (0, *y*<sub>1</sub>, 0) as at (0, *y*<sub>2</sub>, 0). Similarly translational symmetry along the *z*-axis shows that the electric field at two point (0, 0, *z*<sub>1</sub>) and (0, 0, *z*<sub>2</sub>) must be the same. By using rotation symmetry around the *x*-axis, we can conclude that **E** must be perpendicular to the *y-z* plane, that is, it must be parallel to the *x*-direction. Try to think of a symmetry now which will tell you that the magnitude of the electric field is a constant, independent of the *x*-coordinate. It thus turns out that the magnitude of the electric field due to a uniformly charged infinite conducting sheet is the same at all points in space. The direction, however, is opposite of each other on either side of the sheet. Compare this with the effort needed to arrive at this result by a direct calculation using Coulomb’s law.
+#### On symmetry operations
+
+In Physics, we often encounter systems with various symmetries. Consideration of these symmetries helps one arrive at results much faster than otherwise by a straightforward calculation. Consider, for example an infinite uniform sheet of charge (surface charge density σ) along the *y-z* plane. This system is unchanged if (a) translated parallel to the *y-z* plane in any direction, (b) rotated about the *x*-axis through any angle. As the system is unchanged under such symmetry operation, so must its properties be. In particular, in this example, the electric field **E** must be unchanged.
+
+Translation symmetry along the *y*-axis shows that the electric field must be the same at a point (0, *y*<sub>1</sub>, 0) as at (0, *y*<sub>2</sub>, 0). Similarly translational symmetry along the *z*-axis shows that the electric field at two point (0, 0, *z*<sub>1</sub>) and (0, 0, *z*<sub>2</sub>) must be the same. By using rotation symmetry around the *x*-axis, we can conclude that **E** must be perpendicular to the *y-z* plane, that is, it must be parallel to the *x*-direction.
+
+Try to think of a symmetry now which will tell you that the magnitude of the electric field is a constant, independent of the *x*-coordinate. It thus turns out that the magnitude of the electric field due to a uniformly charged infinite conducting sheet is the same at all points in space. The direction, however, is opposite of each other on either side of the sheet.
+
+Compare this with the effort needed to arrive at this result by a direct calculation using Coulomb’s law.
 
 ## Summary
 
@@ -1171,9 +1189,13 @@ $$
 \frac{1}{4\pi\varepsilon_0}
 $$
 
-where 21 ˆ**r** is a unit vector in the direction from *q*<sub>1</sub> to *q*<sub>2</sub> and *k* =
+where $\hat{\mathbf{r}}_{21}$ is a unit vector in the direction from *q*<sub>1</sub> to *q*<sub>2</sub> and *k* =
 
-is the constant of proportionality. In SI units, the unit of charge is coulomb. The experimental value of the constant ε<sub>0</sub> is ε0 = 8.854 × 10–12 C2 N–1 m–2 The approximate value of k is k = 9 × 109 N m2 C–2
+is the constant of proportionality. In SI units, the unit of charge is coulomb. The experimental value of the constant ε<sub>0</sub> is ε₀ = 8.854 × 10⁻¹² C² N⁻¹ m⁻² The approximate value of k is k = 9 × 10⁹ N m² C⁻²
+
+ε<sub>0</sub> = 8.854 × 10<sup>–12</sup> C<sup>2</sup> N<sup>–1</sup> m<sup>–2</sup>
+
+*k* = 9 × 10<sup>9</sup> N m<sup>2</sup> C<sup>–2</sup>
 
 6. The ratio of electric force and gravitational force between a proton and an electron is
 
@@ -1184,7 +1206,7 @@ $$
 7. *Superposition Principle*: The principle is based on the property that the forces with which two charges attract or repel each other are not affected by the presence of a third (or more) additional charge(s). For an assembly of charges *q*<sub>1</sub>, *q*<sub>2</sub>, *q*<sub>3</sub>, ..., the force on any charge, say *q*<sub>1</sub>, is
 
    the vector sum of the force on *q*<sub>1</sub> due to *q*<sub>2</sub>, the force on *q*<sub>1</sub> due to *q*<sub>3</sub>, and so on. For each pair, the force is given by the Coulomb’s law for two charges stated earlier.
-8. The electric field **E** at a point due to a charge configuration is the force on a small positive test charge *q* placed at the point divided by the magnitude of the charge. Electric field due to a point charge *q* has a magnitude |*q*|/4πε0*r* <sup>2</sup>; it is radially outwards from *q*, if *q* is positive, and radially inwards if *q* is negative. Like Coulomb force, electric field also satisfies superposition principle.
+8. The electric field **E** at a point due to a charge configuration is the force on a small positive test charge *q* placed at the point divided by the magnitude of the charge. Electric field due to a point charge *q* has a magnitude |*q*|/4πε₀*r*²; it is radially outwards from *q*, if *q* is positive, and radially inwards if *q* is negative. Like Coulomb force, electric field also satisfies superposition principle.
 9. An electric field line is a curve drawn in such a way that the tangent at each point on the curve gives the direction of electric field at that point. The relative closeness of field lines indicates the relative strength of electric field at different points; they crowd near each other in regions of strong electric field and are far apart where the electric field is weak. In regions of constant electric field, the field lines are uniformly spaced parallel straight lines.
 10. Some of the important properties of field lines are: (i) Field lines are continuous curves without any breaks. (ii) Two field lines cannot cross each other. (iii) Electrostatic field lines start at positive charges and end at negative charges —they cannot form closed loops.
 11. An electric dipole is a pair of equal and opposite charges *q* and –*q* separated by some distance 2*a*. Its dipole moment vector **p** has magnitude 2*qa* and is in the direction of the dipole axis from –*q* to *q*.
@@ -1203,9 +1225,9 @@ $$
 The 1/*r*<sup>3</sup> dependence of dipole electric fields should be noted in contrast to the 1/*r* <sup>2</sup> dependence of electric field due to a point charge.
 
 13. In a uniform electric field **E**, a dipole experiences a torque τ given by τ = **p × E** but experiences no net force.
-14. The flux ∆φ of electric field **E** through a small area element ∆**S** is given by ∆φ = **E**.∆**S** The vector area element ∆**S** is ∆**S** = ∆*S* ˆ**n** where ∆*S* is the magnitude of the area element and ˆ**n** is normal to the area element, which can be considered planar for sufficiently small ∆*S*.
+14. The flux ∆φ of electric field **E** through a small area element ∆**S** is given by ∆φ = **E**.∆**S** The vector area element ∆**S** is ∆**S** = ∆*S* $\hat{\mathbf{n}}$ where ∆*S* is the magnitude of the area element and $\hat{\mathbf{n}}$ is normal to the area element, which can be considered planar for sufficiently small ∆*S*.
 
-   For an area element of a closed surface, ˆ**n** is taken to be the direction of *outward* normal, by convention.
+   For an area element of a closed surface, $\hat{\mathbf{n}}$ is taken to be the direction of *outward* normal, by convention.
 15. *Gauss’s law*: The flux of electric field through any closed surface *S* is 1/ε<sub>0</sub> times the total charge enclosed by *S*. The law is especially useful in determining electric field **E**, when the source distribution has simple symmetry:
    (i) *Thin infinitely long straight wire of uniform linear charge density* λ
 
@@ -1213,7 +1235,7 @@ $$
 \mathbf{E} = \frac{\lambda}{2\pi\varepsilon_0\, r}\ \hat{\mathbf{n}}
 $$
 
-where *r* is the perpendicular distance of the point from the wire and ˆ**n** is the radial unit vector in the plane normal to the wire passing through the point.
+where *r* is the perpendicular distance of the point from the wire and $\hat{\mathbf{n}}$ is the radial unit vector in the plane normal to the wire passing through the point.
 
 *(ii) Infinite thin plane sheet of uniform surface charge density* σ
 
@@ -1221,7 +1243,7 @@ $$
 \mathbf{E} = \frac{\sigma}{2\,\varepsilon_0}\ \hat{\mathbf{n}}
 $$
 
-where ˆ**n** is a unit vector normal to the plane, outward on either side.
+where $\hat{\mathbf{n}}$ is a unit vector normal to the plane, outward on either side.
 
 (iii) *Thin spherical shell of uniform surface charge density* σ
 
@@ -1244,49 +1266,41 @@ The electric field outside the shell is as though the total charge is concentrat
 | surface | σ | [L⁻² TA] | C m⁻² | Charge/area |
 | volume | ρ | [L⁻³ TA] | C m⁻³ | Charge/volume |
 
-POINTS TO PONDER 1. You might wonder why the protons, all carrying positive charges, are compactly residing inside the nucleus. Why do they not fly away? You will learn that there is a third kind of a fundamental force, called the strong force which holds them together. The range of distance where this force is effective is, however, very small ~10<sup>-14</sup> m. This is precisely the size of the nucleus. Also the electrons are not allowed to sit on top of the protons, i.e. inside the nucleus, due to the laws of quantum mechanics. This gives the atoms their structure as they exist in nature. 2. Coulomb force and gravitational force follow the same inverse-square law. But gravitational force has only one sign (always attractive), while Coulomb force can be of both signs (attractive and repulsive), allowing possibility of cancellation of electric forces. This is how gravity, despite being a much weaker force, can be a dominating and more pervasive force in nature. 3. The constant of proportionality *k* in Coulomb’s law is a matter of choice if the unit of charge is to be defined using Coulomb’s law. In SI units, however, what is defined is the unit of current (A) via its magnetic effect (Ampere’s law) and the unit of charge (coulomb) is simply defined by (1C = 1 A s). In this case, the value of *k* is no longer arbitrary; it is approximately 9 × 10<sup>9</sup> N m<sup>2</sup> C<sup>–2</sup>. 4. The rather large value of *k*, i.e., the large size of the unit of charge (1C) from the point of view of electric effects arises because (as mentioned in point 3 already) the unit of charge is defined in terms of magnetic forces (forces on current–carrying wires) which are generally much weaker than the electric forces. Thus while 1 ampere is a unit of reasonable size for magnetic effects, 1 C = 1 A s, is too big a unit for electric effects. 5. The additive property of charge is not an ‘obvious’ property. It is related to the fact that electric charge has no direction associated with it; charge is a scalar. 6. Charge is not only a scalar (or invariant) under rotation; it is also invariant for frames of reference in relative motion. This is not always true for every scalar. For example, kinetic energy is a scalar under rotation, but is not invariant for frames of reference in relative motion. 7. Conservation of total charge of an isolated system is a property independent of the scalar nature of charge noted in point 6. Conservation refers to invariance in time in a given frame of reference. A quantity may be scalar but not conserved (like kinetic energy in an inelastic collision). On the other hand, one can have conserved vector quantity (e.g., angular momentum of an isolated system). 8. Quantisation of electric charge is a basic (unexplained) law of nature; interestingly, there is no analogous law on quantisation of mass. 9. Superposition principle should not be regarded as ‘obvious’, or equated with the law of addition of vectors. It says two things: force on one charge due to another charge is unaffected by the presence of other charges, and there are no additional three-body, four-body, etc., forces which arise only when there are more than two charges. 10. The electric field due to a discrete charge configuration is not defined at the locations of the discrete charges. For continuous volume charge distribution, it is defined at any point in the distribution. For a surface charge distribution, electric field is discontinuous across the surface.
+### POINTS TO PONDER
+
+1. You might wonder why the protons, all carrying positive charges, are compactly residing inside the nucleus. Why do they not fly away? You will learn that there is a third kind of a fundamental force, called the strong force which holds them together. The range of distance where this force is effective is, however, very small ~10<sup>-14</sup> m. This is precisely the size of the nucleus. Also the electrons are not allowed to sit on top of the protons, i.e. inside the nucleus, due to the laws of quantum mechanics. This gives the atoms their structure as they exist in nature.
+2. Coulomb force and gravitational force follow the same inverse-square law. But gravitational force has only one sign (always attractive), while Coulomb force can be of both signs (attractive and repulsive), allowing possibility of cancellation of electric forces. This is how gravity, despite being a much weaker force, can be a dominating and more pervasive force in nature.
+3. The constant of proportionality *k* in Coulomb’s law is a matter of choice if the unit of charge is to be defined using Coulomb’s law. In SI units, however, what is defined is the unit of current (A) via its magnetic effect (Ampere’s law) and the unit of charge (coulomb) is simply defined by (1C = 1 A s). In this case, the value of *k* is no longer arbitrary; it is approximately 9 × 10<sup>9</sup> N m<sup>2</sup> C<sup>–2</sup>.
+4. The rather large value of *k*, i.e., the large size of the unit of charge (1C) from the point of view of electric effects arises because (as mentioned in point 3 already) the unit of charge is defined in terms of magnetic forces (forces on current–carrying wires) which are generally much weaker than the electric forces. Thus while 1 ampere is a unit of reasonable size for magnetic effects, 1 C = 1 A s, is too big a unit for electric effects.
+5. The additive property of charge is not an ‘obvious’ property. It is related to the fact that electric charge has no direction associated with it; charge is a scalar.
+6. Charge is not only a scalar (or invariant) under rotation; it is also invariant for frames of reference in relative motion. This is not always true for every scalar. For example, kinetic energy is a scalar under rotation, but is not invariant for frames of reference in relative motion.
+7. Conservation of total charge of an isolated system is a property independent of the scalar nature of charge noted in point 6. Conservation refers to invariance in time in a given frame of reference. A quantity may be scalar but not conserved (like kinetic energy in an inelastic collision). On the other hand, one can have conserved vector quantity (e.g., angular momentum of an isolated system).
+8. Quantisation of electric charge is a basic (unexplained) law of nature; interestingly, there is no analogous law on quantisation of mass.
+9. Superposition principle should not be regarded as ‘obvious’, or equated with the law of addition of vectors. It says two things: force on one charge due to another charge is unaffected by the presence of other charges, and there are no additional three-body, four-body, etc., forces which arise only when there are more than two charges.
+10. The electric field due to a discrete charge configuration is not defined at the locations of the discrete charges. For continuous volume charge distribution, it is defined at any point in the distribution. For a surface charge distribution, electric field is discontinuous across the surface.
 
 11. The electric field due to a charge configuration with total charge zero is not zero; but for distances large compared to the size of the configuration, its field falls off faster than 1/*r* <sup>2</sup>, typical of field due to a single charge. An electric dipole is the simplest example of this fact.
 
 ## Exercises
 
-**1.1** What is the force between two small charged spheres having charges of 2 × 10<sup>–7</sup>C and 3 × 10<sup>–7</sup>C placed 30 cm apart in air?
-
-**1.2** The electrostatic force on a small sphere of charge 0.4 µC due to another small sphere of charge –0.8 µC in air is 0.2 N.
-
-   (a) What is the distance between the two spheres?
-
-   (b) What is the force on the second sphere due to the first?
-
-**1.3** Check that the ratio *ke*<sup>2</sup>/*G m<sub>e</sub>m<sub>p</sub>* is dimensionless. Look up a Table of Physical Constants and determine the value of this ratio. What does the ratio signify?
-
-**1.4** (a) Explain the meaning of the statement ‘electric charge of a body is quantised’.
-(b) Why can one ignore quantisation of electric charge when dealing with macroscopic i.e., large scale charges?
-
-**1.5** When a glass rod is rubbed with a silk cloth, charges appear on both. A similar phenomenon is observed with many other pairs of bodies. Explain how this observation is consistent with the law of conservation of charge.
-
-**1.6** Four point charges *q*<sub>A</sub> = 2 µC, *q*<sub>B</sub> = –5 µC, *q*<sub>C</sub> = 2 µC, and *q*<sub>D</sub> = –5 µC are located at the corners of a square ABCD of side 10 cm. What is the force on a charge of 1 µC placed at the centre of the square?
-
-**1.7** (a) An electrostatic field line is a continuous curve. That is, a field line cannot have sudden breaks. Why not?
-(b) Explain why two field lines never cross each other at any point?
-
-**1.8** Two point charges qA = 3 µC and qB = –3 µC are located 20 cm apart in vacuum.
-
-   (a) What is the electric field at the midpoint O of the line AB joining the two charges?
-
-   (b) If a negative test charge of magnitude 1.5 × 10–9 C is placed at this point, what is the force experienced by the test charge?
-
-**1.9** A system has two charges *q*<sub>A</sub> = 2.5 × 10<sup>–7</sup> C and *q*<sub>B</sub> = –2.5 × 10<sup>–7</sup> C located at points A: (0, 0, –15 cm) and B: (0,0, +15 cm), respectively. What are the total charge and electric dipole moment of the system?
-
-**1.10** An electric dipole with dipole moment 4 × 10<sup>–9</sup> C m is aligned at 30° with the direction of a uniform electric field of magnitude 5 × 10<sup>4</sup> NC<sup>–1</sup>. Calculate the magnitude of the torque acting on the dipole.
-
-**1.11** A polythene piece rubbed with wool is found to have a negative charge of 3 × 10–7 C.
-
-   (a) Estimate the number of electrons transferred (from which to which?)
-
-   (b) Is there a transfer of mass from wool to polythene?
-
-**1.12** (a) Two insulated charged copper spheres A and B have their centres separated by a distance of 50 cm. What is the mutual force of
+- **1.1** What is the force between two small charged spheres having charges of 2 × 10<sup>–7</sup>C and 3 × 10<sup>–7</sup>C placed 30 cm apart in air?
+- **1.2** The electrostatic force on a small sphere of charge 0.4 µC due to another small sphere of charge –0.8 µC in air is 0.2 N. (a) What is the distance between the two spheres? (b) What is the force on the second sphere due to the first?
+- **1.3** Check that the ratio *ke*<sup>2</sup>/*G m<sub>e</sub>m<sub>p</sub>* is dimensionless. Look up a Table of Physical Constants and determine the value of this ratio. What does the ratio signify?
+- **1.4** (a) Explain the meaning of the statement ‘electric charge of a body is quantised’.
+- (b) Why can one ignore quantisation of electric charge when dealing with macroscopic i.e., large scale charges?
+- **1.5** When a glass rod is rubbed with a silk cloth, charges appear on both. A similar phenomenon is observed with many other pairs of bodies. Explain how this observation is consistent with the law of conservation of charge.
+- **1.6** Four point charges *q*<sub>A</sub> = 2 µC, *q*<sub>B</sub> = –5 µC, *q*<sub>C</sub> = 2 µC, and *q*<sub>D</sub> = –5 µC are located at the corners of a square ABCD of side 10 cm. What is the force on a charge of 1 µC placed at the centre of the square?
+- **1.7** (a) An electrostatic field line is a continuous curve. That is, a field line cannot have sudden breaks. Why not?
+- (b) Explain why two field lines never cross each other at any point?
+- **1.8** Two point charges *q*<sub>A</sub> = 3 µC and *q*<sub>B</sub> = –3 µC are located 20 cm apart in vacuum.
+- (a) What is the electric field at the midpoint O of the line AB joining the two charges?
+- (b) If a negative test charge of magnitude 1.5 × 10<sup>–9</sup> C is placed at this point, what is the force experienced by the test charge?
+- **1.9** A system has two charges *q*<sub>A</sub> = 2.5 × 10<sup>–7</sup> C and *q*<sub>B</sub> = –2.5 × 10<sup>–7</sup> C located at points A: (0, 0, –15 cm) and B: (0,0, +15 cm), respectively. What are the total charge and electric dipole moment of the system?
+- **1.10** An electric dipole with dipole moment 4 × 10<sup>–9</sup> C m is aligned at 30° with the direction of a uniform electric field of magnitude 5 × 10<sup>4</sup> NC<sup>–1</sup>. Calculate the magnitude of the torque acting on the dipole.
+- **1.11** A polythene piece rubbed with wool is found to have a negative charge of 3 × 10<sup>–7</sup> C.
+- (a) Estimate the number of electrons transferred (from which to which?)
+- (b) Is there a transfer of mass from wool to polythene?
+- **1.12** (a) Two insulated charged copper spheres A and B have their centres separated by a distance of 50 cm. What is the mutual force of
 
 - electrostatic repulsion if the charge on each is 6.5 × 10⁻⁷ C? The radii of A and B are negligible compared to the distance of separation.
 - (b) What is the force of repulsion if each sphere is charged double the above amount, and the distance between them is halved? **1.13** Suppose the spheres A and B in Exercise 1.12 have identical sizes. A third sphere of the same size but uncharged is brought in contact with the first, then brought in contact with the second, and finally removed from both. What is the new force of repulsion between A and B? **1.14** Figure 1.33 shows tracks of three charged particles in a uniform electrostatic field. Give the signs of the three charges. Which particle has the highest charge to mass ratio?
@@ -1295,11 +1309,7 @@ POINTS TO PONDER 1. You might wonder why the protons, all carrying positive char
 
 **FIGURE 1.33**
 
-**1.15** Consider a uniform electric field E = 3 × 10³ î N/C.
-
-   (a) What is the flux of this field through a square of 10 cm on a side whose plane is parallel to the yz plane?
-
-   (b) What is the flux through the same square if the normal to its plane makes a 60° angle with the x-axis? 1.16 What is the net flux of the uniform electric field of Exercise 1.15 through a cube of side 20 cm oriented so that its faces are parallel to the coordinate planes? 1.17 Careful measurement of the electric field at the surface of a black box indicates that the net outward flux through the surface of the box is 8.0 × 10³ Nm²/C. (a) What is the net charge inside the box? (b) If the net outward flux through the surface of the box were zero, could you conclude that there were no charges inside the box? Why or Why not? 1.18 A point charge +10 µC is a distance 5 cm directly above the centre of a square of side 10 cm, as shown in Fig. 1.34. What is the magnitude of the electric flux through the square? (Hint: Think of the square as one face of a cube with edge 10 cm.)
+- **1.15** Consider a uniform electric field **E** = 3 × 10³ **î** N/C. (a) What is the flux of this field through a square of 10 cm on a side whose plane is parallel to the *yz* plane? (b) What is the flux through the same square if the normal to its plane makes a 60° angle with the *x*-axis? **1.16** What is the net flux of the uniform electric field of Exercise 1.15 through a cube of side 20 cm oriented so that its faces are parallel to the coordinate planes? **1.17** Careful measurement of the electric field at the surface of a black box indicates that the net outward flux through the surface of the box is 8.0 × 10³ Nm²/C. (a) What is the net charge inside the box? (b) If the net outward flux through the surface of the box were zero, could you conclude that there were no charges inside the box? Why or Why not? **1.18** A point charge +10 µC is a distance 5 cm directly above the centre of a square of side 10 cm, as shown in Fig. 1.34. What is the magnitude of the electric flux through the square? (*Hint*: Think of the square as one face of a cube with edge 10 cm.)
 
 ![FIGURE 1.34](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p047_fig02-b0088832_13112026.png)
 
@@ -1333,9 +1343,8 @@ POINTS TO PONDER 1. You might wonder why the protons, all carrying positive char
 
 ### ADDITIONAL EXERCISES
 
-**1.25** An oil drop of 12 excess electrons is held stationary under a constant electric field of 2.55 × 10<sup>4</sup> NC<sup>–1</sup> (Millikan’s oil drop experiment). The density of the oil is 1.26 g cm<sup>–3</sup>. Estimate the radius of the drop. (*g* = 9.81 m s<sup>–2</sup>; *e* = 1.60 × 10<sup>–19</sup> C).
-
-**1.26** Which among the curves shown in Fig. 1.35 cannot possibly represent electrostatic field lines?
+- **1.25** An oil drop of 12 excess electrons is held stationary under a constant electric field of 2.55 × 10<sup>4</sup> NC<sup>–1</sup> (Millikan’s oil drop experiment). The density of the oil is 1.26 g cm<sup>–3</sup>. Estimate the radius of the drop. (*g* = 9.81 m s<sup>–2</sup>; *e* = 1.60 × 10<sup>–19</sup> C).
+- **1.26** Which among the curves shown in Fig. 1.35 cannot possibly represent electrostatic field lines?
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p048_fig01_13112026.png)
 
@@ -1343,19 +1352,16 @@ POINTS TO PONDER 1. You might wonder why the protons, all carrying positive char
 
 **FIGURE 1.35**
 
-**1.27** In a certain region of space, electric field is along the z-direction throughout. The magnitude of electric field is, however, not constant but increases uniformly along the positive z-direction, at the rate of 10<sup>5</sup> NC<sup>–1</sup> per metre. What are the force and torque experienced by a system having a total dipole moment equal to 10<sup>–7</sup> Cm in the negative *z*-direction ?
-
-**1.28** (a) A conductor A with a cavity as shown in Fig. 1.36(a) is given a charge *Q*. Show that the entire charge must appear on the outer surface of the conductor. (b) Another conductor B with charge *q* is inserted into the cavity keeping B insulated from A. Show that the total charge on the outside surface of A is *Q* + *q* [Fig. 1.36(b)]. (c) A sensitive instrument is to be shielded from the strong electrostatic fields in its environment. Suggest a possible way.
+- **1.27** In a certain region of space, electric field is along the z-direction throughout. The magnitude of electric field is, however, not constant but increases uniformly along the positive z-direction, at the rate of 10<sup>5</sup> NC<sup>–1</sup> per metre. What are the force and torque experienced by a system having a total dipole moment equal to 10<sup>–7</sup> Cm in the negative *z*-direction ?
+- **1.28** (a) A conductor A with a cavity as shown in Fig. 1.36(a) is given a charge *Q*. Show that the entire charge must appear on the outer surface of the conductor. (b) Another conductor B with charge *q* is inserted into the cavity keeping B insulated from A. Show that the total charge on the outside surface of A is *Q* + *q* [Fig. 1.36(b)]. (c) A sensitive instrument is to be shielded from the strong electrostatic fields in its environment. Suggest a possible way.
 
 ![FIGURE 1.36](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch01/p049_fig02-3e8c2b88_13112026.png)
 
 **FIGURE 1.36**
 
-**1.29** A hollow charged conductor has a tiny hole cut into its surface. Show that the electric field in the hole is (σ/2ε<sub>0</sub>) ˆ**n** , where ˆ**n** is the unit vector in the outward normal direction, and σ is the surface charge density near the hole.
-
-**1.30** Obtain the formula for the electric field due to a long thin wire of uniform linear charge density *E* without using Gauss’s law. [*Hint*: Use Coulomb’s law directly and evaluate the necessary integral.]
-
-**1.31** It is now established that protons and neutrons (which constitute nuclei of ordinary matter) are themselves built out of more elementary units called quarks. A proton and a neutron consist of three quarks each. Two types of quarks, the so called ‘up’ quark (denoted by u) of charge + (2/3) *e*, and the ‘down’ quark (denoted by d) of charge (–1/3) *e*, together with electrons build up ordinary matter. (Quarks of other types have also been found which give rise to different unusual varieties of matter.) Suggest a possible quark composition of a proton and neutron.
+- **1.29** A hollow charged conductor has a tiny hole cut into its surface. Show that the electric field in the hole is (σ/2ε<sub>0</sub>) $\hat{\mathbf{n}}$ , where $\hat{\mathbf{n}}$ is the unit vector in the outward normal direction, and σ is the surface charge density near the hole.
+- **1.30** Obtain the formula for the electric field due to a long thin wire of uniform linear charge density *E* without using Gauss’s law. [*Hint*: Use Coulomb’s law directly and evaluate the necessary integral.]
+- **1.31** It is now established that protons and neutrons (which constitute nuclei of ordinary matter) are themselves built out of more elementary units called quarks. A proton and a neutron consist of three quarks each. Two types of quarks, the so called ‘up’ quark (denoted by u) of charge + (2/3) *e*, and the ‘down’ quark (denoted by d) of charge (–1/3) *e*, together with electrons build up ordinary matter. (Quarks of other types have also been found which give rise to different unusual varieties of matter.) Suggest a possible quark composition of a proton and neutron.
 
 **1.32** (a) Consider an arbitrary electrostatic field configuration. A small test charge is placed at a null point (i.e., where **E** = 0) of the configuration. Show that the equilibrium of the test charge is necessarily unstable.
 (b) Verify this result for the simple configuration of two charges of the same magnitude and sign placed a certain distance apart.

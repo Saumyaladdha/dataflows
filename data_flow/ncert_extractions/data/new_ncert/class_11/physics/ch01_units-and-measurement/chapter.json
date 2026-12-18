@@ -468,24 +468,28 @@
     {
      "kind": "qr code",
      "z": 524,
-     "file": "figures/i001_qr.png",
+     "file": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/i001_qr-e69d88cb_07122026_fd62d3fd.png",
      "bbox": [
       0.7191,
       0.0622,
       0.8484,
       0.1714
-     ]
+     ],
+     "sha256": "e69d88cb110fb667fd8939f152d9c5275a3fda60f69579279a8d73b908eb7a92",
+     "url": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/i001_qr-e69d88cb_07122026_fd62d3fd.png"
     },
     {
      "kind": "opener art",
      "z": null,
-     "file": "figures/i001_fig01.png",
+     "file": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/i001_fig01_07122026_9d9b4b13.png",
      "bbox": [
       0.7192,
       0.0621,
       0.8484,
       0.1714
-     ]
+     ],
+     "sha256": "fbee29836703bae553b2d60913a8b2b68097c99ce5428138a9f85397fe947b4d",
+     "url": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/i001_fig01_07122026_9d9b4b13.png"
     }
    ],
    "belongs": "chapter",
@@ -3399,7 +3403,7 @@
       0.8366,
       0.2957
      ],
-     "image_drawn": "figures/PHY11L-ch01-fig01.svg",
+     "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/PHY11L-ch01-fig01_07122026_3aaa37a0.svg",
      "image_drawn_spec": "steps/FIGP/out/PHY11L-ch01-fig01.runA.json",
      "image_drawn_layout": "booklet",
      "image_ground": "#ffffff",
@@ -3470,7 +3474,8 @@
      "agent_subtopic_n": 2,
      "agent_subtopic_name": "Systems of units (CGS, FPS, MKS) and the International System of Units (SI)",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/29102026/ncert/2024-25/PHY11L/ch01/p002_fig01_29102026.png",
-     "image_sha256": "444a23360767b2c7981b67397d0ce7dceb802668640af8eb2720c66cda987a27"
+     "image_sha256": "444a23360767b2c7981b67397d0ce7dceb802668640af8eb2720c66cda987a27",
+     "image_drawn_sha256": "35875599690485fcc92503663e6abddb25be4ee52c132ae6d3c3bf83d98a6177"
     },
     {
      "kind": "para",
@@ -3817,7 +3822,6 @@
      "line_count": 1,
      "path": "004.007",
      "belongs": "chapter",
-     "image_local": "figures/p002_table02.png",
      "image_bbox": [
       0.1607,
       0.3313,
@@ -3841,7 +3845,9 @@
      ],
      "passage_id": "PHY11L-CH01-P07",
      "agent_subtopic_n": 3,
-     "agent_subtopic_name": "SI base quantities and units; plane angle and solid angle"
+     "agent_subtopic_name": "SI base quantities and units; plane angle and solid angle",
+     "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/p002_table02-0f069229_07122026_f3d4321e.png",
+     "image_sha256": "0f069229c77e1eeadc82cb100d1170c922a0c1e2b24a308f92590e2873ae3634"
     },
     {
      "kind": "table",
@@ -3929,7 +3935,6 @@
      "a2_block_n": 6,
      "path": "004.008",
      "belongs": "chapter",
-     "image_local": "figures/p002_table03.png",
      "image_bbox": [
       0.1608,
       0.3588,
@@ -3946,7 +3951,9 @@
      ],
      "table_text": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency ∆νcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 × 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and ∆νcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ∆νcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 × 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.",
      "body": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency ∆νcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 × 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and ∆νcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ∆νcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 × 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.",
-     "body_md": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency ∆νcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 × 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and ∆νcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ∆νcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 × 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and ∆νcs."
+     "body_md": "Base quantity | Name | Symbol | Definition\nLength | metre | m | The metre, symbol m, is the SI unit of length. It is defined by taking the fixed numerical value of the speed of light in vacuum c to be 299792458 when expressed in the unit m s⁻¹, where the second is defined in terms of the caesium frequency ∆νcs.\nMass | kilogram | kg | The kilogram, symbol kg, is the SI unit of mass. It is defined by taking the fixed numerical value of the Planck constant h to be 6.62607015 × 10⁻³⁴ when expressed in the unit J s, which is equal to kg m² s⁻¹, where the metre and the second are defined in terms of c and ∆νcs.\nTime | second | s | The second, symbol s, is the SI unit of time. It is defined by taking the fixed numerical value of the caesium frequency ∆νcs, the unperturbed ground-state hyperfine transition frequency of the caesium-133 atom, to be 9192631770 when expressed in the unit Hz, which is equal to s⁻¹.\nElectric | ampere | A | The ampere, symbol A, is the SI unit of electric current. It is defined by taking the fixed numerical value of the elementary charge e to be 1.602176634 × 10⁻¹⁹ when expressed in the unit C, which is equal to A s, where the second is defined in terms of ∆νcs.\nThermo dynamic Temperature | kelvin | K | The kelvin, symbol K, is the SI unit of thermodynamic temperature. It is defined by taking the fixed numerical value of the Boltzmann constant k to be 1.380649 × 10⁻²³ when expressed in the unit J K⁻¹, which is equal to kg m² s⁻² k⁻¹, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.\nAmount of substance | mole | mol | The mole, symbol mol, is the SI unit of amount of substance. One mole contains exactly 6.02214076 × 10²³ elementary entities. This number is the fixed numerical value of the Avogadro constant, NA, when expressed in the unit mol⁻¹ and is called the Avogadro number. The amount of substance, symbol n, of a system is a measure of the number of specified elementary entities. An elementary entity may be an atom, a molecule, an ion, an electron, any other particle or specified group of particles.\nLuminous intensity | candela | cd | The candela, symbol cd, is the SI unit of luminous intensity in given direction. It is defined by taking the fixed numerical value of the luminous efficacy of monochromatic radiation of frequency 540 × 10¹² Hz, Kcd, to be 683 when expressed in the unit lm W⁻¹, which is equal to cd sr W⁻¹, or cd sr kg⁻¹m⁻²s³, where the kilogram, metre and second are defined in terms of h, c and ∆νcs.",
+     "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/p002_table03_07122026_df692415.png",
+     "image_sha256": "c233ba4df73f8616c1300f2840b8a6df5ab1f9a92d9293db1961f3709d162af3"
     },
     {
      "kind": "para",

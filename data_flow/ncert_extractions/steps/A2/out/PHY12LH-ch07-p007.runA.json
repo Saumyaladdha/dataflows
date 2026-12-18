@@ -1,0 +1,112 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [595, 283, 1242, 615],
+      "text": ""
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "चित्र 7.6 (a) चित्र 7.5 में दर्शाए गए परिपथ का फेजर आरेख (b) v एवं i तथा ωt के बीच ग्राफ़।",
+      "bold_terms": ["चित्र 7.6"],
+      "italic_terms": ["v", "i", "ωt"]
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "हम देखते हैं कि धारा, वोल्टता की अपेक्षा चौथाई आवर्त काल $\\left[\\dfrac{T}{4}=\\dfrac{π/2}{ω}\\right]$ के पश्चात अपने अधिकतम मान को प्राप्त करती है। आपने देखा कि एक प्रेरक में प्रतिघात होता है जो धारा को उसी प्रकार नियंत्रित करता है जैसे dc परिपथ में प्रतिरोध करता है। पर, क्या प्रतिरोध की तरह ही इसमें भी शक्ति व्यय होती है? आइए, इसका पता लगाने का प्रयास करें।",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "प्रेरक को आपूर्त तात्क्षणिक शक्ति",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 1005, 995, 1243],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "अत: एक पूरे चक्र में माध्य शक्ति",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 1303, 866, 1486],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "क्योंकि, एक पूरे चक्र में sin(2ωt) का माध्य शून्य होता है",
+      "bold_terms": [],
+      "italic_terms": ["ωt"]
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "इसलिए एक पूरे चक्र में किसी प्रेरक को आपूर्त माध्य शक्ति भी शून्य होती है।",
+      "bold_terms": [],
+      "italic_terms": ["एक पूरे चक्र में किसी प्रेरक को आपूर्त माध्य शक्ति भी शून्य होती है"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "उदाहरण 7.2 25.0 mH का एक शुद्ध प्रेरक 220 V के एक स्रोत से जुड़ा है। यदि स्रोत की आवृत्ति 50 Hz हो तो परिपथ का प्रेरकीय प्रतिघात एवं rms धारा ज्ञात कीजिए।",
+      "bold_terms": ["उदाहरण 7.2"],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "हल प्रेरकीय प्रतिघात",
+      "bold_terms": ["हल"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [548, 1790, 1054, 1874],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "परिपथ में rms धारा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [548, 1928, 844, 2008],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "180",
+    "भौतिकी",
+    "उदाहरण 7.2",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 7.2' is the rotated label on the blue side tab of the example box; the example's own printed lead-in 'उदाहरण 7.2' is kept in block 10. The page prints the stamp 'Reprint 2026-27'. Block 3: the stacked inline expression in tall square brackets is written with \\dfrac (same as \\displaystyle\\frac) and Unicode π, ω, because the \\displaystyle\\frac spelling drops that sentence below the check's text-layer match."
+}

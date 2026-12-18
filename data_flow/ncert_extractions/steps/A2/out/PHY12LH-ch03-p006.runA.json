@@ -1,0 +1,128 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "$\\mathbf{v}_i$ का औसत शून्य है [समीकरण (3.14)] क्योंकि संघट्ट के तुरंत बाद एक इलेक्ट्रॉन के वेग की दिशा पूर्णतया यादृच्छिक होती है। इलेक्ट्रॉनों के संघट्ट नियमित काल-अंतरालों पर न होकर यादृच्छिक समय में होते हैं। यदि लगातार (क्रमिक) संघट्टों के बीच औसत समय को हम लोग τ से निर्दिष्ट करें तो किसी दिए गए समय में कुछ इलेक्ट्रॉन τ से ज्यादा और कुछ τ से कम समय व्यतीत किए होंगे। दूसरे शब्दों में, जैसे-जैसे हम i = 1, 2 ..... N विभिन्न मान देते हैं तो हमें समीकरण (3.16) के अनुसार समय tᵢ के मान कुछ के लिए τ से ज्यादा होंगे तथा कुछ के लिए τ से कम होंगे। तब tᵢ का औसत मान τ होगा (जिसे विश्रांति काल कहते हैं)। इस प्रकार किसी दिए समय t पर N इलेक्ट्रॉनों के लिए समीकरण (3.16) का औसत लेने पर हमें औसत वेग $\\mathbf{v}_d$ प्राप्त होता है",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["i", "N", "tᵢ", "विश्रांति काल", "t"]
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [750, 648, 1455, 825],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [128, 718, 665, 922],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure_caption",
+      "text": "चित्र 3.4 धात्विक चालक में विद्युत धारा। धातु में धारा घनत्व का परिमाण एकांक क्षेत्रफल तथा $\\mathbf{v}_d$ ऊँचाई के बेलन में अंतर्विष्ट आवेश के परिमाण के बराबर है।",
+      "bold_terms": ["चित्र 3.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "यह अंतिम परिणाम आश्चर्यजनक है। यह हमें बताता है कि इलेक्ट्रॉन, यद्यपि त्वरित है, एक औसत वेग से गतिमान है जो समय पर निर्भर नहीं करता है। यह परिघटना अपवाह की है और समीकरण (3.17) का वेग $\\mathbf{v}_d$ अपवाह वेग कहलाता है।",
+      "bold_terms": [],
+      "italic_terms": ["अपवाह वेग"]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "अपवाह के कारण, विद्युत क्षेत्र E के लंबवत किसी क्षेत्र से होकर आवेशों का नेट परिवहन होगा। चालक के अंदर एक समतलीय क्षेत्र पर विचार करें जो कि E के समांतर क्षेत्र पर अभिलंब है (चित्र 3.4)। तब अपवाह के कारण, अत्यणु समय ∆t में, क्षेत्र की बायीं ओर के सभी इलेक्ट्रॉन |$\\mathbf{v}_d$|∆t दूरी पार कर लिए होंगे। यदि चालक में प्रति एकांक आयतन मुक्त इलेक्ट्रॉनों की संख्या n है तो n ∆t|$\\mathbf{v}_d$|A ऐसे इलेक्ट्रॉन होंगे। चूँकि प्रत्येक इलेक्ट्रॉन आवेश –e वहन करता है, ∆t समय में क्षेत्र A की दायीं ओर परिवहित कुल आवेश –ne A|$\\mathbf{v}_d$|∆t है। E बायीं ओर निर्दिष्ट है, अत: इस क्षेत्र से होकर E के अनुदिश परिवहित कुल आवेश इसके ऋणात्मक होगा। परिभाषानुसार [समीकरण (3.2)] क्षेत्र A को समय ∆t में पार करने वाले आवेश I ∆t होंगे, यहाँ I धारा का परिमाण है। अत:",
+      "bold_terms": [],
+      "italic_terms": ["t", "n", "A", "e", "ne", "I"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [500, 1410, 1455, 1458],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "|$\\mathbf{v}_d$| के मान को समीकरण (3.17) से प्रतिस्थापित करने पर",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [500, 1518, 1455, 1602],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "परिभाषानुसार, धारा घनत्व के परिमाण |j| से I संबंधित है",
+      "bold_terms": [],
+      "italic_terms": ["I"]
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 1650, 1455, 1688],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "अत: समीकरण (3.19) तथा (3.20) से,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [500, 1730, 1455, 1806],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "सदिश j, E के समांतर है, इसलिए हम समीकरण (3.21) को सदिश रूप में लिख सकते हैं",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [500, 1844, 1455, 1920],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "अगर हम चालकता σ का तादात्म्य स्थापित करें",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [500, 1966, 645, 2044],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": ["भौतिकी", "84", "Reprint 2026-27"],
+  "note": "previous_page_last_block is null; the first line is set flush left while this page's new paragraphs beside the figure are indented, so it is read as a paragraph carried over from the previous page. The page ends on an unnumbered displayed equation inside an unfinished 'अगर ... करें' sentence. The footer stamp printed is 'Reprint 2026-27'. The watermark was ignored."
+}

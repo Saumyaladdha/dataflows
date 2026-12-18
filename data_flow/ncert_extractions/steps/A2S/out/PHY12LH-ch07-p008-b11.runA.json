@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "i = \\frac{\\mathrm{d}}{\\mathrm{d}t}\\left(v_m C \\sin \\omega t\\right) = \\omega C v_m \\cos(\\omega t)",
+  "number": "",
+  "note": "No equation number printed. The target box also reaches down over the next line of running text, 'संबंध, cos(ωt) = sin(ωt + π/2), का उपयोग करने से हम पाते हैं'; its inline formula \\cos(\\omega t) = \\sin\\left(\\omega t + \\frac{\\pi}{2}\\right) is part of that prose sentence, not of this display equation, so it is left out of latex."
+}

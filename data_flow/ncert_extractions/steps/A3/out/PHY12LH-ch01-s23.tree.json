@@ -1,0 +1,15 @@
+{
+  "passages": [
+    [1, 2, 4, 5, 6, 7, 8],
+    [3],
+    [9, 11, 12, 13, 14, 15],
+    [10],
+    [16, 17, 18, 19],
+    [20, 21, 22, 23, 24],
+    [25, 26, 27],
+    [28, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+    [29],
+    [46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58]
+  ],
+  "note": "Blocks 26 and 27 are one list split mid-sentence by a page break, so they are kept together. Block 55 is marked as a figure, but its text joins the caption label of figure 1.25 with the start of part (d) of the solution of example 1.11, which continues in blocks 57 and 58; it is kept inside the example so the sentence is not cut. Blocks 39, 43 and 56 are repeated example side labels and stay with their example."
+}

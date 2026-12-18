@@ -1,0 +1,88 @@
+{
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "Physics",
+  "380",
+  "2022-23"
+ ],
+ "note": "retry2: written from the page's PDF text lines (no A2 read existed for this page).",
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "text": "A special case of total transmission"
+  },
+  {
+   "n": 2,
+   "kind": "box",
+   "bold_terms": [],
+   "italic_terms": [
+    "Is it possible that under some conditions a monochromatic beam of light incident on a surface (which is normally reflective) gets completely transmitted with no reflection?",
+    "yes"
+   ],
+   "text": "When light is incident on an interface of two media, it is observed that some part of it gets reflected and some part gets transmitted. Consider a related question: Is it possible that under some conditions a monochromatic beam of light incident on a surface (which is normally reflective) gets completely transmitted with no reflection? To your surprise, the answer is yes."
+  },
+  {
+   "n": 3,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    553,
+    589,
+    1119,
+    814
+   ]
+  },
+  {
+   "n": 4,
+   "kind": "box",
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "Let us try a simple experiment and check what happens. Arrange a laser, a good polariser, a prism and screen as shown in the figure here."
+  },
+  {
+   "n": 5,
+   "kind": "box",
+   "bold_terms": [],
+   "italic_terms": [],
+   "text": "Let the light emitted by the laser source pass through the polariser and be incident on the surface of the prism at the Brewster’s angle of incidence $i_B$. Now rotate the polariser carefully and you will observe that for a specific alignment of the polariser, the light incident on the prism is completely transmitted and no light is reflected from the surface of the prism. The reflected spot will completely vanish."
+  },
+  {
+   "n": 6,
+   "kind": "heading",
+   "text": "10.7.2  Polarisation by reflection"
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "bold_terms": [],
+   "italic_terms": [
+    "refracted wave",
+    "reflected"
+   ],
+   "text": "Figure 10.23(b) shows light reflected from a transparent medium, say, water. As before, the dots and arrows indicate that both polarisations are present in the incident and refracted waves. We have drawn a situation in which the reflected wave travels at right angles to the refracted wave. The oscillating electrons in the water produce the reflected wave. These move in the two directions transverse to the radiation from wave in the medium, i.e., the refracted wave. The arrows are parallel to the direction of the reflected wave. Motion in this direction does not contribute to the reflected wave. As the figure shows, the reflected light is therefore linearly polarised perpendicular to the plane of the figure (represented by dots). This can be checked by looking at the reflected light through an analyser. The transmitted intensity will be zero when the axis of the analyser is in the plane of the figure, i.e., the plane of incidence."
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "bold_terms": [],
+   "italic_terms": [
+    "Brewster’s angle"
+   ],
+   "text": "When unpolarised light is incident on the boundary between two transparent media, the reflected light is polarised with its electric vector perpendicular to the plane of incidence when the refracted and reflected rays make a right angle with each other. Thus we have seen that when reflected wave is perpendicular to the refracted wave, the reflected wave is a totally polarised wave. The angle of incidence in this case is called Brewster’s angle and is denoted by $i_B$. We can see that $i_B$ is related to the refractive index of the denser medium. Since we have $i_B + r = \\pi/2$, we get from Snell’s law"
+  },
+  {
+   "n": 9,
+   "kind": "equation",
+   "needs_special": true,
+   "continues_on_next": true,
+   "bbox": [
+    544,
+    1981,
+    911,
+    2072
+   ]
+  }
+ ]
+}

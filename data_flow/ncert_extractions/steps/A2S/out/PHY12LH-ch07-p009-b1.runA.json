@@ -1,0 +1,21 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "V",
+    "v_m sin ωt_1",
+    "I",
+    "ωt_1",
+    "i_m sin(ωt_1+π/2)",
+    "(a)",
+    "v",
+    "i",
+    "0",
+    "ωt_1",
+    "π",
+    "2π",
+    "ωt",
+    "(b)"
+  ],
+  "note": "The printed caption (चित्र 7.8) sits just below target_box_in_crop, so it is excluded and caption is left empty. The running header above the box and the page text to the right and below are also excluded. Labels are listed part (a) first, then part (b); ωt_1 is printed once in each part. Subscripts are written with an underscore (v_m, i_m, t_1). V and I are printed in bold. The flat list cannot show which labels are axis marks and which name curves or phasors."
+}

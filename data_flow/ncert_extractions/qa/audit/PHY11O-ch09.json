@@ -1,0 +1,64 @@
+{
+ "chapter_id": "PHY11O-ch09",
+ "pages": 15,
+ "book_pages": 15,
+ "counts": {
+  "line_end": 1,
+  "size": 1,
+  "extra": 8,
+  "missing": 3
+ },
+ "by_page": {
+  "p01": {
+   "line_end": [
+    {
+     "book": "M ECHANICAL P ROPERTIES OF S OLIDS",
+     "render": "M echanical P r o p e rt ie s of S olid s",
+     "y": 182
+    }
+   ],
+   "size": [
+    {
+     "book": "M ECHANICAL P ROPERTIES OF S OLIDS",
+     "book_pt": 14.0,
+     "render_pt": 17.4,
+     "y": 182
+    }
+   ],
+   "extra": [
+    "nine"
+   ]
+  },
+  "p09": {
+   "extra": [
+    "common",
+    "materials",
+    "some"
+   ]
+  },
+  "p10": {
+   "missing": [
+    {
+     "book": "2 × stress × strain × volume of the",
+     "y": 98
+    },
+    {
+     "book": "2 × Young’s modulus × strain 2 ×",
+     "y": 666
+    },
+    {
+     "book": "volume of the wire",
+     "y": 692
+    }
+   ]
+  },
+  "p15": {
+   "extra": [
+    "both",
+    "produce",
+    "strains",
+    "stresses"
+   ]
+  }
+ }
+}

@@ -1,0 +1,104 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [205, 300, 790, 630],
+      "text": "",
+      "continues_from_previous": true
+    },
+    {
+      "n": 2,
+      "kind": "figure_caption",
+      "text": "चित्र 1.4",
+      "bold_terms": ["चित्र 1.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "हल मान लीजिए गोले A पर मूल आवेश q तथा गोले B पर मूल आवेश q′ है। दोनों गोलों के केंद्रों के बीच दूरी r पर, प्रत्येक पर लगे स्थिर वैद्युत बल का परिमाण",
+      "bold_terms": ["हल"],
+      "italic_terms": ["q", "q′", "r"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [178, 736, 346, 812],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "यहाँ r की तुलना में गोलों A तथा B के साइज़ नगण्य हैं। जब कोई सर्वसम परंतु अनावेशित गोला C गोले A को स्पर्श करता है तो A तथा C पर आवेश का पुनर्वितरण होता है और सममिति द्वारा प्रत्येक गोले पर आवेश (q/2) होता है। इसी प्रकार, B तथा D के स्पर्श के पश्चात इनमें प्रत्येक पर पुनर्वितरित आवेश (q′/2) होता है। अब यदि A तथा B का पृथकन आधा रह जाए तो प्रत्येक पर स्थिरवैद्युत बल",
+      "bold_terms": [],
+      "italic_terms": ["r", "q", "q′"]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [178, 1034, 666, 1110],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "इस प्रकार B के कारण A पर स्थिरवैद्युत बल अपरिवर्तित रहता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "heading",
+      "text": "1.6 बहुल आवेशों के बीच बल"
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "दो आवेशों के बीच पारस्परिक वैद्युत बल कूलॉम नियम द्वारा प्राप्त होता है। उस स्थिति में किसी आवेश पर आरोपित बल का परिकलन कैसे करें, जहाँ उसके निकट एक आवेश न होकर उसे बहुत से आवेश चारों ओर से घेरे हों? निर्वात में स्थित n स्थिर आवेशों q₁, q₂, q₃, ..., qₙ के निकाय पर विचार कीजिए। q₁ पर q₂, q₃, ..., qₙ के कारण कितना बल लगता है? इसका उत्तर देने के लिए कूलॉम नियम पर्याप्त नहीं है। याद कीजिए, यांत्रिक मूल के बलों का संयोजन सदिशों के संयोजन के समांतर चतुर्भुज नियम द्वारा किया जाता है। क्या यही स्थिरवैद्युत मूल के बलों पर भी लागू होता है?",
+      "bold_terms": [],
+      "italic_terms": ["n", "q₁", "q₂", "q₃", "qₙ"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "प्रयोगों द्वारा यह सत्यापित हो चुका है कि किसी आवेश पर कई अन्य आवेशों के कारण बल उस आवेश पर लगे उन सभी बलों के सदिश योग के बराबर होता है जो इन आवेशों द्वारा इस आवेश पर एक-एक कर लगाया जाता है। किसी एक आवेश द्वारा लगाया गया विशिष्ट बल अन्य आवेशों की उपस्थिति के कारण प्रभावित नहीं होता। इसे अध्यारोपण का सिद्धांत कहते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["किसी आवेश पर कई अन्य आवेशों के कारण बल उस आवेश पर लगे उन सभी बलों के सदिश योग के बराबर होता है जो इन आवेशों द्वारा इस आवेश पर एक-एक कर लगाया जाता है। किसी एक आवेश द्वारा लगाया गया विशिष्ट बल अन्य आवेशों की उपस्थिति के कारण प्रभावित नहीं होता। इसे अध्यारोपण का सिद्धांत कहते हैं"]
+    },
+    {
+      "n": 11,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [930, 1188, 1446, 1906],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "figure_caption",
+      "text": "चित्र 1.5 (a) तीन आवेशों (b) बहुल आवेशों के निकाय।",
+      "bold_terms": ["चित्र 1.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "इस अवधारणा को भलीभाँति समझने के लिए तीन आवेशों q₁, q₂ तथा q₃ के निकाय, जिसे चित्र 1.5(a) में दर्शाया गया है, पर विचार कीजिए। किसी एक आवेश, जैसे q₁ पर अन्य दो आवेशों q₂ तथा q₃ के कारण बल को इनमें से प्रत्येक आवेश के कारण लगे बलों का सदिश संयोजन करके प्राप्त किया जा सकता है। इस प्रकार यदि q₂ के कारण q₁ पर बल को F₁₂ द्वारा",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": ["q₁", "q₂", "q₃"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "वैद्युत आवेश तथा क्षेत्र",
+    "उदाहरण 1.4",
+    "11",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens inside the worked example carried over from the previous page (part (c) of चित्र 1.4, then its हल); previous_page_last_block is null in the input, so the continuation is judged from the image. 'उदाहरण 1.4' is only the vertical side tab of the example box, listed as removed. चित्र 1.5 stands in the right margin beside section 1.6; it is placed before the paragraph that cites it so that the last block is the one that runs on to the next page. F₁₂ in n=13 prints as a bold vector symbol (not listed in bold_terms, per the brief)."
+}

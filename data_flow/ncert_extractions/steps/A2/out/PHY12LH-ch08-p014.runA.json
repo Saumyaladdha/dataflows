@@ -1,0 +1,88 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "(a) चालन धारा का rms मान क्या है?\n(b) क्या चालन धारा विस्थापन धारा के बराबर है?\n(c) प्लेटों के बीच, अक्ष से 3.0 cm की दूरी पर स्थित बिंदु पर B का आयाम ज्ञात कीजिए।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [484, 418, 770, 612],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "चित्र 8.6"
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "8.3 10⁻¹⁰ m तरंगदैर्घ्य की X-किरणों, 6800 Å तरंगदैर्घ्य के प्रकाश, तथा 500 m की रेडियो तरंगों के लिए किस भौतिक राशि का मान समान है?",
+      "bold_terms": ["8.3"],
+      "italic_terms": []
+    },
+    {
+      "n": 5,
+      "kind": "question",
+      "text": "8.4 एक समतल वैद्युतचुंबकीय तरंग निर्वात में z-अक्ष के अनुदिश चल रही है। इसके विद्युत तथा चुंबकीय क्षेत्रों के सदिश की दिशा के बारे में आप क्या कहेंगे? यदि तरंग की आवृत्ति 30 MHz हो तो उसकी तरंगदैर्घ्य कितनी होगी?",
+      "bold_terms": ["8.4"],
+      "italic_terms": ["z"]
+    },
+    {
+      "n": 6,
+      "kind": "question",
+      "text": "8.5 एक रेडियो 7.5 MHz से 12 MHz बैंड के किसी स्टेशन से समस्वरित हो सकता है। संगत तरंगदैर्घ्य बैंड क्या होगा?",
+      "bold_terms": ["8.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "question",
+      "text": "8.6 एक आवेशित कण अपनी माध्य साम्यावस्था के दोनों ओर 10⁹ Hz आवृत्ति से दोलन करता है। दोलक द्वारा जनित वैद्युतचुंबकीय तरंगों की आवृत्ति कितनी है?",
+      "bold_terms": ["8.6"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "question",
+      "text": "8.7 निर्वात में एक आवर्त वैद्युतचुंबकीय तरंग के चुंबकीय क्षेत्र वाले भाग का आयाम B₀ = 510 nT है। तरंग के विद्युत क्षेत्र वाले भाग का आयाम क्या है?",
+      "bold_terms": ["8.7"],
+      "italic_terms": ["B₀"]
+    },
+    {
+      "n": 9,
+      "kind": "question",
+      "text": "8.8 कल्पना कीजिए कि एक वैद्युतचुंबकीय तरंग के विद्युत क्षेत्र का आयाम E₀ = 120 N/C है तथा इसकी आवृत्ति ν = 50.0 MHz है। (a) B₀, ω, k तथा λ ज्ञात कीजिए, (b) E तथा B के लिए व्यंजक प्राप्त कीजिए।",
+      "bold_terms": ["8.8"],
+      "italic_terms": ["E₀", "ν", "B₀", "ω", "k", "λ"]
+    },
+    {
+      "n": 10,
+      "kind": "question",
+      "text": "8.9 वैद्युतचुंबकीय स्पेक्ट्रम के विभिन्न भागों की पारिभाषिकी पाठ्यपुस्तक में दी गई है। सूत्र E = hν (विकिरण के एक क्वांटम की ऊर्जा के लिए : फोटॉन) का उपयोग कीजिए तथा em वर्णक्रम के विभिन्न भागों के लिए eV के मात्रक में फोटॉन की ऊर्जा निकालिए। फोटॉन ऊर्जा के जो विभिन्न परिमाण आप पाते हैं वे वैद्युतचुंबकीय विकिरण के स्रोतों से किस प्रकार संबंधित हैं?",
+      "bold_terms": ["8.9"],
+      "italic_terms": ["E", "hν"]
+    },
+    {
+      "n": 11,
+      "kind": "question",
+      "text": "8.10 एक समतल em तरंग में विद्युत क्षेत्र, 2.0 × 10¹⁰ Hz आवृत्ति तथा 48 V m⁻¹ आयाम से ज्यावक्रीय रूप से दोलन करता है।\n(a) तरंग की तरंगदैर्घ्य कितनी है?\n(b) दोलनशील चुंबकीय क्षेत्र का आयाम क्या है?\n(c) यह दर्शाइए कि E क्षेत्र का औसत ऊर्जा घनत्व, B क्षेत्र के औसत ऊर्जा घनत्व के बराबर है। [c = 3 × 10⁸ m s⁻¹]",
+      "bold_terms": ["8.10"],
+      "italic_terms": ["c"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "211",
+    "वैद्युतचुंबकीय तरंगें",
+    "Reprint 2026-27"
+  ],
+  "note": "Block 1 is the sub-parts (a)-(c) of an exercise begun on the previous page (previous_page_last_block is null in the input; judged from the page itself). In 8.9 the text layer has 'स्रोतों', a conversion slip that lost the aa-matra; the page clearly prints 'स्रोतों', so that is what is written. Bold single-letter vectors are left out of bold_terms as the brief says: B in block 1; E and B in 8.8(b); E and B in 8.10(c). In 8.10 the italic 'c' is the symbol in '[c = 3 × 10⁸ m s⁻¹]' only, not the label (c)."
+}

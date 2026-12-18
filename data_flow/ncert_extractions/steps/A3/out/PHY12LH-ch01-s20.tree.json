@@ -1,0 +1,13 @@
+{
+  "passages": [
+    [1, 2],
+    [3],
+    [4],
+    [5, 6, 9, 10, 11, 12],
+    [7, 8],
+    [13, 14, 15, 16, 17, 18, 19],
+    [20, 21, 22, 23, 24, 25],
+    [26, 27, 28, 29, 30]
+  ],
+  "note": "Blocks 7-8 are the page footnote to the asterisk in block 2; they interrupt the solution equation (block 6 continues in block 9), so they are their own passage. Blocks 5, 26 and 29 are bare 'Example 1.9' labels, kept with the solution text around them; block 26 reads as the start of the sentence in block 27. The expression before the '=' result in blocks 9 and 21 appears to be missing from the input."
+}

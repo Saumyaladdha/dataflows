@@ -4,6 +4,8 @@
 
 *Printed pages 52–92*
 
+## Chapter Two
+
 ## 2.1 Introduction
 
 In Chapters 6 and 8 (Class XI), the notion of potential energy was introduced. When an external force does work in taking a body from a point to another against a force like spring force or gravitational force, that work gets stored as potential energy of the body. When the external force is removed, the body moves, gaining kinetic energy and losing an equal amount of potential energy. The sum of kinetic and potential energies is thus conserved. Forces of this kind are called conservative forces. Spring force and gravitational force are examples of conservative forces.
@@ -54,6 +56,8 @@ Put it differently, there is a freedom in choosing the point where potential ene
 
 **Count Alessandro Volta (1745 – 1827)** Italian physicist, professor at Pavia. Volta established that the *animal electricity* observed by Luigi Galvani, 1737–1798, in experiments with frog muscle tissue placed in contact with dissimilar metals, was not due to any exceptional property of animal tissues but was also generated whenever any wet body was sandwiched between dissimilar metals. This led him to develop the first *voltaic pile*, or battery, consisting of a large stack of moist disks of cardboard (electrolyte) sandwiched between disks of metal (electrodes).
 
+COUNT ALESSANDRO VOLTA (1745 –1827)
+
 $$
 W_{\infty P} = U_P - U_\infty = U_P \tag{2.3}
 $$
@@ -76,7 +80,7 @@ Work done by an external force in bringing a unit positive charge from infinity 
 
 In other words, the electrostatic potential (*V* ) at any point in a region with electrostatic field is the work done in bringing a unit positive charge (without acceleration) from infinity to that point.
 
-![FIGURE 2.2 Work done on a test charge q by the electrostatic field due to any given charge configuration is independent of the path, and depends only on its initial and final positions.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p054_fig01_13112026.png)
+![FIGURE 2.2 Work done on a test charge q by the electrostatic field due to any given charge configuration is independent of the path, and depends only on its initial and final positions.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p054_fig01-ba8f0c8b_07122026_49b48d52.png)
 
 **FIGURE 2.2** Work done on a test charge *q* by the electrostatic field due to any given charge configuration is independent of the path, and depends only on its initial and final positions.
 
@@ -84,17 +88,13 @@ The qualifying remarks made earlier regarding potential energy also apply to the
 
 ## 2.3 Potential due to a Point Charge
 
-Consider a point charge *Q* at the origin (Fig. 2.3). For definiteness, take *Q* to be positive. We wish to determine the potential at any point P with position vector r from the origin. For that we must calculate the work done in bringing a unit positive test charge from infinity to the point P. For Q > 0, the work done against the repulsive force on the test charge is positive. Since work done is independent of the path, we choose a convenient path – along the radial direction from infinity to the point P.
+Consider a point charge *Q* at the origin (Fig. 2.3). For definiteness, take *Q* to be positive. We wish to determine the potential at any point P with position vector **r** from the origin. For that we must calculate the work done in bringing a unit positive test charge from infinity to the point P. For *Q* > 0, the work done against the repulsive force on the test charge is positive. Since work done is independent of the path, we choose a convenient path – along the radial direction from infinity to the point P.
 
 ![FIGURE 2.3 Work done in bringing a unit positive test charge from infinity to the point P, against the repulsive force of charge Q (Q > 0), is the potential at P due to the charge Q.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p054_fig02_13112026.png)
 
-**FIGURE 2.3** Work done in bringing a unit positive test charge from infinity to the point P, against the repulsive force of charge *Q* (*Q* > 0), is the potential at P due to the charge Q.
+**FIGURE 2.3** Work done in bringing a unit positive test charge from infinity to the point P, against the repulsive force of charge *Q* (*Q* > 0), is the potential at P due to the charge *Q*.
 
 At some intermediate point P′ on the path, the electrostatic force on a unit positive charge is
-
-![FIGURE 2.3 Work done in bringing a unit positive test charge from infinity to the](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/004_vec01_13112026.png)
-
-**FIGURE 2.3** Work done in bringing a unit positive test charge from infinity to the
 
 $$
 \frac{Q \times 1}{4\pi\varepsilon_0 r'^2}\hat{\mathbf{r}}' \tag{2.5}
@@ -132,6 +132,8 @@ $$
 \text{(a)}\quad V = \frac{1}{4\pi\varepsilon_0}\frac{Q}{r} = 9\times10^{9}\,\mathrm{Nm}^{2}\ \mathrm{C}^{-2}\times\frac{4\times10^{-7}\,\mathrm{C}}{0.09\,\mathrm{m}} \\ = 4\times10^{4}\,\mathrm{V} \\ \text{(b)}\quad W = qV = 2\times10^{-9}\mathrm{C}\times4\times10^{4}\mathrm{V} \\ = 8\times10^{-5}\,\mathrm{J}
 $$
 
+ **Example 2.1**
+
 No, work done will be path independent. Any arbitrary infinitesimal path can be resolved into two perpendicular displacements: One along **r** and another perpendicular to **r**. The work done corresponding to the later will be zero.
 
 ## 2.4 Potential due to an Electric Dipole
@@ -151,6 +153,10 @@ $$
 where *r*₁ and *r*₂ are the distances of the point P from *q* and –*q*, respectively.
 
 Now, by geometry,
+
+$$
+r_1^2 = r^2 + a^2 - 2ar\cos\theta \\ r_2^2 = r^2 + a^2 + 2ar\cos\theta \tag{2.10}
+$$
 
 We take *r* much greater than *a* (*r* >> *a*) and retain terms only upto the first order in *a/r*
 
@@ -251,7 +257,7 @@ $$
 
 **Solution** Let us take the origin O at the location of the positive charge. The line joining the two charges is taken to be the *x*-axis; the negative charge is taken to be on the right side of the origin (Fig. 2.7).
 
-![FIGURE 2.7](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p058_fig01_13112026.png)
+![FIGURE 2.7](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p058_fig01-b3fb6486_07122026_826080de.png)
 
 **FIGURE 2.7**
 
@@ -275,13 +281,17 @@ $$
 \frac{3}{x} - \frac{2}{x-15} = 0
 $$
 
-which gives
+### which gives
+
+ **Example 2.2**
 
 *x* = 45 cm Thus, electric potential is zero at 9 cm and 45 cm away from the positive charge on the side of the negative charge. Note that the formula for potential used in the calculation required choosing potential to be zero at infinity.
 
 **Example 2.3** Figures 2.8 (a) and (b) show the field lines of a positive and negative point charge respectively.
 
-![FIGURE 2.8](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p059_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p059_fig01-eb2ac098_07122026_9b462384.png)
+
+![FIGURE 2.8](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p059_fig02_07122026_d9c097d4.png)
 
 **FIGURE 2.8**
 
@@ -294,6 +304,8 @@ equipotential-sufaces-12584/ http://video.mit.edu/watch/4-electrostatic-potentia
 - (e) Does the kinetic energy of a small negative charge increase or decrease in going from B to A?
 
 **Solution** (a) As *V* ∝ 1/r, *Vp* > *V<sub>Q</sub>*. Thus, (*V<sub>P</sub>* – *V<sub>Q</sub>*) is positive. Also *V<sub>B</sub>* is less negative than V*<sub>A</sub>* . Thus, *V<sub>B</sub>* > *V<sub>A</sub>* or (*V<sub>B</sub>* – *V<sub>A</sub>*) is positive. (b) A small negative charge will be attracted towards positive charge. The negative charge moves from higher potential energy to lower potential energy. Therefore the sign of potential energy difference of a small negative charge between Q and P is positive. Similarly, (P.E.)<sub>A</sub> > (P.E.)<sub>B</sub> and hence sign of potential energy differences is positive. (c) In moving a small positive charge from Q to P, work has to be done by an external agency against the electric field. Therefore, work done by the field is negative. (d) In moving a small negative charge from B to A work has to be done by the external agency. It is positive. (e) Due to force of repulsion on the negative charge, velocity decreases and hence the kinetic energy decreases in going from B to A.
+
+ **Example 2.3**
 
 ![FIGURE 2.9 For a single charge q (a) equipotential surfaces are spherical surfaces centred at the charge, and (b) electric field lines are radial, starting from the charge if q > 0.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p060_fig01_13112026.png)
 
@@ -327,7 +339,7 @@ For a uniform electric field **E**, say, along the *x* -axis, the equipotential 
 
 Consider two closely spaced equipotential surfaces A and B (Fig. 2.12) with potential values *V* and *V +* δ*V*, where δ*V* is the change in *V* in the direction of the electric field **E**. Let P be a point on the surface B. δ*l* is the perpendicular distance of the surface A from P. Imagine that a unit positive charge is moved along this perpendicular from the surface B to surface A against the electric field. The work done in this process is |**E**|δ*l*.
 
-![FIGURE 2.12 From the potential to the field.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p061_fig01_13112026.png)
+![FIGURE 2.12 From the potential to the field.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p061_fig01-e5b7224a_07122026_a12e8f50.png)
 
 **FIGURE 2.12** From the potential to the field.
 
@@ -350,7 +362,7 @@ $$
 We thus arrive at two important conclusions concerning the relation between electric field and potential:
 
 - (i) *Electric field is in the direction in which the potential decreases steepest*.
-- (ii) *Its magnitude is given by the change in the magnitude of potential* per unit displacement normal to the equipotential surface at the point.
+- (ii) *Its magnitude is given by the change in the magnitude of potential per unit displacement normal to the equipotential surface at the point*.
 
 ## 2.7 Potential Energy of a System of Charges
 
@@ -454,6 +466,8 @@ $$
 
 The work done depends only on the arrangement of the charges, and not how they are assembled. By definition, this is the total electrostatic energy of the charges. (Students may try calculating same work/energy by taking charges in any other order they desire and convince themselves that the energy will remain the same.) (b) The extra work necessary to bring a charge *q*₀ to the point E when the four charges are at A, B, C and D is *q*₀ × (electrostatic potential at E due to the charges at A, B, C and D). The electrostatic potential at E is clearly zero since potential due to A and C is cancelled by that due to B and D. Hence, no work is required to bring any charge to point E.
 
+ **Example 2.4**
+
 ## 2.8 Potential Energy in an External Field
 
 ### 2.8.1 Potential energy of a single charge
@@ -497,6 +511,8 @@ $$
 $$
 
 **Example 2.5** (a) Determine the electrostatic potential energy of a system consisting of two charges 7 µC and –2 µC (and with no external field) placed at (–9 cm, 0, 0) and (9 cm, 0, 0) respectively. (b) How much work is required to separate the two charges infinitely away from each other?
+
+ **Example 2.5**
 
 - (c) Suppose that the same system of charges is now placed in an external electric field *E* = *A* (1/*r*²); *A* = 9 × 10⁵ NC⁻¹ m². What would the electrostatic energy of the configuration be? **Solution**
 
@@ -563,6 +579,8 @@ We can now understand why we took θ₀=π/2. In this case, the work done agains
 
 **Example 2.6** A molecule of a substance has a permanent electric dipole moment of magnitude 10⁻²⁹ C m. A mole of this substance is polarised (at low temperature) by applying a strong electrostatic field of magnitude 10⁶ V m⁻¹. The direction of the field is suddenly changed by an angle of 60°. Estimate the heat released by the substance in aligning its dipoles along the new direction of the field. For simplicity, assume 100% polarisation of the sample. **Solution** Here, dipole moment of each molecules = 10⁻²⁹ C m As 1 mole of the substance contains 6 × 10²³ molecules, total dipole moment of all the molecules, *p* = 6 × 10²³ × 10⁻²⁹ C m = 6 × 10⁻⁶ C m Initial potential energy, Uᵢ = –*pE* cos θ = –6×10⁻⁶×10⁶ cos 0° = –6 J Final potential energy (when θ = 60°), *U<sub>f</sub>* = –6 × 10⁻⁶ × 10⁶ cos 60° = –3 J Change in potential energy = –3 J – (–6J) = 3 J So, there is loss in potential energy. This must be the energy released by the substance in the form of heat in aligning its dipoles.
 
+ **Example 2.6**
+
 ## 2.9 Electrostatics of Conductors
 
 Conductors and insulators were described briefly in Chapter 1. Conductors contain mobile charge carriers. In metallic conductors, these charge carriers are electrons. In a metal, the outer (valence) electrons part away from their atoms and are free to move. These electrons are free within the metal but not free to leave the metal. The free electrons form a kind of ‘gas’; they collide with each other and with the ions, and move randomly in different directions. In an external electric field, they drift against the direction of the field. The positive ions made up of the nuclei and the bound electrons remain held in their fixed positions. In electrolytic conductors, the charge carriers are both positive and negative ions; but the situation in this case is more involved – the movement of the charge carriers is affected both by the external electric field as also by the so-called chemical forces (see Chapter 3). We shall restrict our discussion to metallic solid conductors. Let us note important results regarding electrostatics of conductors.
@@ -571,7 +589,7 @@ Conductors and insulators were described briefly in Chapter 1. Conductors contai
 
 Consider a conductor, neutral or charged. There may also be an external electrostatic field. In the static situation, when there is no current inside or on the surface of the conductor, the electric field is zero everywhere inside the conductor. This fact can be taken as the defining property of a conductor. A conductor has free electrons. As long as electric field is not zero, the free charge carriers would experience force and drift. In the static situation, the free charges have so distributed themselves that the electric field is zero everywhere inside. *Electrostatic field is zero inside a conductor*.
 
-### 
+### 2. At the surface of a charged conductor, electrostatic field must be normal to the surface at every point
 
 If **E** were not normal to the surface, it would have some non-zero component along the surface. Free charges on the surface of the conductor would then experience force and move. In the static situation, therefore, **E** should have no tangential component. Thus *electrostatic field at the surface of a charged conductor must be normal to the surface at every point*. (For a conductor without any surface charge density, field is zero even at the surface.) See result 5.
 
@@ -579,7 +597,7 @@ If **E** were not normal to the surface, it would have some non-zero component a
 
 A neutral conductor has equal amounts of positive and negative charges in every small volume or surface element. When the conductor is charged, the excess charge can reside only on the surface in the static situation. This follows from the Gauss’s law. Consider any arbitrary volume element *v* inside a conductor. On the closed surface *S* bounding the volume element *v*, electrostatic field is zero. Thus the total electric flux through *S* is zero. Hence, by Gauss’s law, there is no net charge enclosed by *S*. But the surface *S* can be made as small as you like, i.e., the volume *v* can be made vanishingly small. This means *there is no net charge at any point inside the conductor*, and *any excess charge must reside at the surface*.
 
-### 
+### 4. Electrostatic potential is constant throughout the volume of the conductor and has the same value (as inside) on its surface
 
 This follows from results 1 and 2 above. Since **E** = 0 inside the conductor and has no tangential component on the surface, no work is done in moving a small test charge within the conductor and on its surface. That is, there is no potential difference between any two points inside or on the surface of the conductor. Hence, the result. If the conductor is charged, electric field normal to the surface exists; this means potential will be different for the surface and a point just outside the surface.
 
@@ -625,6 +643,10 @@ The proofs of the results noted in Fig. 2.18 are omitted here, but we note their
 
 **Example 2.7** (a) A comb run through one’s dry hair attracts small bits of paper. Why? What happens if the hair is wet or if it is a rainy day? (Remember, a paper does not conduct electricity.) (b) Ordinary rubber is an insulator. But special rubber tyres of aircraft are made slightly conducting. Why is this necessary? (c) Vehicles carrying inflammable materials usually have metallic ropes touching the ground during motion. Why? (d) A bird perches on a bare high power line, and nothing happens to the bird. A man standing on the ground touches the same line and gets a fatal shock. Why? **Solution** (a) This is because the comb gets charged by friction. The molecules in the paper gets polarised by the charged comb, resulting in a net force of attraction. If the hair is wet, or if it is rainy day, friction between hair and the comb reduces. The comb does not get charged and thus it will not attract small bits of paper.
 
+ **Example 2.7**
+
+ **Example 2.7**
+
 - (b) To enable them to conduct charge (produced by friction) to the ground; as too much of static electricity accumulated may result in spark and result in fire.
 - (c) Reason similar to (b).
 - (d) Current passes only when there is difference in potential.
@@ -633,11 +655,11 @@ The proofs of the results noted in Fig. 2.18 are omitted here, but we note their
 
 Dielectrics are non-conducting substances. In contrast to conductors, they have no (or negligible number of ) charge carriers. Recall from Section 2.9 what happens when a conductor is placed in an external electric field. The free charge carriers move and charge distribution in the conductor adjusts itself in such a way that the electric field due to induced charges opposes the external field within the conductor. This happens until, in the static situation, the two fields cancel each other and the net electrostatic field in the conductor is zero. In a dielectric, this free movement of charges is not possible. It turns out that the external field induces dipole moment by stretching or re-orienting molecules of the dielectric. The collective effect of all the molecular dipole moments is net charges on the surface of the dielectric which produce a field that opposes the external field. Unlike in a conductor, however, the opposing field so induced does not exactly cancel the external field. It only reduces it. The extent of the effect depends on the nature of the dielectric. To understand the effect, we need to look at the charge distribution of a dielectric at the molecular level.
 
-![FIGURE 2.20 Difference in behaviour of a conductor and a dielectric in an external electric field.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p071_fig01_13112026.png)
+![FIGURE 2.20 Difference in behaviour of a conductor and a dielectric in an external electric field.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p071_fig01-5d93a9bc_07122026_8d75e1be.png)
 
 **FIGURE 2.20** Difference in behaviour of a conductor and a dielectric in an external electric field.
 
-![FIGURE 2.21 Some examples of polar and non-polar molecules.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p071_fig02_13112026.png)
+![FIGURE 2.21 Some examples of polar and non-polar molecules.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p071_fig02-8d5a2379_07122026_d22d2bc6.png)
 
 **FIGURE 2.21** Some examples of polar and non-polar molecules.
 
@@ -645,7 +667,7 @@ The molecules of a substance may be polar or non-polar. In a non-polar molecule,
 
 In an external electric field, the positive and negative charges of a non-polar molecule are displaced in opposite directions. The displacement stops when the external force on the constituent charges of the molecule is balanced by the restoring force (due to internal fields in the molecule). The non-polar molecule thus develops an induced dipole moment. The dielectric is said to be polarised by the external field. We consider only the simple situation when the induced dipole moment is in the direction of the field and is proportional to the field strength. (Substances for which this assumption is true are called *linear isotropic dielectrics*.) The induced dipole moments of different molecules add up giving a net dipole moment of the dielectric in the presence of the external field.
 
-![FIGURE 2.22 A dielectric develops a net dipole moment in an external electric field. (a) Non-polar molecules, (b) Polar molecules.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p072_fig01_13112026.png)
+![FIGURE 2.22 A dielectric develops a net dipole moment in an external electric field. (a) Non-polar molecules, (b) Polar molecules.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p072_fig01-53a6e5e0_07122026_25014c65.png)
 
 **FIGURE 2.22** A dielectric develops a net dipole moment in an external electric field. (a) Non-polar molecules, (b) Polar molecules.
 
@@ -863,6 +885,8 @@ $$
 
 **Example 2.8** A slab of material of dielectric constant *K* has the same area as the plates of a parallel-plate capacitor but has a thickness (3/4)*d*, where *d* is the separation of the plates. How is the capacitance changed when the slab is inserted between the plates? **Solution** Let *E*₀ = *V*₀/*d* be the electric field between the plates when there is no dielectric and the potential difference is *V*₀. If the dielectric is now inserted, the electric field in the dielectric will be *E* = *E*₀/*K*. The potential difference will then be
 
+ **Example 2.8**
+
 $$
 V = E_0(\frac{1}{4}d) + \frac{E_0}{K}(\frac{3}{4}d) \\ = E_0 d(\frac{1}{4} + \frac{3}{4K}) = V_0 \frac{K+3}{4K}
 $$
@@ -965,13 +989,15 @@ $$
 \text{i.e., } CV = C_1 V + C_2 V + \ldots C_n V \tag{2.66}
 $$
 
+which gives
+
 $$
 C = C_1 + C_2 + \ldots C_n \tag{2.67}
 $$
 
 **Example 2.9** A network of four 10 µF capacitors is connected to a 500 V supply, as shown in Fig. 2.29. Determine (a) the equivalent capacitance of the network and (b) the charge on each capacitor. (Note, the *charge on a capacitor* is the charge on the plate with higher potential, equal and opposite to the charge on the plate with lower potential.)
 
-![FIGURE 2.29](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch02/p079_fig02-87cab2ee_14112026.png)
+![FIGURE 2.29](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p079_fig02-a3354502_07122026_94c48d2e.png)
 
 **FIGURE 2.29**
 
@@ -1007,7 +1033,7 @@ $$
 
 A capacitor, as we have seen above, is a system of two conductors with charge *Q* and –*Q*. To determine the energy stored in this configuration, consider initially two uncharged conductors 1 and 2. Imagine next a process of transferring charge from conductor 2 to conductor 1 bit by bit, so that at the end, conductor 1 gets charge *Q*. By charge conservation, conductor 2 has charge –*Q* at the end (Fig 2.30 ).
 
-![FIGURE 2.30 (a) Work done in a small step of building charge on conductor 1 from Q′ to Q′ + δ Q′. (b) Total work done in charging the capacitor may be viewed as stored in the energy of electric field between the plates.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p080_fig01_13112026.png)
+![FIGURE 2.30 (a) Work done in a small step of building charge on conductor 1 from Q′ to Q′ + δ Q′. (b) Total work done in charging the capacitor may be viewed as stored in the energy of electric field between the plates.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p080_fig01-bfc417b7_07122026_07949648.png)
 
 **FIGURE 2.30** (a) Work done in a small step of building charge on conductor 1 from *Q*′ to *Q*′ + δ *Q*′. (b) Total work done in charging the capacitor may be viewed as stored in the energy of electric field between the plates.
 
@@ -1143,12 +1169,7 @@ $$
    where *r*₁₂ is distance between *q*₁ and *q*₂.
 7. The potential energy of a charge *q* in an external potential *V*(**r**) is *qV*(**r**). The potential energy of a dipole moment **p** in a uniform electric field **E** is –p·E.
 8. Electrostatics field **E** is zero in the interior of a conductor; just outside the surface of a charged conductor, **E** is normal to the surface given by
-   where **n**̂ is the unit vector along the outward normal to the surface and σ is the surface charge density. Charges in a conductor can reside only at its surface. Potential is constant within and on the surface of a conductor. In a cavity within a conductor (with no charges), the electric field is zero.
-
-$$
-\mathbf{E} = \frac{\sigma}{\varepsilon_0} \hat{\mathbf{n}}
-$$
-
+   $\mathbf{E} = \dfrac{\sigma}{\varepsilon_0}\hat{\mathbf{n}}$ where n̂ is the unit vector along the outward normal to the surface and σ is the surface charge density. Charges in a conductor can reside only at its surface. Potential is constant within and on the surface of a conductor. In a cavity within a conductor (with no charges), the electric field is zero.
 9. A capacitor is a system of two conductors separated by an insulator. Its capacitance is defined by *C = Q/V*, where *Q* and –*Q* are the charges on the two conductors and *V* is the potential difference between them. C is determined purely geometrically, by the shapes, sizes and relative positions of the two conductors. The unit of capacitance is farad:, 1 F = 1 C V⁻¹. For a parallel plate capacitor (with vacuum between the plates),
 
 $$
@@ -1203,39 +1224,23 @@ The electric energy density (energy per unit volume) in a region with electric f
 
 ## Exercises
 
-**2.1** Two charges 5 × 10⁻⁸ C and –3 × 10⁻⁸ C are located 16 cm apart. At what point(s) on the line joining the two charges is the electric potential zero? Take the potential at infinity to be zero.
-
-**2.2** A regular hexagon of side 10 cm has a charge 5 µC at each of its vertices. Calculate the potential at the centre of the hexagon.
-
-**2.3** Two charges 2 µC and –2 µC are placed at points A and B 6 cm apart.
-
-   (a) Identify an equipotential surface of the system.
-
-   (b) What is the direction of the electric field at every point on this surface?
-
-**2.4** A spherical conductor of radius 12 cm has a charge of 1.6 × 10⁻⁷C distributed uniformly on its surface. What is the electric field
-
-   (a) inside the sphere
-
-   (b) just outside the sphere
-
-   (c) at a point 18 cm from the centre of the sphere?
-
-**2.5** A parallel plate capacitor with air between the plates has a capacitance of 8 pF (1pF = 10⁻¹² F). What will be the capacitance if the distance between the plates is reduced by half, and the space between them is filled with a substance of dielectric constant 6?
-
-**2.6** Three capacitors each of capacitance 9 pF are connected in series.
-
-   (a) What is the total capacitance of the combination?
-
-   (b) What is the potential difference across each capacitor if the combination is connected to a 120 V supply?
-
-**2.7** Three capacitors of capacitances 2 pF, 3 pF and 4 pF are connected in parallel.
-
-   (a) What is the total capacitance of the combination?
-
-   (b) Determine the charge on each capacitor if the combination is connected to a 100 V supply.
-
-**2.8** In a parallel plate capacitor with air between the plates, each plate has an area of 6 × 10⁻³ m² and the distance between the plates is 3 mm. Calculate the capacitance of the capacitor. If this capacitor is connected to a 100 V supply, what is the charge on each plate of the capacitor?
+- **2.1** Two charges 5 × 10⁻⁸ C and –3 × 10⁻⁸ C are located 16 cm apart. At what point(s) on the line joining the two charges is the electric potential zero? Take the potential at infinity to be zero.
+- **2.2** A regular hexagon of side 10 cm has a charge 5 µC at each of its vertices. Calculate the potential at the centre of the hexagon.
+- **2.3** Two charges 2 µC and –2 µC are placed at points A and B 6 cm apart.
+- (a) Identify an equipotential surface of the system.
+- (b) What is the direction of the electric field at every point on this surface?
+- **2.4** A spherical conductor of radius 12 cm has a charge of 1.6 × 10⁻⁷C distributed uniformly on its surface. What is the electric field
+- (a) inside the sphere
+- (b) just outside the sphere
+- (c) at a point 18 cm from the centre of the sphere?
+- **2.5** A parallel plate capacitor with air between the plates has a capacitance of 8 pF (1pF = 10⁻¹² F). What will be the capacitance if the distance between the plates is reduced by half, and the space between them is filled with a substance of dielectric constant 6?
+- **2.6** Three capacitors each of capacitance 9 pF are connected in series.
+- (a) What is the total capacitance of the combination?
+- (b) What is the potential difference across each capacitor if the combination is connected to a 120 V supply?
+- **2.7** Three capacitors of capacitances 2 pF, 3 pF and 4 pF are connected in parallel.
+- (a) What is the total capacitance of the combination?
+- (b) Determine the charge on each capacitor if the combination is connected to a 100 V supply.
+- **2.8** In a parallel plate capacitor with air between the plates, each plate has an area of 6 × 10⁻³ m² and the distance between the plates is 3 mm. Calculate the capacitance of the capacitor. If this capacitor is connected to a 100 V supply, what is the charge on each plate of the capacitor?
 
 **2.9** Explain what would happen if in the capacitor given in Exercise 2.8, a 3 mm thick mica sheet (of dielectric constant = 6) were inserted between the plates,
 
@@ -1249,27 +1254,21 @@ The electric energy density (energy per unit volume) in a region with electric f
 
 ### ADDITIONAL EXERCISES
 
-**2.12** A charge of 8 mC is located at the origin. Calculate the work done in taking a small charge of –2 × 10⁻⁹ C from a point P (0, 0, 3 cm) to a point Q (0, 4 cm, 0), via a point R (0, 6 cm, 9 cm).
+- **2.12** A charge of 8 mC is located at the origin. Calculate the work done in taking a small charge of –2 × 10⁻⁹ C from a point P (0, 0, 3 cm) to a point Q (0, 4 cm, 0), via a point R (0, 6 cm, 9 cm).
+- **2.13** A cube of side *b* has a charge *q* at each of its vertices. Determine the potential and electric field due to this charge array at the centre of the cube.
+- **2.14** Two tiny spheres carrying charges 1.5 µC and 2.5 µC are located 30 cm apart. Find the potential and electric field:
+- (a) at the mid-point of the line joining the two charges, and
+- (b) at a point 10 cm from this midpoint in a plane normal to the line and passing through the mid-point.
+- **2.15** A spherical conducting shell of inner radius *r*₁ and outer radius *r*₂ has a charge *Q*.
+- (a) A charge *q* is placed at the centre of the shell. What is the surface charge density on the inner and outer surfaces of the shell?
+- (b) Is the electric field inside a cavity (with no charge) zero, even if the shell is not spherical, but has any irregular shape? Explain.
+- **2.16** (a) Show that the normal component of electrostatic field has a discontinuity from one side of a charged surface to another given by
 
-**2.13** A cube of side *b* has a charge *q* at each of its vertices. Determine the potential and electric field due to this charge array at the centre of the cube.
+$$
+(\mathbf{E}_2 - \mathbf{E}_1) \bullet \hat{\mathbf{n}} = \frac{\sigma}{\varepsilon_0}
+$$
 
-**2.14** Two tiny spheres carrying charges 1.5 µC and 2.5 µC are located 30 cm apart. Find the potential and electric field:
-
-   (a) at the mid-point of the line joining the two charges, and
-
-   (b) at a point 10 cm from this midpoint in a plane normal to the line and passing through the mid-point.
-
-**2.15** A spherical conducting shell of inner radius r₁ and outer radius r₂ has a charge Q.
-
-   (a) A charge q is placed at the centre of the shell. What is the surface charge density on the inner and outer surfaces of the shell?
-
-   (b) Is the electric field inside a cavity (with no charge) zero, even if the shell is not spherical, but has any irregular shape? Explain.
-
-**2.16** (a) Show that the normal component of electrostatic field has a discontinuity from one side of a charged surface to another given by
-
-   $(E_2 - E_1) \bullet \hat{n} = \sigma/\varepsilon_0$
-
-   where n̂ is a unit vector normal to the surface at a point and σ is the surface charge density at that point. (The direction of n̂ is from side 1 to side 2.) Hence, show that just outside a conductor, the electric field is σ n̂ /ε₀.
+where n̂ is a unit vector normal to the surface at a point and σ is the surface charge density at that point. (The direction of n̂ is from side 1 to side 2.) Hence, show that just outside a conductor, the electric field is σ n̂ /ε₀.
 
 - (b) Show that the tangential component of electrostatic field is continuous from one side of a charged surface to another. [Hint: For (a), use Gauss’s law. For, (b) use the fact that work done by electrostatic field on a closed loop is zero.]
 - **2.17** A long charged cylinder of linear charged density λ is surrounded by a hollow co-axial conducting cylinder. What is the electric field in the space between the two cylinders?
@@ -1299,73 +1298,47 @@ The electric energy density (energy per unit volume) in a region with electric f
 
 **FIGURE 2.33**
 
-**2.26** The plates of a parallel plate capacitor have an area of 90 cm² each and are separated by 2.5 mm. The capacitor is charged by connecting it to a 400 V supply.
-
-   (a) How much electrostatic energy is stored by the capacitor?
-
-   (b) View this energy as stored in the electrostatic field between the plates, and obtain the energy per unit volume u. Hence arrive at a relation between u and the magnitude of electric field E between the plates.
-
-**2.27** A 4 µF capacitor is charged by a 200 V supply. It is then disconnected from the supply, and is connected to another uncharged 2 µF capacitor. How much electrostatic energy of the first capacitor is lost in the form of heat and electromagnetic radiation?
-
-**2.28** Show that the force on each plate of a parallel plate capacitor has a magnitude equal to (½) *QE*, where *Q* is the charge on the capacitor, and *E* is the magnitude of electric field between the plates. Explain the origin of the factor ½.
+- **2.26** The plates of a parallel plate capacitor have an area of 90 cm² each and are separated by 2.5 mm. The capacitor is charged by connecting it to a 400 V supply.
+- (a) How much electrostatic energy is stored by the capacitor?
+- (b) View this energy as stored in the electrostatic field between the plates, and obtain the energy per unit volume *u*. Hence arrive at a relation between *u* and the magnitude of electric field *E* between the plates.
+- **2.27** A 4 µF capacitor is charged by a 200 V supply. It is then disconnected from the supply, and is connected to another uncharged 2 µF capacitor. How much electrostatic energy of the first capacitor is lost in the form of heat and electromagnetic radiation?
+- **2.28** Show that the force on each plate of a parallel plate capacitor has a magnitude equal to (½) *QE*, where *Q* is the charge on the capacitor, and *E* is the magnitude of electric field between the plates. Explain the origin of the factor ½.
 
 **2.29** A spherical capacitor consists of two concentric spherical conductors, held in position by suitable insulating supports (Fig. 2.34). Show that the capacitance of a spherical capacitor is given by
 
-   $C = 4π\varepsilon_0 r_1 r_2/r_1 - r_2$
+   $\displaystyle C = \frac{4\pi\varepsilon_0 \, r_1 r_2}{r_1 - r_2}$
 
-![FIGURE 2.34](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch02/p090_fig01_13112026.png)
+![FIGURE 2.34](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch02/p090_fig01-f815fb86_07122026_4108583e.png)
 
 **FIGURE 2.34**
 
 where *r*₁ and *r*₂ are the radii of outer and inner spheres, respectively.
 
-**2.30** A spherical capacitor has an inner sphere of radius 12 cm and an outer sphere of radius 13 cm. The outer sphere is earthed and the inner sphere is given a charge of 2.5 µC. The space between the concentric spheres is filled with a liquid of dielectric constant 32.
+- **2.30** A spherical capacitor has an inner sphere of radius 12 cm and an outer sphere of radius 13 cm. The outer sphere is earthed and the inner sphere is given a charge of 2.5 µC. The space between the concentric spheres is filled with a liquid of dielectric constant 32.
+- (a) Determine the capacitance of the capacitor.
+- (b) What is the potential of the inner sphere?
+- (c) Compare the capacitance of this capacitor with that of an isolated sphere of radius 12 cm. Explain why the latter is much smaller.
+- **2.31** Answer carefully:
+- (a) Two large conducting spheres carrying charges *Q*₁ and *Q*₂ are brought close to each other. Is the magnitude of electrostatic force between them exactly given by *Q*₁ *Q*₂/4πε₀*r*², where *r* is the distance between their centres?
+- (b) If Coulomb’s law involved 1/*r*³ dependence (instead of 1/*r*²), would Gauss’s law be still true ?
+- (c) A small test charge is released at rest at a point in an electrostatic field configuration. Will it travel along the field line passing through that point?
+- (d) What is the work done by the field of a nucleus in a complete circular orbit of the electron? What if the orbit is elliptical?
 
-   (a) Determine the capacitance of the capacitor.
-
-   (b) What is the potential of the inner sphere?
-
-   (c) Compare the capacitance of this capacitor with that of an isolated sphere of radius 12 cm. Explain why the latter is much smaller.
-
-**2.31** Answer carefully:
-
-   (a) Two large conducting spheres carrying charges Q₁ and Q₂ are brought close to each other. Is the magnitude of electrostatic force between them exactly given by Q₁ Q₂/4πε₀r², where r is the distance between their centres?
-
-   (b) If Coulomb’s law involved 1/r³ dependence (instead of 1/r²), would Gauss’s law be still true ?
-
-   (c) A small test charge is released at rest at a point in an electrostatic field configuration. Will it travel along the field line passing through that point?
-
-   (d) What is the work done by the field of a nucleus in a complete circular orbit of the electron? What if the orbit is elliptical?
-
-   (e) We know that electric field is discontinuous across the surface of a charged conductor. Is electric potential also discontinuous there?
-
-   (f) What meaning would you give to the capacitance of a single conductor?
-
-   (g) Guess a possible reason why water has a much greater dielectric constant (= 80) than say, mica (= 6).
-
-**2.32** A cylindrical capacitor has two co-axial cylinders of length 15 cm and radii 1.5 cm and 1.4 cm. The outer cylinder is earthed and the inner cylinder is given a charge of 3.5 µC. Determine the capacitance of the system and the potential of the inner cylinder. Neglect end effects (i.e., bending of field lines at the ends).
-
-**2.33** A parallel plate capacitor is to be designed with a voltage rating 1 kV, using a material of dielectric constant 3 and dielectric strength about 10⁷ Vm⁻¹. (Dielectric strength is the maximum electric field a material can tolerate without breakdown, i.e., without starting to conduct electricity through partial ionisation.) For safety, we should like the field never to exceed, say 10% of the dielectric strength. What minimum area of the plates is required to have a capacitance of 50 pF?
-
-**2.34** Describe schematically the equipotential surfaces corresponding to
-
-   (a) a constant electric field in the z-direction,
-
-   (b) a field that uniformly increases in magnitude but remains in a constant (say, z) direction,
-
-   (c) a single positive charge at the origin, and
-
-   (d) a uniform grid consisting of long equally spaced parallel charged wires in a plane.
-
-**2.35** A small sphere of radius *r*₁ and charge *q*₁ is enclosed by a spherical shell of radius *r*₂ and charge *q*₂. Show that if *q*₁ is positive, charge will necessarily flow from the sphere to the shell (when the two are connected by a wire) no matter what the charge *q*₂ on the shell is.
-
-**2.36** Answer the following:
-
-   (a) The top of the atmosphere is at about 400 kV with respect to the surface of the earth, corresponding to an electric field that decreases with altitude. Near the surface of the earth, the field is about 100 Vm⁻¹. Why then do we not get an electric shock as we step out of our house into the open? (Assume the house to be a steel cage so there is no field inside!)
-
-   (b) A man fixes outside his house one evening a two metre high insulating slab carrying on its top a large aluminium sheet of area 1m². Will he get an electric shock if he touches the metal sheet next morning?
-
-   (c) The discharging current in the atmosphere due to the small conductivity of air is known to be 1800 A on an average over
+- (e) We know that electric field is discontinuous across the surface of a charged conductor. Is electric potential also discontinuous there?
+- (f) What meaning would you give to the capacitance of a single conductor?
+- (g) Guess a possible reason why water has a much greater dielectric constant (= 80) than say, mica (= 6).
+- **2.32** A cylindrical capacitor has two co-axial cylinders of length 15 cm and radii 1.5 cm and 1.4 cm. The outer cylinder is earthed and the inner cylinder is given a charge of 3.5 µC. Determine the capacitance of the system and the potential of the inner cylinder. Neglect end effects (i.e., bending of field lines at the ends).
+- **2.33** A parallel plate capacitor is to be designed with a voltage rating 1 kV, using a material of dielectric constant 3 and dielectric strength about 10⁷ Vm⁻¹. (Dielectric strength is the maximum electric field a material can tolerate without breakdown, i.e., without starting to conduct electricity through partial ionisation.) For safety, we should like the field never to exceed, say 10% of the dielectric strength. What minimum area of the plates is required to have a capacitance of 50 pF?
+- **2.34** Describe schematically the equipotential surfaces corresponding to
+- (a) a constant electric field in the *z*-direction,
+- (b) a field that uniformly increases in magnitude but remains in a constant (say, *z*) direction,
+- (c) a single positive charge at the origin, and
+- (d) a uniform grid consisting of long equally spaced parallel charged wires in a plane.
+- **2.35** A small sphere of radius *r*₁ and charge *q*₁ is enclosed by a spherical shell of radius *r*₂ and charge *q*₂. Show that if *q*₁ is positive, charge will necessarily flow from the sphere to the shell (when the two are connected by a wire) no matter what the charge *q*₂ on the shell is.
+- **2.36** Answer the following:
+- (a) The top of the atmosphere is at about 400 kV with respect to the surface of the earth, corresponding to an electric field that decreases with altitude. Near the surface of the earth, the field is about 100 Vm⁻¹. Why then do we not get an electric shock as we step out of our house into the open? (Assume the house to be a steel cage so there is no field inside!)
+- (b) A man fixes outside his house one evening a two metre high insulating slab carrying on its top a large aluminium sheet of area 1m². Will he get an electric shock if he touches the metal sheet next morning?
+- (c) The discharging current in the atmosphere due to the small conductivity of air is known to be 1800 A on an average over
 
 - the globe. Why then does the atmosphere not discharge itself completely in due course and become electrically neutral? In other words, what keeps the atmosphere charged?
 - (d) What are the forms of energy into which the electrical energy of the atmosphere is dissipated during a lightning? (Hint: The earth has an electric field of about 100 Vm⁻¹ at its surface in the downward direction, corresponding to a surface charge density = –10⁻⁹ C m⁻². Due to the slight conductivity of the atmosphere up to about 50 km (beyond which it is good conductor), about + 1800 C is pumped every second into the earth as a whole. The earth, however, does not get discharged since thunderstorms and lightning occurring continually all over the globe pump an equal amount of negative charge on the earth.)

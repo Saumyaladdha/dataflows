@@ -2,7 +2,9 @@
 
 *Physics · Class 12 · old NCERT · chapter 11 · reprint 2022-23*
 
-*Printed pages 386–413*
+*Printed pages 387–413*
+
+## Chapter Eleven
 
 ## 11.1 Introduction
 
@@ -49,15 +51,9 @@ Wilhelm Hallwachs and Philipp Lenard investigated the phenomenon of photoelectri
 
 Lenard (1862-1947) observed that when ultraviolet radiations were allowed to fall on the emitter plate of an evacuated glass tube enclosing two electrodes (metal plates), current flows in the circuit (Fig. 11.1). As soon as the ultraviolet radiations were stopped, the current flow also stopped. These observations indicate that when ultraviolet radiations fall on the emitter plate C, electrons are ejected from it which are attracted towards the positive, collector plate A by the electric field. The electrons flow through the evacuated glass tube, resulting in the current flow. Thus, light falling on the surface of the emitter causes current in the external circuit. Hallwachs and Lenard studied how this photo current varied with collector plate potential, and with frequency and intensity of incident light.
 
-![FIGURE 11.1 Experimental arrangement for study of photoelectric effect.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch11/p390_fig01_13112026.png)
+![FIGURE 11.1 Experimental arrangement for study of photoelectric effect.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch11/p390_fig01-ac50be62_08122026_2aaba2d2.png)
 
 **FIGURE 11.1** Experimental arrangement for study of photoelectric effect.
-
-## •
-
-## 
-
-## 
 
 Hallwachs, in 1888, undertook the study further and connected a negatively charged zinc plate to an electroscope. He observed that the zinc plate lost its charge when it was illuminated by ultraviolet light. Further, the uncharged zinc plate became positively charged when it was irradiated by ultraviolet light. Positive charge on a positively charged zinc plate was found to be further enhanced when it was illuminated by ultraviolet light. From these observations he concluded that negatively charged particles were emitted from the zinc plate under the action of ultraviolet light.
 
@@ -67,11 +63,7 @@ It was found that certain metals like zinc, cadmium, magnesium, etc., responded 
 
 ## 11.4 Experimental Study of Photoelectric Effect
 
-![Figure 11.1 depicts a schematic view of the arrangement used for the experimental study of the photoelectric effect. It consists of an evacuated glass/quartz tube having a thin photosensitive plate C and another metal plate A. Monochromatic light from the source S of sufficiently short wavelength passes through the window W and falls on the photosensitive plate C (emitter). A transparent quartz window is sealed on to the glass tube, which permits ultraviolet radiation to pass through it and irradiate the photosensitive plate C. The electrons are emitted by the plate C and are collected by the plate A (collector), by the electric field created by the battery. The battery maintains the potential difference between the plates C and A, that can be varied. The polarity of the plates C and A can be reversed by a commutator. Thus, the plate A can be maintained at a desired positive or negative potential with respect to emitter C. When the collector plate A is positive with respect to the emitter plate C, the electrons are](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch11/004_vec01_13112026.png)
-
-**Figure 11.1** depicts a schematic view of the arrangement used for the experimental study of the photoelectric effect. It consists of an evacuated glass/quartz tube having a thin photosensitive plate C and another metal plate A. Monochromatic light from the source S of sufficiently short wavelength passes through the window W and falls on the photosensitive plate C (emitter). A transparent quartz window is sealed on to the glass tube, which permits ultraviolet radiation to pass through it and irradiate the photosensitive plate C. The electrons are emitted by the plate C and are collected by the plate A (collector), by the electric field created by the battery. The battery maintains the potential difference between the plates C and A, that can be varied. The polarity of the plates C and A can be reversed by a commutator. Thus, the plate A can be maintained at a desired positive or negative potential with respect to emitter C. When the collector plate A is positive with respect to the emitter plate C, the electrons are
-
-attracted to it. The emission of electrons causes flow of electric current in the circuit. The potential difference between the emitter and collector plates is measured by a voltmeter (V) whereas the resulting photo current flowing in the circuit is measured by a microammeter (µA). The photoelectric current can be increased or decreased by varying the potential of collector plate A with respect to the emitter plate C. The intensity and frequency of the incident light can be varied, as can the potential difference *V* between the emitter C and the collector A.
+Figure 11.1 depicts a schematic view of the arrangement used for the experimental study of the photoelectric effect. It consists of an evacuated glass/quartz tube having a thin photosensitive plate C and another metal plate A. Monochromatic light from the source S of sufficiently short wavelength passes through the window W and falls on the photosensitive plate C (emitter). A transparent quartz window is sealed on to the glass tube, which permits ultraviolet radiation to pass through it and irradiate the photosensitive plate C. The electrons are emitted by the plate C and are collected by the plate A (collector), by the electric field created by the battery. The battery maintains the potential difference between the plates C and A, that can be varied. The polarity of the plates C and A can be reversed by a commutator. Thus, the plate A can be maintained at a desired positive or negative potential with respect to emitter C. When the collector plate A is positive with respect to the emitter plate C, the electrons are attracted to it. The emission of electrons causes flow of electric current in the circuit. The potential difference between the emitter and collector plates is measured by a voltmeter (V) whereas the resulting photo current flowing in the circuit is measured by a microammeter (µA). The photoelectric current can be increased or decreased by varying the potential of collector plate A with respect to the emitter plate C. The intensity and frequency of the incident light can be varied, as can the potential difference *V* between the emitter C and the collector A.
 
 We can use the experimental arrangement of Fig. 11.1 to study the variation of photocurrent with (a) intensity of radiation, (b) frequency of incident radiation, (c) the potential difference between the plates A and C, and (d) the nature of the material of plate C. Light of different frequencies can be used by putting appropriate coloured filter or coloured glass in the path of light falling on the emitter C. The intensity of light is varied by changing the distance of the light source from the emitter.
 
@@ -89,7 +81,7 @@ We first keep the plate A at some positive potential with respect to the plate C
 
 We now apply a negative (retarding) potential to the plate A with respect to the plate C and make it increasingly negative gradually. When the polarity is reversed, the electrons are repelled and only the sufficiently energetic electrons are able to reach the collector A. The photocurrent is found to decrease rapidly until it drops to zero at a certain sharply defined, critical value of the negative potential *V*₀ on the plate A. For a particular frequency of incident radiation, *the minimum negative (retarding) potential V*₀ given to the plate A for which the photocurrent stops or becomes zero is called the cut-off or stopping potential.
 
-![FIGURE 11.3 Variation of photocurrent with collector plate potential for different intensity of incident radiation.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch11/p391_fig01_13112026.png)
+![FIGURE 11.3 Variation of photocurrent with collector plate potential for different intensity of incident radiation.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch11/p391_fig01-6d0eb0bb_08122026_36ae246e.png)
 
 **FIGURE 11.3** Variation of photocurrent with collector plate potential for different intensity of incident radiation.
 
@@ -109,7 +101,7 @@ We now study the relation between the frequency ν of the incident radiation and
 
 **FIGURE 11.4** Variation of photoelectric current with collector plate potential for different frequencies of incident radiation.
 
-![FIGURE 11.5 Variation of stopping potential V₀ with frequency ν of incident radiation for a given photosensitive material.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch11/p392_fig01_13112026.png)
+![FIGURE 11.5 Variation of stopping potential V₀ with frequency ν of incident radiation for a given photosensitive material.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch11/p392_fig01-85469ee8_08122026_dcd2b1e8.png)
 
 **FIGURE 11.5** Variation of stopping potential V₀ with frequency ν of incident radiation for a given photosensitive material.
 
@@ -121,7 +113,7 @@ The graph shows that
 These observations have two implications:
 
 - (i) *The maximum kinetic energy of the photoelectrons varies linearly with the frequency of incident radiation, but is independent of its intensity*.
-- (ii) *For a frequency* ν *of incident radiation, lower than the cut-off* frequency ν₀, no photoelectric emission is possible even if the intensity is large.
+- (ii) *For a frequency* ν *of incident radiation, lower than the cut-off frequency* ν₀, *no photoelectric emission is possible even if the intensity is large*.
 
 This minimum, cut-off frequency ν₀, is called the *threshold frequency*. It is different for different metals.
 
@@ -135,11 +127,10 @@ We now summarise the experimental features and observations described in this se
 - (ii) For a given photosensitive material and frequency of incident radiation, saturation current is found to be proportional to the intensity of incident radiation whereas the stopping potential is independent of its intensity (Fig. 11.3).
 - (iii) For a given photosensitive material, there exists a certain minimum cut-off frequency of the incident radiation, called the *threshold frequency*, below which no emission of photoelectrons takes place, no matter how intense the incident light is. Above the threshold frequency, the stopping potential or equivalently the maximum kinetic
 
-energy of the emitted photoelectrons increases linearly with the frequency of the incident radiation, but is independent of its intensity (Fig. 11.5). (iv) The photoelectric emission is an instantaneous process without any
+- energy of the emitted photoelectrons increases linearly with the frequency of the incident radiation, but is independent of its intensity (Fig. 11.5).
+- (iv) The photoelectric emission is an instantaneous process without any apparent time lag (∼10⁻⁹s or less), even when the incident radiation is made exceedingly dim.
 
-apparent time lag (∼10<sup>– 9</sup>s or less), even when the incident radiation is made exceedingly dim.
-
-## 11.5 Photoelectric Effect and Wave Theory
+## 11.5 Photoelectric Effect and Wave Theory of Light
 
 The wave nature of light was well established by the end of the nineteenth century. The phenomena of interference, diffraction and polarisation were explained in a natural and satisfactory way by the wave picture of light. According to this picture, light is an electromagnetic wave consisting of electric and magnetic fields with continuous distribution of energy over the region of space over which the wave is extended. Let us now see if this wave picture of light can explain the observations on photoelectric emission given in the previous section.
 
@@ -177,7 +168,6 @@ Equation (11.3) shows that the greater the work function φ₀, the higher the m
 - In this picture, intensity of radiation as noted above, is proportional to the number of energy quanta per unit area per unit time. The greater the number of energy quanta available, the greater is the number of electrons absorbing the energy quanta and greater, therefore, is the number of electrons coming out of the metal (for ν > ν₀). This explains why, for ν > ν₀ , photoelectric current is proportional to intensity.
 
 - In Einstein’s picture, the basic elementary process involved in photoelectric effect is the absorption of a light quantum by an electron. This process is instantaneous. Thus, whatever may be the intensity i.e., the number of quanta of radiation per unit area per unit time, photoelectric emission is instantaneous. Low intensity does not mean delay in emission, since the basic elementary process is the same. Intensity only determines how many electrons are able to participate in the elementary process (absorption of a light quantum by a single electron) and, therefore, the photoelectric current.
-- •
 
 Using Eq. (11.1), the photoelectric equation, Eq. (11.2), can be written as
 
@@ -205,7 +195,9 @@ We can summarise the photon picture of electromagnetic radiation as follows:
 
 **Example 11.1** Monochromatic light of frequency 6.0 ×10¹⁴ Hz is produced by a laser. The power emitted is 2.0 ×10⁻³ W. (a) What is the energy of a photon in the light beam? (b) How many photons per second, on an average, are emitted by the source?
 
-**Solution** (a) Each photon has an energy *E* = *h* ν = ( 6.63 ×10⁻³⁴ J s) (6.0 ×10¹⁴ Hz) = 3.98 × 10⁻¹⁹ J
+**Solution** (a) Each photon has an energy
+
+*E* = *h* ν = ( 6.63 ×10⁻³⁴ J s) (6.0 ×10¹⁴ Hz) = 3.98 × 10⁻¹⁹ J
 
 (b) If *N* is the number of photons emitted by the source per second, the power *P* transmitted in the beam equals *N* times the energy per photon *E*, so that *P* = *N E*. Then
 
@@ -234,6 +226,8 @@ Thus, for frequencies less than this threshold frequency, no photoelectrons are 
 $$
 eV_0 = h\nu - \phi_0 = \frac{hc}{\lambda} - \phi_0 \\ \text{or,} \quad \lambda = hc/(eV_0 + \phi_0) \\ = \frac{(6.63 \times 10^{-34}\,\mathrm{J\,s}) \times (3 \times 10^{8}\,\mathrm{m/s})}{(0.60\,\mathrm{eV} + 2.14\,\mathrm{eV})} \\ = \frac{19.89 \times 10^{-26}\,\mathrm{J\,m}}{(2.74\,\mathrm{eV})} \\ \lambda = \frac{19.89 \times 10^{-26}\,\mathrm{J\ m}}{2.74 \times 1.6 \times 10^{-19}\,\mathrm{J}} = 454\ \mathrm{nm}
 $$
+
+ **Example 11.2**
 
 **Example 11.3** The wavelength of light in the visible region is about 390 nm for violet colour, about 550 nm (average wavelength) for yellow-green colour and about 760 nm for red colour. (a) What are the energies of photons in (eV) at the (i) violet end, (ii) average wavelength, yellow-green colour, and (iii) red end of the visible spectrum? (Take *h* = 6.63×10⁻³⁴ J s and 1 eV = 1.6×10 ⁻¹⁹J.) (b) From which of the photosensitive materials with work functions listed in Table 11.1 and using the results of (i), (ii) and (iii) of (a), can you build a photoelectric device that operates with visible light?
 
@@ -299,31 +293,29 @@ A photocell is a technological application of the photoelectric effect. It is a 
 
 When light of suitable wavelength falls on the emitter C, photoelectrons are emitted. These photoelectrons are drawn to the collector A. Photocurrent of the order of a few microampere can be normally obtained from a photo cell.
 
+![A photo cell](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch11/p399_fig01_08122026_6079e7f2.png)
+
+A photo cell
+
 A photocell converts a change in intensity of illumination into a change in photocurrent. This current can be used to operate control systems and in light measuring devices. A photocell of lead sulphide sensitive to infrared radiation is used in electronic ignition circuits.
 
 In scientific work, photo cells are used whenever it is necessary to measure the intensity of light. Light meters in photographic cameras make use of photo cells to measure the intensity of incident light. The photocells, inserted in the door light electric circuit, are used as automatic door opener. A person approaching a doorway may interrupt a light beam which is incident on a photocell. The abrupt change in photocurrent may be used to start a motor which opens the door or rings an alarm. They are used in the control of a counting device which records every interruption of the light beam caused by a person or object passing across the beam. So photocells help count the persons entering an auditorium, provided they enter the hall one by one. They are used for detection of traffic law defaulters: an alarm may be sounded whenever a beam of (*invisible*) radiation is intercepted.
-
-A photo cell
 
 In burglar alarm, (invisible) ultraviolet light is continuously made to fall on a photocell installed at the doorway. A person entering the door interrupts the beam falling on the photocell. The abrupt change in photocurrent is used to start an electric bell ringing. In fire alarm, a number of photocells are installed at suitable places in a building. In the event of breaking out of fire, light radiations fall upon the photocell. This completes the electric circuit through an electric bell or a siren which starts operating as a warning signal.
 
 Photocells are used in the reproduction of sound in motion pictures and in the television camera for scanning and telecasting scenes. They are used in industries for detecting minor flaws or holes in metal sheets.
 
-*p* = *m v* = 0.12 kg × 20 m s<sup>–1</sup> = 2.40 kg m s<sup>–1</sup>
+$$
+p = m v = 0.12\ \text{kg} \times 20\ \text{m s}^{-1} = 2.40\ \text{kg m s}^{-1}
+$$
 
-34
-
-6.63 10 J s 2.40 kg m s <sup>1</sup>
-
-λ = *h*
-
- = 2.76 × 10<sup>–34</sup> m
-
-*p* = 
-
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch11/p400_fig01_13112026.png)
+$$
+\lambda = \dfrac{h}{p} = \dfrac{6.63 \times 10^{-34}\ \text{J s}}{2.40\ \text{kg m s}^{-1}} = 2.76 \times 10^{-34}\ \text{m}
+$$
 
 This wavelength is so small that it is beyond any measurement. This is the reason why macroscopic objects in our daily life do not show wave-like properties. On the other hand, in the sub-atomic domain, the wave character of particles is significant and measurable.
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch11/p400_fig01-a279834d_08122026_625e7483.png)
 
 LOUIS VICTOR DE BROGLIE (1892 – 1987)
 
@@ -357,7 +349,7 @@ $$
 
 where *V* is the magnitude of accelerating potential in volts. For a 120 V accelerating potential, Eq. (11.11) gives λ = 0.112 nm. This wavelength is of the same order as the spacing between the atomic planes in crystals. This suggests that matter waves associated with an electron could be verified by crystal diffraction experiments analogous to X-ray diffraction. We describe the experimental verification of the de Broglie hypothesis in the next section. In 1929, de Broglie was awarded the Nobel Prize in Physics for his discovery of the wave nature of electrons.
 
-The matter–wave picture elegantly incorporated the Heisenberg’s *uncertainty principle*. According to the principle, it is not possible to measure *both* the position and momentum of an electron (or any other particle) *at the same time* exactly. There is always some uncertainty (∆ *x*) in the specification of position and some uncertainty (∆*p*) in the specification of momentum. The product of ∆*x* and ∆*p* is of the order of ħ* (wit*h* ħ = h/2π), i.e.,
+The matter–wave picture elegantly incorporated the Heisenberg’s *uncertainty principle*. According to the principle, it is not possible to measure *both* the position and momentum of an electron (or any other particle) *at the same time* exactly. There is always some uncertainty (∆ *x*) in the specification of position and some uncertainty (∆*p*) in the specification of momentum. The product of ∆*x* and ∆*p* is of the order of ħ* (with ħ = *h*/2π), i.e.,
 
 $$
 \Delta x \, \Delta p \approx \hbar \tag{11.12}
@@ -365,11 +357,11 @@ $$
 
 Equation (11.12) allows the possibility that ∆*x* is zero; but then ∆*p* must be infinite in order that the product is non-zero. Similarly, if ∆*p* is zero, ∆*x* must be infinite. Ordinarily, both ∆*x* and ∆*p* are non-zero such that their product is of the order of ħ.
 
-Now, if an electron has a definite momentum *p*, (i.e.∆*p* = 0), by the de Broglie relation, it has a definite wavelength λ. A wave of definite (single)
+Now, if an electron has a definite momentum *p*, (i.e.∆*p* = 0), by the de Broglie relation, it has a definite wavelength λ. A wave of definite (single) wavelength extends all over space. By Born’s probability interpretation this means that the electron is not localised in any finite region of space. That is, its position uncertainty is infinite (∆*x* → ∞), which is consistent with the uncertainty principle.
 
-**\*** A more rigorous treatment gives ∆*x* ∆*p* ≥ ħ/2. wavelength extends all over space. By Born’s probability interpretation this means that the electron is not localised in any finite region of space. That is, its position uncertainty is infinite (∆*x* → ∞), which is consistent with the uncertainty principle.
+**\*** A more rigorous treatment gives ∆*x* ∆*p* ≥ ħ/2.
 
-![FIGURE 11.6 (a) The wave packet description of an electron. The wave packet corresponds to a spread of wavelength around some central wavelength (and hence by de Broglie relation, a spread in momentum). Consequently, it is associated with an uncertainty in position (∆x) and an uncertainty in momentum (∆p). (b) The matter wave corresponding to a definite momentum of an electron extends all over space. In this case, ∆p = 0 and ∆x →∞.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch11/p401_fig01_13112026.png)
+![FIGURE 11.6 (a) The wave packet description of an electron. The wave packet corresponds to a spread of wavelength around some central wavelength (and hence by de Broglie relation, a spread in momentum). Consequently, it is associated with an uncertainty in position (∆x) and an uncertainty in momentum (∆p). (b) The matter wave corresponding to a definite momentum of an electron extends all over space. In this case, ∆p = 0 and ∆x →∞.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch11/p401_fig01-1b9ee7e7_08122026_1427b2de.png)
 
 **FIGURE 11.6** (a) The wave packet description of an electron. The wave packet corresponds to a spread of wavelength around some central wavelength (and hence by de Broglie relation, a spread in momentum). Consequently, it is associated with an uncertainty in position (∆*x*) and an uncertainty in momentum (∆*p*). (b) The matter wave corresponding to a definite momentum of an electron extends all over space. In this case, ∆*p* = 0 and ∆*x* →∞.
 
@@ -381,13 +373,35 @@ In Chapter 12, the de Broglie relation will be seen to justify Bohr’s postulat
 
 Figure 11.6 shows a schematic diagram of (a) a localised wave packet, and (b) an extended wave with fixed wavelength.
 
-λ = 0.135 nm (b) For the ball: Mass *m*′ = 0.150 kg, speed *v* ′ = 30.0 m/s. Then momentum *p*′ = m′ v′ = 0.150 (kg) × 30.0 (m/s) *p*′= 4.50 kg m/s de Broglie wavelengt*h* λ′ = h/*p*′.
+**Example 11.4** What is the de Broglie wavelength associated with (a) an electron moving with a speed of 5.4×10⁶ m/s, and (b) a ball of mass 150 g travelling at 30.0 m/s?
+
+**Solution**
+
+(a) For the electron:
+
+Mass *m* = 9.11×10⁻³¹ kg, speed *v* = 5.4×10⁶ m/s. Then, momentum
+
+*p* = *m v* = 9.11×10⁻³¹ (kg) × 5.4 × 10⁶ (m/s)
+
+*p* = 4.92 × 10⁻²⁴ kg m/s
+
+de Broglie wavelength, λ = *h*/*p*
 
 $$
-= \frac{6.63 \times 10^{-34} \text{ J s}}{4.92 \times 10^{-24} \text{ kg m/s}}
+\begin{array}{l}\displaystyle \quad = \frac{6.63 \times 10^{-34} \text{ J s}}{4.92 \times 10^{-24} \text{ kg m/s}} \\[6pt] \lambda = 0.135 \ \text{nm}\end{array}
 $$
 
-**Example 11.4** What is the de Broglie wavelength associated with (a) an electron moving with a speed of 5.4×10⁶ m/s, and (b) a ball of mass 150 g travelling at 30.0 m/s? **Solution** (a) For the electron: Mass m = 9.11×10⁻³¹ kg, speed v = 5.4×10⁶ m/s. Then, momentum p = m v = 9.11×10⁻³¹ (kg) × 5.4 × 10⁶ (m/s) p = 4.92 × 10⁻²⁴ kg m/s de Broglie wavelength, λ = h/p
+ **Example 11.4**
+
+(b) For the ball:
+
+Mass *m*′ = 0.150 kg, speed *v* ′ = 30.0 m/s.
+
+Then momentum *p*′ = *m*′ v′ = 0.150 (kg) × 30.0 (m/s)
+
+*p*′= 4.50 kg *m*/s
+
+de Broglie wavelength λ′ = *h*/*p*′.
 
 $$
 = \frac{6.63 \times 10^{-34} \ \mathrm{J\,s}}{4.50 \times \ \mathrm{kg\,m/s}} \\ \lambda' = 1.47 \times 10^{-34} \ \mathrm{m}
@@ -447,11 +461,13 @@ The de Broglie wavelength associated with an electron in this case is of the ord
 
 The wave nature of electrons was first experimentally verified by C.J. Davisson and L.H. Germer in 1927 and independently by G.P. Thomson, in 1928, who observed diffraction effects with beams of electrons scattered by crystals. Davisson and Thomson shared the Nobel Prize in 1937 for their experimental discovery of diffraction of electrons by crystals.
 
-![FIGURE 11.7 Davisson-Germer electron diffraction arrangement.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch11/p403_fig01_13112026.png)
+![FIGURE 11.7 Davisson-Germer electron diffraction arrangement.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch11/p403_fig01-a9bd2a05_08122026_63d5e6b5.png)
 
 **FIGURE 11.7** Davisson-Germer electron diffraction arrangement.
 
 The experimental arrange-ment used by Davisson and Germer is schematically shown in Fig. 11.7. It consists of an electron gun which comprises of a tungsten filament F, coated with barium oxide and heated by a low voltage power supply (L.T. or battery). Electrons emitted by the filament are accelerated to a desired velocity by applying suitable potential/voltage from a high voltage power supply (H.T. or battery). They are made to pass through a cylinder with fine holes along its axis, producing a fine collimated beam. The beam is made to fall on the surface of a nickel crystal. The electrons are scattered in all directions by the atoms of the crystal. The intensity of the electron beam, scattered in a given direction, is measured by the electron detector (collector). The detector can be moved on a circular scale and is connected to a sensitive galvanometer, which records the current. The deflection of the galvanometer is proportional to the intensity of the electron beam entering the collector. The apparatus is enclosed in an evacuated chamber. By moving the detector on the circular scale at different positions, the intensity of the scattered electron beam is measured for different values of angle of scattering θ which is the angle between the incident and the scattered electron beams. The variation of the intensity (*I*) of the scattered electrons with the angle of scattering θ is obtained for different accelerating voltages.
+
+••••
 
 The experiment was performed by varying the accelarating voltage from 44 V to 68 V. It was noticed that a strong peak appeared in the intensity (*I*) of the scattered electron for an accelarating voltage of 54V at a scattering angle θ = 50°
 
@@ -511,92 +527,53 @@ This photoelectric equation explains all the features of the photoelectric effec
 
 4. Observations on photoelectric effect imply that in the event of matter-light interaction, *absorption of energy takes place in discrete units of h*ν. This is not quite the same as saying that light consists of particles, each of energy *h*ν.
 5. Observations on the stopping potential (its independence of intensity and dependence on frequency) are the crucial discriminator between the wave-picture and photon-picture of photoelectric effect.
-6. The wavelengt*h* of a matter wave given by λ = h/p has physical significance; its phase velocity vₚ has no physical significance. However, the group velocity of the matter wave is physically meaningful and equals the velocity of the particle.
+6. The wavelength of a matter wave given by λ = h/p has physical significance; its phase velocity vₚ has no physical significance. However, the group velocity of the matter wave is physically meaningful and equals the velocity of the particle.
 
 ## Exercises
 
-**11.1** Find the
+- **11.1** Find the
+- (a) maximum frequency, and
+- (b) minimum wavelength of X-rays produced by 30 kV electrons.
+- **11.2** The work function of caesium metal is 2.14 eV. When light of frequency 6 ×10¹⁴Hz is incident on the metal surface, photoemission of electrons occurs. What is the
+- (a) maximum kinetic energy of the emitted electrons,
+- (b) Stopping potential, and
+- (c) maximum speed of the emitted photoelectrons?
+- **11.3** The photoelectric cut-off voltage in a certain experiment is 1.5 V. What is the maximum kinetic energy of photoelectrons emitted?
+- **11.4** Monochromatic light of wavelength 632.8 nm is produced by a helium-neon laser. The power emitted is 9.42 mW.
+- (a) Find the energy and momentum of each photon in the light beam,
+- (b) How many photons per second, on the average, arrive at a target irradiated by this beam? (Assume the beam to have uniform cross-section which is less than the target area), and
+- (c) How fast does a hydrogen atom have to travel in order to have the same momentum as that of the photon?
+- **11.5** The energy flux of sunlight reaching the surface of the earth is 1.388 × 10³ W/m². How many photons (nearly) per square metre are incident on the Earth per second? Assume that the photons in the sunlight have an average wavelength of 550 nm.
+- **11.6** In an experiment on photoelectric effect, the slope of the cut-off voltage versus frequency of incident light is found to be 4.12 × 10⁻¹⁵ V s. Calculate the value of Planck’s constant.
+- **11.7** A 100W sodium lamp radiates energy uniformly in all directions. The lamp is located at the centre of a large sphere that absorbs all the sodium light which is incident on it. The wavelength of the sodium light is 589 nm. (a) What is the energy per photon associated
 
-   (a) maximum frequency, and
-
-   (b) minimum wavelength of X-rays produced by 30 kV electrons.
-
-**11.2** The work function of caesium metal is 2.14 eV. When light of frequency 6 ×10¹⁴Hz is incident on the metal surface, photoemission of electrons occurs. What is the
-
-   (a) maximum kinetic energy of the emitted electrons,
-
-   (b) Stopping potential, and
-
-   (c) maximum speed of the emitted photoelectrons?
-
-**11.3** The photoelectric cut-off voltage in a certain experiment is 1.5 V. What is the maximum kinetic energy of photoelectrons emitted?
-
-**11.4** Monochromatic light of wavelength 632.8 nm is produced by a helium-neon laser. The power emitted is 9.42 mW.
-
-   (a) Find the energy and momentum of each photon in the light beam,
-
-   (b) How many photons per second, on the average, arrive at a target irradiated by this beam? (Assume the beam to have uniform cross-section which is less than the target area), and
-
-   (c) How fast does a hydrogen atom have to travel in order to have the same momentum as that of the photon?
-
-**11.5** The energy flux of sunlight reaching the surface of the earth is 1.388 × 10³ W/m². How many photons (nearly) per square metre are incident on the Earth per second? Assume that the photons in the sunlight have an average wavelength of 550 nm.
-
-**11.6** In an experiment on photoelectric effect, the slope of the cut-off voltage versus frequency of incident light is found to be 4.12 × 10⁻¹⁵ V s. Calculate the value of Planck’s constant.
-
-**11.7** A 100W sodium lamp radiates energy uniformly in all directions. The lamp is located at the centre of a large sphere that absorbs all the sodium light which is incident on it. The wavelength of the sodium light is 589 nm. (a) What is the energy per photon associated
-
-   with the sodium light? (b) At what rate are the photons delivered to the sphere?
-
-**11.8** The threshold frequency for a certain metal is 3.3 × 10¹⁴ Hz. If light of frequency 8.2 × 10¹⁴ Hz is incident on the metal, predict the cut-off voltage for the photoelectric emission.
-
-**11.9** The work function for a certain metal is 4.2 eV. Will this metal give photoelectric emission for incident radiation of wavelength 330 nm?
-
-**11.10** Light of frequency 7.21 × 10¹⁴ Hz is incident on a metal surface. Electrons with a maximum speed of 6.0 × 10⁵ m/s are ejected from the surface. What is the threshold frequency for photoemission of electrons?
-
-**11.11** Light of wavelength 488 nm is produced by an argon laser which is used in the photoelectric effect. When light from this spectral line is incident on the emitter, the stopping (cut-off) potential of photoelectrons is 0.38 V. Find the work function of the material from which the emitter is made.
-
-**11.12** Calculate the
-
-   (a) momentum, and
-
-   (b) de Broglie wavelength of the electrons accelerated through a potential difference of 56 V.
-
-**11.13** What is the
-
-   (a) momentum,
-
-   (b) speed, and
-
-   (c) de Broglie wavelength of an electron with kinetic energy of 120 eV.
-
-**11.14** The wavelength of light from the spectral emission line of sodium is 589 nm. Find the kinetic energy at which
-
-   (a) an electron, and
-
-   (b) a neutron, would have the same de Broglie wavelength.
-
-**11.15** What is the de Broglie wavelength of
-
-   (a) a bullet of mass 0.040 kg travelling at the speed of 1.0 km/s,
-
-   (b) a ball of mass 0.060 kg moving at a speed of 1.0 m/s, and
-
-   (c) a dust particle of mass 1.0 × 10⁻⁹ kg drifting with a speed of 2.2 m/s?
-
-**11.16** An electron and a photon each have a wavelength of 1.00 nm. Find
-
-   (a) their momenta,
-
-   (b) the energy of the photon, and
-
-   (c) the kinetic energy of electron.
-
-**11.17** (a) For what kinetic energy of a neutron will the associated de Broglie wavelength be 1.40 × 10⁻¹⁰ m?
-(b) Also find the de Broglie wavelength of a neutron, in thermal equilibrium with matter, having an average kinetic energy of (3/2) *k T* at 300 K.
-
-**11.18** Show that the wavelength of electromagnetic radiation is equal to the de Broglie wavelength of its quantum (photon).
-
-**11.19** What is the de Broglie wavelength of a nitrogen molecule in air at 300 K? Assume that the molecule is moving with the root-mean-square speed of molecules at this temperature. (Atomic mass of nitrogen = 14.0076 u)
+- with the sodium light? (b) At what rate are the photons delivered to the sphere?
+- **11.8** The threshold frequency for a certain metal is 3.3 × 10¹⁴ Hz. If light of frequency 8.2 × 10¹⁴ Hz is incident on the metal, predict the cut-off voltage for the photoelectric emission.
+- **11.9** The work function for a certain metal is 4.2 eV. Will this metal give photoelectric emission for incident radiation of wavelength 330 nm?
+- **11.10** Light of frequency 7.21 × 10¹⁴ Hz is incident on a metal surface. Electrons with a maximum speed of 6.0 × 10⁵ m/s are ejected from the surface. What is the threshold frequency for photoemission of electrons?
+- **11.11** Light of wavelength 488 nm is produced by an argon laser which is used in the photoelectric effect. When light from this spectral line is incident on the emitter, the stopping (cut-off) potential of photoelectrons is 0.38 V. Find the work function of the material from which the emitter is made.
+- **11.12** Calculate the
+- (a) momentum, and
+- (b) de Broglie wavelength of the electrons accelerated through a potential difference of 56 V.
+- **11.13** What is the
+- (a) momentum,
+- (b) speed, and
+- (c) de Broglie wavelength of an electron with kinetic energy of 120 eV.
+- **11.14** The wavelength of light from the spectral emission line of sodium is 589 nm. Find the kinetic energy at which
+- (a) an electron, and
+- (b) a neutron, would have the same de Broglie wavelength.
+- **11.15** What is the de Broglie wavelength of
+- (a) a bullet of mass 0.040 kg travelling at the speed of 1.0 km/s,
+- (b) a ball of mass 0.060 kg moving at a speed of 1.0 m/s, and
+- (c) a dust particle of mass 1.0 × 10⁻⁹ kg drifting with a speed of 2.2 m/s?
+- **11.16** An electron and a photon each have a wavelength of 1.00 nm. Find
+- (a) their momenta,
+- (b) the energy of the photon, and
+- (c) the kinetic energy of electron.
+- **11.17** (a) For what kinetic energy of a neutron will the associated de Broglie wavelength be 1.40 × 10⁻¹⁰ m?
+- (b) Also find the de Broglie wavelength of a neutron, in thermal equilibrium with matter, having an average kinetic energy of (3/2) *k T* at 300 K.
+- **11.18** Show that the wavelength of electromagnetic radiation is equal to the de Broglie wavelength of its quantum (photon).
+- **11.19** What is the de Broglie wavelength of a nitrogen molecule in air at 300 K? Assume that the molecule is moving with the root-mean-square speed of molecules at this temperature. (Atomic mass of nitrogen = 14.0076 u)
 
 ### ADDITIONAL EXERCISES
 
@@ -608,62 +585,43 @@ This photoelectric equation explains all the features of the photoelectric effec
 
    [**Note**: Exercises 11.20(b) and 11.21(b) take you to relativistic mechanics which is beyond the scope of this book. They have been inserted here simply to emphasise the point that the formulas you use in part (a) of the exercises are not valid at very high speeds or energies. See answers at the end to know what ‘very high speed or energy’ means.]
 
-**11.22** An electron gun with its collector at a potential of 100 V fires out electrons in a spherical bulb containing hydrogen gas at low pressure (∼10⁻² mm of Hg). A magnetic field of 2.83 × 10⁻⁴ T curves the path of the electrons in a circular orbit of radius 12.0 cm. (The path can be viewed because the gas ions in the path focus the beam by attracting electrons, and emitting light by electron capture; this method is known as the ‘fine beam tube’ method.) Determine *e/m* from the data.
+- **11.22** An electron gun with its collector at a potential of 100 V fires out electrons in a spherical bulb containing hydrogen gas at low pressure (∼10⁻² mm of Hg). A magnetic field of 2.83 × 10⁻⁴ T curves the path of the electrons in a circular orbit of radius 12.0 cm. (The path can be viewed because the gas ions in the path focus the beam by attracting electrons, and emitting light by electron capture; this method is known as the ‘fine beam tube’ method.) Determine *e/m* from the data.
+- **11.23** (a) An X-ray tube produces a continuous spectrum of radiation with its short wavelength end at 0.45 Å. What is the maximum energy of a photon in the radiation?
+- (b) From your answer to (a), guess what order of accelerating voltage (for electrons) is required in such a tube?
+- **11.24** In an accelerator experiment on high-energy collisions of electrons with positrons, a certain event is interpreted as annihilation of an electron-positron pair of total energy 10.2 BeV into two γ-rays of equal energy. What is the wavelength associated with each γ-ray? (1BeV = 10⁹ eV)
+- **11.25** Estimating the following two numbers should be interesting. The first number will tell you why radio engineers do not need to worry much about photons! The second number tells you why our eye can never ‘count photons’, even in barely detectable light.
+- (a) The number of photons emitted per second by a Medium wave transmitter of 10 kW power, emitting radiowaves of wavelength 500 m.
+- (b) The number of photons entering the pupil of our eye per second corresponding to the minimum intensity of white light that we
 
-**11.23** (a) An X-ray tube produces a continuous spectrum of radiation with its short wavelength end at 0.45 Å. What is the maximum energy of a photon in the radiation?
-(b) From your answer to (a), guess what order of accelerating voltage (for electrons) is required in such a tube?
+- humans can perceive (∼10⁻¹⁰ W m⁻²). Take the area of the pupil to be about 0.4 cm², and the average frequency of white light to be about 6 × 10¹⁴ Hz.
+- **11.26** Ultraviolet light of wavelength 2271 Å from a 100 W mercury source irradiates a photo-cell made of molybdenum metal. If the stopping potential is –1.3 V, estimate the work function of the metal. How would the photo-cell respond to a high intensity (∼10⁵ W m⁻²) red light of wavelength 6328 Å produced by a He-Ne laser?
+- **11.27** Monochromatic radiation of wavelength 640.2 nm (1nm = 10⁻⁹ m) from a neon lamp irradiates photosensitive material made of caesium on tungsten. The stopping voltage is measured to be 0.54 V. The source is replaced by an iron source and its 427.2 nm line irradiates the same photo-cell. Predict the new stopping voltage.
+- **11.28** A mercury lamp is a convenient source for studying frequency dependence of photoelectric emission, since it gives a number of spectral lines ranging from the UV to the red end of the visible spectrum. In our experiment with rubidium photo-cell, the following lines from a mercury source were used: λ₁ = 3650 Å, λ₂= 4047 Å, λ₃= 4358 Å, λ₄= 5461 Å, λ₅= 6907 Å, The stopping voltages, respectively, were measured to be: *V*₀₁ = 1.28 V, *V*₀₂ = 0.95 V, *V*₀₃ = 0.74 V, *V*₀₄ = 0.16 V, *V*₀₅ = 0 V Determine the value of Planck’s constant *h*, the threshold frequency and work function for the material. [*Note*: You will notice that to get *h* from the data, you will need to know *e* (which you can take to be 1.6 × 10⁻¹⁹ C). Experiments of this kind on Na, Li, K, etc. were performed by Millikan, who, using his own value of *e* (from the oil-drop experiment) confirmed Einstein’s photoelectric equation and at the same time gave an independent estimate of the value of *h*.]
+- **11.29** The work function for the following metals is given: Na: 2.75 eV; K: 2.30 eV; Mo: 4.17 eV; Ni: 5.15 eV. Which of these metals will not give photoelectric emission for a radiation of wavelength 3300 Å from a He-Cd laser placed 1 m away from the photocell? What happens if the laser is brought nearer and placed 50 cm away?
+- **11.30** Light of intensity 10⁻⁵ W m⁻² falls on a sodium photo-cell of surface area 2 cm². Assuming that the top 5 layers of sodium absorb the incident energy, estimate time required for photoelectric emission in the wave-picture of radiation. The work function for the metal is given to be about 2 eV. What is the implication of your answer?
+- **11.31** Crystal diffraction experiments can be performed using X-rays, or electrons accelerated through appropriate voltage. Which probe has greater energy? (For quantitative comparison, take the wavelength of the probe equal to 1 Å, which is of the order of inter-atomic spacing in the lattice) (mₑ=9.11 × 10⁻³¹ kg).
+- **11.32** (a) Obtain the de Broglie wavelength of a neutron of kinetic energy 150 eV. As you have seen in Exercise 11.31, an electron beam of this energy is suitable for crystal diffraction experiments. Would a neutron beam of the same energy be equally suitable? Explain. (mₙ = 1.675 × 10⁻²⁷ kg)
 
-**11.24** In an accelerator experiment on high-energy collisions of electrons with positrons, a certain event is interpreted as annihilation of an electron-positron pair of total energy 10.2 BeV into two γ-rays of equal energy. What is the wavelength associated with each γ-ray? (1BeV = 10⁹ eV)
+- (b) Obtain the de Broglie wavelength associated with thermal neutrons at room temperature (27 °C). Hence explain why a fast neutron beam needs to be thermalised with the environment before it can be used for neutron diffraction experiments.
+- **11.33** An electron microscope uses electrons accelerated by a voltage of 50 kV. Determine the de Broglie wavelength associated with the electrons. If other factors (such as numerical aperture, etc.) are taken to be roughly the same, how does the resolving power of an electron microscope compare with that of an optical microscope which uses yellow light?
+- **11.34** The wavelength of a probe is roughly a measure of the size of a structure that it can probe in some detail. The quark structure of protons and neutrons appears at the minute length-scale of 10⁻¹⁵ m or less. This structure was first probed in early 1970’s using high energy electron beams produced by a linear accelerator at Stanford, USA. Guess what might have been the order of energy of these electron beams. (Rest mass energy of electron = 0.511 MeV.)
+- **11.35** Find the typical de Broglie wavelength associated with a He atom in helium gas at room temperature (27 °C) and 1 atm pressure; and compare it with the mean separation between two atoms under these conditions.
+- **11.36** Compute the typical de Broglie wavelength of an electron in a metal at 27 °C and compare it with the mean separation between two electrons in a metal which is given to be about 2 × 10⁻¹⁰ m.
 
-**11.25** Estimating the following two numbers should be interesting. The first number will tell you why radio engineers do not need to worry much about photons! The second number tells you why our eye can never ‘count photons’, even in barely detectable light.
+[*Note*: Exercises 11.35 and 11.36 reveal that while the wave-packets associated with gaseous molecules under ordinary conditions are non-overlapping, the electron wave-packets in a metal strongly overlap with one another. This suggests that whereas molecules in an ordinary gas can be distinguished apart, electrons in a metal cannot be distintguished apart from one another. This indistinguishibility has many fundamental implications which you will explore in more advanced Physics courses.]
 
-   (a) The number of photons emitted per second by a Medium wave transmitter of 10 kW power, emitting radiowaves of wavelength 500 m.
+- **11.37** Answer the following questions:
+- (a) Quarks inside protons and neutrons are thought to carry fractional charges [(+2/3)*e* ; (–1/3)*e*]. Why do they not show up in Millikan’s oil-drop experiment?
+- (b) What is so special about the combination *e/m*? Why do we not simply talk of *e* and *m* separately?
+- (c) Why should gases be insulators at ordinary pressures and start conducting at very low pressures?
+- (d) Every metal has a definite work function. Why do all photoelectrons not come out with the same energy if incident radiation is monochromatic? Why is there an energy distribution of photoelectrons?
+- (e) The energy and momentum of an electron are related to the frequency and wavelength of the associated matter wave by the relations:
 
-   (b) The number of photons entering the pupil of our eye per second corresponding to the minimum intensity of white light that we
+$$
+E = h \nu, \; p = \frac{h}{\lambda}
+$$
 
-   humans can perceive (∼10⁻¹⁰ W m⁻²). Take the area of the pupil to be about 0.4 cm², and the average frequency of white light to be about 6 × 10¹⁴ Hz.
-
-**11.26** Ultraviolet light of wavelength 2271 Å from a 100 W mercury source irradiates a photo-cell made of molybdenum metal. If the stopping potential is –1.3 V, estimate the work function of the metal. How would the photo-cell respond to a high intensity (∼10⁵ W m⁻²) red light of wavelength 6328 Å produced by a He-Ne laser?
-
-**11.27** Monochromatic radiation of wavelength 640.2 nm (1nm = 10⁻⁹ m) from a neon lamp irradiates photosensitive material made of caesium on tungsten. The stopping voltage is measured to be 0.54 V. The source is replaced by an iron source and its 427.2 nm line irradiates the same photo-cell. Predict the new stopping voltage.
-
-**11.28** A mercury lamp is a convenient source for studying frequency dependence of photoelectric emission, since it gives a number of spectral lines ranging from the UV to the red end of the visible spectrum. In our experiment with rubidium photo-cell, the following lines from a mercury source were used: λ₁ = 3650 Å, λ₂= 4047 Å, λ₃= 4358 Å, λ₄= 5461 Å, λ₅= 6907 Å, The stopping voltages, respectively, were measured to be: *V*₀₁ = 1.28 V, *V*₀₂ = 0.95 V, *V*₀₃ = 0.74 V, *V*₀₄ = 0.16 V, *V*₀₅ = 0 V Determine the value of Planck’s constant *h*, the threshold frequency and work function for the material. [*Note*: You will notice that to get *h* from the data, you will need to know *e* (which you can take to be 1.6 × 10⁻¹⁹ C). Experiments of this kind on Na, Li, K, etc. were performed by Millikan, who, using his own value of *e* (from the oil-drop experiment) confirmed Einstein’s photoelectric equation and at the same time gave an independent estimate of the value of *h*.]
-
-**11.29** The work function for the following metals is given: Na: 2.75 eV; K: 2.30 eV; Mo: 4.17 eV; Ni: 5.15 eV. Which of these metals will not give photoelectric emission for a radiation of wavelength 3300 Å from a He-Cd laser placed 1 m away from the photocell? What happens if the laser is brought nearer and placed 50 cm away?
-
-**11.30** Light of intensity 10⁻⁵ W m⁻² falls on a sodium photo-cell of surface area 2 cm². Assuming that the top 5 layers of sodium absorb the incident energy, estimate time required for photoelectric emission in the wave-picture of radiation. The work function for the metal is given to be about 2 eV. What is the implication of your answer?
-
-**11.31** Crystal diffraction experiments can be performed using X-rays, or electrons accelerated through appropriate voltage. Which probe has greater energy? (For quantitative comparison, take the wavelength of the probe equal to 1 Å, which is of the order of inter-atomic spacing in the lattice) (mₑ=9.11 × 10⁻³¹ kg).
-
-**11.32** (a) Obtain the de Broglie wavelength of a neutron of kinetic energy 150 eV. As you have seen in Exercise 11.31, an electron beam of this energy is suitable for crystal diffraction experiments. Would a neutron beam of the same energy be equally suitable? Explain. (mₙ = 1.675 × 10⁻²⁷ kg)
-
-   (b) Obtain the de Broglie wavelength associated with thermal neutrons at room temperature (27 °C). Hence explain why a fast neutron beam needs to be thermalised with the environment before it can be used for neutron diffraction experiments.
-
-**11.33** An electron microscope uses electrons accelerated by a voltage of 50 kV. Determine the de Broglie wavelength associated with the electrons. If other factors (such as numerical aperture, etc.) are taken to be roughly the same, how does the resolving power of an electron microscope compare with that of an optical microscope which uses yellow light?
-
-**11.34** The wavelength of a probe is roughly a measure of the size of a structure that it can probe in some detail. The quark structure of protons and neutrons appears at the minute length-scale of 10⁻¹⁵ m or less. This structure was first probed in early 1970’s using high energy electron beams produced by a linear accelerator at Stanford, USA. Guess what might have been the order of energy of these electron beams. (Rest mass energy of electron = 0.511 MeV.)
-
-**11.35** Find the typical de Broglie wavelength associated with a He atom in helium gas at room temperature (27 °C) and 1 atm pressure; and compare it with the mean separation between two atoms under these conditions.
-
-**11.36** Compute the typical de Broglie wavelength of an electron in a metal at 27 °C and compare it with the mean separation between two electrons in a metal which is given to be about 2 × 10⁻¹⁰ m.
-
-   [*Note*: Exercises 11.35 and 11.36 reveal that while the wave-packets associated with gaseous molecules under ordinary conditions are non-overlapping, the electron wave-packets in a metal strongly overlap with one another. This suggests that whereas molecules in an ordinary gas can be distinguished apart, electrons in a metal cannot be distintguished apart from one another. This indistinguishibility has many fundamental implications which you will explore in more advanced Physics courses.]
-
-**11.37** Answer the following questions:
-
-   (a) Quarks inside protons and neutrons are thought to carry fractional charges [(+2/3)e ; (–1/3)e]. Why do they not show up in Millikan’s oil-drop experiment?
-
-   (b) What is so special about the combination e/m? Why do we not simply talk of e and m separately?
-
-   (c) Why should gases be insulators at ordinary pressures and start conducting at very low pressures?
-
-   (d) Every metal has a definite work function. Why do all photoelectrons not come out with the same energy if incident radiation is monochromatic? Why is there an energy distribution of photoelectrons?
-
-   (e) The energy and momentum of an electron are related to the frequency and wavelength of the associated matter wave by the relations:
-
-   $E = h \nu, \; p = h/\lambda$
-
-   But while the value of λ is physically significant, the value of ν (and therefore, the value of the phase speed ν λ) has no physical significance. Why?
+But while the value of λ is physically significant, the value of ν (and therefore, the value of the phase speed ν λ) has no physical significance. Why?
 
 ### Appendix
 
@@ -682,6 +640,10 @@ Then in 1801, Young performed his double-slit experiment and observed interferen
 Better experiments were performed in the nineteenth century to determine the speed of light. With more accurate experiments, a value of 3×10⁸ m/s for speed of light in vacuum was arrived at. Around 1860, Maxwell proposed his equations of electromagnetism and it was realized that *all* electromagnetic phenomena known at that time could be explained by Maxwell’s four equations. Soon Maxwell showed that electric and magnetic fields could propagate through empty space (vacuum) in the form of electromagnetic waves. He calculated the speed of these waves and arrived at a theoretical value of 2.998×10⁸ m/s. The close agreement of this value with the experimental value suggested that light consists of electromagnetic waves. In 1887 Hertz demonstrated the generation and detection of such waves. This established the wave theory of light on a firm footing. We might say that while eighteenth century belonged to the particle model, the nineteenth century belonged to the wave model of light.
 
 Vast amounts of experiments were done during the period 1850-1900 on heat and related phenomena, an altogether different area of physics. Theories and models like kinetic theory and thermodynamics were developed which quite successfully explained the various phenomena, except one.
+
+## Dual Nature of Radiation
+
+## and Matter
 
 Every body at any temperature emits radiation of all wavelengths. It also absorbs radiation falling on it. A body which absorbs all the radiation falling on it is called a *black body*. It is an ideal concept in physics, like concepts of a point mass or uniform motion. A graph of the intensity of radiation emitted by a black body versus wavelength is called the *black body spectrum*. No theory in those days could explain the complete black body spectrum!
 

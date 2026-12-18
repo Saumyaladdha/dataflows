@@ -1,0 +1,163 @@
+{
+ "chapter_id": "PHY11O-ch14",
+ "pages": 26,
+ "book_pages": 26,
+ "counts": {
+  "extra": 1,
+  "line_end": 12,
+  "missing": 13
+ },
+ "by_page": {
+  "p01": {
+   "extra": [
+    "fourteen"
+   ]
+  },
+  "p02": {
+   "line_end": [
+    {
+     "book": "h = ut + gt for downward motion, and",
+     "render": "h = ut + ​ gt",
+     "y": 294
+    }
+   ]
+  },
+  "p04": {
+   "line_end": [
+    {
+     "book": "frequency. Since period is the least interval",
+     "render": "frequency. Since period is the least",
+     "y": 164
+    },
+    {
+     "book": "of time after which a function repeats its",
+     "render": "interval of time after which a function",
+     "y": 176
+    },
+    {
+     "book": "value, sin ω t has a period T 0 = 2 π / ω ; cos 2 ω t",
+     "render": "repeats its value, sin ω t has a period T 0 =",
+     "y": 186
+    },
+    {
+     "book": "has a period π / ω = T 0 / 2; and sin 4 ω t has a",
+     "render": "2 π / ω ; cos 2 ω t has a period π / ω =T 0 /2;",
+     "y": 198
+    },
+    {
+     "book": "periodic function with a period 2 π / ω .",
+     "render": "repeats is T 0 , and thus, the sum is a",
+     "y": 270
+    }
+   ],
+   "missing": [
+    {
+     "book": "term is a multiple of the periods of the last",
+     "y": 224
+    },
+    {
+     "book": "two terms. Therefore, the smallest interval",
+     "y": 236
+    },
+    {
+     "book": "of time after which the sum of the three",
+     "y": 248
+    },
+    {
+     "book": "terms repeats is T 0 , and thus, the sum is a",
+     "y": 260
+    },
+    {
+     "book": "The function e – ω t is not periodic, it",
+     "y": 287
+    },
+    {
+     "book": "decreases monotonically with increasing",
+     "y": 300
+    },
+    {
+     "book": "time and tends to zero as t → ∞ and thus,",
+     "y": 310
+    },
+    {
+     "book": "never repeats its value.",
+     "y": 324
+    }
+   ]
+  },
+  "p07": {
+   "line_end": [
+    {
+     "book": "with the (positive direction of) x -axis. After",
+     "render": "with the (positive direction of) x -axis. After time",
+     "y": 342
+    },
+    {
+     "book": "and an initial phase* =",
+     "render": "and an initial phase* = π /4.",
+     "y": 574
+    }
+   ],
+   "missing": [
+    {
+     "book": "time t , it covers an angle",
+     "y": 365
+    }
+   ]
+  },
+  "p08": {
+   "line_end": [
+    {
+     "book": "sense and makes an angle of π − T t",
+     "render": "sense and makes an angle of ( π /2 − (2 π /T)t)",
+     "y": 155
+    },
+    {
+     "book": "and an initial phase of",
+     "render": "and an initial phase of − π /2.",
+     "y": 377
+    }
+   ]
+  },
+  "p16": {
+   "line_end": [
+    {
+     "book": "of the system decreases exponentially with time.",
+     "render": "of the system decreases exponentially with",
+     "y": 601
+    }
+   ],
+   "missing": [
+    {
+     "book": "b is much less than 1.",
+     "y": 635
+    }
+   ]
+  },
+  "p25": {
+   "line_end": [
+    {
+     "book": "shows that T is greater than 2 π",
+     "render": "shows that T is greater than 2 π √ (l/g). Think of a qualitative argument to",
+     "y": 585
+    }
+   ]
+  },
+  "p26": {
+   "missing": [
+    {
+     "book": "density ρ l . The cork is depressed slightly and then released. Show that the cork",
+     "y": 96
+    },
+    {
+     "book": "oscillates up and down simple harmonically with a period",
+     "y": 108
+    },
+    {
+     "book": "where ρ is the density of cork. (Ignore damping due to viscosity of the liquid).",
+     "y": 172
+    }
+   ]
+  }
+ }
+}

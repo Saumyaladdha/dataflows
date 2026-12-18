@@ -11,7 +11,10 @@
 - *13.5 Law of equipartition of energy*
 - *13.6 Specific heat capacity*
 - *13.7 Mean free path*
-- *Summary Points to ponder Exercises Additional exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises*
 
 **Chapter Thirteen**
 
@@ -23,7 +26,13 @@ Boyle discovered the law named after him in 1661. Boyle, Newton and several othe
 
 Richard Feynman, one of the great physicists of 20th century considers the discovery that “Matter is made up of atoms” to be a very significant one. Humanity may suffer annihilation (due to nuclear catastrophe) or extinction (due to environmental disasters) if we do not act wisely. If that happens, and all of scientific knowledge were to be destroyed then Feynman would like the ‘Atomic Hypothesis’ to be communicated to the next generation of creatures in the universe. Atomic Hypothesis: All things are made of atoms - little particles that move around in perpetual motion, attracting each other when they are a little distance apart, but repelling upon being squeezed into one another.
 
-Speculation that matter may not be continuous, existed in many places and cultures. Kanada in India and Democritus ***Atomic Hypothesis in Ancient India and Greece*** Though John Dalton is credited with the introduction of atomic viewpoint in modern science, scholars in ancient India and Greece conjectured long before the existence of atoms and molecules. In the Vaiseshika school of thought in India founded by Kanada (Sixth century B.C.) the atomic picture was developed in considerable detail. Atoms were thought to be eternal, indivisible, infinitesimal and ultimate parts of matter. It was argued that if matter could be subdivided without an end, there would be no difference between a mustard seed and the Meru mountain. The four kinds of atoms (**Paramanu** — Sanskrit word for the smallest particle) postulated were Bhoomi (Earth), Ap (water), Tejas (fire) and Vayu (air) that have characteristic mass and other attributes, were propounded. Akasa (space) was thought to have no atomic structure and was continuous and inert. Atoms combine to form different molecules (e.g. two atoms combine to form a diatomic molecule dvyanuka, three atoms form a tryanuka or a triatomic molecule), their properties depending upon the nature and ratio of the constituent atoms. The size of the atoms was also estimated, by conjecture or by methods that are not known to us. The estimates vary. In Lalitavistara, a famous biography of the Buddha written mainly in the second century B.C., the estimate is close to the modern estimate of atomic size, of the order of 10⁻¹⁰ m. In ancient Greece, Democritus (Fourth century B.C.) is best known for his atomic hypothesis. The word ‘atom’ means ‘indivisible’ in Greek. According to him, atoms differ from each other physically, in shape, size and other properties and this resulted in the different properties of the substances formed by their combination. The atoms of water were smooth and round and unable to ‘hook’ on to each other, which is why liquid /water flows easily. The atoms of earth were rough and jagged, so they held together to form hard substances. The atoms of fire were thorny which is why it caused painful burns. These fascinating ideas, despite their ingenuity, could not evolve much further, perhaps because they were intuitive conjectures and speculations not tested and modified by quantitative experiments - the hallmark of modern science. in Greece had suggested that matter may consist of indivisible constituents. The scientific ‘Atomic Theory’ is usually credited to John Dalton. He proposed the atomic theory to explain the laws of definite and multiple proportions obeyed by elements when they combine into compounds. The first law says that any given compound has, a fixed proportion by mass of its constituents. The second law says that when two elements form more than one compound, for a fixed mass of one element, the masses of the other elements are in ratio of small integers.
+Speculation that matter may not be continuous, existed in many places and cultures. Kanada in India and Democritus
+
+### Atomic Hypothesis in Ancient India and Greece
+
+Though John Dalton is credited with the introduction of atomic viewpoint in modern science, scholars in ancient India and Greece conjectured long before the existence of atoms and molecules. In the Vaiseshika school of thought in India founded by Kanada (Sixth century B.C.) the atomic picture was developed in considerable detail. Atoms were thought to be eternal, indivisible, infinitesimal and ultimate parts of matter. It was argued that if matter could be subdivided without an end, there would be no difference between a mustard seed and the Meru mountain. The four kinds of atoms (**Paramanu** — Sanskrit word for the smallest particle) postulated were Bhoomi (Earth), Ap (water), Tejas (fire) and Vayu (air) that have characteristic mass and other attributes, were propounded. Akasa (space) was thought to have no atomic structure and was continuous and inert. Atoms combine to form different molecules (e.g. two atoms combine to form a diatomic molecule dvyanuka, three atoms form a tryanuka or a triatomic molecule), their properties depending upon the nature and ratio of the constituent atoms. The size of the atoms was also estimated, by conjecture or by methods that are not known to us. The estimates vary. In Lalitavistara, a famous biography of the Buddha written mainly in the second century B.C., the estimate is close to the modern estimate of atomic size, of the order of 10⁻¹⁰ m. In ancient Greece, Democritus (Fourth century B.C.) is best known for his atomic hypothesis. The word ‘atom’ means ‘indivisible’ in Greek. According to him, atoms differ from each other physically, in shape, size and other properties and this resulted in the different properties of the substances formed by their combination. The atoms of water were smooth and round and unable to ‘hook’ on to each other, which is why liquid /water flows easily. The atoms of earth were rough and jagged, so they held together to form hard substances. The atoms of fire were thorny which is why it caused painful burns. These fascinating ideas, despite their ingenuity, could not evolve much further, perhaps because they were intuitive conjectures and speculations not tested and modified by quantitative experiments - the hallmark of modern science.
+
+in Greece had suggested that matter may consist of indivisible constituents. The scientific ‘Atomic Theory’ is usually credited to John Dalton. He proposed the atomic theory to explain the laws of definite and multiple proportions obeyed by elements when they combine into compounds. The first law says that any given compound has, a fixed proportion by mass of its constituents. The second law says that when two elements form more than one compound, for a fixed mass of one element, the masses of the other elements are in ratio of small integers.
 
 To explain the laws Dalton suggested, about 200 years ago, that the smallest constituents of an element are atoms. Atoms of one element are identical but differ from those of other elements. A small number of atoms of each element combine to form a molecule of the compound. Gay Lussac’s law, also given in early 19ᵗʰ century, states: When gases combine chemically to yield another gas, their volumes are in the ratios of small integers. Avogadro’s law (or hypothesis) says: Equal volumes of all gases at equal temperature and pressure have the same number of molecules. Avogadro’s law, when combined with Dalton’s theory explains Gay Lussac’s law. Since the elements are often in the form of molecules, Dalton’s atomic theory can also be referred to as the molecular theory of matter. The theory is now well accepted by scientists. However even at the end of the nineteenth century there were famous scientists who did not believe in atomic theory !
 
@@ -39,7 +48,11 @@ $$
 PV = KT \tag{13.1}
 $$
 
-for a given sample of the gas. Here *T* is the temperature in kelvin or (absolute) scale. *K* is a constant for the given sample but varies with the volume of the gas. If we now bring in the idea of atoms or molecules, then *K* is proportional to the number of molecules, (say) *N* in the sample. We can write *K* = *N k* . Observation tells us that this *k* is same for all gases. It is called Boltzmann constant and is denoted by kb.
+**John Dalton (1766 – 1844)**
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch13/p325_fig01_07122026_745dd057.png)
+
+for a given sample of the gas. Here *T* is the temperature in kelvin or (absolute) scale. *K* is a constant for the given sample but varies with the volume of the gas. If we now bring in the idea of atoms or molecules, then *K* is proportional to the number of molecules, (say) *N* in the sample. We can write *K* = *N k* . Observation tells us that this *k* is same for all gases. It is called Boltzmann constant and is denoted by kB.
 
 $$
 \text{As } \frac{P_1 V_1}{N_1 T_1} = \frac{P_2 V_2}{N_2 T_2} = \text{constant} = k_B \tag{13.2}
@@ -55,7 +68,15 @@ $$
 
 where µ is the number of moles and *R* = *N*<sub>A</sub> *k*<sub>B</sub> is a universal constant. The temperature *T* is absolute temperature. Choosing kelvin scale for
 
-**John Dalton (1766 – 1844)** He was an English chemist. When different types of atoms combine, they obey certain simple laws. Dalton’s atomic theory explains these laws in a simple way. He also gave a theory of colour blindness. **Amedeo Avogadro (1776 – 1856)** He made a brilliant guess that equal volumes of gases have equal number of molecules at the same temperature and pressure. This helped in understanding the combination of different gases in a very simple way. It is now called Avogadro’s hypothesis (or law). He also suggested that the smallest constituent of gases like hydrogen, oxygen and nitrogen are not atoms but diatomic molecules. absolute temperature, *R* = 8.314 J mol⁻¹K⁻¹. Here
+He was an English chemist. When different types of atoms combine, they obey certain simple laws. Dalton’s atomic theory explains these laws in a simple way. He also gave a theory of colour blindness.
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch13/p325_fig02_07122026_8f8275aa.png)
+
+**Amedeo Avogadro (1776 – 1856)**
+
+He made a brilliant guess that equal volumes of gases have equal number of molecules at the same temperature and pressure. This helped in understanding the combination of different gases in a very simple way. It is now called Avogadro’s hypothesis (or law). He also suggested that the smallest constituent of gases like hydrogen, oxygen and nitrogen are not atoms but diatomic molecules.
+
+absolute temperature, *R* = 8.314 J mol⁻¹K⁻¹. Here
 
 $$
 \mu = \frac{M}{M_0} = \frac{N}{N_A} \tag{13.4}
@@ -69,7 +90,7 @@ $$
 
 i.e., keeping temperature constant, pressure of a given mass of gas varies inversely with volume. This is the famous **Boyle’s law**. Fig. 13.2 shows comparison between experimental *P-V* curves and the theoretical curves predicted by Boyle’s law. Once again you see that the agreement is good at high temperatures and low pressures. Next, if you fix *P*, Eq. (13.1) shows that *V* ∝ *T* i.e., for a fixed pressure, the volume of a gas is proportional to its absolute temperature *T* (**Charles’ law**). See Fig. 13.3.
 
-![Fig.13.1 Real gases approach ideal gas behaviour at low pressures and high temperatures.](https://d30lmobgrc5gb8.cloudfront.net/general/12112026/ncert/2022-23/PHY11O/ch13/p326_fig01-cb3cedc1_12112026.png)
+![Fig.13.1 Real gases approach ideal gas behaviour at low pressures and high temperatures.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch13/p326_fig01-29a24564_07122026_d999fc6c.png)
 
 ***Fig.13.1*** *Real gases approach ideal gas behaviour at low pressures and high temperatures*.
 
@@ -198,11 +219,15 @@ $$
 PV = (1/3) nV m \overline{v^2} \tag{13.15a}
 $$
 
-**Founders of Kinetic Theory of Gases James Clerk Maxwell (1831 – 1879)**, born in Edinburgh, Scotland, was among the greatest physicists of the nineteenth century. He derived the thermal velocity distribution of molecules in a gas and was among the first to obtain reliable estimates of molecular parameters from measurable quantities like viscosity, etc. Maxwell’s greatest achievement was the unification of the laws of electricity and magnetism (discovered by Coulomb, Oersted, Ampere and Faraday) into a consistent set of equations now called Maxwell’s equations. From these he arrived at the most important conclusion that light is an electromagnetic wave. Interestingly, Maxwell did not agree with the idea (strongly suggested by the Faraday’s laws of electrolysis) that electricity was particulate in nature. **Ludwig Boltzmann (1844 – 1906)** born in Vienna, Austria, worked on the kinetic theory of gases independently of Maxwell. A firm advocate of atomism, that is basic to kinetic theory, Boltzmann provided a statistical interpretation of the Second Law of thermodynamics and the concept of entropy. He is regarded as one of the founders of classical statistical mechanics. The proportionality constant connecting energy and temperature in kinetic theory is known as Boltzmann’s constant in his honour.
+#### Founders of Kinetic Theory of Gases
+
+**James Clerk Maxwell (1831 – 1879)**, born in Edinburgh, Scotland, was among the greatest physicists of the nineteenth century. He derived the thermal velocity distribution of molecules in a gas and was among the first to obtain reliable estimates of molecular parameters from measurable quantities like viscosity, etc. Maxwell’s greatest achievement was the unification of the laws of electricity and magnetism (discovered by Coulomb, Oersted, Ampere and Faraday) into a consistent set of equations now called Maxwell’s equations. From these he arrived at the most important conclusion that light is an electromagnetic wave. Interestingly, Maxwell did not agree with the idea (strongly suggested by the Faraday’s laws of electrolysis) that electricity was particulate in nature.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch13/p329_fig01_06112026.png)
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch13/p329_fig02_06112026.png)
+
+**Ludwig Boltzmann (1844 – 1906)** born in Vienna, Austria, worked on the kinetic theory of gases independently of Maxwell. A firm advocate of atomism, that is basic to kinetic theory, Boltzmann provided a statistical interpretation of the Second Law of thermodynamics and the concept of entropy. He is regarded as one of the founders of classical statistical mechanics. The proportionality constant connecting energy and temperature in kinetic theory is known as Boltzmann’s constant in his honour.
 
 $$
 PV = (2/3) N x \frac{1}{2} m \overline{v^2} \tag{13.15b}
@@ -229,7 +254,7 @@ E = (3/2)\ k_B NT \tag{13.18}
 $$
 
 $$
-E/ N = \frac{1}{2} m \overline{v^2} = (3/2) k_B T \tag{13.19}
+\text{or}\qquad E/ N = \frac{1}{2} m \overline{v^2} = (3/2) k_B T \tag{13.19}
 $$
 
 i.e., the average kinetic energy of a molecule is proportional to the absolute temperature of the gas; it is independent of pressure, volume or the nature of the ideal gas. This is a fundamental result relating temperature, a macroscopic measurable parameter of a gas (a thermodynamic variable as it is called) to a molecular quantity, namely the average kinetic energy of a molecule. The two domains are connected by the Boltzmann constant. We note in passing that Eq. (13.18) tells us that internal energy of an ideal gas depends only on temperature, not on pressure or volume. With this interpretation of temperature, kinetic theory of an ideal gas is completely consistent with the ideal gas equation and the various gas laws based on it.
@@ -293,13 +318,19 @@ You should note that the composition of the mixture by mass is quite irrelevant 
 
 \* *E denotes the translational part of the internal energy U that may include energies due to other degrees of freedom also. See section 13.5*.
 
-**Maxwell Distribution Function** In a given mass of gas, the velocities of all molecules are not the same, even when bulk parameters like pressure, volume and temperature are fixed. Collisions change the direction and the speed of molecules. However in a state of equilibrium, the distribution of speeds is constant or fixed. Distributions are very important and useful when dealing with systems containing large number of objects. As an example consider the ages of different persons in a city. It is not feasible to deal with the age of each individual. We can divide the people into groups: children up to age 20 years, adults between ages of 20 and 60, old people above 60. If we want more detailed information we can choose smaller intervals, 0-1, 1-2,..., 99-100 of age groups. When the size of the interval becomes smaller, say half year, the number of persons in the interval will also reduce, roughly half the original number in the one year interval. The number of persons dN(x) in the age interval x and x+dx is proportional to dx or dN(x) = nₓ dx. We have used nₓ to denote the number of persons at the value of x.
+#### Maxwell Distribution Function
+
+In a given mass of gas, the velocities of all molecules are not the same, even when bulk parameters like pressure, volume and temperature are fixed. Collisions change the direction and the speed of molecules. However in a state of equilibrium, the distribution of speeds is constant or fixed.
+
+Distributions are very important and useful when dealing with systems containing large number of objects. As an example consider the ages of different persons in a city. It is not feasible to deal with the age of each individual. We can divide the people into groups: children up to age 20 years, adults between ages of 20 and 60, old people above 60. If we want more detailed information we can choose smaller intervals, 0-1, 1-2,..., 99-100 of age groups. When the size of the interval becomes smaller, say half year, the number of persons in the interval will also reduce, roughly half the original number in the one year interval. The number of persons d*N*(*x*) in the age interval *x* and *x*+d*x* is proportional to d*x* or d*N*(*x*) = nₓ d*x*. We have used nₓ to denote the number of persons at the value of *x*.
 
 ![Maxwell distribution of molecular speeds](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch13/p331_fig01_06112026.png)
 
 *Maxwell distribution of molecular speeds*
 
-In a similar way the molecular speed distribution gives the number of molecules between the speeds *v* and *v+* d*v*. d*N*(*v*) *= 4p N a*³*e*⁻ᵇᵛ² *v*² d*v = n*ᵥd*v*. This is called Maxwell distribution. The plot of nᵥ against v is shown in the figure. The fraction of the molecules with speeds *v* and *v*+d*v* is equal to the area of the strip shown. The average of any quantity like *v*² is defined by the integral <*v*²> = (1/*N* ) ∫ *v*² d*N*(*v*) = √(3k<sub>B</sub> *T*/*m*) which agrees with the result derived from more elementary considerations. calculation. Any other proportion by mass of argon and chlorine would give the same answers to (i) and (ii), provided the temperature remains unaltered.
+In a similar way the molecular speed distribution gives the number of molecules between the speeds *v* and *v+* d*v*. d*N*(*v*) *= 4p N a*³*e*⁻ᵇᵛ² *v*² d*v = n*ᵥdv. This is called Maxwell distribution. The plot of nᵥ against *v* is shown in the figure. The fraction of the molecules with speeds *v* and *v*+d*v* is equal to the area of the strip shown. The average of any quantity like *v*² is defined by the integral <*v*²> = (1/*N* ) ∫ *v*² d*N*(*v*) = √(3k<sub>B</sub> *T*/*m*) which agrees with the result derived from more elementary considerations.
+
+calculation. Any other proportion by mass of argon and chlorine would give the same answers to (i) and (ii), provided the temperature remains unaltered.
 
 ***Example 13.6*** Uranium has two isotopes of masses 235 and 238 units. If both are present in Uranium hexafluoride gas which would have the larger average speed ? If atomic mass of fluorine is 19 units, estimate the percentage difference in speeds at any temperature.
 
@@ -309,9 +340,7 @@ $$
 \upsilon_{349} / \upsilon_{352} = (352/349)^{1/2} = 1.0044 .
 $$
 
-Hence difference Δ*V*/V = 0.44 %.
-
-= 0.44 %.
+Hence difference ΔV/*V* = 0.44 %.
 
 [²³⁵U is the isotope needed for nuclear fission. To separate it from the more abundant isotope ²³⁸U, the mixture is surrounded by a porous cylinder. The porous cylinder must be thick and narrow, so that the molecule wanders through individually, colliding with the walls of the long pore. The faster molecule will leak out more than the slower one and so there is more of the lighter molecule (enrichment) outside the porous cylinder (Fig. 13.5). The method is not very efficient and has to be repeated several times for sufficient enrichment.].
 
@@ -349,7 +378,7 @@ $$
 
 A molecule free to move in space needs three coordinates to specify its location. If it is constrained to move in a plane it needs two; and if constrained to move along a line, it needs just one coordinate to locate it. This can also be expressed in another way. We say that it has one degree of freedom for motion in a line, two for motion in a plane and three for motion in space. Motion of a body as a whole from one point to another is called translation. Thus, a molecule free to move in space has three translational degrees of freedom. Each translational degree of freedom contributes a term that contains square of some variable of motion, e.g., ½ mvₓ² and similar terms in *v<sub>y</sub>* and *v<sub>z</sub>*. In, Eq. (13.24) we see that in thermal equilibrium, the average of each such term is ½ *k*_BT .
 
-Molecules of a monatomic gas like argon have only translational degrees of freedom. Bu*<sub>t</sub>* what about a diatomic gas such as O₂ or N₂? A molecule of O₂ has three translational degrees of freedom. But in addition it can also rotate about its centre of mass. Figure 13.6 shows the two independent axes of rotation 1 and 2, normal to the axis joining the two oxygen atoms about which the molecule can rotate*. The molecule thus has two rotational degrees of freedom, each of which contributes a term to the total energy consisting of translational energy εₜ and rotational energy εᵣ.
+Molecules of a monatomic gas like argon have only translational degrees of freedom. But what about a diatomic gas such as O₂ or N₂? A molecule of O₂ has three translational degrees of freedom. But in addition it can also rotate about its centre of mass. Figure 13.6 shows the two independent axes of rotation 1 and 2, normal to the axis joining the two oxygen atoms about which the molecule can rotate*. The molecule thus has two rotational degrees of freedom, each of which contributes a term to the total energy consisting of translational energy εₜ and rotational energy εᵣ.
 
 $$
 \varepsilon_t + \varepsilon_r = \frac{1}{2} m v_x^2 + \frac{1}{2} m v_y^2 + \frac{1}{2} m v_z^2 + \frac{1}{2} I_1 \omega_1^2 + \frac{1}{2} I_2 \omega_2^2 \tag{13.25}
@@ -457,7 +486,7 @@ Note that Cₚ – Cᵥ = R is true for any ideal gas, whether mono, di or polya
 
 Table 13.1 summarises the theoretical predictions for specific heats of gases ignoring any vibrational modes of motion. The values are in good agreement with experimental values of specific heats of several gases given in Table 13.2. Of course, there are discrepancies between predicted and actual values of specific heats of several other gases (not shown in the table), such as Cl₂, C₂H₆ and many other polyatomic gases. Usually, the experimental values for specific heats of these gases are greater than the predicted values as given in Table13.1 suggesting that the agreement can be improved by including vibrational modes of motion in the calculation. The law of equipartition of energy is, thus, well verified experimentally at ordinary temperatures.
 
-**Table 13.1 Predicted values of specific heat capacities of gases (ignoring vibrational modes) Nature of Gas Cv Cp**
+**Table 13.1 Predicted values of specific heat capacities of gases (ignoring vibrational modes)**
 
 | Nature of Gas | Cᵥ (J mol⁻¹ K⁻¹) | Cₚ (J mol⁻¹ K⁻¹) | Cₚ – Cᵥ (J mol⁻¹ K⁻¹) | γ |
 | --- | --- | --- | --- | --- |
@@ -519,19 +548,25 @@ Lastly, we should note an important aspect of the predictions of specific heats,
 
 ## 13.7 MEAN FREE PATH
 
-Molecules in a gas have rather large speeds of the order of the speed of sound. Yet a gas leaking from a cylinder in a kitchen takes considerable time to diffuse to the other corners of the room. The top of a cloud of smoke holds together for hours. This happens because molecules in a gas have a finite though small size, so they are bound to undergo collisions. As a result, they cannot Seeing is Believing Can one see atoms rushing about. Almost but not quite. One can see pollen grains of a flower being pushed around by molecules of water. The size of the grain is ~ 10⁻⁵ m. In 1827, a Scottish botanist Robert Brown, while examining, under a microscope, pollen grains of a flower suspended in water noticed that they continuously moved about in a zigzag, random fashion.
+Molecules in a gas have rather large speeds of the order of the speed of sound. Yet a gas leaking from a cylinder in a kitchen takes considerable time to diffuse to the other corners of the room. The top of a cloud of smoke holds together for hours. This happens because molecules in a gas have a finite though small size, so they are bound to undergo collisions. As a result, they cannot
+
+### Seeing is Believing
+
+Can one see atoms rushing about. Almost but not quite. One can see pollen grains of a flower being pushed around by molecules of water. The size of the grain is ~ 10⁻⁵ m. In 1827, a Scottish botanist Robert Brown, while examining, under a microscope, pollen grains of a flower suspended in water noticed that they continuously moved about in a zigzag, random fashion.
 
 Kinetic theory provides a simple explanation of the phenomenon. Any object suspended in water is continuously bombarded from all sides by the water molecules. Since the motion of molecules is random, the number of molecules hitting the object in any direction is about the same as the number hitting in the opposite direction. The small difference between these molecular hits is negligible compared to the total number of hits for an object of ordinary size, and we do not notice any movement of the object.
 
 When the object is sufficiently small but still visible under a microscope, the difference in molecular hits from different directions is not altogether negligible, i.e. the impulses and the torques given to the suspended object through continuous bombardment by the molecules of the medium (water or some other fluid) do not exactly sum to zero. There is a net impulse and torque in this or that direction. The suspended object thus, moves about in a zigzag manner and tumbles about randomly. This motion called now ‘Brownian motion’ is a visible proof of molecular activity. In the last 50 years or so molecules have been seen by scanning tunneling and other special microscopes.
 
-In 1987 Ahmed Zewail, an Egyptian scientist working in USA was able to observe not only the molecules but also their detailed interactions. He did this by illuminating them with flashes of laser light for very short durations, of the order of tens of femtoseconds and photographing them. ( 1 femto-second = 10⁻¹⁵ s ). One could study even the formation and breaking of chemical bonds. That is really seeing ! move straight unhindered; their paths keep getting incessantly deflected.
+In 1987 Ahmed Zewail, an Egyptian scientist working in USA was able to observe not only the molecules but also their detailed interactions. He did this by illuminating them with flashes of laser light for very short durations, of the order of tens of femtoseconds and photographing them. ( 1 femto-second = 10⁻¹⁵ s ). One could study even the formation and breaking of chemical bonds. That is really seeing !
+
+move straight unhindered; their paths keep getting incessantly deflected.
 
 ![Fig. 13.7 The volume swept by a molecule in time ∆t in which any molecule will collide with it.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch13/p336_fig01_06112026.png)
 
-***Fig. 13.7*** *The volume swept by a molecule in time* ∆*t* in which any molecule will collide with it.
+***Fig. 13.7*** *The volume swept by a molecule in time* ∆*t in which any molecule will collide with it*.
 
-Suppose the molecules of a gas are spheres of diameter *d*. Focus on a single molecule with the average speed <*v*>. It will suffer collision with any molecule that comes within a distance *d* between the centres. In time ∆*t*, it sweeps a volume π*d*² <*v*> ∆*t* wherein any other molecule will collide with it (see Fig. 13.7). If n is the number of molecules per unit volume, the molecule suffers nπd² <v> ∆t collisions in time ∆t. Thus the rate of collisions is nπd² <v> or the time between two successive collisions is on the average,
+Suppose the molecules of a gas are spheres of diameter *d*. Focus on a single molecule with the average speed <*v*>. It will suffer collision with any molecule that comes within a distance *d* between the centres. In time ∆*t*, it sweeps a volume π*d*² <*v*> ∆*t* wherein any other molecule will collide with it (see Fig. 13.7). If *n* is the number of molecules per unit volume, the molecule suffers nπ*d*² <*v*> ∆*t* collisions in time ∆*t*. Thus the rate of collisions is nπ*d*² <*v*> or the time between two successive collisions is on the average,
 
 $$
 \tau = 1/(n\pi <v> d^{2}) \tag{13.38}
@@ -552,7 +587,7 @@ $$
 Let us estimate *l* and τ for air molecules with average speeds <*v*> = ( 485m/s). At STP
 
 $$
-n = \frac{\left(0.02 \times 10^{23}\right)}{\left(22.4 \times 10^{-3}\right)} \\ = 2.7 \times 10^{25}\ \mathrm{m}^{-3}. \\ \text{Taking, } d = 2 \times 10^{-10}\ \mathrm{m},
+n = \frac{\left(0.02 \times 10^{23}\right)}{\left(22.4 \times 10^{-3}\right)} \\ = 2.7 \times 10^{25}\ \mathrm{m}^{-3}.
 $$
 
 Taking, *d* = 2 × 10⁻¹⁰ m,
@@ -637,21 +672,37 @@ where *n* is the number density and d the diameter of the molecule.
 
 **13.3** Figure 13.8 shows plot of *PV/T* versus *P* for 1.00×10⁻³ kg of oxygen gas at two different temperatures.
 
+   (a) What does the dotted plot signify?
+
+   (b) Which is true: T₁ > T₂ or T₁ < T₂?
+
+   (c) What is the value of PV/T where the curves meet on the y-axis?
+
+   (d) If we obtained similar plots for 1.00×10⁻³ kg of hydrogen, would we get the same value of PV/T at the point where the curves meet on the y-axis? If not, what mass of hydrogen yields the same value of PV/T (for low pressure high temperature region of the plot) ? (Molecular mass of H₂ = 2.02 u, of O₂ = 32.0 u, R = 8.31 J mo1⁻¹ K⁻¹.)
+
 ![Fig. 13.8](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch13/p339_fig01_06112026.png)
 
 **Fig. 13.8**
 
-- (a) What does the dotted plot signify?
-- (b) Which is true: *T*₁ > *T*₂ or *T*₁ < *T*₂?
-- (c) What is the value of *PV/T* where the curves meet on the y-axis?
-- (d) If we obtained similar plots for 1.00×10⁻³ kg of hydrogen, would we get the same value of *PV/T* at the point where the curves meet on the *y*-axis? If not, what mass of hydrogen yields the same value of *PV/T* (for low pressure high temperature region of the plot) ? (Molecular mass of H₂ = 2.02 u, of O₂ = 32.0 u, *R* = 8.31 J mo1⁻¹ K⁻¹.)
-- **13.4** An oxygen cylinder of volume 30 litres has an initial gauge pressure of 15 atm and a temperature of 27 °C. After some oxygen is withdrawn from the cylinder, the gauge pressure drops to 11 atm and its temperature drops to 17 °C. Estimate the mass of oxygen taken out of the cylinder (*R* = 8.31 J mol⁻¹ K⁻¹, molecular mass of O₂ = 32 u).
-- **13.5** An air bubble of volume 1.0 cm³ rises from the bottom of a lake 40 m deep at a temperature of 12 °C. To what volume does it grow when it reaches the surface, which is at a temperature of 35 °C ?
-- **13.6** Estimate the total number of air molecules (inclusive of oxygen, nitrogen, water vapour and other constituents) in a room of capacity 25.0 m³ at a temperature of 27 °C and 1 atm pressure.
-- **13.7** Estimate the average thermal energy of a helium atom at (i) room temperature (27 °C), (ii) the temperature on the surface of the Sun (6000 K), (iii) the temperature of 10 million kelvin (the typical core temperature in the case of a star).
-- **13.8** Three vessels of equal capacity have gases at the same temperature and pressure. The first vessel contains neon (monatomic), the second contains chlorine (diatomic), and the third contains uranium hexafluoride (polyatomic). Do the vessels contain equal number of respective molecules ? Is the root mean square speed of molecules the same in the three cases? If not, in which case is vᵣₘₛ the largest ?
-- **13.9** At what temperature is the root mean square speed of an atom in an argon gas cylinder equal to the rms speed of a helium gas atom at – 20 °C ? (atomic mass of Ar = 39.9 u, of He = 4.0 u).
-- **13.10** Estimate the mean free path and collision frequency of a nitrogen molecule in a cylinder containing nitrogen at 2.<sup>0</sup> atm and temperature 17 °C. Take the radius of a nitrogen molecule to be roughly 1.0 Å. Compare the collision time with the time the molecule moves freely between two successive collisions (Molecular mass of N₂ = 28.0 u).
+**13.4** An oxygen cylinder of volume 30 litres has an initial gauge pressure of 15 atm and a temperature of 27 °C. After some oxygen is withdrawn from the cylinder, the gauge pressure drops to 11 atm and its temperature drops to 17 °C. Estimate the mass of oxygen taken out of the cylinder (*R* = 8.31 J mol⁻¹ K⁻¹, molecular mass of O₂ = 32 u).
+
+**13.5** An air bubble of volume 1.0 cm³ rises from the bottom of a lake 40 m deep at a temperature of 12 °C. To what volume does it grow when it reaches the surface, which is at a temperature of 35 °C ?
+
+**13.6** Estimate the total number of air molecules (inclusive of oxygen, nitrogen, water vapour and other constituents) in a room of capacity 25.0 m³ at a temperature of 27 °C and 1 atm pressure.
+
+**13.7** Estimate the average thermal energy of a helium atom at
+
+   (i) room temperature (27 °C),
+
+   (ii) the temperature on the surface of the Sun (6000 K),
+
+   (iii) the temperature of 10 million kelvin (the typical core temperature in the case of a star).
+
+**13.8** Three vessels of equal capacity have gases at the same temperature and pressure. The first vessel contains neon (monatomic), the second contains chlorine (diatomic), and the third contains uranium hexafluoride (polyatomic). Do the vessels contain equal number of respective molecules ? Is the root mean square speed of molecules the same in the three cases? If not, in which case is vᵣₘₛ the largest ?
+
+**13.9** At what temperature is the root mean square speed of an atom in an argon gas cylinder equal to the rms speed of a helium gas atom at – 20 °C ? (atomic mass of Ar = 39.9 u, of He = 4.0 u).
+
+**13.10** Estimate the mean free path and collision frequency of a nitrogen molecule in a cylinder containing nitrogen at 2.<sup>0</sup> atm and temperature 17 °C. Take the radius of a nitrogen molecule to be roughly 1.0 Å. Compare the collision time with the time the molecule moves freely between two successive collisions (Molecular mass of N₂ = 28.0 u).
 
 ### Additional Exercises
 
@@ -661,7 +712,7 @@ where *n* is the number density and d the diameter of the molecule.
 
 **13.13** A gas in equilibrium has uniform density and pressure throughout its volume. This is strictly true only if there are no external influences. A gas column under gravity, for example, does not have uniform density (and pressure). As you might expect, its density decreases with height. The precise dependence is given by the so-called law of atmospheres
 
-   $n_2 = n_1 \exp [ -mg (h_2 - h_1)/ k_B T]$
+   $\displaystyle n_2 = n_1 \exp [ -mg (h_2 - h_1)/ k_B T]$
 
    $n_2 = n_1 \exp [ -mg N_A (\rho - \rho') (h_2 - h_1) / (\rho RT)]$
 
@@ -670,8 +721,6 @@ where *n* is the number density and d the diameter of the molecule.
    where ρ is the density of the suspended particle, and ρ′ , that of surrounding medium. [*N*<sub>A</sub> is Avogadro’s number, and *R* the universal gas constant.] [**Hint** : Use Archimedes principle to find the apparent weight of the suspended particle.]
 
 **13.14** Given below are densities of some solids and liquids. Give rough estimates of the size of their atoms :
-
-   **Substance Atomic Mass (u) Density (10<sup>3</sup>** **Kg m<sup>-3</sup>**)
 
 | Substance | Atomic Mass (u) | Density (10³ Kg m⁻³) |
 | --- | --- | --- |

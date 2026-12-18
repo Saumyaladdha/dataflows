@@ -56,12 +56,13 @@ def chapter_dir(cid):
     """The chapter's output folder, from the id (`BIO11L-ch02`)."""
     import book_design as design_lib
     import build_chapter_json as bcj
-    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", cid)
+    m = re.fullmatch(r"([A-Z]{3}\d{2}[LO]H?)-ch(\d+)", cid)
     if not m:
         raise SystemExit(f"bad chapter id {cid!r}; expected like BIO11L-ch02")
     book_id, num = m.group(1), int(m.group(2))
     subject, klass, edition = design_lib.parse_book_id(book_id)
     base = os.path.join(ROOT, "data", "new_ncert" if edition == "L" else "old_ncert",
+                        design_lib.medium_dir(book_id),
                         f"class_{klass}", bcj.SUBJECT_WORD[subject])
     # FOLDERS ONLY. A chapter's deliverables live in a DIRECTORY; anything else beside it with
     # the same prefix -- an exported `ch01_units-and-measurement.zip`, an editor's backup -- is

@@ -1,0 +1,55 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "question",
+      "text": "7.5 अभ्यास 7.3 व 7.4 में एक पूरे चक्र की अवधि में प्रत्येक परिपथ में कितनी नेट शक्ति अवशोषित होती है? अपने उत्तर का विवरण दीजिए।",
+      "continues_from_previous": false,
+      "bold_terms": ["7.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "question",
+      "text": "7.6 30 µF का एक आवेशित संधारित्र 27 mH के प्रेरित्र से जोड़ा गया है। परिपथ के मुक्त दोलनों की कोणीय आवृत्ति कितनी है?",
+      "bold_terms": ["7.6"],
+      "italic_terms": ["µ"]
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "7.7 एक श्रेणीबद्ध LCR परिपथ को, जिसमें R = 20 Ω, L = 1.5 H तथा C = 35 µF, एक परिवर्ती आवृत्ति की 200 V ac आपूर्ति से जोड़ा गया है। जब आपूर्ति की आवृत्ति परिपथ की मूल आवृत्ति के बराबर होती है तो एक पूरे चक्र में परिपथ को स्थानांतरित की गई माध्य शक्ति कितनी होगी?",
+      "bold_terms": ["7.7"],
+      "italic_terms": ["LCR", "R", "L", "C"]
+    },
+    {
+      "n": 4,
+      "kind": "question",
+      "text": "7.8 चित्र 7.17 में एक श्रेणीबद्ध LCR परिपथ दिखलाया गया है जिसे परिवर्ती आवृत्ति के 230 V के स्रोत से जोड़ा गया है। L = 5.0 H, C = 80 µF, R = 40 Ω\n(a) स्रोत की आवृत्ति निकालिए जो परिपथ में अनुनाद उत्पन्न करे।\n(b) परिपथ की प्रतिबाधा तथा अनुनादी आवृत्ति पर धारा का आयाम निकालिए।\n(c) परिपथ के तीनों अवयवों के सिरों पर विभवपात के rms मानों को निकालिए। दिखलाइए कि अनुनादी आवृत्ति पर LC संयोग के सिरों पर विभवपात शून्य है।",
+      "bold_terms": ["7.8"],
+      "italic_terms": ["LCR", "L", "C", "R", "LC"]
+    },
+    {
+      "n": 5,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [412, 702, 828, 948],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "figure_caption",
+      "text": "चित्र 7.17",
+      "bold_terms": ["चित्र 7.17"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "प्रत्यावर्ती धारा",
+    "197",
+    "Reprint 2026-27"
+  ],
+  "note": "Figure 7.17 and its caption are printed inside exercise 7.8, between its stem and part (a); 7.8 is kept as one question block and the figure and caption follow it."
+}

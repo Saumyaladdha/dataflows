@@ -1,0 +1,26 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "r",
+    "H",
+    "H",
+    "अध्रुवी अणु",
+    "H₂",
+    "O",
+    "C",
+    "O",
+    "CO₂",
+    "H",
+    "Cl",
+    "p",
+    "ध्रुवी अणु",
+    "HCl",
+    "O",
+    "H",
+    "H",
+    "p",
+    "H₂O"
+  ],
+  "note": "The target box holds only the drawing and its labels. The caption printed just below it (चित्र 2.21) lies outside target_box_in_crop, as do the चित्र 2.20 caption above and the body text at right, so they are excluded and caption is left empty. Labels are listed molecule by molecule (H₂, CO₂, HCl, H₂O); the grouping of atom labels under each molecule and the row labels अध्रुवी अणु (top row) and ध्रुवी अणु (bottom row) cannot be represented in a flat list. A stray 'r' is printed left of the H₂ drawing and is copied as printed. Both 'p' labels are bold (vector) beside arrows."
+}

@@ -1,0 +1,20 @@
+{
+  "kind": "table",
+  "header": ["भौतिक राशि", "प्रतीक", "विमा", "मात्रक", "टिप्पणी"],
+  "rows": [
+    ["विद्युत धारा", "$I$", "$[\\mathrm{A}]$", "A", "SI आधारी मात्रक"],
+    ["आवेश", "$Q, q$", "$[\\mathrm{T\\ A}]$", "C", ""],
+    ["वोल्टता, विद्युत विभवांतर", "$V$", "$[\\mathrm{M\\ L^{2}\\ T^{-3}\\ A^{-1}}]$", "V", "कार्य/आवेश"],
+    ["विद्युत वाहक बल", "$\\varepsilon$", "$[\\mathrm{M\\ L^{2}\\ T^{-3}\\ A^{-1}}]$", "V", "कार्य/आवेश"],
+    ["प्रतिरोध", "$R$", "$[\\mathrm{M\\ L^{2}\\ T^{-3}\\ A^{-2}}]$", "$\\Omega$", "$R = V/I$"],
+    ["प्रतिरोधकता", "$\\rho$", "$[\\mathrm{M\\ L^{3}\\ T^{-3}\\ A^{-2}}]$", "$\\Omega\\ \\mathrm{m}$", "$R = \\rho l/A$"],
+    ["वैद्युत चालकता", "$\\sigma$", "$[\\mathrm{M^{-1}\\ L^{-3}\\ T^{3}\\ A^{2}}]$", "S", "$\\sigma = 1/\\rho$"],
+    ["विद्युत क्षेत्र", "$\\mathbf{E}$", "$[\\mathrm{M\\ L\\ T^{-3}\\ A^{-1}}]$", "$\\mathrm{V\\ m^{-1}}$", "$\\frac{\\text{विद्युत बल}}{\\text{आवेश}}$"],
+    ["अपवाह चाल", "$v_{\\mathrm{d}}$", "$[\\mathrm{L\\ T^{-1}}]$", "$\\mathrm{m\\ s^{-1}}$", "$v_{d} = \\frac{e\\ E\\ \\tau}{m}$"],
+    ["विश्रांति काल", "$\\tau$", "$[\\mathrm{T}]$", "s", ""],
+    ["धारा घनत्व", "$\\mathbf{j}$", "$[\\mathrm{L^{-2}\\ A}]$", "$\\mathrm{A\\ m^{-2}}$", "धारा/क्षेत्रफल"],
+    ["गतिशीलता", "$\\mu$", "$[\\mathrm{M^{-1}\\ L^{0}\\ T^{2}\\ A}]$", "$\\mathrm{m^{2}\\ V^{-1} s^{-1}}$", "$v_{d} / E$"]
+  ],
+  "repeated_header": false,
+  "note": "Text above the table and the 'विचारणीय विषय' box below it lie outside the target box and are excluded. The unit of वैद्युत चालकता is printed as S (not S per metre); copied as printed. Empty cells are blank in print."
+}

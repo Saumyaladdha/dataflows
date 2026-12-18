@@ -57,23 +57,33 @@ Let us consider what happens in the case of Si or Ge crystal containing *N* atom
 
 At the distance between the atoms in the crystal lattices of Si and Ge, the energy band of these 8*N* states is split apart into two which are separated by an *energy gap E<sub>g</sub>* (Fig. 14.1). The lower band which is completely occupied by the 4*N* valence electrons at temperature of absolute zero is the *valence band*. The other band consisting of 4*N* energy states, called the *conduction band*, is completely empty at absolute zero.
 
-**Band theory of solids** Consider that the Si or Ge crystal contains N atoms. Electrons of each atom will have discrete energies in different orbits. The electron energy will be same if all the atoms are isolated, i.e., separated from each other by a large distance. However, in a crystal, the atoms are close to each other (2 to 3 Å) and therefore the electrons interact with each other and also with the neighbouring atomic cores. The overlap (or interaction) will be more felt by the electrons in the outermost orbit while the inner orbit or core electron energies may remain unaffected. Therefore, for understanding electron energies in Si or Ge crystal, we need to consider the changes in the energies of the electrons in the outermost orbit only. For Si, the outermost orbit is the third orbit (n = 3), while for Ge it is the fourth orbit (n = 4). The number of electrons in the outermost orbit is 4 (2s and 2p electrons). Hence, the total number of outer electrons in the crystal is 4N. The maximum possible number of outer electrons in the orbit is 8 (2s + 6p electrons). So, out of the 4N electrons, 2N electrons are in the 2N s-states (orbital quantum number l = 0) and 2N electrons are in the available 6N p-states. Obviously, some p-electron states are empty as shown in the extreme right of Figure. This is the case of well separated or isolated atoms [region A of Figure]. Suppose these atoms start coming nearer to each other to form a solid. The energies of these electrons in the outermost orbit may change (both increase and decrease) due to the interaction between the electrons of different atoms. The 6N states for l = 1, which originally had identical energies in the isolated atoms, spread out and form an energy band [region B in Figure]. Similarly, the 2N states for l = 0, having identical energies in the isolated atoms, split into a second band (carefully see the region B of Figure) separated from the first one by an energy gap. At still smaller spacing, however, there comes a region in which the bands merge with each other. The lowest energy state that is a split from the upper atomic level appears to drop below the upper state that has come from the lower atomic level. In this region (region C in Figure), no energy gap exists where the upper and lower energy states get mixed. Finally, if the distance between the atoms further decreases, the energy bands again split apart and are separated by an energy gap Eg (region D in Figure). The total number of available energy states 8N has been re-apportioned between the two bands (4N states each in the lower and upper energy bands). Here the significant point is that there are exactly as many states in the lower band (4N) as there are available valence electrons from the atoms (4N). Therefore, this band (called the valence band) is completely filled while the upper band is completely empty. The upper band is called the conduction band.
-
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p470_fig01_13112026.png)
-
-The lowest energy level in the conduction band is shown as *E<sub>C</sub>* and highest energy level in the valence band is shown as *E<sub>V</sub>*. Above *E<sub>C</sub>* and below *E<sub>V</sub>* there are a large number of closely spaced energy levels, as shown in Fig. 14.1.
-
 ![FIGURE 14.1 The energy band positions in a semiconductor at 0 K. The upper band, called the conduction band, consists of infinitely large number of closely spaced energy states. The lower band, called the valence band, consists of closely spaced completely filled energy states.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p471_fig01_13112026.png)
 
 **FIGURE 14.1** The energy band positions in a semiconductor at 0 K. The upper band, called the conduction band, consists of infinitely large number of closely spaced energy states. The lower band, called the valence band, consists of closely spaced completely filled energy states.
+
+### Band theory of solids
+
+Consider that the Si or Ge crystal contains *N* atoms. Electrons of each atom will have discrete energies in different orbits. The electron energy will be same if all the atoms are *isolated*, i.e., separated from each other by a large distance. However, in a crystal, the atoms are close to each other (2 to 3 Å) and therefore the electrons interact with each other and also with the neighbouring atomic cores. The overlap (or interaction) will be more felt by the electrons in the outermost orbit while the inner orbit or core electron energies may remain unaffected. Therefore, for understanding electron energies in Si or Ge crystal, we need to consider the changes in the energies of the electrons in the outermost orbit only. For Si, the outermost orbit is the third orbit (*n* = 3), while for Ge it is the fourth orbit (*n* = 4). The number of electrons in the outermost orbit is 4 (2*s* and 2*p* electrons). Hence, the total number of outer electrons in the crystal is 4*N*. The maximum possible number of outer electrons in the orbit is 8 (2*s* + 6*p* electrons). So, out of the 4*N* electrons, 2*N* electrons are in the 2*N s-states* (orbital quantum number *l* = 0) and 2*N* electrons are in the available 6*N p-states*. Obviously, some *p*-electron states are empty as shown in the extreme right of Figure. This is the case of well separated or isolated atoms [region A of Figure].
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p470_fig01_13112026.png)
+
+Suppose these atoms start coming nearer to each other to form a solid. The energies of these electrons in the outermost orbit may change (both increase and decrease) due to the interaction between the electrons of different atoms. The 6*N* states for *l* = 1, which originally had identical energies in the isolated atoms, spread out and form an *energy band* [region B in Figure]. Similarly, the 2*N* states for *l* = 0, having identical energies in the isolated atoms, split into a second band (carefully see the region B of Figure) separated from the first one by an *energy gap*.
+
+At still smaller spacing, however, there comes a region in which the bands merge with each other. The lowest energy state that is a split from the upper atomic level appears to drop below the upper state that has come from the lower atomic level. In this region (region C in Figure), *no energy gap exists where the upper and lower energy states get mixed*.
+
+Finally, if the distance between the atoms further decreases, the energy bands again split apart and are separated by an *energy gap E<sub>g</sub>* (region D in Figure). The total number of available energy states 8*N* has been *re-apportioned* between the two bands (4*N* states each in the lower and upper energy bands). Here the significant point is that there are exactly as many states in the lower band (4*N*) as there are available valence electrons from the atoms (4*N*).
+
+Therefore, this band (called the *valence band*) is completely filled while the upper band is completely empty. The upper band is called the *conduction band*.
+
+The lowest energy level in the conduction band is shown as *E<sub>C</sub>* and highest energy level in the valence band is shown as *E<sub>V</sub>*. Above *E<sub>C</sub>* and below *E<sub>V</sub>* there are a large number of closely spaced energy levels, as shown in Fig. 14.1.
 
 The gap between the top of the valence band and bottom of the conduction band is called the *energy band gap* (Energy gap *E<sub>g</sub>*). It may be large, small, or zero, depending upon the material. These different situations, are depicted in Fig. 14.2 and discussed below:
 
 ***Case I***: This refers to a situation, as shown in Fig. 14.2(a). One can have a metal either when the conduction band is partially filled and the balanced band is partially empty or when the conduction and valance bands overlap. When there is overlap electrons from valence band can easily move into the conduction band. This situation makes a large number of electrons available for electrical conduction. When the valence band is partially empty, electrons from its lower level can move to higher level making conduction possible. Therefore, the resistance of such materials is low or the conductivity is high.
 
-![FIGURE 14.2 Difference between energy bands of (a) metals,](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p471_fig02_13112026.png)
+![FIGURE 14.2 Difference between energy bands of (a) metals, (b) insulators and (c) semiconductors.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p471_fig02_13112026.png)
 
-**FIGURE 14.2** Difference between energy bands of (a) metals,
+**FIGURE 14.2** Difference between energy bands of (a) metals, (b) insulators and (c) semiconductors.
 
 ***Case II***: In this case, as shown in Fig. 14.2(b), a large band gap *E<sub>g</sub>* exists (*E<sub>g</sub>* > 3 eV). There are no electrons in the conduction band, and therefore no electrical conduction is possible. Note that the energy gap is so large that electrons cannot be excited from the valence band to the conduction band by thermal excitation. This is the case of *insulators*.
 
@@ -117,11 +127,11 @@ It may be noted that apart from the *process of generation* of conduction electr
 
 **FIGURE 14.5** (a) Schematic model of generation of hole at site 1 and conduction electron due to thermal energy at moderate temperatures. (b) Simplified representation of possible thermal motion of a hole. The electron from the lower left hand covalent bond (site 2) goes to the earlier hole site1, leaving a hole at its site indicating an apparent movement of the hole from site 1 to site 2.
 
-![FIGURE 14.6 (a) An intrinsic semiconductor at T = 0 K behaves like insulator. (b) At T > 0 K, four thermally generated electron-hole pairs. The filled circles ( ) represent electrons and empty circles ( ) represent holes.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p474_fig01_13112026.png)
+An intrinsic semiconductor will behave like an insulator at *T* = 0 K as shown in Fig. 14.6(a). It is the thermal energy at higher temperatures (*T* > 0K), which excites some electrons from the valence band to the conduction band. These thermally excited electrons at *T* > 0 K, partially occupy the conduction band. Therefore, the energy-band diagram of an intrinsic semiconductor will be as shown in Fig. 14.6(b). Here, some electrons are shown in the conduction band. These have come from the valence band leaving equal number of holes there.
+
+![FIGURE 14.6 (a) An intrinsic semiconductor at T = 0 K behaves like insulator. (b) At T > 0 K, four thermally generated electron-hole pairs. The filled circles ( ) represent electrons and empty circles ( ) represent holes.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p474_fig01-59babafb_08122026_5e0aa31d.png)
 
 **FIGURE 14.6** (a) An intrinsic semiconductor at *T* = 0 K behaves like insulator. (b) At *T* > 0 K, four thermally generated electron-hole pairs. The filled circles ( ) represent electrons and empty circles ( ) represent holes.
-
-An intrinsic semiconductor will behave like an insulator at *T* = 0 K as shown in Fig. 14.6(a). It is the thermal energy at higher temperatures (*T* > 0K), which excites some electrons from the valence band to the conduction band. These thermally excited electrons at *T* > 0 K, partially occupy the conduction band. Therefore, the energy-band diagram of an intrinsic semiconductor will be as shown in Fig. 14.6(b). Here, some electrons are shown in the conduction band. These have come from the valence band leaving equal number of holes there.
 
 **Example 14.1** C, Si and Ge have same lattice structure. Why is C insulator while Si and Ge intrinsic semiconductors? **Solution** The 4 bonding electrons of C, Si or Ge lie, respectively, in the second, third and fourth orbit. Hence, energy required to take out an electron from these atoms (i.e., ionisation energy *E<sub>g</sub>*) will be least for Ge, followed by Si and highest for C. Hence, number of free electrons for conduction in Ge and Si are significant but negligibly small for C.
 
@@ -145,9 +155,9 @@ We shall now discuss how the doping changes the number of charge carriers (and h
 
 Suppose we dope Si or Ge with a pentavalent element as shown in Fig. 14.7. When an atom of +5 valency element occupies the position of an atom in the crystal lattice of Si, four of its electrons bond with the four silicon neighbours while the fifth remains very weakly bound to its parent atom. This is because the four electrons participating in bonding are seen as part of the effective core of the atom by the fifth electron. As a result the ionisation energy required to set this electron free is very small and even at room temperature it will be free to move in the lattice of the semiconductor. For example, the energy required is ~ 0.01 eV for germanium, and 0.05 eV for silicon, to separate this electron from its atom. This is in contrast to the energy required to jump the forbidden band (about 0.72 eV for germanium and about 1.1 eV for silicon) at room temperature in the intrinsic semiconductor. Thus, the pentavalent dopant is donating one extra electron for conduction and hence is known as *donor* impurity. The number of electrons made available for conduction by dopant atoms depends strongly upon the doping level and is independent of any increase in ambient temperature. On the other hand, the number of free electrons (with an equal number of holes) generated by Si atoms, increases weakly with temperature.
 
-![FIGURE 14.7 (a) Pentavalent donor atom (As, Sb, P, etc.) doped for tetravalent Si or Ge giving n- type semiconductor, and (b) Commonly used schematic representation of n-type material which shows only the fixed cores of the substituent donors with one additional effective positive charge and its associated extra electron.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p475_fig01_13112026.png)
+![FIGURE 14.7 (a) Pentavalent donor atom (As, Sb, P, etc.) doped for tetravalent Si or Ge giving ntype semiconductor, and (b) Commonly used schematic representation of n-type material which shows only the fixed cores of the substituent donors with one additional effective positive charge and its associated extra electron.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p475_fig01-c1a39843_08122026_80759ee7.png)
 
-**FIGURE 14.7** (a) Pentavalent donor atom (As, Sb, P, etc.) doped for tetravalent Si or Ge giving n- type semiconductor, and (b) Commonly used schematic representation of n-type material which shows only the fixed cores of the substituent donors with one additional effective positive charge and its associated extra electron.
+**FIGURE 14.7** (a) Pentavalent donor atom (As, Sb, P, etc.) doped for tetravalent Si or Ge giving ntype semiconductor, and (b) Commonly used schematic representation of n-type material which shows only the fixed cores of the substituent donors with one additional effective positive charge and its associated extra electron.
 
 In a doped semiconductor the total number of conduction electrons *n<sub>e</sub>* is due to the electrons contributed by donors and those generated intrinsically, while the total number of holes *n<sub>h</sub>* is only due to the holes from the intrinsic source. But the rate of recombination of holes would increase due to the increase in the number of electrons. As a result, the number of holes would get reduced further.
 
@@ -161,9 +171,9 @@ $$
 
 This is obtained when Si or Ge is doped with a trivalent impurity like Al, B, In, etc. The dopant has one valence electron less than Si or Ge and, therefore, this atom can form covalent bonds with neighbouring three Si atoms but does not have any electron to offer to the fourth Si atom. So the bond between the fourth neighbour and the trivalent atom has a vacancy or *hole* as shown in Fig. 14.8. Since the neighbouring Si atom in the lattice wants an electron in place of a hole, an electron in the outer orbit of an atom in the neighbourhood may jump to fill this vacancy, leaving a vacancy or hole at its own site. Thus the hole is available for conduction. Note that the trivalent foreign atom becomes effectively negatively charged when it shares fourth electron with neighbouring Si atom. Therefore, the dopant atom of p-type material can be treated as *core of one negative charge* along with its associated hole as shown in Fig. 14.8(b). It is obvious that one *acceptor* atom gives one *hole*. These holes are in addition to the intrinsically generated holes while the source of conduction electrons is only intrinsic generation. Thus, for such a material, the holes are the majority carriers and electrons are minority carriers. Therefore, extrinsic semiconductors doped with trivalent impurity are called p-*type semiconductors*. For p-type semiconductors, the recombination process will reduce the number (*n<sub>i</sub>*)of intrinsically generated electrons to *n<sub>e</sub>*. We have, for p-type semiconductors
 
-![FIGURE 14.8 (a) Trivalent acceptor atom (In, Al, B etc.) doped in tetravalent Si or Ge lattice giving p-type semicon- ductor. (b) Commonly used schematic representation of p-type material which shows only the fixed core of the substituent acceptor with one effective additional negative charge and its associated hole.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p476_fig01_13112026.png)
+![FIGURE 14.8 (a) Trivalent acceptor atom (In, Al, B etc.) doped in tetravalent Si or Ge lattice giving p-type semiconductor. (b) Commonly used schematic representation of p-type material which shows only the fixed core of the substituent acceptor with one effective additional negative charge and its associated hole.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p476_fig01-35f8e230_08122026_d7d1a708.png)
 
-**FIGURE 14.8** (a) Trivalent acceptor atom (In, Al, B etc.) doped in tetravalent Si or Ge lattice giving p-type semicon- ductor. (b) Commonly used schematic representation of p-type material which shows only the fixed core of the substituent acceptor with one effective additional negative charge and its associated hole.
+**FIGURE 14.8** (a) Trivalent acceptor atom (In, Al, B etc.) doped in tetravalent Si or Ge lattice giving p-type semiconductor. (b) Commonly used schematic representation of p-type material which shows only the fixed core of the substituent acceptor with one effective additional negative charge and its associated hole.
 
 $$
 n_h >> n_e \tag{14.4}
@@ -185,9 +195,21 @@ Though the above description is grossly approximate and hypothetical, it helps i
 
 **FIGURE 14.9** Energy bands of (a) n-type semiconductor at *T* > 0K, (b) p-type semiconductor at *T* > 0K.
 
-**Example 14.2** Suppose a pure Si crystal has 5 × 10²⁸ atoms m⁻³. It is doped by 1 ppm concentration of pentavalent As. Calculate the number of electrons and holes. Given that ni =1.5 × 10¹⁶ m⁻³.
+**Example 14.2** Suppose a pure Si crystal has 5 × 10²⁸ atoms m⁻³. It is doped by 1 ppm concentration of pentavalent As. Calculate the number of electrons and holes. Given that *n<sub>i</sub>* =1.5 × 10¹⁶ m⁻³.
 
-**Solution** Note that thermally generated electrons (*n<sub>i</sub>* ~10¹⁶ m⁻³) are negligibly small as compared to those produced by doping. Therefore, *n<sub>e</sub>* ≈ *N<sub>D</sub>*. Since *n<sub>e</sub>n<sub>h</sub>* = *n<sub>i</sub>*², The number of holes nh = (2.25 × 10³²)/(5 ×10²²) ~ 4.5 × 10⁹ m⁻³
+**Solution** Note that thermally generated electrons (*n<sub>i</sub>* ~10¹⁶ m⁻³) are negligibly small as compared to those produced by doping.
+
+ **Example 14.2**
+
+Therefore, *n<sub>e</sub>* ≈ *N<sub>D</sub>*.
+
+$$
+\begin{array}{l}\text{Since } n_e n_h = n_i^2\text{, The number of holes}\\ n_h = (2.25\times10^{32})/(5\times10^{22})\end{array}
+$$
+
+$$
+\sim 4.5 \times 10^{9}\ \text{m}^{-3}
+$$
 
 ## 14.5 p-n JUNCTION
 
@@ -205,7 +227,7 @@ Two important processes occur during the formation of a p-n junction: *diffusion
 
 When an electron diffuses from n → p, it leaves behind an ionised donor on n-side. This ionised donor (positive charge) is immobile as it is bonded to the surrounding atoms. As the electrons continue to diffuse from n → p, a layer of positive charge (or positive space-charge region) on n-side of the junction is developed.
 
-Similarly, when a hole diffuses from p → n due to the concentration gradient, it leaves behind an ionised acceptor (negative charge) which is immobile. As the holes continue to diffuse, a layer of negative charge (or negative space-charge region) on the p-side of the junction is developed. This space-charge region on either side of the junction together is known as *depletion region* as the electrons and holes taking part in the initial movement across the junction depleted the region of its free charges (Fig. 14.10). The thickness of depletion region is of the order of one-tenth of a micrometre. Due to the positive space-charge region on n-side of the junction and negative space charge region on p-side of the junction, an electric field directed from positive charge towards negative charge develops. Due to this field, an electron on p-side of the junction moves to n-side and a hole on n-side of the junction moves to p-side. The motion of charge carriers due to the electric field is called drift. Thus a drift current, which is opposite in direction to the diffusion current (Fig. 14.10) starts.
+Similarly, when a hole diffuses from p → n due to the concentration gradient, it leaves behind an ionised acceptor (negative charge) which is immobile. As the holes continue to diffuse, a layer of negative charge (or negative space-charge region) on the p-side of the junction is developed. This space-charge region on either side of the junction together is known as *depletion region* as the electrons and holes taking part in the initial movement across the junction *depleted* the region of its free charges (Fig. 14.10). The thickness of depletion region is of the order of one-tenth of a micrometre. Due to the positive space-charge region on n-side of the junction and negative space charge region on p-side of the junction, an electric field directed from positive charge towards negative charge develops. Due to this field, an electron on p-side of the junction moves to n-side and a hole on n-side of the junction moves to p-side. The motion of charge carriers due to the electric field is called drift. Thus a drift current, which is opposite in direction to the diffusion current (Fig. 14.10) starts.
 
 ![FIGURE 14.10 p-n junction formation process.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p478_fig01_13112026.png)
 
@@ -261,21 +283,17 @@ The electric field direction of the junction is such that if electrons on p-side
 
 The diode reverse current is not very much dependent on the applied voltage. Even a small voltage is sufficient to sweep the minority carriers from one side of the junction to the other side of the junction. The current is not limited by the magnitude of the applied voltage but is limited due to the concentration of the minority carrier on either side of the junction.
 
-![FIGURE 14.15 (a) Diode](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p481_fig01_13112026.png)
+![FIGURE 14.15 (a) Diode under reverse bias, (b) Barrier potential under reverse bias.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p481_fig01_13112026.png)
 
-**FIGURE 14.15** (a) Diode
+**FIGURE 14.15** (a) Diode under reverse bias, (b) Barrier potential under reverse bias.
 
 The current under reverse bias is essentially voltage independent upto a critical reverse bias voltage, known as breakdown voltage (*V<sub>br</sub>* ). When *V* = *V<sub>br</sub>*, the diode reverse current increases sharply. Even a slight increase in the bias voltage causes large change in the current. If the reverse current is not limited by an external circuit below the rated value (specified by the manufacturer) the p-n junction will get destroyed. Once it exceeds the rated value, the diode gets destroyed due to overheating. This can happen even for the diode under forward bias, if the forward current exceeds the rated value.
 
-The circuit arrangement for studying the *V-I* characteristics of a diode, (i.e., the variation of current as a function of applied voltage) are shown in Fig. 14.16(a) and (b). The battery is connected to the diode through a potentiometer (or reheostat) so that the applied voltage to the diode can be changed. For different values of voltages, the value of the current is noted. A graph between *V* and *I* is obtained as in Fig. 14.16(c). Note that in forward bias measurement, we use a milliammeter since the expected current is large (as explained in the earlier section) while a micrometer is used in reverse bias to measure the current. You can see in Fig. 14.16(c) that in forward under reverse bias, (b) Barrier potential under
-
-reverse bias.
+The circuit arrangement for studying the *V-I* characteristics of a diode, (i.e., the variation of current as a function of applied voltage) are shown in Fig. 14.16(a) and (b). The battery is connected to the diode through a potentiometer (or reheostat) so that the applied voltage to the diode can be changed. For different values of voltages, the value of the current is noted. A graph between *V* and *I* is obtained as in Fig. 14.16(c). Note that in forward bias measurement, we use a milliammeter since the expected current is large (as explained in the earlier section) while a micrometer is used in reverse bias to measure the current. You can see in Fig. 14.16(c) that in forward bias, the current first increases very slowly, almost negligibly, till the voltage across the diode crosses a certain value. After the characteristic voltage, the diode current increases significantly (exponentially), even for a very small increase in the diode bias voltage. This voltage is called the *threshold voltage* or cut-in voltage (~0.2V for germanium diode and ~0.7 V for silicon diode).
 
 ![FIGURE 14.16 Experimental circuit arrangement for studying V-I characteristics of a p-n junction diode (a) in forward bias, (b) in reverse bias. (c) Typical V-I characteristics of a silicon diode.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p481_fig02_13112026.png)
 
 **FIGURE 14.16** Experimental circuit arrangement for studying *V-I* characteristics of a p-n junction diode (a) in forward bias, (b) in reverse bias. (c) Typical *V-I* characteristics of a silicon diode.
-
-bias, the current first increases very slowly, almost negligibly, till the voltage across the diode crosses a certain value. After the characteristic voltage, the diode current increases significantly (exponentially), even for a very small increase in the diode bias voltage. This voltage is called the *threshold voltage* or cut-in voltage (~0.2V for germanium diode and ~0.7 V for silicon diode).
 
 For the diode in reverse bias, the current is very small (~µA) and almost remains constant with change in bias. It is called *reverse saturation current*. However, for special cases, at very high reverse bias (break down voltage), the current suddenly increases. This special action of the diode is discussed later in Section 14.8. The general purpose diode are not used beyond the reverse saturation current region.
 
@@ -287,7 +305,7 @@ $$
 
 **Example 14.4** The *V-I* characteristic of a silicon diode is shown in the Fig. 14.17. Calculate the resistance of the diode at (a) *I<sub>D</sub>* = 15 mA and (b) *V<sub>D</sub>* = –10 V. **Solution** Considering the diode characteristics as a straight line between *I* = 10 mA to *I* = 20 mA passing through the origin, we can calculate the resistance using Ohm’s law. (a) From the curve, at *I* = 20 mA, *V* = 0.8 V; *I* = 10 mA, *V* = 0.7 V *r<sub>fb</sub>* = ∆*V*/∆*I* = 0.1V/10 mA *=* 10 Ω (b) From the curve at V = –10 V, *I* = –1 µA, Therefore, *r<sub>rb</sub>* = 10 V/1µA= 1.0 × 10⁷ Ω
 
-![FIGURE 14.17](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p482_fig01_13112026.png)
+![FIGURE 14.17](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p482_fig01-6e561c97_08122026_bd87147d.png)
 
 **FIGURE 14.17**
 
@@ -307,9 +325,9 @@ Therefore, in the positive *half-cycle* of ac there is a current through the loa
 
 The circuit using two diodes, shown in Fig. 14.19(a), gives output rectified voltage corresponding to both the positive as well as negative half of the ac cycle. Hence, it is known as *full-wave rectifier*. Here the p-side of the two diodes are connected to the ends of the secondary of the transformer. The n-side of the diodes are connected together and the output is taken between this common point of diodes and the midpoint of the secondary of the transformer. So for a full-wave rectifier the secondary of the transformer is provided with a centre tapping and so it is called *centre-tap transformer*. As can be seen from Fig.14.19(c) the voltage rectified by each diode is only half the total secondary voltage. Each diode rectifies only for half the cycle, but the two do so for alternate cycles. Thus, the output between their common terminals and the centre-tap of the transformer becomes a full-wave rectifier output. (Note that there is another circuit of full wave rectifier which does not need a centre-tap transformer but needs four diodes.) Suppose the input voltage to A with respect to the centre tap at any instant is positive. It is clear that, at that instant, voltage at B being out of phase will be negative as shown in Fig.14.19(b). So, diode D<sub>1</sub> gets forward biased and conducts (while D<sub>2</sub> being reverse biased is not conducting). Hence, during this positive half cycle we get an output current (and a output voltage across the load resistor *R<sub>L</sub>*) as shown in Fig.14.19(c). In the course of the ac cycle when the voltage at A becomes negative with respect to centre tap, the voltage at B would be positive. In this part of the cycle diode D<sub>1</sub> would not conduct but diode D<sub>2</sub> would, giving an output current and output voltage (across *R<sub>L</sub>*) during the negative half cycle of the input ac. Thus, we get output voltage during both the positive as well as the negative half of the cycle. Obviously, this is a more efficient circuit for getting rectified voltage or current than the half-wave rectifier.
 
-![FIGURE 14.19 (a) A Full-wave rectifier circuit; (b) Input wave forms given to the](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p484_fig01_13112026.png)
+![FIGURE 14.19 (a) A Full-wave rectifier circuit; (b) Input wave forms given to the diode D1 at A and to the diode D2 at B;](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p484_fig01-eb6e9ab1_08122026_06c73936.png)
 
-**FIGURE 14.19** (a) A Full-wave rectifier circuit; (b) Input wave forms given to the
+**FIGURE 14.19** (a) A Full-wave rectifier circuit; (b) Input wave forms given to the diode D<sub>1</sub> at A and to the diode D<sub>2</sub> at B;
 
 The rectified voltage is in the form of pulses of the shape of half sinusoids. Though it is unidirectional it does not have a steady value. To get steady dc output from the pulsating voltage normally a capacitor is connected across the output terminals (parallel to the load *R<sub>L</sub>*). One can also use an inductor in series with *R<sub>L</sub>* for the same purpose. Since these additional circuits appear to *filter* out the *ac ripple* and give a *pure dc* voltage, so they are called filters.
 
@@ -317,7 +335,7 @@ The rectified voltage is in the form of pulses of the shape of half sinusoids. T
 
 Now we shall discuss the role of capacitor in filtering. When the voltage across the capacitor is rising, it gets charged. If there is no external load, it remains charged to the peak voltage of the rectified output. When there is a load, it gets discharged through the load and the voltage across it begins to fall. In the next half-cycle of rectified output it again gets charged to the peak value (Fig. 14.20). The rate of fall of the voltage across the capacitor depends inversely upon the product of capacitance *C* and the effective resistance *R<sub>L</sub>* used in the circuit and is called the *time constant*. To make the time constant large value of *C* should be large. So capacitor input filters use large capacitors. The *output voltage* obtained by using capacitor input filter is nearer to the *peak voltage* of the rectified voltage. This type of filter is most widely used in power supplies.
 
-![FIGURE 14.20 (a) A full-wave rectifier with capacitor filter, (b) Input and output voltage of rectifier in (a).](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p485_fig01_13112026.png)
+![FIGURE 14.20 (a) A full-wave rectifier with capacitor filter, (b) Input and output voltage of rectifier in (a).](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p485_fig01-a5f52b97_08122026_3e9ede3d.png)
 
 **FIGURE 14.20** (a) A full-wave rectifier with capacitor filter, (b) Input and output voltage of rectifier in (a).
 
@@ -347,7 +365,7 @@ The unregulated dc voltage (filtered output of a rectifier) is connected to the 
 
 **FIGURE 14.22** Zener diode as DC voltage regulator
 
-**Example 14.5** In a Zener regulated power supply a Zener diode with *Vz* = 6.0 V is used for regulation. The load current is to be 4.0 mA and the unregulated input is 10.0 V. What should be the value of series resistor *R<sub>S</sub>*? **Solution** The value of *R<sub>S</sub>* should be such that the current through the Zener d*I*ode is much larger than the load current. This is to have good load regulation. Choose Zener current as five times the load current, i.e., IZ = 20 mA. The total current through *R<sub>S</sub>* is, therefore, 24 mA. The voltage drop across *R<sub>S</sub>* is 10.0 – 6.0 = 4.0 V. This gives *Rs* = 4.0V/(24 × 10⁻³) A = 167 Ω. The nearest value of carbon resistor is 150 Ω. So, a series resistor of 150 Ω is appropriate. Note that slight variation in the value of the resistor does not matter, what is important is that the current *I*<sub>Z</sub> should be sufficiently larger than *I<sub>L</sub>*.
+**Example 14.5** In a Zener regulated power supply a Zener diode with *Vz* = 6.0 V is used for regulation. The load current is to be 4.0 mA and the unregulated input is 10.0 V. What should be the value of series resistor *R<sub>S</sub>*? **Solution** The value of *R<sub>S</sub>* should be such that the current through the Zener diode is much larger than the load current. This is to have good load regulation. Choose Zener current as five times the load current, *I*.e., IZ = 20 mA. The total current through *R<sub>S</sub>* is, therefore, 24 mA. The voltage drop across *R<sub>S</sub>* is 10.0 – 6.0 = 4.0 V. This gives *Rs* = 4.0V/(24 × 10⁻³) A = 167 Ω. The nearest value of carbon resistor is 150 Ω. So, a series resistor of 150 Ω is appropriate. Note that slight variation in the value of the resistor does not matter, what is important is that the current *I*<sub>Z</sub> should be sufficiently larger than *I<sub>L</sub>*.
 
  **Example 14.5**
 
@@ -357,25 +375,25 @@ We have seen so far, how a semiconductor diode behaves under applied electrical 
 
 - (i) *Photodiodes* used for detecting optical signal (photodetectors).
 - (ii) *Light emitting diodes* (LED) which convert electrical energy into light.
-- (iii) *Photovoltaic devices* which convert optical radiation into electricity (solar cells).
+- (iii) *Photovoltaic devices* which convert optical radiation into electricity (*solar cells*).
 
 #### (i) Photodiode
 
-![FIGURE 14.23 (a) An illuminated photodiode under reverse bias , (b) I-V characteristics of a photodiode for different](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p487_fig01_13112026.png)
+![FIGURE 14.23 (a) An illuminated photodiode under reverse bias , (b) I-V characteristics of a photodiode for different illumination intensity I4 > I3 > I2 > I1.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p487_fig01_13112026.png)
 
-**FIGURE 14.23** (a) An illuminated photodiode under reverse bias , (b) *I-V* characteristics of a photodiode for different
+**FIGURE 14.23** (a) An illuminated photodiode under reverse bias , (b) *I-V* characteristics of a photodiode for different illumination intensity *I*<sub>4</sub> > *I*<sub>3</sub> > *I*<sub>2</sub> > *I*<sub>1</sub>.
 
 A Photodiode is again a special purpose p-n junction diode fabricated with a transparent window to allow light to fall on the diode. It is operated under reverse bias. When the photodiode is illuminated with light (photons) with energy (*h*ν) greater than the energy gap (*E<sub>g</sub>*) of the semiconductor, then electron-hole pairs are generated due to the absorption of photons. The diode is fabricated such that the generation of *e-h* pairs takes place in or near the depletion region of the diode. Due to electric field of the junction, electrons and holes are separated before they recombine. The direction of the electric field is such that electrons reach n-side and holes reach p-side. Electrons are collected on n-side and holes are collected on p-side giving rise to an emf. When an external load is connected, current flows. The magnitude of the photocurrent depends on the intensity of incident light (photocurrent is proportional to incident light intensity).
 
 It is easier to observe the change in the current with change in the light intensity, if a reverse bias is applied. Thus photodiode can be used as a photodetector to detect optical signals. The circuit diagram used for the measurement of *I-V* characteristics of a photodiode is shown in Fig. 14.23(a) and a typical *I-V* characteristics in Fig. 14.23(b).
 
-illumination intensity *I*<sub>4</sub> > *I*<sub>3</sub> > *I*<sub>2</sub> > *I*<sub>1</sub>.
-
 **Example 14.6** The current in the forward bias is known to be more (~mA) than the current in the reverse bias (~µA). What is the reason then to operate the photodiodes in reverse bias? **Solution** Consider the case of an n-type semiconductor. Obviously, the majority carrier density (*n*) is considerably larger than the minority hole density *p* (i.e., *n* >> *p*). On illumination, let the excess electrons and holes generated be ∆n and ∆p, respectively: *n*′ = *n* + ∆*n p*′ = *p* + ∆*p* Here *n*′ and *p*′ are the electron and hole concentrations***** at any particular illumination and *n* and *p* are carriers concentration when there is no illumination. Remember ∆*n* = ∆*p* and *n* >> *p*. Hence, the
 
  **Example 14.6**
 
-**\*** Note that, to create an e-h pair, we spend some energy (photoexcitation, thermal excitation, etc.). Therefore when an electron and hole recombine the energy is released in the form of light (radiative recombination) or heat (non-radiative recombination). It depends on semiconductor and the method of fabrication of the p-n junction. For the fabrication of LEDs, semiconductors like GaAs, GaAs- GaP are used in which radiative recombination dominates. fractional change in the majority carriers (i.e., ∆*n*/*n*) would be much less than that in the minority carriers (i.e., ∆*p/p*). In general, we can state that the fractional change due to the photo-effects on the *minority carrier dominated reverse bias current* is more easily measurable than the fractional change in the forward bias current. Hence, photodiodes are preferably used in the reverse bias condition for measuring light intensity.
+**\*** Note that, to create an e-h pair, we spend some energy (photoexcitation, thermal excitation, etc.). Therefore when an electron and hole recombine the energy is released in the form of light (radiative recombination) or heat (non-radiative recombination). It depends on semiconductor and the method of fabrication of the p-n junction. For the fabrication of LEDs, semiconductors like GaAs, GaAs- GaP are used in which radiative recombination dominates.
+
+fractional change in the majority carriers (i.e., ∆*n*/*n*) would be much less than that in the minority carriers (i.e., ∆*p/p*). In general, we can state that the fractional change due to the photo-effects on the *minority carrier dominated reverse bias current* is more easily measurable than the fractional change in the forward bias current. Hence, photodiodes are preferably used in the reverse bias condition for measuring light intensity.
 
  **Example 14.6**
 
@@ -465,7 +483,7 @@ This is the most basic gate, with one input and one output. It produces a ‘1�
 
 An *OR* gate has two or more inputs with one output. The logic symbol and truth table are shown in Fig. 14.29. The output Y is 1 when either input A *or* input B *or* both are 1s, that is, if any of the input is high, the output is high.
 
-![FIGURE 14.29 (a) Logic symbol (b) Truth table of OR gate.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p492_fig01_13112026.png)
+![FIGURE 14.29 (a) Logic symbol (b) Truth table of OR gate.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p492_fig01-22446ad8_08122026_37d3bd76.png)
 
 **FIGURE 14.29** (a) Logic symbol (b) Truth table of OR gate.
 
@@ -480,9 +498,11 @@ Apart from carrying out the above mathematical logic operation, this *gate* can 
 
 **Example 14.8** Justify the output waveform (Y) of the OR gate for the following inputs A and B given in Fig. 14.30. **Solution** Note the following: • At *t* < *t*<sub>1</sub>; A = 0, B = 0; Hence Y = 0 • For *t*<sub>1</sub> to *t*<sub>2</sub>; A = 1, B = 0; Hence Y = 1 • For *t*<sub>2</sub> to *t*<sub>3</sub>; A = 1, B = 1; Hence Y = 1 • For *t*<sub>3</sub> to *t*<sub>4</sub>; A = 0, B = 1; Hence Y = 1 • For *t*<sub>4</sub> to *t*<sub>5</sub>; A = 0, B = 0; Hence Y = 0 • For *t*<sub>5</sub> to *t*<sub>6</sub>; A = 1, B = 0; Hence Y = 1 • For *t* > *t*<sub>6</sub>; A = 0, B = 1; Hence Y = 1 Therefore the waveform Y will be as shown in the Fig. 14.30.
 
-![FIGURE 14.30](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p492_fig03_13112026.png)
+![FIGURE 14.30](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p492_fig03-327457b5_08122026_31b9abac.png)
 
 **FIGURE 14.30**
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p492_fig04_08122026_2761d09f.png)
 
 **Example 14.8**
 
@@ -497,19 +517,17 @@ Apart from carrying out the above mathematical logic operation, this *gate* can 
 
 An *AND* gate has two or more inputs and one output. The output Y of AND gate is 1 only when input A *and* input B are both 1. The logic symbol and truth table for this gate are given in Fig. 14.31
 
-![FIGURE 14.31 (a) Logic symbol, (b) Truth table of AND gate.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p492_fig05_13112026.png)
+![FIGURE 14.31 (a) Logic symbol, (b) Truth table of AND gate.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p492_fig06_08122026_3e1c5d1b.png)
 
 **FIGURE 14.31** (a) Logic symbol, (b) Truth table of AND gate.
 
 **Example 14.9** Take A and B input waveforms similar to that in Example 14.8. Sketch the output waveform obtained from AND gate. **Solution** • For *t* ≤ *t*<sub>1</sub>; A = 0, B = 0; Hence Y = 0 • For *t*<sub>1</sub> to *t*<sub>2</sub>; A = 1, B = 0; Hence Y = 0 • For *t*<sub>2</sub> to *t*<sub>3</sub>; A = 1, B = 1; Hence Y = 1 • For *t*<sub>3</sub> to *t*<sub>4</sub>; A = 0, B = 1; Hence Y = 0 • For *t*<sub>4</sub> to *t*<sub>5</sub>; A = 0, B = 0; Hence Y = 0 • For *t*<sub>5</sub> to *t*<sub>6</sub>; A = 1, B = 0; Hence Y = 0 • For *t* > *t*<sub>6</sub>; A = 0, B = 1; Hence Y = 0 Based on the above, the output waveform for AND gate can be drawn as given below.
 
-![FIGURE 14.32](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p493_fig01_13112026.png)
+![FIGURE 14.32](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p493_fig01-d7fdd801_08122026_8615c263.png)
 
 **FIGURE 14.32**
 
  **Example 14.9**
-
-#### (iv) NAND Gate
 
 This is an AND gate followed by a NOT gate. If inputs A *and* B are both ‘1’, the output Y is *not* ‘1’. The gate gets its name from this NOT AND behaviour. Figure 14.33 shows the symbol and truth table of NAND gate.
 
@@ -522,7 +540,7 @@ NAND gates are also called *Universal Gates* since by using these gates you can 
 | 1 | 0 | 1 |
 | 1 | 1 | 0 |
 
-![FIGURE 14.33 (a) Logic symbol, (b) Truth table of NAND gate.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p493_fig03_13112026.png)
+![FIGURE 14.33 (a) Logic symbol, (b) Truth table of NAND gate.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p493_fig03-f1bd9ec1_08122026_cd653cad.png)
 
 **FIGURE 14.33** (a) Logic symbol, (b) Truth table of NAND gate.
 
@@ -532,7 +550,7 @@ NAND gates are also called *Universal Gates* since by using these gates you can 
 
 • For *t*<sub>4</sub> to *t*<sub>5</sub>; A = 1, B = 1; Hence Y = 0 • For *t*<sub>5</sub> to *t*<sub>6</sub>; A = 0, B = 0; Hence Y = 1 • For *t* > *t*<sub>6</sub>; A = 0, B = 1; Hence Y = 1
 
-![FIGURE 14.34](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p494_fig01_13112026.png)
+![FIGURE 14.34](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p494_fig01-95613bee_08122026_1f8474a9.png)
 
 **FIGURE 14.34**
 
@@ -542,6 +560,10 @@ NAND gates are also called *Universal Gates* since by using these gates you can 
 
 It has two or more inputs and one output. A NOT- operation applied *after* OR gate gives a NOT-OR gate (or simply NOR gate). Its output Y is ‘1’ only when both inputs A and B are ‘0’, i.e., neither one input *nor* the other is ‘1’. The symbol and truth table for NOR gate is given in Fig. 14.35.
 
+![FIGURE 14.35 (a) Logic symbol, (b) Truth table of NOR gate.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch14/p494_fig02_08122026_7a25e6fe.png)
+
+**FIGURE 14.35** (a) Logic symbol, (b) Truth table of NOR gate.
+
 | A | B | Y |
 | --- | --- | --- |
 | 0 | 0 | 1 |
@@ -549,22 +571,21 @@ It has two or more inputs and one output. A NOT- operation applied *after* OR ga
 | 1 | 0 | 0 |
 | 1 | 1 | 0 |
 
-![FIGURE 14.35 (a) Logic symbol, (b) Truth table of NOR gate.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p494_fig03_13112026.png)
-
-**FIGURE 14.35** (a) Logic symbol, (b) Truth table of NOR gate.
-
 NOR gates are considered as *universal* gates because you can obtain all the gates like AND, OR, NOT by using only NOR gates (Exercises 14.14 and 14.15).
 
-**Faster and smaller: the future of computer technology** The *Integrated Chip* (IC) is at the heart of all computer systems. In fact ICs are found in almost all electrical devices like cars, televisions, CD players, cell phones etc. The miniaturisation that made the modern personal computer possible could never have happened without the IC. ICs are electronic devices that contain many transistors, resistors, capacitors, connecting wires – all in one package. You must have heard of the *microprocessor*. The microprocessor is an IC that processes all information in a computer, like keeping track of what keys are pressed, running programmes, games etc. The IC was first invented by Jack Kilky at Texas Instruments in 1958 and he was awarded Nobel Prize for this in 2000. ICs are produced on a piece of semiconductor crystal (or chip) by a process called *photolithography*. Thus, the entire Information Technology (IT) industry hinges on semiconductors. Over the years, the complexity of ICs has increased while the size of its features continued to shrink. In the past five decades, a dramatic miniaturisation in computer technology has made modern day computers *faster and smaller*. In the 1970s, Gordon Moore, co-founder of INTEL, pointed out that the memory capacity of a chip (IC) approximately doubled every one and a half years. This is popularly known as *Moore’s law*. The number of transistors per chip has risen exponentially and each year computers are becoming more powerful, yet cheaper than the year before. It is intimated from current trends that the computers available in 2020 will operate at 40 GHz (40,000 MHz) and would be much smaller, more efficient and less expensive than present day computers. The explosive growth in the semiconductor industry and computer technology is best expressed by a famous quote from Gordon Moore: “If the auto industry advanced as rapidly as the semiconductor industry, a Rolls Royce would get half a million miles per gallon, and it would be cheaper to throw it away than to park it”.
+#### Faster and smaller: the future of computer technology
 
-   **SUMMARY**
+The *Integrated Chip* (IC) is at the heart of all computer systems. In fact ICs are found in almost all electrical devices like cars, televisions, CD players, cell phones etc. The miniaturisation that made the modern personal computer possible could never have happened without the IC. ICs are electronic devices that contain many transistors, resistors, capacitors, connecting wires – all in one package. You must have heard of the *microprocessor*. The microprocessor is an IC that processes all information in a computer, like keeping track of what keys are pressed, running programmes, games etc. The IC was first invented by Jack Kilky at Texas Instruments in 1958 and he was awarded Nobel Prize for this in 2000. ICs are produced on a piece of semiconductor crystal (or chip) by a process called *photolithography*. Thus, the entire Information Technology (IT) industry hinges on semiconductors. Over the years, the complexity of ICs has increased while the size of its features continued to shrink. In the past five decades, a dramatic miniaturisation in computer technology has made modern day computers *faster and smaller*. In the 1970s, Gordon Moore, co-founder of INTEL, pointed out that the memory capacity of a chip (IC) approximately doubled every one and a half years. This is popularly known as *Moore’s law*. The number of transistors per chip has risen exponentially and each year computers are becoming more powerful, yet cheaper than the year before. It is intimated from current trends that the computers available in 2020 will operate at 40 GHz (40,000 MHz) and would be much smaller, more efficient and less expensive than present day computers. The explosive growth in the semiconductor industry and computer technology is best expressed by a famous quote from Gordon Moore: “If the auto industry advanced as rapidly as the semiconductor industry, a Rolls Royce would get half a million miles per gallon, and it would be cheaper to throw it away than to park it”.
+
+## Summary
+
 1. Semiconductors are the basic materials used in the present solid state electronic devices like diode, transistor, ICs, etc.
 2. Lattice structure and the atomic structure of constituent elements decide whether a particular material will be insulator, metal or semiconductor.
 3. Metals have low resistivity (10⁻² to 10⁻⁸ Ωm), insulators have very high resistivity (>10⁸ Ωm⁻¹), while semiconductors have intermediate values of resistivity.
 4. Semiconductors are elemental (Si, Ge) as well as compound (GaAs, CdS, etc.).
 5. Pure semiconductors are called ‘intrinsic semiconductors’. The presence of charge carriers (electrons and holes) is an ‘intrinsic’ property of the material and these are obtained as a result of thermal excitation. The number of electrons (*n<sub>e</sub>*) is equal to the number of holes (*n<sub>h</sub>* ) in intrinsic conductors. Holes are essentially electron vacancies with an effective positive charge.
 6. The number of charge carriers can be changed by ‘doping’ of a suitable impurity in pure semiconductors. Such semiconductors are known as extrinsic semiconductors. These are of two types (n-type and p-type).
-7. In n-type semiconductors, *n<sub>e</sub>* >> *n<sub>h</sub>* while i*n* p-type semiconductors n*<sub>h</sub>* >> ne.
+7. In n-type semiconductors, *n<sub>e</sub>* >> *n<sub>h</sub>* while in p-type semiconductors nh >> ne.
 8. *n*-type semiconducting Si or Ge is obtained by doping with pentavalent atoms (donors) like As, Sb, P, etc., while p-type Si or Ge can be obtained by doping with trivalent atom (acceptors) like B, Al, In etc.
 9. *n<sub>e</sub>n<sub>h</sub>* = *n<sub>i</sub>*² in all cases. Further, the material possesses an *overall charge neutrality*.
 
@@ -580,33 +601,41 @@ NOR gates are considered as *universal* gates because you can obtain all the gat
 18. There are some special circuits which handle the digital data consisting of 0 and 1 levels. This forms the subject of Digital Electronics.
 19. The important digital circuits performing special logic operations are called logic gates. These are: OR, AND, NOT, NAND, and NOR gates.
 
-POINTS TO PONDER 1. The energy bands (*E<sub>C</sub>* or *E<sub>V</sub>*) in the semiconductors are space delocalised which means that these are not located in any specific place inside the solid. The energies are the overall averages. When you see a picture in which *E<sub>C</sub>* or *E<sub>V</sub>* are drawn as straight lines, then they should be respectively taken simply as the *bottom* of conduction band energy levels and *top* of valence band energy levels. 2. In elemental semiconductors (Si or Ge), the n-type or p-type semiconductors are obtained by introducing ‘dopants’ as defects. In compound semiconductors, the change in relative stoichiometric ratio can also change the type of semiconductor. For example, in ideal GaAs the ratio of Ga:As is 1:1 but in Ga-rich or As-rich GaAs it could respectively be Ga<sub>1.1</sub> As<sub>0.9</sub> or Ga<sub>0.9</sub> As<sub>1.1</sub>. In general, the presence of defects control the properties of semiconductors in many ways. 3. In modern day circuit, many logical gates or circuits are integrated in one single ‘Chip’. These are known as Intgrated circuits (IC).
+### POINTS TO PONDER
+
+1. The energy bands (*E<sub>C</sub>* or *E<sub>V</sub>*) in the semiconductors are space delocalised which means that these are not located in any specific place inside the solid. The energies are the overall averages. When you see a picture in which *E<sub>C</sub>* or *E<sub>V</sub>* are drawn as straight lines, then they should be respectively taken simply as the *bottom* of conduction band energy levels and *top* of valence band energy levels.
+2. In elemental semiconductors (Si or Ge), the n-type or p-type semiconductors are obtained by introducing ‘dopants’ as defects. In compound semiconductors, the change in relative stoichiometric ratio can also change the type of semiconductor. For example, in ideal GaAs
+
+the ratio of Ga:As is 1:1 but in Ga-rich or As-rich GaAs it could respectively be Ga<sub>1.1</sub> As<sub>0.9</sub> or Ga<sub>0.9</sub> As<sub>1.1</sub>. In general, the presence of defects control the properties of semiconductors in many ways. 3. In modern day circuit, many logical gates or circuits are integrated in one single ‘Chip’. These are known as Intgrated circuits (IC).
 
 ## Exercises
 
-**14.1** In an n-type silicon, which of the following statement is true:
-
-   (a) Electrons are majority carriers and trivalent atoms are the dopants.
-
-   (b) Electrons are minority carriers and pentavalent atoms are the dopants.
-
-   (c) Holes are minority carriers and pentavalent atoms are the dopants.
-
-   (d) Holes are majority carriers and trivalent atoms are the dopants. 14.2 Which of the statements given in Exercise 14.1 is true for p-type semiconductos. 14.3 Carbon, silicon and germanium have four valence electrons each. These are characterised by valence and conduction bands separated by energy band gap respectively equal to (Eg)C, (Eg)Si and (Eg)Ge. Which of the following statements is true? (a) (Eg)Si < (Eg)Ge < (Eg)C (b) (Eg)C < (Eg)Ge > (Eg)Si (c) (Eg)C > (Eg)Si > (Eg)Ge (d) (Eg)C = (Eg)Si = (Eg)Ge 14.4 In an unbiased p-n junction, holes diffuse from the p-region to n-region because (a) free electrons in the n-region attract them. (b) they move across the junction by the potential difference. (c) hole concentration in p-region is more as compared to n-region. (d) All the above. 14.5 When a forward bias is applied to a p-n junction, it (a) raises the potential barrier. (b) reduces the majority carrier current to zero. (c) lowers the potential barrier. (d) None of the above. 14.6 In half-wave rectification, what is the output frequency if the input frequency is 50 Hz. What is the output frequency of a full-wave rectifier for the same input frequency. 14.7 A p-n photodiode is fabricated from a semiconductor with band gap of 2.8 eV. Can it detect a wavelength of 6000 nm?
+- **14.1** In an n-type silicon, which of the following statement is true:
+- (a) Electrons are majority carriers and trivalent atoms are the dopants.
+- (b) Electrons are minority carriers and pentavalent atoms are the dopants.
+- (c) Holes are minority carriers and pentavalent atoms are the dopants.
+- (d) Holes are majority carriers and trivalent atoms are the dopants. **14.2** Which of the statements given in Exercise 14.1 is true for p-type semiconductos. **14.3** Carbon, silicon and germanium have four valence electrons each. These are characterised by valence and conduction bands separated by energy band gap respectively equal to (*E*<sub>g</sub>)<sub>C</sub>, (*E*<sub>g</sub>)<sub>Si</sub> and (*E*<sub>g</sub>)<sub>Ge</sub>. Which of the following statements is true? (a) (*E<sub>g</sub>*)<sub>Si</sub> < (*E<sub>g</sub>*)<sub>Ge</sub> < (*E<sub>g</sub>*)<sub>C</sub> (b) (*E<sub>g</sub>*)<sub>C</sub> < (*E<sub>g</sub>*)<sub>Ge</sub> > (*E<sub>g</sub>*)<sub>Si</sub> (c) (*E<sub>g</sub>*)<sub>C</sub> > (*E<sub>g</sub>*)<sub>Si</sub> > (*E<sub>g</sub>*)<sub>Ge</sub>
+- (d) (*E<sub>g</sub>*)<sub>C</sub> = (*E<sub>g</sub>*)<sub>Si</sub> = (*E<sub>g</sub>*)<sub>Ge</sub> **14.4** In an unbiased p-n junction, holes diffuse from the p-region to n-region because (a) free electrons in the n-region attract them. (b) they move across the junction by the potential difference. (c) hole concentration in p-region is more as compared to n-region.
+- (d) All the above. **14.5** When a forward bias is applied to a p-n junction, it (a) raises the potential barrier. (b) reduces the majority carrier current to zero. (c) lowers the potential barrier.
+- (d) None of the above. **14.6** In half-wave rectification, what is the output frequency if the input frequency is 50 Hz. What is the output frequency of a full-wave rectifier for the same input frequency. **14.7** A p-n photodiode is fabricated from a semiconductor with band gap of 2.8 eV. Can it detect a wavelength of 6000 nm?
 
 ### ADDITIONAL EXERCISES
 
-**14.8** The number of silicon atoms per m<sup>3</sup> is 5 × 10<sup>28</sup>. This is doped simultaneously with 5 × 10<sup>22</sup> atoms per m<sup>3</sup> of Arsenic and 5 × 10<sup>20</sup> per m<sup>3</sup> atoms of Indium. Calculate the number of electrons and holes. Given that *n<sub>i</sub>* = 1.5 × 10<sup>16</sup> m<sup>–3</sup>. Is the material n-type or p-type? **14.9** In an intrinsic semiconductor the energy gap *E<sub>g</sub>* is 1.2eV. Its hole mobility is much smaller than electron mobility and independent of temperature. What is the ratio between conductivity at 600K and that at 300K? Assume that the temperature dependence of intrinsic carrier concentration *n<sub>i</sub>* is given by
+**14.8** The number of silicon atoms per m<sup>3</sup> is 5 × 10<sup>28</sup>. This is doped simultaneously with 5 × 10<sup>22</sup> atoms per m<sup>3</sup> of Arsenic and 5 × 10<sup>20</sup> per m<sup>3</sup> atoms of Indium. Calculate the number of electrons and holes. Given that *n<sub>i</sub>* = 1.5 × 10<sup>16</sup> m<sup>–3</sup>. Is the material n-type or p-type?
 
-   $n_i = n_0 \exp(-E_g/2k_B T)$
+**14.9** In an intrinsic semiconductor the energy gap *E<sub>g</sub>* is 1.2eV. Its hole mobility is much smaller than electron mobility and independent of temperature. What is the ratio between conductivity at 600K and that at 300K? Assume that the temperature dependence of intrinsic carrier concentration *n<sub>i</sub>* is given by
+
+   $\displaystyle n_i = n_0 \exp\left(-\frac{E_g}{2k_B T}\right)$
 
    where *n*<sub>0</sub> is a constant.
 
-**14.10** In a p-n junction diode, the current I can be expressed as
+- **14.10** In a p-n junction diode, the current I can be expressed as
 
-   $I = I_0 \exp(eV/2k_B T - 1)$
+$$
+I = I_0 \exp\left(\frac{eV}{2k_B T} - 1\right)
+$$
 
-   where *I*<sub>0</sub> is called the reverse saturation current, *V* is the voltage across the diode and is positive for forward bias and negative for reverse bias, and *I* is the current through the diode, *k<sub>B</sub>* is the Boltzmann constant (8.6×10<sup>–5</sup> eV/K) and T is the absolute temperature. If for a given diode *I*<sub>0</sub> = 5 × 10<sup>–12</sup> A and T = 300 K, then
+where *I*<sub>0</sub> is called the reverse saturation current, *V* is the voltage across the diode and is positive for forward bias and negative for reverse bias, and *I* is the current through the diode, *k<sub>B</sub>* is the Boltzmann constant (8.6×10<sup>–5</sup> eV/K) and T is the absolute temperature. If for a given diode *I*<sub>0</sub> = 5 × 10<sup>–12</sup> A and T = 300 K, then
 
 - (a) What will be the forward current at a forward voltage of 0.6 V?
 - (b) What will be the increase in the current if the voltage across the diode is increased to 0.7 V?
@@ -618,7 +647,7 @@ POINTS TO PONDER 1. The energy bands (*E<sub>C</sub>* or *E<sub>V</sub>*) in the
 
 **FIGURE 14.36**
 
-**14.12** Write the truth table for a NAND gate connected as given in Fig. 14.37.
+- **14.12** Write the truth table for a NAND gate connected as given in Fig. 14.37.
 
 ![FIGURE 14.37](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p498_fig02_13112026.png)
 
@@ -632,7 +661,7 @@ Hence identify the exact logic operation carried out by this circuit.
 
 **FIGURE 14.38**
 
-**14.14** Write the truth table for circuit given in Fig. 14.39 below consisting of NOR gates and identify the logic operation (OR, AND, NOT) which this circuit is performing.
+- **14.14** Write the truth table for circuit given in Fig. 14.39 below consisting of NOR gates and identify the logic operation (OR, AND, NOT) which this circuit is performing.
 
 ![FIGURE 14.39](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p499_fig02_13112026.png)
 
@@ -640,7 +669,7 @@ Hence identify the exact logic operation carried out by this circuit.
 
 (Hint: A = 0, B = 1 then A and B inputs of second NOR gate will be 0 and hence Y=1. Similarly work out the values of Y for other combinations of A and B. Compare with the truth table of OR, AND, NOT gates and find the correct one.)
 
-**14.15** Write the truth table for the circuits given in Fig. 14.40 consisting of NOR gates only. Identify the logic operations (OR, AND, NOT) performed by the two circuits.
+- **14.15** Write the truth table for the circuits given in Fig. 14.40 consisting of NOR gates only. Identify the logic operations (OR, AND, NOT) performed by the two circuits.
 
 ![FIGURE 14.40](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch14/p499_fig03_13112026.png)
 

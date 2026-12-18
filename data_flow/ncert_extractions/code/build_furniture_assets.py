@@ -57,7 +57,7 @@ def asset_dir(design_key):
 
 def _chapters_for(book_id):
     subject, klass, edition = design_lib.parse_book_id(book_id)
-    base = os.path.join(ROOT, "source_pdfs", EDITION_WORD[edition],
+    base = os.path.join(ROOT, "source_pdfs", EDITION_WORD[edition], design_lib.medium_dir(book_id),
                         f"class_{klass}", SUBJECT_WORD[subject])
     if not os.path.isdir(base):
         return []

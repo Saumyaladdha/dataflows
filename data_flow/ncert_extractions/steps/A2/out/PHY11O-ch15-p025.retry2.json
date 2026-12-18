@@ -1,0 +1,109 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "text": "EXERCISES",
+   "continues_from_previous": false
+  },
+  {
+   "n": 2,
+   "kind": "question",
+   "text": "15.1 A string of mass 2.50 kg is under a tension of 200 N. The length of the stretched string is 20.0 m. If the transverse jerk is struck at one end of the string, how long does the disturbance take to reach the other end?",
+   "bold_terms": [
+    "15.1"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "question",
+   "text": "15.2 A stone dropped from the top of a tower of height 300 m splashes into the water of a pond near the base of the tower. When is the splash heard at the top given that the speed of sound in air is 340 m s⁻¹ ? (g = 9.8 m s⁻²)",
+   "bold_terms": [
+    "15.2"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "question",
+   "text": "15.3 A steel wire has a length of 12.0 m and a mass of 2.10 kg. What should be the tension in the wire so that speed of a transverse wave on the wire equals the speed of sound in dry air at 20 °C = 343 m s⁻¹.",
+   "bold_terms": [
+    "15.3"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "question",
+   "text": "15.4 Use the formula $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$ to explain why the speed of sound in air\n(a) is independent of pressure,\n(b) increases with temperature,\n(c) increases with humidity.",
+   "bold_terms": [
+    "15.4"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "question",
+   "text": "15.5 You have learnt that a travelling wave in one dimension is represented by a function y = f (x, t) where x and t must appear in the combination x – v t or x + v t, i.e. y = f (x ± v t). Is the converse true? Examine if the following functions for y can possibly represent a travelling wave :\n(a) (x – vt )²\n(b) log [(x + vt)/x₀]\n(c) 1/(x + vt)",
+   "bold_terms": [
+    "15.5"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "question",
+   "text": "15.6 A bat emits ultrasonic sound of frequency 1000 kHz in air. If the sound meets a water surface, what is the wavelength of (a) the reflected sound, (b) the transmitted sound? Speed of sound in air is 340 m s ⁻¹ and in water 1486 m s⁻¹.",
+   "bold_terms": [
+    "15.6"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "question",
+   "text": "15.7 A hospital uses an ultrasonic scanner to locate tumours in a tissue. What is the wavelength of sound in the tissue in which the speed of sound is 1.7 km s⁻¹ ? The operating frequency of the scanner is 4.2 MHz.",
+   "bold_terms": [
+    "15.7"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "question",
+   "text": "15.8 A transverse harmonic wave on a string is described by\ny(x, t) = 3.0 sin (36  t + 0.018 x + π/4)\nwhere x and y are in cm and t in s. The positive direction of x is from left to right.\n(a) Is this a travelling wave or a stationary wave ?\nIf it is travelling, what are the speed and direction of its propagation ?\n(b) What are its amplitude and frequency ?\n(c) What is the initial phase at the origin ?\n(d) What is the least distance between two successive crests in the wave ?",
+   "bold_terms": [
+    "15.8"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "question",
+   "text": "15.9 For the wave described in Exercise 15.8, plot the displacement (y) versus (t) graphs for x = 0, 2 and 4 cm. What are the shapes of these graphs? In which aspects does the oscillatory motion in travelling wave differ from one point to another: amplitude, frequency or phase ?",
+   "bold_terms": [
+    "15.9"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "question",
+   "text": "15.10 For the travelling harmonic wave\ny(x, t) = 2.0 cos 2π (10t – 0.0080 x + 0.35)",
+   "continues_on_next": true,
+   "bold_terms": [
+    "15.10"
+   ],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "WAVES",
+  "391",
+  "2022-23"
+ ],
+ "note": "Exercises page; one block per question with sub-parts and display equations kept inline. Exercise 15.10 continues on the next page (its sub-questions are not on this page). 15.4 formula is printed as a radical over the fraction γP/ρ, transcribed inline as √(γP/ρ). 15.8 equation prints a wide gap between '36' and 't' as in the text layer (likely a missing symbol such as π in the source); copied as printed. Superscript units (s⁻¹, s⁻²) and subscript x₀ read from the image. | retry2: 15.4's formula is a root over a stacked fraction."
+}

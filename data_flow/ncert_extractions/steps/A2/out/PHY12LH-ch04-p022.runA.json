@@ -1,0 +1,111 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "(d) न्यूटन के द्वितीय नियम से",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 360, 765, 440],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "यहाँ ℐ कुंडली का जड़त्व आघूर्ण है। शृंखला नियम के अनुसार",
+      "bold_terms": [],
+      "italic_terms": ["ℐ"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [552, 494, 840, 576],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "इसका उपयोग करने पर,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 624, 850, 662],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "θ = 0 से θ = π/2 तक समाकलन करने पर,",
+      "bold_terms": [],
+      "italic_terms": ["θ"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [540, 712, 870, 800],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [542, 806, 970, 894],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [546, 900, 1050, 986],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "उदाहरण 4.11\n(a) किसी चिकने क्षैतिज तल पर कोई विद्युत धारावाही वृत्ताकार पाश रखा है। क्या इस पाश के चारों ओर ऐसा चुंबकीय क्षेत्र स्थापित किया जा सकता है कि यह पाश अपने अक्ष के चारों ओर स्वयं चक्कर लगाए (अर्थात ऊर्ध्वाधर अक्ष के चारों ओर)।\n(b) कोई विद्युत वाही वृत्ताकार पाश किसी एकसमान बाह्य चुंबकीय क्षेत्र में स्थित है। यदि यह पाश घूमने के लिए स्वतंत्र है, तो इसके स्थायी संतुलन का दिक्विन्यास क्या होगा। यह दर्शाइए कि इसमें कुल क्षेत्र (बाह्य क्षेत्र + पाश द्वारा उत्पन्न क्षेत्र) का फ्लक्स अधिकतम होगा।\n(c) अनियमित आकृति का कोई विद्युत धारावाही पाश किसी बाह्य चुंबकीय क्षेत्र में स्थित है। यदि तार लचीला है तो यह वृत्ताकार आकृति क्यों ग्रहण कर लेता है?",
+      "bold_terms": ["उदाहरण 4.11"],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "हल\n(a) नहीं, क्योंकि इसके लिए ऊर्ध्वाधर दिशा में बल आघूर्ण τ की आवश्यकता होगी। परंतु τ = I A × B, और चूँकि क्षैतिज पाश का क्षेत्रफल सदिश A ऊर्ध्वाधर दिशा में है, τ को B के किसी मान के लिए पाश के तल में होना चाहिए।\n(b) स्थायी संतुलन वाला दिक्विन्यास वह है जिसमें पाश का क्षेत्रफल सदिश A बाह्य चुंबकीय क्षेत्र की दिशा में होता है। इस दिक्विन्यास में पाश द्वारा उत्पन्न चुंबकीय क्षेत्र बाह्य क्षेत्र की दिशा में ही है। इस प्रकार, दोनों क्षेत्र पाश के तल के लंबवत होने के कारण कुल क्षेत्र का अधिकतम फ्लक्स प्रदान करते हैं।\n(c) यह क्षेत्र के लंबवत तल में वृत्ताकार पाश का रूप इसलिए ग्रहण कर लेता है ताकि इससे होकर अधिकतम फ्लक्स प्रवाहित हो सके। क्योंकि किसी दी गई परिमिति के लिए वृत्त का क्षेत्रफल किसी भी अन्य आकृति की तुलना में अधिकतम होता है।",
+      "bold_terms": ["हल"],
+      "italic_terms": ["I"]
+    },
+    {
+      "n": 13,
+      "kind": "heading",
+      "text": "4.9.2 वृत्ताकार विद्युत धारा पाश चुंबकीय द्विध्रुव"
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "इस अनुभाग में हम मौलिक चुंबकीय तत्व के रूप में किसी विद्युत धारा पाश के विषय में विचार करेंगे। हम यह दर्शाएँगे कि वृत्ताकार विद्युत धारा पाश के कारण चुंबकीय क्षेत्र (अधिक दूरियों पर)",
+      "continues_on_next": true,
+      "bold_terms": [],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "126",
+    "भौतिकी",
+    "उदाहरण 4.10",
+    "Reprint 2026-27"
+  ],
+  "note": "Page opens inside the shaded box of उदाहरण 4.10 (part (d) of its हल). The vertical side tabs 'उदाहरण 4.10' and 'उदाहरण 4.11' are furniture; the 4.11 tab is not in the removed list because the same words are the printed label that opens block 11. In block 3 the page prints a script I (moment of inertia), written ℐ; the text layer flattens it to I. In block 12 the vectors τ, A, B print bold (vector notation, not listed in bold_terms), but the third τ ('τ को B') prints light italic."
+}

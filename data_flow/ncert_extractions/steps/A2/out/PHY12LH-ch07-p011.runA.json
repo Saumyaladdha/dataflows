@@ -1,0 +1,230 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "7.6.1 फेजर आरेख द्वारा हल"
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "चित्र 7.10 में दर्शाए गए परिपथ में प्रतिरोधक, प्रेरक एवं संधारित्र श्रेणीक्रम में जुड़े हैं। अत: किसी क्षण विशेष पर परिपथ के हर घटक में ac धारा, उसके आयाम एवं कला समान हैं। माना कि",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        495,
+        440,
+        1458,
+        490
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "यहाँ φ स्रोत की वोल्टता और परिपथ में प्रवाहित होने वाली धारा में कला-अंतर है। पिछले अनुभागों में हमने जो सीखा है उसके आधार पर हम वर्तमान प्रकरण का एक फेजर आरेख बनाएँगे।",
+      "bold_terms": [],
+      "italic_terms": [
+        "φ"
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "मान लीजिए कि समीकरण (7.21) द्वारा प्रदत्त परिपथ की धारा को फेजर I द्वारा व्यक्त करें। और प्रेरक, प्रतिरोधक, संधारित्र एवं स्रोत के सिरों के बीच वोल्टताओं को क्रमश: $V_L$, $V_R$, $V_C$, एवं V से निरूपित करें तो पिछले अनुभाग से हम जानते हैं कि $V_R$, I के समातंर है, $V_C$ धारा I से π/2 रेडियन पीछे है तथा $V_L$ , I से π/2 रेडियन आगे है। चित्र 7.11(a) में $V_L$, $V_R$, $V_C$ एवं I को समुचित कला संबंधों के साथ दर्शाया गया है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        130,
+        745,
+        745,
+        1112
+      ],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "figure_caption",
+      "text": "चित्र 7.11 (a) फेजर्स $V_L$, $V_R$, $V_C$, एवं I के बीच पारस्परिक संबंध (b) फेजर्स $V_L$, $V_R$, एवं ($V_L$ + $V_C$) के बीच 7.10 में दर्शाए गए परिपथ के लिए संबंध।",
+      "bold_terms": [
+        "चित्र 7.11"
+      ],
+      "italic_terms": [
+        "I"
+      ]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "इन फेजर्स की लंबाई अर्थात $V_R$, $V_C$ एवं $V_L$ के आयाम हैं :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        815,
+        890,
+        1458,
+        940
+      ],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "परिपथ के लिए वोल्टता समीकरण (7.20) को इस प्रकार लिखा जा सकता है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        815,
+        1032,
+        1458,
+        1080
+      ],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "वह फेजर संबंध जिसके ऊर्ध्वाधर घटकों द्वारा उपरोक्त समीकरण बनती है, वह है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        815,
+        1172,
+        1458,
+        1220
+      ],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "इस संबंध को चित्र 7.11 (b) में प्रस्तुत किया गया है। चूँकि, $V_C$ एवं $V_L$ सदैव एक ही सरल रेखा में और एक दूसरे की विपरीत दिशाओं में होते हैं, उनको एक एकल फेजर ($V_C$ + $V_L$) के रूप में संयोजित किया जा सकता है जिसका परिमाण $|v_{Cm} - v_{Lm}|$ होता है। चूँकि V उस समकोण त्रिभुज के कर्ण से निरूपित किया गया है जिसकी भुजाएँ $V_R$ एवं ($V_C$ + $V_L$) हैं, पाइथागोरस प्रमेय द्वारा,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        498,
+        1450,
+        825,
+        1508
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "समीकरण (7.22) से $v_{Rm}$, $v_{Cm}$, एवं $v_{Lm}$ के मान प्रत्येक समीकरण में रखने पर",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        498,
+        1560,
+        895,
+        1678
+      ],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "अथवा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        548,
+        1692,
+        1458,
+        1788
+      ],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "किसी परिपथ में प्रतिरोध से समतुल्यता के आधार पर हम ac परिपथ के लिए प्रतिबाधा, Z पद को उपयोग में लाएँ तो",
+      "bold_terms": [],
+      "italic_terms": [
+        "प्रतिबाधा",
+        "Z"
+      ]
+    },
+    {
+      "n": 21,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        498,
+        1892,
+        1458,
+        1975
+      ],
+      "text": ""
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "यहाँ",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 23,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        546,
+        1985,
+        1458,
+        2045
+      ],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "184",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "Figure 7.11 (a)/(b) sits in the left margin beside block 5; it is placed after that paragraph. Subscripted symbols are inline LaTeX because Unicode has no capital-letter subscripts. The phasor symbols I, V, V_L, V_R, V_C print bold roman in blocks 5, 7, 8 and 14 (vector notation, so not in bold_terms); only the I in the caption (block 7) prints italic, not bold. A2 recall check: the only Latin words of 3+ letters in the text layer outside the deferred equations are the flattened symbols vRm, vCm, vLm (blocks 14 and 16), which the faithful $v_{Rm}$ form cannot match; they were not flattened to satisfy the check."
+}

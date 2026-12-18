@@ -10,7 +10,10 @@
 - *10.4 Bernoulli’s principle*
 - *10.5 Viscosity*
 - *10.6 Surface tension*
-- *Summary Points to ponder Exercises Additional exercises Appendix*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises Appendix*
 
 **Chapter Ten**
 
@@ -127,7 +130,7 @@ $$
 P_2 - P_1 = \rho g h \tag{10.6}
 $$
 
-![Fig.10.3 Fluid under gravity. The effect of gravity is illustrated through pressure on a vertical cylindrical column.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch10/p253_fig02-1437254f_14112026.png)
+![Fig.10.3 Fluid under gravity. The effect of gravity is illustrated through pressure on a vertical cylindrical column.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/PHY11O-ch10-p253_fig03_06112026.svg)
 
 ***Fig.10.3*** *Fluid under gravity. The effect of gravity is illustrated through pressure on a vertical cylindrical column*.
 
@@ -147,7 +150,9 @@ The area of the cylinder is not appearing in the expression of absolute pressure
 
 ***Example 10.2*** What is the pressure on a swimmer 10 m below the surface of a lake?
 
-***Answer*** Here *h =* 10 m *and* ρ *=* 1000 kg m⁻³. Take g *=* 10 m s⁻² From Eq. (10.7)
+***Answer*** Here *h =* 10 m *and* ρ *=* 1000 kg m⁻³. Take g *=* 10 m s⁻²
+
+From Eq. (10.7)
 
 $$
 \begin{aligned} P &= P_a + \rho g h \\ &= 1.01 \times 10^{5} \text{ Pa} + 1000 \text{ kg m}^{-3} \times 10 \text{ m s}^{-2} \times 10 \text{ m} \\ &= 2.01 \times 10^{5} \text{ Pa} \\ &\approx 2 \text{ atm} \end{aligned}
@@ -203,7 +208,7 @@ $$
 
 In reality the density of air decreases with height. So does the value of *g*. The atmospheric cover extends with decreasing pressure over 100 km. We should also note that the sea level atmospheric pressure is not always 760 mm of Hg. A drop in the Hg level by 10 mm or more is a sign of an approaching storm.
 
-***Example 10.4*** At a depth of 1000 m in an ocean (a) what is the absolute pressure? (b) What is the gauge pressure? (c) Find the force actin*g* on the window of area 20 cm × 20 cm of a submarine at this depth, the interior of which is maintained at sea-level atmospheric pressure. (The density of sea water is 1.03 × 10³ kg m⁻³, g = 10 m s⁻².)
+***Example 10.4*** At a depth of 1000 m in an ocean (a) what is the absolute pressure? (b) What is the gauge pressure? (c) Find the force acting on the window of area 20 cm × 20 cm of a submarine at this depth, the interior of which is maintained at sea-level atmospheric pressure. (The density of sea water is 1.03 × 10³ kg m⁻³, *g* = 10 m s⁻².)
 
 ***Answer*** Here *h* = 1000 m and ρ = 1.03 × 10³ kg m⁻³.
 
@@ -235,27 +240,15 @@ Let us now consider what happens when we change the pressure on a fluid containe
 
 This indicates that when the pressure on the cylinder was increased, it was distributed uniformly throughout. We can say **whenever external pressure is applied on any part of a fluid contained in a vessel, it is transmitted undiminished and equally in all directions. This is another form of the Pascal’s law and it has many applications in daily life**.
 
-A number of devices, such as **hydraulic lift** and **hydraulic brakes**, are based on the Pascal’s law. In these devices, fluids are used for transmitting pressure. In a hydraulic lift, as shown in Fig. 10.6 (b), two pistons are separated by the space filled with a liquid. A piston of small cross-section *A*₁ is used to exert a force *F*₁ directly on the liquid. The pressure *P* = F₁/A₁ is transmitted throughout the liquid to the larger cylinder attached with a larger piston of area *A*₂, which results in an upward force of *P × A*₂. Therefore, the piston is capable of supporting a large force (large weight of, say a car, or a truck,
+A number of devices, such as **hydraulic lift** and **hydraulic brakes**, are based on the Pascal’s law. In these devices, fluids are used for transmitting pressure. In a hydraulic lift, as shown in Fig. 10.6 (b), two pistons are separated by the space filled with a liquid. A piston of small cross-section *A*₁ is used to exert a force *F*₁ directly on the liquid. The pressure *P* = F₁/A₁ is transmitted throughout the liquid to the larger cylinder attached with a larger piston of area *A*₂, which results in an upward force of *P × A*₂. Therefore, the piston is capable of supporting a large force (large weight of, say a car, or a truck, placed on the platform) *F*₂ = *PA*₂ = F₁A₂/A₁. By changing the force at A₁, the platform can be moved up or down. Thus, the applied force has been increased by a factor of A₂/A₁ and this factor is the mechanical advantage of the device. The example below clarifies it.
 
 **Archemedes’ Principle** Fluid appears to provide partial support to the objects placed in it. When a body is wholly or partially immersed in a fluid at rest, the fluid exerts pressure on the surface of the body in contact with the fluid. The pressure is greater on lower surfaces of the body than on the upper surfaces as pressure in a fluid increases with depth. The resultant of all the forces is an upward force called buoyant force. Suppose that a cylindrical body is immersed in the fluid. The upward force on the bottom of the body is more than the downward force on its top. The fluid exerts a resultant upward force or buoyant force on the body equal to (*P*₂– *P*₁) × *A* (Fig. 10.3). We have seen in equation 10.4 that (*P*₂-*P*₁)A = ρ*ghA*. Now, *hA* is the volume of the solid and ρ*hA* is the weight of an equivaliant volume of the fluid. (*P*₂-*P*₁)*A* = *mg*. Thus, the upward force exerted is equal to the weight of the displaced fluid.
 
-The result holds true irrespective of the shape of the object and here cylindrical object is considered only for convenience. This is Archimedes’ principle. For totally immersed objects the volume of the fluid displaced by the object is equal to its own volume. If the density of the immersed object is more than that of the fluid, the object will sink as the weight of the body is more than the upward thrust. If the density of the object is less than that of the fluid, it floats in the fluid partially submerged. To calculate the volume submerged, suppose the total volume of the object is Vₛ and a part Vₚ of it is submerged in the fluid. Then, the upward force which is the weight of the displaced fluid is ρfgVₚ, which must equal the weight of the body;
-
-$$
-\rho_{s} g V_{s} = \rho_{f} g V_{p} \text{ or } \rho_{s}/\rho_{f} = V_{p}/V_{s}
-$$
-
-The apparent weight of the floating body is zero. This principle can be summarised as; ‘the loss of weight of a body submerged (partially or fully) in a fluid is equal to the weight of the fluid displaced’.
-
-*F A* placed on the platform) *F*₂ = *PA*₂ = F₁A₂/A₁. By changing the force at A₁, the platform can be moved up or down. Thus, the applied force has been increased by a factor of A₂/A₁ and this factor is the mechanical advantage of the device. The example below clarifies it.
-
- . By
-
-1
+The result holds true irrespective of the shape of the object and here cylindrical object is considered only for convenience. This is Archimedes’ principle. For totally immersed objects the volume of the fluid displaced by the object is equal to its own volume. If the density of the immersed object is more than that of the fluid, the object will sink as the weight of the body is more than the upward thrust. If the density of the object is less than that of the fluid, it floats in the fluid partially submerged. To calculate the volume submerged, suppose the total volume of the object is Vₛ and a part Vₚ of it is submerged in the fluid. Then, the upward force which is the weight of the displaced fluid is ρfgVₚ, which must equal the weight of the body; $\rho_s g V_s = \rho_f g V_p$ or $\rho_s/\rho_f = V_p/V_s$ The apparent weight of the floating body is zero. This principle can be summarised as; ‘the loss of weight of a body submerged (partially or fully) in a fluid is equal to the weight of the fluid displaced’.
 
 ![Fig 10.6 (b) Schematic diagram illustrating the principle behind the hydraulic lift, a device used to lift heavy loads.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/p256_fig01_06112026.png)
 
-***Fig 10.6*** *(b) Schematic diagram illustrating the principle* behind the hydraulic lift, a device used to lift heavy loads.
+***Fig 10.6*** *(b) Schematic diagram illustrating the principle behind the hydraulic lift, a device used to lift heavy loads*.
 
 ***Example 10.5*** Two syringes of different cross-sections (without needles) filled with water are connected with a tightly fitted rubber tube filled with water. Diameters of the smaller piston and larger piston are 1.0 cm and 3.0 cm respectively. (a) Find the force exerted on the larger piston when a force of 10 N is applied to the smaller piston. (b) If the smaller piston is pushed in through 6.0 cm, how much does the larger piston move out?
 
@@ -264,6 +257,8 @@ The apparent weight of the floating body is zero. This principle can be summaris
 $$
 F_2 = \frac{A_2}{A_1} F_1 = \frac{\pi \left( 3/2 \times 10^{-2}\,\mathrm{m} \right)^2}{\pi \left( 1/2 \times 10^{-2}\,\mathrm{m} \right)^2} \times 10\,\mathrm{N} \\ = 90\ \mathrm{N}
 $$
+
+***Archimedes (287–212 B.C.)***
 
 (b) Water is considered to be perfectly incompressible. Volume covered by the movement of smaller piston inwards is equal to volume moved outwards due to the larger piston.
 
@@ -283,11 +278,15 @@ $$
 
 The air pressure that will produce this force is
 
+$$
+P = \frac{F_1}{A_1} = \frac{1.5 \times 10^{3}\,\mathrm{N}}{\pi \left(5 \times 10^{-2}\right)^{2}\,\mathrm{m}} = 1.9 \times 10^{5}\,\mathrm{Pa}
+$$
+
 This is almost double the atmospheric pressure.
 
-Hydraulic brakes in automobiles also work on the same principle. When we apply a little force on the pedal with our foot the master piston
+Hydraulic brakes in automobiles also work on the same principle. When we apply a little force on the pedal with our foot the master piston moves inside the master cylinder, and the pressure caused is transmitted through the brake oil to act on a piston of larger area. A large force acts on the piston and is pushed down expanding the brake shoes against brake lining. In this way, a small force on the pedal produces a large retarding force on the wheel. An important advantage of the system is that the pressure set up by pressing pedal is transmitted equally to all cylinders attached to the four wheels so that the braking effort is equal on all wheels.
 
-**Archimedes (287–212 B.C.)** Archimedes was a Greek philosopher, mathematician, scientist and engineer. He invented the catapult and devised a system of pulleys and levers to handle heavy loads. The king of his native city Syracuse, Hiero II, asked him to determine if his gold crown was alloyed with some cheaper metal, such as silver without damaging the crown. The partial loss of weight he experienced while lying in his bathtub suggested a solution to him. According to legend, he ran naked through the streets of Syracuse, exclaiming “Eureka, eureka!”, which means “I have found it, I have found it!” moves inside the master cylinder, and the pressure caused is transmitted through the brake oil to act on a piston of larger area. A large force acts on the piston and is pushed down expanding the brake shoes against brake lining. In this way, a small force on the pedal produces a large retarding force on the wheel. An important advantage of the system is that the pressure set up by pressing pedal is transmitted equally to all cylinders attached to the four wheels so that the braking effort is equal on all wheels.
+Archimedes was a Greek philosopher, mathematician, scientist and engineer. He invented the catapult and devised a system of pulleys and levers to handle heavy loads. The king of his native city Syracuse, Hiero II, asked him to determine if his gold crown was alloyed with some cheaper metal, such as silver without damaging the crown. The partial loss of weight he experienced while lying in his bathtub suggested a solution to him. According to legend, he ran naked through the streets of Syracuse, exclaiming “Eureka, eureka!”, which means “I have found it, I have found it!”
 
 ## 10.3 STREAMLINE FLOW
 
@@ -299,11 +298,9 @@ Hydraulic brakes in automobiles also work on the same principle. When we apply a
 ***Fig. 10.7*** *The meaning of streamlines. (a) A typical trajectory of a fluid particle.
 (b) A region of streamline flow*.
 
-The path taken by a fluid particle under a steady flow is a **streamline**. It is defined as a curve whose tangent at any point is in the direction of the fluid velocity at that point. Consider the path of a particle as shown in Fig.10.7 (a), the curve describes how a fluid particle moves with time. The curve PQ is like a permanent map of fluid flow, indicating how the fluid streams. No two streamlines can cross, for if they do, an oncoming fluid particle can go either one way or the other and the flow would not be steady. Hence, in steady flow, the map of flow is stationary in time. How do we draw closely spaced streamlines ? If we intend to show streamline of every flowing particle, we would end up with a continuum of lines. Consider planes perpendicular to the direction of fluid flow e.g., at three points P, R and Q in Fig.10.7 (b). The plane pieces are so chosen that their boundaries be determined by the same set of streamlines. This means that number of fluid particles crossing the surfaces as indicated at P, R and Q is the same.
+The path taken by a fluid particle under a steady flow is a **streamline**. It is defined as a curve whose tangent at any point is in the direction of the fluid velocity at that point. Consider the path of a particle as shown in Fig.10.7 (a), the curve describes how a fluid particle moves with time. The curve PQ is like a permanent map of fluid flow, indicating how the fluid streams. No two streamlines can cross, for if they do, an oncoming fluid particle can go either one way or the other and the flow would not be steady. Hence, in steady flow, the map of flow is stationary in time. How do we draw closely spaced streamlines ? If we intend to show streamline of every flowing particle, we would end up with a continuum of lines. Consider planes perpendicular to the direction of fluid flow e.g., at three points P, R and Q in Fig.10.7 (b). The plane pieces are so chosen that their boundaries be determined by the same set of streamlines. This means that number of fluid particles crossing the surfaces as indicated at P, R and Q
 
-$$
-\text{is the same. If area of cross-sections at these points are } A_{\mathrm{P}}, A_{\mathrm{R}} \text{ and } A_{\mathrm{Q}} \text{ and speeds of fluid particles are } v_{\mathrm{P}}, v_{\mathrm{R}} \text{ and } v_{\mathrm{Q}}\text{, then mass of fluid } \Delta m_{\mathrm{P}} \text{ crossing at } A_{\mathrm{P}} \text{ in a small interval of time } \Delta t \text{ is } \rho_{\mathrm{P}} A_{\mathrm{P}} v_{\mathrm{P}} \Delta t\text{. Similarly mass of fluid } \Delta m_{\mathrm{R}} \text{ flowing or crossing at } A_{\mathrm{R}} \text{ in a small interval of time } \Delta t \text{ is } \rho_{\mathrm{R}} A_{\mathrm{R}} v_{\mathrm{R}} \Delta t \text{ and mass of fluid } \Delta m_{\mathrm{Q}} \text{ is } \rho_{\mathrm{Q}} A_{\mathrm{Q}} v_{\mathrm{Q}} \Delta t \text{ crossing at } A_{\mathrm{Q}}\text{. The mass of liquid flowing out equals the mass flowing in, holds in all cases. Therefore,}
-$$
+is the same. If area of cross-sections at these points are $A_{\mathrm{P}}, A_{\mathrm{R}}$ and $A_{\mathrm{Q}}$ and speeds of fluid particles are $v_{\mathrm{P}}, v_{\mathrm{R}}$ and $v_{\mathrm{Q}}$, then mass of fluid $\Delta m_{\mathrm{P}}$ crossing at $A_{\mathrm{P}}$ in a small interval of time $\Delta t$ is $\rho_{\mathrm{P}} A_{\mathrm{P}} v_{\mathrm{P}} \Delta t$. Similarly mass of fluid $\Delta m_{\mathrm{R}}$ flowing or crossing at $A_{\mathrm{R}}$ in a small interval of time $\Delta t$ is $\rho_{\mathrm{R}} A_{\mathrm{R}} v_{\mathrm{R}} \Delta t$ and mass of fluid $\Delta m_{\mathrm{Q}}$ is $\rho_{\mathrm{Q}} A_{\mathrm{Q}} v_{\mathrm{Q}} \Delta t$ crossing at $A_{\mathrm{Q}}$. The mass of liquid flowing out equals the mass flowing in, holds in all cases. Therefore,
 
 $$
 \rho_{P} A_{P} v_{P} \Delta t = \rho_{R} A_{R} v_{R} \Delta t = \rho_{Q} A_{Q} v_{Q} \Delta t \tag{10.9}
@@ -333,6 +330,8 @@ $$
 A_{\mathrm{R}} > A_{\mathrm{Q}} \text{ or } v_{\mathrm{R}} < v_{\mathrm{Q}}
 $$
 
+is clear that *A*<sub>R</sub> > *A*<sub>Q</sub> or *v*<sub>R</sub> < *v*<sub>Q</sub>, the fluid is
+
 accelerated while passing from R to Q. This is associated with a change in pressure in fluid flow in horizontal pipes.
 
 Steady flow is achieved at low flow speeds. Beyond a limiting value, called critical speed, this flow loses steadiness and becomes **turbulent**. One sees this when a fast flowing stream encounters rocks, small foamy whirlpool-like regions called ‘white water rapids are formed.
@@ -351,7 +350,9 @@ Fluid flow is a complex phenomenon. But we can obtain some useful properties for
 
 Consider a fluid moving in a pipe of varying cross-sectional area. Let the pipe be at varying heights as shown in Fig. 10.9. We now suppose that an incompressible fluid is flowing through the pipe in a steady flow. Its velocity must change as a consequence of equation of continuity. A force is required to produce this acceleration, which is caused by the fluid surrounding it, the pressure must be different in different regions. Bernoulli’s equation is a general expression that relates the pressure difference between two points in a pipe to both velocity changes (kinetic energy change) and elevation (height) changes (potential energy change). The Swiss Physicist Daniel Bernoulli developed this relationship in 1738.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/p258_fig02_06112026.png)
+![Fig. 10.9 The flow of an ideal fluid in a pipe of varying cross section. The fluid in a section of length v₁∆t moves to the section of length v₂∆t in time ∆t.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/PHY11O-ch10-p259_fig01_06112026.svg)
+
+***Fig. 10.9*** *The flow of an ideal fluid in a pipe of varying cross section. The fluid in a section of length v*₁∆*t moves to the section of length v*₂∆*t in time* ∆*t*.
 
 Consider the flow at two regions 1 (i.e., BC) and 2 (i.e., DE). Consider the fluid initially lying between B and D. In an infinitesimal time interval ∆*t*, this fluid would have moved. Suppose *v*₁ is the speed at B and *v*₂ at D, then fluid initially at B has moved a distance *v*₁∆*t* to C (*v*₁∆*t* is small enough to assume constant cross-section along BC). In the same interval ∆*t* the fluid initially at D moves to E, a distance equal to *v*₂∆*t*. Pressures *P*₁ and *P*₂ act as shown on the plane faces of areas *A*₁ and *A*₂ binding the two regions. The work done on the fluid at left end (BC) is *W*₁ = *P*₁*A*₁(*v*₁∆*t*) = *P*₁∆*V*. Since the same volume ∆*V* passes through both the regions (from the equation of continuity) the work done by the fluid at the other end (DE) is *W*₂ = *P*₂*A*₂(*v*₂∆*t*) = *P*₂∆*V* or, the work done on the fluid is –*P*₂∆*V*. So the total work done on the fluid is
 
@@ -383,7 +384,11 @@ $$
 (P_1 - P_2) = \left(\frac{1}{2}\right) \rho \, (v_2^2 - v_1^2) + \rho g \, (h_2 - h_1)
 $$
 
-**Daniel Bernoulli (1700–1782)** Daniel Bernoulli was a Swiss scientist and mathematician, who along with Leonard Euler had the distinction of winning the French Academy prize for mathematics 10 times. He also studied medicine and served as a professor of anatomy and botany for a while at Basle, Switzerland. His most well-known work was in hydrodynamics, a subject he developed from a single principle: the conservation of energy. His work included calculus, probability, the theory of vibrating strings, and applied mathematics. He has been called the founder of mathematical physics.
+### Daniel Bernoulli (1700–1782)
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/p258_fig02_06112026.png)
+
+Daniel Bernoulli was a Swiss scientist and mathematician, who along with Leonard Euler had the distinction of winning the French Academy prize for mathematics 10 times. He also studied medicine and served as a professor of anatomy and botany for a while at Basle, Switzerland. His most well-known work was in hydrodynamics, a subject he developed from a single principle: the conservation of energy. His work included calculus, probability, the theory of vibrating strings, and applied mathematics. He has been called the founder of mathematical physics.
 
 We can rearrange the above terms to obtain
 
@@ -396,10 +401,6 @@ This is **Bernoulli’s equation**. Since 1 and 2 refer to any two locations alo
 $$
 P + \left(\frac{1}{2}\right)\rho v^{2} + \rho g h = \text{constant} \tag{10.13}
 $$
-
-![Fig. 10.9 The flow of an ideal fluid in a pipe of varying cross section. The fluid in a section of length v₁∆t moves to the section of length v₂∆t in time ∆t.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/PHY11O-ch10-p259_fig01_06112026.svg)
-
-***Fig. 10.9*** *The flow of an ideal fluid in a pipe of varying cross section. The fluid in a section of length v*₁∆*t moves to the section of length v*₂∆*t in time* ∆*t*.
 
 In words, the Bernoulli’s relation may be stated as follows: As we move along a streamline the sum of the pressure (*P*), the kinetic energy per unit volume (ρ*v*²/2) and the potential energy per unit volume (ρ*gh*) remains a constant.
 
@@ -423,7 +424,7 @@ $$
 
 ![Fig. 10.10 Torricelli’s law. The speed of efflux, v₁, from the side of the container is given by the application of Bernoulli’s equation. If the container is open at the top to the atmosphere then v₁ = √(2gh).](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/PHY11O-ch10-p259_fig02_06112026.svg)
 
-***Fig. 10.10*** *Torricelli’s law. The speed of efflux, v*₁, from the side of the container is given by the application of Bernoulli’s equation. If the container is open at the top to the atmosphere then *v*₁ = √(2gh).
+***Fig. 10.10*** *Torricelli’s law. The speed of efflux, v*₁, *from the side of the container is given by the application of Bernoulli’s equation. If the container is open at the top to the atmosphere then v*₁ = √(2gh).
 
 If the cross-sectional area of the tank *A*₂ is much larger than that of the hole (*A*₂ >>*A*₁), then we may take the fluid to be approximately at rest at the top, i.e., *v*₂ = 0. Now, applying the Bernoulli equation at points 1 and 2 and noting that at the hole *P*₁ = Pₐ, the atmospheric pressure, we have from Eq. (10.12)
 
@@ -484,6 +485,10 @@ The principle behind this meter has many applications. The carburetor of automob
 ***Example 10.7*** **Blood velocity**: The flow of blood in a large artery of an anesthetised dog is diverted through a Venturi meter. The wider part of the meter has a cross-sectional area equal to that of the artery. A = 8 mm². The narrower part has an area a = 4 mm². The pressure drop in the artery is 24 Pa. What is the speed of the blood in the artery?
 
 ***Answer*** We take the density of blood from Table 10.1 to be 1.06 × 10³ kg m⁻³. The ratio of the areas is (*A*/*a*) = 2. Using Eq. (10.17) we obtain
+
+$$
+\upsilon_{1} = \sqrt{\frac{2 \times 24\,\text{Pa}}{1060\,\text{kg m}^{-3} \times (2^{2} - 1)}} = 0.123\,\text{m s}^{-1}
+$$
 
 ### 10.4.3 Blood Flow and Heart Attack
 
@@ -552,7 +557,7 @@ $$
 \eta = \frac{F / A}{v / l} = \frac{F l}{v A} \tag{10.18}
 $$
 
-The SI unit of viscosity is poiseiulle (Pl). Its other units are N s m⁻² or Pa s. The dimensions of viscosity are [ML⁻¹T⁻¹]. Generally, thin liquids, like water, alcohol, etc., are less viscous than thick liquids, like coal tar, blood, glycerine, etc. The coefficients of viscosity for some common fluids are listed in Table 10.2. We point out two facts about blood and <sub>water</sub> that you may find interesting. As Table 10.2 indicates, blood is ‘thicker’ (more viscous) than water. Further, the relative viscosity (η/ηwater) of blood remains constant between 0 °C and 37 °C.
+The SI unit of viscosity is poiseiulle (Pl). Its other units are N s m⁻² or Pa s. The dimensions of viscosity are [ML⁻¹T⁻¹]. Generally, thin liquids, like water, alcohol, etc., are less viscous than thick liquids, like coal tar, blood, glycerine, etc. The coefficients of viscosity for some common fluids are listed in Table 10.2. We point out two facts about blood and water that you may find interesting. As Table 10.2 indicates, blood is ‘thicker’ (more viscous) than water. Further, the relative viscosity (η/η<sub>water</sub>) of blood remains constant between 0 °C and 37 °C.
 
 ![Fig. 10.15 Measurement of the coefficient of viscosity of a liquid.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/PHY11O-ch10-p263_fig02_06112026.svg)
 
@@ -586,6 +591,10 @@ $$
 
 When a body falls through a fluid it drags the layer of the fluid in contact with it. A relative motion between the different layers of the fluid is set and, as a result, the body experiences a retarding force. Falling of a raindrop and swinging of a pendulum bob are some common examples of such motion. It is seen that the viscous force is proportional to the velocity of the object and is opposite to the direction of motion. The other quantities on which the force *F* depends are viscosity η of the fluid and radius *a* of the sphere. Sir George G. Stokes (1819–1903), an English scientist enunciated clearly the viscous drag force *F* as
 
+$$
+F = 6 \pi \eta a v \tag{10.19}
+$$
+
 This is known as Stokes’ law. We shall not derive Stokes’ law.
 
 This law is an interesting example of retarding force, which is proportional to velocity. We can study its consequences on an object falling through a viscous medium. We consider a raindrop in air. It accelerates initially due to gravity. As the velocity increases, the retarding force also increases. Finally, when viscous force plus buoyant force becomes equal to the force due to gravity, the net force becomes zero and so does the acceleration. The sphere (raindrop) then descends with a constant velocity. Thus, in equilibrium, this terminal velocity vₜ is given by
@@ -595,6 +604,10 @@ $$
 $$
 
 where ρ and σ are mass densities of sphere and the fluid, respectively. We obtain
+
+$$
+\upsilon_{t} = 2a^{2} (\rho - \sigma) g / (9\eta) \tag{10.20}
+$$
 
 So the terminal velocity vₜ depends on the square of the radius of the sphere and inversely on the viscosity of the medium.
 
@@ -673,6 +686,8 @@ A fluid will stick to a solid surface if the surface energy between fluid and th
 ![Fig. 10.18 Measuring Surface Tension.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch10/p267_fig02-ba250e8d_14112026.png)
 
 ***Fig. 10.18*** *Measuring Surface Tension*.
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/PHY11O-ch10-p267_fig03_06112026.svg)
 
 Suppose the additional weight required is *W*. Then from Eq. 10.22 and the discussion given there, the surface tension of the liquid-air interface is
 
@@ -959,11 +974,11 @@ $$
 
 **10.21** A tank with a square base of area 1.0 m² is divided by a vertical partition in the middle. The bottom of the partition has a small-hinged door of area 20 cm². The tank is filled with water in one compartment, and an acid (of relative density 1.7) in the other, both to a height of 4.0 m. compute the force necessary to keep the door close.
 
-**10.22** A manometer reads the pressure of a gas in an enclosure as shown in Fig. 10.25
+**10.22** A manometer reads the pressure of a gas in an enclosure as shown in Fig. 10.25 (a) When a pump removes some of the gas, the manometer reads as in Fig. 10.25 (b) The liquid used in the manometers is mercury and the atmospheric pressure is 76 cm of mercury. (a) Give the absolute and gauge pressure of the gas in the enclosure for cases
 
-   (a) When a pump removes some of the gas, the manometer reads as in Fig. 10.25
+   (a) and
 
-   (b) The liquid used in the manometers is mercury and the atmospheric pressure is 76 cm of mercury. (a) Give the absolute and gauge pressure of the gas in the enclosure for cases (a) and (b) , in units of cm of mercury. (b) How would the levels change in case (b) if 13.6 cm of water (immiscible with mercury) are poured into the right limb of the manometer ? (Ignore the small change in the volume of the gas).
+   (b) , in units of cm of mercury. (b) How would the levels change in case (b) if 13.6 cm of water (immiscible with mercury) are poured into the right limb of the manometer ? (Ignore the small change in the volume of the gas).
 
 ![Fig. 10.25](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch10/PHY11O-ch10-p274_fig02_06112026.svg)
 
@@ -993,7 +1008,7 @@ $$
 
 **10.31** (a) It is known that density ρ of air decreases with height *y* as
 
-   $\rho = \rho_0 e^-y/y_o$
+   $\displaystyle \rho = \rho_0 e^{-y/y_o}$
 
    where ρ₀ *=* 1.25 kg m⁻³ is the density at sea level, and *y*₀ is a constant. This density variation is called the law of atmospheres. Obtain this law assuming that the temperature of atmosphere remains a constant (isothermal conditions). Also assume that the value of *g* remains constant. (b) A large He balloon of volume 1425 m³ is used to lift a payload of 400 kg. Assume that the balloon maintains constant radius as it rises. How high does it rise ? [Take *y*₀ = 8000 m and ρ*<sub>He</sub>* = 0.18 kg m⁻³].
 

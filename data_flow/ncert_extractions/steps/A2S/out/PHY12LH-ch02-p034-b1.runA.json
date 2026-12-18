@@ -1,0 +1,12 @@
+{
+  "kind": "table",
+  "header": ["भौतिक राशि", "प्रतीक", "विमाएँ", "मात्रक", "टिप्पणी"],
+  "rows": [
+    ["विभव", "$\\phi$ अथवा $V$", "$[\\mathrm{M^{1}\\,L^{2}\\,T^{-3}\\,A^{-1}}]$", "V", "विभवांतर भौतिक दृष्टि से महत्वपूर्ण होता है।"],
+    ["धारिता", "$C$", "$[\\mathrm{M^{-1}\\,L^{-2}\\,T^{-4}\\,A^{2}}]$", "F", ""],
+    ["ध्रुवण", "$\\mathbf{P}$", "$[\\mathrm{L^{-2}\\,AT}]$", "$\\mathrm{C\\,m^{-2}}$", "द्विध्रुव आघूर्ण प्रति एकांक आयतन"],
+    ["परावैद्युतांक", "$K$", "[विमाहीन]", "", ""]
+  ],
+  "repeated_header": false,
+  "note": "Dimensions of धारिता copied as printed: T has exponent -4. Empty cells are blank in print. Excluded as outside the target box: the running header 'स्थिरवैद्युत विभव तथा धारिता' above and the heading 'विचारणीय विषय' below."
+}

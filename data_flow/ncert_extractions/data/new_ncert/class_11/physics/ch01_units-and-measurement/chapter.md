@@ -31,7 +31,7 @@ The base units for length, mass and time in these systems were as follows :
 
 The system of units which is at present internationally accepted for measurement is the *Système Internationale d’ Unites* (French for International System of Units), abbreviated as SI. The SI, with standard scheme of symbols, units and abbreviations, developed by the Bureau International des Poids et measures (The International Bureau of Weights and Measures, BIPM) in 1971 were recently revised by the General Conference on Weights and Measures in November 2018. The scheme is now for international usage in scientific, technical, industrial and commercial work. Because SI units used decimal system, conversions within the system are quite simple and convenient. We shall follow the SI units in this book.
 
-![Fig. 1.1 Description of (a) plane angle dθ and (b) solid angle dΩ.](figures/PHY11L-ch01-fig01.svg)
+![Fig. 1.1 Description of (a) plane angle dθ and (b) solid angle dΩ.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2024-25/PHY11L/ch01/PHY11L-ch01-fig01_07122026_3aaa37a0.svg)
 
 **Fig. 1.1** *Description of (a) plane angle d*θ *and (b) solid angle* dΩ.
 

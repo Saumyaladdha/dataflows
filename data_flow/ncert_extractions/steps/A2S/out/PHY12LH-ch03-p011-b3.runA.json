@@ -1,0 +1,16 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "प्रतिरोधकता ρ (μΩ cm)",
+    "1.20",
+    "1.10",
+    "1.00",
+    "200",
+    "400",
+    "600",
+    "800",
+    "ताप T (K) →"
+  ],
+  "note": "The printed caption (Figure 3.9, two lines) sits below target_box_in_crop, so it is excluded and caption is left empty. The page text below it and the grey page-corner block are also outside the box and excluded. The figure is a graph: the first label is the vertical axis title (printed rotated), 1.20/1.10/1.00 are vertical axis ticks, 200-800 are horizontal axis ticks, and the last label is the horizontal axis title with its printed arrow; the flat list cannot represent these roles."
+}

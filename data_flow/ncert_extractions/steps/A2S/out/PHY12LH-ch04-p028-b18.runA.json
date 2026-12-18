@@ -1,0 +1,12 @@
+{
+  "kind": "table",
+  "header": ["भौतिक राशि", "प्रतीक", "प्रकृति", "विमाएँ", "मात्रक", "टिप्पणी"],
+  "rows": [
+    ["मुक्त आकाश की चुंबकशीलता", "$\\mu_0$", "अदिश", "$[\\mathrm{MLT^{-2}A^{-2}}]$", "$\\mathrm{T\\ m\\ A^{-1}}$", "$4\\pi \\times 10^{-7}\\ \\mathrm{T\\ m\\ A^{-1}}$"],
+    ["चुंबकीय क्षेत्र", "$\\mathbf{B}$", "सदिश", "$[\\mathrm{M\\ T^{-2}A^{-1}}]$", "T (टेस्ला)", ""],
+    ["चुंबकीय आघूर्ण", "$\\mathbf{m}$", "सदिश", "$[\\mathrm{L^{2}A}]$", "$\\mathrm{A\\ m^{2}}$ अथवा J/T", ""],
+    ["ऐंठन नियतांक", "$k$", "अदिश", "$[\\mathrm{M\\ L^{2}T^{-2}}]$", "$\\mathrm{N\\ m\\ rad^{-1}}$", "गैल्वेनोमीटर में दृष्टिगोचर"]
+  ],
+  "repeated_header": false,
+  "note": "Empty strings are cells printed blank. Text above and below the target box (summary point 11, विचारणीय विषय) belongs to other blocks and is excluded."
+}

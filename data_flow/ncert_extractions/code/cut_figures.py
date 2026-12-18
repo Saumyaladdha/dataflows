@@ -26,7 +26,7 @@ import argparse
 import hashlib
 import json
 import os
-import re
+import hindi_re as re
 import sys
 
 import pymupdf
@@ -177,10 +177,34 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
         # and carried a column of half-letters down its left side.
         prose = [ln["bbox"] for b in p.get_text("dict")["blocks"] for ln in b.get("lines", [])
                  if len("".join(s["text"] for s in ln["spans"]).strip()) > 12]
+        # (a Hindi line's ink starts 3pt under its box's top: PHY12LH ch08 p003's `(c)` stands that
+        # close over its caption, and the caption's box cleared its lower half)
+        if re.ACTIVE:
+            prose = [[q[0], q[1] + min(2.8, (q[3] - q[1]) / 4), q[2], q[3]] for q in prose]
         # the printed lines of the page's own text blocks (paragraphs, lists, headings)
         text_lines = [ln["bbox_pt"] for e in page["elements_in_reading_order"]
                       if e.get("role") in ("paragraph", "list", "section_heading", "box")
                       for ln in (e.get("line_boxes_pt") or []) if ln.get("bbox_pt")]
+
+        # the boxes of the page's TYPESET equations (A2S, KaTeX on the page): their printed
+        # lines are never a figure's own -- PHY11O ch03 p007's Fig. 3.8 box reached up over the
+        # third row of `18 s - 20 s  a = (0 - 24) m s^-1 / (20 - 18) s = -12 m s^-2`, the crop
+        # kept that row as the figure's "label", and it printed over the typeset row
+        eq_boxes = [e["bbox_pt"] for e in page["elements_in_reading_order"]
+                    if e.get("latex") and e.get("bbox_pt") and e.get("role") != "figure"]
+        # (every printed piece, however short: the row's pieces are `18 s - 20 s` and `20 – 18 s`)
+        eq_lines = [ln["bbox"] for b in p.get_text("dict")["blocks"] for ln in b.get("lines", [])
+                    if "".join(s["text"] for s in ln["spans"]).strip()] if eq_boxes else []
+        # ...and its DRAWN fraction bars, thin rules (the typeset row draws its own)
+        if eq_boxes:
+            for d_ in p.get_drawings():
+                r_ = d_.get("rect")
+                if r_ is not None and r_.height < 1.6 and 3 < r_.width < 200:
+                    eq_lines.append((r_.x0, r_.y0 - 0.3, r_.x1, r_.y1 + 0.3))
+
+        def _in_eq(lx0, ly0, lx1, ly1):
+            cx, cy = (lx0 + lx1) / 2, (ly0 + ly1) / 2
+            return any(q[0] - 2 <= cx <= q[2] + 2 and q[1] - 2 <= cy <= q[3] + 2 for q in eq_boxes)
 
         def _clear_of_prose(rect, own):
             """Shrink `rect` off every prose line whose centre lies outside `own`."""
@@ -235,6 +259,32 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
             x0, y0, x1, y1 = _clear_of_prose((x0 - pad, y0 - pad, x1 + pad, y1 + pad),
                                              own or el["bbox_pt"])
             x0, y0, x1, y1 = _clear_of_tints((x0, y0, x1, y1), own or el["bbox_pt"])
+            # (nor over the rule under the running head's tab: PHY12LH ch05 p004, Fig. 5.3)
+            if re.ACTIVE and pad and y0 < 0.1285 * ph < y1:
+                y0 = 0.1285 * ph
+            cap_holes = []
+            if re.ACTIVE and pad and el.get("role") == "figure":
+                for c in caps:
+                    if not (el["bbox_pt"][3] - 8 < c[1] < el["bbox_pt"][3] + 24 and c[0] < x1 and c[2] > x0):
+                        continue
+                    for bx0, bx1 in ((x0, c[0] - 3), (c[2] + 3, x1)):
+                        if bx1 - bx0 < 8:
+                            continue
+                        band = pymupdf.Rect(bx0, c[1] - 5, bx1, c[3] + 3)
+                        if any(ln["bbox"][0] < band.x1 and ln["bbox"][2] > band.x0 and ln["bbox"][1] + 2 < band.y1
+                               and ln["bbox"][3] - 2 > band.y0 for b in p.get_text("dict")["blocks"] for ln in b.get("lines", [])
+                               if not re.fullmatch(r"(?:\([a-h]\))?", "".join(s["text"] for s in ln["spans"]).strip())):
+                            continue
+                        import numpy as np
+                        px = p.get_pixmap(matrix=pymupdf.Matrix(4, 4), clip=band, colorspace=pymupdf.csGRAY)
+                        dk = np.frombuffer(px.samples, np.uint8).reshape(px.height, px.stride)[:, :px.width] < 110
+                        if not dk.any():
+                            continue
+                        ys, xs = np.flatnonzero(dk.any(axis=1)), np.flatnonzero(dk.any(axis=0))
+                        w_, h_, y_ = (xs[-1] - xs[0]) / 4, (ys[-1] - ys[0]) / 4, (px.y + ys[-1] + 1) / 4
+                        if 6 < w_ < 22 and 6 < h_ < 14 and ys[0] > 0 and y_ > y1 - 1:
+                            y1 = y_ + 1
+                            cap_holes = [tuple(c)]
             rect = pymupdf.Rect(max(0, x0), max(0, y0), min(pw, x1), min(ph, y1))
             if rect.width < 8 or rect.height < 8:
                 return None
@@ -267,6 +317,11 @@ def cut(pdf_path, layout, out_dir, dpi=DPI):
                               and own_box[1] <= (ly0 + ly1) / 2 <= own_box[3])
                          or _of_text(lx0, ly0, lx1, ly1))
                      and lx1 > rect.x0 and lx0 < rect.x1 and ly1 > rect.y0 and ly0 < rect.y1]
+            if el.get("role") != "table":
+                holes += [(lx0, ly0, lx1, ly1) for lx0, ly0, lx1, ly1 in eq_lines
+                          if _in_eq(lx0, ly0, lx1, ly1)
+                          and lx1 > rect.x0 and lx0 < rect.x1 and ly1 > rect.y0 and ly0 < rect.y1]
+            holes += cap_holes
             if holes:
                 from PIL import Image, ImageDraw
                 img = Image.frombytes("RGB", (pix.width, pix.height), pix.samples).convert("RGBA")

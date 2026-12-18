@@ -1,0 +1,12 @@
+{
+  "passages": [
+    [1, 2],
+    [3],
+    [4, 5],
+    [6, 7, 8, 9, 11, 12],
+    [10],
+    [13, 14, 15, 16, 17, 18, 19, 20, 22],
+    [21]
+  ],
+  "note": "Blocks 10 and 21 are box blocks holding only the label of the worked example they interrupt (11.1 and 11.2); kept as their own passages per the box rule. Blocks 9/11 and 14/15 are single sentences split across blocks, kept together."
+}

@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "हमें प्राप्त होता है", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [495, 345, 695, 422], "text": ""},
+    {"n": 3, "kind": "paragraph", "text": "अथवा", "bold_terms": [], "italic_terms": []},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [578, 432, 755, 467], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "प्रतिबिंब आपतित प्रकाश की दिशा में काँच के पृष्ठ से 100 cm की दूरी पर बनेगा।", "bold_terms": [], "italic_terms": []},
+    {"n": 6, "kind": "heading", "text": "9.5.2 किसी लेंस द्वारा अपवर्तन"},
+    {"n": 7, "kind": "paragraph", "text": "चित्र 9.16 (a) में किसी उभयोत्तल लेंस द्वारा प्रतिबिंब-रचना की ज्यामिति दर्शायी गई है। इस प्रतिबिंब की रचना को दो चरणों में देखा जा सकता है : (i) पहला अपवर्ती पृष्ठ बिंब O का प्रतिबिंब I₁ बनाता है [चित्र 9.16 (b)]। प्रतिबिंब I₁ दूसरे पृष्ठ द्वारा प्रतिबिंब I बनने के लिए आभासी बिंब की भाँति कार्य करता है [चित्र 9.16 (c)]। समीकरण (9.15) का उपयोग पहले अंतरापृष्ठ ABC पर करने पर हमें प्राप्त होता है :", "bold_terms": [], "italic_terms": []},
+    {"n": 8, "kind": "figure", "needs_special": true, "bbox": [145, 735, 832, 1805], "text": ""},
+    {"n": 9, "kind": "figure_caption", "text": "चित्र 9.16 (a) बिंब की स्थिति तथा उभयोत्तल लेंस द्वारा निर्मित प्रतिबिंब (b) पहले गोलीय पृष्ठ पर अपवर्तन (c) दूसरे गोलीय पृष्ठ पर अपवर्तन।", "bold_terms": ["चित्र 9.16"], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [895, 843, 1445, 925], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "दूसरे अंतरापृष्ठ* ADC के लिए भी समान प्रक्रिया का अनुप्रयोग करने पर हमें प्राप्त होता है :", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [895, 1033, 1447, 1115], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "किसी पतले लेंस के लिए BI₁ = DI₁। समीकरणों (9.17) तथा (9.18) को जोड़ने पर हमें प्राप्त होता है :", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [845, 1217, 1452, 1312], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "मान लीजिए बिंब अनंत पर है तो, OB → ∞ तथा DI = f, तब समीकरण (9.19) से प्राप्त होगा :", "bold_terms": [], "italic_terms": ["f"]},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [845, 1412, 1452, 1503], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "वह बिंदु जहाँ अनंत पर रखे बिंब का प्रतिबिंब बनता है, लेंस का फ़ोकस F कहलाता है तथा दूरी f द्वारा इसकी फ़ोकस दूरी प्राप्त होती है। किसी लेंस के इसके दोनों ओर दो फ़ोकस होते हैं F तथा F’। चिह्न परिपाटी द्वारा", "bold_terms": [], "italic_terms": ["फ़ोकस", "f"]},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [890, 1682, 1265, 1790], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "इसलिए समीकरण (9.20) को लिखा जा सकता है :", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [842, 1847, 1452, 1940], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "* नोट कीजिए अब ADC के दायीं ओर के माध्यम का अपवर्तनांक n₁ है जबकि इसके बायीं ओर यह n₂ है। इसके अतिरिक्त DI₁ ऋणात्मक है क्योंकि दूरी आपतित प्रकाश की दिशा के विपरीत दिशा में मापी गई है।", "bold_terms": [], "italic_terms": ["n₁", "n₂"]}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["234", "भौतिकी", "उदाहरण 9.5", "Reprint 2026-27"],
+  "note": "Blocks 1-5 are the continuation of the worked example 9.5 (grey box) from the previous page; its vertical side tab 'उदाहरण 9.5' is listed as removed furniture. Block 18 is the two aligned sign-convention lines BC₁ = + R₁ [चित्र 9.16(b)] and DC₂ = –R₂ [चित्र 9.16(c)] kept as one equation block. Block 17: only the first फ़ोकस (before F) is italic. Block 21 is the page footnote marked * in block 11."
+}

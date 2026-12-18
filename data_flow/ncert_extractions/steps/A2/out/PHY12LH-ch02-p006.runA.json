@@ -1,0 +1,140 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "करता वरन् r तथा p के बीच के कोण पर भी निर्भर करता है। साथ ही, वैद्युत क्षेत्र की तीव्रता, अधिक दूरियों पर, 1/r² के अनुसार नहीं घटती (जो एकल आवेश के कारण विद्युत क्षेत्र के लिए प्ररूपी है) वरन् 1/r³ के अनुसार घटती है। यहाँ हम किसी द्विध्रुव के कारण वैद्युत विभव का निर्धारण करेंगे तथा इसकी तुलना एक आवेश के कारण विभव से करेंगे।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["r²", "r³"]
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "पहले की ही भांति, हम द्विध्रुव के केंद्र को मूल बिंदु पर रखते हैं। अब हम यह जानते हैं कि विद्युत क्षेत्र अध्यारोपण सिद्धांत का पालन करते हैं। चूँकि विभव विद्युत क्षेत्र द्वारा किए गए कार्य से संबंधित है, स्थिरवैद्युत विभव भी अध्यारोपण सिद्धांत का पालन करता है। इस प्रकार किसी वैद्युत द्विध्रुव के कारण विभव आवेशों q तथा –q के कारण विभवों का योग होता है।",
+      "bold_terms": [],
+      "italic_terms": ["q"]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [124, 846, 440, 984],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [736, 282, 1448, 796],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "चित्र 2.5 द्विध्रुव के कारण विभव के परिकलन में सम्मिलित राशियाँ।",
+      "bold_terms": ["चित्र 2.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "यहाँ r₁ तथा r₂ बिंदु P की क्रमश: q तथा –q से दूरियाँ हैं। अब, ज्यामिति द्वारा",
+      "bold_terms": [],
+      "italic_terms": ["r₁", "r₂", "q"]
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1034, 1132, 1142],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "हम r को a की तुलना में अत्यधिक बड़ा (r >> a) मानते हैं तथा केवल a/r के प्रथम कोटि के पदों को ही सम्मिलित करते हैं :",
+      "bold_terms": [],
+      "italic_terms": ["r", "a"]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [186, 1238, 1132, 1428],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "इसी प्रकार,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [186, 1480, 1132, 1564],
+      "text": ""
+    },
+    {
+      "n": 12,
+      "kind": "paragraph",
+      "text": "द्विपद समीकरण का उपयोग करके a/r के प्रथम कोटि के पदों को सम्मिलित करने पर",
+      "bold_terms": [],
+      "italic_terms": ["a", "r"]
+    },
+    {
+      "n": 13,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1634, 1132, 1724],
+      "text": ""
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1744, 1132, 1834],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "समीकरणों (2.9) तथा (2.13) तथा p = 2qa का उपयोग करने पर,",
+      "bold_terms": [],
+      "italic_terms": ["p", "qa"]
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1896, 1132, 1980],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "अब,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [230, 1988, 406, 2034],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "स्थिरवैद्युत विभव",
+    "तथा धारिता",
+    "49",
+    "Reprint 2026-27"
+  ],
+  "note": "The footer stamp on this page is 'Reprint 2026-27'; there is no '2024-25' stamp. In n=1 the standalone r and p (in 'r तथा p') print bold as vectors and are left out of bold_terms as vector notation; the r in 1/r² and 1/r³ is italic. The number (2.9) is printed on its own line under its formula and is inside the bbox of n=3. n=18 prints a capital italic P (P cos θ = p·r̂). The page ends on that formula with no closing punctuation; it reads as complete, but the next page was not available to confirm."
+}

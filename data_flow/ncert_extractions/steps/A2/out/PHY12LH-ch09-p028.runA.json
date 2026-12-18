@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "मुख्य अक्ष के अभिलंबवत मापी गई ऊँचाइयाँ धनात्मक ली जाती हैं। अधोमुखी दिशा में मापी गई ऊँचाइयाँ ऋणात्मक ली जाती हैं।", "continues_from_previous": true, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "4. दर्पण समीकरण", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [545, 474, 685, 550], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "यहाँ u तथा v क्रमश: बिंब दूरी तथा प्रतिबिंब दूरी हैं तथा f दर्पण की फ़ोकस दूरी है। f (सन्निकटत:) वक्रता त्रिज्या R की आधी होती है। अवतल दर्पण के लिए f ऋणात्मक तथा उत्तल दर्पण के लिए f धनात्मक होता है।", "bold_terms": [], "italic_terms": ["u", "v", "f", "R"]},
+    {"n": 5, "kind": "paragraph", "text": "5. प्रिज़्म कोण A, अपवर्तनांक n₂ के किसी प्रिज़्म के लिए जो n₁ अपवर्तनांक के किसी माध्यम में रखा है।", "bold_terms": [], "italic_terms": ["A", "n₂", "n₁"]},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [545, 806, 918, 898], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "यहाँ Dₘ न्यूनतम विचलन कोण है।", "bold_terms": [], "italic_terms": ["Dₘ"]},
+    {"n": 8, "kind": "paragraph", "text": "6. किसी गोलीय अंतरापृष्ठ से अपवर्तन [माध्यम 1 (अपवर्तनांक n₁) से माध्यम 2 (अपवर्तनांक n₂) की ओर]", "bold_terms": [], "italic_terms": ["किसी गोलीय अंतरापृष्ठ से अपवर्तन", "n₁", "n₂"]},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [545, 1072, 770, 1146], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "पतले लेंस के लिए सूत्र", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [545, 1214, 700, 1300], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "लेंस-मेकर सूत्र", "bold_terms": [], "italic_terms": ["लेंस-मेकर सूत्र"]},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [545, 1376, 848, 1460], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "R₁ तथा R₂ लेंस के पृष्ठों की वक्रता त्रिज्याएँ हैं। अभिसारी लेंस के लिए f धनात्मक है; अपसारी लेंस के लिए f ऋणात्मक है। लेंस की क्षमता P = 1/f ।", "bold_terms": [], "italic_terms": ["R₁", "R₂", "f", "P"]},
+    {"n": 15, "kind": "paragraph", "text": "लेंस की क्षमता का SI मात्रक डाइऑप्टर (D) है; 1 D = 1 m⁻¹।", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "paragraph", "text": "यदि f₁, f₂, f₃,.. फ़ोकस दूरी के कई पतले लेंस संपर्क में रखे हों तो इस संयोजन की प्रभावी फ़ोकस दूरी होगी", "bold_terms": [], "italic_terms": ["f₁", "f₂", "f₃"]},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [545, 1730, 815, 1810], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "अनेक लेंसों के संयोजन की कुल क्षमता", "bold_terms": [], "italic_terms": []},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [543, 1882, 796, 1924], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "7. प्रकाश का परिक्षेपण, प्रकाश का अपने संघटक वर्णों में विपाटन (विघटन) होता है।", "bold_terms": [], "italic_terms": ["प्रकाश का परिक्षेपण"]}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["248", "भौतिकी", "Reprint 2026-27"],
+  "note": "Page is the continuation of the chapter summary panel; n=1 carries on summary item 3 from the previous page (previous_page_last_block is null in the input). The footer stamp on this page reads 'Reprint 2026-27'."
+}

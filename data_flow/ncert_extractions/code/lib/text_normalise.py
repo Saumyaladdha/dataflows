@@ -3,7 +3,7 @@ it collapses whitespace, joins end-of-line hyphenation, straightens curly quotes
 ligatures. It deliberately does NOT case-fold, does NOT remove punctuation and does NOT change
 any word — see the proof in the self-check below, which asserts case and punctuation survive.
 """
-import re
+import hindi_re as re
 
 _CURLY_QUOTES = {
     "‘": "'", "’": "'", "‚": "'", "‛": "'",
@@ -49,11 +49,11 @@ def _normalise_with_positions(s):
             j = i + 1
             while j < n and s[j] in " \t":
                 j += 1
-            if j < n and s[j] == "\n" and out_chars and out_chars[-1].isalnum():
+            if j < n and s[j] == "\n" and out_chars and re.alnum(out_chars[-1]):
                 k = j + 1
                 while k < n and s[k] in " \t\r\n":
                     k += 1
-                if k < n and s[k].isalnum():
+                if k < n and re.alnum(s[k]):
                     i = k  # drop the hyphen and the line break entirely; words join up
                     continue
             out_chars.append(ch)

@@ -180,7 +180,7 @@ def chapter_rows(doc):
         n = st.get("n")
         rows.append({"PK": pk, "SK": f"ST#{int(n):02d}" if n else f"ST#{st['name'][:20]}",
                      "kind": "subtopic", **base,
-                     "subtopic_key": f"{book}-CH{chn:02d}",
+                     "subtopic_key": f"{book}{'H' if lang == 'HI' else ''}-CH{chn:02d}",
                      "n": n, "name": st.get("name"),
                      "passages": st.get("passages"), "node_ids": st.get("node_ids"),
                      "from_heading": st.get("from_heading"),
@@ -262,8 +262,9 @@ def load_docs():
     # last and replaced the live rows -- BIO11L ch04's rows went out with 22 local `figures/`
     # paths and no CDN link.
     docs = []
-    for p in sorted(p for ed in ("new", "old") for p in glob.glob(os.path.join(
-            ROOT, "data", f"{ed}_ncert", "class_*", "*", "*", "chapter.json"))):
+    for p in sorted(p for ed in ("new", "old") for med in ("", "hindi_medium")
+                    for p in glob.glob(os.path.join(
+                        ROOT, "data", f"{ed}_ncert", med, "class_*", "*", "*", "chapter.json"))):
         with open(p, encoding="utf-8") as fh:
             docs.append((p, json.load(fh)))
     return docs
@@ -273,6 +274,8 @@ def pair_rows(docs):
     """old <-> new, matched on TITLE. Never on chapter number -- the editions renumber."""
     by = {}
     for _p, d in docs:
+        if d.get("lang") not in (None, "EN"):
+            continue                  # (a Hindi title folds to nothing; the pairs are per chapter)
         key = (d["book"], re.sub(r"[^a-z0-9]+", " ",
                                  (d["chapter"]["title"] or "").lower()).strip())
         by.setdefault(key, {})[d["edition"]] = d

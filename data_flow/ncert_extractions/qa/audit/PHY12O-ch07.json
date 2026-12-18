@@ -1,0 +1,322 @@
+{
+ "chapter_id": "PHY12O-ch07",
+ "pages": 36,
+ "book_pages": 36,
+ "counts": {
+  "missing_words": 6,
+  "line_end": 23,
+  "missing": 9,
+  "size": 7,
+  "color": 1,
+  "extra": 2
+ },
+ "by_page": {
+  "p01": {
+   "missing_words": [
+    "ntroduction"
+   ]
+  },
+  "p02": {
+   "line_end": [
+    {
+     "book": "apply Kirchhoff’s loop rule",
+     "render": "apply Kirchhoff ’ s loop rule ∑ ε (t) = 0 (refer to Section",
+     "y": 417
+    }
+   ]
+  },
+  "p03": {
+   "missing": [
+    {
+     "book": "inside the bracket. Since, i 2",
+     "y": 286
+    }
+   ],
+   "line_end": [
+    {
+     "book": "direct current. Thus,",
+     "render": "direct current.",
+     "y": 317
+    },
+    {
+     "book": "was convinced that the",
+     "render": "was convinced that the | Thus, GEORGE WESTINGHOUSE (1846 – 1914)",
+     "y": 375
+    }
+   ],
+   "size": [
+    {
+     "book": "was convinced that the",
+     "book_pt": 9.5,
+     "render_pt": 10.7,
+     "y": 375
+    }
+   ],
+   "color": [
+    {
+     "book": "was convinced that the",
+     "book_ink": "black",
+     "render_ink": "white",
+     "y": 375
+    }
+   ]
+  },
+  "p05": {
+   "line_end": [
+    {
+     "book": "BY R OTATING V ECTORS — P HASORS",
+     "render": "b y R o t a t ing V ec t o rs — P ha s o rs",
+     "y": 125
+    },
+    {
+     "book": "the Kirchhoff’s loop rule,",
+     "render": "the Kirchhoff ’ s loop rule, ∑ ε (t) = 0, and since there",
+     "y": 559
+    }
+   ],
+   "size": [
+    {
+     "book": "BY R OTATING V ECTORS — P HASORS",
+     "book_pt": 11.2,
+     "render_pt": 14.4,
+     "y": 125
+    }
+   ],
+   "missing_words": [
+    "epresentation",
+    "pplied"
+   ]
+  },
+  "p07": {
+   "missing": [
+    {
+     "book": "The instantaneous power supplied to the inductor is",
+     "y": 348
+    }
+   ]
+  },
+  "p09": {
+   "line_end": [
+    {
+     "book": "Using the relation, cos( ω t ) sin ω t",
+     "render": "Using the relation, | cos( ωt ) = sin ωt + ​ | ( 2",
+     "y": 519
+    }
+   ],
+   "size": [
+    {
+     "book": "Using the relation, cos( ω t ) sin ω t",
+     "book_pt": 10.5,
+     "render_pt": 12.3,
+     "y": 519
+    }
+   ],
+   "missing_words": [
+    "pplied"
+   ]
+  },
+  "p13": {
+   "extra": [
+    "vcm"
+   ]
+  },
+  "p15": {
+   "line_end": [
+    {
+     "book": "where we have used the relation X c = 1/ ω C , X L = ω L . Multiplying and",
+     "render": "where we have used the relation X c = 1/ ω C, X L = ω L . Multiplying and dividing Eq. (7.30) by , we have",
+     "y": 285
+    }
+   ],
+   "size": [
+    {
+     "book": "where we have used the relation X c = 1/ ω C , X L = ω L . Multiplying and",
+     "book_pt": 10.5,
+     "render_pt": 8.4,
+     "y": 285
+    }
+   ]
+  },
+  "p16": {
+   "line_end": [
+    {
+     "book": "ω 0 , X c = X L , and the impedance is minimum ( = R",
+     "render": "ω 0 , X c = X L , and the impedance is minimum | ( | Z = R + 0",
+     "y": 374
+    }
+   ]
+  },
+  "p17": {
+   "line_end": [
+    {
+     "book": "and is maximum when",
+     "render": "and is maximum when ω = ω 0 = 1/ √ LC. The maximum value is",
+     "y": 370
+    }
+   ],
+   "size": [
+    {
+     "book": "max for ω 1 = ω 0 + ∆ ω . Therefore,",
+     "book_pt": 10.5,
+     "render_pt": 9.2,
+     "y": 609
+    }
+   ]
+  },
+  "p18": {
+   "missing": [
+    {
+     "book": "2 = in the second term on the left hand side, we get",
+     "y": 353
+    },
+    {
+     "book": "is also called the quality factor , Q of the circuit.",
+     "y": 654
+    }
+   ]
+  },
+  "p22": {
+   "missing_words": [
+    "now"
+   ]
+  },
+  "p23": {
+   "line_end": [
+    {
+     "book": "This equation has the form",
+     "render": "This equation has the form d 2 x/dt 2 + ω 0",
+     "y": 601
+    },
+    {
+     "book": "oscillator. The charge on the capacitor, therefore, oscillates with a natural",
+     "render": "oscillator. The charge on the capacitor, therefore, oscillates with a",
+     "y": 620
+    }
+   ]
+  },
+  "p25": {
+   "line_end": [
+    {
+     "book": "for mass on a spring, ω = k / m",
+     "render": "for mass on a spring, ω 0 = √ ( k /m) . So, 1/C is analogous to k . The constant",
+     "y": 291
+    }
+   ],
+   "extra": [
+    "nalogie"
+   ]
+  },
+  "p26": {
+   "line_end": [
+    {
+     "book": "T WO DIFFERENT PHENOMENA , SAME MATHEMATICAL TREATMENT",
+     "render": "T w o diffe r en t p henomena , s ame ma t hema t ical tr ea t men t",
+     "y": 112
+    }
+   ],
+   "size": [
+    {
+     "book": "T WO DIFFERENT PHENOMENA , SAME MATHEMATICAL TREATMENT",
+     "book_pt": 9.1,
+     "render_pt": 11.3,
+     "y": 112
+    }
+   ]
+  },
+  "p27": {
+   "missing_words": [
+    "ransformers"
+   ]
+  },
+  "p30": {
+   "line_end": [
+    {
+     "book": "= ω t applied to a resistor R drives a",
+     "render": "1. An alternating voltage v = v m sin ω t applied to a resistor R drives a current",
+     "y": 261
+    },
+    {
+     "book": "current i = i m sin ω t in the resistor,",
+     "render": "applied voltage.",
+     "y": 288
+    },
+    {
+     "book": "the applied voltage.",
+     "render": "2. For an alternating current i = i m sin ω t passing through a resistor R , the",
+     "y": 309
+    },
+    {
+     "book": "2. For an alternating current i = i m sin ω t passing through a resistor R , the",
+     "render": "average power loss P (averaged over a cycle) due to joule heating is ( 1/2",
+     "y": 320
+    },
+    {
+     "book": "average power loss P (averaged over a cycle) due to joule heating is",
+     "render": ") i m | 2 R. To express it in the same form as the dc power ( P = I 2 R), a special",
+     "y": 333
+    },
+    {
+     "book": "v m = is called capacitive reactance .",
+     "render": "​ = C ​ | v m ​ ​ , X ​ = | 1",
+     "y": 548
+    }
+   ],
+   "missing": [
+    {
+     "book": "= . The current is in phase with",
+     "y": 286
+    },
+    {
+     "book": "special value of current is used. It is called root mean square (rms)",
+     "y": 354
+    },
+    {
+     "book": "current and is donoted by I :",
+     "y": 365
+    }
+   ],
+   "size": [
+    {
+     "book": "v m = is called capacitive reactance .",
+     "book_pt": 9.0,
+     "render_pt": 10.7,
+     "y": 548
+    }
+   ]
+  },
+  "p31": {
+   "line_end": [
+    {
+     "book": "8. An interesting characteristic of a series RLC circuit is the",
+     "render": "8. An interesting characteristic of a series RLC circuit is the phenomenon of",
+     "y": 283
+    },
+    {
+     "book": "phenomenon of resonance . The circuit exhibits resonance, i.e.,",
+     "render": "resonance . The circuit exhibits resonance, i.e., the amplitude of the",
+     "y": 294
+    },
+    {
+     "book": "the amplitude of the current is maximum at the resonant",
+     "render": "current is maximum at the resonant frequency, ω 0 = 1/ √ LC. The quality",
+     "y": 305
+    },
+    {
+     "book": "and therefore, the frequency ω of free oscillation is 0",
+     "render": "and therefore, the frequency ω of free oscillation is ω 0 = 1/ √ LC . The",
+     "y": 488
+    }
+   ],
+   "missing": [
+    {
+     "book": "ω = . The quality factor Q defined by",
+     "y": 323
+    },
+    {
+     "book": "the higher value of Q indicating sharper peak in the current.",
+     "y": 382
+    }
+   ]
+  }
+ }
+}

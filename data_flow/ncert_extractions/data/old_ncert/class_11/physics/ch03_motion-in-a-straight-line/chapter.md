@@ -11,7 +11,10 @@
 - *3.5 Acceleration*
 - *3.6 Kinematic equations for uniformly accelerated motion*
 - *3.7 Relative velocity*
-- *Summary Points to ponder Exercises Additional exercises Appendix 3.1*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises Appendix 3.1*
 
 **Chapter Three**
 
@@ -156,7 +159,7 @@ $$
 $$
 (3.3a), (3.3b)
 
-where the symbol $\*<sup>lim</sup>*_{\Delta t \to 0}$ stands for the operation of taking limit as ∆t→0 of the quantity on its right. In the language of calculus, the quantity on the right hand side of Eq. (3.3a) is the differential coefficient of x with respect to t and is denoted by $\frac{dx}{dt}$ (see Appendix 3.1). It is the rate of change of position with respect to time, at that instant.
+where the symbol $\lim_{\Delta t \to 0}$ stands for the operation of taking limit as ∆*t*→0 of the quantity on its right. In the language of calculus, the quantity on the right hand side of Eq. (3.3a) is the differential coefficient of *x* with respect to *t* and is denoted by $\frac{dx}{dt}$ (see Appendix 3.1). It is the rate of change of position with respect to time, at that instant.
 
 We can use Eq. (3.3a) for obtaining the value of velocity at an instant either **graphically** or **numerically**. Suppose that we want to obtain graphically the value of velocity at time *t* = 4 s (point P) for the motion of the car represented in Fig. 3.3. The figure has been redrawn in Fig. 3.6 choosing different scales to facilitate the calculation. Let us take ∆*t* = 2 s centred at *t* = 4 s. Then, by the definition of the average velocity, the slope of line P₁P₂ ( Fig. 3.6) gives the value of average velocity over the interval 3 s to 5 s. Now, we decrease the value of ∆*t* from 2 s to 1 s. Then line P₁P₂ becomes Q₁Q₂ and its slope gives the value of the average velocity over the interval 3.5 s to 4.5 s. In the limit ∆*t* → 0, the line P₁P₂ becomes tangent to the position-time curve at the point P and the velocity at *t* = 4 s is given by the slope of the tangent at that point. **It is difficult to show this process graphically. But if we use numerical method to obtain the value of the velocity, the meaning of the limiting process becomes clear**. For the graph shown in Fig. 3.6, *x* = 0.08 *t*³. Table 3.1 gives the value of ∆*x*/∆*t* calculated for ∆*t* equal to 2.0 s, 1.0 s, 0.5 s, 0.1 s and 0.01 s centred at *t* = 4.0 s. The second and third columns give the value of *t*₁= (*t* − ∆*t*/2) and *t*₂ = (t + ∆t/2) and the fourth and the fifth columns give the corresponding values of x, i.e. x (t₁) = 0.08 t₁³ and x (t₂) = 0.08 t₂³. The sixth column lists the difference ∆x = x (t₂) – x (t₁) and the last column gives the ratio of ∆x and ∆t, i.e. the average velocity corresponding to the value of ∆t listed in the first column.
 
@@ -164,17 +167,15 @@ We can use Eq. (3.3a) for obtaining the value of velocity at an instant either *
 
 ***Fig. 3.6*** *Determining velocity from position-time graph. Velocity at t =* 4 s *is the slope of the tangent to the graph at that instant*.
 
-of *x*, i.e. *x* (*t*<sub>1</sub>) = 0.08 *t*<sub>1</sub>
-
-We see from Table 3.1 that as we decrease the value of ∆*t* from 2.0 s to 0.010 s, the value of the average velocity approaches the limiting value 3.84 m s⁻¹ which is the value of velocity at t = 4.0 s, i.e. the value of d*x*/d*t* a*<sub>t</sub>* *t* = 4.0 s. In this manner, we can calculate velocity at each instant for motion of the car shown in Fig. 3.3. For this case, the variation of velocity with time is found to be as shown in Fig. 3.7.
+We see from Table 3.1 that as we decrease the value of ∆*t* from 2.0 s to 0.010 s, the value of the average velocity approaches the limiting value 3.84 m s⁻¹ which is the value of velocity at *t* = 4.0 s, i.e. the value of dx/d*<sub>t</sub>* at *t* = 4.0 s. In this manner, we can calculate velocity at each instant for motion of the car shown in Fig. 3.3. For this case, the variation of velocity with time is found to be as shown in Fig. 3.7.
 
 ![Fig. 3.7 Velocity–time graph corresponding to motion shown in Fig. 3.3.](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch03/p044_fig01_02112026.png)
 
 ***Fig. 3.7*** *Velocity–time graph corresponding to motion shown in Fig. 3.3*.
 
-The graphical method for the determination of the instantaneous velocity is always not a convenient method. For this, we must carefully plot the position–time graph and calculate the value of average velocity as ∆*t* becomes smaller and smaller. It is easier to calculate the value of velocity at different instants if we have data of positions at different instants or exact expression for the position as a function of time. Then, we calculate ∆*x*/∆*t* from the data for decreasing the value of ∆*t* and find the limiting value as we have done in Table 3.1 or use differential calculus for the given expression and calculate d*x*/d*t* at different instants as done in the following example.
+The graphical method for the determination of the instantaneous velocity is always not a convenient method. For this, we must carefully plot the position–time graph and calculate the value of average velocity as ∆*t* becomes smaller and smaller. It is easier to calculate the value of velocity at different instants if we have data of positions at different instants or exact expression for the position as a function of time. Then, we calculate ∆*x*/∆*t* from the data for decreasing the value of ∆*t* and find the limiting value as we have done in Table 3.1 or use differential calculus for the given expression and calculate dx/dt at different instants as done in the following example.
 
-**Table 3.1 Limiting value of $\frac{\Delta x}{\Delta t}$ at $t = 4$ s**
+Table 3.1 Limiting value of $\frac{\Delta x}{\Delta t}$ at $t = 4$ s
 
 | Δt (s) | t₁ (s) | t₂ (s) | x(t₁) (m) | x(t₂) (m) | Δx (m) | Δx / Δt (m s⁻¹) |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -220,7 +221,7 @@ $$
 \begin{aligned} &0\text{ s - }10\text{ s} \quad \bar{a} = \frac{(24-0)\,\mathrm{m\,s^{-1}}}{(10-0)\,\mathrm{s}} = 2.4\ \mathrm{m\ s^{-2}} \\ &10\text{ s - }18\text{ s} \quad \bar{a} = \frac{(24-24)\,\mathrm{m\,s^{-1}}}{(18-10)\,\mathrm{s}} = 0\ \mathrm{m\ s^{-2}} \\ &18\text{ s - }20\text{ s} \quad \bar{a} = \frac{(0-24)\,\mathrm{m\,s^{-1}}}{(20-18)\,\mathrm{s}} = -12\ \mathrm{m\ s^{-2}} \end{aligned}
 $$
 
-![Fig. 3.8 Acceleration as a function of time for motion represented in Fig. 3.3.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch03/p045_fig01-008993a1_14112026.png)
+![Fig. 3.8 Acceleration as a function of time for motion represented in Fig. 3.3.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch03/p045_fig01-1f86c7f5_07122026_7c820e36.png)
 
 ***Fig. 3.8*** *Acceleration as a function of time for motion represented in Fig. 3.3*.
 
@@ -234,7 +235,7 @@ The acceleration at an instant is the slope of the tangent to the *v–t* curve 
 
 Since velocity is a quantity having both magnitude and direction, a change in velocity may involve either or both of these factors. Acceleration, therefore, may result from a change in speed (magnitude), a change in direction or changes in both. Like velocity, acceleration can also be positive, negative or zero. Position-time graphs for motion with positive, negative and zero acceleration are shown in Figs. 3.9 (a), (b) and (c), respectively. Note that the graph curves upward for positive acceleration; downward for negative acceleration and it is a straight line for zero acceleration. As an exercise, identify in Fig. 3.3, the regions of the curve that correspond to these three cases.
 
-Although acceleration can vary with time, our study in this chapter will be restricted to motion with constant acceleration. In this case, the average acceleration equals the constant value of acceleration during the interval. If the velocity of an object is *v*ₒ a*t* t = 0 and *v* at time *t*, we have
+Although acceleration can vary with time, our study in this chapter will be restricted to motion with constant acceleration. In this case, the average acceleration equals the constant value of acceleration during the interval. If the velocity of an object is *v*ₒ at *t* = 0 and *v* at time *t*, we have
 
 $$
 \bar{a} = \frac{v - v_0}{t - 0} \quad \text{or,} \; v = v_0 + a t \tag{3.6}
@@ -300,7 +301,7 @@ $$
 $$
 
 $$
-x = v_0 t + \frac{1}{2} a t^2 \tag{3.8}
+\text{or,}\qquad x = v_0 t + \frac{1}{2} a t^2 \tag{3.8}
 $$
 
 Equation (3.7) can also be written as
@@ -345,6 +346,10 @@ $$
 ***Example 3.3*** Obtain equations of motion for constant acceleration using method of calculus.
 
 ***Answer*** By definition
+
+$$
+a = \frac{\mathrm{d}v}{\mathrm{d}t} \\ \mathrm{d}v = a \, \mathrm{d}t
+$$
 
 Integrating both sides
 
@@ -474,9 +479,10 @@ These equations give the velocity and the distance travelled as a function of ti
 
 (a)
 
-![Figure 3.14 (b)](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch03/p050_fig01b_02112026.png)
-
-![Figure 3.14 (c)](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch03/p050_fig01c_02112026.png)
+![Fig. 3.14 Motion of an object under free fall.
+(a) Variation of acceleration with time.
+(b) Variation of velocity with time.
+(c) Variation of distance with time](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch03/p050_fig01_07122026_2826d1f9.png)
 
 ***Fig. 3.14*** *Motion of an object under free fall*.
 *(a) Variation of acceleration with time.
@@ -491,11 +497,11 @@ $$
 y = -\frac{1}{2} g t^{2}
 $$
 
-Usin*g* this equation, we can calculate the position of the object after different time intervals, 0, τ, 2τ, 3τ… which are given in second column of Table 3.2. If we take (–1/2) gτ² as *y*₀ — the position coordinate after first time interval τ, then third column gives the positions in the unit of yₒ. The fourth column gives the distances traversed in successive τs. We find that the distances are in the simple ratio 1: 3: 5: 7: 9: 11… as shown in the last column. This law was established b*y* Galileo Galilei (1564-1642) who was the first to make quantitative studies of free fall.
+Using this equation, we can calculate the position of the object after different time intervals, 0, τ, 2τ, 3τ… which are given in second column of Table 3.2. If we take (–1/2) gτ² as *y*₀ — the position coordinate after first time interval τ, then third column gives the positions in the unit of yₒ. The fourth column gives the distances traversed in successive τs. We find that the distances are in the simple ratio 1: 3: 5: 7: 9: 11… as shown in the last column. This law was established by Galileo Galilei (1564-1642) who was the first to make quantitative studies of free fall.
 
 ***Example 3.7*** **Stopping distance of vehicles** : When brakes are applied to a moving vehicle, the distance it travels before stopping is called stopping distance. It is an important factor for road safety and depends on the initial velocity (*v*₀) and the braking capacity, or deceleration, –*a* that is caused by the braking. Derive an expression for stopping distance of a vehicle in terms of vₒ and *a*.
 
-***Answer*** Let the distance travelle*d* by the vehicle before it stops be dₛ. Then, using equation of motion *v*² = vₒ² + <sup>2</sup> *ax*, and noting that *v* = 0, we have the stopping distance
+***Answer*** Let the distance travelled by the vehicle before it stops be dₛ. Then, using equation of motion *v*² = vₒ² + <sup>2</sup> *ax*, and noting that *v* = 0, we have the stopping distance
 
 $$
 d_s = \frac{-v_0^2}{2a}
@@ -517,10 +523,6 @@ Thus, the stopping distance is proportional to the square of the initial velocit
 
 For the car of a particular make, the braking distance was found to be 10 m, 20 m, 34 m and 50 m corresponding to velocities of 11, 15, 20 and 25 m/s which are nearly consistent with the above formula.
 
-$$
-t_r = \sqrt{\frac{2d}{g}}\ \text{s}
-$$
-
 Stopping distance is an important factor considered in setting speed limits, for example, in school zones.
 
 ***Example 3.8*** **Reaction time** : When a situation demands our immediate action, it takes some time before we really respond. Reaction time is the time a person takes to observe, think and act. For example, if a person is driving and suddenly a boy appears on the road, then the time elapsed before he slams the brakes of the car is the reaction time. Reaction time depends on complexity of the situation and on an individual.
@@ -537,6 +539,10 @@ $$
 d = -\frac{1}{2} g t_r^2
 $$
 
+$$
+\text{Or,}\qquad t_r = \sqrt{\frac{2d}{g}}\ \text{s}
+$$
+
 Given *d* = 21.0 cm and *g* = 9.8 m s⁻² the reaction time is
 
 $$
@@ -547,7 +553,7 @@ $$
 
 You must be familiar with the experience of travelling in a train and being overtaken by another train moving in the same direction as you are. While that train must be travelling faster than you to be able to pass you, it does seem slower to you than it would be to someone standing on the ground and watching both the trains. In case both the trains have the same velocity with respect to the ground, then to you the other train would seem to be not moving at all. To understand such observations, we now introduce the concept of relative velocity.
 
-Consider two objects *A* and *B* moving uniformly with average velocities $v*<sub>A</sub>*$ and $v*<sub>B</sub>*$ in one dimension, say along *x*-axis. (Unless otherwise specified, the velocities mentioned in this chapter are measured with reference to the ground). If $x*<sub>A</sub>*$ (0) and $x*<sub>B</sub>*$ (0) are positions of objects *A* and *B*, respectively at time *t* = 0, their positions $x*<sub>A</sub>*$ (*t*) and $x*<sub>B</sub>*$ (*t*) at time *t* are given by:
+Consider two objects *A* and *B* moving uniformly with average velocities $v_A$ and $v_B$ in one dimension, say along *x*-axis. (Unless otherwise specified, the velocities mentioned in this chapter are measured with reference to the ground). If $x_A$ (0) and $x_B$ (0) are positions of objects *A* and *B*, respectively at time *t* = 0, their positions $x_A$ (*t*) and $x_B$ (*t*) at time *t* are given by:
 
 $$
 \begin{aligned} x_A(t) &= x_A(0) + v_A t \quad (3.12a) \\ x_B(t) &= x_B(0) + v_B t \quad (3.12b) \end{aligned}
@@ -560,7 +566,7 @@ $$
 x_{BA}(t) = x_B(t) - x_A(t) \\ = [\, x_B(0) - x_A(0) \,] + (v_B - v_A)\, t. \tag{3.13}
 $$
 
-Equation (3.13) is easily interpreted. It tells us that as seen from object *A*, object *B* has a velocity $v*<sub>B</sub>*$ – $v*<sub>A</sub>*$ because the displacement from *A* to *B* changes steadily by the amount $v*<sub>B</sub>*$ – $v*<sub>A</sub>*$ in each unit of time. We say that the velocity of object *B relative to object A* is $v*<sub>B</sub>*$ – $v*<sub>A</sub>*$ :
+Equation (3.13) is easily interpreted. It tells us that as seen from object *A*, object *B* has a velocity $v_B$ – $v_A$ because the displacement from *A* to *B* changes steadily by the amount $v_B$ – $v_A$ in each unit of time. We say that the velocity of object *B relative to object A* is $v_B$ – $v_A$ :
 
 $$
 v_{BA} = v_B - v_A \tag{3.14a}
@@ -609,6 +615,8 @@ Relative velocity of *B* with respect to *A* = *v*<sub>B</sub> – *v*<sub>A</su
 Relative velocity of ground with respect to B = 0 – vB = 25 m s⁻¹.
 
 ## Summary
+
+*B* = 0 – *v*<sub>B</sub> = 25 m s<sup>–1</sup>.
 
 In (c), let the velocity of the monkey with respect to ground be *v*<sub>M</sub>. Relative velocity of the monkey with respect to *A, v*<sub>MA</sub> = *v*<sub>M</sub> – *v*<sub>A</sub> = –18 km h⁻¹ =–5 ms⁻¹. Therefore, v<sub>M</sub> = (15 – 5) m s⁻¹ = 10 m s⁻¹.
 
@@ -662,7 +670,16 @@ if the position of the object at time *t* = 0 is 0. If the particle starts at *x
 | (a) Average | $\bar{a}$ |  |  | $= \frac{\Delta v}{\Delta t}$ |
 | (b) Instantaneous | $a$ |  |  | $= \lim_{\Delta t \to 0} \frac{\Delta v}{\Delta t} = \frac{dv}{dt}$ In one dimension, its sign indicates the direction. |
 
-**POINTS TO PONDER** 1. The path length traversed by an object between two points is, in general, not the same as the magnitude of displacement. The displacement depends only on the end points; the path length (as the name implies) depends on the actual path. In one dimension, the two quantities are equal only if the object does not change its direction during the course of motion. In all other cases, the path length is greater than the magnitude of displacement. 2. In view of point 1 above, the average speed of an object is greater than or equal to the magnitude of the average velocity over a given time interval. The two are equal only if the path length is equal to the magnitude of displacement. 3. The origin and the positive direction of an axis are a matter of choice. You should first specify this choice before you assign signs to quantities like displacement, velocity and acceleration. 4. If a particle is speeding up, acceleration is in the direction of velocity; if its speed is decreasing, acceleration is in the direction opposite to that of the velocity. This statement is independent of the choice of the origin and the axis. 5. The sign of acceleration does not tell us whether the particle’s speed is increasing or decreasing. The sign of acceleration (as mentioned in point 3) depends on the choice of the positive direction of the axis. For example, if the vertically upward direction is chosen to be the positive direction of the axis, the acceleration due to gravity is negative. If a particle is falling under gravity, this acceleration, though negative, results in increase in speed. For a particle thrown upward, the same negative acceleration (of gravity) results in decrease in speed. 6. The zero velocity of a particle at any instant does not necessarily imply zero acceleration at that instant. A particle may be momentarily at rest and yet have non-zero acceleration. For example, a particle thrown up has zero velocity at its uppermost point but the acceleration at that instant continues to be the acceleration due to gravity. 7. In the kinematic equations of motion [Eq. (3.11)], the various quantities are algebraic, i.e. they may be positive or negative. The equations are applicable in all situations (for one dimensional motion with constant acceleration) provided the values of different quantities are substituted in the equations with proper signs. 8. The definitions of instantaneous velocity and acceleration (Eqs. (3.3) and (3.5)) are exact and are always correct while the kinematic equations (Eq. (3.11)) are true only for motion in which the magnitude and the direction of acceleration are constant during the course of motion.
+### POINTS TO PONDER
+
+1. The path length traversed by an object between two points is, in general, not the same as the magnitude of displacement. The displacement depends only on the end points; the path length (as the name implies) depends on the actual path. In one dimension, the two quantities are equal only if the object does not change its direction during the course of motion. In all other cases, the path length is greater than the magnitude of displacement.
+2. In view of point 1 above, the average speed of an object is greater than or equal to the magnitude of the average velocity over a given time interval. The two are equal only if the path length is equal to the magnitude of displacement.
+3. The origin and the positive direction of an axis are a matter of choice. You should first specify this choice before you assign signs to quantities like displacement, velocity and acceleration.
+4. If a particle is speeding up, acceleration is in the direction of velocity; if its speed is decreasing, acceleration is in the direction opposite to that of the velocity. This statement is independent of the choice of the origin and the axis.
+5. The sign of acceleration does not tell us whether the particle’s speed is increasing or decreasing. The sign of acceleration (as mentioned in point 3) depends on the choice of the positive direction of the axis. For example, if the vertically upward direction is chosen to be the positive direction of the axis, the acceleration due to gravity is negative. If a particle is falling under gravity, this acceleration, though negative, results in increase in speed. For a particle thrown upward, the same negative acceleration (of gravity) results in decrease in speed.
+6. The zero velocity of a particle at any instant does not necessarily imply zero acceleration at that instant. A particle may be momentarily at rest and yet have non-zero acceleration. For example, a particle thrown up has zero velocity at its uppermost point but the acceleration at that instant continues to be the acceleration due to gravity.
+7. In the kinematic equations of motion [Eq. (3.11)], the various quantities are algebraic, i.e. they may be positive or negative. The equations are applicable in all situations (for one dimensional motion with constant acceleration) provided the values of different quantities are substituted in the equations with proper signs.
+8. The definitions of instantaneous velocity and acceleration (Eqs. (3.3) and (3.5)) are exact and are always correct while the kinematic equations (Eq. (3.11)) are true only for motion in which the magnitude and the direction of acceleration are constant during the course of motion.
 
 ## Exercises
 
@@ -728,11 +745,11 @@ if the position of the object at time *t* = 0 is 0. If the particle starts at *x
 
 **3.12** A ball is dropped from a height of 90 m on a floor. At each collision with the floor, the ball loses one tenth of its speed. Plot the speed-time graph of its motion between *t* = 0 to 12 s.
 
-**3.13** Explain clearly, with examples, the distinction between :
+**3.13** Explain clearly, with examples, the distinction between : (a) magnitude of displacement (sometimes called distance) over an interval of time, and the total length of path covered by a particle over the same interval; (b) magnitude of average velocity over an interval of time, and the average speed over the same interval. [Average speed of a particle over an interval of time is defined as the total path length divided by the time interval]. Show in both
 
-   (a) magnitude of displacement (sometimes called distance) over an interval of time, and the total length of path covered by a particle over the same interval;
+   (a) and
 
-   (b) magnitude of average velocity over an interval of time, and the average speed over the same interval. [Average speed of a particle over an interval of time is defined as the total path length divided by the time interval]. Show in both (a) and (b) that the second quantity is either greater than or equal to the first. When is the equality sign true ? [For simplicity, consider one-dimensional motion only].
+   (b) that the second quantity is either greater than or equal to the first. When is the equality sign true ? [For simplicity, consider one-dimensional motion only].
 
 **3.14** A man walks on a straight road from his home to a market 2.5 km away with a speed of 5 km h⁻¹. Finding the market closed, he instantly turns and walks back home with a speed of 7.5 km h⁻¹. What is the
 
@@ -786,13 +803,11 @@ if the position of the object at time *t* = 0 is 0. If the particle starts at *x
 
 **3.24** A boy standing on a stationary lift (open from above) throws a ball upwards with the maximum initial speed he can, equal to 49 m s⁻¹. How much time does the ball take to return to his hands? If the lift starts moving up with a uniform speed of 5 m s⁻¹ and the boy again throws the ball up with the maximum speed he can, how long does the ball take to return to his hands ?
 
-**3.25** On a long horizontally moving belt (Fig. 3.26), a child runs to and fro with a speed 9 km h⁻¹ (with respect to the belt) between his father and mother located 50 m apart on the moving belt. The belt moves with a speed of 4 km h⁻¹. For an observer on a stationary platform outside, what is the
+**3.25** On a long horizontally moving belt (Fig. 3.26), a child runs to and fro with a speed 9 km h⁻¹ (with respect to the belt) between his father and mother located 50 m apart on the moving belt. The belt moves with a speed of 4 km h⁻¹. For an observer on a stationary platform outside, what is the (a) speed of the child running in the direction of motion of the belt ?. (b) speed of the child running opposite to the direction of motion of the belt ? (c) time taken by the child in
 
-   (a) speed of the child running in the direction of motion of the belt ?.
+   (a) and
 
-   (b) speed of the child running opposite to the direction of motion of the belt ?
-
-   (c) time taken by the child in (a) and (b) ? Which of the answers alter if motion is viewed by one of the parents ?
+   (b) ? Which of the answers alter if motion is viewed by one of the parents ?
 
 ![Fig. 3.26](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch03/p059_fig02_02112026.png)
 
@@ -824,9 +839,12 @@ What is the average speed of the particle over the intervals in (a) and (b) ?
 
 Which of the following formulae are correct for describing the motion of the particle over the time-interval *t*₁ to *t*₂:
 
-$$
-\begin{array}{ll} \text{(a)} & x(t_2) = x(t_1) + v\,(t_1)\,(t_2 - t_1) + (\tfrac{1}{2})\, a\,(t_2 - t_1)^2 \\ \text{(b)} & v(t_2) = v(t_1) + a\,(t_2 - t_1) \\ \text{(c)} & v_{average} = (x(t_2) - x(t_1))/(t_2 - t_1) \\ \text{(d)} & a_{average} = (v(t_2) - v(t_1))/(t_2 - t_1) \\ \text{(e)} & x(t_2) = x(t_1) + v_{average}\,(t_2 - t_1) + (\tfrac{1}{2})\, a_{average}\,(t_2 - t_1)^2 \\ \text{(f)} & x(t_2) - x(t_1) = \text{area under the } v\text{-}t \text{ curve bounded by the } t\text{-axis and the dotted line shown.} \end{array}
-$$
+- (a) $x(t_2) = x(t_1) + v\,(t_1)\,(t_2 - t_1) + (\tfrac{1}{2})\, a\,(t_2 - t_1)^2$
+- (b) $v(t_2) = v(t_1) + a\,(t_2 - t_1)$
+- (c) $v_{average} = (x(t_2) - x(t_1))/(t_2 - t_1)$
+- (d) $a_{average} = (v(t_2) - v(t_1))/(t_2 - t_1)$
+- (e) $x(t_2) = x(t_1) + v_{average}\,(t_2 - t_1) + (\tfrac{1}{2})\, a_{average}\,(t_2 - t_1)^2$
+- (f) $x(t_2) - x(t_1) =$ area under the $v$-$t$ curve bounded by the $t$-axis and the dotted line shown.
 
 ### APPENDIX 3.1 : ELEMENTS OF CALCULUS
 
@@ -910,17 +928,11 @@ $$
 A = \int_{a}^{b} F(x) dx
 $$
 
-## <sup>=</sup> 
-
 The integral sign ∫ looks like an elongated S, reminding us that it basically is the limit of the sum of an infinite number of terms.
 
 A most significant mathematical fact is that integration is, in a sense, an inverse of differentiation.
 
-$$
-f(x) = \frac{dg(x)}{dx}
-$$
-
-Suppose we have a function *g* (*x*) whose derivative is *f* (*x*), i.e.
+Suppose we have a function *g* (*x*) whose derivative is *f* (*x*), i.e. $\displaystyle f(x) = \frac{dg(x)}{dx}$
 
 The function g (*x*) is known as the indefinite integral of *f* (*x*) and is denoted as:
 
@@ -935,8 +947,6 @@ A fundamental theorem of mathematics states that
 $$
 \int_{a}^{b} f(x)\, dx = g(x) \Big|_{a}^{b} \equiv g(b) - g(a)
 $$
-
-## 
 
 As an example, suppose *f* (*x*) *= x*² and we wish to determine the value of the definite integral from *x =*1 to *x =* 2. The function *g* (*x*) whose derivative is *x*² is x³/3. Therefore,
 

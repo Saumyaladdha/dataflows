@@ -1,0 +1,165 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "समीकरण (3.38) तथा (3.39) को संयोजित करने पर,",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 338, 380, 378],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "अथवा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [247, 390, 1132, 468],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "R = 0 के लिए सेल से अधिकतम धारा प्राप्त की जा सकती है $I_{\\text{अधिकतम}}$ = ε/r तथापि अधिकांश सेलों में अधिकतम अनुमत धारा इससे बहुत कम होती है जिससे सेल को स्थायी क्षति से बचाया जा सके।",
+      "bold_terms": [],
+      "italic_terms": ["R", "ε", "r"]
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "3.11 श्रेणी तथा पार्श्वक्रम में सेल"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "प्रतिरोधकों की भाँति, विद्युत परिपथ में सेलों को भी संयोजित किया जा सकता है। प्रतिरोधकों की ही भाँति परिपथ में धारा तथा विभवांतर के परिकलन के लिए सेलों के संयोजन को एक तुल्य सेल से प्रतिस्थापित किया जा सकता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [300, 818, 990, 926],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "चित्र 3.13 विद्युत वाहक बल ε₁ तथा ε₂ के दो सेल श्रेणीक्रम में संयोजित हैं। r₁ तथा r₂ उनके आंतरिक प्रतिरोध हैं। A तथा C के मध्य संबंधन के लिए संयोजन को विद्युत वाहक बल $\\varepsilon_{\\mathrm{eq}}$ तथा आंतरिक प्रतिरोध $r_{\\mathrm{eq}}$ के एक सेल के जैसा समझा जा सकता है।",
+      "bold_terms": ["चित्र 3.13"],
+      "italic_terms": ["ε₁", "ε₂", "r₁", "r₂"]
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "पहले, श्रेणीक्रम में दो सेलों पर विचार करें (चित्र 3.13), जहाँ प्रत्येक के एक टर्मिनल को मुक्त छोड़कर, दोनों सेलों के एक टर्मिनल एक दूसरे से संयोजित हैं। ε₁, ε₂ दोनों सेलों के विद्युत वाहक बल हैं, तथा r₁, r₂ क्रमश: उनके आंतरिक प्रतिरोध हैं।",
+      "bold_terms": [],
+      "italic_terms": ["ε₁", "ε₂", "r₁", "r₂"]
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "चित्र 3.13 में दर्शाए अनुसार मानिए बिंदु A, B तथा C पर, विभव क्रमश: V (A), V (B) तथा V (C) हैं। तब V (A) – V (B) पहले सेल के धनात्मक तथा ऋणात्मक टर्मिनल के मध्य विभवांतर है। समीकरण (3.38) में इसे हमने पहले ही परिकलित किया है, अत:",
+      "bold_terms": [],
+      "italic_terms": ["V"]
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1368, 1132, 1418],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "इसी प्रकार",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1490, 1132, 1540],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "अत: संयोजन के टर्मिनल A तथा C के मध्य विभवांतर",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [174, 1606, 1132, 1724],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "paragraph",
+      "text": "यदि हम संयोजन को A तथा C के मध्य किसी एकल सेल से प्रतिस्थापित करना चाहें जिसका विद्युत वाहक बल $\\varepsilon_{eq}$ तथा आंतरिक प्रतिरोध $r_{eq}$ हो, तब हमें प्राप्त होता है",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 18,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [172, 1826, 1132, 1872],
+      "text": ""
+    },
+    {
+      "n": 19,
+      "kind": "paragraph",
+      "text": "समीकरणों (3.43) तथा (3.44) को संयोजित करने पर",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 20,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [188, 1932, 1132, 1980],
+      "text": ""
+    },
+    {
+      "n": 21,
+      "kind": "paragraph",
+      "text": "तथा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 22,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [178, 1990, 1132, 2038],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "विद्युत धारा",
+    "93",
+    "Reprint 2026-27"
+  ],
+  "note": "Subscripts with no Unicode form (eq, अधिकतम) are written as inline LaTeX."
+}

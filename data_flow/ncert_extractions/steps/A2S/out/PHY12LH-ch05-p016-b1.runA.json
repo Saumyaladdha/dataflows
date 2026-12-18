@@ -1,0 +1,17 @@
+{
+  "kind": "table",
+  "header": ["भौतिक राशि", "प्रतीक", "प्रकृति", "विमाएँ", "मात्रक", "टिप्पणी"],
+  "rows": [
+    ["निर्वात की चुंबकशीलता", "$\\mu_0$", "अदिश", "$[\\mathrm{M\\,L\\,T^{-2}\\,A^{-2}}]$", "$\\mathrm{T\\,m\\,A^{-1}}$", "$\\mu_0/4\\pi = 10^{-7}$"],
+    ["चुंबकीय क्षेत्र; चुंबकीय प्रेरण; चुंबकीय फ्लक्स घनत्व", "$\\mathbf{B}$", "सदिश", "$[\\mathrm{M\\,T^{-2}\\,A^{-1}}]$", "T (टेस्ला)", "$10^4\\,\\mathrm{G}$ (गाउस) $= 1\\,\\mathrm{T}$"],
+    ["चुंबकीय आघूर्ण", "$\\mathbf{m}$", "सदिश", "$[\\mathrm{L^{-2}\\,A}]$", "$\\mathrm{A\\,m^2}$", ""],
+    ["चुंबकीय फ्लक्स", "$\\phi_{\\mathrm{B}}$", "अदिश", "$[\\mathrm{M\\,L^2\\,T^{-2}\\,A^{-1}}]$", "W (वेबर)", "$\\mathrm{W = T\\,m^2}$"],
+    ["चुंबकन", "$\\mathbf{M}$", "सदिश", "$[\\mathrm{L^{-1}A}]$", "$\\mathrm{A\\,m^{-1}}$", "$\\frac{\\text{चुंबकीय आघूर्ण}}{\\text{आयतन}}$"],
+    ["चुंबकीय तीव्रता चुंबकीय क्षेत्र सामर्थ्य", "$\\mathbf{H}$", "सदिश", "$[\\mathrm{L^{-1}A}]$", "$\\mathrm{A\\,m^{-1}}$", "$\\mathbf{B} = \\mu_0(\\mathbf{H} + \\mathbf{M})$"],
+    ["चुंबकीय प्रवृत्ति", "$\\chi$", "अदिश", "-", "-", "$\\mathbf{M} = \\chi\\mathbf{H}$"],
+    ["आपेक्षिक चुंबकशीलता", "$\\mu_{\\mathrm{r}}$", "अदिश", "-", "-", "$\\mathbf{B} = \\mu_0\\,\\mu_r\\,\\mathbf{H}$"],
+    ["चुंबकशीलता", "$\\mu$", "अदिश", "$[\\mathrm{M\\,L\\,T^{-2}A^{-2}}]$", "$\\mathrm{T\\,m\\,A^{-1}}$ $\\mathrm{N\\,A^{-2}}$", "$\\mu = \\mu_0\\,\\mu_r$ $\\mathbf{B} = \\mu\\,\\mathbf{H}$"]
+  ],
+  "repeated_header": false,
+  "note": "Excluded as outside the target box: the running header and the grey panel below the table. Cells printed on several lines are joined with a single space: row 2 col 1 (three lines), row 6 col 1 (two lines), row 9 cols 5 and 6 (two lines each, two separate items). The row 3 (चुंबकीय आघूर्ण) dimension is printed with exponent -2 on L and is copied as printed, though it looks like a misprint against the unit A m^2. The row 3 टिप्पणी cell is blank in print."
+}

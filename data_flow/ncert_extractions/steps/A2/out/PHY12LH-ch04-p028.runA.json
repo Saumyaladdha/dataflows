@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [545, 308, 672, 380], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "क्षेत्र रेखाएँ तार के साथ संकेंद्री वृत्त होती हैं।", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "paragraph", "text": "8. किसी लंबी परिनालिका जिससे I विद्युत धारा प्रवाहित हो रही है, के भीतर चुंबकीय क्षेत्र B का परिमाण", "bold_terms": [], "italic_terms": ["I"]},
+    {"n": 4, "kind": "equation", "needs_special": true, "bbox": [543, 512, 656, 549], "text": ""},
+    {"n": 5, "kind": "paragraph", "text": "यहाँ n परिनालिका की प्रति एकांक लंबाई में फेरों की संख्या है।", "bold_terms": [], "italic_terms": ["n"]},
+    {"n": 6, "kind": "paragraph", "text": "9. समांतर विद्युत धाराएँ आकर्षित तथा प्रतिसमांतर विद्युत धाराएँ प्रतिकर्षित करती हैं।", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "10. बहुत पास लिपटे N फेरों तथा A क्षेत्रफल के समतलीय पाश जिससे विद्युत धारा I में प्रवाहित हो रही है, का एक चुंबकीय आघूर्ण m होता है", "bold_terms": [], "italic_terms": ["N", "A", "I"]},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [543, 720, 674, 752], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "तथा m की दिशा दक्षिण हस्त अंगुष्ठ नियम से निर्धारित होती है। इस नियम के अनुसार, “अपने दाएँ हाथ की हथेली को इस प्रकार पाश के अनुदिश मोड़िए कि उँगलियाँ विद्युत धारा की दिशा में संकेत करें तो, बाहर की ओर खिंचा अँगूठा m (और A) की दिशा बताता है।", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "paragraph", "text": "जब यह पाश किसी एकसमान चुंबकीय क्षेत्र B में रखा जाता है तो इस पर आरोपित बल", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "equation", "needs_special": true, "bbox": [543, 913, 616, 943], "text": ""},
+    {"n": 12, "kind": "paragraph", "text": "तथा इस पर बल आघूर्ण", "bold_terms": [], "italic_terms": []},
+    {"n": 13, "kind": "equation", "needs_special": true, "bbox": [543, 994, 676, 1025], "text": ""},
+    {"n": 14, "kind": "paragraph", "text": "किसी चल कुंडली गैल्वेनोमीटर में इस बल आघूर्ण को कमानी द्वारा लगाया प्रति बल आघूर्ण संतुलित कर लेता है और तब हमें प्राप्त होता है", "bold_terms": [], "italic_terms": []},
+    {"n": 15, "kind": "equation", "needs_special": true, "bbox": [543, 1108, 687, 1141], "text": ""},
+    {"n": 16, "kind": "paragraph", "text": "यहाँ φ संतुलन विक्षेप है तथा k कमानी का ऐंठन नियतांक है।", "bold_terms": [], "italic_terms": ["φ", "k"]},
+    {"n": 17, "kind": "paragraph", "text": "11. किसी चल कुंडली गैल्वेनोमीटर को उसकी कुंडली के पार्श्वक्रम में कोई अल्प परिमाण का शंट प्रतिरोध rₛ संबद्ध करके ऐमीटर में रूपांतरित किया जा सकता है। गैल्वेनोमीटर की कुंडली के साथ श्रेणीक्रम में अधिक परिमाण का प्रतिरोध संबद्ध करके उसे वोल्टमीटर में रूपांतरित किया जा सकता है।", "bold_terms": [], "italic_terms": ["rₛ"]},
+    {"n": 18, "kind": "table", "needs_special": true, "bbox": [131, 1379, 1450, 1721], "text": ""},
+    {"n": 19, "kind": "heading", "text": "विचारणीय विषय"},
+    {"n": 20, "kind": "list", "text": "1. स्थिरवैद्युत क्षेत्र रेखाएँ धनावेश से आरंभ होकर ऋणावेश पर समाप्त हो जाती हैं अथवा अनंत पर लुप्त या विलीन हो जाती हैं। चुंबकीय क्षेत्र रेखाएँ सदैव बंद पाश बनाती हैं।\n2. इस अध्याय में वर्णित विचार केवल अपरिवर्ती विद्युत धाराओं (जो समय के साथ परिवर्तित नहीं होती)के लिए ही लागू है।", "bold_terms": [], "italic_terms": []}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["132", "भौतिकी", "Reprint 2026-27"],
+  "note": "The page opens on the displayed formula that completes summary item 7 from the previous page. Summary items 8-11 are blocked one item at a time because displayed formulas interrupt them. Bold vector symbols in running text (n=7 m; n=9 m, A; n=10 B) are left out of bold_terms as the brief requires; the B in n=3 prints plain roman. The opening quote in n=9 has no closing quote in print. The last item ends on a complete sentence; the numbered list may go on with a new item on the next page."
+}

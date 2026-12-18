@@ -106,7 +106,7 @@ precisely the defect the check exists to catch and never fires on prose usage.
 """
 import difflib
 import os
-import re
+import hindi_re as re
 
 from lib.text_normalise import normalise_quote
 from lib.latex_normalise import normalise as latex_normalise

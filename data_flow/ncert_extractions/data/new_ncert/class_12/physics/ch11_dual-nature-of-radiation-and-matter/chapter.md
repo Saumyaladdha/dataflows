@@ -142,7 +142,7 @@ Equation (11.2) is known as *Einstein’s photoelectric equation*. We now see ho
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch11/p282_fig01_14112026.png)
 
-![](figures/p282_fig02.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/p282_fig02_07122026_87b9be13.png)
 
 - Since *K*<sub>max</sub> must be non-negative, Eq. (11.2 ) implies that photoelectric emission is possible only if
 
@@ -221,7 +221,7 @@ The dual (wave-particle) nature of light (electromagnetic radiation, in general)
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2026-27/PHY12L/ch11/p285_fig01_14112026.png)
 
-![](figures/p285_fig02.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/p285_fig02_07122026_9108809e.png)
 
 LOUIS VICTOR DE BROGLIE (1892 – 1987)
 

@@ -1,0 +1,12 @@
+{
+  "passages": [
+    [1, 2, 4, 5],
+    [3],
+    [6, 7, 8, 9, 10],
+    [11],
+    [12],
+    [13],
+    [14, 15, 16, 17, 18]
+  ],
+  "note": "Blocks 6-10 are kept together because block 6 runs mid-sentence into equation 7 and block 8, and block 8 runs mid-sentence into equation 9 and block 10. Block 12 is a page footnote whose * marker is in block 5."
+}

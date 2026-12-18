@@ -1,0 +1,28 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "paragraph", "text": "यहाँ r̂ स्थिति सदिश OP के अनुदिश एकांक सदिश है।", "continues_from_previous": false, "bold_terms": [], "italic_terms": []},
+    {"n": 2, "kind": "paragraph", "text": "तब किसी द्विध्रुव का वैद्युत विभव", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [500, 374, 1456, 458], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "जैसा कि संकेत दिया गया है, समीकरण (2.15) केवल उन दूरियों के लिए जो द्विध्रुव के आकार की तुलना में अत्यधिक बड़ी हैं, जिसके कारण a/r के उच्च कोटि के पदों की नगण्य मानकर उपेक्षा कर दी गई है, ही सन्निकटत: सत्य है। परंतु, किसी बिंदु द्विध्रुव p के लिए मूल बिंदु पर समीकरण (2.15) यथार्थ है।", "bold_terms": [], "italic_terms": ["a", "r"]},
+    {"n": 5, "kind": "paragraph", "text": "समीकरण (2.15) से, द्विध्रुव अक्ष (θ = 0, π) पर विभव", "bold_terms": [], "italic_terms": ["θ"]},
+    {"n": 6, "kind": "equation", "needs_special": true, "bbox": [500, 654, 1456, 734], "text": ""},
+    {"n": 7, "kind": "paragraph", "text": "(धनात्मक चिह्न θ = 0 के लिए तथा ऋणात्मक चिह्न θ = π के लिए है)। निरक्षीय (विषुवत) समतल (θ = π/2) में विभव शून्य है।", "bold_terms": [], "italic_terms": ["θ"]},
+    {"n": 8, "kind": "paragraph", "text": "किसी द्विध्रुव के वैद्युत विभव तथा एकल आवेश के वैद्युत विभव के तुलनात्मक महत्वपूर्ण लक्षण समीकरणों (2.8) तथा (2.15) से स्पष्ट हैं :", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "list", "text": "(i) किसी वैद्युत द्विध्रुव के कारण विभव केवल दूरी r पर ही निर्भर नहीं करता, वरन् स्थिति सदिश r तथा द्विध्रुव आघूर्ण p के बीच के कोण पर भी निर्भर करता है। (तथापि यह p के परित: अक्षत: सममित होता है। अत: यदि आप p के परित: स्थिति सदिश r को, कोण θ को नियत रखते हुए, घूर्णन कराएँ, तो बिंदु P के सदृश घूर्णन के फलस्वरूप बने शंकु पर बिंदुओं पर वही विभव होगा जो बिंदु P पर है।)\n(ii) अधिक दूरियों पर वैद्युत द्विध्रुव के कारण विभव 1/r² के अनुपात में घटता है, न कि 1/r के अनुपात में, जो कि एकल आवेश के कारण विभव का एक अभिलाक्षणिक गुण है। (इसके लिए आप चित्र 2.4 में दर्शाए r व 1/r² तथा 1/r व r के बीच वक्रों का उल्लेख कर सकते हैं जिन्हें किसी अन्य संदर्भ में खींचा गया है)।", "bold_terms": [], "italic_terms": ["r", "θ"]},
+    {"n": 10, "kind": "heading", "text": "2.5 आवेशों के निकाय के कारण विभव"},
+    {"n": 11, "kind": "paragraph", "text": "किसी आवेशों q₁, q₂,…, qₙ के ऐसे निकाय पर विचार कीजिए जिनके किसी मूल बिंदु के सापेक्ष स्थिति सदिश क्रमश: r₁, r₂,…, rₙ हैं (चित्र 2.6)। बिंदु P पर आवेश q₁ के कारण विभव", "bold_terms": [], "italic_terms": ["q"]},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [824, 1406, 1010, 1488], "text": ""},
+    {"n": 13, "kind": "figure", "needs_special": true, "bbox": [130, 1438, 748, 1726], "text": ""},
+    {"n": 14, "kind": "figure_caption", "text": "चित्र 2.6 किसी बिंदु पर आवेशों के निकाय के कारण विभव उस बिंदु पर व्यष्टिगत आवेशों के कारण विभवों के योग के बराबर होता है।", "bold_terms": ["चित्र 2.6"], "italic_terms": []},
+    {"n": 15, "kind": "paragraph", "text": "यहाँ $r_{1\\mathrm{P}}$ बिंदु P तथा आवेश q₁ के बीच की दूरी है।", "bold_terms": [], "italic_terms": ["q"]},
+    {"n": 16, "kind": "paragraph", "text": "इसी प्रकार बिंदु P पर आवेश q₂ के कारण विभव V₂ तथा आवेश q₃ के कारण विभव V₃ को भी व्यक्त कर सकते हैं", "bold_terms": [], "italic_terms": ["q", "V"]},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [824, 1628, 1224, 1712], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "यहाँ $r_{2\\mathrm{P}}$ तथा $r_{3\\mathrm{P}}$ बिंदु P की क्रमश: q₂ तथा q₃ से दूरियाँ हैं। इसी प्रकार हम अन्य आवेशों के कारण बिंदु P पर विभव व्यक्त कर सकते हैं। अध्यारोपण सिद्धांत के अनुसार, समस्त आवेश विन्यास के कारण बिंदु P पर विभव V, विन्यास के व्यष्टिगत आवेशों के विभवों के बीजगणितीय योग के बराबर होता है :", "bold_terms": [], "italic_terms": ["q", "V"]},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [498, 1914, 1440, 1960], "text": ""},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [498, 1962, 1440, 2054], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["भौतिकी", "50", "Reprint 2026-27"],
+  "note": "Bold vector symbols (r̂, OP, p, r, r₁, r₂, rₙ) are not listed in bold_terms, per the brief. In block 9, 'r' is italic where it is the distance (first line, and all of item ii) but bold where it is the position vector ('स्थिति सदिश r', twice). The subscript capital P of r₁P, r₂P, r₃P has no Unicode form, so those symbols are written as inline LaTeX. The diagonal watermark '© NCERT not to be republished' is not in the text layer and was omitted."
+}

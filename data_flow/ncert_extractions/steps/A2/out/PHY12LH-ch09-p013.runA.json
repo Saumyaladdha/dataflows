@@ -1,0 +1,38 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [170, 296, 425, 376], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "equation", "needs_special": true, "bbox": [170, 415, 425, 495], "text": ""},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [170, 534, 425, 613], "text": ""},
+    {"n": 4, "kind": "figure", "needs_special": true, "bbox": [850, 282, 1448, 628], "text": ""},
+    {"n": 5, "kind": "figure_caption", "text": "चित्र 9.15 दो माध्यमों को पृथक करने वाले किसी गोलीय पृष्ठ पर अपवर्तन।", "bold_terms": ["चित्र 9.15"], "italic_terms": []},
+    {"n": 6, "kind": "paragraph", "text": "अब ∆NOC के लिए, i बहिर्कोण है। अत:", "bold_terms": [], "italic_terms": ["i"]},
+    {"n": 7, "kind": "equation", "needs_special": true, "bbox": [170, 684, 445, 724], "text": ""},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [170, 746, 1135, 826], "text": ""},
+    {"n": 9, "kind": "paragraph", "text": "इसी प्रकार", "bold_terms": [], "italic_terms": []},
+    {"n": 10, "kind": "equation", "needs_special": true, "bbox": [248, 895, 513, 935], "text": ""},
+    {"n": 11, "kind": "paragraph", "text": "अर्थात", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [248, 957, 1135, 1037], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "अब स्नेल के नियम के अनुसार", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [170, 1097, 420, 1141], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "अथवा कोणों के छोटे मानों के लिए", "bold_terms": [], "italic_terms": []},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [170, 1192, 303, 1235], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "समीकरणों (9.13) तथा (9.14) से i तथा r के मान रखने पर हमें प्राप्त होता है", "bold_terms": [], "italic_terms": ["i", "r"]},
+    {"n": 18, "kind": "equation", "needs_special": true, "bbox": [170, 1288, 1135, 1368], "text": ""},
+    {"n": 19, "kind": "paragraph", "text": "यहाँ OM, MI तथा MC दूरियों के परिमाणों को निरूपित करते हैं। कार्तीय चिह्न परिपाटी का अनुप्रयोग करने पर,", "bold_terms": [], "italic_terms": []},
+    {"n": 20, "kind": "equation", "needs_special": true, "bbox": [170, 1461, 560, 1501], "text": ""},
+    {"n": 21, "kind": "paragraph", "text": "इनका मान समीकरण (9.15) में रखने पर हमें प्राप्त होता है,", "bold_terms": [], "italic_terms": []},
+    {"n": 22, "kind": "equation", "needs_special": true, "bbox": [170, 1562, 1135, 1642], "text": ""},
+    {"n": 23, "kind": "paragraph", "text": "समीकरण (9.16) से हमें बिंब तथा प्रतिबिंब के बीच में माध्यम के अपवर्तनांक तथा गोलीय वक्रित पृष्ठ की वक्रता त्रिज्या के पदों के रूप में संबंध प्राप्त होता है। समीकरण (9.16) किसी भी प्रकार के वक्रित गोलीय पृष्ठ के लिए मान्य है।", "bold_terms": [], "italic_terms": []},
+    {"n": 24, "kind": "box", "text": "उदाहरण 9.5 वायु में रखे किसी बिंदु स्रोत से प्रकाश काँच के किसी गोलीय पृष्ठ पर पड़ता है। (n = 1.5 तथा वक्रता त्रिज्या = 20 cm)। प्रकाश स्रोत की काँच के पृष्ठ से दूरी 100 cm है। प्रतिबिंब कहाँ बनेगा?\nहल\nयहाँ पर, समीकरण (9.16) में दिए सूत्र में\nu = – 100 cm, v = ?, R = + 20 cm, n₁ = 1, तथा n₂ = 1.5 रखने पर", "bold_terms": ["उदाहरण 9.5", "हल"], "italic_terms": ["n", "u", "v", "R"], "continues_on_next": true}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "किरण प्रकाशिकी एवं",
+    "प्रकाशिक यंत्र",
+    "उदाहरण 9.5",
+    "233",
+    "Reprint 2026-27"
+  ],
+  "note": "The removed 'उदाहरण 9.5' is the rotated side tab beside the example box; the same label printed inside the box is kept in block 24. previous_page_last_block is null, but the page opens on displayed equations with no lead-in, so it is marked as continuing."
+}

@@ -15,7 +15,10 @@
 - *5.9 Common forces in mechanics*
 - *5.10 Circular motion*
 - *5.11 Solving problems in mechanics*
-- *Summary Points to ponder Exercises Additional exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional exercises*
 
 ## Chapter Five
 
@@ -69,7 +72,9 @@ Newton built on Galileo’s ideas and laid the foundation of mechanics in terms 
 
 **Every body continues to be in its state of rest or of uniform motion in a straight line unless compelled by some external force to act otherwise**.
 
-***Ideas on Motion in Ancient Indian Science*** Ancient Indian thinkers had arrived at an elaborate system of ideas on motion. Force, the cause of motion, was thought to be of different kinds : force due to continuous pressure (nodan), as the force of wind on a sailing vessel; impact (abhighat), as when a potter’s rod strikes the wheel; persistent tendency (sanskara) to move in a straight line(vega) or restoration of shape in an elastic body; transmitted force by a string, rod, etc. The notion of (vega) in the Vaisesika theory of motion perhaps comes closest to the concept of inertia. Vega, the tendency to move in a straight line, was thought to be opposed by contact with objects including atmosphere, a parallel to the ideas of friction and air resistance. It was correctly summarised that the different kinds of motion (translational, rotational and vibrational) of an extended body arise from only the translational motion of its constituent particles. A falling leaf in the wind may have downward motion as a whole (patan) and also rotational and vibrational motion (bhraman, spandan), but each particle of the leaf at an instant only has a definite (small) displacement. There was considerable focus in Indian thought on measurement of motion and units of length and time. It was known that the position of a particle in space can be indicated by distance measured along three axes. Bhaskara (1150 A.D.) had introduced the concept of ‘instantaneous motion’ (*tatkaliki gati*), which anticipated the modern notion of instantaneous velocity using Differential Calculus. The difference between a wave and a current (of water) was clearly understood; a current is a motion of particles of water under gravity and fluidity while a wave results from the transmission of vibrations of water particles.
+### Ideas on Motion in Ancient Indian Science
+
+Ancient Indian thinkers had arrived at an elaborate system of ideas on motion. Force, the cause of motion, was thought to be of different kinds : force due to continuous pressure (nodan), as the force of wind on a sailing vessel; impact (abhighat), as when a potter’s rod strikes the wheel; persistent tendency (sanskara) to move in a straight line(vega) or restoration of shape in an elastic body; transmitted force by a string, rod, etc. The notion of (vega) in the Vaisesika theory of motion perhaps comes closest to the concept of inertia. Vega, the tendency to move in a straight line, was thought to be opposed by contact with objects including atmosphere, a parallel to the ideas of friction and air resistance. It was correctly summarised that the different kinds of motion (translational, rotational and vibrational) of an extended body arise from only the translational motion of its constituent particles. A falling leaf in the wind may have downward motion as a whole (patan) and also rotational and vibrational motion (bhraman, spandan), but each particle of the leaf at an instant only has a definite (small) displacement. There was considerable focus in Indian thought on measurement of motion and units of length and time. It was known that the position of a particle in space can be indicated by distance measured along three axes. Bhaskara (1150 A.D.) had introduced the concept of ‘instantaneous motion’ (*tatkaliki gati*), which anticipated the modern notion of instantaneous velocity using Differential Calculus. The difference between a wave and a current (of water) was clearly understood; a current is a motion of particles of water under gravity and fluidity while a wave results from the transmission of vibrations of water particles.
 
 To summarise, if the net external force is zero, a body at rest continues to remain at rest and a body in motion continues to move with a uniform velocity. This property of the body is called inertia. Inertia means ‘**resistance to change**’. A body does not change its state of rest or uniform motion, unless an external force compels it to change that state.
 
@@ -83,13 +88,19 @@ The state of rest or uniform linear motion both imply zero acceleration. The fir
 
 Two kinds of situations are encountered in the application of this law in practice. In some examples, we know that the net external force on the object is zero. In that case we can conclude that the acceleration of the object is zero. For example, a spaceship out in interstellar space, far from all other objects and with all its rockets turned off, has no net external force acting on it. Its acceleration, according to the first law, must be zero. If it is in motion, it must continue to move with a uniform velocity.
 
-***Galileo Galilei (1564 - 1642)*** Galileo Galilei, born in Pisa, Italy in 1564 was a key figure in the scientific revolution in Europe about four centuries ago. Galileo proposed the concept of acceleration. From experiments on motion of bodies on inclined planes or falling freely, he contradicted the Aristotelian notion that a force was required to keep a body in motion, and that heavier bodies fall faster than lighter bodies under gravity. He thus arrived at the law of inertia that was the starting point of the subsequent epochal work of Isaac Newton. Galileo’s discoveries in astronomy were equally revolutionary. In 1609, he designed his own telescope (invented earlier in Holland) and used it to make a number of startling observations : mountains and depressions on the surface of the moon; dark spots on the sun; the moons of Jupiter and the phases of Venus. He concluded that the Milky Way derived its luminosity because of a large number of stars not visible to the naked eye. In his masterpiece of scientific reasoning : Dialogue on the Two Chief World Systems, Galileo advocated the heliocentric theory of the solar system proposed by Copernicus, which eventually got universal acceptance. With Galileo came a turning point in the very method of scientific inquiry. Science was no longer merely observations of nature and inferences from them. Science meant devising and doing experiments to verify or refute theories. Science meant measurement of quantities and a search for mathematical relations between them. Not undeservedly, many regard Galileo as the father of modern science.
+### Galileo Galilei (1564 - 1642)
+
+Galileo Galilei, born in Pisa, Italy in 1564 was a key figure in the scientific revolution in Europe about four centuries ago. Galileo proposed the concept of acceleration. From experiments on motion of bodies on inclined planes or falling freely, he contradicted the Aristotelian notion that a force was required to keep a body in motion, and that heavier bodies fall faster than lighter bodies under gravity. He thus arrived at the law of inertia that was the starting point of the subsequent epochal work of Isaac Newton.
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p092_fig01_02112026.png)
+
+Galileo’s discoveries in astronomy were equally revolutionary. In 1609, he designed his own telescope (invented earlier in Holland) and used it to make a number of startling observations : mountains and depressions on the surface of the moon; dark spots on the sun; the moons of Jupiter and the phases of Venus. He concluded that the Milky Way derived its luminosity because of a large number of stars not visible to the naked eye. In his masterpiece of scientific reasoning : Dialogue on the Two Chief World Systems, Galileo advocated the heliocentric theory of the solar system proposed by Copernicus, which eventually got universal acceptance.
+
+With Galileo came a turning point in the very method of scientific inquiry. Science was no longer merely observations of nature and inferences from them. Science meant devising and doing experiments to verify or refute theories. Science meant measurement of quantities and a search for mathematical relations between them. Not undeservedly, many regard Galileo as the father of modern science.
 
 More often, however, we do not know all the forces to begin with. In that case, if we know that an object is unaccelerated (i.e. it is either at rest or in uniform linear motion), we can infer from the first law that the net external force on the object must be zero. Gravity is everywhere. For terrestrial phenomena, in particular, every object experiences gravitational force due to the earth. Also objects in motion generally experience friction, viscous drag, etc. If then, on earth, an object is at rest or in uniform linear motion, it is not because there are no forces acting on it, but because the various external forces cancel out i.e. add up to zero net external force.
 
 Consider a book at rest on a horizontal surface Fig. (5.2(a)). It is subject to two external forces : the force due to gravity (i.e. its weight *W*) acting downward and the upward force on the book by the table, the normal force *R* . *R* is a self-adjusting force. This is an example of the kind of situation mentioned above. The forces are not quite known fully but the state of motion is known. We observe the book to be at rest. Therefore, we conclude from the first law that the magnitude of *R* equals that of *W*. A statement often encountered is : “Since *W* = *R*, forces cancel and, therefore, the book is at rest”. This is incorrect reasoning. The correct statement is : “Since the book is observed to be at rest, the net external force on it must be zero, according to the first law. This implies that the normal force *R* must be equal and opposite to the weight *W* ”.
-
-![](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p092_fig01_02112026.png)
 
 ![Fig. 5.2 (a) a book at rest on the table, and (b) a car moving with uniform velocity. The net force is zero in each case.](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p092_fig02_02112026.png)
 
@@ -126,7 +137,7 @@ Momentum is clearly a vector quantity. The following common experiences indicate
 
 this hurts. The conclusion is clear: force not only depends on the change in momentum, but also on how fast the change is brought about. The same change in momentum brought about in a shorter time needs a greater applied force. In short, the greater the rate of change of momentum, the greater is the force.
 
-![Fig. 5.3 Force not only depends on the change in momentum but also on how fast the change is brought about. A seasoned cricketer draws in his hands during a catch, allowing greater time for the ball to stop and hence requires a smaller force.](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p094_fig01_02112026.png)
+![Fig. 5.3 Force not only depends on the change in momentum but also on how fast the change is brought about. A seasoned cricketer draws in his hands during a catch, allowing greater time for the ball to stop and hence requires a smaller force.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch05/p094_fig02-feca72f6_07122026_dbaeaffa.png)
 
 ***Fig. 5.3*** *Force not only depends on the change in momentum but also on how fast the change is brought about. A seasoned cricketer draws in his hands during a catch, allowing greater time for the ball to stop and hence requires a smaller force*.
 
@@ -134,7 +145,7 @@ this hurts. The conclusion is clear: force not only depends on the change in mom
 - In the preceding observations, the vector character of momentum has not been evident. In the examples so far, momentum and change in momentum both have the same direction. But this is not always the case. Suppose a stone is rotated with uniform speed in a horizontal plane by means of a string, the magnitude of momentum is fixed, but its direction changes (Fig. 5.4). A force is needed to cause this change in momentum vector.
 - This force is provided by our hand through the string. Experience suggests that our hand needs to exert a greater force if the stone is rotated at greater speed or in a circle of smaller radius, or both. This corresponds to greater acceleration or equivalently a greater rate of change in momentum vector. This suggests that the greater the rate of change in momentum vector the greater is the force applied.
 
-![Fig. 5.4 Force is necessary for changing the direction of momentum, even if its magnitude is constant. We can feel this while rotating a stone in a horizontal circle with uniform speed by means of a string.](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch05/p094_fig02-e0819d04_14112026.png)
+![Fig. 5.4 Force is necessary for changing the direction of momentum, even if its magnitude is constant. We can feel this while rotating a stone in a horizontal circle with uniform speed by means of a string.](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p094_fig03_02112026.png)
 
 ***Fig. 5.4*** *Force is necessary for changing the direction of momentum, even if its magnitude is constant. We can feel this while rotating a stone in a horizontal circle with uniform speed by means of a string*.
 
@@ -148,7 +159,9 @@ $$
 \mathbf{F} \propto \frac{\Delta \mathbf{p}}{\Delta t} \quad \text{or} \quad \mathbf{F} = k \, \frac{\Delta \mathbf{p}}{\Delta t}
 $$
 
-where *k* is a constant of proportionality. Taking the limit ∆*t* → 0, the term ∆**p**/∆*t* becomes the derivative or differential co-efficient of **p** with respect to t, denoted by dp/dt. Thus
+where *k* is a constant of proportionality. Taking the limit ∆*t* → 0, the term ∆**p**/∆*t* becomes the derivative or differential co-efficient of **p** with respect to *t*, denoted by dp/dt. Thus
+
+d*t*
 
 $$
 \mathbf{F} = k \frac{\mathrm{d}\mathbf{p}}{\mathrm{d}t} \tag{5.2}
@@ -261,6 +274,8 @@ Newton’s wording of the third law is so crisp and beautiful that it has become
    comes before reaction i.e action is the cause and reaction the effect. There is no cause-effect relation implied in the third law. The force on ***A*** **by** ***B*** **and the force on** ***B*** **by** ***A*** **act at the same instant**. By the same reasoning, any one of them may be called action and the other reaction.
 3. Action and reaction forces act on different bodies, not on the same body. Consider a pair of bodies *A* and *B*. According to the third law,
 
+***Isaac Newton (1642 – 1727)***
+
 $$
 \mathbf{F}_{AB} = -\mathbf{F}_{BA} \\ (\text{force on } A \text{ by } B) = -(\text{force on } B \text{ by } A) \tag{5.8}
 $$
@@ -271,7 +286,7 @@ However, if you are considering the system of two bodies as a whole, **F**_AB an
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p097_fig01_02112026.png)
 
-Isaac Newton (1642 – 1727) Isaac Newton was born in Woolsthorpe, England in 1642, the year Galileo died. His extraordinary mathematical ability and mechanical aptitude remained hidden from others in his school life. In 1662, he went to Cambridge for undergraduate studies. A plague epidemic in 1665 forced the university town to close and Newton had to return to his mother’s farm. There in two years of solitude, his dormant creativity blossomed in a deluge of fundamental discoveries in mathematics and physics : binomial theorem for negative and fractional exponents, the beginning of calculus, the inverse square law of gravitation, the spectrum of white light, and so on. Returning to Cambridge, he pursued his investigations in optics and devised a reflecting telescope.
+Isaac Newton was born in Woolsthorpe, England in 1642, the year Galileo died. His extraordinary mathematical ability and mechanical aptitude remained hidden from others in his school life. In 1662, he went to Cambridge for undergraduate studies. A plague epidemic in 1665 forced the university town to close and Newton had to return to his mother’s farm. There in two years of solitude, his dormant creativity blossomed in a deluge of fundamental discoveries in mathematics and physics : binomial theorem for negative and fractional exponents, the beginning of calculus, the inverse square law of gravitation, the spectrum of white light, and so on. Returning to Cambridge, he pursued his investigations in optics and devised a reflecting telescope.
 
 In 1684, encouraged by his friend Edmund Halley, Newton embarked on writing what was to be one of the greatest scientific works ever published : The Principia Mathematica. In it, he enunciated the three laws of motion and the universal law of gravitation, which explained all the three Kepler’s laws of planetary motion. The book was packed with a host of path-breaking achievements : basic principles of fluid mechanics, mathematics of wave motion, calculation of masses of the earth, the sun and other planets, explanation of the precession of equinoxes, theory of tides, etc. In 1704, Newton brought out another masterpiece Opticks that summarized his work on light and colour.
 
@@ -279,7 +294,7 @@ The scientific revolution triggered by Copernicus and steered vigorously ahead b
 
 ***Example 5.5*** Two identical billiard balls strike a rigid wall with the same speed but at different angles, and get reflected without any change in speed, as shown in Fig. 5.6. What is (i) the direction of the force on the wall due to each ball? (ii) the ratio of the magnitudes of impulses imparted to the balls by the wall ?
 
-![Fig. 5.6](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p098_fig01_02112026.png)
+![Fig. 5.6](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch05/p098_fig01-922ccdb3_07122026_308777d8.png)
 
 ***Fig. 5.6***
 
@@ -305,7 +320,7 @@ $$
 \left(p_x\right)_{initial} = m\,u\cos 30^\circ, \; \left(p_y\right)_{initial} = -\,m\,u\sin 30^\circ \\ \left(p_x\right)_{final} = -\,m\,u\cos 30^\circ, \; \left(p_y\right)_{final} = -\,m\,u\sin 30^\circ
 $$
 
-Note, while $p*<sub>x</sub>*$ changes sign after collision, $p*<sub>y</sub>*$ does not. Therefore,
+Note, while $p_x$ changes sign after collision, $p_y$ does not. Therefore,
 
 *x*-component of impulse = –2 *m u* cos 30° *y*-component of impulse = 0
 
@@ -319,7 +334,7 @@ $$
 
 ## 5.7 CONSERVATION OF MOMENTUM
 
-The second and third laws of motion lead to an important consequence: the law of conservation of momentum. Take a familiar example. A bullet is fired from a gun. If the force on the bullet by the gun is **F**, the force on the gun by the bullet is – **F**, according to the third law. The two forces act for a common interval of time ∆*t*. According to the second law, **F** ∆*t* is the change in momentum of the bullet and – **F** ∆*t* is the change in momentum of the gun. Since initially, both are at rest, the change in momentum equals the final momentum for each. Thus if $p*<sub>b</sub>*$ is the momentum of the bullet after firing and $p*<sub>g</sub>*$ is the recoil momentum of the gun, $p*<sub>g</sub>*$ = – $p*<sub>b</sub>*$ *i.e*. $p*<sub>b</sub>*$ + $p*<sub>g</sub>*$ = 0. That is, the total momentum of the (bullet + gun) system is conserved.
+The second and third laws of motion lead to an important consequence: the law of conservation of momentum. Take a familiar example. A bullet is fired from a gun. If the force on the bullet by the gun is **F**, the force on the gun by the bullet is – **F**, according to the third law. The two forces act for a common interval of time ∆*t*. According to the second law, **F** ∆*t* is the change in momentum of the bullet and – **F** ∆*t* is the change in momentum of the gun. Since initially, both are at rest, the change in momentum equals the final momentum for each. Thus if $p_b$ is the momentum of the bullet after firing and $p_g$ is the recoil momentum of the gun, $p_g$ = – $p_b$ *i.e*. $p_b$ + $p_g$ = 0. That is, the total momentum of the (bullet + gun) system is conserved.
 
 Thus in an isolated system (i.e. a system with no external force), mutual forces between pairs of particles in the system can cause momentum change in individual particles, but since the mutual forces for each pair are equal and opposite, the momentum changes cancel in pairs and the total momentum remains unchanged. This fact is known as the **law of conservation of momentum** :
 
@@ -395,11 +410,11 @@ $$
 T_1 \cos \theta = T_2 = 60 \text{ N} \\ T_1 \sin \theta = 50 \text{ N}
 $$
 
+which gives that
+
 $$
 \tan\theta = \frac{5}{6} \text{ or } \theta = \tan^{-1}\left(\frac{5}{6}\right) = 40^{\circ}
 $$
-
-which gives that
 
 Note the answer does not depend on the length of the rope (assumed massless) nor on the point at which the horizontal force is applied.
 
@@ -411,17 +426,17 @@ All the other forces common in mechanics are contact forces.***** As the name su
 
 Two other common forces are tension in a string and the force due to spring. When a spring is compressed or extended by an external force, a restoring force is generated. This force is usually proportional to the compression or elongation (for small displacements). The spring force *F* is written as *F = – k x* where *x* is the displacement and *k* is the force constant. The negative sign denotes that the force is opposite to the displacement from the unstretched state. For an inextensible string, the force constant is very high. The restoring force in a string is called tension. It is customary to use a constant tension *T* throughout the string. This assumption is true for a string of negligible mass.
 
-In Chapter 1, we learnt that there are four fundamental forces in nature. Of these, the weak and strong forces appear in domains that do not concern us here. Only the gravitational and electrical forces are relevant in the context of mechanics. The different contact forces of mechanics mentioned above fundamentally arise from electrical forces. This may seem surprising
+In Chapter 1, we learnt that there are four fundamental forces in nature. Of these, the weak and strong forces appear in domains that do not concern us here. Only the gravitational and electrical forces are relevant in the context of mechanics. The different contact forces of mechanics mentioned above fundamentally arise from electrical forces. This may seem surprising since we are talking of uncharged and non-magnetic bodies in mechanics. At the microscopic level, all bodies are made of charged constituents (nuclei and electrons) and the various contact forces arising due to elasticity of bodies, molecular collisions and impacts, etc. can ultimately be traced to the electrical forces between the charged constituents of different bodies. The detailed microscopic origin of these forces is, however, complex and not useful for handling problems in mechanics at the macroscopic scale. This is why they are treated as different types of forces with their characteristic properties determined empirically.
 
 ![Fig. 5.9 Some examples of contact forces in mechanics.](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p100_fig01_02112026.png)
 
 ***Fig. 5.9*** *Some examples of contact forces in mechanics*.
 
-**\*** *We are not considering, for simplicity, charged and magnetic bodies. For these, besides gravity, there are electrical and magnetic non-contact forces*. since we are talking of uncharged and non-magnetic bodies in mechanics. At the microscopic level, all bodies are made of charged constituents (nuclei and electrons) and the various contact forces arising due to elasticity of bodies, molecular collisions and impacts, etc. can ultimately be traced to the electrical forces between the charged constituents of different bodies. The detailed microscopic origin of these forces is, however, complex and not useful for handling problems in mechanics at the macroscopic scale. This is why they are treated as different types of forces with their characteristic properties determined empirically.
+**\*** *We are not considering, for simplicity, charged and magnetic bodies. For these, besides gravity, there are electrical and magnetic non-contact forces*.
 
 ### 5.9.1 Friction
 
-Let us return to the example of a body of mass *m* at rest on a horizontal table. The force of gravity (*mg*) is cancelled by the normal reaction force (*N*) of the table. Now suppose a force *F* is applied horizontally to the body. We know from experience that a small applied force may not be enough to move the body. But if the applied force *F* were the only external force on the body, it must move with acceleration *F/m*, however small. Clearly, the body remains at rest because some other force comes into play in the horizontal direction and opposes the applied force *F*, resulting in zero net force on the body. This force fₛ parallel to the surface o*f* the body in contact with the table is known as frictional force, or simply friction (Fig. 5.10(a)). The subscript stands for **static friction** to distinguish it from kinetic friction fₖ that we consider later (Fig. 5.10(b)). Note that static friction does not exist by itself. When there is no applied force, there is no static friction. It comes into play the moment there is an applied force. As the applied force *F* increases, fₛ also increases, remaining equal and opposite to the applied force (up to a certain limit), keeping the body at rest. Hence, it is called static friction. Static friction opposes impending motion. The term impending motion means motion that would take place (but does not actually take place) under the applied force, i*f* friction were absent.
+Let us return to the example of a body of mass *m* at rest on a horizontal table. The force of gravity (*mg*) is cancelled by the normal reaction force (*N*) of the table. Now suppose a force *F* is applied horizontally to the body. We know from experience that a small applied force may not be enough to move the body. But if the applied force *F* were the only external force on the body, it must move with acceleration *F/m*, however small. Clearly, the body remains at rest because some other force comes into play in the horizontal direction and opposes the applied force *F*, resulting in zero net force on the body. This force fₛ parallel to the surface of the body in contact with the table is known as frictional force, or simply friction (Fig. 5.10(a)). The subscript stands for **static friction** to distinguish it from kinetic friction fₖ that we consider later (Fig. 5.10(b)). Note that static friction does not exist by itself. When there is no applied force, there is no static friction. It comes into play the moment there is an applied force. As the applied force *F* increases, fₛ also increases, remaining equal and opposite to the applied force (up to a certain limit), keeping the body at rest. Hence, it is called **static friction**. Static friction opposes **impending motion**. The term impending motion means motion that would take place (but does not actually take place) under the applied force, if friction were absent.
 
 ![Fig. 5.10 Static and sliding friction: (a) Impending motion of the body is opposed by static friction. When external force exceeds the maximum limit of static friction, the body begins to move. (b) Once the body is in motion, it is subject to sliding or kinetic friction which opposes relative motion between the two surfaces in contact. Kinetic friction is usually less than the maximum value of static friction.](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p101_fig01_02112026.png)
 
@@ -439,17 +454,17 @@ $$
 f_s \leq \mu_s N \tag{5.14}
 $$
 
-If the applied force *F* exceed*<sub>s</sub>* (fₛ)ₘₐₓ the body begins to slide on the surface. It is found experimentally that when relative motion has started, the frictional force decreases from the static maximum value (fₛ)ₘₐₓ. Frictional force that opposes relative motion between surfaces in contact is called kinetic or sliding friction and is denoted by fₖ . Kinetic friction, like static friction, is found to be independent o**f** the area of contact. Further, it is nearly independent of the velocity. It satisfies a law similar to that for static friction:
+If the applied force *F* exceeds (fₛ)ₘₐₓ the body begins to slide on the surface. It is found experimentally that when relative motion has started, the frictional force decreases from the static maximum value (fₛ)ₘₐₓ. Frictional force that opposes relative motion between surfaces in contact is called kinetic or sliding friction and is denoted by fₖ . Kinetic friction, like static friction, is found to be independent of the area of contact. Further, it is nearly independent of the velocity. It satisfies a law similar to that for static friction:
 
 $$
 \mathbf{f}_{\mathrm{k}} = \mu_{k} \mathbf{N} \tag{5.15}
 $$
 
-where μₖ, the coefficient of kinetic friction, depends only on the surfaces in contact. As mentioned above, experiments show that μₖ is less than μₛ. When relative motion has begun, the acceleration of the body according to the second law is ( *F – f*ₖ )*/m*. For a body moving with constant velocity, *F = f*ₖ. I*f* the applied force on the body is removed, its acceleration is – fₖ */m* and it eventually comes to a stop.
+where μₖ, the coefficient of kinetic friction, depends only on the surfaces in contact. As mentioned above, experiments show that μₖ is less than μₛ. When relative motion has begun, the acceleration of the body according to the second law is ( *F – f*ₖ )*/m*. For a body moving with constant velocity, *F = f*ₖ. If the applied force on the body is removed, its acceleration is – fₖ */m* and it eventually comes to a stop.
 
 The laws of friction given above do not have the status of fundamental laws like those for gravitational, electric and magnetic forces. They are empirical relations that are only approximately true. Yet they are very useful in practical calculations in mechanics.
 
-Thus, when two bodies are in contact, each experiences a contact force by the other. Friction, by definition, is the component of the contact force parallel to the surfaces in contact, which opposes impending or actual relative motion between the two surfaces. Note that it is not motion, but **relative motion** that the frictional force opposes. Consider a box lying in the compartment o*f* a train that is accelerating. If the box is stationary relative to the train, it is in fact accelerating along with the train. What forces cause the acceleration of the box? Clearly, the only conceivable force in the horizontal direction is the force of friction. If there were no friction, the floor of the train would slip by and the box would remain at its initial position due to inertia (and hit the back side of the train). This impending relative motion is opposed by the static friction fₛ. Static friction provides the same acceleration to the box as that of the train, keeping it stationary relative to the train.
+Thus, when two bodies are in contact, each experiences a contact force by the other. Friction, by definition, is the component of the contact force parallel to the surfaces in contact, which opposes impending or actual relative motion between the two surfaces. Note that it is not motion, but **relative motion** that the frictional force opposes. Consider a box lying in the compartment of a train that is accelerating. If the box is stationary relative to the train, it is in fact accelerating along with the train. What forces cause the acceleration of the box? Clearly, the only conceivable force in the horizontal direction is the force of friction. If there were no friction, the floor of the train would slip by and the box would remain at its initial position due to inertia (and hit the back side of the train). This impending relative motion is opposed by the static friction fₛ. Static friction provides the same acceleration to the box as that of the train, keeping it stationary relative to the train.
 
 ***Example 5.7*** Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the co-efficient of static friction between the box and the train’s floor is 0.15.
 
@@ -465,13 +480,15 @@ $$
 
 ***Fig. 5.11***
 
-***Answer*** The forces acting on a block of mass *m* at rest on an inclined plane are (i) the weight mg acting vertically downwards (ii) the normal force *N* o*f* the plane on the block, and (iii) the static frictional force fₛ opposing the impending motion. In equilibrium, the resultant of these forces must be zero. Resolving the weight *mg* along the two directions shown, we have
+***Answer*** The forces acting on a block of mass *m* at rest on an inclined plane are (i) the weight mg acting vertically downwards (ii) the normal force *N* of the plane on the block, and (iii) the static frictional force fₛ opposing the impending motion. In equilibrium, the resultant of these forces must be zero. Resolving the weight *mg* along the two directions shown, we have
 
 $$
 m g \sin \theta = f_s \quad , \quad m g \cos \theta = N
 $$
 
-As θ increases, the sel*f*-adjusting frictional force fₛ increases until at θ *=* θₘₐₓ, fₛ achieves its maximum value,
+As θ increases, the self-adjusting frictional force fₛ increases until at θ *=* θₘₐₓ, fₛ achieves its maximum value,
+
+maximum value, (
 
 $$
 \left( f_{s} \right)_{\max} = \mu_{s} N.
@@ -491,7 +508,7 @@ $$
 
 ***Example 5.9*** What is the acceleration of the block and trolley system shown in a Fig. 5.12(a), if the coefficient of kinetic friction between the trolley and the surface is 0.04? What is the tension in the string? (Take g = 10 m s⁻²). Neglect the mass of the string.
 
-![Fig. 5.12](https://d30lmobgrc5gb8.cloudfront.net/general/02112026/ncert/2022-23/PHY11O/ch05/p102_fig01_02112026.png)
+![Fig. 5.12](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch05/p102_fig01-488db288_07122026_fed0fb1f.png)
 
 ***Fig. 5.12***
 
@@ -501,7 +518,7 @@ $$
 30 - T = 3a
 $$
 
-Apply the second law to motion o*f* the trolley (Fig. 5.12(c)),
+Apply the second law to motion of the trolley (Fig. 5.12(c)),
 
 $$
 \begin{aligned} T - f_{k} &= 20\, a. \\ \text{Now} \quad f_{k} &= \mu_{k} N, \\ \text{Here} \quad \mu_{k} &= 0.04, \\ N &= 20 \text{ x } 10 \\ &= 200 \text{ N}. \end{aligned}
@@ -513,9 +530,7 @@ $$
 T - 0.04 \text{ x } 200 = 20\,a \text{ Or } T - 8 = 20a.
 $$
 
-$$
-\text{These equations give } a = \frac{22}{23} \text{ m s}^{-2} = 0.96 \text{ m s}^{-2} \text{ and } T = 27.1 \text{ N.}
-$$
+These equations give $\displaystyle a = \frac{22}{23}$ m s$^{-2} = 0.96$ m s$^{-2}$ and $T = 27.1$ N.
 
 #### Rolling friction
 
@@ -559,7 +574,7 @@ The circular motion of a car on a flat and banked road give interesting applicat
 
 Three forces act on the car (Fig. 5.14(a):
 
-![Fig. 5.14 Circular motion of a car on (a) a level road, (b) a banked road.](https://d30lmobgrc5gb8.cloudfront.net/general/12112026/ncert/2022-23/PHY11O/ch05/p104_fig01-868a410e_12112026.png)
+![Fig. 5.14 Circular motion of a car on (a) a level road, (b) a banked road.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch05/p104_fig01-101735db_07122026_a798878c.png)
 
 ***Fig. 5.14*** *Circular motion of a car on (a) a level road, (b) a banked road*.
 
@@ -647,6 +662,8 @@ $$
 v_O = (R g \tan \theta)^{1/2}
 $$
 
+Here *R* = 300 m, θ *=* 15°, *g =* 9.8 m s<sup>-2</sup>; we
+
 Here *R* = 300 m, θ *=* 15°, *g =* 9.8 m s⁻²; we have
 
 $$
@@ -677,7 +694,7 @@ The following example illustrates the above procedure :
 
 ***Fig. 5.15***
 
-### Answer
+### *Answer*
 
 (a) The block is at rest on the floor. Its free-body diagram shows two forces on the block, the force of gravitational attraction by the earth equal to 2 × 10 = 20 N; and the normal force *R* of the floor on the block. By the First Law, the net force on the block must be zero i.e., *R* = 20 N. Using third law the action of the block (i.e. the force exerted on the floor by the block) is equal to 20 N and directed vertically downwards.
 
@@ -718,7 +735,7 @@ $$
 \mathbf{F} = \frac{\mathrm{d}\mathbf{p}}{\mathrm{d}t} = m\mathbf{a}
 $$
 
-The SI unit of force is newton : 1 N *=* 1 kg m s⁻². (a) The second law is consistent with the First Law (**F** *=* 0 implies **a** *=* 0) (b) It is a vector equation (c) It is applicable to a particle, and also to a body or a system of particles, provided **F** is the total external force on the system and **a** is the acceleration of the system as a whole. (d) **F** at a point at a certain instant determines **a** at the same point at that instant. That is the Second Law is a local law; **a** at an instant does not depend on the history of motion. 5. Impulse is the product of force and time which equals change in momentum. The notion of impulse is useful when a large force acts for a short time to produce a measurable change in momentum. Since the time of action of the force is very short, one can assume that there is no appreciable change in the position of the body during the action of the impulsive force. 6. Newton’s third law of motion: *To every action, there is always an equal and opposite reaction* In simple terms, the law can be stated thus : *Forces in nature always occur between pairs of bodies. Force on a body A by body B is equal and opposite to the force on the body B by A*. Action and reaction forces are simultaneous forces. There is no cause-effect relation between action and reaction. Any of the two mutual forces can be called action and the other reaction. Action and reaction act on different bodies and so they cannot be cancelled out. The internal action and reaction forces between different parts of a body do, however, sum to zero. 7. *Law of Conservation of Momentum* The total momentum of an isolated system of particles is conserved. The law follows from the second and third law of motion. 8. *Friction* Frictional force opposes (impending or actual) relative motion between two surfaces in contact. It is the component o*f* the contact force along the common tangent to the surface in contact. Static friction fₛ opposes impending relative motion; kinetic friction fₖ opposes actual relative motion. They are independent o*f* the area of contact and satisfy the following approximate laws :
+The SI unit of force is newton : 1 N *=* 1 kg m s⁻². (a) The second law is consistent with the First Law (**F** *=* 0 implies **a** *=* 0) (b) It is a vector equation (c) It is applicable to a particle, and also to a body or a system of particles, provided **F** is the total external force on the system and **a** is the acceleration of the system as a whole. (d) **F** at a point at a certain instant determines **a** at the same point at that instant. That is the Second Law is a local law; **a** at an instant does not depend on the history of motion. 5. Impulse is the product of force and time which equals change in momentum. The notion of impulse is useful when a large force acts for a short time to produce a measurable change in momentum. Since the time of action of the force is very short, one can assume that there is no appreciable change in the position of the body during the action of the impulsive force. 6. Newton’s third law of motion: *To every action, there is always an equal and opposite reaction* In simple terms, the law can be stated thus : *Forces in nature always occur between pairs of bodies. Force on a body A by body B is equal and opposite to the force on the body B by A*. Action and reaction forces are simultaneous forces. There is no cause-effect relation between action and reaction. Any of the two mutual forces can be called action and the other reaction. Action and reaction act on different bodies and so they cannot be cancelled out. The internal action and reaction forces between different parts of a body do, however, sum to zero. 7. *Law of Conservation of Momentum* The total momentum of an isolated system of particles is conserved. The law follows from the second and third law of motion. 8. *Friction* Frictional force opposes (impending or actual) relative motion between two surfaces in contact. It is the component of the contact force along the common tangent to the surface in contact. Static friction fₛ opposes impending relative motion; kinetic friction fₖ opposes actual relative motion. They are independent of the area of contact and satisfy the following approximate laws :
 
 $$
 f_{s} \leq \left( f_{s} \right)_{\mathrm{max}} = \mu_{s} R \\ f_{k} = \mu_{k} R
@@ -734,10 +751,15 @@ $$
 | Static friction | fₛ | N | [MLT⁻²] | fₛ ≤ μₛ N |
 | Kinetic friction | fₖ | N | [MLT⁻²] | fₖ = μₖ N |
 
-**POINTS TO PONDER** 1. Force is not always in the direction of motion. Depending on the situation, **F** may be along **v**, opposite to **v**, normal to **v** or may make some other angle with **v**. In every case, it is parallel to acceleration. 2. If **v** = 0 at an instant, i.e. if a body is momentarily at rest, it does not mean that force or acceleration are necessarily zero at that instant. For example, when a ball thrown upward reaches its maximum height, **v** = 0 but the force continues to be its weight *mg* and the acceleration is not zero but *g*. 3. Force on a body at a given time is determined by the situation at the location of the body at that time. Force is not ‘carried’ by the body from its earlier history of motion. The moment after a stone is released out of an accelerated train, there is no horizontal force (or acceleration) on the stone, if the effects of the surrounding air are neglected. The stone then has only the vertical force of gravity. 4. In the second law of motion **F** *= m* **a, F** stands for the net force due to all material agencies external to the body. **a** is the effect of the force. *m***a** should not be regarded as yet another force, besides **F**.
+### POINTS TO PONDER
+
+1. Force is not always in the direction of motion. Depending on the situation, **F** may be along **v**, opposite to **v**, normal to **v** or may make some other angle with **v**. In every case, it is parallel to acceleration.
+2. If **v** = 0 at an instant, i.e. if a body is momentarily at rest, it does not mean that force or acceleration are necessarily zero at that instant. For example, when a ball thrown upward reaches its maximum height, **v** = 0 but the force continues to be its weight *mg* and the acceleration is not zero but *g*.
+3. Force on a body at a given time is determined by the situation at the location of the body at that time. Force is not ‘carried’ by the body from its earlier history of motion. The moment after a stone is released out of an accelerated train, there is no horizontal force (or acceleration) on the stone, if the effects of the surrounding air are neglected. The stone then has only the vertical force of gravity.
+4. In the second law of motion **F** *= m* **a, F** stands for the net force due to all material agencies external to the body. **a** is the effect of the force. *m***a** should not be regarded as yet another force, besides **F**.
 
 5. The centripetal force should not be regarded as yet another kind of force. It is simply a name given to the force that provides inward radial acceleration to a body in circular motion. We should always look for some material force like tension, gravitational force, electrical force, friction, etc as the centripetal force in any circular motion.
-6. Static friction is a self-adjusting force up to its limit µₛ *N (f*ₛ ≤ µₛ N). Do not put fₛ= µₛ N without being sure that the maximum value o*f* static friction is coming into play.
+6. Static friction is a self-adjusting force up to its limit µₛ *N (f*ₛ ≤ µₛ *N*). Do not put fₛ= µₛ N without being sure that the maximum value of static friction is coming into play.
 7. The familiar equation *mg = R* for a body on a table is true only if the body is in equilibrium. The two forces *mg* and *R* can be different (e.g. a body in an accelerated lift). The equality of *mg* and *R* has no connection with the third law.
 8. The terms ‘action’ and ‘reaction’ in the third Law of Motion simply stand for simultaneous mutual forces between a pair of bodies. Unlike their meaning in ordinary language, action does not precede or cause reaction. Action and reaction act on different bodies.
 9. The different terms like ‘friction’, ‘normal reaction’ ‘tension’, ‘air resistance’, ‘viscous drag’, ‘thrust’, ‘buoyancy’, ‘weight’, ‘centripetal force’ all stand for ‘force’ in different contexts. For clarity, every force and its equivalent terms encountered in mechanics should be reduced to the phrase ‘force on *A* by *B*’.
@@ -779,13 +801,9 @@ $$
 
 **5.4** One end of a string of length l is connected to a particle of mass m and the other to a small peg on a smooth horizontal table. If the particle moves in a circle with speed v the net force on the particle (directed towards the centre) is :
 
-   (i) T,
+   (i) T,  (ii) T − mv²/l,  (iii) T + mv²/l,  (iv) 0
 
-   (ii) T − mv²/l,
-
-   (iii) T + mv²/l,
-
-   (iv) 0 T is the tension in the string. [Choose the correct alternative].
+   *T* is the tension in the string. [Choose the correct alternative].
 
 **5.5** A constant retarding force of 50 N is applied to a body of mass 20 kg moving initially with a speed of 15 m s⁻¹. How long does the body take to stop ?
 

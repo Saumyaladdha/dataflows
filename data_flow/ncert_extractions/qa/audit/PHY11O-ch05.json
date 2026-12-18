@@ -1,0 +1,92 @@
+{
+ "chapter_id": "PHY11O-ch05",
+ "pages": 25,
+ "book_pages": 25,
+ "counts": {
+  "missing_words": 1,
+  "extra": 2,
+  "line_end": 3,
+  "missing": 4,
+  "size": 1
+ },
+ "by_page": {
+  "p01": {
+   "missing_words": [
+    "aws"
+   ],
+   "extra": [
+    "five"
+   ]
+  },
+  "p06": {
+   "line_end": [
+    {
+     "book": "the limit ∆ t → 0,  the term",
+     "render": "derivative or differential co-efficient of p with",
+     "y": 648
+    }
+   ],
+   "missing": [
+    {
+     "book": "respect to t , denoted by d p .  Thus",
+     "y": 682
+    }
+   ]
+  },
+  "p08": {
+   "missing": [
+    {
+     "book": "the force acting on the particle.",
+     "y": 222
+    }
+   ]
+  },
+  "p11": {
+   "line_end": [
+    {
+     "book": "= − F by the third law,",
+     "render": "Since F ​ = − F ​ by the third law, | AB BA",
+     "y": 277
+    }
+   ],
+   "missing": [
+    {
+     "book": "Equation (5.11) implies that",
+     "y": 339
+    }
+   ]
+  },
+  "p14": {
+   "line_end": [
+    {
+     "book": "f s increases until at θ = θ max , f s achieves its",
+     "render": "increases until at θ = θ max , f s achieves its maximum value,",
+     "y": 201
+    }
+   ]
+  },
+  "p16": {
+   "extra": [
+    "around"
+   ]
+  },
+  "p17": {
+   "size": [
+    {
+     "book": "mg sin θ + µ cos θ ) mv max",
+     "book_pt": 10.1,
+     "render_pt": 11.5,
+     "y": 159
+    }
+   ]
+  },
+  "p22": {
+   "missing": [
+    {
+     "book": "T is the tension in the string. [Choose the correct alternative].",
+     "y": 159
+    }
+   ]
+  }
+ }
+}

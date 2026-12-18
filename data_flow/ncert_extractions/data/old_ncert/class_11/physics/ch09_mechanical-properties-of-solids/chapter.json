@@ -104,10 +104,13 @@
      "items": [
       {
        "num": "9.1",
-       "title": "Introduction"
+       "title": "Introduction",
+       "lines": [
+        "Introduction"
+       ]
       }
      ],
-     "indent_pt": null,
+     "indent_pt": 24.7,
      "style": {
       "font": "Bookman-Light",
       "size": 9.0,
@@ -129,10 +132,13 @@
      "items": [
       {
        "num": "9.2",
-       "title": "Elastic behaviour of solids"
+       "title": "Elastic behaviour of solids",
+       "lines": [
+        "Elastic behaviour of solids"
+       ]
       }
      ],
-     "indent_pt": null,
+     "indent_pt": 24.7,
      "style": {
       "font": "Bookman-Light",
       "size": 9.0,
@@ -154,10 +160,13 @@
      "items": [
       {
        "num": "9.3",
-       "title": "Stress and strain"
+       "title": "Stress and strain",
+       "lines": [
+        "Stress and strain"
+       ]
       }
      ],
-     "indent_pt": null,
+     "indent_pt": 24.7,
      "style": {
       "font": "Bookman-Light",
       "size": 9.0,
@@ -179,10 +188,13 @@
      "items": [
       {
        "num": "9.4",
-       "title": "Hooke’s law"
+       "title": "Hooke’s law",
+       "lines": [
+        "Hooke’s law"
+       ]
       }
      ],
-     "indent_pt": null,
+     "indent_pt": 24.7,
      "style": {
       "font": "Bookman-Light",
       "size": 9.0,
@@ -204,10 +216,13 @@
      "items": [
       {
        "num": "9.5",
-       "title": "Stress-strain curve"
+       "title": "Stress-strain curve",
+       "lines": [
+        "Stress-strain curve"
+       ]
       }
      ],
-     "indent_pt": null,
+     "indent_pt": 24.7,
      "style": {
       "font": "Bookman-Light",
       "size": 9.0,
@@ -219,20 +234,23 @@
      "num_b": true
     },
     {
-     "text": "9.6 Elastic moduli of elastic",
+     "text": "9.6 Elastic moduli",
      "bbox": [
       0.0872,
       0.4627,
-      0.3414,
-      0.4914
+      0.2315,
+      0.4751
      ],
      "items": [
       {
        "num": "9.6",
-       "title": "Elastic moduli of elastic"
+       "title": "Elastic moduli",
+       "lines": [
+        "Elastic moduli"
+       ]
       }
      ],
-     "indent_pt": null,
+     "indent_pt": 24.7,
      "style": {
       "font": "Bookman-Light",
       "size": 9.0,
@@ -244,20 +262,20 @@
      "num_b": true
     },
     {
-     "text": "9.7 Applications behaviour of materials",
+     "text": "9.7 of elastic Applications behaviour of materials",
      "bbox": [
       0.0872,
       0.4795,
-      0.2916,
+      0.3414,
       0.5055
      ],
      "items": [
       {
        "num": "9.7",
-       "title": "Applications behaviour of materials"
+       "title": "of elastic Applications behaviour of materials"
       }
      ],
-     "indent_pt": null,
+     "indent_pt": 24.7,
      "style": {
       "font": "Bookman-Light",
       "size": 9.0,
@@ -267,30 +285,6 @@
       "sc": false
      },
      "num_b": true
-    },
-    {
-     "text": "Summary Points to ponder Exercises Additional exercises",
-     "bbox": [
-      0.1264,
-      0.5143,
-      0.2718,
-      0.5708
-     ],
-     "items": [
-      {
-       "num": null,
-       "title": "Summary Points to ponder Exercises Additional exercises"
-      }
-     ],
-     "indent_pt": null,
-     "style": {
-      "font": "Bookman-Light",
-      "size": 9.0,
-      "color": "#00aeef",
-      "b": false,
-      "i": false,
-      "sc": false
-     }
     }
    ],
    "decor": [
@@ -455,6 +449,19 @@
      ],
      "sha256": "dabb852f93eb4447691888633788dab9f184661f928bd8391c85690c6dacb061",
      "url": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/i001_qr_06112026.png"
+    },
+    {
+     "kind": "opener art",
+     "z": null,
+     "file": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/i001_fig01_07122026_371ac3f9.png",
+     "bbox": [
+      0.7369,
+      0.0768,
+      0.8769,
+      0.1828
+     ],
+     "sha256": "76603d4a0b19e32c45d21700d510b52ad257420da6d43d485618748de0c1f59e",
+     "url": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/i001_fig01_07122026_371ac3f9.png"
     }
    ],
    "belongs": "chapter",
@@ -571,21 +578,7 @@
    "sheet_aspect": 0.7575,
    "geometry_source": "text_layer",
    "text_source": "a2-agent",
-   "furniture": [
-    {
-     "kind": null,
-     "bbox": [
-      0.6926,
-      0.1542,
-      0.8404,
-      0.3079
-     ],
-     "fill": "#c7eafb",
-     "text": null,
-     "color": null,
-     "size_rel": 1.0
-    }
-   ],
+   "furniture": null,
    "contents_rail": null,
    "decor": [
     {
@@ -1252,6 +1245,48 @@
       0.4031,
       0.5347
      ]
+    },
+    {
+     "kind": "glyph",
+     "glyph": "▶",
+     "z": 99,
+     "bbox": [
+      0.1386,
+      0.1663,
+      0.1531,
+      0.1767
+     ],
+     "fill": null,
+     "stroke": null,
+     "color": "#00aeef"
+    },
+    {
+     "kind": "glyph",
+     "glyph": "▶",
+     "z": 99,
+     "bbox": [
+      0.1377,
+      0.6755,
+      0.1522,
+      0.6859
+     ],
+     "fill": null,
+     "stroke": null,
+     "color": "#00aeef"
+    },
+    {
+     "kind": "glyph",
+     "glyph": "▶",
+     "z": 99,
+     "bbox": [
+      0.5438,
+      0.3469,
+      0.5583,
+      0.3573
+     ],
+     "fill": null,
+     "stroke": null,
+     "color": "#00aeef"
     }
    ],
    "header_style": {
@@ -1409,7 +1444,21 @@
    "sheet_aspect": 0.7575,
    "geometry_source": "text_layer",
    "text_source": "a2-agent",
-   "furniture": null,
+   "furniture": [
+    {
+     "kind": null,
+     "bbox": [
+      0.576,
+      0.2943,
+      0.9308,
+      0.3198
+     ],
+     "fill": null,
+     "text": "aaaaaaaaaaaaaaaaaaaaa aaaaaaaaaaaaaaaaaaaaa",
+     "color": null,
+     "size_rel": 1.03
+    }
+   ],
    "contents_rail": null,
    "decor": [
     {
@@ -1501,6 +1550,20 @@
       0.5003,
       0.492
      ]
+    },
+    {
+     "kind": "glyph",
+     "glyph": "▶",
+     "z": 99,
+     "bbox": [
+      0.1386,
+      0.6781,
+      0.1531,
+      0.6886
+     ],
+     "fill": null,
+     "stroke": null,
+     "color": "#00aeef"
     }
    ],
    "header_style": {
@@ -1933,6 +1996,20 @@
       0.8601,
       0.6277
      ]
+    },
+    {
+     "kind": "glyph",
+     "glyph": "▶",
+     "z": 99,
+     "bbox": [
+      0.4845,
+      0.2928,
+      0.499,
+      0.3031
+     ],
+     "fill": null,
+     "stroke": null,
+     "color": "#00aeef"
     }
    ],
    "header_style": {
@@ -2081,7 +2158,7 @@
       0.1104,
       0.3846,
       0.7707,
-      0.548
+      0.5479
      ],
      "fill": null,
      "text": null,
@@ -2485,9 +2562,9 @@
      "kind": null,
      "bbox": [
       0.3084,
-      0.1852,
+      0.1853,
       0.6343,
-      0.6802
+      0.6803
      ],
      "fill": null,
      "text": null,
@@ -3083,6 +3160,104 @@
      "passage_id": "PHY11O-CH09-P03"
     },
     {
+     "kind": "box",
+     "boxes": [
+      {
+       "page": null,
+       "src": "measured",
+       "bbox": [
+        0.1264,
+        0.5143,
+        0.2718,
+        0.5708
+       ],
+       "page_file": "001"
+      }
+     ],
+     "pages": [],
+     "page_file": "001",
+     "body": "Summary Points to ponder Exercises Additional exercises",
+     "body_md": "Summary Points to ponder Exercises Additional exercises",
+     "sentences": [
+      {
+       "n": 1,
+       "from": 0,
+       "to": 55
+      }
+     ],
+     "id": "b_FGVIer",
+     "source": "text_layer",
+     "qa": "auto",
+     "column": "side",
+     "size_rel": 0.9,
+     "fill": "#c7eafb",
+     "line_pitch_pt": 12.2,
+     "line_count": 4,
+     "ink": "#00aeef",
+     "print_font": "Bookman-Light",
+     "print_size_pt": 9.0,
+     "line_starts": [
+      8,
+      25,
+      35
+     ],
+     "path": "003.003",
+     "belongs": "chapter",
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1264,
+        0.5143,
+        0.1975,
+        0.5253
+       ]
+      },
+      {
+       "from": 8,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1264,
+        0.5296,
+        0.2464,
+        0.5405
+       ]
+      },
+      {
+       "from": 25,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1264,
+        0.5446,
+        0.1951,
+        0.5555
+       ]
+      },
+      {
+       "from": 35,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1264,
+        0.5598,
+        0.2718,
+        0.5708
+       ]
+      }
+     ],
+     "page_files": [
+      "001"
+     ]
+    },
+    {
      "kind": "para",
      "boxes": [
       {
@@ -3182,7 +3357,7 @@
        "to": 798
       }
      ],
-     "id": "p_FGVIer",
+     "id": "p_U8ZIdb",
      "source": "page_image",
      "qa": "auto",
      "column": "body",
@@ -3192,9 +3367,9 @@
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
-     "first_indent_pt": 12.0,
+     "first_indent_pt": 14.3,
      "a2_block_n": 6,
-     "path": "003.003",
+     "path": "003.004",
      "belongs": "chapter",
      "frag_line_geom": [
       [
@@ -3204,7 +3379,7 @@
         "solo": true,
         "hyphen": false,
         "bbox": [
-         0.4032,
+         0.407,
          0.6841,
          0.8602,
          0.6962
@@ -3391,6 +3566,7 @@
    ],
    "number": "9.1",
    "title": "INTRODUCTION",
+   "number_ink": "#231f20",
    "boxes": [
     {
      "page": null,
@@ -3406,6 +3582,7 @@
    ],
    "pages": [],
    "page_file": "001",
+   "hang_pt": 28.3,
    "source": "page_image",
    "qa": "auto",
    "line_count": 1,
@@ -3769,6 +3946,7 @@
      "caption_print_font": "Bookman-LightItalic",
      "caption_print_size_pt": 9.0,
      "caption_line_count": 2,
+     "caption_line_pitch_pt": 11.5,
      "caption_line_geom": [
       {
        "from": 0,
@@ -4117,6 +4295,7 @@
    ],
    "number": "9.2",
    "title": "ELASTIC BEHAVIOUR OF SOLIDS",
+   "number_ink": "#231f20",
    "boxes": [
     {
      "page": 236,
@@ -4434,6 +4613,7 @@
      "body": "Magnitude of the stress = F/A",
      "latex": "\\text{Magnitude of the stress} = F/A",
      "eq_number": "(9.1)",
+     "eq_number_at": 0.498,
      "body_md": "Magnitude of the stress = F/A",
      "sentences": [
       {
@@ -4907,6 +5087,7 @@
      "body": "= ΔL/L",
      "latex": "= \\frac{\\Delta L}{L}",
      "eq_number": "(9.2)",
+     "eq_number_at": 0.589,
      "body_md": "= ΔL/L",
      "sentences": [
       {
@@ -5408,6 +5589,47 @@
      "passage_id": "PHY11O-CH09-P12"
     },
     {
+     "kind": "figure",
+     "boxes": [
+      {
+       "page": 237,
+       "src": "measured",
+       "bbox": [
+        0.6926,
+        0.1542,
+        0.8404,
+        0.3079
+       ],
+       "page_file": "003"
+      }
+     ],
+     "pages": [
+      237
+     ],
+     "page_file": "003",
+     "caption": "",
+     "fill": "#c7eafb",
+     "id": "f_MNXxDH",
+     "source": "text_layer",
+     "qa": "auto",
+     "column": "body",
+     "size_rel": 1.0,
+     "path": "005.009",
+     "belongs": "chapter",
+     "image_bbox": [
+      0.686,
+      0.1492,
+      0.847,
+      0.3129
+     ],
+     "page_files": [
+      "003"
+     ],
+     "passage_id": "PHY11O-CH09-P82",
+     "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig01_07122026_e82e82a8.png",
+     "image_sha256": "af103727bccaa69d8b26fe396b73bb509c6a60eb933f5d23dcd74caac44b081a"
+    },
+    {
      "kind": "para",
      "boxes": [
       {
@@ -5450,7 +5672,7 @@
      "terms": [
       "Ut tensio, sic vis"
      ],
-     "id": "p_MNXxDH",
+     "id": "p_aasukv",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -5463,7 +5685,7 @@
      "print_size_pt": 9.0,
      "first_indent_pt": 12.0,
      "a2_block_n": 1,
-     "path": "005.009",
+     "path": "005.010",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -5566,7 +5788,7 @@
      "terms": [
       "shearing strain"
      ],
-     "id": "p_aasukv",
+     "id": "p_l0EsZu",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -5578,7 +5800,7 @@
      "print_size_pt": 10.0,
      "first_indent_pt": 12.0,
      "a2_block_n": 2,
-     "path": "005.010",
+     "path": "005.011",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -5693,6 +5915,7 @@
      "body": "Shearing strain = (Δ x)/L = tan θ",
      "latex": "\\text{Shearing strain} = \\frac{\\Delta x}{L} = \\tan \\theta",
      "eq_number": "(9.3)",
+     "eq_number_at": 0.589,
      "body_md": "Shearing strain = (Δ x)/L = tan θ",
      "sentences": [
       {
@@ -5701,7 +5924,7 @@
        "to": 33
       }
      ],
-     "id": "p_l0EsZu",
+     "id": "p_B0kVBj",
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
@@ -5713,7 +5936,7 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
      "a2_block_n": 3,
-     "path": "005.011",
+     "path": "005.012",
      "belongs": "chapter",
      "marks": [],
      "page_files": [
@@ -5754,7 +5977,7 @@
        "to": 241
       }
      ],
-     "id": "p_B0kVBj",
+     "id": "p_7AKnay",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -5765,7 +5988,7 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
      "a2_block_n": 4,
-     "path": "005.012",
+     "path": "005.013",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -5874,7 +6097,7 @@
        "to": 114
       }
      ],
-     "id": "p_7AKnay",
+     "id": "p_mfcRtD",
      "source": "page_image",
      "qa": "auto",
      "column": "body",
@@ -5890,7 +6113,7 @@
       89
      ],
      "a2_block_n": 5,
-     "path": "005.013",
+     "path": "005.014",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -5957,6 +6180,7 @@
      "body": "Thus, shearing strain = tan θ ≈ θ",
      "latex": "\\text{Thus, shearing strain } = \\tan \\theta \\approx \\theta",
      "eq_number": "(9.4)",
+     "eq_number_at": 0.503,
      "body_md": "Thus, shearing strain = tan θ ≈ θ",
      "sentences": [
       {
@@ -5965,18 +6189,18 @@
        "to": 33
       }
      ],
-     "id": "p_mfcRtD",
+     "id": "p_FXyrCk",
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
      "column": "body",
-     "size_rel": 1.0,
+     "size_rel": 1.11,
      "line_count": 1,
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
      "a2_block_n": 6,
-     "path": "005.014",
+     "path": "005.015",
      "belongs": "chapter",
      "marks": [],
      "page_files": [
@@ -6022,7 +6246,7 @@
        "to": 339
       }
      ],
-     "id": "p_FXyrCk",
+     "id": "p_nSalJo",
      "source": "page_image",
      "qa": "auto",
      "column": "body",
@@ -6034,7 +6258,7 @@
      "print_size_pt": 10.0,
      "first_indent_pt": 12.0,
      "a2_block_n": 7,
-     "path": "005.015",
+     "path": "005.016",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -6208,7 +6432,7 @@
      "terms": [
       "hydraulic stress"
      ],
-     "id": "p_nSalJo",
+     "id": "p_jOAfr7",
      "source": "page_image",
      "qa": "auto",
      "column": "body",
@@ -6220,7 +6444,7 @@
      "print_size_pt": 10.0,
      "first_indent_pt": 12.0,
      "a2_block_n": 8,
-     "path": "005.016",
+     "path": "005.017",
      "belongs": "chapter",
      "frag_line_geom": [
       [
@@ -6362,13 +6586,13 @@
      "page_file": "003",
      "caption": "Fig. 9.2 (a) A cylindrical body under tensile stress elongates by ∆L (b) Shearing stress on a cylinder deforming it by an angle θ (c) A body subjected to shearing stress (d) A solid body under a stress normal to the surface at every point (hydraulic stress). The volumetric strain is ∆V/V, but there is no change in shape.",
      "special_source": "a2s-agent",
-     "id": "f_jOAfr7",
+     "id": "f_0s9q6n",
      "source": "text_layer",
      "qa": "auto",
      "column": "side",
      "size_rel": 1.0,
      "a2_block_n": 9,
-     "path": "005.017",
+     "path": "005.018",
      "belongs": "chapter",
      "image_bbox": [
       0.1158,
@@ -6385,7 +6609,7 @@
         0.2274,
         0.829
        ],
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01a_06112026.png",
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02a_07122026_edc3c6b5.png",
        "image_sha256": "f714e16d5d3682b5f3be722af16a56d260a98a8b92ff60d35fb5b1be60990e2a"
       },
       {
@@ -6396,7 +6620,7 @@
         0.4786,
         0.829
        ],
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01b_06112026.png",
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02b_07122026_c23641a0.png",
        "image_sha256": "df8d126b75359d0004f5925ee53249aacf4aba78b269c369351008bca64b423c"
       },
       {
@@ -6407,7 +6631,7 @@
         0.6567,
         0.829
        ],
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01c_06112026.png",
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02c_07122026_62e9a363.png",
        "image_sha256": "04b8fbebaf6af2947b4412009f34fc3ac96441b850a24a8201aca98f80fdb8a4"
       },
       {
@@ -6418,7 +6642,7 @@
         0.8425,
         0.829
        ],
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01d_06112026.png",
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02d_07122026_ee558223.png",
        "image_sha256": "05817498f6f7fd278d104fe7266469d97eb0969c45b4095dfa2e0704daca5a0a"
       }
      ],
@@ -6447,6 +6671,11 @@
        "from": 285,
        "to": 321,
        "i": true
+      },
+      {
+       "from": 0,
+       "to": 12,
+       "color": "#00aeef"
       }
      ],
      "number": "9.2",
@@ -6569,7 +6798,7 @@
      "terms": [
       "volume strain"
      ],
-     "id": "p_0s9q6n",
+     "id": "p_lqoMgB",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -6583,10 +6812,10 @@
      "line_starts": [
       44,
       90,
-      109
+      137
      ],
      "a2_block_n": 2,
-     "path": "005.018",
+     "path": "005.019",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -6665,6 +6894,7 @@
      "body": "Volume strain = ΔV/V",
      "latex": "\\text{Volume strain} = \\frac{\\Delta V}{V}",
      "eq_number": "(9.5)",
+     "eq_number_at": 0.599,
      "body_md": "Volume strain = ΔV/V",
      "sentences": [
       {
@@ -6673,7 +6903,7 @@
        "to": 20
       }
      ],
-     "id": "p_lqoMgB",
+     "id": "p_3MDEul",
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
@@ -6685,7 +6915,7 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
      "a2_block_n": 3,
-     "path": "005.019",
+     "path": "005.020",
      "belongs": "chapter",
      "page_files": [
       "004"
@@ -6720,7 +6950,7 @@
        "to": 117
       }
      ],
-     "id": "p_3MDEul",
+     "id": "p_16ciZl",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -6736,7 +6966,7 @@
       88
      ],
      "a2_block_n": 4,
-     "path": "005.020",
+     "path": "005.021",
      "belongs": "chapter",
      "line_geom": [
       {
@@ -6784,6 +7014,7 @@
    ],
    "number": "9.3",
    "title": "STRESS AND STRAIN",
+   "number_ink": "#231f20",
    "boxes": [
     {
      "page": 236,
@@ -6828,7 +7059,7 @@
         0.1386,
         0.3388,
         0.5142,
-        0.4408
+        0.4258
        ],
        "page_file": "004"
       }
@@ -6872,7 +7103,7 @@
      "column": "side",
      "size_rel": 1.0,
      "line_pitch_pt": 12.0,
-     "line_count": 7,
+     "line_count": 6,
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
@@ -6880,6 +7111,80 @@
      "path": "006.001",
      "belongs": "chapter",
      "marks": [],
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1386,
+        0.3388,
+        0.5142,
+        0.3509
+       ]
+      },
+      {
+       "from": 46,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1386,
+        0.3538,
+        0.5142,
+        0.3659
+       ]
+      },
+      {
+       "from": 95,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1386,
+        0.3688,
+        0.514,
+        0.3809
+       ]
+      },
+      {
+       "from": 134,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1386,
+        0.3837,
+        0.5142,
+        0.3958
+       ]
+      },
+      {
+       "from": 179,
+       "row": 4,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1386,
+        0.3987,
+        0.2383,
+        0.4108
+       ]
+      },
+      {
+       "from": 192,
+       "row": 5,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1386,
+        0.4137,
+        0.1844,
+        0.4258
+       ]
+      }
+     ],
      "page_files": [
       "004"
      ],
@@ -6892,9 +7197,9 @@
        "page": 238,
        "src": "measured",
        "bbox": [
-        0.1554,
-        0.442,
-        0.5148,
+        0.1583,
+        0.4286,
+        0.5138,
         0.4558
        ],
        "page_file": "004"
@@ -6907,6 +7212,7 @@
      "body": "stress ∝ strain stress = k × strain",
      "latex": "\\text{stress} \\propto \\text{strain} \\\\ \\text{stress} = k \\times \\text{strain}",
      "eq_number": "(9.6)",
+     "eq_number_at": 0.776,
      "body_md": "stress ∝ strain stress = k × strain",
      "sentences": [
       {
@@ -6919,9 +7225,10 @@
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
-     "column": "body",
+     "column": "side",
      "size_rel": 1.0,
-     "line_count": 1,
+     "line_pitch_pt": 12.0,
+     "line_count": 2,
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
@@ -7126,6 +7433,7 @@
    ],
    "number": "9.4",
    "title": "HOOKE’S LAW",
+   "number_ink": "#231f20",
    "boxes": [
     {
      "page": 238,
@@ -7622,6 +7930,7 @@
      "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p238_fig01_06112026.svg",
      "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p238_fig01.runA.json",
      "image_drawn_layout": "booklet",
+     "image_ground": "#ffffff",
      "caption_marks": [
       {
        "from": 0,
@@ -8570,6 +8879,7 @@
    ],
    "number": "9.5",
    "title": "STRESS-STRAIN CURVE",
+   "number_ink": "#231f20",
    "boxes": [
     {
      "page": 238,
@@ -8905,6 +9215,7 @@
        "marks": [],
        "latex": "Y = \\frac{\\sigma}{\\varepsilon}",
        "eq_number": "(9.7)",
+       "eq_number_at": 0.548,
        "body_md": "Y = σ/ε",
        "sentences": [
         {
@@ -9001,8 +9312,10 @@
        ],
        "page_file": "005",
        "body": "Y = (F/A)/(Δ L/L) = (F × L) /(A × Δ L)",
+       "marks": [],
        "latex": "Y = (F/A)/(\\Delta L/L) \\\\ = (F \\times L) /(A \\times \\Delta L)",
        "eq_number": "(9.8)",
+       "eq_number_at": 0.776,
        "body_md": "Y = (F/A)/(Δ L/L) = (F × L) /(A × Δ L)",
        "sentences": [
         {
@@ -9017,6 +9330,7 @@
        "layout_source": "measured",
        "column": "body",
        "size_rel": 1.0,
+       "line_pitch_pt": 12.0,
        "line_count": 2,
        "ink": "#231f20",
        "print_font": "Bookman-LightItalic",
@@ -9024,7 +9338,6 @@
        "a2_block_n": 10,
        "path": "008.002.004",
        "belongs": "chapter",
-       "marks": [],
        "page_files": [
         "005"
        ],
@@ -9395,6 +9708,11 @@
          "from": 0,
          "to": 60,
          "b": true
+        },
+        {
+         "from": 0,
+         "to": 9,
+         "color": "#00aeef"
         }
        ],
        "id": "t_NjLGXT",
@@ -9530,10 +9848,10 @@
        "path": "008.002.008",
        "belongs": "chapter",
        "image_bbox": [
-        0.0959,
-        0.6018,
+        0.0956,
+        0.6011,
         0.8425,
-        0.8619
+        0.8623
        ],
        "table_fill": "#00aeef",
        "table_fill_source": "inherited",
@@ -9544,8 +9862,8 @@
        "body": "Substance | Density $\\rho$ (kg m$^{-3}$) | Young’s modulus Y (10$^{9}$N m$^{-2}$) | Ultimate strength, $\\sigma_u$ (10$^{6}$ N m$^{-2}$) | Yield strength $\\sigma_y$ (10$^{6}$ N m$^{-2}$)\nAluminium | 2710 | 70 | 110 | 95\nCopper | 8890 | 110 | 400 | 200\nIron (wrought) | 7800-7900 | 190 | 330 | 170\nSteel | 7860 | 200 | 400 | 250\nGlass$^{\\#}$ | 2190 | 65 | 50 | —\nConcrete | 2320 | 30 | 40 | —\nWood$^{\\#}$ | 525 | 13 | 50 | —\nBone$^{\\#}$ | 1900 | 9.4 | 170 | —\nPolystyrene | 1050 | 3 | 48 | —",
        "body_md": "Substance | Density $\\rho$ (kg m$^{-3}$) | Young’s modulus Y (10$^{9}$N m$^{-2}$) | Ultimate strength, $\\sigma_u$ (10$^{6}$ N m$^{-2}$) | Yield strength $\\sigma_y$ (10$^{6}$ N m$^{-2}$)\nAluminium | 2710 | 70 | 110 | 95\nCopper | 8890 | 110 | 400 | 200\nIron (wrought) | 7800-7900 | 190 | 330 | 170\nSteel | 7860 | 200 | 400 | 250\nGlass$^{\\#}$ | 2190 | 65 | 50 | —\nConcrete | 2320 | 30 | 40 | —\nWood$^{\\#}$ | 525 | 13 | 50 | —\nBone$^{\\#}$ | 1900 | 9.4 | 170 | —\nPolystyrene | 1050 | 3 | 48 | —",
        "passage_id": "PHY11O-CH09-P42",
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch09/p239_table03-42be4fe8_14112026.png",
-       "image_sha256": "42be4fe860d22bcd95dbc2092987ddb63503002c6c92c5722c66694da7e0528f"
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p239_table03-5984ed1b_07122026_82ee5782.png",
+       "image_sha256": "5984ed1bf2fcf4232d4b3582128278fd97c3a34380d79026dd4c18ba3dd6eb77"
       },
       {
        "kind": "para",
@@ -9962,9 +10280,9 @@
          "page": 240,
          "src": "measured",
          "bbox": [
-          0.1781,
+          0.1789,
           0.3394,
-          0.3699,
+          0.3713,
           0.4402
          ],
          "page_file": "006"
@@ -10055,9 +10373,9 @@
          "page": 240,
          "src": "measured",
          "bbox": [
-          0.1781,
+          0.1812,
           0.4645,
-          0.4024,
+          0.4031,
           0.5828
          ],
          "page_file": "006"
@@ -10864,6 +11182,51 @@
          "src": "measured",
          "bbox": [
           0.5438,
+          0.2723,
+          0.6196,
+          0.2844
+         ],
+         "page_file": "006"
+        }
+       ],
+       "pages": [
+        240
+       ],
+       "page_file": "006",
+       "body": "Therefore",
+       "body_md": "Therefore",
+       "sentences": [
+        {
+         "n": 1,
+         "from": 0,
+         "to": 9
+        }
+       ],
+       "id": "p_b7XDQA",
+       "source": "page_image",
+       "qa": "auto",
+       "column": "body",
+       "size_rel": 1.0,
+       "line_pitch_pt": 14.4,
+       "line_count": 1,
+       "ink": "#231f20",
+       "print_font": "Bookman-Light",
+       "print_size_pt": 10.0,
+       "a2_block_n": 18,
+       "path": "008.002.026",
+       "belongs": "chapter",
+       "page_files": [
+        "006"
+       ]
+      },
+      {
+       "kind": "para",
+       "boxes": [
+        {
+         "page": 240,
+         "src": "measured",
+         "bbox": [
+          0.5438,
           0.2872,
           0.9195,
           0.3294
@@ -10885,7 +11248,7 @@
          "to": 91
         }
        ],
-       "id": "p_b7XDQA",
+       "id": "p_H21LZD",
        "source": "page_image",
        "qa": "auto",
        "layout_source": "measured",
@@ -10897,7 +11260,7 @@
        "print_font": "Bookman-Light",
        "print_size_pt": 10.0,
        "a2_block_n": 19,
-       "path": "008.002.026",
+       "path": "008.002.027",
        "belongs": "chapter",
        "marks": [],
        "page_files": [
@@ -10964,7 +11327,7 @@
        "terms": [
         "Example 9.3"
        ],
-       "id": "p_H21LZD",
+       "id": "p_hGh4YR",
        "source": "page_image",
        "qa": "auto",
        "column": "body",
@@ -10976,7 +11339,7 @@
        "print_font": "Bookman-Light",
        "print_size_pt": 10.0,
        "a2_block_n": 20,
-       "path": "008.002.027",
+       "path": "008.002.028",
        "belongs": "chapter",
        "line_geom": [
         {
@@ -11185,13 +11548,13 @@
        "page_file": "006",
        "caption": "Fig. 9.5 Human pyramid in a circus.",
        "special_source": "a2s-agent",
-       "id": "f_hGh4YR",
+       "id": "f_7LSBDX",
        "source": "text_layer",
        "qa": "auto",
        "column": "body",
        "size_rel": 1.0,
        "a2_block_n": 21,
-       "path": "008.002.028",
+       "path": "008.002.029",
        "belongs": "chapter",
        "image_bbox": [
         0.6081,
@@ -11361,7 +11724,7 @@
        "terms": [
         "Answer"
        ],
-       "id": "p_7LSBDX",
+       "id": "p_AVJjTP",
        "source": "page_image",
        "qa": "auto",
        "column": "side",
@@ -11372,8 +11735,346 @@
        "print_font": "Bookman-Light",
        "print_size_pt": 10.0,
        "a2_block_n": 1,
-       "path": "008.002.029",
+       "path": "008.002.030",
        "belongs": "chapter",
+       "line_geom": [
+        {
+         "from": 0,
+         "row": 0,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.1076,
+          0.4549,
+          0.1201
+         ]
+        },
+        {
+         "from": 49,
+         "row": 1,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.1232,
+          0.1758,
+          0.1353
+         ]
+        },
+        {
+         "from": 62,
+         "row": 1,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.2166,
+          0.1232,
+          0.2857,
+          0.1353
+         ]
+        },
+        {
+         "from": 71,
+         "row": 2,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.1382,
+          0.3386,
+          0.1503
+         ]
+        },
+        {
+         "from": 101,
+         "row": 3,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.1534,
+          0.4549,
+          0.1656
+         ]
+        },
+        {
+         "from": 145,
+         "row": 4,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.1687,
+          0.3102,
+          0.1808
+         ]
+        },
+        {
+         "from": 174,
+         "row": 5,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.184,
+          0.2588,
+          0.1961
+         ]
+        },
+        {
+         "from": 194,
+         "row": 6,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.1992,
+          0.3425,
+          0.2114
+         ]
+        },
+        {
+         "from": 224,
+         "row": 7,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.1041,
+          0.2144,
+          0.4007,
+          0.2266
+         ]
+        },
+        {
+         "from": 261,
+         "row": 8,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.2295,
+          0.4549,
+          0.2416
+         ]
+        },
+        {
+         "from": 303,
+         "row": 9,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.2447,
+          0.3513,
+          0.2569
+         ]
+        },
+        {
+         "from": 336,
+         "row": 10,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.2601,
+          0.4549,
+          0.2722
+         ]
+        },
+        {
+         "from": 381,
+         "row": 11,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.2753,
+          0.1639,
+          0.2874
+         ]
+        },
+        {
+         "from": 393,
+         "row": 12,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.2906,
+          0.1098,
+          0.3025
+         ]
+        },
+        {
+         "from": 395,
+         "row": 12,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.1532,
+          0.2895,
+          0.2997,
+          0.3027
+         ]
+        },
+        {
+         "from": 414,
+         "row": 13,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.3059,
+          0.384,
+          0.318
+         ]
+        },
+        {
+         "from": 449,
+         "row": 14,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.3208,
+          0.3623,
+          0.3329
+         ]
+        },
+        {
+         "from": 482,
+         "row": 15,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.3361,
+          0.4549,
+          0.3483
+         ]
+        },
+        {
+         "from": 529,
+         "row": 16,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.3504,
+          0.3831,
+          0.3635
+         ]
+        },
+        {
+         "from": 570,
+         "row": 17,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.3666,
+          0.4549,
+          0.3787
+         ]
+        },
+        {
+         "from": 611,
+         "row": 18,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.3818,
+          0.36,
+          0.3941
+         ]
+        },
+        {
+         "from": 645,
+         "row": 19,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.1089,
+          0.3971,
+          0.1283,
+          0.409
+         ]
+        },
+        {
+         "from": 648,
+         "row": 19,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.1532,
+          0.3971,
+          0.2919,
+          0.4093
+         ]
+        },
+        {
+         "from": 668,
+         "row": 20,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.1532,
+          0.4112,
+          0.4549,
+          0.4243
+         ]
+        },
+        {
+         "from": 711,
+         "row": 21,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.154,
+          0.4264,
+          0.4275,
+          0.4396
+         ]
+        },
+        {
+         "from": 746,
+         "row": 22,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.099,
+          0.4427,
+          0.4549,
+          0.4548
+         ]
+        },
+        {
+         "from": 790,
+         "row": 23,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.4578,
+          0.4549,
+          0.4701
+         ]
+        },
+        {
+         "from": 835,
+         "row": 24,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.4732,
+          0.1769,
+          0.4854
+         ]
+        }
+       ],
        "page_files": [
         "007"
        ],
@@ -11382,6 +12083,7 @@
      ],
      "number": "9.6.1",
      "title": "Young’s Modulus",
+     "number_ink": "#231f20",
      "boxes": [
       {
        "page": 239,
@@ -11899,6 +12601,7 @@
        "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p241_fig01_06112026.svg",
        "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p241_fig01.runA.json",
        "image_drawn_layout": "booklet",
+       "image_ground": "#ffffff",
        "caption_marks": [
         {
          "from": 0,
@@ -12315,6 +13018,7 @@
        "body": "Y = σ/ε = Mg/(π r²) · L/(Δ L) = Mg × L/(π r² × Δ L)",
        "latex": "Y = \\frac{\\sigma}{\\varepsilon} = \\frac{Mg}{\\pi r^2} \\cdot \\frac{L}{\\Delta L} \\\\ = Mg \\times L/(\\pi r^2 \\times \\Delta L)",
        "eq_number": "(9.9)",
+       "eq_number_at": 0.883,
        "body_md": "Y = σ/ε = Mg/(π r²) · L/(Δ L) = Mg × L/(π r² × Δ L)",
        "sentences": [
         {
@@ -12346,6 +13050,7 @@
      ],
      "number": "9.6.2",
      "title": "Determination of Young’s Modulus of the Material of a Wire",
+     "number_ink": "#231f20",
      "boxes": [
       {
        "page": 241,
@@ -12363,6 +13068,7 @@
       241
      ],
      "page_file": "007",
+     "hang_pt": 32.9,
      "source": "page_image",
      "qa": "auto",
      "line_count": 2,
@@ -12393,7 +13099,7 @@
           0.1386,
           0.1232,
           0.5142,
-          0.2008
+          0.1821
          ],
          "page_file": "008"
         }
@@ -12439,13 +13145,68 @@
        "column": "side",
        "size_rel": 1.0,
        "line_pitch_pt": 12.5,
-       "line_count": 5,
+       "line_count": 4,
        "ink": "#231f20",
        "print_font": "Bookman-Light",
        "print_size_pt": 10.0,
+       "line_starts": [
+        50,
+        97,
+        146
+       ],
        "a2_block_n": 2,
        "path": "008.004.001",
        "belongs": "chapter",
+       "line_geom": [
+        {
+         "from": 0,
+         "row": 0,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.1386,
+          0.1232,
+          0.5142,
+          0.1353
+         ]
+        },
+        {
+         "from": 50,
+         "row": 1,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.1386,
+          0.1388,
+          0.5142,
+          0.1509
+         ]
+        },
+        {
+         "from": 97,
+         "row": 2,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.1386,
+          0.1543,
+          0.5142,
+          0.1665
+         ]
+        },
+        {
+         "from": 146,
+         "row": 3,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.1386,
+          0.1699,
+          0.3732,
+          0.1821
+         ]
+        }
+       ],
        "page_files": [
         "008"
        ],
@@ -12459,7 +13220,7 @@
          "src": "measured",
          "bbox": [
           0.1583,
-          0.2009,
+          0.1854,
           0.5142,
           0.2288
          ],
@@ -12471,8 +13232,10 @@
        ],
        "page_file": "008",
        "body": "G = shearing stress (σₛ)/shearing strain\nG = (F/A)/(Δ x/L)\n= (F × L)/(A × Δ x)",
+       "marks": [],
        "latex": "\\begin{aligned} G &= \\text{shearing stress } (\\sigma_s)/\\text{shearing strain} \\\\ G &= (F/A)/(\\Delta x/L) \\\\ &= (F \\times L)/(A \\times \\Delta x) \\end{aligned}",
        "eq_number": "(9.10)",
+       "eq_number_at": 0.86,
        "body_md": "G = shearing stress (σₛ)/shearing strain\nG = (F/A)/(Δ x/L)\n= (F × L)/(A × Δ x)",
        "sentences": [
         {
@@ -12485,16 +13248,16 @@
        "source": "page_image",
        "qa": "auto",
        "layout_source": "measured",
-       "column": "body",
+       "column": "side",
        "size_rel": 1.0,
-       "line_count": 2,
+       "line_pitch_pt": 12.5,
+       "line_count": 3,
        "ink": "#231f20",
        "print_font": "Bookman-LightItalic",
        "print_size_pt": 10.0,
        "a2_block_n": 3,
        "path": "008.004.002",
        "belongs": "chapter",
-       "marks": [],
        "page_files": [
         "008"
        ],
@@ -12509,7 +13272,7 @@
          "bbox": [
           0.1386,
           0.2321,
-          0.5142,
+          0.3307,
           0.2443
          ],
          "page_file": "008"
@@ -12538,7 +13301,6 @@
        "qa": "auto",
        "column": "side",
        "size_rel": 1.0,
-       "line_pitch_pt": 12.5,
        "line_count": 1,
        "ink": "#231f20",
        "print_font": "Bookman-Light",
@@ -12571,8 +13333,10 @@
        ],
        "page_file": "008",
        "body": "G = (F/A)/θ = F/(A × θ)",
+       "marks": [],
        "latex": "G = (F/A)/\\theta \\\\ = F/(A \\times \\theta)",
        "eq_number": "(9.11)",
+       "eq_number_at": 0.781,
        "body_md": "G = (F/A)/θ = F/(A × θ)",
        "sentences": [
         {
@@ -12585,8 +13349,9 @@
        "source": "page_image",
        "qa": "auto",
        "layout_source": "measured",
-       "column": "body",
+       "column": "side",
        "size_rel": 1.0,
+       "line_pitch_pt": 12.4,
        "line_count": 2,
        "ink": "#231f20",
        "print_font": "Bookman-LightItalic",
@@ -12594,7 +13359,6 @@
        "a2_block_n": 5,
        "path": "008.004.004",
        "belongs": "chapter",
-       "marks": [],
        "page_files": [
         "008"
        ],
@@ -12633,7 +13397,7 @@
        "qa": "auto",
        "column": "side",
        "size_rel": 1.0,
-       "line_pitch_pt": 15.0,
+       "line_pitch_pt": 12.5,
        "line_count": 1,
        "ink": "#231f20",
        "print_font": "Bookman-Light",
@@ -12668,6 +13432,7 @@
        "body": "σₛ = G × θ",
        "latex": "\\sigma_s = G \\times \\theta",
        "eq_number": "(9.12)",
+       "eq_number_at": 0.408,
        "body_md": "σₛ = G × θ",
        "sentences": [
         {
@@ -12880,6 +13645,11 @@
          "from": 27,
          "to": 51,
          "b": true
+        },
+        {
+         "from": 0,
+         "to": 9,
+         "color": "#00aeef"
         }
        ],
        "id": "t_r3PKAr",
@@ -13095,17 +13865,16 @@
        "id": "t_DTcJ1O",
        "source": "text_layer",
        "qa": "auto",
-       "column": "side",
+       "column": "body",
        "size_rel": 1.0,
-       "line_pitch_pt": 12.5,
-       "line_count": 10,
+       "line_count": 1,
        "path": "008.004.010",
        "belongs": "chapter",
        "image_bbox": [
-        0.1913,
+        0.1765,
         0.4727,
-        0.4341,
-        0.6584
+        0.5069,
+        0.6663
        ],
        "table_fill": "#00aeef",
        "table_fill_source": "inherited",
@@ -13115,8 +13884,8 @@
        "table_text": "Material | G (10⁹ Nm⁻² or GPa)\nAluminium | 25\nBrass | 36\nCopper | 42\nGlass | 23\nIron | 70\nLead | 5.6\nNickel | 77\nSteel | 84\nTungsten | 150\nWood | 10",
        "body": "Material | G (10⁹ Nm⁻² or GPa)\nAluminium | 25\nBrass | 36\nCopper | 42\nGlass | 23\nIron | 70\nLead | 5.6\nNickel | 77\nSteel | 84\nTungsten | 150\nWood | 10",
        "body_md": "Material | G (10⁹ Nm⁻² or GPa)\nAluminium | 25\nBrass | 36\nCopper | 42\nGlass | 23\nIron | 70\nLead | 5.6\nNickel | 77\nSteel | 84\nTungsten | 150\nWood | 10",
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p242_table03_06112026.png",
-       "image_sha256": "85f482f042c209dae667688f83b457260dd525786f9b9899051254e28e5a0190"
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p242_table03-a069cc00_07122026_30a64a22.png",
+       "image_sha256": "a069cc004fa9528e103e4ca53df39d0c5600e753409970106127681515dda1eb"
       },
       {
        "kind": "para",
@@ -13188,7 +13957,7 @@
          "solo": true,
          "hyphen": false,
          "bbox": [
-          0.1583,
+          0.1626,
           0.6786,
           0.4944,
           0.6912
@@ -13219,7 +13988,7 @@
          ]
         },
         {
-         "from": 124,
+         "from": 126,
          "row": 3,
          "solo": true,
          "hyphen": false,
@@ -13373,7 +14142,7 @@
          "page": 242,
          "src": "measured",
          "bbox": [
-          0.1682,
+          0.239,
           0.8374,
           0.3924,
           0.8844
@@ -13473,7 +14242,7 @@
          "page": 242,
          "src": "measured",
          "bbox": [
-          0.5735,
+          0.7095,
           0.1216,
           0.8979,
           0.1497
@@ -13523,8 +14292,8 @@
          "bbox": [
           0.5502,
           0.171,
-          0.9308,
-          0.3199
+          0.9144,
+          0.3198
          ],
          "page_file": "008"
         },
@@ -13557,12 +14326,13 @@
        "image_bbox": [
         0.5436,
         0.166,
-        0.9374,
-        0.3249
+        0.921,
+        0.3248
        ],
        "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p242_fig01_06112026.svg",
        "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p242_fig01.runA.json",
        "image_drawn_layout": "booklet",
+       "image_ground": "#ffffff",
        "caption_marks": [
         {
          "from": 0,
@@ -13592,8 +14362,8 @@
        ],
        "passage_id": "PHY11O-CH09-P44",
        "image_drawn_sha256": "7dfa5d6b3e52b49bdab47b0234771e674e0e923067bd042e86a8b653b0484e67",
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p242_fig01_06112026.png",
-       "image_sha256": "3c2d9b5b9670998ca1ec38abedb9828fadea6a923efa4bc30188c9b54e305cda"
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p242_fig01-195049e3_07122026_4cb99f7f.png",
+       "image_sha256": "195049e38dafe6e227dcfa79c4e86ca68fa6391cdf04afc074d2755bd8f024fb"
       },
       {
        "kind": "para",
@@ -13714,7 +14484,7 @@
          "page": 242,
          "src": "measured",
          "bbox": [
-          0.5438,
+          0.5508,
           0.3935,
           0.9183,
           0.4225
@@ -13757,6 +14527,7 @@
      ],
      "number": "9.6.3",
      "title": "Shear Modulus",
+     "number_ink": "#231f20",
      "boxes": [
       {
        "page": 242,
@@ -13774,6 +14545,7 @@
       242
      ],
      "page_file": "008",
+     "hang_pt": 36.0,
      "source": "page_image",
      "qa": "auto",
      "line_count": 1,
@@ -13989,6 +14761,7 @@
        "body": "B = - p/(ΔV/V)",
        "latex": "B = - p/(\\Delta V/V)",
        "eq_number": "(9.13)",
+       "eq_number_at": 0.503,
        "body_md": "B = - p/(ΔV/V)",
        "sentences": [
         {
@@ -14343,6 +15116,7 @@
        "body": "k = (1/B) = - (1/Δp) × (ΔV/V)",
        "latex": "k = (1/B) = -\\,(1/\\Delta p) \\times (\\Delta V/V)",
        "eq_number": "(9.14)",
+       "eq_number_at": 0.503,
        "body_md": "k = (1/B) = - (1/Δp) × (ΔV/V)",
        "sentences": [
         {
@@ -14402,7 +15176,7 @@
        "qa": "auto",
        "column": "body",
        "size_rel": 1.0,
-       "line_pitch_pt": 12.8,
+       "line_pitch_pt": 12.7,
        "line_count": 4,
        "ink": "#231f20",
        "print_font": "Bookman-Light",
@@ -14588,29 +15362,73 @@
        "path": "008.005.007",
        "belongs": "chapter",
        "image_bbox": [
-        0.0726,
+        0.0725,
         0.1023,
         0.4615,
-        0.4676
+        0.4742
        ],
-       "page_files": [
-        "009"
-       ],
-       "cell_italics": [
-        "(B)"
-       ],
-       "body": "Material Solids | B (10⁹ N m⁻² or GPa)\nAluminium | 72\nBrass | 61\nCopper | 140\nGlass | 37\nIron | 100\nNickel | 260\nSteel | 160\nLiquids | \nWater | 2.2\nEthanol | 0.9\nCarbon disulphide | 1.56\nGlycerine | 4.76\nMercury | 25\nGases | \nAir (at STP) | 1.0 × 10⁻⁴",
-       "body_md": "Material Solids | B (10⁹ N m⁻² or GPa)\nAluminium | 72\nBrass | 61\nCopper | 140\nGlass | 37\nIron | 100\nNickel | 260\nSteel | 160\nLiquids | \nWater | 2.2\nEthanol | 0.9\nCarbon disulphide | 1.56\nGlycerine | 4.76\nMercury | 25\nGases | \nAir (at STP) | 1.0 × 10⁻⁴",
        "caption_marks": [
         {
          "from": 0,
          "to": 50,
          "b": true
+        },
+        {
+         "from": 0,
+         "to": 9,
+         "color": "#231f20"
         }
        ],
+       "caption_line_geom": [
+        {
+         "from": 0,
+         "row": 0,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.0792,
+          0.1075,
+          0.1507,
+          0.1187
+         ]
+        },
+        {
+         "from": 10,
+         "row": 0,
+         "solo": false,
+         "hyphen": false,
+         "bbox": [
+          0.1682,
+          0.1073,
+          0.4549,
+          0.1187
+         ]
+        },
+        {
+         "from": 41,
+         "row": 1,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.1682,
+          0.1219,
+          0.2405,
+          0.133
+         ]
+        }
+       ],
+       "page_files": [
+        "009"
+       ],
+       "caption_ink": "#00aeef",
+       "cell_italics": [
+        "(B)"
+       ],
+       "body": "Material Solids | B (10⁹ N m⁻² or GPa)\nAluminium | 72\nBrass | 61\nCopper | 140\nGlass | 37\nIron | 100\nNickel | 260\nSteel | 160\nLiquids | \nWater | 2.2\nEthanol | 0.9\nCarbon disulphide | 1.56\nGlycerine | 4.76\nMercury | 25\nGases | \nAir (at STP) | 1.0 × 10⁻⁴",
+       "body_md": "Material Solids | B (10⁹ N m⁻² or GPa)\nAluminium | 72\nBrass | 61\nCopper | 140\nGlass | 37\nIron | 100\nNickel | 260\nSteel | 160\nLiquids | \nWater | 2.2\nEthanol | 0.9\nCarbon disulphide | 1.56\nGlycerine | 4.76\nMercury | 25\nGases | \nAir (at STP) | 1.0 × 10⁻⁴",
        "passage_id": "PHY11O-CH09-P48",
-       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p243_table01_06112026.png",
-       "image_sha256": "b18119197e56e88dd08b48b8ced59dae04b67f9419e15ce1167b11d767532793"
+       "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p243_table01-cfaf1364_07122026_61e2bb41.png",
+       "image_sha256": "cfaf136458dc40d7171d93e15757baced1c11fef59c2ae079f57382040cd937e"
       },
       {
        "kind": "para",
@@ -15247,9 +16065,9 @@
          "page": 243,
          "src": "measured",
          "bbox": [
-          0.4845,
+          0.5043,
           0.4878,
-          0.8603,
+          0.7613,
           0.5
          ],
          "page_file": "009"
@@ -15415,8 +16233,8 @@
         "page": 243,
         "src": "measured",
         "bbox": [
-         0.2911,
-         0.5714,
+         0.2912,
+         0.5715,
          0.6779,
          0.5825
         ],
@@ -15438,9 +16256,22 @@
         0.8678,
         0.8873
        ],
+       "caption_marks": [
+        {
+         "from": 0,
+         "to": 51,
+         "b": true
+        },
+        {
+         "from": 0,
+         "to": 9,
+         "color": "#231f20"
+        }
+       ],
        "page_files": [
         "009"
        ],
+       "caption_ink": "#00aeef",
        "cell_italics": [
         "F×L",
         "A×",
@@ -15450,13 +16281,6 @@
        ],
        "body": "Type of stress | Stress | Strain | Change in shape | Change in volume | Elastic Modulus | Name of Modulus | State of Matter\nTensile or compressive (σ = F/A) | Two equal and opposite forces perpendicular to opposite faces | Elongation or compression parallel to force direction (ΔL/L) (longitudinal strain) | Yes | No | Y = (F×L)/(A×ΔL) | Young’s modulus | Solid\nShearing (σs = F/A) | Two equal and opposite forces parallel to oppoiste surfaces forces in each case such that total force and total torque on the body vanishes | Pure shear, θ | Yes | No | G = F/(A×θ) | Shear modulus or modulus of rigidity | Solid\nHydraulic | Forces perpendicular everywhere to the surface, force per unit area (pressure) same everywhere. | Volume change (compression or elongation) (ΔV/V) | No | Yes | B = –p/(ΔV/V) | Bulk modulus | Solid, liquid and gas",
        "body_md": "Type of stress | Stress | Strain | Change in shape | Change in volume | Elastic Modulus | Name of Modulus | State of Matter\nTensile or compressive (σ = F/A) | Two equal and opposite forces perpendicular to opposite faces | Elongation or compression parallel to force direction (ΔL/L) (longitudinal strain) | Yes | No | Y = (F×L)/(A×ΔL) | Young’s modulus | Solid\nShearing (σs = F/A) | Two equal and opposite forces parallel to oppoiste surfaces forces in each case such that total force and total torque on the body vanishes | Pure shear, θ | Yes | No | G = F/(A×θ) | Shear modulus or modulus of rigidity | Solid\nHydraulic | Forces perpendicular everywhere to the surface, force per unit area (pressure) same everywhere. | Volume change (compression or elongation) (ΔV/V) | No | Yes | B = –p/(ΔV/V) | Bulk modulus | Solid, liquid and gas",
-       "caption_marks": [
-        {
-         "from": 0,
-         "to": 51,
-         "b": true
-        }
-       ],
        "passage_id": "PHY11O-CH09-P50",
        "image": "https://d30lmobgrc5gb8.cloudfront.net/general/12112026/ncert/2022-23/PHY11O/ch09/p243_table02-b518a8f4_12112026.png",
        "image_sha256": "b518a8f45cf365156d529e18f47a956920da8affe637936a3f137f3d8ed14ec1"
@@ -15464,6 +16288,7 @@
      ],
      "number": "9.6.4",
      "title": "Bulk Modulus",
+     "number_ink": "#231f20",
      "boxes": [
       {
        "page": 242,
@@ -16326,7 +17151,7 @@
        "page_file": "010",
        "body": "W = ∫₀^l YAl/L dl = YA/2 × l²/L W = 1/2 × Y × (l/L)² × AL = 1/2 × Young's modulus × strain² × volume of the wire",
        "marks": [],
-       "latex": "W = \\int_{0}^{l} \\frac{YAl}{L} dl = \\frac{YA}{2} \\times \\frac{l^{2}}{L} \\\\ W = \\frac{1}{2} \\times Y \\times \\left(\\frac{l}{L}\\right)^{2} \\times AL \\\\ = \\frac{1}{2} \\times \\text{Young's modulus} \\times \\text{strain}^{2} \\times \\text{volume of the wire}",
+       "latex": "W = \\int_{0}^{l} \\frac{YAl}{L} dl = \\frac{YA}{2} \\times \\frac{l^{2}}{L} \\\\ W = \\frac{1}{2} \\times Y \\times \\left(\\frac{l}{L}\\right)^{2} \\times AL \\\\ = \\frac{1}{2} \\times \\text{Young's modulus} \\times \\text{strain}^{2} \\times \\\\ \\qquad \\text{volume of the wire}",
        "body_md": "W = ∫₀^l YAl/L dl = YA/2 × l²/L W = 1/2 × Y × (l/L)² × AL = 1/2 × Young's modulus × strain² × volume of the wire",
        "sentences": [
         {
@@ -16455,10 +17280,59 @@
        "ink": "#231f20",
        "print_font": "Bookman-Light",
        "print_size_pt": 10.0,
-       "first_indent_pt": 30.0,
        "a2_block_n": 7,
        "path": "008.007.004",
        "belongs": "chapter",
+       "line_geom": [
+        {
+         "from": 0,
+         "row": 0,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.6433,
+          0.1516,
+          0.6771,
+          0.1637
+         ]
+        },
+        {
+         "from": 5,
+         "row": 1,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.5786,
+          0.1672,
+          0.9198,
+          0.1793
+         ]
+        },
+        {
+         "from": 47,
+         "row": 2,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.5438,
+          0.1827,
+          0.9195,
+          0.1949
+         ]
+        },
+        {
+         "from": 99,
+         "row": 3,
+         "solo": true,
+         "hyphen": false,
+         "bbox": [
+          0.5438,
+          0.1983,
+          0.9195,
+          0.2105
+         ]
+        }
+       ],
        "page_files": [
         "010"
        ],
@@ -16471,7 +17345,7 @@
          "page": 244,
          "src": "measured",
          "bbox": [
-          0.5438,
+          0.5854,
           0.224,
           0.8997,
           0.2552
@@ -16486,6 +17360,7 @@
        "body": "u = 1/2 × σ ε",
        "latex": "u = \\frac{1}{2} \\times \\sigma \\varepsilon",
        "eq_number": "(9.15)",
+       "eq_number_at": 0.543,
        "body_md": "u = 1/2 × σ ε",
        "sentences": [
         {
@@ -16534,6 +17409,7 @@
       244
      ],
      "page_file": "010",
+     "hang_pt": 32.9,
      "source": "page_image",
      "qa": "auto",
      "line_count": 2,
@@ -16554,6 +17430,7 @@
    ],
    "number": "9.6",
    "title": "ELASTIC MODULI",
+   "number_ink": "#231f20",
    "boxes": [
     {
      "page": 239,
@@ -17072,7 +17949,7 @@
        ]
       },
       {
-       "from": 539,
+       "from": 541,
        "row": 12,
        "solo": true,
        "hyphen": false,
@@ -17124,6 +18001,7 @@
      "marks": [],
      "latex": "\\begin{aligned} A \\geq W/\\sigma_y &= Mg/\\sigma_y \\\\ &= (10^4\\,\\mathrm{kg} \\times 9.8\\,\\mathrm{m\\,s^{-2}})/(300 \\times 10^6\\,\\mathrm{N\\,m^{-2}}) \\\\ &= 3.3 \\times 10^{-4}\\,\\mathrm{m^2} \\end{aligned}",
      "eq_number": "(9.16)",
+     "eq_number_at": 0.138,
      "body_md": "A ≥ W/σ_y = Mg/σ_y\n= (10⁴ kg × 9.8 m s⁻²)/(300 × 10⁶ N m⁻²)\n= 3.3 × 10⁻⁴ m²",
      "sentences": [
       {
@@ -17138,7 +18016,6 @@
      "layout_source": "measured",
      "column": "body",
      "size_rel": 1.0,
-     "line_pitch_pt": 12.2,
      "line_count": 3,
      "ink": "#231f20",
      "print_font": "Bookman-LightItalic",
@@ -17644,6 +18521,7 @@
      "body": "δ= W l³/(4bd³Y)",
      "latex": "\\delta = W\\,l^{3}/(4bd^{3}Y)",
      "eq_number": "(9.17)",
+     "eq_number_at": 0.538,
      "body_md": "δ= W l³/(4bd³Y)",
      "sentences": [
       {
@@ -17719,6 +18597,7 @@
      "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p245_fig02_06112026.svg",
      "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p245_fig02.runA.json",
      "image_drawn_layout": "booklet",
+     "image_ground": "#ffffff",
      "caption_marks": [
       {
        "from": 0,
@@ -17790,7 +18669,7 @@
      "page_files": [
       "011"
      ],
-     "passage_id": "PHY11O-CH09-P59",
+     "passage_id": "PHY11O-CH09-P60",
      "image_drawn_sha256": "76887ab5649964c4d9e90027b96067b5a8623ca47e98d26a4e583b54533ca5a2",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p245_fig02_06112026.png",
      "image_sha256": "7055e061f0fa4bcff048b2a6ca519141aa918d8b662a1d0d94377d13cceca6e6"
@@ -18345,7 +19224,7 @@
      "page_files": [
       "011"
      ],
-     "passage_id": "PHY11O-CH09-P57"
+     "passage_id": "PHY11O-CH09-P58"
     },
     {
      "kind": "para",
@@ -18512,7 +19391,7 @@
      "page_files": [
       "011"
      ],
-     "passage_id": "PHY11O-CH09-P58"
+     "passage_id": "PHY11O-CH09-P59"
     },
     {
      "kind": "figure",
@@ -18632,7 +19511,7 @@
      "page_files": [
       "011"
      ],
-     "passage_id": "PHY11O-CH09-P60",
+     "passage_id": "PHY11O-CH09-P61",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch09/p245_fig03-ad84f028_14112026.png",
      "image_sha256": "ad84f028cf48691660ef77ada332fd102e0b8c7dd4adc99bffb1bdef3646e448"
     },
@@ -18801,7 +19680,7 @@
      "page_files": [
       "011"
      ],
-     "passage_id": "PHY11O-CH09-P61"
+     "passage_id": "PHY11O-CH09-P62"
     },
     {
      "kind": "para",
@@ -18816,17 +19695,6 @@
         0.8643
        ],
        "page_file": "011"
-      },
-      {
-       "page": 246,
-       "page_file": "012",
-       "bbox": [
-        0.543,
-        0.1063,
-        0.9195,
-        0.1342
-       ],
-       "src": "measured"
       },
       {
        "page": 246,
@@ -18856,16 +19724,10 @@
        "page": 246,
        "page_file": "012",
        "from": 187,
-       "to": 254
-      },
-      {
-       "page": 246,
-       "page_file": "012",
-       "from": 255,
-       "to": 616
+       "to": 480
       }
      ],
-     "body": "At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration 30 × 107 N m-2. Equating this to hρg, with ρ = 3 × 103 kg m-3 gives due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is 30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives",
+     "body": "At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is",
      "marks": [
       {
        "from": 38,
@@ -18888,47 +19750,17 @@
        "i": true
       },
       {
-       "from": 194,
-       "to": 195,
-       "sup": true
-      },
-      {
-       "from": 199,
-       "to": 201,
-       "sup": true
-      },
-      {
-       "from": 220,
-       "to": 221,
+       "from": 425,
+       "to": 426,
        "i": true
       },
       {
-       "from": 222,
-       "to": 223,
-       "i": true
-      },
-      {
-       "from": 240,
-       "to": 241,
-       "sup": true
-      },
-      {
-       "from": 246,
-       "to": 248,
-       "sup": true
-      },
-      {
-       "from": 493,
-       "to": 494,
-       "i": true
-      },
-      {
-       "from": 495,
-       "to": 496,
+       "from": 427,
+       "to": 428,
        "i": true
       }
      ],
-     "body_md": "At the bottom of a mountain of height *h*, the force per unit area due to the weight of the mountain is *h*ρ*g* where ρ is the density of the material of the mountain and *g* is the acceleration 30 × 10<sup>7</sup> N m<sup>-2</sup>. Equating this to *h*ρ*g*, with ρ = 3 × 10<sup>3</sup> kg m<sup>-3</sup> gives due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately *h*ρ*g* itself. Now the elastic limit for a typical rock is 30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives",
+     "body_md": "At the bottom of a mountain of height *h*, the force per unit area due to the weight of the mountain is *h*ρ*g* where ρ is the density of the material of the mountain and *g* is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately *h*ρ*g* itself. Now the elastic limit for a typical rock is",
      "sentences": [
       {
        "n": 1,
@@ -18938,32 +19770,22 @@
       {
        "n": 2,
        "from": 203,
-       "to": 270
+       "to": 319
       },
       {
        "n": 3,
-       "from": 271,
-       "to": 387
+       "from": 320,
+       "to": 382
       },
       {
        "n": 4,
-       "from": 388,
-       "to": 450
+       "from": 383,
+       "to": 436
       },
       {
        "n": 5,
-       "from": 451,
-       "to": 504
-      },
-      {
-       "n": 6,
-       "from": 505,
-       "to": 564
-      },
-      {
-       "n": 7,
-       "from": 565,
-       "to": 616
+       "from": 437,
+       "to": 480
       }
      ],
      "id": "p_pJrB8Q",
@@ -19038,9 +19860,9 @@
         "solo": true,
         "hyphen": false,
         "bbox": [
-         0.5438,
-         0.1063,
-         0.9195,
+         0.1386,
+         0.1073,
+         0.5141,
          0.1194
         ]
        },
@@ -19050,20 +19872,155 @@
         "solo": true,
         "hyphen": false,
         "bbox": [
-         0.543,
-         0.1209,
-         0.7353,
+         0.1386,
+         0.1219,
+         0.5141,
          0.1342
         ]
+       },
+       {
+        "from": 93,
+        "row": 2,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.1386,
+         0.1366,
+         0.5141,
+         0.1488
+        ]
+       },
+       {
+        "from": 144,
+        "row": 3,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.1386,
+         0.1513,
+         0.5141,
+         0.1635
+        ]
+       },
+       {
+        "from": 196,
+        "row": 4,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.1386,
+         0.1656,
+         0.5143,
+         0.1779
+        ]
+       },
+       {
+        "from": 242,
+        "row": 5,
+        "solo": true,
+        "hyphen": false,
+        "bbox": [
+         0.1386,
+         0.1804,
+         0.5141,
+         0.1926
+        ]
        }
-      ],
-      null
+      ]
      ],
      "page_files": [
       "011",
       "012"
      ],
-     "passage_id": "PHY11O-CH09-P61"
+     "passage_id": "PHY11O-CH09-P62"
+    },
+    {
+     "kind": "para",
+     "boxes": [
+      {
+       "page": 246,
+       "src": "measured",
+       "bbox": [
+        0.543,
+        0.1063,
+        0.9196,
+        0.1342
+       ],
+       "page_file": "012"
+      }
+     ],
+     "pages": [
+      246
+     ],
+     "page_file": "012",
+     "body": "30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives",
+     "marks": [
+      {
+       "from": 33,
+       "to": 34,
+       "i": true
+      },
+      {
+       "from": 35,
+       "to": 36,
+       "i": true
+      }
+     ],
+     "body_md": "30 × 10⁷ N m⁻². Equating this to *h*ρ*g*, with ρ = 3 × 10³ kg m⁻³ gives",
+     "sentences": [
+      {
+       "n": 1,
+       "from": 0,
+       "to": 15
+      },
+      {
+       "n": 2,
+       "from": 16,
+       "to": 67
+      }
+     ],
+     "id": "p_XlLDMe",
+     "source": "page_image",
+     "qa": "auto",
+     "column": "body",
+     "size_rel": 1.11,
+     "line_pitch_pt": 11.8,
+     "line_count": 2,
+     "ink": "#231f20",
+     "print_font": "Bookman-Light",
+     "print_size_pt": 10.0,
+     "a2_block_n": 101,
+     "path": "009.014",
+     "belongs": "chapter",
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.5438,
+        0.1063,
+        0.9194,
+        0.1194
+       ]
+      },
+      {
+       "from": 43,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.543,
+        0.1209,
+        0.7353,
+        0.1342
+       ]
+      }
+     ],
+     "page_files": [
+      "012"
+     ]
     },
     {
      "kind": "para",
@@ -19094,7 +20051,7 @@
        "to": 85
       }
      ],
-     "id": "p_XlLDMe",
+     "id": "p_Lbe1dx",
      "source": "page_image",
      "qa": "auto",
      "layout_source": "measured",
@@ -19105,13 +20062,13 @@
      "print_font": "Bookman-LightItalic",
      "print_size_pt": 10.0,
      "a2_block_n": 2,
-     "path": "009.014",
+     "path": "009.015",
      "belongs": "chapter",
      "marks": [],
      "page_files": [
       "012"
      ],
-     "passage_id": "PHY11O-CH09-P61"
+     "passage_id": "PHY11O-CH09-P62"
     },
     {
      "kind": "para",
@@ -19146,7 +20103,7 @@
        "to": 45
       }
      ],
-     "id": "p_Lbe1dx",
+     "id": "p_DItBHm",
      "source": "page_image",
      "qa": "auto",
      "column": "body",
@@ -19157,13 +20114,55 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
      "a2_block_n": 3,
-     "path": "009.015",
+     "path": "009.016",
      "belongs": "chapter",
      "page_files": [
       "012"
      ],
-     "passage_id": "PHY11O-CH09-P61"
-    },
+     "passage_id": "PHY11O-CH09-P62"
+    }
+   ],
+   "number": "9.7",
+   "title": "APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
+   "number_ink": "#231f20",
+   "boxes": [
+    {
+     "page": 244,
+     "page_file": "010",
+     "src": "measured",
+     "bbox": [
+      0.5438,
+      0.2668,
+      0.8195,
+      0.2941
+     ]
+    }
+   ],
+   "pages": [
+    244
+   ],
+   "page_file": "010",
+   "hang_pt": 27.1,
+   "source": "page_image",
+   "qa": "auto",
+   "line_count": 2,
+   "ink": "#00aeef",
+   "print_font": "Bookman-Demi",
+   "print_size_pt": 10.0,
+   "line_starts": [
+    28
+   ],
+   "path": "009",
+   "id": "s_UPk09C",
+   "belongs": "chapter",
+   "page_files": [
+    "010"
+   ],
+   "passage_id": "PHY11O-CH09-P54"
+  },
+  {
+   "kind": "summary",
+   "children": [
     {
      "kind": "list",
      "boxes": [
@@ -19172,21 +20171,10 @@
        "src": "measured",
        "bbox": [
         0.2035,
-        0.2165,
+        0.2457,
         0.8661,
         0.6483
        ],
-       "page_file": "012"
-      },
-      {
-       "page": 246,
-       "bbox": [
-        0.2035,
-        0.6904,
-        0.8658,
-        0.8664
-       ],
-       "src": "measured",
        "page_file": "012"
       }
      ],
@@ -19195,19 +20183,6 @@
      ],
      "page_file": "012",
      "items": [
-      {
-       "body": "SUMMARY",
-       "marks": [],
-       "body_md": "SUMMARY",
-       "sentences": [
-        {
-         "n": 1,
-         "from": 0,
-         "to": 7
-        }
-       ],
-       "number": null
-      },
       {
        "body": "Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress.",
        "marks": [],
@@ -19446,26 +20421,711 @@
         }
        ],
        "number": "5"
+      }
+     ],
+     "body": "1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli viz., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form F/A = Y∆L/L where ∆L/L is the tensile or compressive strain of the object, F is the magnitude of the applied force causing the strain, A is the cross-sectional area over which F is applied (perpendicular to A) and Y is the Young’s modulus for the object. The stress is F/A. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆L of the upper face is perpendicular to the vertical height L. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form F/A = G × ∆L/L where ∆L is the displacement of one end of object in the direction of the applied force F, and G is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form p = B (∆V/V), where p is the pressure (hydraulic stress) on the object due to the fluid, ∆V/V (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and B is the bulk modulus of the object.",
+     "id": "l_7UWCqL",
+     "source": "page_image",
+     "qa": "auto",
+     "column": "side",
+     "size_rel": 1.0,
+     "fill": "#d4effc",
+     "line_pitch_pt": 10.8,
+     "line_count": 30,
+     "ink": "#231f20",
+     "print_font": "Bookman-Light",
+     "print_size_pt": 9.0,
+     "a2_block_n": 4,
+     "path": "010.001",
+     "belongs": "chapter",
+     "marks": [
+      {
+       "from": 521,
+       "to": 524,
+       "i": true
       },
       {
-       "body": "POINTS TO PONDER",
-       "marks": [
-        {
-         "from": 0,
-         "to": 16,
-         "b": true
-        }
-       ],
-       "body_md": "**POINTS TO PONDER**",
-       "sentences": [
-        {
-         "n": 1,
-         "from": 0,
-         "to": 16
-        }
-       ],
-       "number": null
+       "from": 828,
+       "to": 831,
+       "i": true
       },
+      {
+       "from": 834,
+       "to": 835,
+       "i": true
+      },
+      {
+       "from": 836,
+       "to": 839,
+       "i": true
+      },
+      {
+       "from": 847,
+       "to": 850,
+       "i": true
+      },
+      {
+       "from": 903,
+       "to": 904,
+       "i": true
+      },
+      {
+       "from": 963,
+       "to": 964,
+       "i": true
+      },
+      {
+       "from": 1004,
+       "to": 1005,
+       "i": true
+      },
+      {
+       "from": 1035,
+       "to": 1036,
+       "i": true
+      },
+      {
+       "from": 1042,
+       "to": 1043,
+       "i": true
+      },
+      {
+       "from": 1097,
+       "to": 1100,
+       "i": true
+      },
+      {
+       "from": 1286,
+       "to": 1287,
+       "i": true
+      },
+      {
+       "from": 1346,
+       "to": 1347,
+       "i": true
+      },
+      {
+       "from": 1550,
+       "to": 1557,
+       "i": true
+      },
+      {
+       "from": 1561,
+       "to": 1564,
+       "i": true
+      },
+      {
+       "from": 1572,
+       "to": 1573,
+       "i": true
+      },
+      {
+       "from": 1653,
+       "to": 1654,
+       "i": true
+      },
+      {
+       "from": 1660,
+       "to": 1661,
+       "i": true
+      },
+      {
+       "from": 1813,
+       "to": 1814,
+       "i": true
+      },
+      {
+       "from": 1817,
+       "to": 1818,
+       "i": true
+      },
+      {
+       "from": 1821,
+       "to": 1824,
+       "i": true
+      },
+      {
+       "from": 1833,
+       "to": 1834,
+       "i": true
+      },
+      {
+       "from": 1903,
+       "to": 1906,
+       "i": true
+      },
+      {
+       "from": 2009,
+       "to": 2010,
+       "i": true
+      }
+     ],
+     "body_md": "1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli *viz*., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form *F/A* = *Y*∆*L/L* where ∆*L/L* is the tensile or compressive strain of the object, *F* is the magnitude of the applied force causing the strain, *A* is the cross-sectional area over which *F* is applied (perpendicular to *A*) and *Y* is the Young’s modulus for the object. The stress is *F/A*. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆*L* of the upper face is perpendicular to the vertical height *L*. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form *F/A = G* × ∆*L/L* where ∆*L* is the displacement of one end of object in the direction of the applied force *F*, and *G* is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form *p* = *B* (∆*V/V*), where *p* is the pressure (hydraulic stress) on the object due to the fluid, ∆*V/V* (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and *B* is the bulk modulus of the object.",
+     "sentences": [
+      {
+       "n": 1,
+       "from": 0,
+       "to": 2
+      },
+      {
+       "n": 2,
+       "from": 3,
+       "to": 96
+      },
+      {
+       "n": 3,
+       "from": 97,
+       "to": 314
+      },
+      {
+       "n": 4,
+       "from": 315,
+       "to": 404
+      },
+      {
+       "n": 5,
+       "from": 405,
+       "to": 434
+      },
+      {
+       "n": 6,
+       "from": 435,
+       "to": 499
+      },
+      {
+       "n": 7,
+       "from": 500,
+       "to": 682
+      },
+      {
+       "n": 8,
+       "from": 683,
+       "to": 748
+      },
+      {
+       "n": 9,
+       "from": 749,
+       "to": 1082
+      },
+      {
+       "n": 10,
+       "from": 1083,
+       "to": 1104
+      },
+      {
+       "n": 11,
+       "from": 1105,
+       "to": 1256
+      },
+      {
+       "n": 12,
+       "from": 1257,
+       "to": 1348
+      },
+      {
+       "n": 13,
+       "from": 1349,
+       "to": 1442
+      },
+      {
+       "n": 14,
+       "from": 1443,
+       "to": 1490
+      },
+      {
+       "n": 15,
+       "from": 1491,
+       "to": 1686
+      },
+      {
+       "n": 16,
+       "from": 1687,
+       "to": 2045
+      }
+     ],
+     "ordered": true,
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.2457,
+        0.2168,
+        0.2566
+       ]
+      },
+      {
+       "from": 3,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.2457,
+        0.8658,
+        0.2566
+       ]
+      },
+      {
+       "from": 97,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.2592,
+        0.8658,
+        0.27
+       ]
+      },
+      {
+       "from": 183,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.2727,
+        0.8658,
+        0.2835
+       ]
+      },
+      {
+       "from": 265,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.2861,
+        0.5593,
+        0.297
+       ]
+      },
+      {
+       "from": 312,
+       "row": 4,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.2996,
+        0.2168,
+        0.3105
+       ]
+      },
+      {
+       "from": 315,
+       "row": 4,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.2996,
+        0.8656,
+        0.3105
+       ]
+      },
+      {
+       "from": 405,
+       "row": 5,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.3131,
+        0.8656,
+        0.3239
+       ]
+      },
+      {
+       "from": 488,
+       "row": 6,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.3266,
+        0.8658,
+        0.3374
+       ]
+      },
+      {
+       "from": 575,
+       "row": 7,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.34,
+        0.8658,
+        0.3509
+       ]
+      },
+      {
+       "from": 665,
+       "row": 8,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.3535,
+        0.3715,
+        0.3644
+       ]
+      },
+      {
+       "from": 683,
+       "row": 9,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.367,
+        0.689,
+        0.3779
+       ]
+      },
+      {
+       "from": 746,
+       "row": 10,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.3805,
+        0.2168,
+        0.3913
+       ]
+      },
+      {
+       "from": 749,
+       "row": 10,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.3805,
+        0.8297,
+        0.3913
+       ]
+      },
+      {
+       "from": 828,
+       "row": 11,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.3267,
+        0.3938,
+        0.4221,
+        0.4048
+       ]
+      },
+      {
+       "from": 840,
+       "row": 12,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.4073,
+        0.8658,
+        0.4183
+       ]
+      },
+      {
+       "from": 929,
+       "row": 13,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.4209,
+        0.8661,
+        0.4318
+       ]
+      },
+      {
+       "from": 1017,
+       "row": 14,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.4344,
+        0.846,
+        0.4453
+       ]
+      },
+      {
+       "from": 1102,
+       "row": 15,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.4479,
+        0.2168,
+        0.4587
+       ]
+      },
+      {
+       "from": 1105,
+       "row": 15,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.4479,
+        0.8656,
+        0.4587
+       ]
+      },
+      {
+       "from": 1195,
+       "row": 16,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.4614,
+        0.8661,
+        0.4722
+       ]
+      },
+      {
+       "from": 1285,
+       "row": 17,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.4747,
+        0.8658,
+        0.4857
+       ]
+      },
+      {
+       "from": 1377,
+       "row": 18,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.4883,
+        0.8656,
+        0.4992
+       ]
+      },
+      {
+       "from": 1466,
+       "row": 19,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.5018,
+        0.4086,
+        0.5126
+       ]
+      },
+      {
+       "from": 1491,
+       "row": 20,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.5153,
+        0.6692,
+        0.5261
+       ]
+      },
+      {
+       "from": 1550,
+       "row": 21,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.3221,
+        0.5286,
+        0.4308,
+        0.5396
+       ]
+      },
+      {
+       "from": 1565,
+       "row": 22,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.5421,
+        0.8658,
+        0.5531
+       ]
+      },
+      {
+       "from": 1656,
+       "row": 23,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.5557,
+        0.4493,
+        0.5666
+       ]
+      },
+      {
+       "from": 1684,
+       "row": 24,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.5692,
+        0.2168,
+        0.58
+       ]
+      },
+      {
+       "from": 1687,
+       "row": 24,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.5692,
+        0.8656,
+        0.58
+       ]
+      },
+      {
+       "from": 1775,
+       "row": 25,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.5827,
+        0.5111,
+        0.5935
+       ]
+      },
+      {
+       "from": 1813,
+       "row": 26,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.3221,
+        0.596,
+        0.417,
+        0.607
+       ]
+      },
+      {
+       "from": 1827,
+       "row": 27,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.6095,
+        0.8658,
+        0.6205
+       ]
+      },
+      {
+       "from": 1912,
+       "row": 28,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.6231,
+        0.8656,
+        0.6339
+       ]
+      },
+      {
+       "from": 1996,
+       "row": 29,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.243,
+        0.6374,
+        0.6023,
+        0.6483
+       ]
+      }
+     ],
+     "page_files": [
+      "012"
+     ]
+    },
+    {
+     "kind": "section",
+     "boxes": [
+      {
+       "page": 246,
+       "src": "measured",
+       "bbox": [
+        0.2035,
+        0.6904,
+        0.3628,
+        0.7015
+       ],
+       "page_file": "012"
+      }
+     ],
+     "pages": [
+      246
+     ],
+     "page_file": "012",
+     "id": "s_pxyxfC",
+     "source": "page_image",
+     "qa": "auto",
+     "column": "side",
+     "size_rel": 1.0,
+     "line_count": 1,
+     "ink": "#00aeef",
+     "print_font": "Bookman-Demi",
+     "print_size_pt": 9.0,
+     "a2_block_n": 1005,
+     "path": "010.002",
+     "belongs": "chapter",
+     "title": "POINTS TO PONDER",
+     "page_files": [
+      "012"
+     ]
+    },
+    {
+     "kind": "list",
+     "boxes": [
+      {
+       "page": 246,
+       "src": "measured",
+       "bbox": [
+        0.2035,
+        0.7149,
+        0.8658,
+        0.8664
+       ],
+       "page_file": "012"
+      }
+     ],
+     "pages": [
+      246
+     ],
+     "page_file": "012",
+     "items": [
       {
        "body": "In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A.",
        "marks": [
@@ -19560,301 +21220,222 @@
        "number": "4"
       }
      ],
-     "body": "SUMMARY 1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli viz., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form F/A = Y∆L/L where ∆L/L is the tensile or compressive strain of the object, F is the magnitude of the applied force causing the strain, A is the cross-sectional area over which F is applied (perpendicular to A) and Y is the Young’s modulus for the object. The stress is F/A. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆L of the upper face is perpendicular to the vertical height L. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form F/A = G × ∆L/L where ∆L is the displacement of one end of object in the direction of the applied force F, and G is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form p = B (∆V/V), where p is the pressure (hydraulic stress) on the object due to the fluid, ∆V/V (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and B is the bulk modulus of the object. POINTS TO PONDER 1. In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged.",
-     "id": "l_DItBHm",
+     "body": "1. In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged.",
+     "id": "l_QAB6GT",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
      "size_rel": 1.0,
-     "fill": "#d4effc",
-     "line_pitch_pt": 10.8,
-     "line_count": 31,
-     "ink": "#231f20",
+     "line_pitch_pt": 11.5,
+     "line_count": 10,
+     "ink": "#00aeef",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
-     "a2_block_n": 4,
-     "path": "009.016",
+     "a2_block_n": 5,
+     "path": "010.003",
      "belongs": "chapter",
-     "marks": [
-      {
-       "from": 529,
-       "to": 532,
-       "i": true
-      },
-      {
-       "from": 836,
-       "to": 839,
-       "i": true
-      },
-      {
-       "from": 842,
-       "to": 843,
-       "i": true
-      },
-      {
-       "from": 844,
-       "to": 847,
-       "i": true
-      },
-      {
-       "from": 855,
-       "to": 858,
-       "i": true
-      },
-      {
-       "from": 911,
-       "to": 912,
-       "i": true
-      },
-      {
-       "from": 971,
-       "to": 972,
-       "i": true
-      },
-      {
-       "from": 1012,
-       "to": 1013,
-       "i": true
-      },
-      {
-       "from": 1043,
-       "to": 1044,
-       "i": true
-      },
-      {
-       "from": 1050,
-       "to": 1051,
-       "i": true
-      },
-      {
-       "from": 1105,
-       "to": 1108,
-       "i": true
-      },
-      {
-       "from": 1294,
-       "to": 1295,
-       "i": true
-      },
-      {
-       "from": 1354,
-       "to": 1355,
-       "i": true
-      },
-      {
-       "from": 1558,
-       "to": 1565,
-       "i": true
-      },
-      {
-       "from": 1569,
-       "to": 1572,
-       "i": true
-      },
-      {
-       "from": 1580,
-       "to": 1581,
-       "i": true
-      },
-      {
-       "from": 1661,
-       "to": 1662,
-       "i": true
-      },
-      {
-       "from": 1668,
-       "to": 1669,
-       "i": true
-      },
-      {
-       "from": 1821,
-       "to": 1822,
-       "i": true
-      },
-      {
-       "from": 1825,
-       "to": 1826,
-       "i": true
-      },
-      {
-       "from": 1829,
-       "to": 1832,
-       "i": true
-      },
-      {
-       "from": 1841,
-       "to": 1842,
-       "i": true
-      },
-      {
-       "from": 1911,
-       "to": 1914,
-       "i": true
-      },
-      {
-       "from": 2017,
-       "to": 2018,
-       "i": true
-      },
-      {
-       "from": 2054,
-       "to": 2070,
-       "b": true
-      },
-      {
-       "from": 2163,
-       "to": 2164,
-       "i": true
-      },
-      {
-       "from": 2314,
-       "to": 2315,
-       "i": true
-      },
-      {
-       "from": 2336,
-       "to": 2337,
-       "i": true
-      },
-      {
-       "from": 2347,
-       "to": 2348,
-       "i": true
-      },
-      {
-       "from": 2428,
-       "to": 2431,
-       "i": true
-      }
-     ],
-     "body_md": "SUMMARY 1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli *viz*., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form *F/A* = *Y*∆*L/L* where ∆*L/L* is the tensile or compressive strain of the object, *F* is the magnitude of the applied force causing the strain, *A* is the cross-sectional area over which *F* is applied (perpendicular to *A*) and *Y* is the Young’s modulus for the object. The stress is *F/A*. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆*L* of the upper face is perpendicular to the vertical height *L*. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form *F/A = G* × ∆*L/L* where ∆*L* is the displacement of one end of object in the direction of the applied force *F*, and *G* is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form *p* = *B* (∆*V/V*), where *p* is the pressure (hydraulic stress) on the object due to the fluid, ∆*V/V* (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and *B* is the bulk modulus of the object. **POINTS TO PONDER** 1. In the case of a wire, suspended from celing and stretched under the action of a weight (*F*) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section *A* of the wire is just *F* and not 2*F*. Hence, tensile stress which is equal to the tension per unit area is equal to *F/A*. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged.",
-     "sentences": [
-      {
-       "n": 1,
-       "from": 0,
-       "to": 10
-      },
-      {
-       "n": 2,
-       "from": 11,
-       "to": 104
-      },
-      {
-       "n": 3,
-       "from": 105,
-       "to": 322
-      },
-      {
-       "n": 4,
-       "from": 323,
-       "to": 412
-      },
-      {
-       "n": 5,
-       "from": 413,
-       "to": 442
-      },
-      {
-       "n": 6,
-       "from": 443,
-       "to": 507
-      },
-      {
-       "n": 7,
-       "from": 508,
-       "to": 690
-      },
-      {
-       "n": 8,
-       "from": 691,
-       "to": 756
-      },
-      {
-       "n": 9,
-       "from": 757,
-       "to": 1090
-      },
-      {
-       "n": 10,
-       "from": 1091,
-       "to": 1112
-      },
-      {
-       "n": 11,
-       "from": 1113,
-       "to": 1264
-      },
-      {
-       "n": 12,
-       "from": 1265,
-       "to": 1356
-      },
-      {
-       "n": 13,
-       "from": 1357,
-       "to": 1450
-      },
-      {
-       "n": 14,
-       "from": 1451,
-       "to": 1498
-      },
-      {
-       "n": 15,
-       "from": 1499,
-       "to": 1694
-      },
-      {
-       "n": 16,
-       "from": 1695,
-       "to": 2053
-      },
-      {
-       "n": 17,
-       "from": 2054,
-       "to": 2073
-      },
-      {
-       "n": 18,
-       "from": 2074,
-       "to": 2271
-      },
-      {
-       "n": 19,
-       "from": 2272,
-       "to": 2349
-      },
-      {
-       "n": 20,
-       "from": 2350,
-       "to": 2435
-      },
-      {
-       "n": 21,
-       "from": 2436,
-       "to": 2507
-      },
-      {
-       "n": 22,
-       "from": 2508,
-       "to": 2620
-      },
-      {
-       "n": 23,
-       "from": 2621,
-       "to": 2675
-      },
-      {
-       "n": 24,
-       "from": 2676,
-       "to": 2814
-      }
-     ],
      "ordered": true,
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.7149,
+        0.2168,
+        0.7259
+       ]
+      },
+      {
+       "from": 3,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.7149,
+        0.8658,
+        0.7259
+       ]
+      },
+      {
+       "from": 95,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.7294,
+        0.8656,
+        0.7402
+       ]
+      },
+      {
+       "from": 186,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.7437,
+        0.8658,
+        0.7546
+       ]
+      },
+      {
+       "from": 275,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.7581,
+        0.8436,
+        0.7691
+       ]
+      },
+      {
+       "from": 362,
+       "row": 4,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.776,
+        0.2168,
+        0.787
+       ]
+      },
+      {
+       "from": 365,
+       "row": 4,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.776,
+        0.7052,
+        0.787
+       ]
+      },
+      {
+       "from": 434,
+       "row": 5,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.7943,
+        0.2168,
+        0.8053
+       ]
+      },
+      {
+       "from": 437,
+       "row": 5,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.7943,
+        0.8658,
+        0.8053
+       ]
+      },
+      {
+       "from": 522,
+       "row": 6,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.8087,
+        0.4157,
+        0.8196
+       ]
+      },
+      {
+       "from": 547,
+       "row": 7,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2035,
+        0.8267,
+        0.2168,
+        0.8376
+       ]
+      },
+      {
+       "from": 550,
+       "row": 7,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.8267,
+        0.8658,
+        0.8376
+       ]
+      },
+      {
+       "from": 639,
+       "row": 8,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.8411,
+        0.8656,
+        0.8519
+       ]
+      },
+      {
+       "from": 725,
+       "row": 9,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2332,
+        0.8554,
+        0.3801,
+        0.8664
+       ]
+      }
+     ],
      "page_files": [
       "012"
      ],
-     "passage_id": "PHY11O-CH09-P62"
+     "marks": [
+      {
+       "from": 92,
+       "to": 93,
+       "i": true
+      },
+      {
+       "from": 243,
+       "to": 244,
+       "i": true
+      },
+      {
+       "from": 265,
+       "to": 266,
+       "i": true
+      },
+      {
+       "from": 276,
+       "to": 277,
+       "i": true
+      },
+      {
+       "from": 357,
+       "to": 360,
+       "i": true
+      }
+     ],
+     "body_md": "1. In the case of a wire, suspended from celing and stretched under the action of a weight (*F*) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section *A* of the wire is just *F* and not 2*F*. Hence, tensile stress which is equal to the tension per unit area is equal to *F/A*. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged."
     },
     {
      "kind": "list",
@@ -19961,7 +21542,7 @@
       }
      ],
      "body": "5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called Poisson ratio). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
-     "id": "l_h705dG",
+     "id": "l_nKCmuB",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -19972,9 +21553,227 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
      "a2_block_n": 1,
-     "path": "009.017",
+     "path": "010.004",
      "belongs": "chapter",
      "ordered": true,
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1504,
+        0.121,
+        0.1639,
+        0.132
+       ]
+      },
+      {
+       "from": 3,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.121,
+        0.8124,
+        0.132
+       ]
+      },
+      {
+       "from": 87,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.1354,
+        0.8122,
+        0.1463
+       ]
+      },
+      {
+       "from": 174,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.1495,
+        0.254,
+        0.1605
+       ]
+      },
+      {
+       "from": 186,
+       "row": 3,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1504,
+        0.1678,
+        0.1639,
+        0.1787
+       ]
+      },
+      {
+       "from": 189,
+       "row": 3,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.1678,
+        0.8127,
+        0.1787
+       ]
+      },
+      {
+       "from": 278,
+       "row": 4,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.1822,
+        0.8127,
+        0.193
+       ]
+      },
+      {
+       "from": 371,
+       "row": 5,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.1965,
+        0.3133,
+        0.2075
+       ]
+      },
+      {
+       "from": 391,
+       "row": 6,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1504,
+        0.2145,
+        0.1646,
+        0.2255
+       ]
+      },
+      {
+       "from": 394,
+       "row": 6,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.2145,
+        0.8127,
+        0.2255
+       ]
+      },
+      {
+       "from": 481,
+       "row": 7,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.2289,
+        0.8127,
+        0.2399
+       ]
+      },
+      {
+       "from": 572,
+       "row": 8,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.2432,
+        0.8127,
+        0.2542
+       ]
+      },
+      {
+       "from": 657,
+       "row": 9,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.2577,
+        0.8127,
+        0.2686
+       ]
+      },
+      {
+       "from": 750,
+       "row": 10,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.2721,
+        0.6483,
+        0.2829
+       ]
+      },
+      {
+       "from": 818,
+       "row": 11,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1504,
+        0.29,
+        0.1646,
+        0.3009
+       ]
+      },
+      {
+       "from": 821,
+       "row": 11,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.29,
+        0.8127,
+        0.3009
+       ]
+      },
+      {
+       "from": 908,
+       "row": 12,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.3044,
+        0.8127,
+        0.3154
+       ]
+      },
+      {
+       "from": 999,
+       "row": 13,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1801,
+        0.3191,
+        0.3529,
+        0.33
+       ]
+      }
+     ],
      "page_files": [
       "013"
      ],
@@ -19986,44 +21785,40 @@
       }
      ],
      "body_md": "5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called *Poisson ratio*). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
-     "passage_id": "PHY11O-CH09-P62"
+     "passage_id": "PHY11O-CH09-P63"
     }
    ],
-   "number": "9.7",
-   "title": "APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
+   "title": "Summary",
+   "printed_title": "SUMMARY",
    "boxes": [
     {
-     "page": 244,
-     "page_file": "010",
+     "page": 246,
+     "page_file": "012",
      "src": "measured",
      "bbox": [
-      0.5438,
-      0.2668,
-      0.8195,
-      0.2941
+      0.4944,
+      0.2165,
+      0.5746,
+      0.2276
      ]
     }
    ],
    "pages": [
-    244
+    246
    ],
-   "page_file": "010",
+   "page_file": "012",
    "source": "page_image",
    "qa": "auto",
-   "line_count": 2,
+   "line_count": 1,
    "ink": "#00aeef",
    "print_font": "Bookman-Demi",
-   "print_size_pt": 10.0,
-   "line_starts": [
-    28
-   ],
-   "path": "009",
-   "id": "s_UPk09C",
+   "print_size_pt": 9.0,
+   "path": "010",
+   "id": "s_cpMhwY",
    "belongs": "chapter",
    "page_files": [
-    "010"
-   ],
-   "passage_id": "PHY11O-CH09-P54"
+    "012"
+   ]
   },
   {
    "kind": "exercises",
@@ -20053,7 +21848,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_7UWCqL",
+     "id": "q_DAGOaW",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20071,11 +21866,66 @@
        "to": 260
       }
      ],
-     "path": "010.001",
+     "line_starts": [
+      90,
+      178
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1504,
+        0.3852,
+        0.1749,
+        0.3962
+       ]
+      },
+      {
+       "from": 4,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1899,
+        0.3845,
+        0.8124,
+        0.3962
+       ]
+      },
+      {
+       "from": 94,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1899,
+        0.398,
+        0.8127,
+        0.4097
+       ]
+      },
+      {
+       "from": 182,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1899,
+        0.4122,
+        0.7768,
+        0.4232
+       ]
+      }
+     ],
+     "path": "011.001",
      "page_files": [
       "013"
      ],
-     "passage_id": "PHY11O-CH09-P63"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P64"
     },
     {
      "kind": "question",
@@ -20102,7 +21952,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_pxyxfC",
+     "id": "q_UKmxTa",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20124,7 +21974,10 @@
       {
        "body": "(a) Young’s modulus and",
        "body_md": "(a) Young’s modulus and",
-       "marks": []
+       "marks": [],
+       "line_starts": [
+        12
+       ]
       },
       {
        "body": "(b) approximate yield strength for this material?",
@@ -20133,11 +21986,50 @@
       }
      ],
      "parts_runon": 2,
-     "path": "010.002",
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1504,
+        0.4391,
+        0.1749,
+        0.4501
+       ]
+      },
+      {
+       "from": 4,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1899,
+        0.4391,
+        0.8124,
+        0.4501
+       ]
+      },
+      {
+       "from": 89,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1899,
+        0.4526,
+        0.6383,
+        0.4636
+       ]
+      }
+     ],
+     "path": "011.002",
      "page_files": [
       "013"
      ],
-     "passage_id": "PHY11O-CH09-P64"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P65"
     },
     {
      "kind": "figure",
@@ -20171,13 +22063,13 @@
      "page_file": "013",
      "caption": "Fig. 9.11",
      "special_source": "a2s-agent",
-     "id": "f_QAB6GT",
+     "id": "f_NtGK4y",
      "source": "text_layer",
      "qa": "auto",
      "column": "side",
      "size_rel": 1.0,
      "a2_block_n": 5,
-     "path": "010.003",
+     "path": "011.003",
      "belongs": "chapter",
      "image_bbox": [
       0.2907,
@@ -20188,6 +22080,7 @@
      "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p247_fig01_06112026.svg",
      "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p247_fig01.runA.json",
      "image_drawn_layout": "booklet",
+     "image_ground": "#ffffff",
      "caption_marks": [
       {
        "from": 0,
@@ -20215,7 +22108,7 @@
      "page_files": [
       "013"
      ],
-     "passage_id": "PHY11O-CH09-P65",
+     "passage_id": "PHY11O-CH09-P66",
      "image_drawn_sha256": "83bffa987c800b6a404f2d4c2beeec34255ecf7af927660eb68950c66ae8d3e8",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p247_fig01_06112026.png",
      "image_sha256": "6c700c1861d97d4ec72b0427fd2c17ee348eedf020fcbae0b4d3cbf5f2928d96"
@@ -20256,7 +22149,7 @@
        "i": true
       }
      ],
-     "id": "q_nKCmuB",
+     "id": "q_RCeC6J",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20268,11 +22161,38 @@
        "to": 70
       }
      ],
-     "path": "010.004",
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1504,
+        0.7023,
+        0.1749,
+        0.7134
+       ]
+      },
+      {
+       "from": 4,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1899,
+        0.7024,
+        0.6977,
+        0.7133
+       ]
+      }
+     ],
+     "path": "011.004",
      "page_files": [
       "013"
      ],
-     "passage_id": "PHY11O-CH09-P66"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P67"
     },
     {
      "kind": "figure",
@@ -20306,13 +22226,13 @@
      "page_file": "013",
      "caption": "Fig. 9.12",
      "special_source": "a2s-agent",
-     "id": "f_4ZktHD",
+     "id": "f_ks2LPg",
      "source": "text_layer",
      "qa": "auto",
      "column": "side",
      "size_rel": 1.0,
      "a2_block_n": 8,
-     "path": "010.005",
+     "path": "011.005",
      "belongs": "chapter",
      "image_bbox": [
       0.2952,
@@ -20323,6 +22243,7 @@
      "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p247_fig02_06112026.svg",
      "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p247_fig02.runA.json",
      "image_drawn_layout": "booklet",
+     "image_ground": "#ffffff",
      "caption_marks": [
       {
        "from": 0,
@@ -20350,7 +22271,7 @@
      "page_files": [
       "013"
      ],
-     "passage_id": "PHY11O-CH09-P67",
+     "passage_id": "PHY11O-CH09-P68",
      "image_drawn_sha256": "0196dbb1f4ad4faca5f442038765fb71890e18b704042fc039bb0f997f62782f",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p247_fig02_06112026.png",
      "image_sha256": "6c7b4eb72b63648be130f8a664c06860bc672199ef4df901a6db35442ccfb6d4"
@@ -20514,7 +22435,7 @@
       }
      ],
      "body": "The graphs are drawn to the same scale. (a) Which of the materials has the greater Young’s modulus? (b) Which of the two is the stronger material? 9.4 Read the following two statements below carefully and state, with reasons, if it is true or false. (a) The Young’s modulus of rubber is greater than that of steel; (b) The stretching of a coil is determined by its shear modulus. 9.5 Two wires of diameter 0.25 cm, one made of steel and the other made of brass are loaded as shown in Fig. 9.13. The unloaded length of steel wire is 1.5 m and that of brass wire is 1.0 m. Compute the elongations of the steel and the brass wires.",
-     "id": "l_U7F0pS",
+     "id": "l_AJp34k",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -20525,11 +22446,208 @@
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
      "a2_block_n": 1,
-     "path": "010.006",
+     "path": "011.006",
      "belongs": "chapter",
      "needs_agent_split": true,
-     "split_attempt": [],
+     "split_attempt": [
+      4,
+      5
+     ],
      "ordered": false,
+     "line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.1076,
+        0.5297,
+        0.1186
+       ]
+      },
+      {
+       "from": 40,
+       "row": 1,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.1211,
+        0.2568,
+        0.132
+       ]
+      },
+      {
+       "from": 44,
+       "row": 1,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2777,
+        0.1211,
+        0.6938,
+        0.132
+       ]
+      },
+      {
+       "from": 100,
+       "row": 2,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.1345,
+        0.2568,
+        0.1455
+       ]
+      },
+      {
+       "from": 104,
+       "row": 2,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2777,
+        0.1345,
+        0.5854,
+        0.1455
+       ]
+      },
+      {
+       "from": 147,
+       "row": 3,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.1615,
+        0.2232,
+        0.1726
+       ]
+      },
+      {
+       "from": 151,
+       "row": 3,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.1615,
+        0.861,
+        0.1725
+       ]
+      },
+      {
+       "from": 240,
+       "row": 4,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.175,
+        0.2959,
+        0.186
+       ]
+      },
+      {
+       "from": 250,
+       "row": 5,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.1884,
+        0.256,
+        0.1994
+       ]
+      },
+      {
+       "from": 254,
+       "row": 5,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2778,
+        0.1884,
+        0.7142,
+        0.1994
+       ]
+      },
+      {
+       "from": 315,
+       "row": 6,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.2019,
+        0.2564,
+        0.2129
+       ]
+      },
+      {
+       "from": 319,
+       "row": 6,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2778,
+        0.2019,
+        0.7131,
+        0.2129
+       ]
+      },
+      {
+       "from": 380,
+       "row": 7,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.2289,
+        0.2236,
+        0.24
+       ]
+      },
+      {
+       "from": 384,
+       "row": 7,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.2289,
+        0.8608,
+        0.2399
+       ]
+      },
+      {
+       "from": 465,
+       "row": 8,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.2424,
+        0.861,
+        0.2533
+       ]
+      },
+      {
+       "from": 550,
+       "row": 9,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.2558,
+        0.8028,
+        0.2668
+       ]
+      }
+     ],
      "page_files": [
       "014"
      ],
@@ -20548,7 +22666,7 @@
       }
      ],
      "body_md": "The graphs are drawn to the same scale. (a) Which of the materials has the greater Young’s modulus? (b) Which of the two is the stronger material? **9.4** Read the following two statements below carefully and state, with reasons, if it is true or false. (a) The Young’s modulus of rubber is greater than that of steel; (b) The stretching of a coil is determined by its shear modulus. **9.5** Two wires of diameter 0.25 cm, one made of steel and the other made of brass are loaded as shown in Fig. 9.13. The unloaded length of steel wire is 1.5 m and that of brass wire is 1.0 m. Compute the elongations of the steel and the brass wires.",
-     "passage_id": "PHY11O-CH09-P66"
+     "passage_id": "PHY11O-CH09-P67"
     },
     {
      "kind": "figure",
@@ -20582,13 +22700,13 @@
      "page_file": "014",
      "caption": "Fig. 9.13",
      "special_source": "a2s-agent",
-     "id": "f_gWbKht",
+     "id": "f_E9bTXD",
      "source": "text_layer",
      "qa": "auto",
      "column": "side",
      "size_rel": 1.0,
      "a2_block_n": 4,
-     "path": "010.007",
+     "path": "011.007",
      "belongs": "chapter",
      "image_bbox": [
       0.4222,
@@ -20599,6 +22717,7 @@
      "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p248_fig01_06112026.svg",
      "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p248_fig01.runA.json",
      "image_drawn_layout": "booklet",
+     "image_ground": "#ffffff",
      "caption_marks": [
       {
        "from": 0,
@@ -20626,7 +22745,7 @@
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P68",
+     "passage_id": "PHY11O-CH09-P69",
      "image_drawn_sha256": "ecd7f8540f36959edc6759db500b866051199730ac77e613e92586455c3eba31",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p248_fig01_06112026.png",
      "image_sha256": "fe950f81b4a30c69c67ff85c0fae8e5fc94739ec19bfc7124a3b14dd242b892c"
@@ -20656,7 +22775,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_rFoCF3",
+     "id": "q_SgNgDl",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20689,11 +22808,66 @@
        "to": 257
       }
      ],
-     "path": "010.008",
+     "line_starts": [
+      87,
+      174
+     ],
+     "num_outdent": true,
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.4849,
+        0.2232,
+        0.496
+       ]
+      },
+      {
+       "from": 4,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.4849,
+        0.861,
+        0.4959
+       ]
+      },
+      {
+       "from": 91,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.4984,
+        0.861,
+        0.5094
+       ]
+      },
+      {
+       "from": 178,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.5119,
+        0.8447,
+        0.5229
+       ]
+      }
+     ],
+     "path": "011.008",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P69"
+     "passage_id": "PHY11O-CH09-P70"
     },
     {
      "kind": "question",
@@ -20720,7 +22894,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_qWtbqZ",
+     "id": "q_Bcj5a8",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20743,11 +22917,79 @@
        "to": 267
       }
      ],
-     "path": "010.009",
+     "line_starts": [
+      88,
+      171,
+      255
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.5254,
+        0.2232,
+        0.5365
+       ]
+      },
+      {
+       "from": 4,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.5254,
+        0.861,
+        0.5364
+       ]
+      },
+      {
+       "from": 92,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.5389,
+        0.861,
+        0.5499
+       ]
+      },
+      {
+       "from": 175,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.5523,
+        0.861,
+        0.5633
+       ]
+      },
+      {
+       "from": 259,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.5658,
+        0.3359,
+        0.5768
+       ]
+      }
+     ],
+     "path": "011.009",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P70"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P71"
     },
     {
      "kind": "question",
@@ -20774,7 +23016,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_wIxOy0",
+     "id": "q_XFpiAt",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20792,11 +23034,66 @@
        "to": 183
       }
      ],
-     "path": "010.010",
+     "line_starts": [
+      87,
+      176
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.5793,
+        0.2232,
+        0.5904
+       ]
+      },
+      {
+       "from": 4,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.5793,
+        0.861,
+        0.5903
+       ]
+      },
+      {
+       "from": 91,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.5928,
+        0.861,
+        0.6037
+       ]
+      },
+      {
+       "from": 180,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.6062,
+        0.2888,
+        0.6172
+       ]
+      }
+     ],
+     "path": "011.010",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P71"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P72"
     },
     {
      "kind": "question",
@@ -20823,7 +23120,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_qZGYxU",
+     "id": "q_JNwcvq",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20841,11 +23138,53 @@
        "to": 172
       }
      ],
-     "path": "010.011",
+     "line_starts": [
+      89
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.6197,
+        0.2232,
+        0.6308
+       ]
+      },
+      {
+       "from": 4,
+       "row": 0,
+       "solo": false,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.6197,
+        0.861,
+        0.6307
+       ]
+      },
+      {
+       "from": 93,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.6322,
+        0.8519,
+        0.6442
+       ]
+      }
+     ],
+     "path": "011.011",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P72"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P73"
     },
     {
      "kind": "question",
@@ -20872,7 +23211,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_mWI502",
+     "id": "q_CNlDET",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20895,11 +23234,54 @@
        "to": 224
       }
      ],
-     "path": "010.012",
+     "line_starts": [
+      85,
+      172
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.6467,
+        0.861,
+        0.6578
+       ]
+      },
+      {
+       "from": 90,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.6602,
+        0.861,
+        0.6711
+       ]
+      },
+      {
+       "from": 177,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.6736,
+        0.6114,
+        0.6846
+       ]
+      }
+     ],
+     "path": "011.012",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P73"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P74"
     },
     {
      "kind": "question",
@@ -20926,7 +23308,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_BrH4br",
+     "id": "q_kPNFFo",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -20949,11 +23331,67 @@
        "to": 315
       }
      ],
-     "path": "010.013",
+     "line_starts": [
+      84,
+      178,
+      266
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.6871,
+        0.861,
+        0.6982
+       ]
+      },
+      {
+       "from": 89,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.7006,
+        0.861,
+        0.7116
+       ]
+      },
+      {
+       "from": 183,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.713,
+        0.8605,
+        0.725
+       ]
+      },
+      {
+       "from": 271,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.7275,
+        0.5916,
+        0.7385
+       ]
+      }
+     ],
+     "path": "011.013",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P74"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P75"
     },
     {
      "kind": "question",
@@ -20980,7 +23418,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_Zp7IGI",
+     "id": "q_UlKFb8",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -21003,11 +23441,67 @@
        "to": 301
       }
      ],
-     "path": "010.014",
+     "line_starts": [
+      82,
+      166,
+      251
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.741,
+        0.861,
+        0.7521
+       ]
+      },
+      {
+       "from": 87,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.7535,
+        0.8605,
+        0.7655
+       ]
+      },
+      {
+       "from": 171,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.7679,
+        0.861,
+        0.7789
+       ]
+      },
+      {
+       "from": 256,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.7814,
+        0.5964,
+        0.7924
+       ]
+      }
+     ],
+     "path": "011.014",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P75"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P76"
     },
     {
      "kind": "question",
@@ -21034,7 +23528,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_npouBU",
+     "id": "q_4ycXMA",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -21047,11 +23541,41 @@
        "to": 127
       }
      ],
-     "path": "010.015",
+     "line_starts": [
+      83
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.7949,
+        0.8605,
+        0.806
+       ]
+      },
+      {
+       "from": 88,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.8074,
+        0.5495,
+        0.8194
+       ]
+      }
+     ],
+     "path": "011.015",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P76"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P77"
     },
     {
      "kind": "question",
@@ -21078,7 +23602,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_bRSp4P",
+     "id": "q_fxq3Sd",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -21091,11 +23615,41 @@
        "to": 106
       }
      ],
-     "path": "010.016",
+     "line_starts": [
+      87
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.8219,
+        0.861,
+        0.833
+       ]
+      },
+      {
+       "from": 92,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.8353,
+        0.3806,
+        0.8463
+       ]
+      }
+     ],
+     "path": "011.016",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P77"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P78"
     },
     {
      "kind": "question",
@@ -21122,7 +23676,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_qbgOmw",
+     "id": "q_7H0azr",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -21135,11 +23689,41 @@
        "to": 130
       }
      ],
-     "path": "010.017",
+     "line_starts": [
+      80
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1987,
+        0.8488,
+        0.861,
+        0.8599
+       ]
+      },
+      {
+       "from": 85,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.2382,
+        0.8613,
+        0.5916,
+        0.8733
+       ]
+      }
+     ],
+     "path": "011.017",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P78"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P79"
     },
     {
      "kind": "question",
@@ -21166,7 +23750,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_spLITr",
+     "id": "q_5NMldM",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -21179,11 +23763,12 @@
        "to": 84
       }
      ],
-     "path": "010.018",
+     "path": "011.018",
      "page_files": [
       "014"
      ],
-     "passage_id": "PHY11O-CH09-P79"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P80"
     },
     {
      "kind": "section",
@@ -21204,7 +23789,7 @@
       249
      ],
      "page_file": "015",
-     "id": "s_KcASyU",
+     "id": "s_VfmZlH",
      "source": "page_image",
      "qa": "auto",
      "column": "side",
@@ -21214,13 +23799,13 @@
      "print_font": "Bookman-Demi",
      "print_size_pt": 9.0,
      "a2_block_n": 1,
-     "path": "010.019",
+     "path": "011.019",
      "belongs": "chapter",
      "title": "Additional Exercises",
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P87"
+     "passage_id": "PHY11O-CH09-P88"
     },
     {
      "kind": "question",
@@ -21247,7 +23832,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_Y6Vzvo",
+     "id": "q_s9QYnh",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -21270,11 +23855,67 @@
        "to": 340
       }
      ],
-     "path": "010.020",
+     "line_starts": [
+      70,
+      160,
+      247
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1382,
+        0.1282,
+        0.8003,
+        0.1393
+       ]
+      },
+      {
+       "from": 75,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.1418,
+        0.8005,
+        0.1527
+       ]
+      },
+      {
+       "from": 165,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.1553,
+        0.8005,
+        0.1661
+       ]
+      },
+      {
+       "from": 252,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.1687,
+        0.8005,
+        0.1796
+       ]
+      }
+     ],
+     "path": "011.020",
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P80"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P81"
     },
     {
      "kind": "figure",
@@ -21308,13 +23949,13 @@
      "page_file": "015",
      "caption": "Fig. 9.14",
      "special_source": "a2s-agent",
-     "id": "f_Inlzqt",
+     "id": "f_N5eqSw",
      "source": "text_layer",
      "qa": "auto",
      "column": "body",
      "size_rel": 1.0,
      "a2_block_n": 3,
-     "path": "010.021",
+     "path": "011.021",
      "belongs": "chapter",
      "image_bbox": [
       0.3242,
@@ -21349,7 +23990,7 @@
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P81",
+     "passage_id": "PHY11O-CH09-P82",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch09/p249_fig01-0e3ef1a1_14112026.png",
      "image_sha256": "0e3ef1a1d011ef6b5d6bb35284881eb96f776fa579924dd351b562d0b05f215c"
     },
@@ -21384,7 +24025,7 @@
        "i": true
       }
      ],
-     "id": "q_lh8Fwj",
+     "id": "q_1cHtJC",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 9.0,
@@ -21419,12 +24060,81 @@
        "marks": []
       }
      ],
+     "line_starts": [
+      87,
+      154,
+      233,
+      316
+     ],
      "parts_runon": 2,
-     "path": "010.022",
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1382,
+        0.4167,
+        0.8004,
+        0.4277
+       ]
+      },
+      {
+       "from": 92,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.4302,
+        0.8004,
+        0.4412
+       ]
+      },
+      {
+       "from": 159,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.4425,
+        0.8001,
+        0.4546
+       ]
+      },
+      {
+       "from": 238,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.4571,
+        0.8001,
+        0.4681
+       ]
+      },
+      {
+       "from": 321,
+       "row": 4,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.4706,
+        0.7806,
+        0.4816
+       ]
+      }
+     ],
+     "path": "011.022",
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P82"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P83"
     },
     {
      "kind": "figure",
@@ -21458,13 +24168,13 @@
      "page_file": "015",
      "caption": "Fig. 9.15",
      "special_source": "a2s-agent",
-     "id": "f_nJJvk2",
+     "id": "f_o0Mwma",
      "source": "text_layer",
      "qa": "auto",
      "column": "body",
      "size_rel": 1.0,
      "a2_block_n": 6,
-     "path": "010.023",
+     "path": "011.023",
      "belongs": "chapter",
      "image_bbox": [
       0.3018,
@@ -21475,6 +24185,7 @@
      "image_drawn": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/PHY11O-ch09-p249_fig02_06112026.svg",
      "image_drawn_spec": "steps/FIGP/out/PHY11O-ch09-p249_fig02.runA.json",
      "image_drawn_layout": "booklet",
+     "image_ground": "#fefefe",
      "caption_marks": [
       {
        "from": 0,
@@ -21502,7 +24213,7 @@
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P83",
+     "passage_id": "PHY11O-CH09-P84",
      "image_drawn_sha256": "70b94d8ec620ca07b451328a318ff3dd65dc30e91a5cee21c6bf365030fd58b1",
      "image": "https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch09/p249_fig02-818e3975_14112026.png",
      "image_sha256": "818e3975f48a514f594ca715fd31feacaf503bfd00e6d53185bfdedd393e22b1"
@@ -21532,7 +24243,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_9zNjbN",
+     "id": "q_uT2aZD",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
@@ -21555,11 +24266,67 @@
        "to": 257
       }
      ],
-     "path": "010.024",
+     "line_starts": [
+      78,
+      168,
+      250
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1382,
+        0.6987,
+        0.8005,
+        0.7118
+       ]
+      },
+      {
+       "from": 83,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.7147,
+        0.8,
+        0.7268
+       ]
+      },
+      {
+       "from": 173,
+       "row": 2,
+       "solo": true,
+       "hyphen": true,
+       "bbox": [
+        0.1777,
+        0.7296,
+        0.8005,
+        0.7406
+       ]
+      },
+      {
+       "from": 256,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.7431,
+        0.2207,
+        0.7541
+       ]
+      }
+     ],
+     "path": "011.024",
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P84"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P85"
     },
     {
      "kind": "question",
@@ -21586,7 +24353,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_QzV9A7",
+     "id": "q_n49WDw",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
@@ -21609,11 +24376,67 @@
        "to": 291
       }
      ],
-     "path": "010.025",
+     "line_starts": [
+      92,
+      172,
+      261
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1382,
+        0.7566,
+        0.8005,
+        0.7676
+       ]
+      },
+      {
+       "from": 97,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.7701,
+        0.8005,
+        0.7811
+       ]
+      },
+      {
+       "from": 177,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.7824,
+        0.8005,
+        0.7945
+       ]
+      },
+      {
+       "from": 266,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.797,
+        0.3899,
+        0.808
+       ]
+      }
+     ],
+     "path": "011.025",
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P85"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P86"
     },
     {
      "kind": "question",
@@ -21640,7 +24463,7 @@
      "source": "page_image",
      "qa": "auto",
      "marks": [],
-     "id": "q_YfvWbr",
+     "id": "q_IG6nb4",
      "ink": "#231f20",
      "print_font": "Bookman-Light",
      "print_size_pt": 10.0,
@@ -21668,11 +24491,80 @@
        "to": 370
       }
      ],
-     "path": "010.026",
+     "line_starts": [
+      88,
+      171,
+      260,
+      348
+     ],
+     "q_line_geom": [
+      {
+       "from": 0,
+       "row": 0,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1382,
+        0.8105,
+        0.8004,
+        0.8215
+       ]
+      },
+      {
+       "from": 93,
+       "row": 1,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.824,
+        0.8001,
+        0.835
+       ]
+      },
+      {
+       "from": 176,
+       "row": 2,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.8363,
+        0.8001,
+        0.8484
+       ]
+      },
+      {
+       "from": 265,
+       "row": 3,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.8509,
+        0.8004,
+        0.8619
+       ]
+      },
+      {
+       "from": 353,
+       "row": 4,
+       "solo": true,
+       "hyphen": false,
+       "bbox": [
+        0.1777,
+        0.8644,
+        0.3445,
+        0.8754
+       ]
+      }
+     ],
+     "path": "011.026",
      "page_files": [
       "015"
      ],
-     "passage_id": "PHY11O-CH09-P86"
+     "hang_pt": 24.0,
+     "passage_id": "PHY11O-CH09-P87"
     }
    ],
    "title": "Exercises",
@@ -21700,45 +24592,48 @@
    "ink": "#00aeef",
    "print_font": "Bookman-Demi",
    "print_size_pt": 9.0,
-   "path": "010",
-   "id": "s_cpMhwY",
+   "path": "011",
+   "id": "s_hoRCM8",
    "belongs": "chapter",
    "page_files": [
     "013"
    ],
-   "passage_id": "PHY11O-CH09-P63"
+   "passage_id": "PHY11O-CH09-P64"
   }
  ],
  "text_join": {
   "pages": 15,
   "pages_with_agent": 15,
-  "blocks_replaced": 137,
-  "blocks_unmatched_agent": 3,
-  "blocks_kept_pdf": 60,
+  "blocks_replaced": 141,
+  "blocks_unmatched_agent": 2,
+  "blocks_kept_pdf": 57,
   "pages_missing": [],
   "column_continuations": 3,
-  "lines_joined_to_agent": 5,
   "paragraphs_kept_apart": 1,
-  "blocks_absorbed": 21,
-  "equation_twins_dropped": 6,
+  "blocks_absorbed": 20,
+  "equation_twins_dropped": 5,
+  "lines_joined_to_agent": 2,
   "figures": {
    "figures_merged": 1,
    "fragments_absorbed": 1,
-   "labels_absorbed": 1,
+   "labels_absorbed": 0,
    "vector_figures_built": 4,
    "equations_gathered": 33,
-   "figures_dropped": 3,
+   "figures_dropped": 2,
+   "photos_unlisted": 1,
    "figures_grown_to_drawn_labels": 7,
    "panels": 7,
    "undersized_regrown": 1,
    "figures_cut_at_caption": 1
   },
   "cross_column": {
-   "blocks_split": 6,
-   "lines_moved": 6,
+   "blocks_split": 7,
+   "lines_moved": 7,
    "rejoined": 3
   },
-  "equation_scraps_dropped": 3,
+  "equation_scraps_dropped": 1,
+  "inline_math_scraps_dropped": 0,
+  "scrambled_headings_fixed": 0,
   "tables_snapped_to_panels": 0
  },
  "layout_join": {
@@ -21755,10 +24650,9 @@
   "table_pieces_absorbed": 3,
   "equation_letters_dropped": 6,
   "equations_measured": 33,
-  "prose_boxes_off_equations": 6,
-  "equation_layer_copies_dropped": 5,
-  "equation_layer_lines_cut": 2,
-  "equation_boxes_off_text": 1
+  "equation_layer_copies_dropped": 4,
+  "equation_boxes_off_text": 1,
+  "prose_boxes_off_equations": 1
  },
  "passages": [
   {
@@ -21838,7 +24732,7 @@
     4
    ],
    "node_ids": [
-    "p_FGVIer"
+    "p_U8ZIdb"
    ],
    "kinds": [
     "para"
@@ -22038,7 +24932,7 @@
    ],
    "node_ids": [
     "p_1V9FWA",
-    "p_MNXxDH"
+    "p_aasukv"
    ],
    "kinds": [
     "para",
@@ -22064,9 +24958,9 @@
     13
    ],
    "node_ids": [
-    "p_aasukv",
     "p_l0EsZu",
-    "p_B0kVBj"
+    "p_B0kVBj",
+    "p_7AKnay"
    ],
    "kinds": [
     "para",
@@ -22092,8 +24986,8 @@
     15
    ],
    "node_ids": [
-    "p_7AKnay",
-    "p_mfcRtD"
+    "p_mfcRtD",
+    "p_FXyrCk"
    ],
    "kinds": [
     "para",
@@ -22118,8 +25012,8 @@
     17
    ],
    "node_ids": [
-    "p_FXyrCk",
-    "p_nSalJo"
+    "p_nSalJo",
+    "p_jOAfr7"
    ],
    "kinds": [
     "para",
@@ -22145,7 +25039,7 @@
     18
    ],
    "node_ids": [
-    "f_jOAfr7"
+    "f_0s9q6n"
    ],
    "kinds": [
     "figure"
@@ -22170,9 +25064,9 @@
     21
    ],
    "node_ids": [
-    "p_0s9q6n",
     "p_lqoMgB",
-    "p_3MDEul"
+    "p_3MDEul",
+    "p_16ciZl"
    ],
    "kinds": [
     "para",
@@ -22593,7 +25487,7 @@
     "p_PGyeBI",
     "p_Nm4kZ9",
     "p_GYLhfM",
-    "p_b7XDQA"
+    "p_H21LZD"
    ],
    "kinds": [
     "para",
@@ -22627,8 +25521,8 @@
     32
    ],
    "node_ids": [
-    "p_H21LZD",
-    "p_7LSBDX"
+    "p_hGh4YR",
+    "p_AVJjTP"
    ],
    "kinds": [
     "para",
@@ -22654,7 +25548,7 @@
     31
    ],
    "node_ids": [
-    "f_hGh4YR"
+    "f_7LSBDX"
    ],
    "kinds": [
     "figure"
@@ -23291,6 +26185,29 @@
    "section": 14,
    "section_heading": "9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
    "blocks": [
+    8
+   ],
+   "node_ids": [
+    "f_MNXxDH"
+   ],
+   "kinds": [
+    "figure"
+   ],
+   "page_files": [
+    "003"
+   ],
+   "pages": [
+    237
+   ],
+   "text": "",
+   "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
+   "source": "a3-agent"
+  },
+  {
+   "passage_id": "PHY11O-CH09-P58",
+   "section": 14,
+   "section_heading": "9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
+   "blocks": [
     9
    ],
    "node_ids": [
@@ -23310,7 +26227,7 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P58",
+   "passage_id": "PHY11O-CH09-P59",
    "section": 14,
    "section_heading": "9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
    "blocks": [
@@ -23333,7 +26250,7 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P59",
+   "passage_id": "PHY11O-CH09-P60",
    "section": 14,
    "section_heading": "9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
    "blocks": [
@@ -23356,7 +26273,7 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P60",
+   "passage_id": "PHY11O-CH09-P61",
    "section": 14,
    "section_heading": "9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
    "blocks": [
@@ -23379,7 +26296,7 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P61",
+   "passage_id": "PHY11O-CH09-P62",
    "section": 14,
    "section_heading": "9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
    "blocks": [
@@ -23391,8 +26308,8 @@
    "node_ids": [
     "p_97uxpk",
     "p_pJrB8Q",
-    "p_XlLDMe",
-    "p_Lbe1dx"
+    "p_Lbe1dx",
+    "p_DItBHm"
    ],
    "kinds": [
     "para",
@@ -23408,12 +26325,12 @@
     245,
     246
    ],
-   "text": "The answer to the question why the maximum height of a mountain on earth is ~10 km can also be provided by considering the elastic properties of rocks. A mountain base is not under uniform compression and this provides some shearing stress to the rocks under which they can flow. The stress due to all the material on the top should be less than the critical shearing stress at which the rocks flow. At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration 30 × 107 N m-2. Equating this to hρg, with ρ = 3 × 103 kg m-3 gives due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is 30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives hρ g = 30 × 10⁷ ~N~m⁻² .\nh = 30 × 10⁷ ~N~m⁻² / (3 × 10³ ~kg~m⁻³ × 10 ~m~s⁻²)\n= 10 ~km which is more than the height of Mt. Everest!",
+   "text": "The answer to the question why the maximum height of a mountain on earth is ~10 km can also be provided by considering the elastic properties of rocks. A mountain base is not under uniform compression and this provides some shearing stress to the rocks under which they can flow. The stress due to all the material on the top should be less than the critical shearing stress at which the rocks flow. At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is hρ g = 30 × 10⁷ ~N~m⁻² .\nh = 30 × 10⁷ ~N~m⁻² / (3 × 10³ ~kg~m⁻³ × 10 ~m~s⁻²)\n= 10 ~km which is more than the height of Mt. Everest!",
    "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P62",
+   "passage_id": "PHY11O-CH09-P63",
    "section": 14,
    "section_heading": "9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
    "blocks": [
@@ -23421,27 +26338,23 @@
     19
    ],
    "node_ids": [
-    "l_DItBHm",
-    "l_h705dG"
+    "l_nKCmuB"
    ],
    "kinds": [
-    "list",
     "list"
    ],
    "page_files": [
-    "012",
     "013"
    ],
    "pages": [
-    246,
     247
    ],
-   "text": "SUMMARY 1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli viz., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form F/A = Y∆L/L where ∆L/L is the tensile or compressive strain of the object, F is the magnitude of the applied force causing the strain, A is the cross-sectional area over which F is applied (perpendicular to A) and Y is the Young’s modulus for the object. The stress is F/A. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆L of the upper face is perpendicular to the vertical height L. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form F/A = G × ∆L/L where ∆L is the displacement of one end of object in the direction of the applied force F, and G is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form p = B (∆V/V), where p is the pressure (hydraulic stress) on the object due to the fluid, ∆V/V (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and B is the bulk modulus of the object. POINTS TO PONDER 1. In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged. 5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called Poisson ratio). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
+   "text": "5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called Poisson ratio). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
    "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P63",
+   "passage_id": "PHY11O-CH09-P64",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
@@ -23449,8 +26362,8 @@
     2
    ],
    "node_ids": [
-    "s_cpMhwY",
-    "q_7UWCqL"
+    "s_hoRCM8",
+    "q_DAGOaW"
    ],
    "kinds": [
     "exercises",
@@ -23467,14 +26380,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P64",
+   "passage_id": "PHY11O-CH09-P65",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     3
    ],
    "node_ids": [
-    "q_pxyxfC"
+    "q_UKmxTa"
    ],
    "kinds": [
     "question"
@@ -23490,14 +26403,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P65",
+   "passage_id": "PHY11O-CH09-P66",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     4
    ],
    "node_ids": [
-    "f_QAB6GT"
+    "f_NtGK4y"
    ],
    "kinds": [
     "figure"
@@ -23513,7 +26426,7 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P66",
+   "passage_id": "PHY11O-CH09-P67",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
@@ -23521,8 +26434,8 @@
     7
    ],
    "node_ids": [
-    "q_nKCmuB",
-    "l_U7F0pS"
+    "q_RCeC6J",
+    "l_AJp34k"
    ],
    "kinds": [
     "question",
@@ -23541,14 +26454,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P67",
+   "passage_id": "PHY11O-CH09-P68",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     6
    ],
    "node_ids": [
-    "f_4ZktHD"
+    "f_ks2LPg"
    ],
    "kinds": [
     "figure"
@@ -23564,14 +26477,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P68",
+   "passage_id": "PHY11O-CH09-P69",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     8
    ],
    "node_ids": [
-    "f_gWbKht"
+    "f_E9bTXD"
    ],
    "kinds": [
     "figure"
@@ -23587,14 +26500,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P69",
+   "passage_id": "PHY11O-CH09-P70",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     9
    ],
    "node_ids": [
-    "q_rFoCF3"
+    "q_SgNgDl"
    ],
    "kinds": [
     "question"
@@ -23610,14 +26523,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P70",
+   "passage_id": "PHY11O-CH09-P71",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     10
    ],
    "node_ids": [
-    "q_qWtbqZ"
+    "q_Bcj5a8"
    ],
    "kinds": [
     "question"
@@ -23633,14 +26546,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P71",
+   "passage_id": "PHY11O-CH09-P72",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     11
    ],
    "node_ids": [
-    "q_wIxOy0"
+    "q_XFpiAt"
    ],
    "kinds": [
     "question"
@@ -23656,14 +26569,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P72",
+   "passage_id": "PHY11O-CH09-P73",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     12
    ],
    "node_ids": [
-    "q_qZGYxU"
+    "q_JNwcvq"
    ],
    "kinds": [
     "question"
@@ -23679,14 +26592,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P73",
+   "passage_id": "PHY11O-CH09-P74",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     13
    ],
    "node_ids": [
-    "q_mWI502"
+    "q_CNlDET"
    ],
    "kinds": [
     "question"
@@ -23702,14 +26615,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P74",
+   "passage_id": "PHY11O-CH09-P75",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     14
    ],
    "node_ids": [
-    "q_BrH4br"
+    "q_kPNFFo"
    ],
    "kinds": [
     "question"
@@ -23725,14 +26638,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P75",
+   "passage_id": "PHY11O-CH09-P76",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     15
    ],
    "node_ids": [
-    "q_Zp7IGI"
+    "q_UlKFb8"
    ],
    "kinds": [
     "question"
@@ -23748,14 +26661,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P76",
+   "passage_id": "PHY11O-CH09-P77",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     16
    ],
    "node_ids": [
-    "q_npouBU"
+    "q_4ycXMA"
    ],
    "kinds": [
     "question"
@@ -23771,14 +26684,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P77",
+   "passage_id": "PHY11O-CH09-P78",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     17
    ],
    "node_ids": [
-    "q_bRSp4P"
+    "q_fxq3Sd"
    ],
    "kinds": [
     "question"
@@ -23794,14 +26707,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P78",
+   "passage_id": "PHY11O-CH09-P79",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     18
    ],
    "node_ids": [
-    "q_qbgOmw"
+    "q_7H0azr"
    ],
    "kinds": [
     "question"
@@ -23817,14 +26730,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P79",
+   "passage_id": "PHY11O-CH09-P80",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     19
    ],
    "node_ids": [
-    "q_spLITr"
+    "q_5NMldM"
    ],
    "kinds": [
     "question"
@@ -23840,14 +26753,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P80",
+   "passage_id": "PHY11O-CH09-P81",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     20
    ],
    "node_ids": [
-    "q_Y6Vzvo"
+    "q_s9QYnh"
    ],
    "kinds": [
     "question"
@@ -23863,7 +26776,7 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P81",
+   "passage_id": "PHY11O-CH09-P82",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
@@ -23871,15 +26784,19 @@
     22
    ],
    "node_ids": [
-    "f_Inlzqt"
+    "f_N5eqSw",
+    "f_MNXxDH"
    ],
    "kinds": [
+    "figure",
     "figure"
    ],
    "page_files": [
-    "015"
+    "015",
+    "003"
    ],
    "pages": [
+    237,
     249
    ],
    "text": "Fig. 9.14",
@@ -23887,14 +26804,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P82",
+   "passage_id": "PHY11O-CH09-P83",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     23
    ],
    "node_ids": [
-    "q_lh8Fwj"
+    "q_1cHtJC"
    ],
    "kinds": [
     "question"
@@ -23910,14 +26827,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P83",
+   "passage_id": "PHY11O-CH09-P84",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     24
    ],
    "node_ids": [
-    "f_nJJvk2"
+    "f_o0Mwma"
    ],
    "kinds": [
     "figure"
@@ -23933,14 +26850,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P84",
+   "passage_id": "PHY11O-CH09-P85",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     25
    ],
    "node_ids": [
-    "q_9zNjbN"
+    "q_uT2aZD"
    ],
    "kinds": [
     "question"
@@ -23956,14 +26873,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P85",
+   "passage_id": "PHY11O-CH09-P86",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     26
    ],
    "node_ids": [
-    "q_QzV9A7"
+    "q_n49WDw"
    ],
    "kinds": [
     "question"
@@ -23979,14 +26896,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P86",
+   "passage_id": "PHY11O-CH09-P87",
    "section": 15,
    "section_heading": "Exercises",
    "blocks": [
     27
    ],
    "node_ids": [
-    "q_YfvWbr"
+    "q_IG6nb4"
    ],
    "kinds": [
     "question"
@@ -24002,14 +26919,14 @@
    "source": "a3-agent"
   },
   {
-   "passage_id": "PHY11O-CH09-P87",
+   "passage_id": "PHY11O-CH09-P88",
    "section": 16,
    "section_heading": "Additional Exercises",
    "blocks": [
     1
    ],
    "node_ids": [
-    "s_KcASyU"
+    "s_VfmZlH"
    ],
    "kinds": [
     "section"
@@ -24164,8 +27081,8 @@
   }
  ],
  "structure_join": {
-  "passages": 87,
-  "passage_nodes": 167,
+  "passages": 88,
+  "passage_nodes": 168,
   "subtopics": 17,
   "subtopic_links": 0,
   "source": "tree"
@@ -24174,10 +27091,11 @@
   "table_scripts": 0,
   "table_italics": 6,
   "list_item_marks": 0,
+  "question_hangs": 18,
   "question_boxes_split": 0,
   "panel_figures": 2,
-  "list_marks": 3,
-  "passages": 87,
+  "list_marks": 4,
+  "passages": 88,
   "subtopics": 17
  }
 }

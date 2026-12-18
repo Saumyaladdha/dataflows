@@ -2,27 +2,27 @@
 
 *Physics · Class 12 · old NCERT · chapter 4 · reprint 2022-23*
 
-*Printed pages 132–172*
+*Printed pages 133–172*
 
 ## Chapter Four
-MOVING CHARGES
-AND MAGNETISM
 
 ## 4.1 Introduction
 
 Both Electricity and Magnetism have been known for more than 2000 years. However, it was only about 200 years ago, in 1820, that it was realised that they were intimately related*****. During a lecture demonstration in the summer of 1820, Danish physicist Hans Christian Oersted noticed that a current in a straight wire caused a noticeable deflection in a nearby magnetic compass needle. He investigated this phenomenon. He found that the alignment of the needle is tangential to an imaginary circle which has the straight wire as its centre and has its plane perpendicular to the wire. This situation is depicted in Fig.4.1(a). It is noticeable when the current is large and the needle sufficiently close to the wire so that the earth’s magnetic field may be ignored. Reversing the direction of the current reverses the orientation of the needle [Fig. 4.1(b)]. The deflection increases on increasing the current or bringing the needle closer to the wire. Iron filings sprinkled around the wire arrange themselves in concentric circles with the wire as the centre [Fig. 4.1(c)]. Oersted concluded that *moving charges or currents produced a magnetic field in the surrounding space*.
 
-Following this, there was intense experimentation. In 1864, the laws obeyed by electricity and magnetism were unified and formulated by
+Following this, there was intense experimentation. In 1864, the laws obeyed by electricity and magnetism were unified and formulated by James Maxwell who then realised that light was electromagnetic waves. Radio waves were discovered by Hertz, and produced by J.C.Bose and G. Marconi by the end of the 19ᵗʰ century. A remarkable scientific and technological progress took place in the 20ᵗʰ century. This was due to our increased understanding of electromagnetism and the invention of devices for production, amplification, transmission and detection of electromagnetic waves.
 
-**\*** See the box in Chapter 1, Page 3. James Maxwell who then realised that light was electromagnetic waves. Radio waves were discovered by Hertz, and produced by J.C.Bose and G. Marconi by the end of the 19ᵗʰ century. A remarkable scientific and technological progress took place in the 20ᵗʰ century. This was due to our increased understanding of electromagnetism and the invention of devices for production, amplification, transmission and detection of electromagnetic waves.
+**\*** See the box in Chapter 1, Page 3.
 
-![FIGURE 4.1 The magnetic field due to a straight long current-carrying wire. The wire is perpendicular to the plane of the paper. A ring of compass needles surrounds the wire. The orientation of the needles is shown when (a) the current emerges out of the plane of the paper, (b) the current moves into the plane of the paper. (c) The arrangement of iron filings around the wire. The darkened ends of the needle represent north poles. The effect of the earth’s magnetic field is neglected.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p133_fig01_13112026.png)
+![FIGURE 4.1 The magnetic field due to a straight long current-carrying wire. The wire is perpendicular to the plane of the paper. A ring of compass needles surrounds the wire. The orientation of the needles is shown when (a) the current emerges out of the plane of the paper, (b) the current moves into the plane of the paper. (c) The arrangement of iron filings around the wire. The darkened ends of the needle represent north poles. The effect of the earth’s magnetic field is neglected.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p133_fig01-a95bd9d5_07122026_03579914.png)
 
 **FIGURE 4.1** The magnetic field due to a straight long current-carrying wire. The wire is perpendicular to the plane of the paper. A ring of compass needles surrounds the wire. The orientation of the needles is shown when (a) the current emerges out of the plane of the paper, (b) the current moves into the plane of the paper. (c) The arrangement of iron filings around the wire. The darkened ends of the needle represent north poles. The effect of the earth’s magnetic field is neglected.
 
 In this chapter, we will see how magnetic field exerts forces on moving charged particles, like electrons, protons, and current-carrying wires. We shall also learn how currents produce magnetic fields. We shall see how particles can be accelerated to very high energies in a cyclotron. We shall study how currents and voltages are detected by a galvanometer.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p133_fig02_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p133_fig02-8ba939d2_07122026_47dd0cf9.png)
+
+HANS CHRISTIAN OERSTED (1777–1851)
 
 In this and subsequent Chapter on magnetism, we adopt the following convention: A current or a field (electric or magnetic) emerging out of the plane of the paper is depicted by a dot (⊙). A current or a field going into the plane of the paper is depicted by a cross (⊗)*****. Figures. 4.1(a) and 4.1(b) correspond to these two situations, respectively.
 
@@ -42,7 +42,7 @@ $$
 
 where r̂ is unit vector along **r**, and the field **E** is a vector field. A charge *q* interacts with this field and experiences a force **F** given by
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p134_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p134_fig01-93807af5_07122026_517578d0.png)
 
 $$
 \mathbf{F} = q\,\mathbf{E} = q\,Q\,\hat{\mathbf{r}} \,/\, (4\pi\varepsilon_0)\, r^2 \tag{4.2}
@@ -50,7 +50,7 @@ $$
 
 As pointed out in the Chapter 1, the field **E** is not just an artefact but has a physical role. It can convey energy and momentum and is not established instantaneously but takes finite time to propagate. The concept of a field was specially stressed by Faraday and was incorporated by Maxwell in his unification of electricity and magnetism. In addition to depending on each point in space, it can also vary with time, i.e., be a function of time. In our discussions in this chapter, we will assume that the fields do not change with time.
 
-HENDRIK ANTOON LORENTZ (1853 – 1928)
+**HENDRIK ANTOON LORENTZ (1853 – 1928)**
 
 **Hendrik Antoon Lorentz (1853 – 1928)** Dutch theoretical physicist, professor at Leiden. He investigated the relationship between electricity, magnetism, and mechanics. In order to explain the observed effect of magnetic fields on emitters of light (Zeeman effect), he postulated the existence of electric charges in the atom, for which he was awarded the Nobel Prize in 1902. He derived a set of transformation equations (known after him, as Lorentz transformation equations) by some tangled mathematical arguments, but he was not aware that these equations hinge on a new concept of space and time.
 
@@ -117,11 +117,19 @@ $$
 
 This summation can be converted to an integral in most cases.
 
-**On permittivity and permeability** In the universal law of gravitation, we say that any two point masses exert a force on each other which is proportional to the product of the masses m₁, m₂ and inversely proportional to the square of the distance r between them. We write it as F = Gm₁m₂/r² where G is the universal constant of gravitation. Similarly, in Coulomb’s law of electrostatics we write the force between two point charges q₁, q₂, separated by a distance r as F = kq₁q₂/r² where k is a constant of proportionality. In SI units, k is taken as 1/4πε where ε is the permittivity of the medium. Also in magnetism, we get another constant, which in SI units, is taken as µ/4π where µ is the permeability of the medium. Although G, ε and µ arise as proportionality constants, there is a difference between gravitational force and electromagnetic force. While the gravitational force does not depend on the intervening medium, the electromagnetic force depends on the medium between the two charges or magnets. Hence, while G is a universal constant, ε and µ depend on the medium. They have different values for different media. The product εµ turns out to be related to the speed v of electromagnetic radiation in the medium through εµ =1/ v². Electric permittivity ε is a physical quantity that describes how an electric field affects and is affected by a medium. It is determined by the ability of a material to polarise in response to an applied field, and thereby to cancel, partially, the field inside the material. Similarly, magnetic permeability µ is the ability of a substance to acquire magnetisation in magnetic fields. It is a measure of the extent to which magnetic field can penetrate matter.
+#### On permittivity and permeability
+
+In the universal law of gravitation, we say that any two point masses exert a force on each other which is proportional to the product of the masses *m*₁, *m*₂ and inversely proportional to the square of the distance *r* between them. We write it as *F* = *Gm*₁*m*₂/*r*² where *G* is the universal constant of gravitation. Similarly, in Coulomb’s law of electrostatics we write the force between two point charges *q*₁, *q*₂, separated by a distance *r* as *F* = *kq*₁*q*₂/*r*² where *k* is a constant of proportionality. In SI units, *k* is taken as 1/4πε where ε is the permittivity of the medium. Also in magnetism, we get another constant, which in SI units, is taken as µ/4π where µ is the permeability of the medium.
+
+Although *G*, ε and µ arise as proportionality constants, there is a difference between gravitational force and electromagnetic force. While the gravitational force does not depend on the intervening medium, the electromagnetic force depends on the medium between the two charges or magnets. Hence, while *G* is a universal constant, ε and µ depend on the medium. They have different values for different media. The product εµ turns out to be related to the speed *v* of electromagnetic radiation in the medium through εµ =1/ *v*².
+
+Electric permittivity ε is a physical quantity that describes how an electric field affects and is affected by a medium. It is determined by the ability of a material to polarise in response to an applied field, and thereby to cancel, partially, the field inside the material. Similarly, magnetic permeability µ is the ability of a substance to acquire magnetisation in magnetic fields. It is a measure of the extent to which magnetic field can penetrate matter.
+
+ **Example 4.1**
 
 **Example 4.1** A straight wire of mass 200 g and length 1.5 m carries a current of 2 A. It is suspended in mid-air by a uniform horizontal magnetic field **B** (Fig. 4.3). What is the magnitude of the magnetic field?
 
-![FIGURE 4.3](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p137_fig01_13112026.png)
+![FIGURE 4.3](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p137_fig01-0859dab2_07122026_0ee2170c.png)
 
 **FIGURE 4.3**
 
@@ -166,7 +174,7 @@ If velocity has a component along **B**, this component remains unchanged as the
 You have already learnt in earlier classes (See Class XI, Chapter 4) that if *r* is the radius of the circular path of a particle, then a force of *m v*² / *r*, acts perpendicular to the path towards the centre of the circle, and is called the centripetal force. If the velocity **v** is perpendicular to the magnetic field **B**, the magnetic force is perpendicular to both **v** and **B** and acts like a centripetal force. It has a magnitude *q v B*. Equating the two expressions for centripetal force,
 
 $$
-m v^{2}/r = q v B
+m v^{2}/r = q v B, \text{ which gives}
 $$
 
 $$
@@ -239,13 +247,15 @@ $$
 qE = qvB \quad \text{or} \quad v = \frac{E}{B} \tag{4.7}
 $$
 
-Cyclotron Interactive demonstration: http://www.phy.ntnu.edu.tw/ntnujava/index.php?topic=33.0
+Interactive demonstration: http://www.phy.ntnu.edu.tw/ntnujava/index.php?topic=33.0
 
 This condition can be used to select charged particles of a particular velocity out of a beam containing charges moving with different speeds (irrespective of their charge and mass). The crossed *E* and *B* fields, therefore, serve as a *velocity selector*. Only particles with speed *E*/*B* pass undeflected through the region of crossed fields. This method was employed by J. J. Thomson in 1897 to measure the charge to mass ratio (*e*/*m*) of an electron. The principle is also employed in Mass Spectrometer – a device that separates charged particles, usually ions, according to their charge to mass ratio.
 
 ### 4.4.2 Cyclotron
 
 The cyclotron is a machine to accelerate charged particles or ions to high energies. It was invented by E.O. Lawrence and M.S. Livingston in 1934 to investigate nuclear structure. The cyclotron uses both electric and magnetic fields in combination to increase the energy of charged particles. As the fields are perpendicular to each other they are called *crossed fields*. Cyclotron uses the fact that the frequency of revolution of the charged particle in a magnetic field is independent of its energy. The particles move most of the time inside two semicircular disc-like metal containers, D₁ and D₂, which are called *dees* as they look like the letter D. Figure 4.8 shows a schematic view of the cyclotron. Inside the metal boxes the particle is shielded and is not acted on by the electric field. The magnetic field, however, acts on the particle and makes it go round in a circular path inside a dee. Every time the particle moves from one dee to another it is acted upon by the electric field. The sign of the electric field is changed alternately in tune with the circular motion of the particle. This ensures that the particle is always accelerated by the electric field. Each time the acceleration increases the energy of the particle. As energy
+
+**Cyclotron**
 
 increases, the radius of the circular path increases. So the path is a spiral one.
 
@@ -437,13 +447,13 @@ The magnetic field lines due to a circular wire form closed loops and are shown 
 
 *Curl the palm of your right hand around the circular wire with the fingers pointing in the direction of the current. The right-hand thumb gives the direction of the magnetic field*.
 
-![FIGURE 4.12 The magnetic field lines for a current loop. The direction of the field is given by the right-hand thumb rule described in the text. The upper side of the loop may be thought of as the north pole and the lower side as the south pole of a magnet.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p146_fig01_13112026.png)
+![FIGURE 4.12 The magnetic field lines for a current loop. The direction of the field is given by the right-hand thumb rule described in the text. The upper side of the loop may be thought of as the north pole and the lower side as the south pole of a magnet.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p146_fig01-c620c928_07122026_c896688c.png)
 
 **FIGURE 4.12** The magnetic field lines for a current loop. The direction of the field is given by the right-hand thumb rule described in the text. The upper side of the loop may be thought of as the north pole and the lower side as the south pole of a magnet.
 
 **Example 4.6** A straight wire carrying a current of 12 A is bent into a semi-circular arc of radius 2.0 cm as shown in Fig. 4.13(a). Consider the magnetic field **B** at the centre of the arc. (a) What is the magnetic field due to the straight segments? (b) In what way the contribution to **B** from the semicircle differs from that of a circular loop and in what way does it resemble? (c) Would your answer be different if the wire were bent into a semi-circular arc of the same radius but in the opposite way as shown in Fig. 4.13(b)?
 
-![FIGURE 4.13](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch04/p146_fig02-3fb8cd15_14112026.png)
+![FIGURE 4.13](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p146_fig02-cdfa9343_07122026_1e0997d7.png)
 
 **FIGURE 4.13**
 
@@ -454,6 +464,8 @@ The magnetic field lines due to a circular wire form closed loops and are shown 
  **Example 4.6**
 
 **Example 4.7** Consider a tightly wound 100 turn coil of radius 10 cm, carrying a current of 1 A. What is the magnitude of the magnetic field at the centre of the coil? **Solution** Since the coil is tightly wound, we may take each circular element to have the same radius *R* = 10 cm = 0.1 m. The number of turns *N* = 100. The magnitude of the magnetic field is,
+
+ **Example 4.7**
 
 $$
 B = \frac{\mu_0 N I}{2R} = \frac{4\pi \times 10^{-7} \times 10^{2} \times 1}{2 \times 10^{-1}} = 2\pi \times 10^{-4} = 6.28 \times 10^{-4}\ \mathrm{T}
@@ -479,7 +491,7 @@ For several applications, a much simplified version of Eq. [4.17(a)] proves suff
 - (ii) **B** is normal to the loop, *or*
 - (iii) **B** vanishes.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p148_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p148_fig01-5e791e66_07122026_7fea950d.png)
 
 Now, let *L* be the length (part) of the loop for which **B** is tangential. Let Iₑ be the current enclosed by the loop. Then, Eq. (4.17) reduces to,
 
@@ -509,7 +521,7 @@ Ampere’s circuital law is not new in content from Biot-Savart law. Both relate
 
 **Example 4.8** Figure 4.15 shows a long straight wire of a circular cross-section (radius *a*) carrying steady current *I*. The current *I* is uniformly distributed across this cross-section. Calculate the magnetic field in the region *r* < *a* and *r* > *a*.
 
-![FIGURE 4.15](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p149_fig01_13112026.png)
+![FIGURE 4.15](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p149_fig01-bc50ee9f_07122026_038d2a3a.png)
 
 **FIGURE 4.15**
 
@@ -519,17 +531,17 @@ $$
 B = \frac{\mu_0 I}{2 \pi r} \tag{4.19}
 $$
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch04/p149_fig02-a29e353e_14112026.png)
-
  **Example 4.8**
 
 $$
 B \propto \frac{1}{r} \quad (r > a)
 $$
 
-- (b) Consider the case *r* < *a*. The Amperian loop is a circle labelled 1. For this loop, taking the radius of the circle to be *r*, L = 2 π r
+- (b) Consider the case *r* < *a*. The Amperian loop is a circle labelled 1. For this loop, taking the radius of the circle to be *r*, *L* = 2 π *r*
 
-**\*** Note that there are *two distinct* right-hand rules: One which gives the direction of **B** on the axis of current-loop and the other which gives direction of **B** for a straight conducting wire. Fingers and thumb play different roles in the two. Now the current enclosed Iₑ is not *I*, but is less than this value. Since the current distribution is uniform, the current enclosed is,
+**\*** Note that there are *two distinct* right-hand rules: One which gives the direction of **B** on the axis of current-loop and the other which gives direction of **B** for a straight conducting wire. Fingers and thumb play different roles in the two.
+
+Now the current enclosed Iₑ is not *I*, but is less than this value. Since the current distribution is uniform, the current enclosed is,
 
 $$
 I_e = I \left( \frac{\pi r^2}{\pi a^2} \right) = \frac{I r^2}{a^2}
@@ -539,11 +551,13 @@ $$
 B(2 \pi r) = \mu_0 \frac{I r^2}{a^2}
 $$
 
+Using Ampere’s law,
+
 $$
 B = \left( \frac{\mu_0 I}{2 \;\; a^2} \right) r \\ B \propto r \qquad (r < a) \tag{4.19}
 $$
 
-![FIGURE 4.16](https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY12O/ch04/p150_fig01-e407688b_14112026.png)
+![FIGURE 4.16](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p150_fig01-22ab7fb0_07122026_5ca9ed78.png)
 
 **FIGURE 4.16**
 
@@ -622,14 +636,16 @@ N = 2\pi r \, n = \textit{(average) perimeter of the toroid} \\ \times \textit{n
 $$
 
 $$
-B = \mu_0 \, n \, I, \tag{4.22}
+\begin{array}{l}\text{and thus,} \\ \qquad B = \mu_0 \, n \, I,\end{array} \tag{4.22}
 $$
 
 i.e., the result for the solenoid!
 
 In an ideal toroid the coils are circular. In reality the turns of the toroidal coil form a helix and there is always a small magnetic field external to the toroid.
 
-Magnetic confinement We have seen in Section 4.3 (see also the box on helical motion of charged particles earlier in this chapter) that orbits of charged particles are helical. If the magnetic field is non-uniform, but does not change much during one circular orbit, then the radius of the helix will decrease as it enters stronger magnetic field and the radius will increase when it enters weaker magnetic fields. We consider two solenoids at a distance from each other, enclosed in an evacuated container (see figure below where we have not shown the container). Charged particles moving in the region between the two solenoids will start with a small radius. The radius will increase as field decreases and the radius will decrease again as field due to the second solenoid takes over. The solenoids act as a mirror or reflector. [See the direction of **F** as the particle approaches coil 2 in the figure. It has a horizontal component against the forward motion.] This makes the particles turn back when they approach the solenoid. Such an arrangement will act like *magnetic bottle* or magnetic container. The particles will never touch the sides of the container. Such magnetic bottles are of great use in confining the high energy plasma in fusion experiments. The plasma will destroy any other form of material container because of its high temperature. Another useful container is a toroid. Toroids are expected to play a key role in the *tokamak*, an equipment for plasma confinement in fusion power reactors. There is an international collaboration called the *International Thermonuclear Experimental Reactor* (ITER), being set up in France, for achieving controlled fusion, of which India is a collaborating nation. For details of ITER collaboration and the project, you may visit http://www.iter.org.
+#### Magnetic confinement
+
+We have seen in Section 4.3 (see also the box on helical motion of charged particles earlier in this chapter) that orbits of charged particles are helical. If the magnetic field is non-uniform, but does not change much during one circular orbit, then the radius of the helix will decrease as it enters stronger magnetic field and the radius will increase when it enters weaker magnetic fields. We consider two solenoids at a distance from each other, enclosed in an evacuated container (see figure below where we have not shown the container). Charged particles moving in the region between the two solenoids will start with a small radius. The radius will increase as field decreases and the radius will decrease again as field due to the second solenoid takes over. The solenoids act as a mirror or reflector. [See the direction of **F** as the particle approaches coil 2 in the figure. It has a horizontal component against the forward motion.] This makes the particles turn back when they approach the solenoid. Such an arrangement will act like *magnetic bottle* or magnetic container. The particles will never touch the sides of the container. Such magnetic bottles are of great use in confining the high energy plasma in fusion experiments. The plasma will destroy any other form of material container because of its high temperature. Another useful container is a toroid. Toroids are expected to play a key role in the *tokamak*, an equipment for plasma confinement in fusion power reactors. There is an international collaboration called the *International Thermonuclear Experimental Reactor* (ITER), being set up in France, for achieving controlled fusion, of which India is a collaborating nation. For details of ITER collaboration and the project, you may visit http://www.iter.org.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p153_fig01_13112026.png)
 
@@ -701,13 +717,17 @@ When a steady current of 1A is set up in a conductor, the quantity of charge tha
 
 **\*** It turns out that when we have time-dependent currents and/or charges in motion, Newton’s third law may not hold for forces between charges and/or conductors. An essential consequence of the Newton’s third law in mechanics is conservation of momentum of an isolated system. This, however, holds even for the case of time-dependent situations with electromagnetic fields, provided the momentum carried by fields is also taken into account.
 
-**Roget’s spiral for attraction between parallel currents** Magnetic effects are generally smaller than electric effects. As a consequence, the force between currents is rather small, because of the smallness of the factor µ. Hence it is difficult to demonstrate attraction or repulsion between currents. Thus, for 5 A current in each wire at a separation of 1cm, the force per metre would be 5 × 10⁻⁴ N, which is about 50 mg weight. It would be like pulling a wire by a string going over a pulley to which a 50 mg weight is attached. The displacement of the wire would be quite unnoticeable. With the use of a soft spring, we can increase the effective length of the parallel current and by using mercury, we can make the displacement of even a few mm observable very dramatically. You will also need a constant-current supply giving a constant current of about 5 A. Take a soft spring whose natural period of oscillations is about 0.5 – 1s. Hang it vertically and attach a pointed tip to its lower end, as shown in the figure here. Take some mercury in a dish and adjust the spring such that the tip is just above the mercury surface. Take the DC current source, connect one of its terminals to the upper end of the spring, and dip the other terminal in mercury. If the tip of the spring touches mercury, the circuit is completed through mercury. Let the DC source be put off to begin with. Let the tip be adjusted so that it just touches the mercury surface. Switch on the constant current supply, and watch the fascinating outcome. The spring shrinks with a jerk, the tip comes out of mercury (just by a mm or so), the circuit is broken, the current stops, the spring relaxes and tries to come back to its original position, the tip again touches mercury establishing a current in the circuit, and the cycle continues with tick, tick, tick,... In the beginning, you may require some small adjustments to get a good effect. Keep your face away from mercury vapour as it is poisonous. Do not inhale mercury vapour for long.
+### Roget’s spiral for attraction between parallel currents
+
+Magnetic effects are generally smaller than electric effects. As a consequence, the force between currents is rather small, because of the smallness of the factor µ. Hence it is difficult to demonstrate attraction or repulsion between currents. Thus, for 5 A current in each wire at a separation of 1cm, the force per metre would be 5 × 10⁻⁴ N, which is about 50 mg weight. It would be like pulling a wire by a string going over a pulley to which a 50 mg weight is attached. The displacement of the wire would be quite unnoticeable. With the use of a soft spring, we can increase the effective length of the parallel current and by using mercury, we can make the displacement of even a few mm observable very dramatically. You will also need a constant-current supply giving a constant current of about 5 A. Take a soft spring whose natural period of oscillations is about 0.5 – 1s. Hang it vertically and attach a pointed tip to its lower end, as shown in the figure here. Take some mercury in a dish and adjust the spring such that the tip is just above the mercury surface. Take the DC current source, connect one of its terminals to the upper end of the spring, and dip the other terminal in mercury. If the tip of the spring touches mercury, the circuit is completed through mercury. Let the DC source be put off to begin with. Let the tip be adjusted so that it just touches the mercury surface. Switch on the constant current supply, and watch the fascinating outcome. The spring shrinks with a jerk, the tip comes out of mercury (just by a mm or so), the circuit is broken, the current stops, the spring relaxes and tries to come back to its original position, the tip again touches mercury establishing a current in the circuit, and the cycle continues with tick, tick, tick,... In the beginning, you may require some small adjustments to get a good effect. Keep your face away from mercury vapour as it is poisonous. Do not inhale mercury vapour for long.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p156_fig01_13112026.png)
 
 **Example 4.10** The horizontal component of the earth’s magnetic field at a certain place is 3.0 ×10⁻⁵ T and the direction of the field is from the geographic south to the geographic north. A very long straight conductor is carrying a steady current of 1A. What is the force per unit length on it when it is placed on a horizontal table and the direction of the current is (a) east to west; (b) south to north? **Solution F** = *I****l*** **× B** *F* = *IlB* sinθ The force per unit length is *f* = *F*/*l* = *I B* sinθ (a) When the current is flowing from east to west, θ = 90° Hence, *f* = *I* B = 1 × 3 × 10⁻⁵ = 3 × 10⁻⁵ N m⁻¹
 
-This is larger than the value 2×10⁻⁷ Nm⁻¹ quoted in the definition o*f* the ampere. Hence it is important to eliminate the effect of the earth’s magnetic field and other stray fields while standardising the ampere. The direction of the force is downwards. This direction may be obtained by the directional property of cross product of vectors. (b) When the current is flowing from south to north, θ = 0° f = 0 Hence there is no force on the conductor.
+ **Example 4.10**
+
+This is larger than the value 2×10⁻⁷ Nm⁻¹ quoted in the definition of the ampere. Hence it is important to eliminate the effect of the earth’s magnetic field and other stray fields while standardising the ampere. The direction of the force is downwards. This direction may be obtained by the directional property of cross product of vectors. (b) When the current is flowing from south to north, θ = 0° *f* = 0 Hence there is no force on the conductor.
 
  **Example 4.10**
 
@@ -812,7 +832,7 @@ The direction is given by the right-hand thumb rule. (b) The magnetic moment is 
 The direction is once again given by the right-hand thumb rule.
 
 $$
-\tau = \left|\mathbf{m} \times \mathbf{B}\right| \quad \text{[from Eq. (4.29)]} \\ = m B \sin \theta
+\text{(c)}\quad \tau = \left|\mathbf{m} \times \mathbf{B}\right| \quad \text{[from Eq. (4.29)]} \\ = m B \sin \theta
 $$
 
 Initially, θ = 0. Thus, initial torque τᵢ = 0. Finally, θ = π/2 (or 90°). Thus, final torque τ*<sub>f</sub>* = *m B* = 10 × 2 = 20 N m. (d) From Newton’s second law,
@@ -838,7 +858,7 @@ $$
 Integrating from θ = 0 to θ = π/2,
 
 $$
-\mathcal{I} \int_{0}^{\omega_f} \omega \, d\omega = mB \int_{0}^{\pi/2} \sin\theta \, d\theta \\ \mathcal{I} \frac{\omega_f^2}{2} = -m B \cos\theta \Big|_{0}^{\pi/2} = m B \\ \omega_f = \left( \frac{2 mB}{\mathcal{I}} \right)^{1/2} = \left( \frac{2 \times 20}{10^{-1}} \right)^{1/2} = 20 \mathrm{s.}^{-1}
+\begin{array}{l}\displaystyle \mathcal{I} \int_{0}^{\omega_f} \omega \, d\omega = mB \int_{0}^{\pi/2} \sin\theta \, d\theta \\[16pt] \displaystyle \mathcal{I} \frac{\omega_f^2}{2} = -m B \cos\theta \Big|_{0}^{\pi/2} = m B \\[16pt] \displaystyle \omega_f = \left( \frac{2 mB}{\mathcal{I}} \right)^{1/2} = \left( \frac{2 \times 20}{10^{-1}} \right)^{1/2} = 20 \mathrm{s.}^{-1}\end{array}
 $$
 
  **Example 4.11**
@@ -879,6 +899,8 @@ $$
 \begin{aligned} &\mu_0 \rightarrow 1/\varepsilon_0 \\ &\mathbf{m} \rightarrow \mathbf{p}_e \ \text{(electrostatic dipole)} \\ &\mathbf{B} \rightarrow \mathbf{E} \ \text{(electrostatic field)} \end{aligned}
 $$
 
+We then obtain,
+
 $$
 \mathbf{E} = \frac{2\mathbf{p}_e}{4\pi\varepsilon_0 x^3}
 $$
@@ -907,7 +929,7 @@ We have shown that a current loop (i) produces a magnetic field (see Fig. 4.12) 
 
 In Chapter 12 we shall read about the Bohr model of the hydrogen atom. You may perhaps have heard of this model which was proposed by the Danish physicist Niels Bohr in 1911 and was a stepping stone to a new kind of mechanics, namely, quantum mechanics. In the Bohr model, the electron (a negatively charged particle) revolves around a positively charged nucleus much as a planet revolves around the sun. The force in the former case is electrostatic (Coulomb force) while it is gravitational for the planet-Sun case. We show this Bohr picture of the electron in Fig. 4.23.
 
-![FIGURE 4.23 In the Bohr model of hydrogen-like atoms, the negatively charged electron is revolving with uniform speed around a centrally placed positively charged (+Z e) nucleus. The uniform circular motion of the electron constitutes a current. The direction of the magnetic moment is into the plane of the paper and is indicated separately by ⊗.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p162_fig01_13112026.png)
+![FIGURE 4.23 In the Bohr model of hydrogen-like atoms, the negatively charged electron is revolving with uniform speed around a centrally placed positively charged (+Z e) nucleus. The uniform circular motion of the electron constitutes a current. The direction of the magnetic moment is into the plane of the paper and is indicated separately by ⊗.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p162_fig01-fdcc30f5_07122026_ad1996c9.png)
 
 **FIGURE 4.23** In the Bohr model of hydrogen-like atoms, the negatively charged electron is revolving with uniform speed around a centrally placed positively charged (+*Z e*) nucleus. The uniform circular motion of the electron constitutes a current. The direction of the magnetic moment is into the plane of the paper and is indicated separately by ⊗.
 
@@ -927,7 +949,7 @@ Substituting in Eq. (4.32), we have *I* = *ev*/2π*r*.
 
 There will be a magnetic moment, usually denoted by µₗ, associated with this circulating current. From Eq. (4.28) its magnitude is, µₗ = Iπ*r*² = *evr*/2.
 
-The direction of this magnetic moment is into the plane of the paper in Fig. 4.23. [This follows fro*m* the right-hand rule discussed earlier and the fact that the negatively charged electron is moving anticlockwise, leading to a clockwise current.] Multiplying and dividing the right-hand side of the above expression by the electron mass mₑ, we have,
+The direction of this magnetic moment is into the plane of the paper in Fig. 4.23. [This follows from the right-hand rule discussed earlier and the fact that the negatively charged electron is moving anticlockwise, leading to a clockwise current.] Multiplying and dividing the right-hand side of the above expression by the electron mass mₑ, we have,
 
 $$
 \mu_l = \frac{e}{2m_e}(m_e v r) \\ = \frac{e}{2m_e} l \tag{4.34}
@@ -995,7 +1017,7 @@ The quantity in brackets is a constant for a given galvanometer.
 
 The galvanometer can be used in a number of ways. It can be used as a detector to check if a current is flowing in the circuit. We have come across this usage in the Wheatstone’s bridge arrangement. In this usage the neutral position of the pointer (when no current is flowing through the galvanometer) is in the middle of the scale and not at the left end as shown in Fig.4.24. Depending on the direction of the current, the pointer’s deflection is either to the right or the left.
 
-The galvanomete*r* cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called *shunt resistance*, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,
+The galvanometer cannot as such be used as an ammeter to measure the value of the current in a given circuit. This is for two reasons: (i) Galvanometer is a very sensitive device, it gives a full-scale deflection for a current of the order of µA. (ii) For measuring currents, the galvanometer has to be connected in series, and as it has a large resistance, this will change the value of the current in the circuit. To overcome these difficulties, one attaches a small resistance rₛ, called *shunt resistance*, in parallel with the galvanometer coil; so that most of the current passes through the shunt. The resistance of this arrangement is,
 
 $$
 R_G \, r_s / (R_G + r_s) \simeq r_s \qquad \text{if} \quad R_G \gg r_s
@@ -1003,9 +1025,9 @@ $$
 
 If rₛ has small value, in relation to the resistance of the rest of the circuit *R*<sub>c</sub>, the effect of introducing the measuring instrument is also small and negligible. This arrangement is schematically shown in Fig. 4.25. The scale of this ammeter is calibrated and then graduated to read off the current value with ease. We define the *current sensitivity of the galvanometer as the deflection per unit current*. From Eq. (4.38) this current sensitivity is,
 
-![FIGURE 4.25 Conversion of a galvanometer (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p165_fig01_13112026.png)
+![FIGURE 4.25 Conversion of a galvanometer (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p165_fig01-2a342696_07122026_b53b4636.png)
 
-**FIGURE 4.25** Conversion of a galvanomete*r* (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.
+**FIGURE 4.25** Conversion of a galvanometer (G) to an ammeter by the introduction of a shunt resistance rₛ of very small value in parallel.
 
 $$
 \frac{\phi}{I} = \frac{NAB}{k} \tag{4.39}
@@ -1019,7 +1041,7 @@ $$
 R_G + R \simeq R : \text{large}
 $$
 
-![FIGURE 4.26 Conversion of a galvanometer (G) to a voltmeter by the introduction of a resistance R of large value in series.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p165_fig02_13112026.png)
+![FIGURE 4.26 Conversion of a galvanometer (G) to a voltmeter by the introduction of a resistance R of large value in series.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p165_fig02-39a45a34_07122026_73a4d4ad.png)
 
 **FIGURE 4.26** Conversion of a galvanometer (G) to a voltmeter by the introduction of a resistance *R* of large value in series.
 
@@ -1043,7 +1065,7 @@ $$
 
 remains unchanged. So in general, the modification needed for conversion of a galvanometer to an ammeter will be different from what is needed for converting it into a voltmeter.
 
-**Example 4.13** In the circuit (Fig. 4.27) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance *R<sub>G</sub>* = 60.00 Ω; (b) is a galvanomete*r* described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?
+**Example 4.13** In the circuit (Fig. 4.27) the current is to be measured. What is the value of the current if the ammeter shown (a) is a galvanometer with a resistance *R<sub>G</sub>* = 60.00 Ω; (b) is a galvanometer described in (a) but converted to an ammeter by a shunt resistance rₛ = 0.02 Ω; (c) is an ideal ammeter with zero resistance?
 
 **Example 4.13**
 
@@ -1106,13 +1128,7 @@ $$
 B = \frac{\mu_0 I}{2R}
 $$
 
-6. *Ampere’s Circuital Law*: Let an open surface S be bounded by a loop C. Then the Ampere’s law states that
-
-$$
-\oint_{C} \mathbf{B}.d\mathbf{l} = \mu_0 I
-$$
-
-where I refers to the current passing through S. The sign of *I* is determined from the right-hand rule. We have discussed a simplified form of this law. If **B** is directed along the tangent to every point on the perimeter *L* of a closed curve and is constant in magnitude along perimeter then, *BL* = µ₀ Iₑ where Iₑ is the net current enclosed by the closed circuit.
+6. *Ampere’s Circuital Law*: Let an open surface S be bounded by a loop C. Then the Ampere’s law states that $\oint_C \mathbf{B}.d\mathbf{l} = \mu_0 I$ where I refers to the current passing through S. The sign of I is determined from the right-hand rule. We have discussed a simplified form of this law. If B is directed along the tangent to every point on the perimeter L of a closed curve and is constant in magnitude along perimeter then, BL = µ₀ *I*ₑ where Iₑ is the net current enclosed by the closed circuit.
 
 7. The magnitude of the magnetic field at a distance *R* from a long, straight wire carrying a current *I* is given by:
 
@@ -1138,7 +1154,7 @@ $$
 \mu_l = \frac{e}{2m} l
 $$
 
-where *l* is the magnitude of the angular momentum of the circulating electron about the central nucleus. The smallest value of µₗ is called the Bohr magneton µ<sub>B</sub> and it is µ<sub>B</sub> = 9.27×10⁻²⁴ J/T 12. A moving coil galvanomete*r* can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.
+where *l* is the magnitude of the angular momentum of the circulating electron about the central nucleus. The smallest value of µₗ is called the Bohr magneton µ<sub>B</sub> and it is µ<sub>B</sub> = 9.27×10⁻²⁴ J/T 12. A moving coil galvanometer can be converted into a ammeter by introducing a shunt resistance rₛ, of small value in parallel. It can be converted into a voltmeter by introducing a resistance of a large value in series.
 
 | Physical Quantity | Symbol | Nature | Dimensions | Units | Remarks |
 | --- | --- | --- | --- | --- | --- |
@@ -1152,6 +1168,10 @@ where *l* is the magnitude of the angular momentum of the circulating electron a
 1. Electrostatic field lines originate at a positive charge and terminate at a negative charge or fade at infinity. Magnetic field lines always form closed loops.
 2. The discussion in this Chapter holds only for steady currents which do not vary with time. When currents vary with time Newton’s third law is valid only if momentum carried by the electromagnetic field is taken into account.
 3. Recall the expression for the Lorentz force,
+
+$$
+\mathbf{F} = q\,(\mathbf{v} \times \mathbf{B} + \mathbf{E})
+$$
 
 This velocity dependent force has occupied the attention of some of the greatest scientific thinkers. If one switches to a frame with instantaneous velocity **v**, the magnetic part of the force vanishes. The motion of the charged particle is then explained by arguing that there exists an appropriate electric field in the new frame. We shall not discuss the details of this mechanism. However, we stress that the resolution of this paradox implies that electricity and magnetism are linked phenomena (*electromagnetism*) and that the Lorentz force expression *does not* imply a universal preferred frame of reference in nature. 4. Ampere’s Circuital law is not independent of the Biot-Savart law. It can be derived from the Biot-Savart law. Its relationship to the Biot-Savart law is similar to the relationship between Gauss’s law and Coulomb’s law.
 
@@ -1192,71 +1212,49 @@ This velocity dependent force has occupied the attention of some of the greatest
 
 ### ADDITIONAL EXERCISES
 
-**4.14** Two concentric circular coils X and Y of radii 16 cm and 10 cm, respectively, lie in the same vertical plane containing the north to south direction. Coil X has 20 turns and carries a current of 16 A; coil Y has 25 turns and carries a current of 18 A. The sense of the current in X is anticlockwise, and clockwise in Y, for an observer looking at the coils facing west. Give the magnitude and direction of the net magnetic field due to the coils at their centre.
+- **4.14** Two concentric circular coils X and Y of radii 16 cm and 10 cm, respectively, lie in the same vertical plane containing the north to south direction. Coil X has 20 turns and carries a current of 16 A; coil Y has 25 turns and carries a current of 18 A. The sense of the current in X is anticlockwise, and clockwise in Y, for an observer looking at the coils facing west. Give the magnitude and direction of the net magnetic field due to the coils at their centre.
+- **4.15** A magnetic field of 100 G (1 G = 10⁻⁴ T) is required which is uniform in a region of linear dimension about 10 cm and area of cross-section about 10⁻³ m². The maximum current-carrying capacity of a given coil of wire is 15 A and the number of turns per unit length that can be wound round a core is at most 1000 turns m⁻¹. Suggest some appropriate design particulars of a solenoid for the required purpose. Assume the core is not ferromagnetic.
+- **4.16** For a circular coil of radius *R* and *N* turns carrying current *I*, the magnitude of the magnetic field at a point on its axis at a distance *x* from its centre is given by,
 
-**4.15** A magnetic field of 100 G (1 G = 10⁻⁴ T) is required which is uniform in a region of linear dimension about 10 cm and area of cross-section about 10⁻³ m². The maximum current-carrying capacity of a given coil of wire is 15 A and the number of turns per unit length that can be wound round a core is at most 1000 turns m⁻¹. Suggest some appropriate design particulars of a solenoid for the required purpose. Assume the core is not ferromagnetic.
+$$
+B = \frac{\mu_0 I R^2 N}{2\left(x^2 + R^2\right)^{3/2}}
+$$
 
-**4.16** For a circular coil of radius *R* and *N* turns carrying current *I*, the magnitude of the magnetic field at a point on its axis at a distance *x* from its centre is given by,
+(a) Show that this reduces to the familiar result for field at the centre of the coil. (b) Consider two parallel co-axial circular coils of equal radius *R*, and number of turns *N*, carrying equal currents in the same direction, and separated by a distance *R*. Show that the field on the axis around the mid-point between the coils is uniform over a distance that is small as compared to *R*, and is given by,
 
-   $B = \frac\mu_0 I R^2 N2(x^2 + R^2)^3/2$
+$$
+B = 0.72 \frac{\mu_0 NI}{R}, \quad \text{approximately.}
+$$
 
-   $B = 0.72 \frac{\mu_0 NI}{R}, \quad \text{approximately.}$
+[Such an arrangement to produce a nearly uniform magnetic field over a small region is known as *Helmholtz coils*.]
 
-   (a) Show that this reduces to the familiar result for field at the centre of the coil. (b) Consider two parallel co-axial circular coils of equal radius *R*, and number of turns *N*, carrying equal currents in the same direction, and separated by a distance *R*. Show that the field on the axis around the mid-point between the coils is uniform over a distance that is small as compared to *R*, and is given by,
+- **4.17** A toroid has a core (non-ferromagnetic) of inner radius 25 cm and outer radius 26 cm, around which 3500 turns of a wire are wound. If the current in the wire is 11 A, what is the magnetic field (a) outside the toroid, (b) inside the core of the toroid, and (c) in the empty space surrounded by the toroid.
+- **4.18** Answer the following questions:
+- (a) A magnetic field that varies in magnitude from point to point but has a constant direction (east to west) is set up in a chamber. A charged particle enters the chamber and travels undeflected
 
-   [Such an arrangement to produce a nearly uniform magnetic field over a small region is known as *Helmholtz coils*.]
+- along a straight path with constant speed. What can you say about the initial velocity of the particle?
+- (b) A charged particle enters an environment of a strong and non-uniform magnetic field varying from point to point both in magnitude and direction, and comes out of it following a complicated trajectory. Would its final speed equal the initial speed if it suffered no collisions with the environment?
+- (c) An electron travelling west to east enters a chamber having a uniform electrostatic field in north to south direction. Specify the direction in which a uniform magnetic field should be set up to prevent the electron from deflecting from its straight line path.
+- **4.19** An electron emitted by a heated cathode and accelerated through a potential difference of 2.0 kV, enters a region with uniform magnetic field of 0.15 T. Determine the trajectory of the electron if the field (a) is transverse to its initial velocity, (b) makes an angle of 30° with the initial velocity.
+- **4.20** A magnetic field set up using Helmholtz coils (described in Exercise 4.16) is uniform in a small region and has a magnitude of 0.75 T. In the same region, a uniform electrostatic field is maintained in a direction normal to the common axis of the coils. A narrow beam of (single species) charged particles all accelerated through 15 kV enters this region in a direction perpendicular to both the axis of the coils and the electrostatic field. If the beam remains undeflected when the electrostatic field is 9.0 × 10⁻⁵ V m⁻¹, make a simple guess as to what the beam contains. Why is the answer not unique?
+- **4.21** A straight horizontal conducting rod of length 0.45 m and mass 60 g is suspended by two vertical wires at its ends. A current of 5.0 A is set up in the rod through the wires.
+- (a) What magnetic field should be set up normal to the conductor in order that the tension in the wires is zero?
+- (b) What will be the total tension in the wires if the direction of current is reversed keeping the magnetic field same as before? (Ignore the mass of the wires.) g = 9.8 m s⁻².
+- **4.22** The wires which connect the battery of an automobile to its starting motor carry a current of 300 A (for a short time). What is the force per unit length between the wires if they are 70 cm long and 1.5 cm apart? Is the force attractive or repulsive?
+- **4.23** A uniform magnetic field of 1.5 T exists in a cylindrical region of radius10.0 cm, its direction parallel to the axis along east to west. A wire carrying current of 7.0 A in the north to south direction passes through this region. What is the magnitude and direction of the force on the wire if,
+- (a) the wire intersects the axis,
+- (b) the wire is turned from N-S to northeast-northwest direction,
+- (c) the wire in the N-S direction is lowered from the axis by a distance of 6.0 cm?
+- **4.24** A uniform magnetic field of 3000 G is established along the positive *z*-direction. A rectangular loop of sides 10 cm and 5 cm carries a current of 12 A. What is the torque on the loop in the different cases shown in Fig. 4.28? What is the force on each case? Which case corresponds to stable equilibrium?
 
-**4.17** A toroid has a core (non-ferromagnetic) of inner radius 25 cm and outer radius 26 cm, around which 3500 turns of a wire are wound. If the current in the wire is 11 A, what is the magnetic field
-
-   (a) outside the toroid,  (b) inside the core of the toroid, and  (c) in the empty space surrounded by the toroid.
-
-**4.18** Answer the following questions:
-(a) A magnetic field that varies in magnitude from point to point but has a constant direction (east to west) is set up in a chamber. A charged particle enters the chamber and travels undeflected
-
-   along a straight path with constant speed. What can you say about the initial velocity of the particle?
-
-   (b) A charged particle enters an environment of a strong and non-uniform magnetic field varying from point to point both in magnitude and direction, and comes out of it following a complicated trajectory. Would its final speed equal the initial speed if it suffered no collisions with the environment?
-
-   (c) An electron travelling west to east enters a chamber having a uniform electrostatic field in north to south direction. Specify the direction in which a uniform magnetic field should be set up to prevent the electron from deflecting from its straight line path.
-
-**4.19** An electron emitted by a heated cathode and accelerated through a potential difference of 2.0 kV, enters a region with uniform magnetic field of 0.15 T. Determine the trajectory of the electron if the field
-
-   (a) is transverse to its initial velocity,  (b) makes an angle of 30° with the initial velocity.
-
-**4.20** A magnetic field set up using Helmholtz coils (described in Exercise 4.16) is uniform in a small region and has a magnitude of 0.75 T. In the same region, a uniform electrostatic field is maintained in a direction normal to the common axis of the coils. A narrow beam of (single species) charged particles all accelerated through 15 kV enters this region in a direction perpendicular to both the axis of the coils and the electrostatic field. If the beam remains undeflected when the electrostatic field is 9.0 × 10⁻⁵ V m⁻¹, make a simple guess as to what the beam contains. Why is the answer not unique?
-
-**4.21** A straight horizontal conducting rod of length 0.45 m and mass 60 g is suspended by two vertical wires at its ends. A current of 5.0 A is set up in the rod through the wires.
-
-   (a) What magnetic field should be set up normal to the conductor in order that the tension in the wires is zero?
-
-   (b) What will be the total tension in the wires if the direction of current is reversed keeping the magnetic field same as before? (Ignore the mass of the wires.) g = 9.8 m s⁻².
-
-**4.22** The wires which connect the battery of an automobile to its starting motor carry a current of 300 A (for a short time). What is the force per unit length between the wires if they are 70 cm long and 1.5 cm apart? Is the force attractive or repulsive?
-
-**4.23** A uniform magnetic field of 1.5 T exists in a cylindrical region of radius10.0 cm, its direction parallel to the axis along east to west. A wire carrying current of 7.0 A in the north to south direction passes through this region. What is the magnitude and direction of the force on the wire if,
-
-   (a) the wire intersects the axis,
-
-   (b) the wire is turned from N-S to northeast-northwest direction,
-
-   (c) the wire in the N-S direction is lowered from the axis by a distance of 6.0 cm?
-
-**4.24** A uniform magnetic field of 3000 G is established along the positive *z*-direction. A rectangular loop of sides 10 cm and 5 cm carries a current of 12 A. What is the torque on the loop in the different cases shown in Fig. 4.28? What is the force on each case? Which case corresponds to stable equilibrium?
-
-![FIGURE 4.28](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch04/p172_fig01_13112026.png)
+![FIGURE 4.28](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY12O/ch04/p172_fig01-8a5298c7_07122026_3e43e3ee.png)
 
 **FIGURE 4.28**
 
-**4.25** A circular coil of 20 turns and radius 10 cm is placed in a uniform magnetic field of 0.10 T normal to the plane of the coil. If the current in the coil is 5.0 A, what is the
-
-   (a) total torque on the coil,
-
-   (b) total force on the coil,
-
-   (c) average force on each electron in the coil due to the magnetic field? (The coil is made of copper wire of cross-sectional area 10⁻⁵ m², and the free electron density in copper is given to be about 10²⁹ m⁻³.)
-
-**4.26** A solenoid 60 cm long and of radius 4.0 cm has 3 layers of windings of 300 turns each. A 2.0 cm long wire of mass 2.5 g lies inside the solenoid (near its centre) normal to its axis; both the wire and the axis of the solenoid are in the horizontal plane. The wire is connected through two leads parallel to the axis of the solenoid to an external battery which supplies a current of 6.0 A in the wire. What value of current (with appropriate sense of circulation) in the windings of the solenoid can support the weight of the wire? *g* = 9.8 m s⁻².
-
-**4.27** A galvanometer coil has a resistance of 12 Ω and the metre shows full scale deflection for a current of 3 mA. How will you convert the metre into a voltmeter of range 0 to 18 V?
-
-**4.28** A galvanometer coil has a resistance of 15 Ω and the metre shows full scale deflection for a current of 4 mA. How will you convert the metre into an ammeter of range 0 to 6 A?
+- **4.25** A circular coil of 20 turns and radius 10 cm is placed in a uniform magnetic field of 0.10 T normal to the plane of the coil. If the current in the coil is 5.0 A, what is the
+- (a) total torque on the coil,
+- (b) total force on the coil,
+- (c) average force on each electron in the coil due to the magnetic field? (The coil is made of copper wire of cross-sectional area 10⁻⁵ m², and the free electron density in copper is given to be about 10²⁹ m⁻³.)
+- **4.26** A solenoid 60 cm long and of radius 4.0 cm has 3 layers of windings of 300 turns each. A 2.0 cm long wire of mass 2.5 g lies inside the solenoid (near its centre) normal to its axis; both the wire and the axis of the solenoid are in the horizontal plane. The wire is connected through two leads parallel to the axis of the solenoid to an external battery which supplies a current of 6.0 A in the wire. What value of current (with appropriate sense of circulation) in the windings of the solenoid can support the weight of the wire? *g* = 9.8 m s⁻².
+- **4.27** A galvanometer coil has a resistance of 12 Ω and the metre shows full scale deflection for a current of 3 mA. How will you convert the metre into a voltmeter of range 0 to 18 V?
+- **4.28** A galvanometer coil has a resistance of 15 Ω and the metre shows full scale deflection for a current of 4 mA. How will you convert the metre into an ammeter of range 0 to 6 A?

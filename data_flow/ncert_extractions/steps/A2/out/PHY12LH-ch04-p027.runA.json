@@ -1,0 +1,240 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "heading",
+      "text": "सारांश",
+      "continues_from_previous": false
+    },
+    {
+      "n": 2,
+      "kind": "paragraph",
+      "text": "1. चुंबकीय क्षेत्र B पर विद्युत क्षेत्र E की उपस्थिति में v वेग से गतिमान किसी आवेश q पर लगने वाले कुल बल को लोरेंज बल कहते हैं। इसे नीचे दिए गए व्यंजक द्वारा व्यक्त किया जाता है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "q"
+      ]
+    },
+    {
+      "n": 3,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        220,
+        488,
+        435,
+        524
+      ],
+      "text": ""
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "चुंबकीय क्षेत्र q (v × B), v के अभिलंबवत है तथा किया गया कार्य शून्य है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "q"
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "2. l लंबाई के किसी सीधे चालक जिससे स्थायी विद्युत धारा I प्रवाहित हो रही है, किसी एकसमान बाह्य चुंबकीय क्षेत्र में बल F का अनुभव करता है,",
+      "bold_terms": [],
+      "italic_terms": [
+        "l",
+        "I"
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        220,
+        642,
+        358,
+        676
+      ],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "यहाँ |l| = l तथा l की दिशा विद्युत धारा की दिशा द्वारा प्रदान की जाती है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "l"
+      ]
+    },
+    {
+      "n": 8,
+      "kind": "paragraph",
+      "text": "3. किसी एकसमान चुंबकीय क्षेत्र में, कोई आवेश q, B के अभिलंबवत तल में वृत्ताकार कक्षा में गतिमान है। इसकी एकसमान वर्तुल गति की आवृत्ति को साइक्लोट्रॉन आवृत्ति कहते हैं जिसे इस प्रकार व्यक्त किया जाता है—",
+      "bold_terms": [],
+      "italic_terms": [
+        "q",
+        "साइक्लोट्रॉन आवृत्ति"
+      ]
+    },
+    {
+      "n": 9,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        222,
+        836,
+        364,
+        914
+      ],
+      "text": ""
+    },
+    {
+      "n": 10,
+      "kind": "paragraph",
+      "text": "यह आवृत्ति कण की चाल तथा त्रिज्या पर निर्भर नहीं करती। इस तथ्य का उपयोग साइक्लोट्रॉन नामक मशीन में किया जाता है जो आवेशित कणों को त्वरित करने में उपयोगी होता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "4. बायो-सावर्ट नियम के अनुसार dl लंबाई के किसी अवयव जिससे अपरिवर्ती विद्युत धारा I प्रवाहित हो रही है, के कारण r सदिश दूरी पर स्थित किसी बिंदु P पर चुंबकीय क्षेत्र dB इस प्रकार व्यक्त किया जाता है—",
+      "bold_terms": [],
+      "italic_terms": [
+        "I"
+      ]
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        222,
+        1154,
+        426,
+        1232
+      ],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "P पर कुल क्षेत्र प्राप्त करने के लिए हमें इस सदिश व्यंजक को चालक की समस्त लंबाई के लिए समाकलित करना चाहिए।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "paragraph",
+      "text": "5. त्रिज्या R की वृत्ताकार कुंडली जिससे I धारा प्रवाहित हो रही है, के कारण केंद्र से अक्षीय दूरी x पर चुंबकीय क्षेत्र का परिमाण",
+      "bold_terms": [],
+      "italic_terms": [
+        "R",
+        "I",
+        "x"
+      ]
+    },
+    {
+      "n": 15,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        222,
+        1402,
+        454,
+        1484
+      ],
+      "text": ""
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "कुंडली के केंद्र पर इस क्षेत्र का परिमाण",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 17,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        222,
+        1538,
+        336,
+        1614
+      ],
+      "text": ""
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "6. ऐम्पियर का परिपथीय नियम : मान लीजिए कोई खुला पृष्ठ S किसी पाश C द्वारा परिबद्ध है। तब ऐम्पियर के नियम के अनुसार",
+      "bold_terms": [],
+      "italic_terms": [
+        "ऐम्पियर का परिपथीय नियम"
+      ]
+    },
+    {
+      "n": 19,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        602,
+        1650,
+        768,
+        1720
+      ],
+      "text": ""
+    },
+    {
+      "n": 20,
+      "kind": "paragraph",
+      "text": "यहाँ I पृष्ठ S से प्रवाहित विद्युत धारा है। I का चिह्न दक्षिण हस्त नियम द्वारा निर्धारित किया जाता है। हमने यहाँ इस नियम के सरलीकृत रूप पर चर्चा की है। यदि B बंद वक्र की परिधि L के हर बिंदु पर स्पर्शी के अनुदिश निर्दिष्ट है तथा परिधि के अनुदिश इसका परिमाण नियत है तो",
+      "bold_terms": [],
+      "italic_terms": [
+        "I",
+        "L"
+      ]
+    },
+    {
+      "n": 21,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        220,
+        1840,
+        350,
+        1882
+      ],
+      "text": ""
+    },
+    {
+      "n": 22,
+      "kind": "paragraph",
+      "text": "यहाँ Iₑ बंद परिपथ द्वारा परिबद्ध नेट विद्युत धारा है।",
+      "bold_terms": [],
+      "italic_terms": [
+        "Iₑ"
+      ]
+    },
+    {
+      "n": 23,
+      "kind": "paragraph",
+      "text": "7. किसी लंबे सीधे तार जिससे I विद्युत धारा प्रवाहित हो रही है, से R दूरी पर स्थित किसी बिंदु पर चुंबकीय क्षेत्र का परिमाण",
+      "bold_terms": [],
+      "italic_terms": [
+        "I",
+        "R"
+      ]
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "131",
+    "गतिमान आवेश और चुंबकत्व",
+    "Reprint 2026-27"
+  ],
+  "note": "The whole page is the tinted summary panel (सारांश), items 1-7; item 7 breaks off before its formula, which is on the next page. In item 6 the Ampere integral (n=19) is printed INLINE, in the same line as the words before and after it, so n=18, n=19 and n=20 are one running sentence line; it is missing from the text layer, so it is deferred as needs_special. In n=7 the l inside the bars and the l after तथा are bold (vector); only the l after the equals sign is italic. The footer stamp on this page is 'Reprint 2026-27', not '2024-25'."
+}

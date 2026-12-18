@@ -1,0 +1,98 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "question",
+   "text": "5.4 One end of a string of length l is connected to a particle of mass m and the other to a small peg on a smooth horizontal table. If the particle moves in a circle with speed v the net force on the particle (directed towards the centre) is :\n(i) T, (ii) T − mv²/l, (iii) T + mv²/l, (iv) 0",
+   "continues_from_previous": false
+  },
+  {
+   "n": 101,
+   "kind": "paragraph",
+   "text": "T is the tension in the string. [Choose the correct alternative].",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "question",
+   "text": "5.5 A constant retarding force of 50 N is applied to a body of mass 20 kg moving initially with a speed of 15 m s⁻¹. How long does the body take to stop ?"
+  },
+  {
+   "n": 3,
+   "kind": "question",
+   "text": "5.6 A constant force acting on a body of mass 3.0 kg changes its speed from 2.0 m s⁻¹ to 3.5 m s⁻¹ in 25 s. The direction of the motion of the body remains unchanged. What is the magnitude and direction of the force ?"
+  },
+  {
+   "n": 4,
+   "kind": "question",
+   "text": "5.7 A body of mass 5 kg is acted upon by two perpendicular forces 8 N and 6 N. Give the magnitude and direction of the acceleration of the body."
+  },
+  {
+   "n": 5,
+   "kind": "question",
+   "text": "5.8 The driver of a three-wheeler moving with a speed of 36 km/h sees a child standing in the middle of the road and brings his vehicle to rest in 4.0 s just in time to save the child. What is the average retarding force on the vehicle ? The mass of the three-wheeler is 400 kg and the mass of the driver is 65 kg."
+  },
+  {
+   "n": 6,
+   "kind": "question",
+   "text": "5.9 A rocket with a lift-off mass 20,000 kg is blasted upwards with an initial acceleration of 5.0 m s⁻². Calculate the initial thrust (force) of the blast."
+  },
+  {
+   "n": 7,
+   "kind": "question",
+   "text": "5.10 A body of mass 0.40 kg moving initially with a constant speed of 10 m s⁻¹ to the north is subject to a constant force of 8.0 N directed towards the south for 30 s. Take the instant the force is applied to be t = 0, the position of the body at that time to be x = 0, and predict its position at t = –5 s, 25 s, 100 s."
+  },
+  {
+   "n": 8,
+   "kind": "question",
+   "text": "5.11 A truck starts from rest and accelerates uniformly at 2.0 m s⁻². At t = 10 s, a stone is dropped by a person standing on the top of the truck (6 m high from the ground). What are the (a) velocity, and (b) acceleration of the stone at t = 11s ? (Neglect air resistance.)"
+  },
+  {
+   "n": 9,
+   "kind": "question",
+   "text": "5.12 A bob of mass 0.1 kg hung from the ceiling of a room by a string 2 m long is set into oscillation. The speed of the bob at its mean position is 1 m s⁻¹. What is the trajectory of the bob if the string is cut when the bob is (a) at one of its extreme positions, (b) at its mean position."
+  },
+  {
+   "n": 10,
+   "kind": "question",
+   "text": "5.13 A man of mass 70 kg stands on a weighing scale in a lift which is moving\n(a) upwards with a uniform speed of 10 m s⁻¹,\n(b) downwards with a uniform acceleration of 5 m s⁻²,\n(c) upwards with a uniform acceleration of 5 m s⁻².\nWhat would be the readings on the scale in each case?\n(d) What would be the reading if the lift mechanism failed and it hurtled down freely under gravity ?"
+  },
+  {
+   "n": 11,
+   "kind": "question",
+   "text": "5.14 Figure 5.16 shows the position-time graph of a particle of mass 4 kg. What is the (a) force on the particle for t < 0, t > 4 s, 0 < t < 4 s? (b) impulse at t = 0 and t = 4 s ? (Consider one-dimensional motion only)."
+  },
+  {
+   "n": 12,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    708,
+    1488,
+    1210,
+    1790
+   ],
+   "text": ""
+  },
+  {
+   "n": 13,
+   "kind": "figure_caption",
+   "text": "Fig. 5.16"
+  },
+  {
+   "n": 14,
+   "kind": "question",
+   "text": "5.15 Two bodies of masses 10 kg and 20 kg respectively kept on a smooth, horizontal surface are tied to the ends of a light string. A horizontal force F = 600 N is applied to (i) A, (ii) B along the direction of string. What is the tension in the string in each case?",
+   "continues_on_next": false
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "110",
+  "PHYSICS",
+  "2022-23"
+ ],
+ "note": "Exercises page: one block per question (5.4-5.15). In 5.4 the option line prints stacked fractions mv²/l; the text layer scrambles them, so they are written inline from the image as T − mv²/l and T + mv²/l. Fig. 5.16 (position-time graph) deferred as a figure; its caption is a separate figure_caption block. Single-letter italic scalars (l, m, v, T, t, x) not listed as italic terms. Reprint stamp on this page is 2022-23. | retry2: 5.4's closing sentence a block of its own."
+}

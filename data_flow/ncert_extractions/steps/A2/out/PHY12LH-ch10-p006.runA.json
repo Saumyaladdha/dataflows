@@ -1,0 +1,107 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "उपरोक्त समीकरण में अंतर्निहित है कि जब तरंग सघन माध्यम में अपवर्तित होती है (v₁ > v₂), तो तरंगदैर्घ्य तथा संचरण की चाल कम हो जाती है, लेकिन आवृत्ति ν (= v/λ) उतनी ही रहती है।",
+      "continues_from_previous": false,
+      "bold_terms": [],
+      "italic_terms": ["v₁", "v₂", "आवृत्ति ν", "v", "उतनी ही रहती है"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "10.3.2 विरल माध्यम पर अपवर्तन"
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "आइए, एक समतल तरंग के विरल माध्यम में होने वाले अपवर्तन पर विचार करें, अर्थात v₂ > v₁। पहले की भाँति ही कार्यवाही करते हुए हम चित्र 10.5 में दर्शाए अनुसार अपवर्तित तरंगाग्र का निर्माण कर सकते हैं। अब अपवर्तन कोण आपतन कोण से बड़ा होगा; तथापि इस बार भी n₁ sin i = n₂ sin r । हम एक कोण i_c को निम्न समीकरण द्वारा परिभाषित कर सकते हैं",
+      "bold_terms": [],
+      "italic_terms": ["v₂", "v₁", "n₁", "i", "n₂", "r", "i_c"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [495, 638, 1452, 718],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "अत:, यदि i = i_c तब sin r = 1 तथा r = 90°। स्पष्टतया, i > i_c के लिए कोई भी अपवर्तित तरंग प्राप्त नहीं होगी। कोण i_c को क्रांतिक कोण कहते हैं तथा क्रांतिक कोण से अधिक सभी आपतन कोणों के लिए हमें कोई भी अपवर्तित तरंग प्राप्त नहीं होगी तथा तरंग का पूर्ण आंतरिक परावर्तन हो जाएगा। पूर्ण आंतरिक परावर्तन की परिघटना तथा इसके अनुप्रयोगों की परिचर्चा अनुच्छेद 9.4 में की गई थी।",
+      "bold_terms": [],
+      "italic_terms": ["i", "i_c", "r", "क्रांतिक कोण", "पूर्ण आंतरिक परावर्तन"]
+    },
+    {
+      "n": 6,
+      "kind": "heading",
+      "text": "10.3.3 समतल पृष्ठ से एक समतल तरंग का परावर्तन"
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "अब हम एक परावर्तक पृष्ठ MN पर किसी कोण i से आपतित एक समतल तरंग AB पर विचार करते हैं। यदि v माध्यम में तरंग की चाल को निरूपित करता है तथा यदि τ तरंगाग्र द्वारा बिंदु B से C तक आगे बढ़ने में लिए गए समय को निरूपित करता है, तब दूरी",
+      "bold_terms": [],
+      "italic_terms": ["i", "v", "τ"]
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [605, 1055, 1285, 1490],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "figure_caption",
+      "text": "चित्र 10.5 विरल माध्यम जिसके लिए v₂ > v₁ पर आपतित एक समतल तरंग का अपवर्तन। समतल तरंग अभिलंब से दूर मुड़ जाती है।",
+      "bold_terms": ["चित्र 10.5"],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1700, 605, 1742],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "परावर्तित तरंगाग्र का निर्माण करने के लिए हम बिंदु A से त्रिज्या v τ का गोला खींचते हैं (चित्र 10.6)। मान लीजिए CE इस गोले पर बिंदु C से खींची गई स्पर्शी समतल को निरूपित करती है। स्पष्टतया",
+      "bold_terms": [],
+      "italic_terms": ["v"]
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [490, 1902, 690, 1944],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "अब यदि हम त्रिभुजों EAC तथा BAC पर विचार करें तो हम पाएँगे कि ये सर्वांगसम हैं और इसीलिए, कोण i तथा r बराबर होंगे (चित्र 10.6)। यह परावर्तन का नियम है।",
+      "bold_terms": [],
+      "italic_terms": ["i", "r"]
+    },
+    {
+      "n": 14,
+      "kind": "box",
+      "text": "व्यतिकरण, विवर्तन, अपवर्तन, अनुनाद तथा डॉप्लर प्रभाव का प्रदर्शन\nhttp://www.falstad.com/ripple/",
+      "bold_terms": ["व्यतिकरण, विवर्तन, अपवर्तन, अनुनाद तथा डॉप्लर प्रभाव का प्रदर्शन"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "260",
+    "Reprint 2026-27"
+  ],
+  "note": "Block 7 is one printed paragraph: its first line (ending 'पर विचार') stands above Figure 10.5 and the rest (from 'करते हैं।') below the caption; it is kept whole, with the figure and caption listed after it. Block 14 is the vertical web-link note in the left margin, listed last because it is outside the running text. 'भौतिकी' is removed twice: the running head and the label on the margin web-link logo. The subscript c of the critical angle has no Unicode subscript character, so it is written i_c (printed as i with a roman subscript c). previous_page_last_block is null in the input; the page opens on an indented new paragraph, so it is not marked as a continuation."
+}

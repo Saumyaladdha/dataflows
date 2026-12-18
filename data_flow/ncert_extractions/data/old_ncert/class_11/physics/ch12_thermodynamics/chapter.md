@@ -17,7 +17,9 @@
 - *12.11 Second law of thermodynamics*
 - *12.12 Reversible and irreversible processes*
 - *12.13 Carnot engine*
-- *Summary Points to ponder Exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
 
 **Chapter Twelve**
 
@@ -45,7 +47,9 @@ Equilibrium in mechanics means that the net external force and torque on a syste
 
 In general, whether or not a system is in a state of equilibrium depends on the surroundings and the nature of the wall that separates the system from the surroundings. Consider two gases *A* and *B* occupying two different containers. We know experimentally that pressure and volume of a given mass of gas can be chosen to be its two independent variables. Let the pressure and volume of the gases be (*P<sub>A</sub>*, V*<sub>A</sub>*) and (*P<sub>B</sub>*, *V<sub>B</sub>*) respectively. Suppose first that the two systems are put in proximity but are separated by an
 
-\* *Thermodynamics may also involve other variables that are not so obvious to our senses e.g. entropy, enthalpy, etc., and they are all macroscopic variables. However, a thermodynamic state is specified by five state variables viz., pressure, volume, temperature, internal energy and entropy. Entropy is a measure of disorderness in the system. Enthalpy is a measure of total heat content of the system*. **adiabatic wall** – an insulating wall (can be movable) that does not allow flow of energy (heat) from one to another. The systems are insulated from the rest of the surroundings also by similar adiabatic walls. The situation is shown schematically in Fig. 12.1 (a). In this case, it is found that any possible pair of values (*P<sub>A</sub>*, *V<sub>A</sub>*) will be in equilibrium with any possible pair of values (PB, *Vb*). Next, suppose that the adiabatic wall is replaced by a **diathermic wall** – a conducting wall that allows energy flow (heat) from one to another. It is then found that the macroscopic variables of the systems *A* and *B* change spontaneously until both the systems attain equilibrium states. After that there is no change in their states. The situation is shown in Fig. 12.1(b). The pressure and volume variables of the two gases change to (PB′, V*<sub>B</sub>*′) and (*P<sub>A</sub>*′, V*<sub>A</sub>*′) such that the new states of *A* and *B* are in equilibrium with each other*****. There is no more energy flow from one to another. We then say that the system *A* is in thermal equilibrium with the system *B*.
+\* *Thermodynamics may also involve other variables that are not so obvious to our senses e.g. entropy, enthalpy, etc., and they are all macroscopic variables. However, a thermodynamic state is specified by five state variables viz., pressure, volume, temperature, internal energy and entropy. Entropy is a measure of disorderness in the system. Enthalpy is a measure of total heat content of the system*.
+
+**adiabatic wall** – an insulating wall (can be movable) that does not allow flow of energy (heat) from one to another. The systems are insulated from the rest of the surroundings also by similar adiabatic walls. The situation is shown schematically in Fig. 12.1 (a). In this case, it is found that any possible pair of values (*P<sub>A</sub>*, *V<sub>A</sub>*) will be in equilibrium with any possible pair of values (PB, *Vb*). Next, suppose that the adiabatic wall is replaced by a **diathermic wall** – a conducting wall that allows energy flow (heat) from one to another. It is then found that the macroscopic variables of the systems *A* and *B* change spontaneously until both the systems attain equilibrium states. After that there is no change in their states. The situation is shown in Fig. 12.1(b). The pressure and volume variables of the two gases change to (PB′, V*<sub>B</sub>*′) and (*P<sub>A</sub>*′, V*<sub>A</sub>*′) such that the new states of *A* and *B* are in equilibrium with each other*****. There is no more energy flow from one to another. We then say that the system *A* is in thermal equilibrium with the system *B*.
 
 What characterises the situation of thermal equilibrium between two systems ? You can guess the answer from your experience. In thermal equilibrium, the temperatures of the two systems are equal. We shall see how does one arrive at the concept of temperature in thermodynamics? The Zeroth law of thermodynamics provides the clue.
 
@@ -206,7 +210,9 @@ The old unit of heat was calorie. One calorie was earlier defined to be the amou
 
 For a precise definition of calorie, it was, therefore, necessary to specify the unit temperature interval. One calorie is defined to be the amount of heat required to raise the temperature of 1g of water from 14.5 °C to 15.5 °C. Since heat is just a form of energy, it is preferable to use the unit joule, J. In SI units, the specific heat capacity of water is 4186 J kg⁻¹ K⁻¹ i.e. 4.186 J g⁻¹ K⁻¹. The so called mechanical equivalent of heat defined as the amount of work needed to produce 1 cal of heat is in fact just a conversion factor between two different units of energy : calorie to joule. Since in SI units, we use the unit joule for heat, work or any other form of energy, the term mechanical equivalent is now superfluous and need not be used.
 
-As already remarked, the specific heat capacity depends on the process or the conditions under which heat capacity transfer takes place. For gases, for example, we can define two specific heats : **specific heat capacity at constant volume and specific heat capacity at constant pressure**. For an ideal gas, we have a simple relation.
+As already remarked, the specific heat capacity depends on the process or the conditions under which heat capacity transfer takes place. For gases, for example, we can define two specific heats : **specific heat capacity at constant volume and specific heat capacity at constant pressure**. For an
+
+ideal gas, we have a simple relation.
 
 $$
 C_p - C_v = R \tag{12.8}
@@ -274,15 +280,13 @@ quantities on both sides are extensive*****. (The product of an intensive variab
 
 Consider a gas in thermal and mechanical equilibrium with its surroundings. The pressure of the gas in that case equals the external pressure and its temperature is the same as that of its surroundings. Suppose that the external pressure is suddenly reduced (say by lifting the weight on the movable piston in the container). The piston will accelerate outward. During the process, the gas passes through states that are not equilibrium states. The non-equilibrium states do not have well-defined pressure and temperature. In the same way, if a finite temperature difference exists between the gas and its surroundings, there will be a rapid exchange of heat during which the gas will pass through non-equilibrium states. In due course, the gas will settle to an equilibrium state with well-defined temperature and pressure equal to those of the surroundings. The free expansion of a gas in vacuum and a mixture of gases undergoing an explosive chemical reaction, mentioned in section 12.7 are also examples where the system goes through non-equilibrium states.
 
-Non-equilibrium states of a system are difficult to deal with. It is, therefore, convenient to imagine an idealised process in which at every stage the system is an equilibrium state. Such a
+Non-equilibrium states of a system are difficult to deal with. It is, therefore, convenient to imagine an idealised process in which at every stage the system is an equilibrium state. Such a process is, in principle, infinitely slow, hence the name quasi-static (meaning nearly static). The system changes its variables (*P, T, V* ) so slowly that it remains in thermal and mechanical equilibrium with its surroundings throughout. In a quasi-static process, at every stage, the difference in the pressure of the system and the external pressure is infinitesimally small. The same is true of the temperature difference between the system and its surroundings (Fig.12.7). To take a gas from the state (*P, T* ) to another state (*P* ′, *T* ′ ) via a quasi-static process, we change the external pressure by a very small amount, allow the system to equalise its pressure with that of the surroundings and continue the process infinitely slowly until the system achieves the pressure *P* ′. Similarly, to change the temperature, we introduce an infinitesimal temperature difference between the system and the surrounding reservoirs and by choosing reservoirs of progressively different temperatures *T* to *T* ′, the system achieves the temperature *T* ′.
 
-**\*** *As emphasised earlier, Q is not a state variable. However*, ∆*Q is clearly proportional to the total mass of system and hence is extensive*. process is, in principle, infinitely slow, hence the name quasi-static (meaning nearly static). The system changes its variables (*P, T, V* ) so slowly that it remains in thermal and mechanical equilibrium with its surroundings throughout. In a quasi-static process, at every stage, the difference in the pressure of the system and the external pressure is infinitesimally small. The same is true of the temperature difference between the system and its surroundings (Fig.12.7). To take a gas from the state (*P, T* ) to another state (*P* ′, *T* ′ ) via a quasi-static process, we change the external pressure by a very small amount, allow the system to equalise its pressure with that of the surroundings and continue the process infinitely slowly until the system achieves the pressure *P* ′. Similarly, to change the temperature, we introduce an infinitesimal temperature difference between the system and the surrounding reservoirs and by choosing reservoirs of progressively different temperatures *T* to *T* ′, the system achieves the temperature *T* ′.
+**\*** *As emphasised earlier, Q is not a state variable. However*, ∆*Q is clearly proportional to the total mass of system and hence is extensive*.
 
 ![Fig. 12.7 In a quasi-static process, the temperature of the surrounding reservoir and the external pressure differ only infinitesimally from the temperature and pressure of the system.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch12/p311_fig02_06112026.png)
 
 ***Fig. 12.7*** *In a quasi-static process, the temperature of the surrounding reservoir and the external pressure differ only infinitesimally from the temperature and pressure of the system*.
-
-A quasi-static process is obviously a hypothetical construct. In practice, processes that are sufficiently slow and do not involve accelerated motion of the piston, large temperature gradient, etc., are reasonably approximation to an ideal quasi-static process. We shall from now on deal with quasi-static processes only, except when stated otherwise.
 
 A process in which the temperature of the system is kept fixed throughout is called an **isothermal process**. The expansion of a gas in a metallic cylinder placed in a large reservoir of fixed temperature is an example of an isothermal process. (Heat transferred from the reservoir to the system does not materially affect the temperature of the reservoir, because of its very large heat capacity.) In **isobaric processes** the pressure is constant while in **isochoric processes** the volume is constant. Finally, if the system is insulated from the surroundings and no heat flows between the system and the surroundings, the process is **adiabatic**. The definitions of these special processes are summarised in Table. 12.2
 
@@ -299,6 +303,10 @@ We now consider these processes in some detail :
 
 ### 12.8.2 Isothermal process
 
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch12/p311_fig03_07122026_9331d2b5.png)
+
+A quasi-static process is obviously a hypothetical construct. In practice, processes that are sufficiently slow and do not involve accelerated motion of the piston, large temperature gradient, etc., are reasonably approximation to an ideal quasi-static process. We shall from now on deal with quasi-static processes only, except when stated otherwise.
+
 For an isothermal process (*T* fixed), the ideal gas equation gives
 
 $$
@@ -308,6 +316,10 @@ $$
 i.e., pressure of a given mass of gas varies inversely as its volume. This is nothing but Boyle’s Law.
 
 Suppose an ideal gas goes isothermally (at temperature *T* ) from its initial state (*P*₁, *V*₁) to the final state (*P*₂, *V*₂). At any intermediate stage with pressure *P* and volume change from *V* to *V* + ∆*V* (∆*V* small)
+
+$$
+\Delta W = P \Delta V
+$$
 
 Taking (∆*V* → 0) and summing the quantity ∆*W* over the entire process,
 
@@ -339,7 +351,7 @@ $$
 
 Figure12.8 shows the *P-V* curves of an ideal gas for two adiabatic processes connecting two isotherms.
 
-![Fig. 12.8 P-V curves for isothermal and adiabatic processes of an ideal gas.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch12/p312_fig01_06112026.png)
+![Fig. 12.8 P-V curves for isothermal and adiabatic processes of an ideal gas.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch12/p312_fig01-06ea3320_07122026_187f105b.png)
 
 ***Fig. 12.8*** *P-V curves for isothermal and adiabatic processes of an ideal gas*.
 
@@ -352,7 +364,7 @@ $$
 From Eq. (12.14), the constant is *P*₁*V*₁ᵞ or P₂*V*₂ᵞ
 
 $$
-W = \frac{1}{1-\gamma}\left[\frac{P_2 V_2^{\gamma}}{V_2^{\gamma-1}} - \frac{P_1 V_1^{\gamma}}{V_1^{\gamma-1}}\right] = \frac{1}{1-\gamma}\left[P_2 V_2 - P_1 V_1\right] = \frac{\mu R(T_1 - T_2)}{\gamma - 1} \tag{12.16}
+W = \frac{1}{1-\gamma}\left[\frac{P_2 V_2^{\gamma}}{V_2^{\gamma-1}} - \frac{P_1 V_1^{\gamma}}{V_1^{\gamma-1}}\right] \\ = \frac{1}{1-\gamma}\left[P_2 V_2 - P_1 V_1\right] = \frac{\mu R(T_1 - T_2)}{\gamma - 1} \tag{12.16}
 $$
 
 As expected, if work is done by the gas in an adiabatic process (*W* > 0), from Eq. (12.16), *T*₂ < *T*₁. On the other hand, if work is done on the gas (*W* < 0), we get *T*₂ > *T*₁ i.e., the temperature of the gas rises.
@@ -417,7 +429,9 @@ A refrigerator is the reverse of a heat engine. Here the working substance extra
 
 ***Fig. 12.10*** *Schematic representation of a refrigerator or a heat pump, the reverse of a heat engine*.
 
-**Pioneers of Thermodynamics Lord Kelvin (William Thomson) (1824-1907)**, born in Belfast, Ireland, is among the foremost British scientists of the nineteenth century. Thomson played a key role in the development of the law of conservation of energy suggested by the work of James Joule (1818-1889), Julius Mayer (1814-1878) and Hermann Helmholtz (1821-1894). He collaborated with Joule on the so-called Joule-Thomson effect : cooling of a gas when it expands into vacuum. He introduced the notion of the absolute zero of temperature and proposed the absolute temperature scale, now called the Kelvin scale in his honour. From the work of Sadi Carnot (1796-1832), Thomson arrived at a form of the Second Law of Thermodynamics. Thomson was a versatile physicist, with notable contributions to electromagnetic theory and hydrodynamics. **Rudolf Clausius (1822-1888)**, born in Poland, is generally regarded as the discoverer of the Second Law of Thermodynamics. Based on the work of Carnot and Thomson, Clausius arrived at the important notion of entropy that led him to a fundamental version of the Second Law of Thermodynamics that states that the entropy of an isolated system can never decrease. Clausius also worked on the kinetic theory of gases and obtained the first reliable estimates of molecular size, speed, mean free path, etc.
+### Pioneers of Thermodynamics
+
+**Lord Kelvin (William Thomson) (1824-1907)**, born in Belfast, Ireland, is among the foremost British scientists of the nineteenth century. Thomson played a key role in the development of the law of conservation of energy suggested by the work of James Joule (1818-1889), Julius Mayer (1814-1878) and Hermann Helmholtz (1821-1894). He collaborated with Joule on the so-called Joule-Thomson effect : cooling of a gas when it expands into vacuum. He introduced the notion of the absolute zero of temperature and proposed the absolute temperature scale, now called the Kelvin scale in his honour. From the work of Sadi Carnot (1796-1832), Thomson arrived at a form of the Second Law of Thermodynamics. Thomson was a versatile physicist, with notable contributions to electromagnetic theory and hydrodynamics. **Rudolf Clausius (1822-1888)**, born in Poland, is generally regarded as the discoverer of the Second Law of Thermodynamics. Based on the work of Carnot and Thomson, Clausius arrived at the important notion of entropy that led him to a fundamental version of the Second Law of Thermodynamics that states that the entropy of an isolated system can never decrease. Clausius also worked on the kinetic theory of gases and obtained the first reliable estimates of molecular size, speed, mean free path, etc.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch12/p314_fig02_06112026.png)
 
@@ -475,7 +489,7 @@ Suppose we have a hot reservoir at temperature *T*₁ and a cold reservoir at te
 
 We expect the ideal engine operating between two temperatures to be a reversible engine. Irreversibility is associated with dissipative effects, as remarked in the preceding section, and lowers efficiency. A process is reversible if it is quasi-static and non-dissipative. We have seen that a process is not quasi-static if it involves finite temperature difference between the system and the reservoir. This implies that in a reversible heat engine operating between two temperatures, heat should be absorbed (from the hot reservoir) isothermally and released (to the cold reservoir) isothermally. We thus have identified two steps of the reversible heat engine : isothermal process at temperature *T*₁ absorbing heat *Q*₁ from the hot reservoir, and another isothermal process at temperature *T*₂ releasing heat *Q*₂ to the cold reservoir. To complete a cycle, we need to take the system from temperature *T*₁ to *T*₂ and then back from temperature *T*₂ to *T*₁. Which processes should we employ for this purpose that are reversible? A little reflection shows that we can only adopt reversible adiabatic processes for these purposes, which involve no heat flow from any reservoir. If we employ any other process that is not adiabatic, say an isochoric process, to take the system from one temperature to another, we shall need a series of reservoirs in the temperature range *T*₂ to *T*₁ to ensure that at each stage the process is quasi-static. (Remember again that for a process to be quasi-static and reversible, there should be no finite temperature difference between the system and the reservoir.) But we are considering a reversible engine that operates between only two temperatures. Thus adiabatic processes must bring about the temperature change in the system from *T*₁ to *T*₂ and *T*₂ to *T*₁ in this engine.
 
-![Fig. 12.11 Carnot cycle for a heat engine with an ideal gas as the working substance.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch12/p316_fig01_06112026.png)
+![Fig. 12.11 Carnot cycle for a heat engine with an ideal gas as the working substance.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch12/p316_fig01-2caebb7e_07122026_1ec9aadc.png)
 
 ***Fig. 12.11*** *Carnot cycle for a heat engine with an ideal gas as the working substance*.
 
@@ -571,10 +585,11 @@ $$
 
 is a universal relation independent of the nature of the system. Here *Q*₁ and *Q*₂ are respectively, the heat absorbed and released isothermally (from the hot and to the cold reservoirs) in a Carnot engine. Equation (12.33), can, therefore, be used as a relation to define a truly universal thermodynamic temperature scale that is independent of any particular properties of the system used in the Carnot cycle. Of course, for an ideal gas as a working substance, this universal temperature is the same as the ideal gas temperature introduced in section 12.11.
 
-   **SUMMARY**
+## Summary
+
 1. The zeroth law of thermodynamics states that ‘*two systems in thermal equilibrium with a third system separately are in thermal equilibrium with each other*’. The Zeroth Law leads to the concept of temperature.
 2. Internal energy of a system is the sum of kinetic energies and potential energies of the molecular constituents of the system. It does not include the over-all kinetic energy of the system. Heat and work are two modes of energy transfer to the system. Heat is the energy transfer arising due to temperature difference between the system and the surroundings. Work is energy transfer brought about by other means, such as moving the piston of a cylinder containing the gas, by raising or lowering some weight connected to it.
-3. The first law of thermodynamics is the general law of conservation of energy applied to any system in which energy transfer from or to the surroundings (through heat and work) is taken into account. It states that ∆*Q* = ∆U + ∆*W* where ∆Q is the heat supplied to the system, ∆W is the work done by the system and ∆*U* is the change in internal energy of the system.
+3. The first law of thermodynamics is the general law of conservation of energy applied to any system in which energy transfer from or to the surroundings (through heat and work) is taken into account. It states that ∆*Q* = ∆*U* + ∆*W* where ∆*Q* is the heat supplied to the system, ∆*W* is the work done by the system and ∆*U* is the change in internal energy of the system.
 
 4. The specific heat capacity of a substance is defined by
 
@@ -661,7 +676,13 @@ No engine operating between two temperatures can have efficiency greater than th
 | Specific heat capacity | $s$ | $[\mathrm{L}^2\,\mathrm{T}^{-2}\,\mathrm{K}^{-1}]$ | $\mathrm{J\,kg}^{-1}\,\mathrm{K}^{-1}$ |  |
 | Thermal Conductivity | $K$ | $[\mathrm{MLT}^{-3}\,\mathrm{K}^{-1}]$ | $\mathrm{J\,s}^{-1}\,\mathrm{K}^{-1}$ | $H = -KA\,\frac{\mathrm{d}t}{\mathrm{d}x}$ |
 
-**POINTS TO PONDER** 1. Temperature of a body is related to its average internal energy, not to the kinetic energy of motion of its centre of mass. A bullet fired from a gun is not at a higher temperature because of its high speed. 2. Equilibrium in thermodynamics refers to the situation when macroscopic variables describing the thermodynamic state of a system do not depend on time. Equilibrium of a system in mechanics means the net external force and torque on the system are zero. 3. In a state of thermodynamic equilibrium, the microscopic constituents of a system are not in equilibrium (in the sense of mechanics). 4. Heat capacity, in general, depends on the process the system goes through when heat is supplied. 5. In isothermal quasi-static processes, heat is absorbed or given out by the system even though at every stage the gas has the same temperature as that of the surrounding reservoir. This is possible because of the infinitesimal difference in temperature between the system and the reservoir.
+### POINTS TO PONDER
+
+1. Temperature of a body is related to its average internal energy, not to the kinetic energy of motion of its centre of mass. A bullet fired from a gun is not at a higher temperature because of its high speed.
+2. Equilibrium in thermodynamics refers to the situation when macroscopic variables describing the thermodynamic state of a system do not depend on time. Equilibrium of a system in mechanics means the net external force and torque on the system are zero.
+3. In a state of thermodynamic equilibrium, the microscopic constituents of a system are not in equilibrium (in the sense of mechanics).
+4. Heat capacity, in general, depends on the process the system goes through when heat is supplied.
+5. In isothermal quasi-static processes, heat is absorbed or given out by the system even though at every stage the gas has the same temperature as that of the surrounding reservoir. This is possible because of the infinitesimal difference in temperature between the system and the reservoir.
 
 ## Exercises
 
@@ -699,9 +720,10 @@ No engine operating between two temperatures can have efficiency greater than th
 
 **12.9** A thermodynamic system is taken from an original state to an intermediate state by the linear process shown in Fig. (12.13)
 
+   Its volume is then reduced to the original value from E to F by an isobaric process. Calculate the total work done by the gas from D to E to F
+
 ![Fig. 12.13](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch12/PHY11O-ch12-p322_fig01_06112026.svg)
 
 ***Fig. 12.13***
 
-- Its volume is then reduced to the original value from E to F by an isobaric process. Calculate the total work done by the gas from D to E to F
-- **12.10** A refrigerator is to maintain eatables kept inside at 9°C. If room temperature is 36°C, calculate the coefficient of performance.
+**12.10** A refrigerator is to maintain eatables kept inside at 9°C. If room temperature is 36°C, calculate the coefficient of performance.

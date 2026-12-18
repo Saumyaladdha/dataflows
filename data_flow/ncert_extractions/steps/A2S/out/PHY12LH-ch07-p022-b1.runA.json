@@ -1,0 +1,17 @@
+{
+  "kind": "table",
+  "header": ["भौतिक राशि", "प्रतीक", "विमा", "मात्रक", "टिप्पणी"],
+  "rows": [
+    ["rms वोल्टता", "$V_{rms}$", "$[\\mathrm{M\\,L^{2}\\,T^{-3}\\,A^{-1}}]$", "V", "$V_{rms} = \\frac{V_m}{\\sqrt{2}}$, $V_{\\mathrm{m}}$ ac वोल्टता का आयाम है।"],
+    ["rms धारा", "$I_{rms}$", "$[\\mathrm{A}]$", "A", "$I_{rms} = \\frac{I_m}{\\sqrt{2}}$, $I_{\\mathrm{m}}$ ac धारा का आयाम है।"],
+    ["प्रतिघात :", "", "", "", ""],
+    ["प्रेरणिक", "$X_{\\mathrm{L}}$", "$[\\mathrm{M\\,L^{2}\\,T^{-3}\\,A^{-2}}]$", "$\\Omega$", "$X_{\\mathrm{L}} = \\omega L$"],
+    ["धारितात्मक", "$X_{\\mathrm{C}}$", "$[\\mathrm{M\\,L^{2}\\,T^{-3}\\,A^{-2}}]$", "$\\Omega$", "$X_{\\mathrm{C}} = 1/\\omega C$"],
+    ["प्रतिबाधा", "$Z$", "$[\\mathrm{M\\,L^{2}\\,T^{-3}\\,A^{-2}}]$", "$\\Omega$", "परिपथ में विद्यमान अवयवों पर निर्भर करता है।"],
+    ["अनुनादी आवृत्ति", "$\\omega_{\\mathrm{r}}$ या $\\omega_{0}$", "$[\\mathrm{T^{-1}}]$", "Hz", "$\\omega_{\\mathrm{r}} = \\frac{1}{\\sqrt{LC}}$ एक श्रेणीबद्ध $LCR$ परिपथ के लिए"],
+    ["गुणता कारक", "$Q$", "विमाहीन", "", "$Q = \\frac{\\omega_r L}{R} = \\frac{1}{\\omega_r C R}$ श्रेणीबद्ध $LCR$ परिपथ के लिए"],
+    ["शक्ति कारक", "", "विमाहीन", "", "$= \\cos \\phi$, $\\phi$ परिपथ में आरोपित वोल्टता तथा धारा में कलांतर है"]
+  ],
+  "repeated_header": false,
+  "note": "'प्रतिघात :' is a group heading printed in the same ruled row as its two indented sub-rows 'प्रेरणिक' and 'धारितात्मक'; it is given here as its own row with empty cells. The running header 'प्रत्यावर्ती धारा' above and the 'विचारणीय विषय' panel below lie outside the target box and are excluded."
+}

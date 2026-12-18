@@ -1,0 +1,33 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "equation", "needs_special": true, "bbox": [170, 280, 365, 330], "text": "", "continues_from_previous": true},
+    {"n": 2, "kind": "paragraph", "text": "अथवा", "bold_terms": [], "italic_terms": []},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [250, 338, 395, 386], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "सदिश रूप में", "bold_terms": [], "italic_terms": []},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [172, 436, 1132, 518], "text": ""},
+    {"n": 6, "kind": "paragraph", "text": "यहाँ n̂ तल के अभिलंबवत इससे दूर जाता हुआ एकांक सदिश है।", "bold_terms": [], "italic_terms": []},
+    {"n": 7, "kind": "paragraph", "text": "यदि σ धनात्मक है तो E तल से बहिर्मुखी तथा यदि σ ऋणात्मक है तो E तल से अंतर्मुखी होता है। ध्यान दीजिए गाउस नियम के अनुप्रयोग से हमें एक अतिरिक्त तथ्य यह प्राप्त होता है कि E, x पर भी निर्भर नहीं है।", "bold_terms": [], "italic_terms": ["σ", "E", "x"]},
+    {"n": 8, "kind": "paragraph", "text": "किसी परिमित बड़ी समतलीय चादर के लिए समीकरण (1.33), सिरों से दूर समतलीय चादर के मध्यवर्ती क्षेत्रों में सन्निकटत: सत्य है।", "bold_terms": [], "italic_terms": []},
+    {"n": 9, "kind": "heading", "text": "1.14.3 एकसमान आवेशित पतले गोलीय खोल के कारण विद्युत क्षेत्र"},
+    {"n": 10, "kind": "paragraph", "text": "मान लीजिए R त्रिज्या के पतले गोलीय खोल का एकसमान पृष्ठीय आवेश घनत्व σ है (चित्र 1.28)। स्पष्ट रूप से इस स्थिति में गोलीय सममिति है। किसी बिंदु P पर चाहे वह भीतर है अथवा बाहर, विद्युत क्षेत्र केवल r पर निर्भर कर सकता है (यहाँ r खोल के केंद्र से उस बिंदु तक की त्रिज्य दूरी है।)तथा इस क्षेत्र को अरीय (अर्थात ध्रुवांतर के अनुदिश) होना चाहिए।", "bold_terms": [], "italic_terms": ["R", "σ", "r"]},
+    {"n": 11, "kind": "paragraph", "text": "(i) खोल के बाहर विद्युत क्षेत्र—खोल के बाहर ध्रुवांतर r के किसी बिंदु P पर विचार कीजिए। बिंदु P पर E का परिकलन करने के लिए हम केंद्र O तथा त्रिज्या r के बिंदु P से गुजरने वाले गोले को गाउसीय पृष्ठ मानते हैं। दिए गए आवेश विन्यास के सापेक्ष इस गोले पर स्थित प्रत्येक बिंदु समतुल्य है। (गोलीय सममिति से हमारा यही अभिप्राय है।) इसीलिए गाउसीय पृष्ठ के प्रत्येक बिंदु पर विद्युत क्षेत्र का समान परिमाण E है तथा प्रत्येक बिंदु पर ध्रुवांतर के अनुदिश है। इस प्रकार प्रत्येक बिंदु पर E तथा ∆S समांतर हैं तथा प्रत्येक अवयव से गुज़रने वाला फ्लक्स E ∆S है। सभी ∆S का संकलन करने पर गाउसीय पृष्ठ से गुज़रने वाला फ्लक्स E × 4 π r² है। परिबद्ध आवेश σ × 4 π R² है। गाउस नियम से", "bold_terms": ["खोल के बाहर विद्युत क्षेत्र"], "italic_terms": ["(i)", "r", "E", "S", "σ", "R"]},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [172, 1438, 492, 1520], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "अथवा", "bold_terms": [], "italic_terms": []},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [255, 1540, 512, 1622], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "यहाँ q = 4 π R² σ गोलीय खोल पर कुल आवेश है।", "bold_terms": [], "italic_terms": ["q", "π", "R", "σ"]},
+    {"n": 16, "kind": "paragraph", "text": "सदिश रूप में,", "bold_terms": [], "italic_terms": []},
+    {"n": 17, "kind": "equation", "needs_special": true, "bbox": [340, 1688, 1000, 1770], "text": ""},
+    {"n": 18, "kind": "paragraph", "text": "यदि q > 0 है तो विद्युत क्षेत्र बहिर्मुखी होता है तथा यदि q < 0 है तो विद्युत क्षेत्र अंतर्मुखी होता है। तथापि, यह खोल के केंद्र O पर स्थित आवेश q द्वारा उत्पन्न विद्युत क्षेत्र है। अत: खोल के बाहर स्थित बिंदुओं पर एकसमान आवेशित गोलीय खोल के कारण विद्युत क्षेत्र इस प्रकार का होता है, जैसे कि खोल का समस्त आवेश उसके केंद्र पर स्थित है।", "bold_terms": [], "italic_terms": ["q"]},
+    {"n": 19, "kind": "figure", "needs_special": true, "bbox": [1048, 976, 1445, 1690], "text": ""},
+    {"n": 20, "kind": "figure_caption", "text": "चित्र 1.28 किसी बिंदु के लिए जो (a) r > R, (b) r < R पर है, गाउसीय पृष्ठ।", "bold_terms": ["चित्र 1.28"], "italic_terms": ["r", "R"]},
+    {"n": 21, "kind": "paragraph", "text": "(ii) खोल के भीतर विद्युत क्षेत्र—चित्र 1.28(b) में बिंदु P खोल के भीतर है। इस प्रकरण में भी गाउसीय पृष्ठ P से गुज़रने वाला वह गोला है जिसका केंद्र O है। पहले किए गए", "continues_on_next": true, "bold_terms": ["खोल के भीतर विद्युत क्षेत्र"], "italic_terms": ["(ii)"]}
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "वैद्युत आवेश तथा क्षेत्र",
+    "35",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens with a displayed equation that continues the derivation from the previous page; previous_page_last_block is null, so the continuation is judged from this page alone. The run-in titles of (i) and (ii) print bold italic and are recorded in bold_terms only. In n=7 the first two E are bold vectors and only the E of 'E, x' is italic. In n=11 the first three E and the first ∆S print bold (vectors); E and S are italic in 'E ∆S', 'सभी ∆S' and 'E × 4 π r²'."
+}

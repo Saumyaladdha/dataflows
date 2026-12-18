@@ -21,7 +21,7 @@ import collections
 import glob
 import json
 import os
-import re
+import hindi_re as re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -343,6 +343,11 @@ def check(doc, chapter_dir):
                                 r"represents|describes|summari[sz]es|lists|compares|plots|simply|"
                                 r"displays|presents|explains|demonstrates|contains|"
                                 r"is|are)\b", m.group(1) if m else "")
+            # (a Hindi book's captions are coloured or bold; a plain black paragraph opening
+            # `चित्र 13.1 में ...` cites the figure)
+            if re.ACTIVE and (n.get("ink") or "#231f20").lower() in ("#231f20", "#000000") \
+                    and not any(k.get("b") and k["from"] == 0 for k in n.get("marks") or []):
+                continue
             if m and len(m.group(1)) > 160 and not mentions:
                 fail("CAPTION_IN_PROSE",
                      f"a caption and the paragraph after it are one node: "

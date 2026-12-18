@@ -1,0 +1,118 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "हम शक्ति गुणांक का सुधार कर इसका मान 1 की ओर प्रवृत्त कर सकते हैं जिसके लिए Z का मान R हो यह प्रयास करना पड़ेगा। यह उपलब्धि कैसे होती है, आइए चित्र द्वारा इसे समझने का प्रयास करें। धारा I को हम दो घटकों में वियोजित करते हैं। $I_p$ प्रयुक्त वोल्टता V की दिशा में एवं $I_q$ वोल्टता की लंबवत दिशा में। $I_q$ जैसा आप अनुभाग 7.7 में पढ़ चुके हैं, वाटहीन घटक कहलाता है क्योंकि धारा के इस घटक के संगत कोई शक्ति क्षय नहीं होता। $I_P$ को शक्ति घटक कहा जाता है, क्योंकि यह वोल्टता के साथ समान कला में है और इसी के साथ परिपथ में शक्ति क्षय होती है।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": [
+        "Z",
+        "R"
+      ]
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [
+        372,
+        570,
+        900,
+        1015
+      ],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "चित्र 7.15"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "इस विश्लेषण से यह स्पष्ट है कि यदि हम शक्ति गुणांक में सुधार लाना चाहें तो पश्चगामी वाटहीन धारा $I_q$ को उसी के बराबर अग्रगामी वाटहीन धारा $I'_q$ द्वारा उदासीन करना पड़ेगा। इसके लिए उपयुक्त मान का संधारित्र समांतर क्रम में संयोजित करना होगा ताकि $I_q$ एवं $I'_q$ एक-दूसरे को निरस्त कर सकें और P प्रभावी रूप से $I_p$ V हो सके।",
+      "bold_terms": [],
+      "italic_terms": [
+        "P",
+        "V"
+      ]
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "उदाहरण 7.8 283 V शिखर वोल्टता एवं 50 Hz आवृत्ति की एक ज्यावक्रीय वोल्टता एक श्रेणीबद्ध LCR परिपथ से जुड़ी है जिसमें R = 3 Ω, L = 25.48 mH, एवं C = 796 µF है। ज्ञात कीजिए (a) परिपथ की प्रतिबाधा; (b) स्रोत के सिरों के बीच लगी वोल्टता एवं परिपथ में प्रवाहित होने वाली धारा के बीच कला-अंतर; (c) परिपथ में होने वाला शक्ति-क्षय; एवं (d) शक्ति गुणांक।",
+      "bold_terms": [
+        "उदाहरण 7.8"
+      ],
+      "italic_terms": [
+        "LCR",
+        "R",
+        "L",
+        "C"
+      ]
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "हल\n(a) परिपथ की प्रतिबाधा ज्ञात करने के लिए पहले हम $X_L$ एवं $X_C$ की गणना करेंगे।",
+      "bold_terms": [
+        "हल"
+      ],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        325,
+        1648,
+        880,
+        1713
+      ],
+      "text": ""
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        208,
+        1714,
+        632,
+        1864
+      ],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "इसलिए,",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [
+        208,
+        1912,
+        678,
+        2004
+      ],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "प्रत्यावर्ती धारा",
+    "उदाहरण 7.7",
+    "उदाहरण 7.8",
+    "189",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens inside the solution of उदाहरण 7.7 (mid-box, at a sentence start) and ends inside the solution of उदाहरण 7.8, after part (a) only. 'उदाहरण 7.7' and 'उदाहरण 7.8' in the removed list are the vertical side-tab labels; the printed lead-in 'उदाहरण 7.8' is kept in block 5. Type style not carried in the text, because the A2 check rejects \\mathbf/\\mathrm wrappers: in block 1 every I (alone, I_p, I_q, I_P) and V is bold upright, with italic p/q and roman P subscripts; in block 4 I_q and I'_q are bold (the second I_q is bold italic) with roman q, and I_p is light italic with roman p; in block 6 the subscripts L and C are roman."
+}

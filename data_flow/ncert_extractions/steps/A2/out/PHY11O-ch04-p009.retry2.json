@@ -1,0 +1,200 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "heading",
+   "text": "4.7.1 Position Vector and Displacement",
+   "continues_from_previous": false
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "The position vector r of a particle P located in a plane with reference to the origin of an x-y reference frame (Fig. 4.12) is given by",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    360,
+    370,
+    518,
+    409
+   ],
+   "text": ""
+  },
+  {
+   "n": 4,
+   "kind": "paragraph",
+   "text": "where x and y are components of r along x-, and y- axes or simply they are the coordinates of the object.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    272,
+    540,
+    763,
+    1450
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "figure_caption",
+   "text": "Fig. 4.12 (a) Position vector r. (b) Displacement ∆r and average velocity v of a particle."
+  },
+  {
+   "n": 7,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    262,
+    1537,
+    1526,
+    1886
+   ],
+   "text": ""
+  },
+  {
+   "n": 8,
+   "kind": "figure_caption",
+   "text": "Fig. 4.13 As the time interval ∆t approaches zero, the average velocity approaches the velocity v. The direction of v̄ is parallel to the line tangent to the path."
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "Suppose a particle moves along the curve shown by the thick line and is at P at time t and P′ at time t′ [Fig. 4.12(b)]. Then, the displacement is :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1003,
+    316,
+    1526,
+    349
+   ],
+   "text": ""
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "and is directed from P to P′ .",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "We can write Eq. (4.25) in a component form:",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 13,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1003,
+    447,
+    1363,
+    550
+   ],
+   "text": ""
+  },
+  {
+   "n": 14,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    894,
+    567,
+    1526,
+    605
+   ],
+   "text": ""
+  },
+  {
+   "n": 15,
+   "kind": "heading",
+   "text": "Velocity"
+  },
+  {
+   "n": 16,
+   "kind": "paragraph",
+   "text": "The average velocity (v̄) of an object is the ratio of the displacement and the corresponding time interval :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 17,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1003,
+    796,
+    1526,
+    877
+   ],
+   "text": ""
+  },
+  {
+   "n": 18,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    894,
+    899,
+    1199,
+    943
+   ],
+   "text": ""
+  },
+  {
+   "n": 19,
+   "kind": "paragraph",
+   "text": "Since $\\displaystyle \\overline{\\mathbf{v}} = \\frac{\\Delta \\mathbf{r}}{\\Delta t}$, the direction of the average velocity is the same as that of ∆r (Fig. 4.12). The velocity (instantaneous velocity) is given by the limiting value of the average velocity as the time interval approaches zero :",
+   "bold_terms": [
+    "velocity"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 20,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    1008,
+    1199,
+    1526,
+    1270
+   ],
+   "text": ""
+  },
+  {
+   "n": 21,
+   "kind": "paragraph",
+   "text": "The meaning of the limiting process can be easily understood with the help of Fig 4.13(a) to (d). In these figures, the thick line represents the path of an object, which is at P at time t. P₁, P₂ and P₃ represent the positions of the object after times ∆t₁,∆t₂, and ∆t₃. ∆r₁, ∆r₂, and ∆r₃ are the displacements of the object in times ∆t₁, ∆t₂, and",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "MOTION IN A PLANE",
+  "73",
+  "2022-23"
+ ],
+ "note": "Two-column page. Fig. 4.13 and its caption span the full width at the page bottom; they are placed after Fig. 4.12 (n=7,8) so the running prose of the right column ends the page and its mid-sentence continuation (n=21, '...in times ∆t₁, ∆t₂, and') is the last block. Line 'where ∆x = x′ – x, ∆y = y′ – y (4.26)' deferred whole as equation n=14. In n=19 the inline stacked fraction ∆r over ∆t is written as ∆r/∆t; v̄ carries the bar the image prints (text layer drops it). The bold 'velocity' in n=19 is the blue bold occurrence 'The velocity (instantaneous velocity)', not the earlier 'average velocity'. | retry2: block 19's v = dr/dt stacked inline, as printed."
+}

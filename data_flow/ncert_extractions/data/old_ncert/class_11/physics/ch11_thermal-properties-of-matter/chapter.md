@@ -14,7 +14,10 @@
 - *11.8 Change of state*
 - *11.9 Heat transfer*
 - *11.10 Newton’s law of cooling*
-- *Summary Points to ponder Exercises Additional Exercises*
+- *Summary*
+- *Points to ponder*
+- *Exercises*
+- *Additional Exercises*
 
 ## Chapter Eleven
 
@@ -107,7 +110,7 @@ where αₗ is known as the **coefficient of linear expansion** (or linear expan
 | Glass (pyrex) | 0.32 |
 | Lead | 0.29 |
 
-Similarly, we consider the fractional change in volume, ∆*V*/*V*, of a substance for temperature change ∆*T* and define the **coefficient of volume expansion (or volume expansivity)**, α<sub>V</sub> as
+Similarly, we consider the fractional change in volume, ∆*V*/*V*, of a substance for temperature change ∆T and define the **coefficient of volume expansion (or volume expansivity)**, αV as
 
 $$
 \alpha_{\mathrm{V}} = \left( \frac{\Delta V}{V} \right) \frac{1}{\Delta T} \tag{11.5}
@@ -115,7 +118,7 @@ $$
 
 Here α<sub>V</sub> is also a characteristic of the substance but is not strictly a constant. It depends in general on temperature (Fig 11.6). It is seen that α<sub>V</sub> becomes constant only at a high temperature.
 
-![Fig. 11.6 Coefficient of volume expansion of copper as a function of temperature.](https://d30lmobgrc5gb8.cloudfront.net/general/07112026/ncert/2022-23/PHY11O/ch11/p281_fig03_07112026.png)
+![Fig. 11.6 Coefficient of volume expansion of copper as a function of temperature.](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch11/004_vec01-7f6c28ab_07122026_72d63fa1.png)
 
 ***Fig. 11.6*** *Coefficient of volume expansion of copper as a function of temperature*.
 
@@ -209,9 +212,9 @@ If two such steel rails, fixed at their outer ends, are in contact at their inne
 
 ***Example 11.1*** Show that the coefficient of area expansion, (∆*A/A*)/∆*T*, of a rectangular sheet of the solid is twice its linear expansivity, αₗ.
 
-### Answer
+### *Answer*
 
-![Fig. 11.8](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch11/p283_fig01_06112026.png)
+![Fig. 11.8](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch11/p283_fig01-f884fa26_07122026_5bbbcb57.png)
 
 ***Fig. 11.8***
 
@@ -229,7 +232,7 @@ $$
 
 ***Example 11.2*** A blacksmith fixes iron ring on the rim of the wooden wheel of a horse cart. The diameter of the rim and the iron ring are 5.243 m and 5.231 m, respectively at 27 °C. To what temperature should the ring be heated so as to fit the rim of the wheel?
 
-### Answer
+### *Answer*
 
 $$
 \begin{aligned} &\text{Given,} \quad T_1 = 27\ ^{\circ}\mathrm{C} \\ &L_{\mathrm{T1}} = 5.231\ \mathrm{m} \\ &L_{\mathrm{T2}} = 5.243\ \mathrm{m} \\ &\text{So,} \\ &L_{\mathrm{T2}} = L_{\mathrm{T1}}\ [1+\alpha_1 (T_2 - T_1)] \\ &5.243\ \mathrm{m} = 5.231\ \mathrm{m}\ [1 + 1.20\times10^{-5}\ \mathrm{K}^{-1}\ (T_2 - 27\ ^{\circ}\mathrm{C})] \\ &\text{or } T_2 = 218\ ^{\circ}\mathrm{C}. \end{aligned}
@@ -305,25 +308,21 @@ Calorimetry means measurement of heat. When a body at higher temperature is brou
 
 ***Example 11.3*** A sphere of 0.047 kg aluminium is placed for sufficient time in a vessel containing boiling water, so that the sphere is at 100 <sup>°</sup>C. It is then immediately transfered to 0.14 kg copper calorimeter containing 0.25 kg water at 20 <sup>°</sup>C. The temperature of water rises and attains a steady state at 23 <sup>°</sup>C. Calculate the specific heat capacity of aluminium.
 
-***Answer*** In solving this example, we shall use the fact that at a steady state, heat given by an aluminium sphere will be equal to the heat absorbed by the water and calorimeter. Mass of aluminium sphere (*m*₁) = 0.047 kg Initial temperature of aluminium sphere = 100 °C Final temperature = 23 °C Change in temperature (∆*T*)=(100 °C -23 °C) = 77 °C Let specific heat capacity of aluminium be *s*<sub>Al</sub>. The amount of heat lost by the aluminium sphere =
+***Answer*** In solving this example, we shall use the fact that at a steady state, heat given by an aluminium sphere will be equal to the heat absorbed by the water and calorimeter. Mass of aluminium sphere (*m*₁) = 0.047 kg Initial temperature of aluminium sphere = 100 °C Final temperature = 23 °C Change in temperature (∆*T*)=(100 °C -23 °C) = 77 °C Let specific heat capacity of aluminium be *s*<sub>Al</sub>.
 
-$$
-m_1 s_{Al} \Delta T = 0.047 \mathrm{kg} \times s_{Al} \times 77 \ ^{\circ}\mathrm{C}
-$$
+The amount of heat lost by the aluminium sphere = m₁ $s_{Al}$ ΔT = 0.047 kg × $s_{Al}$ × 77 °C Mass of water (*m*₂) = 0.25 kg Mass of calorimeter (*m*₃) = 0.14 kg
 
-Mass of water (m₂) = 0.25 kg Mass of calorimeter (m₃) = 0.14 kg Initial temperature of water and calorimeter=20 °C Final temperature of the mixture = 23 °C Change in temperature (∆*T*₂) = 23 °C – 20 °C = 3 °C Specific heat capacity of water
+Initial temperature of water and calorimeter = 20 °C Final temperature of the mixture = 23 °C Change in temperature (ΔT₂) = 23 °C – 20 °C = 3 °C Specific heat capacity of water ($s_w$)
 
-Specific heat capacity of copper calorimeter = 0.386 × 10³ J kg⁻¹ K⁻¹ The amount of heat gained by water and calorimeter =
+= 4.18 × 10³ J kg⁻¹ K⁻¹
 
-$$
-= m_2 \, s_w \, \Delta T_2 + m_3 s_{cu} \Delta T_2 \\ = (m_2 s_w + m_3 s_{cu}) \, (\Delta T_2) \\ = (0.25 \text{ kg} \times 4.18 \times 10^3 \text{ J kg}^{-1} \text{ K}^{-1} + 0.14 \text{ kg} \times \\ 0.386 \times 10^3 \text{ J kg}^{-1} \text{ K}^{-1}) \, (23 \, ^{\circ}\text{C} - 20 \, ^{\circ}\text{C})
-$$
+Specific heat capacity of copper calorimeter = 0.386 × 10³ J kg⁻¹ K⁻¹
 
-In the steady state heat lost by the aluminium sphere = heat gained by water + heat gained by calorimeter. So,
+The amount of heat gained by water and calorimeter = *m*₂ $s_w$ ΔT₂ + *m*₃ $s_{cu}$ ΔT₂
 
-$$
-0.047\ \text{kg} \times s_{\text{Al}} \times 77\ ^{\circ}\text{C} \\ = (0.25\ \text{kg} \times 4.18 \times 10^{3}\ \text{J kg}^{-1}\ \text{K}^{-1} + 0.14\ \text{kg} \times 0.386 \times 10^{3}\ \text{J kg}^{-1}\ \text{K}^{-1})(3\ ^{\circ}\text{C}) \\ s_{Al} = 0.911\ \text{kJ kg}^{-1}\ \text{K}^{-1}
-$$
+= (*m*₂ $s_w$ + *m*₃ $s_{cu}$) (ΔT₂) = (0.25 kg × 4.18 × 10³ J kg⁻¹ K⁻¹ + 0.14 kg × 0.386 × 10³ J kg⁻¹ K⁻¹) (23 °C – 20 °C) In the steady state heat lost by the aluminium sphere = heat gained by water + heat gained by calorimeter.
+
+So, 0.047 kg × $s_{Al}$ × 77 °C = (0.25 kg × 4.18 × 10³ J kg⁻¹ K⁻¹ + 0.14 kg × 0.386 × 10³ J kg⁻¹ K⁻¹)(3 °C) $s_{Al}$ = 0.911 kJ kg⁻¹ K⁻¹
 
 ## 11.8 CHANGE OF STATE
 
@@ -349,13 +348,17 @@ After the whole of ice gets converted into water and as we continue further heat
 
 Take a round-bottom flask, more than half filled with water. Keep it over a burner and fix a
 
-**Triple Point** The temperature of a substance remains constant during its change of state (phase change). A graph between the temperature T and the Pressure P of the substance is called a phase diagram or P – T diagram. The following figure shows the phase diagram of water and CO₂. Such a phase diagram divides the P – T plane into a solid-region, the vapour-region and the liquid-region. The regions are separated by the curves such as **sublimation curve** (BO), **fusion curve** (AO) and **vaporisation curve** (CO). The points on sublimation curve represent states in which solid and vapour phases coexist. The point on the sublimation curve BO represent states in which the solid and vapour phases co-exist. Points on the fusion curve AO represent states in which solid and liquid phase coexist. Points on the vapourisation curve CO represent states in which the liquid and vapour phases coexist. The temperature and pressure at which the fusion curve, the vaporisation curve and the sublimation curve meet and all the three phases of a substance coexist is called the triple point of the substance. For example the triple point of water is represented by the temperature 273.16 K and pressure 6.11×10⁻³ Pa. thermometer and steam outlet through the cork of the flask (Fig. 11.11). As water gets heated in the flask, note first that the air, which was dissolved in the water, will come out as small bubbles. Later, bubbles of steam will form at the bottom but as they rise to the cooler water near the top, they condense and disappear. Finally, as the temperature of the entire mass of the water reaches 100 °C, bubbles of steam reach the surface and boiling is said to occur. The steam in the flask may not be visible but as it comes out of the flask, it condenses as tiny droplets of water, giving a foggy appearance.
+### Triple Point
+
+The temperature of a substance remains constant during its change of state (phase change). A graph between the temperature *T* and the Pressure *P* of the substance is called a phase diagram or *P* – *T* diagram. The following figure shows the phase diagram of water and CO₂. Such a phase diagram divides the *P* – *T* plane into a solid-region, the vapour-region and the liquid-region. The regions are separated by the curves such as sublimation curve (BO), **fusion curve** (AO) and **vaporisation curve** (CO). The points on **sublimation curve** represent states in which solid and vapour phases coexist. The point on the sublimation curve BO represent states in which the solid and vapour phases co-exist. Points on the fusion curve AO represent states in which solid and liquid phase coexist. Points on the vapourisation curve CO represent states in which the liquid and vapour phases coexist. The temperature and pressure at which the fusion curve, the vaporisation curve and the sublimation curve meet and all the three phases of a substance coexist is called the **triple point** of the substance. For example the triple point of water is represented by the temperature 273.16 K and pressure 6.11×10⁻³ Pa.
 
 ![Figure 11.11 (a)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch11/p287_fig02a_06112026.png)
 
 ![Figure 11.11 (b)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch11/p287_fig02b_06112026.png)
 
 ***Fig. 11.11***: *Pressure-temperature phase diagrams for (a) water and (b) CO*₂ *(not to the scale)*.
+
+thermometer and steam outlet through the cork of the flask (Fig. 11.11). As water gets heated in the flask, note first that the air, which was dissolved in the water, will come out as small bubbles. Later, bubbles of steam will form at the bottom but as they rise to the cooler water near the top, they condense and disappear. Finally, as the temperature of the entire mass of the water reaches 100 °C, bubbles of steam reach the surface and boiling is said to occur. The steam in the flask may not be visible but as it comes out of the flask, it condenses as tiny droplets of water, giving a foggy appearance.
 
 ![Fig. 11.11 Boiling process.](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch11/p288_fig01_06112026.png)
 
@@ -407,13 +410,27 @@ Note that when heat is added (or removed) during a change of state, the temperat
 
 ***Answer*** We have
 
-Mass of the ice, *m* = 3 kg
+Mass of the ice, *m* = 3 kg specific heat capacity of ice, $s_{ice}$
 
-specific heat capacity of ice, *s*<sub>ice</sub>
+= 2100 J kg⁻¹ K⁻¹
 
-= 2100 J kg<sup>–1</sup> K<sup>–1</sup> specific heat capacity of water, *s*<sub>water</sub> = 4186 J kg<sup>–1</sup> K<sup>–1</sup> latent heat of fusion of ice, *L*<sub>f ice</sub> = 3.35 × 10<sup>5</sup> J kg<sup>–1</sup> latent heat of steam, *L*<sub>steam</sub> = 2.256 × 10<sup>6</sup> J kg<sup>–1</sup>
+specific heat capacity of water, $s_{water}$
 
-Now, *Q* = heat required to convert 3 kg of ice at –12 °C to steam at 100 °C, *Q*<sub>1</sub> = heat required to convert ice at –12 °C to ice at 0 °C. = *m s*<sub>ice</sub> ∆*T*<sub>1</sub> = (3 kg) (2100 J kg<sup>–1</sup>. K<sup>–1</sup>) [0–(–12)]°C = 75600 J *Q*<sub>2</sub> = heat required to melt ice at 0 °C to water at 0 °C *= m L*<sub>f ice</sub> = (3 kg) (3.35 × 10<sup>5</sup> J kg<sup>–1</sup>) = 1005000 J *Q*<sub>3</sub> = heat required to convert water at 0 °C to water at 100 °C. *= ms*<sub>w</sub> ∆*T*<sub>2</sub> = (3kg) (4186J kg<sup>–1</sup> K<sup>–1</sup>) (100 °C) = 1255800 J *Q*<sub>4</sub> = heat required to convert water at 100 °C to steam at 100 °C. *= m L*<sub>steam</sub> = (3 kg) (2.256×10<sup>6</sup> J kg<sup>–1</sup>) = 6768000 J So, *Q* = *Q*<sub>1</sub> + *Q*<sub>2</sub> + *Q*<sub>3</sub> + *Q*<sub>4</sub> = 75600J + 1005000 J + 1255800 J + 6768000 J = 9.1×10<sup>6</sup> J ◁
+= 4186 J kg⁻¹ K⁻¹
+
+latent heat of fusion of ice, $L_{f\ ice}$
+
+= 3.35 × 10⁵ J kg⁻¹
+
+latent heat of steam, $L_{steam}$
+
+= 2.256 × 10⁶ J kg⁻¹
+
+Now, *Q* = heat required to convert 3 kg of ice at –12 °C to steam at 100 °C, *Q*₁ = heat required to convert ice at –12 °C to ice at 0 °C. = m $s_{ice}$ ΔT₁ = (3 kg) (2100 J kg⁻¹·
+
+K⁻¹) [0–(–12)]°C = 75600 J *Q*₂ = heat required to melt ice at 0 °C to water at 0 °C = m $L_{f\ ice}$ = (3 kg) (3.35 × 10⁵ J kg⁻¹) = 1005000 J *Q*₃ = heat required to convert water at 0 °C to water at 100 °C. = m$s_w$ ΔT₂ = (3kg) (4186J kg⁻¹ K⁻¹) (100 °C) = 1255800 J *Q*₄ = heat required to convert water at 100 °C to steam at 100 °C. = m $L_{steam}$ = (3 kg) (2.256×10⁶
+
+J kg⁻¹) = 6768000 J So, *Q* = *Q*₁ + *Q*₂ + *Q*₃ + *Q*₄ = 75600J + 1005000 J + 1255800 J + 6768000 J = 9.1×10⁶ J
 
 ## 11.9 HEAT TRANSFER
 
@@ -443,7 +460,7 @@ The constant of proportionality *K* is called the **thermal conductivity** of th
 
 Compare the relatively large thermal conductivities of good thermal conductors and, metals, with the relatively small thermal conductivities of some good thermal insulators, such as wood and glass wool. You may have noticed that some cooking pots have copper coating on the bottom. Being a good conductor of heat, copper promotes the distribution of heat over the bottom of a pot for uniform cooking. Plastic foams, on the other hand, are good insulators, mainly because they contain pockets of air. Recall that gases are poor conductors, and note the low thermal conductivity of air in the Table 11.5. Heat retention and transfer are important in many other applications. Houses made of concrete roofs get very hot during summer days because thermal conductivity of concrete (though much smaller than that of a metal) is still not small enough. Therefore, people, usually, prefer to give a layer of earth or foam insulation on the ceiling so that heat transfer is prohibited and keeps the room cooler. In some situations, heat transfer is critical. In a nuclear reactor, for example, elaborate heat transfer systems need to be installed so that the enormous energy produced by nuclear fission in the core transits out sufficiently fast, thus preventing the core from overheating.
 
-**Table 11.6 Thermal conductivities of some material Material Thermal conductivity**
+**Table 11.6 Thermal conductivities of some material**
 
 | Material | Thermal conductivity (J s⁻¹ m⁻¹ K⁻¹) |
 | --- | --- |
@@ -529,7 +546,7 @@ H' = \frac{K' \, A \, (T_1 - T_2)}{2 \, L} = H \\ K' = \frac{2 \, K_1 \, K_2}{K_
 $$
 
 $$
-\text{(i)}\quad T_0 = \frac{\left(K_1 T_1 + K_2 T_2\right)}{\left(K_1 + K_2\right)} = \frac{\left(79\, W\, \mathrm{m}^{-1}\mathrm{K}^{-1}\right)(373\,\mathrm{K}) + \left(109\,\mathrm{W\,m}^{-1}\mathrm{K}^{-1}\right)(273\,\mathrm{K})}{79\,\mathrm{W\,m}^{-1}\mathrm{K}^{-1} + 109\,\mathrm{W\,m}^{-1}\mathrm{K}^{-1}} = 315\,\mathrm{K}
+\text{(i)}\quad T_0 = \frac{\left(K_1 T_1 + K_2 T_2\right)}{\left(K_1 + K_2\right)} \\ = \frac{\left(79\, W\, \mathrm{m}^{-1}\mathrm{K}^{-1}\right)(373\,\mathrm{K}) + \left(109\,\mathrm{W\,m}^{-1}\mathrm{K}^{-1}\right)(273\,\mathrm{K})}{79\,\mathrm{W\,m}^{-1}\mathrm{K}^{-1} + 109\,\mathrm{W\,m}^{-1}\mathrm{K}^{-1}} \\ = 315\,\mathrm{K}
 $$
 
 $$
@@ -656,6 +673,10 @@ $$
 
 From Eqs. (11.15) and (11.16) we have
 
+$$
+-m s \frac{dT_2}{dt} = k (T_2 - T_1) \\ \frac{dT_2}{T_2 - T_1} = -\frac{k}{ms} dt = -K dt \tag{11.21}
+$$
+
 where *K* = *k/m s*
 
 On integrating,
@@ -673,6 +694,8 @@ Equation 11.23 enables you to calculate the time of cooling of a body through a 
 For small temperature differences, the rate of cooling, due to conduction, convection, and radiation combined, is proportional to the difference in temperature. It is a valid approximation in the transfer of heat from a radiator to a room, the loss of heat through the wall of a room, or the cooling of a cup of tea on the table.
 
 Newton’s law of cooling can be verified with the help of the experimental set-up shown in Fig. 11.20(a). The set-up consists of a double-walled vessel (V) containing water between the two walls. A copper calorimeter (C) containing hot water is placed inside the double-walled vessel. Two thermometers through the corks are used to note the temperatures *T*₂ of water in calorimeter and *T*₁ of hot water in between the double walls, respectively. Temperature of hot water in the calorimeter is noted after equal intervals of time. A graph is plotted between logₑ (*T*₂–*T*₁) [or ln(*T*₂–*T*₁)] and time (*t*). The nature of the graph is observed to be a straight line having a negative slope as shown in Fig. 11.20(b). This is in support of Eq. 11.22.
+
+## Summary
 
 ***Example 11.8*** A pan filled with hot food cools from 94 °C to 86 °C in 2 minutes when the room temperature is at 20 °C. How long will it take to cool from 71 °C to 69 °C?
 
@@ -702,11 +725,10 @@ $$
 
 Time = 0.7 min = 42 s
 
-   **SUMMARY**
 1. Heat is a form of energy that flows between a body and its surrounding medium by virtue of temperature difference between them. The degree of hotness of the body is quantitatively represented by temperature.
 2. A temperature-measuring device (thermometer) makes use of some measurable property (called thermometric property) that changes with temperature. Different thermometers lead to different temperature scales. To construct a temperature scale, two fixed points are chosen and assigned some arbitrary values of temperature. The two numbers fix the origin of the scale and the size of its unit.
-3. The Celsius temperature (*t*<sub>C</sub>) and the Farenheit temperare (*t*<sub>F</sub>)are related by t<sub>F</sub> = (9/5) t<sub>C</sub> + 32
-4. The ideal gas equation connecting pressure (*P*), volume (*V*) and absolute temperature (*T*) is : *PV* = µ*RT* where µ is the number of moles and *R* is the universal gas constant.
+3. The Celsius temperature (t<sub>C</sub>) and the Farenheit temperare (t<sub>F</sub>)are related by t<sub>F</sub> = (9/5) t<sub>C</sub> + 32
+4. The ideal gas equation connecting pressure (P), volume (V) and absolute temperature (T) is : PV = µRT where µ is the number of moles and R is the universal gas constant.
 
 5. In the absolute temperature scale, the zero of the scale corresponds to the temperature where every substance in nature has the least possible molecular activity. The Kelvin absolute temperature scale (*T* ) has the same unit size as the Celsius scale (*T*<sub>c</sub> ), but differs in the origin :
 
@@ -798,7 +820,7 @@ $$
 - (a) What is the absolute temperature of normal melting point of sulphur as read by thermometers *A* and *B* ?
 - (b) What do you think is the reason behind the slight difference in answers of thermometers *A* and *B* ? (The thermometers are not faulty). What further procedure is needed in the experiment to reduce the discrepancy between the two readings ?
 - **11.6** A steel tape 1m long is correctly calibrated for a temperature of 27.0 °C. The length of a steel rod measured by this tape is found to be 63.0 cm on a hot day when the temperature is 45.0 °C. What is the actual length of the steel rod on that day ? What is the length of the same steel rod on a day when the temperature is 27.0 °C ? Coefficient of linear expansion of steel = 1.20 × 10⁻⁵ K⁻¹ .
-- **11.7** A large <sub>steel</sub> wheel is to be fitted on to a shaft of the same material. At 27 °C, the outer diameter of the shaft is 8.70 cm and the diameter of the central hole in the wheel is 8.69 cm. The shaft is cooled using ‘dry ice’. At what temperature of the shaft does the wheel slip on the shaft? Assume coefficient of linear expansion of the steel to be constant over the required temperature range : αₛₜₑₑₗ = 1.20 × 10⁻⁵ K⁻¹.
+- **11.7** A large steel wheel is to be fitted on to a shaft of the same material. At 27 °C, the outer diameter of the shaft is 8.70 cm and the diameter of the central hole in the wheel is 8.69 cm. The shaft is cooled using ‘dry ice’. At what temperature of the shaft does the wheel slip on the shaft? Assume coefficient of linear expansion of the steel to be constant over the required temperature range : αₛₜₑₑₗ = 1.20 × 10⁻⁵ K⁻¹.
 - **11.8** A hole is drilled in a copper sheet. The diameter of the hole is 4.24 cm at 27.0 °C. What is the change in the diameter of the hole when the sheet is heated to 227 °C? Coefficient of linear expansion of copper = 1.70 × 10⁻⁵ K⁻¹.
 - **11.9** A brass wire 1.8 m long at 27 °C is held taut with little tension between two rigid supports. If the wire is cooled to a temperature of –39 °C, what is the tension developed in the wire, if its diameter is 2.0 mm ? Co-efficient of linear expansion of brass = 2.0 × 10⁻⁵ K⁻¹; Young’s modulus of brass = 0.91 × 10¹¹ Pa.
 - **11.10** A brass rod of length 50 cm and diameter 3.0 mm is joined to a steel rod of the same length and diameter. What is the change in length of the combined rod at 250 °C, if the original lengths are at 40.0 °C? Is there a ‘thermal stress’ developed at the junction ? The ends of the rod are free to expand (Co-efficient of linear expansion of brass = 2.0 × 10⁻⁵ K⁻¹, steel = 1.2 × 10⁻⁵ K⁻¹ ).
@@ -846,15 +868,13 @@ The measured molar specific heats of these gases are markedly different from tho
 
 ### ADDITIONAL EXERCISES
 
-**11.21** Answer the following questions based on the P-T phase diagram of carbon dioxide:
+**11.21** Answer the following questions based on the P-T phase diagram of carbon dioxide: (a) At what temperature and pressure can the solid, liquid and vapour phases of CO₂ co-exist in equilibrium ? (b) What is the effect of decrease of pressure on the fusion and boiling point of CO₂ ? (c) What are the critical temperature and pressure for CO₂ ? What is their significance ? (d) Is CO₂ solid, liquid or gas at
 
-   (a) At what temperature and pressure can the solid, liquid and vapour phases of CO₂ co-exist in equilibrium ?
+   (a) –70 °C under 1 atm,
 
-   (b) What is the effect of decrease of pressure on the fusion and boiling point of CO₂ ?
+   (b) –60 °C under 10 atm,
 
-   (c) What are the critical temperature and pressure for CO₂ ? What is their significance ?
-
-   (d) Is CO₂ solid, liquid or gas at (a) –70 °C under 1 atm, (b) –60 °C under 10 atm, (c) 15 °C under 56 atm ?
+   (c) 15 °C under 56 atm ?
 
 **11.22** Answer the following questions based on the P – T phase diagram of CO₂:
 

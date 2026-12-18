@@ -1,0 +1,208 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "predicted value 3R at ordinary temperatures. (Carbon is an exception.) The agreement is known to break down at low temperatures.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "heading",
+   "text": "Specific heat capacity of water"
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "The old unit of heat was calorie.  One calorie was earlier defined to be the amount of heat required to raise the temperature of 1g of water by 1°C. With more precise measurements, it was found that the specific heat of water varies slightly with temperature.  Figure 12.5 shows this variation in the temperature range 0 to 100 °C.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    144,
+    672,
+    683,
+    1039
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "figure_caption",
+   "text": "Fig. 12.5 Variation of specific heat capacity of water with temperature.",
+   "bold_terms": [
+    "Fig. 12.5"
+   ],
+   "italic_terms": [
+    "Variation of specific heat capacity of water with temperature."
+   ]
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "For a precise definition of calorie, it was, therefore, necessary to specify the unit temperature interval. One calorie is defined to be the amount of heat required to raise the temperature of 1g of water from 14.5 °C to 15.5 °C. Since heat is just a form of energy, it is preferable to use the unit joule, J. In SI units, the specific heat capacity of water is 4186 J kg⁻¹ K⁻¹ i.e. 4.186 J g⁻¹ K⁻¹. The so called mechanical equivalent of heat defined as the amount of work needed to produce 1 cal of heat is in fact just a conversion factor between two different units of energy : calorie to joule. Since in SI units, we use the unit joule for heat, work or any other form of energy, the term mechanical equivalent is now superfluous and need not be used.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "text": "As already remarked, the specific heat capacity depends on the process or the conditions under which heat capacity transfer takes place.  For gases, for example, we can define two specific heats : specific heat capacity at constant volume and specific heat capacity at constant pressure.  For an",
+   "continues_on_next": false,
+   "bold_terms": [
+    "specific heat capacity at constant volume and specific heat capacity at constant pressure"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 101,
+   "kind": "paragraph",
+   "text": "ideal gas, we have a simple relation.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    910,
+    294,
+    1449,
+    339
+   ],
+   "text": ""
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "where Cₚ and Cᵥ are molar specific heat capacities of an ideal gas at constant pressure and volume respectively and R is the universal gas constant.  To prove the relation, we begin with Eq. (12.3) for 1 mole of the gas :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    943,
+    533,
+    1177,
+    572
+   ],
+   "text": ""
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "If ∆Q  is absorbed at constant volume, ∆V = 0",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    838,
+    649,
+    1449,
+    728
+   ],
+   "text": ""
+  },
+  {
+   "n": 13,
+   "kind": "paragraph",
+   "text": "where the subscript v is dropped in the last step, since U of an ideal gas depends only on temperature. (The subscript denotes the quantity kept fixed.) If, on the other hand, ∆Q is absorbed at constant pressure,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 14,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    816,
+    955,
+    1449,
+    1039
+   ],
+   "text": ""
+  },
+  {
+   "n": 15,
+   "kind": "paragraph",
+   "text": "The subscript p can be dropped from the first term since U of an ideal gas depends only on T.  Now, for a mole of an ideal gas",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 16,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    988,
+    1182,
+    1111,
+    1223
+   ],
+   "text": ""
+  },
+  {
+   "n": 17,
+   "kind": "paragraph",
+   "text": "which gives",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 18,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    949,
+    1300,
+    1449,
+    1384
+   ],
+   "text": ""
+  },
+  {
+   "n": 19,
+   "kind": "paragraph",
+   "text": "Equations (12.9) to (12.11) give the desired relation, Eq. (12.8).",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 20,
+   "kind": "heading",
+   "text": "12.7 THERMODYNAMIC STATE VARIABLES AND EQUATION OF STATE"
+  },
+  {
+   "n": 21,
+   "kind": "paragraph",
+   "text": "Every equilibrium state of a thermodynamic system is completely described by specific values of some macroscopic variables, also called state variables. For example, an equilibrium state of a gas is completely specified by the values of pressure, volume, temperature, and mass (and composition if there is a mixture of gases). A thermodynamic system is not always in equilibrium. For example, a gas allowed to expand freely  against vacuum is not an equilibrium state [Fig. 12.6(a)]. During the rapid expansion, pressure of the gas may",
+   "continues_on_next": true,
+   "bold_terms": [
+    "equilibrium state"
+   ],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": true,
+ "running_header_footer_removed": [
+  "THERMODYNAMICS",
+  "309",
+  "2022-23"
+ ],
+ "note": "Page opens mid-sentence ('predicted value 3R ...') continuing from the previous page; ends mid-sentence ('pressure of the gas may'). Display equations (12.8)-(12.11), dQ = dU + P dV and PV = RT deferred as needs_special; Fig. 12.5 graph deferred. Superscripts in units (kg⁻¹ K⁻¹, g⁻¹ K⁻¹) and subscripts Cₚ/Cᵥ written as printed although the text layer flattens them. | retry2: the sentence's next-column part is a block of its own."
+}

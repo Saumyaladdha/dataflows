@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{aligned} U_m &= \\int \\tau(\\theta) \\, d\\theta \\\\ &= \\int mB \\sin\\theta \\, d\\theta = -mB \\cos\\theta \\\\ &= -\\,\\mathbf{m}\\;\\mathbf{B} \\end{aligned}",
+  "number": "(5.3)",
+  "note": "No dot is visible between bold m and bold B in the crop, only a gap; copied as printed. The line above, U_m = \\int \\tau(\\theta)d\\theta, lies outside target_box_in_crop and is excluded."
+}

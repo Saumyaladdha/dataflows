@@ -1,0 +1,79 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "dominates over that due to ray optics (i.e., the size a of the aperture).\nEquation (10.31) also shows that ray optics is valid in the limit of\nwavelength tending to zero.",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "box",
+   "text": "Example 10.7 For what distance is ray optics a good approximation\nwhen the aperture is 3 mm wide and the wavelength is 500 nm?",
+   "bold_terms": [
+    "Example 10.7"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    667,
+    547,
+    1006,
+    635
+   ],
+   "text": ""
+  },
+  {
+   "n": 4,
+   "kind": "box",
+   "text": "This example shows that even with a small aperture, diffraction\nspreading can be neglected for rays many metres in length. Thus, ray\noptics is valid in many common situations.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 5,
+   "kind": "heading",
+   "text": "10.7 POLARISATION"
+  },
+  {
+   "n": 6,
+   "kind": "paragraph",
+   "text": "Consider holding a long string that is held horizontally, the other end of\nwhich is assumed to be fixed. If we move the end of the string up and\ndown in a periodic manner, we will generate a wave propagating  in the\n+x direction (Fig. 10.21). Such a wave could be described by the following\nequation",
+   "continues_on_next": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 7,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    514,
+    1127,
+    1493,
+    1838
+   ],
+   "text": ""
+  },
+  {
+   "n": 8,
+   "kind": "figure_caption",
+   "text": "FIGURE 10.21 (a) The curves represent the displacement of a string at\nt = 0 and at t = ∆t, respectively when a sinusoidal wave is propagating\nin the +x-direction. (b) The curve represents the time variation\nof the displacement at x = 0 when a sinusoidal wave is propagating\nin the +x-direction. At  x = ∆x, the time variation of the\ndisplacement will be slightly displaced to the right."
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "Physics",
+  "376",
+  "EXAMPLE 10.7",
+  "2022-23"
+ ],
+ "note": "Page opens mid-sentence ('dominates over that due to ray optics'), so it continues from the previous page although previous_page_last_block was not supplied. Example 10.7 is a shaded box split around its deferred solution equation (n=3): z_F = a²/λ = (3 × 10⁻³)²/(5 × 10⁻⁷) = 18 m. The vertical side tab 'EXAMPLE 10.7' is margin furniture. Paragraph n=6 ends '...described by the following equation' and the equation itself is printed on the next page (Fig. 10.21 and its caption sit between), so that paragraph continues on the next page; the page's last block in reading order (the caption) is complete. The 'not to be republished' watermark was ignored. | retry2: `Solution` heads the formula's row."
+}

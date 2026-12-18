@@ -2,9 +2,9 @@
 
 *Physics · Class 12 · old NCERT · chapter 12 · reprint 2022-23*
 
-*Printed pages 414–437*
+*Printed pages 415–437*
 
-## Chapter Twelve ATOMS
+## Chapter Twelve
 
 ## 12.1 Introduction
 
@@ -15,6 +15,8 @@ The first model of atom was proposed by J. J. Thomson in 1898. According to this
 We know that condensed matter (solids and liquids) and dense gases at all temperatures emit electromagnetic radiation in which a continuous distribution of several wavelengths is present, though with different intensities. This radiation is considered to be due to oscillations of atoms and molecules, governed by the interaction of each atom or molecule with its neighbours. *In contrast*, light emitted from rarefied gases heated in a flame, or excited electrically in a glow tube such as the familiar neon sign or mercury vapour light has only certain discrete wavelengths. The spectrum appears as a series of bright lines. In such gases, the average spacing between atoms is large. Hence, the radiation emitted can be considered due to individual atoms rather than because of interactions between atoms or molecules.
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p415_fig01_13112026.png)
+
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch12/p415_fig02_08122026_da25b2e5.png)
 
 In the early nineteenth century it was also established that each element is associated with a characteristic spectrum of radiation, for example, hydrogen always gives a set of lines with fixed relative position between the lines. This fact suggested an intimate relationship between the internal structure of an atom and the spectrum of radiation emitted by it. In 1885, Johann Jakob Balmer (1825 – 1898) obtained a simple empirical formula which gave the wavelengths of a group of lines emitted by atomic hydrogen. Since hydrogen is simplest of the elements known, we shall consider its spectrum in detail in this chapter.
 
@@ -28,19 +30,19 @@ Rutherford’s nuclear model was a major step towards how we see the atom today.
 
 ## 12.2 Alpha-particle Scattering and Rutherford’s Nuclear Model of Atom
 
-At the suggestion of Ernst Rutherford, in 1911, H. Geiger and E. Marsden performed some experiments. In one of their experiments, as shown in A typical graph of the total number of α-particles scattered at different angles, in a given interval of time, is shown in Fig. 12.3. The dots in this figure represent the data points and the solid curve is the theoretical prediction based on the assumption that the target atom has a small, dense, positively charged nucleus. Many of the α-particles pass through the foil. It means that they do not suffer any collisions. Only about 0.14% of the incident α-particles scatter by more than 1°; and about 1 in 8000 deflect by more than 90°. Rutherford argued that, to deflect the α-particle backwards, it must experience a large repulsive force. This force could be provided if the greater part of the mass of the atom and its positive charge were concentrated tightly at its centre. Then the incoming α-particle could get very close to the positive charge without penetrating it, and such a close encounter would result in a large deflection. This agreement supported the hypothesis of the nuclear atom. This is why Rutherford is credited with the *discovery* of the nucleus.
+At the suggestion of Ernst Rutherford, in 1911, H. Geiger and E. Marsden performed some experiments. In one of their experiments, as shown in Fig. 12.1, they directed a beam of 5.5 MeV α-particles emitted from a ²¹⁴₈₃Bi radioactive source at a thin metal foil made of gold. Figure 12.2 shows a schematic diagram of this experiment. Alpha-particles emitted by a ²¹⁴₈₃Bi radioactive source were collimated into a narrow beam by their passage through lead bricks. The beam was allowed to fall on a thin foil of gold of thickness 2.1 × 10⁻⁷ m. The scattered alpha-particles were observed through a rotatable detector consisting of zinc sulphide screen and a microscope. The scattered alpha-particles on striking the screen produced brief light flashes or scintillations. These flashes may be viewed through a microscope and the distribution of the number of scattered particles may be studied as a function of angle of scattering.
 
-![Fig. 12.1, they directed a beam of 5.5 MeV α-particles emitted from a ²¹⁴₈₃Bi radioactive source at a thin metal foil made of gold. Figure 12.2 shows a schematic diagram of this experiment. Alpha-particles emitted by a ²¹⁴₈₃Bi radioactive source were collimated into a narrow beam by their passage through lead bricks. The beam was allowed to fall on a thin foil of gold of thickness 2.1 × 10⁻⁷ m. The scattered alpha-particles were observed through a rotatable detector consisting of zinc sulphide screen and a microscope. The scattered alpha-particles on striking the screen produced brief light flashes or scintillations. These flashes may be viewed through a microscope and the distribution of the number of scattered particles may be studied as a function of angle of scattering.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p416_fig01_13112026.png)
-
-**Fig. 12.1**, they directed a beam of 5.5 MeV α-particles emitted from a ²¹⁴₈₃Bi radioactive source at a thin metal foil made of gold. Figure 12.2 shows a schematic diagram of this experiment. Alpha-particles emitted by a ²¹⁴₈₃Bi radioactive source were collimated into a narrow beam by their passage through lead bricks. The beam was allowed to fall on a thin foil of gold of thickness 2.1 × 10⁻⁷ m. The scattered alpha-particles were observed through a rotatable detector consisting of zinc sulphide screen and a microscope. The scattered alpha-particles on striking the screen produced brief light flashes or scintillations. These flashes may be viewed through a microscope and the distribution of the number of scattered particles may be studied as a function of angle of scattering.
-
-![FIGURE 12.1 Geiger-Marsden scattering experiment. The entire apparatus is placed in a vacuum chamber (not shown in this figure).](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p416_fig02_13112026.png)
+![FIGURE 12.1 Geiger-Marsden scattering experiment. The entire apparatus is placed in a vacuum chamber (not shown in this figure).](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch12/p416_fig01-cd7974e6_08122026_952cfeab.png)
 
 **FIGURE 12.1** Geiger-Marsden scattering experiment. The entire apparatus is placed in a vacuum chamber (not shown in this figure).
 
+![FIGURE 12.2 Schematic arrangement of the Geiger-Marsden experiment.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p416_fig02_13112026.png)
+
 **FIGURE 12.2** Schematic arrangement of the Geiger-Marsden experiment.
 
-![FIGURE 12.3 Experimental data points (shown by dots) on scattering of α-particles by a thin foil at different angles obtained by Geiger and Marsden using the setup shown in Figs. 12.1 and 12.2. Rutherford’s nuclear model predicts the solid curve which is seen to be in good agreement with experiment.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p417_fig01_13112026.png)
+A typical graph of the total number of α-particles scattered at different angles, in a given interval of time, is shown in Fig. 12.3. The dots in this figure represent the data points and the solid curve is the theoretical prediction based on the assumption that the target atom has a small, dense, positively charged nucleus. Many of the α-particles pass through the foil. It means that they do not suffer any collisions. Only about 0.14% of the incident α-particles scatter by more than 1°; and about 1 in 8000 deflect by more than 90°. Rutherford argued that, to deflect the α-particle backwards, it must experience a large repulsive force. This force could be provided if the greater part of the mass of the atom and its positive charge were concentrated tightly at its centre. Then the incoming α-particle could get very close to the positive charge without penetrating it, and such a close encounter would result in a large deflection. This agreement supported the hypothesis of the nuclear atom. This is why Rutherford is credited with the *discovery* of the nucleus.
+
+![FIGURE 12.3 Experimental data points (shown by dots) on scattering of α-particles by a thin foil at different angles obtained by Geiger and Marsden using the setup shown in Figs. 12.1 and 12.2. Rutherford’s nuclear model predicts the solid curve which is seen to be in good agreement with experiment.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch12/p417_fig01-d6574c73_08122026_df11eacb.png)
 
 **FIGURE 12.3** Experimental data points (shown by dots) on scattering of α-particles by a thin foil at different angles obtained by Geiger and Marsden using the setup shown in Figs. 12.1 and 12.2. Rutherford’s nuclear model predicts the solid curve which is seen to be in good agreement with experiment.
 
@@ -68,7 +70,7 @@ The fact that only a small fraction of the number of incident particles rebound 
 
 **Example 12.1** In the Rutherford’s nuclear model of the atom, the nucleus (radius about 10⁻¹⁵ m) is analogous to the sun about which the electron move in orbit (radius ≈ 10⁻¹⁰ m) like the earth orbits around the sun. If the dimensions of the solar system had the same proportions as those of the atom, would the earth be closer to or farther away from the sun than actually it is? The radius of earth’s orbit is about 1.5 × 10¹¹ m. The radius of sun is taken as 7 × 10⁸ m. **Solution** The ratio of the radius of electron’s orbit to the radius of nucleus is (10⁻¹⁰ m)/(10⁻¹⁵ m) = 10⁵, that is, the radius of the electron’s orbit is 10⁵ times larger than the radius of nucleus. If the radius of the earth’s orbit around the sun were 10⁵ times larger than the radius of the sun, the radius of the earth’s orbit would be 10⁵ × 7 × 10⁸ m = 7 × 10¹³ m. This is more than 100 times greater than the actual orbital radius of earth. Thus, the earth would be much farther away from the sun. It implies that an atom contains a much greater fraction of empty space than our solar system does.
 
-## 
+ **Example 12.1**
 
 **Example 12.2** In a Geiger-Marsden experiment, what is the distance of closest approach to the nucleus of a 7.7 MeV α-particle before it comes momentarily to rest and reverses its direction?
 
@@ -103,7 +105,7 @@ The radius of gold nucleus is, therefore, less than 3.0 × 10⁻¹⁴ m. This is
 The Rutherford nuclear model of the atom which involves classical concepts, pictures the atom as an electrically neutral sphere consisting of a very small, massive and positively charged nucleus at the centre surrounded by the revolving electrons in their respective dynamically stable orbits. The electrostatic force of attraction, Fₑ between the revolving electrons and the nucleus provides the requisite centripetal force (*F<sub>c</sub>*) to keep them in their orbits. Thus, for a dynamically stable orbit in a hydrogen atom
 
 $$
-F_e = F_c \\ \frac{1}{4\pi\varepsilon_0} \frac{e^2}{r^2} = \frac{mv^2}{r} \tag{12.2}
+\begin{array}{l} F_e = F_c \\[2pt] \displaystyle \frac{1}{4\pi\varepsilon_0}\frac{e^2}{r^2} = \frac{mv^2}{r}\end{array} \tag{12.2}
 $$
 
 Thus the relation between the orbit radius and the electron velocity is
@@ -224,13 +226,15 @@ Equations (12.5) – (12.9) are useful as they give the wavelengths that hydroge
 
 The model of the atom proposed by Rutherford assumes that the atom, consisting of a central nucleus and revolving electron is stable much like sun-planet system which the model imitates. However, there are some fundamental differences between the two situations. While the planetary system is held by gravitational force, the nucleus-electron system being charged objects, interact by Coulomb’s Law of force. We know that an object which moves in a circle is being constantly accelerated – the acceleration being centripetal in nature. According to classical electromagnetic theory, an accelerating charged particle emits radiation in the form of electromagnetic waves. The energy of an accelerating electron should therefore, continuously decrease. The electron would spiral inward and eventually fall into the nucleus (Fig. 12.7). Thus, such an atom can not be stable. Further, according to the classical electromagnetic theory, the frequency of the electromagnetic waves emitted by the revolving electrons is equal to the frequency of revolution. As the electrons spiral inwards, their angular velocities and hence their frequencies would change continuously, and so will the frequency of the light emitted. Thus, they would emit a continuous spectrum, in contradiction to the line spectrum actually observed. Clearly Rutherford model tells only a part of the story implying that the classical ideas are not sufficient to explain the atomic structure.
 
-![FIGURE 12.7 An accelerated atomic electron must spiral into the nucleus as it loses energy.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p423_fig01_13112026.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch12/p423_fig01-5ed11f03_08122026_cdfab9ab.png)
 
-**FIGURE 12.7** An accelerated atomic electron must spiral into the nucleus as it loses energy.
+NIELS HENRIK DAVID BOHR (1885 – 1962)
 
 **Niels Henrik David Bohr (1885 – 1962)** Danish physicist who explained the spectrum of hydrogen atom based on quantum ideas. He gave a theory of nuclear fission based on the liquid-drop model of nucleus. Bohr contributed to the clarification of conceptual problems in quantum mechanics, in particular by proposing the complementary principle.
 
-![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p423_fig02_13112026.png)
+![FIGURE 12.7 An accelerated atomic electron must spiral into the nucleus as it loses energy.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p423_fig02_13112026.png)
+
+**FIGURE 12.7** An accelerated atomic electron must spiral into the nucleus as it loses energy.
 
 **Example 12.4** According to the classical electromagnetic theory, calculate the initial frequency of the light emitted by the electron revolving around a proton in hydrogen atom.
 
@@ -273,7 +277,7 @@ $$
 L_n = m v_n r_n = \frac{nh}{2\pi} \tag{12.13}
 $$
 
-where *n* is an intege*r*, rₙ is the radius of nᵗʰ possible orbit and vₙ is the speed of moving electro*n* i*n* the nᵗʰ orbit. The allowed orbits are numbered 1, 2, 3 ..., according to the values of *n*, which is called the *principal quantum number* of the orbit.
+where *n* is an integer, rₙ is the radius of nᵗʰ possible orbit and vₙ is the speed of moving electron in the nᵗʰ orbit. The allowed orbits are numbered 1, 2, 3 ..., according to the values of *n*, which is called the *principal quantum number* of the orbit.
 
 From Eq. (12.3), the relation between vₙ and rₙ is
 
@@ -281,7 +285,7 @@ $$
 v_n = \frac{e}{\sqrt{4\pi\varepsilon_0 m r_n}}
 $$
 
-Combining it with Eq. (12.13), we get the following expressions fo*r* vₙ and rₙ,
+Combining it with Eq. (12.13), we get the following expressions for vₙ and rₙ,
 
 $$
 v_n = \frac{1}{n} \frac{e^2}{4\pi\varepsilon_0} \frac{1}{(h/2\pi)} \tag{12.14}
@@ -314,7 +318,7 @@ E_n = -\left(\frac{e^2}{8\pi\varepsilon_0}\right)\left(\frac{m}{n^2}\right)\left
 $$
 
 $$
-E_n = -\frac{me^4}{8n^2 \varepsilon_0^2 h^2} \tag{12.17}
+\text{or}\qquad E_n = -\frac{me^4}{8n^2 \varepsilon_0^2 h^2} \tag{12.17}
 $$
 
 Substituting values, Eq. (12.17) yields
@@ -345,7 +349,7 @@ $$
 m v_n r_n = nh/2\pi
 $$
 
-Here *m* = 10 kg and rₙ = 8 × 10⁶ m. We have the time period T of the circling satellite as 2 h. That is T = 7200 s. Thus the velocity vₙ = 2π rₙ/T. The quantum numbe*r* of the orbit of satellite n = (2π rₙ)² × m/(*T* × h). Substituting the values, *n* = (2π × 8 × 10⁶ *m*)² × 10/(7200 s × 6.64 × 10⁻³⁴ J s) = 5.3 × 10⁴⁵ Note that the quantum number for the satellite motio*n* is extremely large! In fact for such large quantum numbers the results of quantisation conditions tend to those of classical physics.
+Here *m* = 10 kg and rₙ = 8 × 10⁶ m. We have the time period *T* of the circling satellite as 2 h. That is *T* = 7200 s. Thus the velocity vₙ = 2π rₙ/T. The quantum number of the orbit of satellite *n* = (2π rₙ)² × *m*/(*T* × *h*). Substituting the values, *n* = (2π × 8 × 10⁶ m)² × 10/(7200 s × 6.64 × 10⁻³⁴ J s) = 5.3 × 10⁴⁵ Note that the quantum number for the satellite motion is extremely large! In fact for such large quantum numbers the results of quantisation conditions tend to those of classical physics.
 
  **Example 12.5**
 
@@ -363,11 +367,13 @@ The energy level diagram***** for the stationary states of a hydrogen atom, comp
 
 **\*** An electron can have any total energy above *E* = 0 eV. In such situations the electron is free. Thus there is a continuum of energy states above *E* = 0 eV, as shown in Fig. 12.8.
 
-FRANCK – HERTZ EXPERIMENT The existence of discrete energy levels in an atom was directly verified in 1914 by James Franck and Gustav Hertz. They studied the spectrum of mercury vapour when electrons having different kinetic energies passed through the vapour. The electron energy was varied by subjecting the electrons to electric fields of varying strength. The electrons collide with the mercury atoms and can transfer energy to the mercury atoms. This can only happen when the energy of the electron is higher than the energy difference between an energy level of Hg occupied by an electron and a higher unoccupied level (see Figure). For instance, the difference between an occupied energy level of Hg and a higher unoccupied level is 4.9 eV. If an electron of having an energy of 4.9 eV or more passes through mercury, an electron in mercury atom can absorb energy from the bombarding electron and get excited to the higher level [Fig (a)]. The colliding electron’s kinetic energy would reduce by this amount.
-
 ![Fig. 12.8. The principal quantum number n labels the stationary states in the ascending order of energy. In this diagram, the highest energy state corresponds to n =∞ in Eq, (12.19) and has an energy of 0 eV. This is the energy of the atom when the electron is completely removed (r = ∞) from the nucleus and is at rest. Observe how the energies of the excited states come closer and closer together as n increases.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p428_fig01_13112026.png)
 
 **Fig. 12.8**. The principal quantum number *n* labels the stationary states in the ascending order of energy. In this diagram, the highest energy state corresponds to *n* =∞ in Eq, (12.19) and has an energy of 0 eV. This is the energy of the atom when the electron is completely removed (*r* = ∞) from the nucleus and is at rest. Observe how the energies of the excited states come closer and closer together as *n* increases.
+
+#### Franck – Hertz experiment
+
+The existence of discrete energy levels in an atom was directly verified in 1914 by James Franck and Gustav Hertz. They studied the spectrum of mercury vapour when electrons having different kinetic energies passed through the vapour. The electron energy was varied by subjecting the electrons to electric fields of varying strength. The electrons collide with the mercury atoms and can transfer energy to the mercury atoms. This can only happen when the energy of the electron is higher than the energy difference between an energy level of Hg occupied by an electron and a higher unoccupied level (see Figure). For instance, the difference between an occupied energy level of Hg and a higher unoccupied level is 4.9 eV. If an electron of having an energy of 4.9 eV or more passes through mercury, an electron in mercury atom can absorb energy from the bombarding electron and get excited to the higher level [Fig (a)]. The colliding electron’s kinetic energy would reduce by this amount.
 
 The excited electron would subsequently fall back to the ground state by emission of radiation [Fig. (b)]. The wavelength of emitted radiation is:
 
@@ -379,7 +385,7 @@ By direct measurement, Franck and Hertz found that the emission spectrum of merc
 
 ## 12.5 The Line Spectra of the Hydrogen Atom
 
-According to the third postulate of Bohr’s model, whe*n* an atom makes a transition from the higher energy state with quantum number nᵢ to the lower energy state with quantum number *n<sub>f</sub>* (*n<sub>f</sub>* < nᵢ), the difference of energy is carried away by a photo*n* of frequency ν_if such that
+According to the third postulate of Bohr’s model, when an atom makes a transition from the higher energy state with quantum number nᵢ to the lower energy state with quantum number *n<sub>f</sub>* (*n<sub>f</sub>* < nᵢ), the difference of energy is carried away by a photon of frequency ν_if such that
 
 $$
 h\nu_{if} = E_{n_i} - E_{n_f} \tag{12.20}
@@ -427,7 +433,7 @@ $$
 hc/\lambda_{if} = \frac{me^4}{8\varepsilon_0^2 h^2}\left(\frac{1}{n_f^2} - \frac{1}{n_i^2}\right)
 $$
 
-The wavelengths of the first four lines i*n* the Lyman series correspond to transitions from nᵢ = 2,3,4,5 to *n<sub>f</sub>* = 1. We know that
+The wavelengths of the first four lines in the Lyman series correspond to transitions from nᵢ = 2,3,4,5 to *n<sub>f</sub>* = 1. We know that
 
 $$
 \frac{me^{4}}{8\varepsilon_{0}^{2}h^{2}} = 13.6 \text{ eV} = 21.76 \times 10^{-19} \text{ J}
@@ -445,9 +451,9 @@ Substituting nᵢ = 2,3,4,5, we get λ₂₁ = 1218 Å, λ₃₁ = 1028 Å, λ�
 
 Of all the postulates, Bohr made in his model of the atom, perhaps the most puzzling is his second postulate. It states that the angular momentum of the electron orbiting around the nucleus is quantised (that is, Lₙ *= nh/2*π; *n* = 1, 2, 3 …). Why should the angular momentum have only those values that are integral multiples of *h/2*π? The French physicist Louis de Broglie explained this puzzle in 1923, ten years after Bohr proposed his model.
 
-We studied, in Chapter 11, about the de Broglie’s hypothesis that material particles, such as electrons, also have a wave nature. C. J. Davisson and L. H. Germer later experimentally verified the wave nature of electrons i*n* 1927. Louis de Broglie argued that the electron in its circula*r* orbit, as proposed by Bohr, must be seen as a particle wave. In analogy to waves travelling on a string, particle waves too can lead to standing waves under resonant conditions. From Chapter 15 of Class XI Physics textbook, we know that when a string is plucked, a vast number of wavelengths are excited. However only those wavelengths survive which have nodes at the ends and form the standing wave in the string. It means that in a string, standing waves are formed when the total distance travelled by a wave down the string and back is one wavelength, two wavelengths, or any integral number of wavelengths. Waves with other wavelengths interfere with themselves upon reflection and their amplitudes quickly drop to zero. For an electron moving in nᵗʰ circular orbit of radius rₙ, the total distance is the circumference of the orbit, 2πrₙ. Thus
+We studied, in Chapter 11, about the de Broglie’s hypothesis that material particles, such as electrons, also have a wave nature. C. J. Davisson and L. H. Germer later experimentally verified the wave nature of electrons in 1927. Louis de Broglie argued that the electron in its circular orbit, as proposed by Bohr, must be seen as a particle wave. In analogy to waves travelling on a string, particle waves too can lead to standing waves under resonant conditions. From Chapter 15 of Class XI Physics textbook, we know that when a string is plucked, a vast number of wavelengths are excited. However only those wavelengths survive which have nodes at the ends and form the standing wave in the string. It means that in a string, standing waves are formed when the total distance travelled by a wave down the string and back is one wavelength, two wavelengths, or any integral number of wavelengths. Waves with other wavelengths interfere with themselves upon reflection and their amplitudes quickly drop to zero. For an electron moving in nᵗʰ circular orbit of radius rₙ, the total distance is the circumference of the orbit, 2πrₙ. Thus
 
-![FIGURE 12.10 A standing wave is shown on a circular orbit where four de Broglie wavelengths fit into the circumference of the orbit.](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/p431_fig01_13112026.png)
+![FIGURE 12.10 A standing wave is shown on a circular orbit where four de Broglie wavelengths fit into the circumference of the orbit.](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch12/p431_fig01-45ec43ce_08122026_2c34abe3.png)
 
 **FIGURE 12.10** A standing wave is shown on a circular orbit where four de Broglie wavelengths fit into the circumference of the orbit.
 
@@ -455,9 +461,7 @@ $$
 2\pi \, r_n = n\lambda, \qquad n = 1, 2, 3... \tag{12.24}
 $$
 
-![Figure 12.10 illustrates a standing particle wave on a circular orbit for n = 4, i.e., 2πrₙ = 4λ, where λ is the de Broglie wavelength of the electron moving in nᵗʰ orbit. From Chapter 11, we have λ = h/p, where p is the magnitude of the electron’s momentum. If the speed of the electron is much less than the speed of light, the momentum is mvₙ. Thus, λ = h/mvₙ. From Eq. (12.24), we have](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2022-23/PHY12O/ch12/018_vec01_13112026.png)
-
-**Figure 12.10** illustrates a standing particle wave on a circular orbit for *n* = 4, i.e., 2πrₙ = 4λ, where λ is the de Broglie wavelength of the electro*n* moving in nᵗʰ orbit. From Chapter 11, we have λ *= h/p*, where *p* is the magnitude of the electron’s momentum. If the speed of the electron is much less than the speed of light, the momentum is mvₙ. Thus, λ *= h/mv*ₙ. From Eq. (12.24), we have
+Figure 12.10 illustrates a standing particle wave on a circular orbit for *n* = 4, i.e., 2πrₙ = 4λ, where λ is the de Broglie wavelength of the electron moving in nᵗʰ orbit. From Chapter 11, we have λ *= h/p*, where *p* is the magnitude of the electron’s momentum. If the speed of the electron is much less than the speed of light, the momentum is mvₙ. Thus, λ *= h/mv*ₙ. From Eq. (12.24), we have
 
 $$
 2\pi \, r_n = n \, h/mv_n \quad \text{or} \quad m \, v_n r_n = nh/2\pi
@@ -471,17 +475,22 @@ Bohr’s model, involving classical trajectory picture (planet-like electron orb
 
 **\*** Hydrogenic atoms are the atoms consisting of a nucleus with positive charge +Ze and a single electron, where Z is the proton number. Examples are hydrogen atom, singly ionised helium, doubly ionised lithium, and so forth. In these atoms more complex electron-electron interactions are nonexistent.
 
-The formulation of Bohr model involves electrical force between positively charged nucleus and electron. It does not include the electrical forces between electrons which necessarily appear in multi-electron atoms. (ii) While the Bohr’s model correctly predicts the frequencies of the light
+- The formulation of Bohr model involves electrical force between positively charged nucleus and electron. It does not include the electrical forces between electrons which necessarily appear in multi-electron atoms.
+- (ii) While the Bohr’s model correctly predicts the frequencies of the light emitted by hydrogenic atoms, the model is unable to explain the relative intensities of the frequencies in the spectrum. In emission spectrum of hydrogen, some of the visible frequencies have weak intensity, others strong. Why? Experimental observations depict that some transitions are more favoured than others. Bohr’s model is unable to account for the intensity variations.
 
-emitted by hydrogenic atoms, the model is unable to explain the relative intensities of the frequencies in the spectrum. In emission spectrum of hydrogen, some of the visible frequencies have weak intensity, others strong. Why? Experimental observations depict that some transitions are more favoured than others. Bohr’s model is unable to account for the intensity variations. Bohr’s model presents an elegant picture of an atom and cannot be generalised to complex atoms. For complex atoms we have to use a new and radical theory based on Quantum Mechanics, which provides a more complete picture of the atomic structure.
+Bohr’s model presents an elegant picture of an atom and cannot be generalised to complex atoms. For complex atoms we have to use a new and radical theory based on Quantum Mechanics, which provides a more complete picture of the atomic structure.
+
+### Laser light
 
 Imagine a crowded market place or a railway platform with people entering a gate and going towards all directions. Their footsteps are random and there is no phase correlation between them. On the other hand, think of a large number of soldiers in a regulated march. Their footsteps are very well correlated. See figure here.
 
 This is similar to the difference between light emitted by an ordinary source like a candle or a bulb and that emitted by a laser. The acronym LASER stands for Light Amplification by Stimulated Emission of Radiation. Since its development in 1960, it has entered into all areas of science and technology. It has found applications in physics, chemistry, biology, medicine, surgery, engineering, etc. There are low power lasers, with a power of 0.5 mW, called pencil lasers, which serve as pointers. There are also lasers of different power, suitable for delicate surgery of eye or glands in the stomach. Finally, there are lasers which can cut or weld steel.
 
+![](https://d30lmobgrc5gb8.cloudfront.net/general/08122026/ncert/2022-23/PHY12O/ch12/p432_fig01_08122026_15335d32.png)
+
 Light is emitted from a source in the form of packets of waves. Light coming out from an ordinary source contains a mixture of many wavelengths. There is also no phase relation between the various waves. Therefore, such light, even if it is passed through an aperture, spreads very fast and the beam size increases rapidly with distance. In the case of laser light, the wavelength of each packet is almost the same. Also the average length of the packet of waves is much larger. This means that there is better phase correlation over a longer duration of time. This results in reducing the divergence of a laser beam substantially.
 
-If there are *N* atoms in a source, each emitting light with intensity *I*, then the total intensity produced by an ordinary source is proportional to *NI*, whereas in a laser source, it is proportional to *N*<sup>2</sup>*I*. Considering that *N* is very large, we see that the light from a laser can be much stronger than that from an ordinary source.
+If there are *N* atoms in a source, each emitting light with intensity *I*, then the total intensity produced by an ordinary source is proportional to *NI*, whereas in a laser source, it is proportional to *N*²*I*. Considering that *N* is very large, we see that the light from a laser can be much stronger than that from an ordinary source.
 
 When astronauts of the Apollo missions visited the moon, they placed a mirror on its surface, facing the earth. Then scientists on the earth sent a strong laser beam, which was reflected by the mirror on the moon and received back on the earth. The size of the reflected laser beam and the time taken for the round trip were measured. This allowed a very accurate determination of (a) the extremely small divergence of a laser beam and (b) the distance of the moon from the earth.
 
@@ -500,7 +509,7 @@ $$
 
 7. To explain the line spectra emitted by atoms, as well as the stability of atoms, Niel’s Bohr proposed a model for hydrogenic (single elctron) atoms. He introduced three postulates and laid the foundations of quantum mechanics:
    (a) In a hydrogen atom, an electron revolves in certain stable orbits (called stationary orbits) without the emission of radiant energy.
-   (b) The stationary orbits are those for which the angular momentum is some integral multiple of *h*/2π. (Bohr’s quantisation condition.) That is *L = nh*/2π, where *n* is an integer called the principal quantum number.
+   (b) The stationary orbits are those for which the angular momentum is some integral multiple of h/2π. (Bohr’s quantisation condition.) That is *L = nh*/2π, where n is an integer called the principal quantum number.
    (c) The third postulate states that an electron might make a transition from one of its specified non-radiating orbits to another of lower energy. When it does so, a photon is emitted having energy equal to the energy difference between the initial and final states. The frequency (ν) of the emitted photon is then given by
 
 $$
@@ -541,19 +550,13 @@ one quantum number *n*. The new theory called quantum mechanics supportes Bohr�
 
 ## Exercises
 
-**12.1** Choose the correct alternative from the clues given at the end of the each statement:
-
-   (a) The size of the atom in Thomson’s model is .......... the atomic size in Rutherford’s model. (much greater than/no different from/much less than.)
-
-   (b) In the ground state of .......... electrons are in stable equilibrium, while in .......... electrons always experience a net force. (Thomson’s model/ Rutherford’s model.)
-
-   (c) A classical atom based on .......... is doomed to collapse. (Thomson’s model/ Rutherford’s model.)
-
-   (d) An atom has a nearly continuous mass distribution in a .......... but has a highly non-uniform mass distribution in .......... (Thomson’s model/ Rutherford’s model.)
-
-   (e) The positively charged part of the atom possesses most of the mass in .......... (Rutherford’s model/both the models.)
-
-**12.2** Suppose you are given a chance to repeat the alpha-particle scattering experiment using a thin sheet of solid hydrogen in place of the gold foil. (Hydrogen is a solid at temperatures below 14 K.) What results do you expect?
+- **12.1** Choose the correct alternative from the clues given at the end of the each statement:
+- (a) The size of the atom in Thomson’s model is .......... the atomic size in Rutherford’s model. (much greater than/no different from/much less than.)
+- (b) In the ground state of .......... electrons are in stable equilibrium, while in .......... electrons always experience a net force. (Thomson’s model/ Rutherford’s model.)
+- (c) A *classical* atom based on .......... is doomed to collapse. (Thomson’s model/ Rutherford’s model.)
+- (d) An atom has a nearly continuous mass distribution in a .......... but has a highly non-uniform mass distribution in .......... (Thomson’s model/ Rutherford’s model.)
+- (e) The positively charged part of the atom possesses most of the mass in .......... (Rutherford’s model/both the models.)
+- **12.2** Suppose you are given a chance to repeat the alpha-particle scattering experiment using a thin sheet of solid hydrogen in place of the gold foil. (Hydrogen is a solid at temperatures below 14 K.) What results do you expect?
 
 **12.3** What is the shortest wavelength present in the Paschen series of spectral lines?
 
@@ -573,25 +576,17 @@ one quantum number *n*. The new theory called quantum mechanics supportes Bohr�
 
 ### ADDITIONAL EXERCISES
 
-**12.11** Answer the following questions, which help you understand the difference between Thomson’s model and Rutherford’s model better.
-
-   (a) Is the average angle of deflection of α-particles by a thin gold foil predicted by Thomson’s model much less, about the same, or much greater than that predicted by Rutherford’s model?
-
-   (b) Is the probability of backward scattering (i.e., scattering of α-particles at angles greater than 90°) predicted by Thomson’s model much less, about the same, or much greater than that predicted by Rutherford’s model?
-
-   (c) Keeping other factors fixed, it is found experimentally that for small thickness t, the number of α-particles scattered at moderate angles is proportional to t. What clue does this linear dependence on t provide?
-
-   (d) In which model is it completely wrong to ignore multiple scattering for the calculation of average angle of scattering of α-particles by a thin foil?
-
-**12.12** The gravitational attraction between electron and proton in a hydrogen atom is weaker than the coulomb attraction by a factor of about 10⁻⁴⁰. An alternative way of looking at this fact is to estimate the radius of the first Bohr orbit of a hydrogen atom if the electron and proton were bound by gravitational attraction. You will find the answer interesting.
-
-**12.13** Obtain an expression for the frequency of radiation emitted when a hydrogen atom de-excites from level *n* to level (*n*–1). For large *n*, show that this frequency equals the classical frequency of revolution of the electron in the orbit.
+- **12.11** Answer the following questions, which help you understand the difference between Thomson’s model and Rutherford’s model better.
+- (a) Is the average angle of deflection of α-particles by a thin gold foil predicted by Thomson’s model much less, about the same, or much greater than that predicted by Rutherford’s model?
+- (b) Is the probability of backward scattering (i.e., scattering of α-particles at angles greater than 90°) predicted by Thomson’s model much less, about the same, or much greater than that predicted by Rutherford’s model?
+- (c) Keeping other factors fixed, it is found experimentally that for small thickness *t*, the number of α-particles scattered at moderate angles is proportional to *t*. What clue does this linear dependence on *t* provide?
+- (d) In which model is it completely wrong to ignore multiple scattering for the calculation of average angle of scattering of α-particles by a thin foil?
+- **12.12** The gravitational attraction between electron and proton in a hydrogen atom is weaker than the coulomb attraction by a factor of about 10⁻⁴⁰. An alternative way of looking at this fact is to estimate the radius of the first Bohr orbit of a hydrogen atom if the electron and proton were bound by gravitational attraction. You will find the answer interesting.
+- **12.13** Obtain an expression for the frequency of radiation emitted when a hydrogen atom de-excites from level *n* to level (*n*–1). For large *n*, show that this frequency equals the classical frequency of revolution of the electron in the orbit.
 
 **12.14** Classically, an electron can be in any orbit around the nucleus of an atom. Then what determines the typical atomic size? Why is an atom not, say, thousand times bigger than its typical size? The question had greatly puzzled Bohr before he arrived at his famous model of the atom that you have learnt in the text. To simulate what he might well have done before his discovery, let us play as follows with the basic constants of nature and see if we can get a quantity with the dimensions of length that is roughly equal to the known size of an atom (~ 10⁻¹⁰m).
-
-   (a) Construct a quantity with the dimensions of length from the fundamental constants e, mₑ, and c. Determine its numerical value.
-
-   (b) You will find that the length obtained in (a) is many orders of magnitude smaller than the atomic dimensions. Further, it involves c. But energies of atoms are mostly in non-relativistic domain where c is not expected to play any role. This is what may have suggested Bohr to discard c and look for ‘something else’ to get the right atomic size. Now, the Planck’s constant h had already made its appearance elsewhere. Bohr’s great insight lay in recognising that h, mₑ, and e will yield the right atomic size. Construct a quantity with the dimension of length from h, me, and e and confirm that its numerical value has indeed the correct order of magnitude.
+(a) Construct a quantity with the dimensions of length from the fundamental constants *e*, mₑ, and c. Determine its numerical value.
+(b) You will find that the length obtained in (a) is many orders of magnitude smaller than the atomic dimensions. Further, it involves c. But energies of atoms are mostly in non-relativistic domain where c is not expected to play any role. This is what may have suggested Bohr to discard c and look for ‘something else’ to get the right atomic size. Now, the Planck’s constant h had already made its appearance elsewhere. Bohr’s great insight lay in recognising that h, mₑ, and e will yield the right atomic size. Construct a quantity with the dimension of length from h, m*<sub>e</sub>*, and *e* and confirm that its numerical value has indeed the correct order of magnitude.
 
 **12.15** The total energy of an electron in the first excited state of the hydrogen atom is about –3.4 eV.
 

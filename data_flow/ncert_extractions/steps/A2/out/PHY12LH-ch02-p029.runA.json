@@ -1,0 +1,136 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "विभव की पट्टिका पर आवेश के बराबर होता है तथा वह आवेश निम्न विभव की पट्टिका पर आवेश के परिमाण में समान, परंतु विजातीय होता है)।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [680, 388, 1190, 792],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "figure_caption",
+      "text": "चित्र 2.29"
+    },
+    {
+      "n": 4,
+      "kind": "paragraph",
+      "text": "हल\n(a) दिए गए नेटवर्क में तीन संधारित्र C₁, C₂ तथा C₃ श्रेणीक्रम में संयोजित हैं। इन तीनों संधारित्रों की प्रभावी धारिता C′ इस प्रकार व्यक्त की जाती है :",
+      "bold_terms": ["हल"],
+      "italic_terms": ["C₁", "C₂", "C₃", "C′"]
+    },
+    {
+      "n": 5,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 976, 726, 1052],
+      "text": ""
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 1058, 964, 1098],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "नेटवर्क में C₄ को C′ के पार्श्वक्रम में संयोजित किया गया है। अत:, समस्त नेटवर्क की तुल्य धारिता",
+      "bold_terms": [],
+      "italic_terms": ["C₄", "C′"]
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 1168, 956, 1238],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": "(b) चित्र से स्पष्ट है कि C₁, C₂ तथा C₃ प्रत्येक पर आवेश समान है, मान लीजिए यह आवेश Q है। मान लीजिए C₄ पर आवेश Q′ है। अब चूँकि AB के सिरों के बीच विभवांतर Q/C₁, BC के सिरों पर Q/C₂ तथा CD के सिरों पर Q/C₃ है, अत:",
+      "bold_terms": [],
+      "italic_terms": ["C₁", "C₂", "C₃", "Q", "C₄", "Q′"]
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 1360, 770, 1434],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "तथा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 1436, 734, 1474],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "इससे हमें संधारित्रों की विभिन्न धारिताओं के दिए गए मानों के लिए",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 1516, 898, 1584],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "तथा",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [498, 1578, 902, 1616],
+      "text": ""
+    },
+    {
+      "n": 17,
+      "kind": "heading",
+      "text": "2.15 संधारित्र में संचित ऊर्जा"
+    },
+    {
+      "n": 18,
+      "kind": "paragraph",
+      "text": "जैसा कि हमने ऊपर चर्चा में अध्ययन किया, संधारित्र दो चालकों का एक ऐसा निकाय होता है जिस पर आवेश Q तथा −Q होते हैं तथा जिनमें कुछ पृथकन होता है। इस विन्यास में संचित ऊर्जा ज्ञात करने के लिए आरंभ में दो अनावेशित चालकों 1 तथा 2 पर विचार कीजिए। अब चालक 2 से चालक 1 पर आवेश को छोटे-छोटे टुकड़ों में स्थानांतरित करने की किसी प्रक्रिया की कल्पना कीजिए, ताकि अंत में चालक 1 पर Q आवेश आ जाए। आवेश संरक्षण नियम के अनुसार अंत में चालक 2 पर −Q आवेश होता है (चित्र 2.30)।",
+      "bold_terms": [],
+      "italic_terms": ["Q"]
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "72",
+    "भौतिकी",
+    "उदाहरण 2.9",
+    "Reprint 2026-27"
+  ],
+  "note": "'उदाहरण 2.9' is the vertical side tab of the example box that continues from the previous page, so it is listed as removed. Blocks 1-16 stand inside that example box. The word 'तथा' of block 15 is printed on the same row, to the right of the equation of block 14. A stray full stop printed far right of the equation of block 10 (near x=1028, y=1408) is left out."
+}

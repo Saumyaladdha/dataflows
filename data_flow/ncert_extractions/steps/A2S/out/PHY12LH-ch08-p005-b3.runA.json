@@ -1,0 +1,6 @@
+{
+  "kind": "equation",
+  "latex": "\\begin{array}{lll} 1. & \\oint \\mathbf{E} \\cdot \\mathrm{d}\\mathbf{A} = Q / \\varepsilon_{0} & \\text{(विद्युत संबंधी गाउस नियम)} \\\\ 2. & \\oint \\mathbf{B} \\cdot \\mathrm{d}\\mathbf{A} = 0 & \\text{(चुंबकत्व संबंधी गाउस नियम)} \\\\ 3. & \\oint \\mathbf{E} \\cdot \\mathrm{d}\\mathbf{l} = \\frac{-\\mathrm{d}\\Phi_{B}}{\\mathrm{d}t} & \\text{(फैराडे नियम)} \\\\ 4. & \\oint \\mathbf{B} \\cdot \\mathrm{d}\\mathbf{l} = \\mu_{0}\\, i_{c} + \\mu_{0}\\, \\varepsilon_{0} \\frac{\\mathrm{d}\\Phi_{E}}{\\mathrm{d}t} & \\text{(ऐम्पियर-मैक्सवेल नियम)} \\end{array}",
+  "number": "",
+  "note": "Four equations listed 1. to 4., each with its law name in brackets at the right; the list numbers are kept in the latex because no equation number is printed. The panel title 'निर्वात में मैक्सवेल के समीकरण' and the headings 8.3 and 8.3.1 are outside the target box and were left out."
+}

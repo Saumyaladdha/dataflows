@@ -1,0 +1,87 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    214,
+    310,
+    1166,
+    385
+   ],
+   "text": ""
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "We thus see that a very simple picture of electrical conduction reproduces Ohm’s law. We have, of course, made assumptions that τ and n are constants, independent of E. We shall, in the next section, discuss the limitations of Ohm’s law.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "box",
+   "text": "Example 3.1 (a) Estimate the average drift speed of conduction electrons in a copper wire of cross-sectional area 1.0 × 10⁻⁷ m² carrying a current of 1.5 A. Assume that each copper atom contributes roughly one conduction electron. The density of copper is 9.0 × 10³ kg/m³, and its atomic mass is 63.5 u. (b) Compare the drift speed obtained above with, (i) thermal speeds of copper atoms at ordinary temperatures, (ii) speed of propagation of electric field along the conductor which causes the drift motion.\nSolution\n(a) The direction of drift velocity of conduction electrons is opposite to the electric field direction, i.e., electrons drift in the direction of increasing potential. The drift speed vd is given by Eq. (3.18)\nvd = (I/neA)\nNow, e = 1.6 × 10⁻¹⁹ C, A = 1.0 × 10⁻⁷m², I = 1.5 A. The density of conduction electrons, n is equal to the number of atoms per cubic metre (assuming one conduction electron per Cu atom as is reasonable from its valence electron count of one). A cubic metre of copper has a mass of 9.0 × 10³ kg. Since 6.0 × 10²³ copper atoms have a mass of 63.5 g,",
+   "bold_terms": [
+    "Example 3.1",
+    "Solution"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    264,
+    1204,
+    583,
+    1326
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "box",
+   "text": "which gives,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    264,
+    1391,
+    748,
+    1509
+   ],
+   "text": ""
+  },
+  {
+   "n": 7,
+   "kind": "box",
+   "text": "(b) (i) At a temperature T, the thermal speed* of a copper atom of mass M is obtained from [<(1/2) Mv² > = (3/2) kBT ] and is thus typically of the order of $\\sqrt{k_B T/M}$, where kB is the Boltzmann constant. For copper at 300 K, this is about 2 × 10² m/s. This figure indicates the random vibrational speeds of copper atoms in a conductor. Note that the drift speed of electrons is much smaller, about 10⁻⁵ times the typical thermal speed at ordinary temperatures.\n(ii) An electric field travelling along the conductor has a speed of an electromagnetic wave, namely equal to 3.0 × 10⁸ m s⁻¹ (You will learn about this in Chapter 8). The drift speed is, in comparison, extremely small; smaller by a factor of 10⁻¹¹.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "* See Eq. (13.23) of Chapter 13 from Class XI book.",
+   "bold_terms": [],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": false,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "Current Electricity",
+  "99",
+  "EXAMPLE 3.1",
+  "2022-23"
+ ],
+ "note": "Example 3.1 box is split around its two display equations (n, v_d), which are deferred as equation blocks; each equation bbox includes its following '= ...' result line. Subscripts d (v_d) and B (k_B) have no Unicode subscript character, so they are written inline as 'vd' and 'kB' as in the text layer; the image prints them as subscripts. Radical kept as √(kBT/M). Block 8 is the page footnote. 'EXAMPLE 3.1' is the vertical side tab of the example box. Page opens with Eq. (3.23), apparently continuing the previous page's derivation; previous_page_last_block was null so continuation is set false. | retry2: the root as printed."
+}

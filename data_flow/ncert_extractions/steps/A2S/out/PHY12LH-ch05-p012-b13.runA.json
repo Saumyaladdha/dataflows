@@ -1,0 +1,27 @@
+{
+  "kind": "table",
+  "header": [
+    "प्रतिचुंबकीय",
+    "अनुचुंबकीय",
+    "लोहचुंबकीय"
+  ],
+  "rows": [
+    [
+      "$-1 \\leq \\chi < 0$",
+      "$0 < \\chi < \\varepsilon$",
+      "$\\chi >> 1$"
+    ],
+    [
+      "$0 \\leq \\mu_r < 1$",
+      "$1 < \\mu_r < 1 + \\varepsilon$",
+      "$\\mu_r >> 1$"
+    ],
+    [
+      "$\\mu < \\mu_0$",
+      "$\\mu > \\mu_0$",
+      "$\\mu >> \\mu_0$"
+    ]
+  ],
+  "repeated_header": false,
+  "note": "The table's printed title bar reads \"सारणी 5.2\". Text above the table and the heading 5.5.1 with the paragraph below it lie outside the target box and were excluded."
+}

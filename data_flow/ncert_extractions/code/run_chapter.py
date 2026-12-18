@@ -44,7 +44,7 @@ SUBJ_CODE = {"biology": "BIO", "chemistry": "CHE", "physics": "PHY"}
 def resolve(args):
     """A chapter id from either `BIO11O-ch02` or the plain-words form."""
     if args.chapter_id:
-        m = re.fullmatch(r"([A-Z]{3}\d{2}[LO])-ch(\d+)", args.chapter_id)
+        m = re.fullmatch(r"([A-Z]{3}\d{2}[LO]H?)-ch(\d+)", args.chapter_id)
         if not m:
             raise SystemExit(f"bad chapter id {args.chapter_id!r}; expected like BIO11O-ch02")
         return m.group(1), int(m.group(2))
@@ -65,7 +65,7 @@ def main():
     ap.add_argument("--subject")
     ap.add_argument("--class", dest="klass")
     ap.add_argument("--chapter", type=int)
-    ap.add_argument("--lang", default="EN")
+    ap.add_argument("--lang", help="default: the book's own (EN, or HI for PHY12LH)")
     ap.add_argument("--upload", action="store_true", help="push crops to the CDN")
     ap.add_argument("--no-cdn", action="store_true",
                     help="leave local figures/ paths (skip the CDN publish step)")
@@ -81,7 +81,7 @@ def main():
     subject, klass, edition = design_lib.parse_book_id(book_id)
     ed_word = "old" if edition == "O" else "new"
     print(f"=== {cid}  ({ed_word} NCERT, class {klass}, "
-          f"{bcj.SUBJECT_WORD[subject]}, {a.lang})")
+          f"{bcj.SUBJECT_WORD[subject]}, {a.lang or design_lib.lang_of(book_id)})")
 
     if not design_lib.is_measured(book_id) and not a.allow_unmeasured:
         raise SystemExit(

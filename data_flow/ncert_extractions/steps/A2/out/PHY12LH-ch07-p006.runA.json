@@ -1,0 +1,133 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "समाविष्ट होता है (अध्याय 6)। समीकरण (7.1) एवं समीकरण (7.10) को संयोजित करने पर",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 338, 1130, 413],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "समीकरण (7.11) में यह सन्निहित है कि धारा i(t) के लिए समीकरण समय का ऐसा फलन होना चाहिए कि इसकी प्रवणता, di/dt एक ज्यावक्रीय रूप में परिवर्तनशील राशि हो जो स्रोत वोल्टता के साथ समान कला में रहती हो और जिसका आयाम vₘ/L द्वारा प्राप्त होता हो। धारा का मान प्राप्त करने के लिए, हम di/dt को समय के सापेक्ष समाकलित करते हैं,",
+      "bold_terms": [],
+      "italic_terms": ["i", "t", "vₘ", "L"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 597, 496, 676],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "इससे हमें प्राप्त होता है :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 734, 516, 807],
+      "text": ""
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "यहाँ समाकलन नियतांक की विमा, धारा की विमा होती है और यह समय पर निर्भर नहीं करती। चूँकि, स्रोत का emf शून्य के परित: सममितीय रूप से दोलन करता है; वह धारा, जो इसके कारण बहती है, भी सममितीय रूप से दोलन करती है। अत: न तो धारा का कोई नियत, न ही समय पर निर्भर करने वाला अवयव, अस्तित्व में आता है। इसलिए, समाकलन नियतांक का मान शून्य होता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1046, 506, 1128],
+      "text": ""
+    },
+    {
+      "n": 9,
+      "kind": "paragraph",
+      "text": ", लिखें तो",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 10,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1148, 1130, 1229],
+      "text": ""
+    },
+    {
+      "n": 11,
+      "kind": "paragraph",
+      "text": "यहाँ $\\displaystyle i_m = \\frac{v_m}{\\omega L}$ धारा का आयाम है। राशि ω L प्रतिरोध के सदृश है, इसे प्रेरकीय प्रतिघात कहा जाता है एवं इसे $X_{\\mathrm{L}}$ द्वारा व्यक्त करते हैं।",
+      "bold_terms": [],
+      "italic_terms": ["ω", "L", "प्रेरकीय प्रतिघात"]
+    },
+    {
+      "n": 12,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [170, 1382, 1130, 1424],
+      "text": ""
+    },
+    {
+      "n": 13,
+      "kind": "paragraph",
+      "text": "तब, धारा का आयाम है :",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 14,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [175, 1488, 1130, 1569],
+      "text": ""
+    },
+    {
+      "n": 15,
+      "kind": "paragraph",
+      "text": "प्रेरकीय प्रतिघात की विमाएँ वही हैं तो प्रतिरोध की और इसका SI मात्रक ओम (Ω) है। प्रेरकीय प्रतिघात एक शुद्ध प्रेरणिक परिपथ में धारा को वैसे ही नियंत्रित करता है जैसे प्रतिरोध एक शुद्ध प्रतिरोधक परिपथ में। प्रेरकीय प्रतिघात, प्रेरकत्व एवं धारा की आवृत्ति के अनुक्रमानुपाती होता है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 16,
+      "kind": "paragraph",
+      "text": "स्रोत वोल्टता एवं प्रेरक में प्रवाहित होने वाली धारा के समीकरण (7.1) एवं (7.12) की तुलना से यह ज्ञात होता है कि धारा वोल्टता से π/2 अथवा (1/4) चक्र पीछे रहती है। चित्र 7.6 (a) प्रस्तुत प्रकरण के t₁ क्षण पर, वोल्टता एवं धारा फेजर्स दर्शाता है। धारा फेजर I वोल्टता फेजर V से π/2 पीछे है। जब उन्हें ω आवृत्ति से वामावर्त दिशा में घूर्णन कराते हैं तो ये वोल्टता एवं धारा जनित करते हैं जो क्रमश: समीकरण (7.1) एवं (7.12) द्वारा व्यक्त की जाती है और जिसे चित्र 7.6 (b) में दर्शाया गया है।",
+      "bold_terms": [],
+      "italic_terms": ["t₁", "ω"]
+    },
+    {
+      "n": 17,
+      "kind": "box",
+      "text": "ac परिपथ के अवयव, R, L तथा C एवं RLC श्रेणी-परिपथ के फेज़र आरेखों से संबंधित प्रभावी सजीव चित्रण\nhttp://www.animations.physics.unsw.edu.au//jw/AC.html",
+      "bold_terms": ["ac परिपथ के अवयव, R, L तथा C एवं RLC श्रेणी-परिपथ के फेज़र आरेखों से संबंधित प्रभावी सजीव चित्रण"],
+      "italic_terms": []
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "प्रत्यावर्ती धारा",
+    "179",
+    "भौतिकी",
+    "Reprint 2026-27"
+  ],
+  "note": "n=17 is the web-link note printed vertically in the right margin, placed last; 'भौतिकी' is the label on the e-logo above it. n=9 is printed on the same row, right of the displayed formula n=8. In n=16 the phasor symbols I and V are bold vector notation, so not listed in bold_terms. previous_page_last_block is null, but the page starts mid-sentence."
+}

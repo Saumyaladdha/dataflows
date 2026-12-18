@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {"n": 1, "kind": "figure", "needs_special": true, "bbox": [125, 280, 660, 985], "text": ""},
+    {"n": 2, "kind": "figure_caption", "text": "चित्र 1.17 (a) अक्ष पर स्थित किसी बिंदु, (b) द्विध्रुव के विषुवतीय तल पर स्थित किसी बिंदु पर द्विध्रुव का विद्युत क्षेत्र। द्विध्रुव आघूर्ण p सदिश है जिसका परिमाण p = q × 2a है तथा दिशा –q से q की ओर है।", "bold_terms": ["चित्र 1.17"], "italic_terms": ["p = q × 2a", "q"]},
+    {"n": 3, "kind": "equation", "needs_special": true, "bbox": [740, 295, 1455, 485], "text": ""},
+    {"n": 4, "kind": "paragraph", "text": "r >> a के लिए", "bold_terms": [], "italic_terms": ["r", "a"]},
+    {"n": 5, "kind": "equation", "needs_special": true, "bbox": [740, 532, 1455, 618], "text": ""},
+    {"n": 6, "kind": "heading", "text": "(ii) विषुवतीय तल पर स्थित बिंदुओं के लिए"},
+    {"n": 7, "kind": "paragraph", "text": "दो आवेशों +q तथा –q के कारण विद्युत क्षेत्रों के परिमाण", "bold_terms": [], "italic_terms": ["q"]},
+    {"n": 8, "kind": "equation", "needs_special": true, "bbox": [740, 750, 1455, 832], "text": ""},
+    {"n": 9, "kind": "equation", "needs_special": true, "bbox": [740, 852, 1455, 934], "text": ""},
+    {"n": 10, "kind": "paragraph", "text": "समान हैं।", "bold_terms": [], "italic_terms": []},
+    {"n": 11, "kind": "paragraph", "text": "$\\mathbf{E}_{+q}$ तथा $\\mathbf{E}_{-q}$ की दिशाएँ चित्र 1.17(b) में दर्शायी गई हैं। स्पष्ट है कि द्विध्रुव अक्ष के अभिलंबवत अवयव एक-दूसरे को निरस्त कर देते हैं। द्विध्रुव अक्ष के अनुदिश अवयव संयोजित हो जाते हैं। कुल विद्युत क्षेत्र p̂ के विपरीत होता है। अत:", "bold_terms": [], "italic_terms": []},
+    {"n": 12, "kind": "equation", "needs_special": true, "bbox": [735, 1165, 1455, 1306], "text": ""},
+    {"n": 13, "kind": "paragraph", "text": "अधिक दूरियों (r >> a) पर", "bold_terms": [], "italic_terms": ["r", "a"]},
+    {"n": 14, "kind": "equation", "needs_special": true, "bbox": [492, 1357, 1455, 1442], "text": ""},
+    {"n": 15, "kind": "paragraph", "text": "समीकरणों (1.15) तथा (1.18) से स्पष्ट है कि अधिक दूरियों पर द्विध्रुव क्षेत्र में q तथा a पृथक रूप से सम्मिलित नहीं होते; यह इनके संयुक्त गुणनफल qa पर निर्भर करता है। इससे द्विध्रुव आघूर्ण की परिभाषा का संकेत मिलता है। किसी वैद्युत द्विध्रुव के द्विध्रुव आघूर्ण सदिश p की परिभाषा इस प्रकार की जा सकती है:", "bold_terms": [], "italic_terms": ["q", "a", "qa", "द्विध्रुव आघूर्ण सदिश"]},
+    {"n": 16, "kind": "equation", "needs_special": true, "bbox": [488, 1614, 1455, 1660], "text": ""},
+    {"n": 17, "kind": "paragraph", "text": "अर्थात यह एक सदिश है जिसका परिमाण आवेश q तथा पृथकन 2a (आवेशों q, –q के युगल के बीच की दूरी) तथा दिशा –q से q की ओर होती है। p के पदों में, किसी द्विध्रुव का विद्युत क्षेत्र अधिक दूरियों पर एक सरल रूप ले लेता है।", "bold_terms": [], "italic_terms": ["q", "a"]},
+    {"n": 18, "kind": "paragraph", "text": "द्विध्रुव अक्ष के किसी बिंदु पर", "bold_terms": [], "italic_terms": ["द्विध्रुव अक्ष के किसी बिंदु पर"]},
+    {"n": 19, "kind": "equation", "needs_special": true, "bbox": [492, 1832, 1455, 1916], "text": ""},
+    {"n": 20, "kind": "paragraph", "text": "विषुवतीय तल के किसी बिंदु पर", "bold_terms": [], "italic_terms": ["विषुवतीय तल के किसी बिंदु पर"]},
+    {"n": 21, "kind": "equation", "needs_special": true, "bbox": [492, 1962, 1455, 2046], "text": ""}
+  ],
+  "first_block_continues_from_previous": false,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": ["भौतिकी", "24", "Reprint 2026-27"],
+  "note": "previous_page_last_block is null, so continuation from the previous page could not be judged from it; the main text column opens with a displayed equation (n=3). In the caption (n=2) only the p of 'p = q × 2a' is italic; the p before 'सदिश' is a bold vector, as is the single p in n=15 and n=17. Equations (1.14) and (1.17) are each one block of two printed lines."
+}

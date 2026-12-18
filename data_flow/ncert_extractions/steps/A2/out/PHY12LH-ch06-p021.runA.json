@@ -1,0 +1,44 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "list",
+      "text": "द्वारा किए गए प्रयोगों ने स्पष्ट रूप से प्रदर्शित किया कि गतिमान चुंबक विद्युत धारा प्रेरित (उत्पन्न) करते हैं। गुरुत्वीय, विद्युत चुंबकीय, क्षीण तथा प्रबल नाभिकीय बल एक-दूसरे से संबंधित हैं?\n2. किसी बंद परिपथ में, विद्युत धारा इस प्रकार उत्पन्न होती है जिससे कि यह परिवर्ती चुंबकीय फ्लक्स का विरोध कर सके। यह ऊर्जा संरक्षण के सिद्धांत के अनुरूप है। तथापि, एक खुले परिपथ में प्रेरित विद्युत वाहक बल इसके सिरों पर उत्पन्न होता है। यह फ्लक्स परिवर्तन से किस प्रकार संबंधित है।\n3. अनुच्छेद 6.5 में गतिक विद्युत वाहक बल की विवेचना की गई है। इस अवधारणा का निष्पादन हम गतिमान आवेश पर लगने वाले लोरेंज़ बल का प्रयोग करते हुए फैराडे के नियम से भी स्वतंत्रतापूर्वक कर सकते हैं। तथापि, यदि आवेश स्थिर भी हों [तथा लोरेंज़ बल का q (v × B) पद क्रियात्मक नहीं है] तब भी समय के साथ परिवर्ती चुंबकीय क्षेत्र के कारण एक प्रेरित विद्युत वाहक बल उत्पन्न होता है। अत: स्थिर चुंबकीय क्षेत्र में गतिमान आवेश एवं समय के साथ परिवर्ती चुंबकीय क्षेत्र में स्थिर आवेश फैराडे के नियम के लिए सममित स्थिति में प्रतीत होते हैं। यह फैराडे के नियम के लिए सापेक्षता के सिद्धांत की प्रासंगिकता पर ललचाने वाला संकेत देता है।",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": ["q"]
+    },
+    {
+      "n": 2,
+      "kind": "heading",
+      "text": "अभ्यास"
+    },
+    {
+      "n": 3,
+      "kind": "question",
+      "text": "6.1 चित्र 6.15 (a) से (f) में वर्णित स्थितियों के लिए प्रेरित धारा की दिशा की प्रागुक्ति (predict) कीजिए।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 4,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [448, 1075, 1450, 1985],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "figure_caption",
+      "text": "चित्र 6.15"
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": false,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "172",
+    "Reprint 2026-27"
+  ],
+  "note": "Block 1 is the grey 'points to ponder' panel carried over from the previous page: its first item starts mid-sentence (item 1, number not printed on this page), followed by items 2 and 3. In item 3 the vectors v and B in q (v × B) print bold (vector notation, so not listed in bold_terms). Figure 6.15 has six parts (a)-(f); all labels and text inside them belong to the figure block."
+}

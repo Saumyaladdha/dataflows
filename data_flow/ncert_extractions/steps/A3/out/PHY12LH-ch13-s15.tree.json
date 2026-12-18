@@ -1,0 +1,10 @@
+{
+  "passages": [
+    [1, 2, 3],
+    [4, 5, 6],
+    [7, 8, 9, 10, 11, 12, 13],
+    [14],
+    [15]
+  ],
+  "note": "List blocks 2, 4, 6, 10 and 14 each hold several numbered summary points, so points inside one block cannot be separated. Point 5 runs across blocks 4-6, point 7 across 6-10 and point 9 across 10-13; the only complete-sentence cut near point 7 is between blocks 6 and 7, so its definition of mass defect (end of block 6) sits in the passage before its equation (block 7). Block 15 is a table with empty text in the input."
+}

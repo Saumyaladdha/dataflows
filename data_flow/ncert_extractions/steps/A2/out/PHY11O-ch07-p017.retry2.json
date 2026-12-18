@@ -1,0 +1,241 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "where τᵢ is the torque acting on the iᵗʰ particle;",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    251,
+    262,
+    392,
+    296
+   ],
+   "text": ""
+  },
+  {
+   "n": 3,
+   "kind": "paragraph",
+   "text": "The force Fᵢ on the iᵗʰ particle is the vector sum of external forces Fᵢᵉˣᵗ acting on the particle and the internal forces Fᵢⁱⁿᵗ exerted on it by the other particles of the system. We may therefore separate the contribution of the external and the internal forces to the total torque",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 4,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    202,
+    561,
+    512,
+    623
+   ],
+   "text": ""
+  },
+  {
+   "n": 5,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    360,
+    643,
+    545,
+    678
+   ],
+   "text": ""
+  },
+  {
+   "n": 6,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    245,
+    689,
+    616,
+    834
+   ],
+   "text": ""
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "text": "We shall assume not only Newton’s third law of motion, i.e. the forces between any two particles of the system are equal and opposite, but also that these forces are directed along the line joining the two particles. In this case the contribution of the internal forces to the total torque on the system is zero, since the torque resulting from each action-reaction pair of forces is zero. We thus have, τᵢₙₜ = 0 and therefore τ = τₑₓₜ.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "paragraph",
+   "text": "Since τ = ∑ τᵢ , it follows from Eq. (7.28a) that",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 9,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    251,
+    1256,
+    841,
+    1332
+   ],
+   "text": ""
+  },
+  {
+   "n": 10,
+   "kind": "paragraph",
+   "text": "Thus, the time rate of the total angular momentum of a system of particles about a point (taken as the origin of our frame of reference) is equal to the sum of the external torques (i.e. the torques due to external forces) acting on the system taken about the same point. Eq. (7.28 b) is the generalisation of the single particle case of Eq. (7.23) to a system of particles. Note that when we have only one particle, there are no internal forces or torques. Eq.(7.28 b) is the rotational analogue of",
+   "bold_terms": [
+    "the time rate of the total angular momentum of a system of particles about a point",
+    "is equal to the sum of the external torques",
+    "acting on the system taken about the same point"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 11,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    251,
+    1724,
+    841,
+    1801
+   ],
+   "text": ""
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "Note that like Eq.(7.17), Eq.(7.28b) holds good for any system of particles, whether it is a rigid body or its individual particles have all kinds of internal motion.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 13,
+   "kind": "heading",
+   "text": "Conservation of angular momentum"
+  },
+  {
+   "n": 14,
+   "kind": "paragraph",
+   "text": "If τₑₓₜ = 0, Eq. (7.28b) reduces to",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 15,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    927,
+    307,
+    1524,
+    427
+   ],
+   "text": ""
+  },
+  {
+   "n": 16,
+   "kind": "paragraph",
+   "text": "Thus, if the total external torque on a system of particles is zero, then the total angular momentum of the system is conserved, i.e. remains constant. Eq. (7.29a) is equivalent to three scalar equations,",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 17,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    932,
+    586,
+    1524,
+    626
+   ],
+   "text": ""
+  },
+  {
+   "n": 18,
+   "kind": "paragraph",
+   "text": "Here K₁, K₂ and K₃ are constants; Lx, Ly and Lz are the components of the total angular momentum vector L along the x,y and z axes respectively. The statement that the total angular momentum is conserved means that each of these three components is conserved.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 19,
+   "kind": "paragraph",
+   "text": "Eq. (7.29a) is the rotational analogue of Eq. (7.18a), i.e. the conservation law of the total linear momentum for a system of particles. Like Eq. (7.18a), it has applications in many practical situations. We shall look at a few of the interesting applications later on in this chapter.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 20,
+   "kind": "box",
+   "text": "Example 7.5 Find the torque of a force 7î + 3ĵ – 5k̂ about the origin. The force acts on a particle whose position vector is î – ĵ + k̂.",
+   "bold_terms": [
+    "Example 7.5"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 21,
+   "kind": "paragraph",
+   "text": "Answer Here r = î − ĵ + k̂",
+   "bold_terms": [
+    "Answer"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 102,
+   "kind": "paragraph",
+   "text": "and F = 7î + 3ĵ − 5k̂ .",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 101,
+   "kind": "paragraph",
+   "text": "We shall use the determinant rule to find the torque τ = r × F",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 22,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    888,
+    1493,
+    1524,
+    1700
+   ],
+   "text": ""
+  },
+  {
+   "n": 23,
+   "kind": "box",
+   "text": "Example 7.6 Show that the angular momentum about any point of a single particle moving with constant velocity remains constant throughout the motion.",
+   "bold_terms": [
+    "Example 7.6"
+   ],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "SYSTEMS OF PARTICLES AND ROTATIONAL MOTION",
+  "157",
+  "2022-23"
+ ],
+ "note": "previous_page_last_block is null, but the page opens with lowercase 'where τᵢ is the torque...' explaining an equation from the previous page, so it is marked as continuing. Lx, Ly, Lz are printed with subscripts x, y, z; Unicode has no subscript y or z, so these are written flat (K₁, K₂, K₃ use real subscripts). Example 7.5's box is complete on this page; Example 7.6's box (question) is complete, its answer follows on the next page. The determinant and its result 'or τ = 2î + 12ĵ + 10k̂' are deferred as one equation block (n=22). Inline τ = ∑τᵢ = ∑rᵢ × Fᵢ 'as' (n=4) is deferred with its trailing word 'as'. | retry2: Example 7.5's answer lines and its sentence are two blocks."
+}

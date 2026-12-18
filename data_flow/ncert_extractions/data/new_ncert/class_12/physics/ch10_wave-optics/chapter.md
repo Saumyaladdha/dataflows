@@ -68,7 +68,7 @@ In order to determine the shape of the refracted wavefront, we draw a sphere of 
 
 ![](https://d30lmobgrc5gb8.cloudfront.net/general/13112026/ncert/2026-27/PHY12L/ch10/p259_fig01_13112026.png)
 
-![](figures/p259_fig02.png)
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch10/p259_fig02_07122026_6d93edd0.png)
 
 $$
 \sin i = \frac{BC}{AC} = \frac{v_1 \tau}{AC} \tag{10.1}

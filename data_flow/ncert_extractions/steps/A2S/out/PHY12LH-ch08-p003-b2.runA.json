@@ -1,0 +1,32 @@
+{
+  "kind": "figure",
+  "caption": "",
+  "labels": [
+    "+",
+    "-",
+    "P",
+    "M",
+    "r",
+    "i(t)",
+    "C",
+    "(a)",
+    "+",
+    "-",
+    "P",
+    "M",
+    "r",
+    "i(t)",
+    "C",
+    "(b)",
+    "S",
+    "+",
+    "-",
+    "P",
+    "M",
+    "r",
+    "i(t)",
+    "C",
+    "(c)"
+  ],
+  "note": "No caption is printed inside target_box_in_crop. The caption beginning 'चित्र 8.1' starts just below the box and is cut off at the bottom of the crop, so it is excluded, as are the running header 'भौतिकी' and the body text at the right. Labels are listed panel by panel: (a), (b), (c). The column of repeated '+' signs and the column of repeated '-' signs on the capacitor plates are each listed once per panel; the flat list cannot show the repetition or the grouping by panel."
+}

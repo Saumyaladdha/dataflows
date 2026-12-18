@@ -48,7 +48,7 @@ of it.
 import glob
 import json
 import os
-import re
+import hindi_re as re
 
 _RUN_PRIORITY = {"adjudicated": 0, "retry3": 1, "retry2": 2, "retry1": 3, "runB": 4, "runA": 5}
 
@@ -79,6 +79,13 @@ def a3_passages(chapter, steps_dir="steps"):
                 out.append({"section": sec, "blocks": list(grp),
                             "note": d.get("note") or ""})
     return out
+
+
+def subtopic_key(doc):
+    """`PHY12-CH13`; `PHY12H-CH13` for the Hindi-medium book, whose subtopics are its own: on
+    one key its A4 run would have replaced the English chapter's."""
+    return (f"{doc['book']}{'H' if doc.get('lang') == 'HI' else ''}"
+            f"-CH{doc['chapter']['number']:02d}")
 
 
 def a4_subtopics(book_base, chapter_num, steps_dir="steps"):
@@ -155,6 +162,54 @@ def tree_passages(doc, chapter, steps_dir="steps"):
                 "text": " ".join(_passage_text(n) for n in members).strip(),
                 "note": res.get("note") or "", "source": "a3-agent",
                 "_members": members})
+    if doc.get("lang") == "HI" and out:
+        owner = {id(n): p for p in out for n in p["_members"]}
+        for _head, nodes in si.sections(doc):
+            own = [owner.get(id(n)) for n in nodes]
+            for i, n in enumerate(nodes):
+                if own[i] is None and (si.node_text(n) or n.get("latex")):
+                    own[i] = next((p for p in reversed(own[:i]) if p), None) or next((p for p in own[i:] if p), None)
+                    if own[i]:
+                        owner[id(n)] = own[i]
+        order = list(_walk(doc["tree"]))
+        for p in out:
+            ms = [n for n in order if owner.get(id(n)) is p]
+            if len(ms) != len(p["_members"]):
+                p.update(_members=ms, node_ids=[n["id"] for n in ms], kinds=[n.get("kind") for n in ms],
+                         pages=sorted({q for n in ms for q in (n.get("pages") or [])}),
+                         page_files=list(dict.fromkeys(f for n in ms for f in n.get("page_files") or [n.get("page_file")] if f)),
+                         text=" ".join(_passage_text(n) for n in ms).strip())
+        # (a figure or a side label whose node went to its neighbour leaves no empty passage)
+        out = [p for p in out if p["_members"]]
+        for k, p in enumerate(out, 1):
+            p["passage_id"] = f"{doc['book_id']}-CH{doc['chapter']['number']:02d}-P{k:02d}"
+    return out
+
+
+def _a4_ids(passages, key, steps_dir):
+    """{the id a passage had when A4 read it: its id now}, by its words. Ids are serial numbers,
+    and a rebuild that joins two blocks shifts every one after them."""
+    import difflib
+    path = os.path.join(steps_dir, "A4", "work", f"{key}.{TREE_RUN}.input.json")
+    try:
+        with open(path, encoding="utf-8") as fh:
+            old = json.load(fh).get("passages") or []
+    except (OSError, ValueError):
+        return {}
+    now = [(p["passage_id"], (p.get("text") or "")[:200]) for p in passages]
+    out, at = {}, 0
+    for q in old:
+        t = q.get("text") or ""
+        near = sorted(range(len(now)), key=lambda i: abs(i - at))
+        hit = next((i for i in near if now[i][1] == t), None)
+        if hit is None:
+            best = max(((difflib.SequenceMatcher(None, t, now[i][1], autojunk=False).ratio(), -abs(i - at), i)
+                        for i in near[:12]), default=(0, 0, None))
+            hit = best[2] if best[0] > 0.6 else None
+        if hit is not None:
+            out[q["id"]], at = now[hit][0], hit + 1
+        else:
+            at += 1
     return out
 
 
@@ -186,15 +241,18 @@ def apply_tree_structure(doc, chapter, steps_dir="steps"):
     doc["passages"] = passages
     stats = {"passages": len(passages), "passage_nodes": sum(len(p["node_ids"]) for p in passages),
              "subtopics": 0, "subtopic_links": 0, "source": "tree"}
-    key = f"{doc['book']}-CH{doc['chapter']['number']:02d}"
+    key = subtopic_key(doc)
     sub_path = os.path.join(steps_dir, "A4", "out", f"{key}.{TREE_RUN}.json")
     by_pid = {p["passage_id"]: p for p in passages}
     by_id = {n["id"]: n for n in _walk(doc["tree"])}
     subs = []
+    moved = _a4_ids(passages, key, steps_dir) if doc.get("lang") == "HI" else {}
     if os.path.exists(sub_path):
         with open(sub_path, encoding="utf-8") as fh:
             for st in (json.load(fh) or {}).get("subtopics") or []:
                 pids = [p for p in st.get("passages") or [] if p in by_pid]
+                if moved:
+                    pids = list(dict.fromkeys(moved[p] for p in st.get("passages") or [] if p in moved))
                 node_ids = [i for p in pids for i in by_pid[p]["node_ids"]]
                 subs.append({"n": st.get("n"), "name": st.get("name") or "", "passages": pids,
                              "node_ids": node_ids, "from_heading": st.get("from_heading"),
@@ -256,7 +314,7 @@ def apply_agent_structure(doc, layout, chapter, steps_dir="steps"):
         stats["passages"] = len(passages)
 
     # --- A4: name the subtopics and link them to passages ------------------------------
-    subs = a4_subtopics(book_base, chn, steps_dir)
+    subs = a4_subtopics(subtopic_key(doc).split("-CH")[0], chn, steps_dir)
     stats["a4_found"] = bool(subs)
     if subs:
         out = []

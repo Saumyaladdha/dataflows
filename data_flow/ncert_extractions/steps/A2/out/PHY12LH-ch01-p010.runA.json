@@ -1,0 +1,70 @@
+{
+  "blocks": [
+    {
+      "n": 1,
+      "kind": "paragraph",
+      "text": "(b) एक प्रोटॉन द्वारा एक इलेक्ट्रॉन पर आरोपित वैद्युत बल F परिमाण में एक इलेक्ट्रॉन द्वारा एक प्रोटॉन पर आरोपित बल समान है; तथापि इलेक्ट्रॉन तथा प्रोटॉन के द्रव्यमान भिन्न होते हैं। इस प्रकार बल का परिमाण है",
+      "continues_from_previous": true,
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 2,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [545, 412, 1420, 524],
+      "text": ""
+    },
+    {
+      "n": 3,
+      "kind": "paragraph",
+      "text": "न्यूटन के गति के दूसरे नियम F = ma के अनुसार इलेक्ट्रॉन में उत्पन्न त्वरण",
+      "bold_terms": [],
+      "italic_terms": ["F", "ma"]
+    },
+    {
+      "n": 4,
+      "kind": "equation",
+      "needs_special": true,
+      "bbox": [542, 563, 1198, 600],
+      "text": ""
+    },
+    {
+      "n": 5,
+      "kind": "paragraph",
+      "text": "इसकी गुरुत्वीय त्वरण से तुलना करने पर हम यह निष्कर्ष निकाल सकते हैं कि इलेक्ट्रॉन की गति पर गुरुत्वीय क्षेत्र का प्रभाव नगण्य है तथा किसी प्रोटॉन द्वारा इलेक्ट्रॉन पर आरोपित कूलॉम बल की क्रिया के अधीन इलेक्ट्रॉन में उत्पन्न त्वरण अत्यधिक है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 6,
+      "kind": "paragraph",
+      "text": "प्रोटॉन के लिए त्वरण का मान\n2.3 × 10⁻⁸ N / 1.67 × 10⁻²⁷ kg = 1.4 × 10¹⁹ m/s² है।",
+      "bold_terms": [],
+      "italic_terms": []
+    },
+    {
+      "n": 7,
+      "kind": "paragraph",
+      "text": "उदाहरण 1.4 धातु का आवेशित गोला A नाइलॉन के धागे से निलंबित है। विद्युतरोधी हत्थी द्वारा किसी अन्य धातु के आवेशित गोले B को A के इतने निकट लाया जाता है कि चित्र 1.4(a) में दर्शाए अनुसार इनके केंद्रों के बीच की दूरी 10 cm है। गोले A के परिणामी प्रतिकर्षण को नोट किया जाता है (उदाहरणार्थ— गोले पर चमकीला प्रकाश पुंज डालकर तथा अंशांकित पर्दे पर बनी इसकी छाया का विक्षेपण मापकर)। A तथा B गोलों को चित्र 1.4(b) में दर्शाए अनुसार, क्रमश: अनावेशित गोलों C तथा D से स्पर्श कराया जाता है। तत्पश्चात चित्र 1.4(c) में दर्शाए अनुसार C तथा D को हटाकर B को A के इतना निकट लाया जाता है कि इनके केंद्रों के बीच की दूरी 5.0 cm हो जाती है। कूलॉम नियम के अनुसार A का कितना अपेक्षित प्रतिकर्षण है? गोले A तथा C एवं गोले B तथा D के साइज़ सर्वसम हैं। A तथा B के केंद्रों के पृथकन की तुलना में इनके साइज़ों की उपेक्षा कीजिए।",
+      "bold_terms": ["उदाहरण 1.4"],
+      "italic_terms": []
+    },
+    {
+      "n": 8,
+      "kind": "figure",
+      "needs_special": true,
+      "bbox": [500, 1262, 1385, 2036],
+      "text": ""
+    }
+  ],
+  "first_block_continues_from_previous": true,
+  "last_block_continues_on_next": true,
+  "running_header_footer_removed": [
+    "भौतिकी",
+    "10",
+    "उदाहरण 1.3",
+    "Reprint 2026-27"
+  ],
+  "note": "The page opens inside the उदाहरण 1.3 box at its part (b). The vertical side tabs 'उदाहरण 1.3' and 'उदाहरण 1.4' are margin furniture; the second is not in the removed list because the same words are the printed lead-in of block 7. The figure (n=8) shows panels (a) and (b) only, with no caption on this page; panel (c), which the text cites, is not here. The footer stamp reads 'Reprint 2026-27'. The bold F in block 1 is vector notation, so it is not in bold_terms. Block 6 keeps its inline values as text because the line ends the sentence with 'है।'."
+}

@@ -713,7 +713,7 @@ In most molecules, the centres of positive charges and of negative charges***** 
 
 **Example 1.9** Two charges ±10 μC are placed 5.0 mm apart. Determine the electric field at (a) a point P on the axis of the dipole 15 cm away from its centre O on the side of the positive charge, as shown in Fig. 1.18(a), and (b) a point Q, 15 cm away from O on a line passing through O and normal to the axis of the dipole, as shown in Fig. 1.18(b).
 
-![FIGURE 1.18](figures/p025_fig01.png)
+![FIGURE 1.18](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch01/p025_fig01-5ccd13e2_07122026_b810fc40.png)
 
 **FIGURE 1.18**
 

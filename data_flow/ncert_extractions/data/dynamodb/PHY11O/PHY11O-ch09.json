@@ -296,7 +296,51 @@
  {
   "PK": "CH#PHY11-09#EN",
   "SK": "N#003.003",
-  "id": "p_FGVIer",
+  "id": "b_FGVIer",
+  "kind": "box",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "topic_no": "9.1",
+  "topic_title": "INTRODUCTION",
+  "topic_id": "s_NScOUp",
+  "address": "Phy 11 › Ch 9 › 9.1 INTRODUCTION",
+  "body": "Summary Points to ponder Exercises Additional exercises",
+  "body_md": "Summary Points to ponder Exercises Additional exercises",
+  "sentences": [
+   {
+    "n": 1,
+    "from": 0,
+    "to": 55
+   }
+  ],
+  "boxes": [
+   {
+    "page": null,
+    "src": "measured",
+    "bbox": [
+     0.1264,
+     0.5143,
+     0.2718,
+     0.5708
+    ],
+    "page_file": "001"
+   }
+  ],
+  "source": "text_layer",
+  "qa": "auto",
+  "line_pitch_pt": 12.2
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "N#003.004",
+  "id": "p_U8ZIdb",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1264,7 +1308,47 @@
  {
   "PK": "CH#PHY11-09#EN",
   "SK": "N#005.009",
-  "id": "p_MNXxDH",
+  "id": "f_MNXxDH",
+  "kind": "figure",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "topic_no": "9.3",
+  "topic_title": "STRESS AND STRAIN",
+  "topic_id": "s_jvFRSU",
+  "address": "Phy 11 › Ch 9 › 9.3 STRESS AND STRAIN",
+  "pages": [
+   237
+  ],
+  "boxes": [
+   {
+    "page": 237,
+    "src": "measured",
+    "bbox": [
+     0.6926,
+     0.1542,
+     0.8404,
+     0.3079
+    ],
+    "page_file": "003"
+   }
+  ],
+  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig01_07122026_e82e82a8.png",
+  "image_sha256": "af103727bccaa69d8b26fe396b73bb509c6a60eb933f5d23dcd74caac44b081a",
+  "source": "text_layer",
+  "qa": "auto",
+  "list_key": "PHY11#EN#figure"
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "N#005.010",
+  "id": "p_aasukv",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1326,8 +1410,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.010",
-  "id": "p_aasukv",
+  "SK": "N#005.011",
+  "id": "p_l0EsZu",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1404,8 +1488,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.011",
-  "id": "p_l0EsZu",
+  "SK": "N#005.012",
+  "id": "p_B0kVBj",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1452,8 +1536,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.012",
-  "id": "p_B0kVBj",
+  "SK": "N#005.013",
+  "id": "p_7AKnay",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1505,8 +1589,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.013",
-  "id": "p_7AKnay",
+  "SK": "N#005.014",
+  "id": "p_mfcRtD",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1553,8 +1637,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.014",
-  "id": "p_mfcRtD",
+  "SK": "N#005.015",
+  "id": "p_FXyrCk",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1600,8 +1684,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.015",
-  "id": "p_FXyrCk",
+  "SK": "N#005.016",
+  "id": "p_nSalJo",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1658,8 +1742,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.016",
-  "id": "p_nSalJo",
+  "SK": "N#005.017",
+  "id": "p_jOAfr7",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1733,8 +1817,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.017",
-  "id": "f_jOAfr7",
+  "SK": "N#005.018",
+  "id": "f_0s9q6n",
   "kind": "figure",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1784,8 +1868,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.018",
-  "id": "p_0s9q6n",
+  "SK": "N#005.019",
+  "id": "p_lqoMgB",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1852,8 +1936,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.019",
-  "id": "p_lqoMgB",
+  "SK": "N#005.020",
+  "id": "p_3MDEul",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -1900,8 +1984,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#005.020",
-  "id": "p_3MDEul",
+  "SK": "N#005.021",
+  "id": "p_16ciZl",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -2041,7 +2125,7 @@
      0.1386,
      0.3388,
      0.5142,
-     0.4408
+     0.4258
     ],
     "page_file": "004"
    }
@@ -2086,16 +2170,17 @@
     "page": 238,
     "src": "measured",
     "bbox": [
-     0.1554,
-     0.442,
-     0.5148,
+     0.1583,
+     0.4286,
+     0.5138,
      0.4558
     ],
     "page_file": "004"
    }
   ],
   "source": "page_image",
-  "qa": "auto"
+  "qa": "auto",
+  "line_pitch_pt": 12.0
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -3136,7 +3221,8 @@
    }
   ],
   "source": "page_image",
-  "qa": "auto"
+  "qa": "auto",
+  "line_pitch_pt": 12.0
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -3362,8 +3448,8 @@
    }
   ],
   "table_text": "Substance | Density $\\rho$ (kg m$^{-3}$) | Young’s modulus Y (10$^{9}$N m$^{-2}$) | Ultimate strength, $\\sigma_u$ (10$^{6}$ N m$^{-2}$) | Yield strength $\\sigma_y$ (10$^{6}$ N m$^{-2}$)\nAluminium | 2710 | 70 | 110 | 95\nCopper | 8890 | 110 | 400 | 200\nIron (wrought) | 7800-7900 | 190 | 330 | 170\nSteel | 7860 | 200 | 400 | 250\nGlass$^{\\#}$ | 2190 | 65 | 50 | —\nConcrete | 2320 | 30 | 40 | —\nWood$^{\\#}$ | 525 | 13 | 50 | —\nBone$^{\\#}$ | 1900 | 9.4 | 170 | —\nPolystyrene | 1050 | 3 | 48 | —",
-  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/14112026/ncert/2022-23/PHY11O/ch09/p239_table03-42be4fe8_14112026.png",
-  "image_sha256": "42be4fe860d22bcd95dbc2092987ddb63503002c6c92c5722c66694da7e0528f",
+  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p239_table03-5984ed1b_07122026_82ee5782.png",
+  "image_sha256": "5984ed1bf2fcf4232d4b3582128278fd97c3a34380d79026dd4c18ba3dd6eb77",
   "source": "page_image",
   "qa": "auto",
   "list_key": "PHY11#EN#table"
@@ -3631,9 +3717,9 @@
     "page": 240,
     "src": "measured",
     "bbox": [
-     0.1781,
+     0.1789,
      0.3394,
-     0.3699,
+     0.3713,
      0.4402
     ],
     "page_file": "006"
@@ -3731,9 +3817,9 @@
     "page": 240,
     "src": "measured",
     "bbox": [
-     0.1781,
+     0.1812,
      0.4645,
-     0.4024,
+     0.4031,
      0.5828
     ],
     "page_file": "006"
@@ -4398,6 +4484,57 @@
   "subtopic_id": "s_dLktuV",
   "address": "Phy 11 › Ch 9 › 9.6 ELASTIC MODULI › 9.6.1 Young’s Modulus › ¶24",
   "para_no": 24,
+  "body": "Therefore",
+  "body_md": "Therefore",
+  "sentences": [
+   {
+    "n": 1,
+    "from": 0,
+    "to": 9
+   }
+  ],
+  "pages": [
+   240
+  ],
+  "boxes": [
+   {
+    "page": 240,
+    "src": "measured",
+    "bbox": [
+     0.5438,
+     0.2723,
+     0.6196,
+     0.2844
+    ],
+    "page_file": "006"
+   }
+  ],
+  "source": "page_image",
+  "qa": "auto",
+  "line_pitch_pt": 14.4
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "N#008.002.027",
+  "id": "p_H21LZD",
+  "kind": "para",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "topic_no": "9.6",
+  "topic_title": "ELASTIC MODULI",
+  "topic_id": "s_aodnaz",
+  "subtopic_no": "9.6.1",
+  "subtopic_title": "Young’s Modulus",
+  "subtopic_id": "s_dLktuV",
+  "address": "Phy 11 › Ch 9 › 9.6 ELASTIC MODULI › 9.6.1 Young’s Modulus › ¶25",
+  "para_no": 25,
   "body": "W = (A × Y_c × Δ L_c)/L_c = π (1.5 × 10⁻³)² × [(5.0 × 10⁻⁴ × 1.1 × 10¹¹)/2.2] = 1.8 × 10² N",
   "body_md": "W = (A × Y_c × Δ L_c)/L_c = π (1.5 × 10⁻³)² × [(5.0 × 10⁻⁴ × 1.1 × 10¹¹)/2.2] = 1.8 × 10² N",
   "sentences": [
@@ -4429,8 +4566,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#008.002.027",
-  "id": "p_H21LZD",
+  "SK": "N#008.002.028",
+  "id": "p_hGh4YR",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -4447,8 +4584,8 @@
   "subtopic_no": "9.6.1",
   "subtopic_title": "Young’s Modulus",
   "subtopic_id": "s_dLktuV",
-  "address": "Phy 11 › Ch 9 › 9.6 ELASTIC MODULI › 9.6.1 Young’s Modulus › ¶25",
-  "para_no": 25,
+  "address": "Phy 11 › Ch 9 › 9.6 ELASTIC MODULI › 9.6.1 Young’s Modulus › ¶26",
+  "para_no": 26,
   "body": "Example 9.3 In a human pyramid in a circus, the entire weight of the balanced group is supported by the legs of a performer who is lying on his back (as shown in Fig. 9.5). The combined mass of all the persons performing the act, and the tables, plaques etc. involved is 280 kg. The mass of the performer lying on his back at the bottom of the pyramid is 60 kg. Each thighbone (femur) of this performer has a length of 50 cm and an effective radius of 2.0 cm. Determine the amount by which each thighbone gets compressed under the extra load.",
   "body_md": "***Example 9.3*** In a human pyramid in a circus, the entire weight of the balanced group is supported by the legs of a performer who is lying on his back (as shown in Fig. 9.5). The combined mass of all the persons performing the act, and the tables, plaques etc. involved is 280 kg. The mass of the performer lying on his back at the bottom of the pyramid is 60 kg. Each thighbone (femur) of this performer has a length of 50 cm and an effective radius of 2.0 cm. Determine the amount by which each thighbone gets compressed under the extra load.",
   "marks": [
@@ -4511,8 +4648,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#008.002.028",
-  "id": "f_hGh4YR",
+  "SK": "N#008.002.029",
+  "id": "f_7LSBDX",
   "kind": "figure",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -4567,8 +4704,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#008.002.029",
-  "id": "p_7LSBDX",
+  "SK": "N#008.002.030",
+  "id": "p_AVJjTP",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -4585,8 +4722,8 @@
   "subtopic_no": "9.6.1",
   "subtopic_title": "Young’s Modulus",
   "subtopic_id": "s_dLktuV",
-  "address": "Phy 11 › Ch 9 › 9.6 ELASTIC MODULI › 9.6.1 Young’s Modulus › ¶26",
-  "para_no": 26,
+  "address": "Phy 11 › Ch 9 › 9.6 ELASTIC MODULI › 9.6.1 Young’s Modulus › ¶27",
+  "para_no": 27,
   "body": "Answer Total mass of all the performers, tables, plaques etc. = 280 kg Mass of the performer = 60 kg Mass supported by the legs of the performer at the bottom of the pyramid = 280 – 60 = 220 kg Weight of this supported mass = 220 kg wt. = 220 × 9.8 N = 2156 N. Weight supported by each thighbone of the performer = ½ (2156) N = 1078 N. From Table 9.1, the Young’s modulus for bone is given by Y = 9.4 × 10⁹ N m⁻². Length of each thighbone L = 0.5 m the radius of thighbone = 2.0 cm Thus the cross-sectional area of the thighbone A = π × (2 × 10⁻²)² m² = 1.26 × 10⁻³ m². Using Eq. (9.8), the compression in each thighbone (∆L) can be computed as ∆L = [(F × L)/(Y × A)] = [(1078 × 0.5)/(9.4 × 10⁹ × 1.26 × 10⁻³)] = 4.55 × 10⁻⁵ m or 4.55 × 10⁻³ cm. This is a very small change! The fractional decrease in the thighbone is ∆L/L = 0.000091 or 0.0091%.",
   "body_md": "***Answer*** Total mass of all the performers, tables, plaques etc. = 280 kg Mass of the performer = 60 kg Mass supported by the legs of the performer at the bottom of the pyramid = 280 – 60 = 220 kg Weight of this supported mass = 220 kg wt. = 220 × 9.8 N = 2156 N. Weight supported by each thighbone of the performer = ½ (2156) N = 1078 N. From Table 9.1, the Young’s modulus for bone is given by *Y* = 9.4 × 10⁹ N m⁻². Length of each thighbone *L* = 0.5 m the radius of thighbone = 2.0 cm Thus the cross-sectional area of the thighbone *A* = π × (2 × 10⁻²)² m² = 1.26 × 10⁻³ m². Using Eq. (9.8), the compression in each thighbone (∆*L*) can be computed as ∆*L* = [(*F* × *L*)/(*Y* × *A*)] = [(1078 × 0.5)/(9.4 × 10⁹ × 1.26 × 10⁻³)] = 4.55 × 10⁻⁵ m or 4.55 × 10⁻³ cm. This is a very small change! The fractional decrease in the thighbone is ∆*L/L* = 0.000091 or 0.0091%.",
   "marks": [
@@ -5209,7 +5346,7 @@
      0.1386,
      0.1232,
      0.5142,
-     0.2008
+     0.1821
     ],
     "page_file": "008"
    }
@@ -5258,7 +5395,7 @@
     "src": "measured",
     "bbox": [
      0.1583,
-     0.2009,
+     0.1854,
      0.5142,
      0.2288
     ],
@@ -5266,7 +5403,8 @@
    }
   ],
   "source": "page_image",
-  "qa": "auto"
+  "qa": "auto",
+  "line_pitch_pt": 12.5
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -5314,15 +5452,14 @@
     "bbox": [
      0.1386,
      0.2321,
-     0.5142,
+     0.3307,
      0.2443
     ],
     "page_file": "008"
    }
   ],
   "source": "page_image",
-  "qa": "auto",
-  "line_pitch_pt": 12.5
+  "qa": "auto"
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -5372,7 +5509,8 @@
    }
   ],
   "source": "page_image",
-  "qa": "auto"
+  "qa": "auto",
+  "line_pitch_pt": 12.4
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -5423,7 +5561,7 @@
   ],
   "source": "page_image",
   "qa": "auto",
-  "line_pitch_pt": 15.0
+  "line_pitch_pt": 12.5
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -5730,11 +5868,10 @@
    }
   ],
   "table_text": "Material | G (10⁹ Nm⁻² or GPa)\nAluminium | 25\nBrass | 36\nCopper | 42\nGlass | 23\nIron | 70\nLead | 5.6\nNickel | 77\nSteel | 84\nTungsten | 150\nWood | 10",
-  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p242_table03_06112026.png",
-  "image_sha256": "85f482f042c209dae667688f83b457260dd525786f9b9899051254e28e5a0190",
+  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p242_table03-a069cc00_07122026_30a64a22.png",
+  "image_sha256": "a069cc004fa9528e103e4ca53df39d0c5600e753409970106127681515dda1eb",
   "source": "text_layer",
   "qa": "auto",
-  "line_pitch_pt": 12.5,
   "list_key": "PHY11#EN#table"
  },
  {
@@ -5923,7 +6060,7 @@
     "page": 242,
     "src": "measured",
     "bbox": [
-     0.1682,
+     0.239,
      0.8374,
      0.3924,
      0.8844
@@ -6024,7 +6161,7 @@
     "page": 242,
     "src": "measured",
     "bbox": [
-     0.5735,
+     0.7095,
      0.1216,
      0.8979,
      0.1497
@@ -6068,8 +6205,8 @@
     "bbox": [
      0.5502,
      0.171,
-     0.9308,
-     0.3199
+     0.9144,
+     0.3198
     ],
     "page_file": "008"
    },
@@ -6086,8 +6223,8 @@
    }
   ],
   "caption": "Fig. 9.7",
-  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p242_fig01_06112026.png",
-  "image_sha256": "3c2d9b5b9670998ca1ec38abedb9828fadea6a923efa4bc30188c9b54e305cda",
+  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p242_fig01-195049e3_07122026_4cb99f7f.png",
+  "image_sha256": "195049e38dafe6e227dcfa79c4e86ca68fa6391cdf04afc074d2755bd8f024fb",
   "source": "text_layer",
   "qa": "auto",
   "list_key": "PHY11#EN#figure"
@@ -6219,7 +6356,7 @@
     "page": 242,
     "src": "measured",
     "bbox": [
-     0.5438,
+     0.5508,
      0.3935,
      0.9183,
      0.4225
@@ -6662,7 +6799,7 @@
   ],
   "source": "page_image",
   "qa": "auto",
-  "line_pitch_pt": 12.8
+  "line_pitch_pt": 12.7
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -6706,8 +6843,8 @@
   ],
   "caption": "Table 9.3 Bulk moduli (B) of some common Materials",
   "table_text": "Material Solids | B (10⁹ N m⁻² or GPa)\nAluminium | 72\nBrass | 61\nCopper | 140\nGlass | 37\nIron | 100\nNickel | 260\nSteel | 160\nLiquids | \nWater | 2.2\nEthanol | 0.9\nCarbon disulphide | 1.56\nGlycerine | 4.76\nMercury | 25\nGases | \nAir (at STP) | 1.0 × 10⁻⁴",
-  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p243_table01_06112026.png",
-  "image_sha256": "b18119197e56e88dd08b48b8ced59dae04b67f9419e15ce1167b11d767532793",
+  "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p243_table01-cfaf1364_07122026_61e2bb41.png",
+  "image_sha256": "cfaf136458dc40d7171d93e15757baced1c11fef59c2ae079f57382040cd937e",
   "source": "text_layer",
   "qa": "auto",
   "line_pitch_pt": 11.5,
@@ -7127,9 +7264,9 @@
     "page": 243,
     "src": "measured",
     "bbox": [
-     0.4845,
+     0.5043,
      0.4878,
-     0.8603,
+     0.7613,
      0.5
     ],
     "page_file": "009"
@@ -7877,7 +8014,7 @@
     "page": 244,
     "src": "measured",
     "bbox": [
-     0.5438,
+     0.5854,
      0.224,
      0.8997,
      0.2552
@@ -8146,8 +8283,7 @@
    }
   ],
   "source": "page_image",
-  "qa": "auto",
-  "line_pitch_pt": 12.2
+  "qa": "auto"
  },
  {
   "PK": "CH#PHY11-09#EN",
@@ -8783,8 +8919,8 @@
   "topic_id": "s_UPk09C",
   "address": "Phy 11 › Ch 9 › 9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS › ¶10",
   "para_no": 10,
-  "body": "At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration 30 × 107 N m-2. Equating this to hρg, with ρ = 3 × 103 kg m-3 gives due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is 30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives",
-  "body_md": "At the bottom of a mountain of height *h*, the force per unit area due to the weight of the mountain is *h*ρ*g* where ρ is the density of the material of the mountain and *g* is the acceleration 30 × 10<sup>7</sup> N m<sup>-2</sup>. Equating this to *h*ρ*g*, with ρ = 3 × 10<sup>3</sup> kg m<sup>-3</sup> gives due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately *h*ρ*g* itself. Now the elastic limit for a typical rock is 30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives",
+  "body": "At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is",
+  "body_md": "At the bottom of a mountain of height *h*, the force per unit area due to the weight of the mountain is *h*ρ*g* where ρ is the density of the material of the mountain and *g* is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately *h*ρ*g* itself. Now the elastic limit for a typical rock is",
   "marks": [
    {
     "from": 38,
@@ -8807,43 +8943,13 @@
     "i": true
    },
    {
-    "from": 194,
-    "to": 195,
-    "sup": true
-   },
-   {
-    "from": 199,
-    "to": 201,
-    "sup": true
-   },
-   {
-    "from": 220,
-    "to": 221,
+    "from": 425,
+    "to": 426,
     "i": true
    },
    {
-    "from": 222,
-    "to": 223,
-    "i": true
-   },
-   {
-    "from": 240,
-    "to": 241,
-    "sup": true
-   },
-   {
-    "from": 246,
-    "to": 248,
-    "sup": true
-   },
-   {
-    "from": 493,
-    "to": 494,
-    "i": true
-   },
-   {
-    "from": 495,
-    "to": 496,
+    "from": 427,
+    "to": 428,
     "i": true
    }
   ],
@@ -8856,32 +8962,22 @@
    {
     "n": 2,
     "from": 203,
-    "to": 270
+    "to": 319
    },
    {
     "n": 3,
-    "from": 271,
-    "to": 387
+    "from": 320,
+    "to": 382
    },
    {
     "n": 4,
-    "from": 388,
-    "to": 450
+    "from": 383,
+    "to": 436
    },
    {
     "n": 5,
-    "from": 451,
-    "to": 504
-   },
-   {
-    "n": 6,
-    "from": 505,
-    "to": 564
-   },
-   {
-    "n": 7,
-    "from": 565,
-    "to": 616
+    "from": 437,
+    "to": 480
    }
   ],
   "pages": [
@@ -8899,17 +8995,6 @@
      0.8643
     ],
     "page_file": "011"
-   },
-   {
-    "page": 246,
-    "page_file": "012",
-    "bbox": [
-     0.543,
-     0.1063,
-     0.9195,
-     0.1342
-    ],
-    "src": "measured"
    },
    {
     "page": 246,
@@ -8946,6 +9031,71 @@
   "topic_id": "s_UPk09C",
   "address": "Phy 11 › Ch 9 › 9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS › ¶11",
   "para_no": 11,
+  "body": "30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives",
+  "body_md": "30 × 10⁷ N m⁻². Equating this to *h*ρ*g*, with ρ = 3 × 10³ kg m⁻³ gives",
+  "marks": [
+   {
+    "from": 33,
+    "to": 34,
+    "i": true
+   },
+   {
+    "from": 35,
+    "to": 36,
+    "i": true
+   }
+  ],
+  "sentences": [
+   {
+    "n": 1,
+    "from": 0,
+    "to": 15
+   },
+   {
+    "n": 2,
+    "from": 16,
+    "to": 67
+   }
+  ],
+  "pages": [
+   246
+  ],
+  "boxes": [
+   {
+    "page": 246,
+    "src": "measured",
+    "bbox": [
+     0.543,
+     0.1063,
+     0.9196,
+     0.1342
+    ],
+    "page_file": "012"
+   }
+  ],
+  "source": "page_image",
+  "qa": "auto",
+  "line_pitch_pt": 11.8
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "N#009.015",
+  "id": "p_Lbe1dx",
+  "kind": "para",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "topic_no": "9.7",
+  "topic_title": "APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
+  "topic_id": "s_UPk09C",
+  "address": "Phy 11 › Ch 9 › 9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS › ¶12",
+  "para_no": 12,
   "body": "hρ g = 30 × 10⁷ ~N~m⁻² .\nh = 30 × 10⁷ ~N~m⁻² / (3 × 10³ ~kg~m⁻³ × 10 ~m~s⁻²)\n= 10 ~km",
   "body_md": "hρ g = 30 × 10⁷ ~N~m⁻² .\nh = 30 × 10⁷ ~N~m⁻² / (3 × 10³ ~kg~m⁻³ × 10 ~m~s⁻²)\n= 10 ~km",
   "sentences": [
@@ -8976,8 +9126,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#009.015",
-  "id": "p_Lbe1dx",
+  "SK": "N#009.016",
+  "id": "p_DItBHm",
   "kind": "para",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -8991,8 +9141,8 @@
   "topic_no": "9.7",
   "topic_title": "APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
   "topic_id": "s_UPk09C",
-  "address": "Phy 11 › Ch 9 › 9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS › ¶12",
-  "para_no": 12,
+  "address": "Phy 11 › Ch 9 › 9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS › ¶13",
+  "para_no": 13,
   "body": "which is more than the height of Mt. Everest!",
   "body_md": "which is more than the height of Mt. Everest!",
   "sentences": [
@@ -9029,8 +9179,43 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#009.016",
-  "id": "l_DItBHm",
+  "SK": "N#010",
+  "id": "s_cpMhwY",
+  "kind": "summary",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "address": "Phy 11 › Ch 9",
+  "title": "Summary",
+  "pages": [
+   246
+  ],
+  "boxes": [
+   {
+    "page": 246,
+    "page_file": "012",
+    "src": "measured",
+    "bbox": [
+     0.4944,
+     0.2165,
+     0.5746,
+     0.2276
+    ]
+   }
+  ],
+  "source": "page_image",
+  "qa": "auto"
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "N#010.001",
+  "id": "l_7UWCqL",
   "kind": "list",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -9041,16 +9226,26 @@
   "reprint": "2022-23",
   "chapter_no": 9,
   "chapter_title": "Mechanical Properties of Solids",
-  "topic_no": "9.7",
-  "topic_title": "APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
-  "topic_id": "s_UPk09C",
-  "address": "Phy 11 › Ch 9 › 9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
-  "body": "SUMMARY 1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli viz., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form F/A = Y∆L/L where ∆L/L is the tensile or compressive strain of the object, F is the magnitude of the applied force causing the strain, A is the cross-sectional area over which F is applied (perpendicular to A) and Y is the Young’s modulus for the object. The stress is F/A. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆L of the upper face is perpendicular to the vertical height L. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form F/A = G × ∆L/L where ∆L is the displacement of one end of object in the direction of the applied force F, and G is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form p = B (∆V/V), where p is the pressure (hydraulic stress) on the object due to the fluid, ∆V/V (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and B is the bulk modulus of the object. POINTS TO PONDER 1. In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged.",
-  "body_md": "SUMMARY 1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli *viz*., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form *F/A* = *Y*∆*L/L* where ∆*L/L* is the tensile or compressive strain of the object, *F* is the magnitude of the applied force causing the strain, *A* is the cross-sectional area over which *F* is applied (perpendicular to *A*) and *Y* is the Young’s modulus for the object. The stress is *F/A*. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆*L* of the upper face is perpendicular to the vertical height *L*. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form *F/A = G* × ∆*L/L* where ∆*L* is the displacement of one end of object in the direction of the applied force *F*, and *G* is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form *p* = *B* (∆*V/V*), where *p* is the pressure (hydraulic stress) on the object due to the fluid, ∆*V/V* (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and *B* is the bulk modulus of the object. **POINTS TO PONDER** 1. In the case of a wire, suspended from celing and stretched under the action of a weight (*F*) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section *A* of the wire is just *F* and not 2*F*. Hence, tensile stress which is equal to the tension per unit area is equal to *F/A*. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged.",
+  "topic_no": null,
+  "topic_title": "Summary",
+  "topic_id": "s_cpMhwY",
+  "address": "Phy 11 › Ch 9 › Summary",
+  "body": "1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli viz., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form F/A = Y∆L/L where ∆L/L is the tensile or compressive strain of the object, F is the magnitude of the applied force causing the strain, A is the cross-sectional area over which F is applied (perpendicular to A) and Y is the Young’s modulus for the object. The stress is F/A. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆L of the upper face is perpendicular to the vertical height L. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form F/A = G × ∆L/L where ∆L is the displacement of one end of object in the direction of the applied force F, and G is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form p = B (∆V/V), where p is the pressure (hydraulic stress) on the object due to the fluid, ∆V/V (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and B is the bulk modulus of the object.",
+  "body_md": "1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli *viz*., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form *F/A* = *Y*∆*L/L* where ∆*L/L* is the tensile or compressive strain of the object, *F* is the magnitude of the applied force causing the strain, *A* is the cross-sectional area over which *F* is applied (perpendicular to *A*) and *Y* is the Young’s modulus for the object. The stress is *F/A*. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆*L* of the upper face is perpendicular to the vertical height *L*. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form *F/A = G* × ∆*L/L* where ∆*L* is the displacement of one end of object in the direction of the applied force *F*, and *G* is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form *p* = *B* (∆*V/V*), where *p* is the pressure (hydraulic stress) on the object due to the fluid, ∆*V/V* (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and *B* is the bulk modulus of the object.",
   "marks": [
    {
-    "from": 529,
-    "to": 532,
+    "from": 521,
+    "to": 524,
+    "i": true
+   },
+   {
+    "from": 828,
+    "to": 831,
+    "i": true
+   },
+   {
+    "from": 834,
+    "to": 835,
     "i": true
    },
    {
@@ -9059,143 +9254,103 @@
     "i": true
    },
    {
-    "from": 842,
-    "to": 843,
+    "from": 847,
+    "to": 850,
     "i": true
    },
    {
-    "from": 844,
-    "to": 847,
+    "from": 903,
+    "to": 904,
     "i": true
    },
    {
-    "from": 855,
-    "to": 858,
+    "from": 963,
+    "to": 964,
     "i": true
    },
    {
-    "from": 911,
-    "to": 912,
+    "from": 1004,
+    "to": 1005,
     "i": true
    },
    {
-    "from": 971,
-    "to": 972,
+    "from": 1035,
+    "to": 1036,
     "i": true
    },
    {
-    "from": 1012,
-    "to": 1013,
+    "from": 1042,
+    "to": 1043,
     "i": true
    },
    {
-    "from": 1043,
-    "to": 1044,
+    "from": 1097,
+    "to": 1100,
     "i": true
    },
    {
-    "from": 1050,
-    "to": 1051,
+    "from": 1286,
+    "to": 1287,
     "i": true
    },
    {
-    "from": 1105,
-    "to": 1108,
+    "from": 1346,
+    "to": 1347,
     "i": true
    },
    {
-    "from": 1294,
-    "to": 1295,
+    "from": 1550,
+    "to": 1557,
     "i": true
    },
    {
-    "from": 1354,
-    "to": 1355,
+    "from": 1561,
+    "to": 1564,
     "i": true
    },
    {
-    "from": 1558,
-    "to": 1565,
+    "from": 1572,
+    "to": 1573,
     "i": true
    },
    {
-    "from": 1569,
-    "to": 1572,
+    "from": 1653,
+    "to": 1654,
     "i": true
    },
    {
-    "from": 1580,
-    "to": 1581,
+    "from": 1660,
+    "to": 1661,
     "i": true
    },
    {
-    "from": 1661,
-    "to": 1662,
+    "from": 1813,
+    "to": 1814,
     "i": true
    },
    {
-    "from": 1668,
-    "to": 1669,
+    "from": 1817,
+    "to": 1818,
     "i": true
    },
    {
     "from": 1821,
-    "to": 1822,
+    "to": 1824,
     "i": true
    },
    {
-    "from": 1825,
-    "to": 1826,
+    "from": 1833,
+    "to": 1834,
     "i": true
    },
    {
-    "from": 1829,
-    "to": 1832,
+    "from": 1903,
+    "to": 1906,
     "i": true
    },
    {
-    "from": 1841,
-    "to": 1842,
-    "i": true
-   },
-   {
-    "from": 1911,
-    "to": 1914,
-    "i": true
-   },
-   {
-    "from": 2017,
-    "to": 2018,
-    "i": true
-   },
-   {
-    "from": 2054,
-    "to": 2070,
-    "b": true
-   },
-   {
-    "from": 2163,
-    "to": 2164,
-    "i": true
-   },
-   {
-    "from": 2314,
-    "to": 2315,
-    "i": true
-   },
-   {
-    "from": 2336,
-    "to": 2337,
-    "i": true
-   },
-   {
-    "from": 2347,
-    "to": 2348,
-    "i": true
-   },
-   {
-    "from": 2428,
-    "to": 2431,
+    "from": 2009,
+    "to": 2010,
     "i": true
    }
   ],
@@ -9203,122 +9358,82 @@
    {
     "n": 1,
     "from": 0,
-    "to": 10
+    "to": 2
    },
    {
     "n": 2,
-    "from": 11,
-    "to": 104
+    "from": 3,
+    "to": 96
    },
    {
     "n": 3,
-    "from": 105,
-    "to": 322
+    "from": 97,
+    "to": 314
    },
    {
     "n": 4,
-    "from": 323,
-    "to": 412
+    "from": 315,
+    "to": 404
    },
    {
     "n": 5,
-    "from": 413,
-    "to": 442
+    "from": 405,
+    "to": 434
    },
    {
     "n": 6,
-    "from": 443,
-    "to": 507
+    "from": 435,
+    "to": 499
    },
    {
     "n": 7,
-    "from": 508,
-    "to": 690
+    "from": 500,
+    "to": 682
    },
    {
     "n": 8,
-    "from": 691,
-    "to": 756
+    "from": 683,
+    "to": 748
    },
    {
     "n": 9,
-    "from": 757,
-    "to": 1090
+    "from": 749,
+    "to": 1082
    },
    {
     "n": 10,
-    "from": 1091,
-    "to": 1112
+    "from": 1083,
+    "to": 1104
    },
    {
     "n": 11,
-    "from": 1113,
-    "to": 1264
+    "from": 1105,
+    "to": 1256
    },
    {
     "n": 12,
-    "from": 1265,
-    "to": 1356
+    "from": 1257,
+    "to": 1348
    },
    {
     "n": 13,
-    "from": 1357,
-    "to": 1450
+    "from": 1349,
+    "to": 1442
    },
    {
     "n": 14,
-    "from": 1451,
-    "to": 1498
+    "from": 1443,
+    "to": 1490
    },
    {
     "n": 15,
-    "from": 1499,
-    "to": 1694
+    "from": 1491,
+    "to": 1686
    },
    {
     "n": 16,
-    "from": 1695,
-    "to": 2053
-   },
-   {
-    "n": 17,
-    "from": 2054,
-    "to": 2073
-   },
-   {
-    "n": 18,
-    "from": 2074,
-    "to": 2271
-   },
-   {
-    "n": 19,
-    "from": 2272,
-    "to": 2349
-   },
-   {
-    "n": 20,
-    "from": 2350,
-    "to": 2435
-   },
-   {
-    "n": 21,
-    "from": 2436,
-    "to": 2507
-   },
-   {
-    "n": 22,
-    "from": 2508,
-    "to": 2620
-   },
-   {
-    "n": 23,
-    "from": 2621,
-    "to": 2675
-   },
-   {
-    "n": 24,
-    "from": 2676,
-    "to": 2814
+    "from": 1687,
+    "to": 2045
    }
   ],
   "pages": [
@@ -9330,38 +9445,14 @@
     "src": "measured",
     "bbox": [
      0.2035,
-     0.2165,
+     0.2457,
      0.8661,
      0.6483
     ],
     "page_file": "012"
-   },
-   {
-    "page": 246,
-    "bbox": [
-     0.2035,
-     0.6904,
-     0.8658,
-     0.8664
-    ],
-    "src": "measured",
-    "page_file": "012"
    }
   ],
   "items": [
-   {
-    "body": "SUMMARY",
-    "marks": [],
-    "body_md": "SUMMARY",
-    "sentences": [
-     {
-      "n": 1,
-      "from": 0,
-      "to": 7
-     }
-    ],
-    "number": null
-   },
    {
     "body": "Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress.",
     "marks": [],
@@ -9600,26 +9691,114 @@
      }
     ],
     "number": "5"
+   }
+  ],
+  "source": "page_image",
+  "qa": "auto",
+  "line_pitch_pt": 10.8
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "N#010.002",
+  "id": "s_pxyxfC",
+  "kind": "section",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "topic_no": null,
+  "topic_title": "Summary",
+  "topic_id": "s_cpMhwY",
+  "address": "Phy 11 › Ch 9 › Summary",
+  "title": "POINTS TO PONDER",
+  "pages": [
+   246
+  ],
+  "boxes": [
+   {
+    "page": 246,
+    "src": "measured",
+    "bbox": [
+     0.2035,
+     0.6904,
+     0.3628,
+     0.7015
+    ],
+    "page_file": "012"
+   }
+  ],
+  "source": "page_image",
+  "qa": "auto"
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "N#010.003",
+  "id": "l_QAB6GT",
+  "kind": "list",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "topic_no": null,
+  "topic_title": "Summary",
+  "topic_id": "s_cpMhwY",
+  "address": "Phy 11 › Ch 9 › Summary",
+  "body": "1. In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged.",
+  "body_md": "1. In the case of a wire, suspended from celing and stretched under the action of a weight (*F*) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section *A* of the wire is just *F* and not 2*F*. Hence, tensile stress which is equal to the tension per unit area is equal to *F/A*. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged.",
+  "marks": [
+   {
+    "from": 92,
+    "to": 93,
+    "i": true
    },
    {
-    "body": "POINTS TO PONDER",
-    "marks": [
-     {
-      "from": 0,
-      "to": 16,
-      "b": true
-     }
-    ],
-    "body_md": "**POINTS TO PONDER**",
-    "sentences": [
-     {
-      "n": 1,
-      "from": 0,
-      "to": 16
-     }
-    ],
-    "number": null
+    "from": 243,
+    "to": 244,
+    "i": true
    },
+   {
+    "from": 265,
+    "to": 266,
+    "i": true
+   },
+   {
+    "from": 276,
+    "to": 277,
+    "i": true
+   },
+   {
+    "from": 357,
+    "to": 360,
+    "i": true
+   }
+  ],
+  "pages": [
+   246
+  ],
+  "boxes": [
+   {
+    "page": 246,
+    "src": "measured",
+    "bbox": [
+     0.2035,
+     0.7149,
+     0.8658,
+     0.8664
+    ],
+    "page_file": "012"
+   }
+  ],
+  "items": [
    {
     "body": "In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A.",
     "marks": [
@@ -9716,12 +9895,12 @@
   ],
   "source": "page_image",
   "qa": "auto",
-  "line_pitch_pt": 10.8
+  "line_pitch_pt": 11.5
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#009.017",
-  "id": "l_h705dG",
+  "SK": "N#010.004",
+  "id": "l_nKCmuB",
   "kind": "list",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -9732,10 +9911,10 @@
   "reprint": "2022-23",
   "chapter_no": 9,
   "chapter_title": "Mechanical Properties of Solids",
-  "topic_no": "9.7",
-  "topic_title": "APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
-  "topic_id": "s_UPk09C",
-  "address": "Phy 11 › Ch 9 › 9.7 APPLICATIONS OF ELASTIC BEHAVIOUR OF MATERIALS",
+  "topic_no": null,
+  "topic_title": "Summary",
+  "topic_id": "s_cpMhwY",
+  "address": "Phy 11 › Ch 9 › Summary",
   "body": "5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called Poisson ratio). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
   "body_md": "5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called *Poisson ratio*). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
   "marks": [
@@ -9852,8 +10031,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010",
-  "id": "s_cpMhwY",
+  "SK": "N#011",
+  "id": "s_hoRCM8",
   "kind": "exercises",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -9887,8 +10066,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.001",
-  "id": "q_7UWCqL",
+  "SK": "N#011.001",
+  "id": "q_DAGOaW",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -9901,7 +10080,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.1",
   "number": "9.1",
   "body": "A steel wire of length 4.7 m and cross-sectional area 3.0 × 10⁻⁵ m² stretches by the same amount as a copper wire of length 3.5 m and cross-sectional area of 4.0 × 10⁻⁵ m² under a given load. What is the ratio of the Young’s modulus of steel to that of copper?",
@@ -9941,8 +10120,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.002",
-  "id": "q_pxyxfC",
+  "SK": "N#011.002",
+  "id": "q_UKmxTa",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -9955,7 +10134,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.2",
   "number": "9.2",
   "body": "Figure 9.11 shows the strain-stress curve for a given material. What are",
@@ -9995,8 +10174,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.003",
-  "id": "f_QAB6GT",
+  "SK": "N#011.003",
+  "id": "f_NtGK4y",
   "kind": "figure",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10009,7 +10188,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.11",
   "number": "9.11",
   "pages": [
@@ -10048,8 +10227,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.004",
-  "id": "q_nKCmuB",
+  "SK": "N#011.004",
+  "id": "q_RCeC6J",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10062,7 +10241,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.3",
   "number": "9.3",
   "body": "The stress-strain graphs for materials A and B are shown in Fig. 9.12.",
@@ -10108,8 +10287,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.005",
-  "id": "f_4ZktHD",
+  "SK": "N#011.005",
+  "id": "f_ks2LPg",
   "kind": "figure",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10122,7 +10301,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.12",
   "number": "9.12",
   "pages": [
@@ -10161,8 +10340,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.006",
-  "id": "l_U7F0pS",
+  "SK": "N#011.006",
+  "id": "l_AJp34k",
   "kind": "list",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10175,7 +10354,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises",
   "body": "The graphs are drawn to the same scale. (a) Which of the materials has the greater Young’s modulus? (b) Which of the two is the stronger material? 9.4 Read the following two statements below carefully and state, with reasons, if it is true or false. (a) The Young’s modulus of rubber is greater than that of steel; (b) The stretching of a coil is determined by its shear modulus. 9.5 Two wires of diameter 0.25 cm, one made of steel and the other made of brass are loaded as shown in Fig. 9.13. The unloaded length of steel wire is 1.5 m and that of brass wire is 1.0 m. Compute the elongations of the steel and the brass wires.",
   "body_md": "The graphs are drawn to the same scale. (a) Which of the materials has the greater Young’s modulus? (b) Which of the two is the stronger material? **9.4** Read the following two statements below carefully and state, with reasons, if it is true or false. (a) The Young’s modulus of rubber is greater than that of steel; (b) The stretching of a coil is determined by its shear modulus. **9.5** Two wires of diameter 0.25 cm, one made of steel and the other made of brass are loaded as shown in Fig. 9.13. The unloaded length of steel wire is 1.5 m and that of brass wire is 1.0 m. Compute the elongations of the steel and the brass wires.",
@@ -10354,8 +10533,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.007",
-  "id": "f_gWbKht",
+  "SK": "N#011.007",
+  "id": "f_E9bTXD",
   "kind": "figure",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10368,7 +10547,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.13",
   "number": "9.13",
   "pages": [
@@ -10407,8 +10586,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.008",
-  "id": "q_rFoCF3",
+  "SK": "N#011.008",
+  "id": "q_SgNgDl",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10421,7 +10600,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.6",
   "number": "9.6",
   "body": "The edge of an aluminium cube is 10 cm long. One face of the cube is firmly fixed to a vertical wall. A mass of 100 kg is then attached to the opposite face of the cube. The shear modulus of aluminium is 25 GPa. What is the vertical deflection of this face?",
@@ -10476,8 +10655,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.009",
-  "id": "q_qWtbqZ",
+  "SK": "N#011.009",
+  "id": "q_Bcj5a8",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10490,7 +10669,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.7",
   "number": "9.7",
   "body": "Four identical hollow cylindrical columns of mild steel support a big structure of mass 50,000 kg. The inner and outer radii of each column are 30 and 60 cm respectively. Assuming the load distribution to be uniform, calculate the compressional strain of each column.",
@@ -10535,8 +10714,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.010",
-  "id": "q_wIxOy0",
+  "SK": "N#011.010",
+  "id": "q_XFpiAt",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10549,7 +10728,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.8",
   "number": "9.8",
   "body": "A piece of copper having a rectangular cross-section of 15.2 mm × 19.1 mm is pulled in tension with 44,500 N force, producing only elastic deformation. Calculate the resulting strain?",
@@ -10589,8 +10768,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.011",
-  "id": "q_qZGYxU",
+  "SK": "N#011.011",
+  "id": "q_JNwcvq",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10603,7 +10782,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.9",
   "number": "9.9",
   "body": "A steel cable with a radius of 1.5 cm supports a chairlift at a ski area. If the maximum stress is not to exceed 10⁸ N m⁻², what is the maximum load the cable can support ?",
@@ -10643,8 +10822,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.012",
-  "id": "q_mWI502",
+  "SK": "N#011.012",
+  "id": "q_CNlDET",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10657,7 +10836,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.10",
   "number": "9.10",
   "body": "A rigid bar of mass 15 kg is supported symmetrically by three wires each 2.0 m long. Those at each end are of copper and the middle one is of iron. Determine the ratios of their diameters if each is to have the same tension.",
@@ -10702,8 +10881,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.013",
-  "id": "q_BrH4br",
+  "SK": "N#011.013",
+  "id": "q_kPNFFo",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10716,7 +10895,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.11",
   "number": "9.11",
   "body": "A 14.5 kg mass, fastened to the end of a steel wire of unstretched length 1.0 m, is whirled in a vertical circle with an angular velocity of 2 rev/s at the bottom of the circle. The cross-sectional area of the wire is 0.065 cm². Calculate the elongation of the wire when the mass is at the lowest point of its path.",
@@ -10761,8 +10940,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.014",
-  "id": "q_Zp7IGI",
+  "SK": "N#011.014",
+  "id": "q_UlKFb8",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10775,7 +10954,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.12",
   "number": "9.12",
   "body": "Compute the bulk modulus of water from the following data: Initial volume = 100.0 litre, Pressure increase = 100.0 atm (1 atm = 1.013 × 10⁵ Pa), Final volume = 100.5 litre. Compare the bulk modulus of water with that of air (at constant temperature). Explain in simple terms why the ratio is so large.",
@@ -10820,8 +10999,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.015",
-  "id": "q_npouBU",
+  "SK": "N#011.015",
+  "id": "q_4ycXMA",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10834,7 +11013,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.13",
   "number": "9.13",
   "body": "What is the density of water at a depth where pressure is 80.0 atm, given that its density at the surface is 1.03 × 103 kg m⁻³?",
@@ -10869,8 +11048,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.016",
-  "id": "q_bRSp4P",
+  "SK": "N#011.016",
+  "id": "q_fxq3Sd",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10883,7 +11062,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.14",
   "number": "9.14",
   "body": "Compute the fractional change in volume of a glass slab, when subjected to a hydraulic pressure of 10 atm.",
@@ -10918,8 +11097,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.017",
-  "id": "q_qbgOmw",
+  "SK": "N#011.017",
+  "id": "q_7H0azr",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10932,7 +11111,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.15",
   "number": "9.15",
   "body": "Determine the volume contraction of a solid copper cube, 10 cm on an edge, when subjected to a hydraulic pressure of 7.0 × 10⁶ Pa.",
@@ -10967,8 +11146,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.018",
-  "id": "q_spLITr",
+  "SK": "N#011.018",
+  "id": "q_5NMldM",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -10981,7 +11160,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.16",
   "number": "9.16",
   "body": "How much should the pressure on a litre of water be changed to compress it by 0.10%?",
@@ -11016,8 +11195,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.019",
-  "id": "s_KcASyU",
+  "SK": "N#011.019",
+  "id": "s_VfmZlH",
   "kind": "section",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11030,7 +11209,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises",
   "title": "Additional Exercises",
   "pages": [
@@ -11054,8 +11233,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.020",
-  "id": "q_Y6Vzvo",
+  "SK": "N#011.020",
+  "id": "q_s9QYnh",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11068,7 +11247,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.17",
   "number": "9.17",
   "body": "Anvils made of single crystals of diamond, with the shape as shown in Fig. 9.14, are used to investigate behaviour of materials under very high pressures. Flat faces at the narrow end of the anvil have a diameter of 0.50 mm, and the wide ends are subjected to a compressional force of 50,000 N. What is the pressure at the tip of the anvil?",
@@ -11113,8 +11292,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.021",
-  "id": "f_Inlzqt",
+  "SK": "N#011.021",
+  "id": "f_N5eqSw",
   "kind": "figure",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11127,7 +11306,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.14",
   "number": "9.14",
   "pages": [
@@ -11166,8 +11345,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.022",
-  "id": "q_lh8Fwj",
+  "SK": "N#011.022",
+  "id": "q_1cHtJC",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11180,7 +11359,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.18",
   "number": "9.18",
   "body": "A rod of length 1.05 m having negligible mass is supported at its ends by two wires of steel (wire A) and aluminium (wire B) of equal lengths as shown in Fig. 9.15. The cross-sectional areas of wires A and B are 1.0 mm² and 2.0 mm², respectively. At what point along the rod should a mass m be suspended in order to produce",
@@ -11232,8 +11411,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.023",
-  "id": "f_nJJvk2",
+  "SK": "N#011.023",
+  "id": "f_o0Mwma",
   "kind": "figure",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11246,7 +11425,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.15",
   "number": "9.15",
   "pages": [
@@ -11285,8 +11464,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.024",
-  "id": "q_9zNjbN",
+  "SK": "N#011.024",
+  "id": "q_uT2aZD",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11299,7 +11478,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.19",
   "number": "9.19",
   "body": "A mild steel wire of length 1.0 m and cross-sectional area 0.50 × 10⁻² cm² is stretched, well within its elastic limit, horizontally between two pillars. A mass of 100 g is suspended from the mid-point of the wire. Calculate the depression at the mid-point.",
@@ -11344,8 +11523,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.025",
-  "id": "q_QzV9A7",
+  "SK": "N#011.025",
+  "id": "q_n49WDw",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11358,7 +11537,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.20",
   "number": "9.20",
   "body": "Two strips of metal are riveted together at their ends by four rivets, each of diameter 6.0 mm. What is the maximum tension that can be exerted by the riveted strip if the shearing stress on the rivet is not to exceed 6.9 × 10⁷ Pa? Assume that each rivet is to carry one quarter of the load.",
@@ -11403,8 +11582,8 @@
  },
  {
   "PK": "CH#PHY11-09#EN",
-  "SK": "N#010.026",
-  "id": "q_YfvWbr",
+  "SK": "N#011.026",
+  "id": "q_IG6nb4",
   "kind": "question",
   "book": "PHY11",
   "book_id": "PHY11O",
@@ -11417,7 +11596,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "topic_no": null,
   "topic_title": "Exercises",
-  "topic_id": "s_cpMhwY",
+  "topic_id": "s_hoRCM8",
   "address": "Phy 11 › Ch 9 › Exercises › 9.21",
   "number": "9.21",
   "body": "The Marina trench is located in the Pacific Ocean, and at one place it is nearly eleven km beneath the surface of water. The water pressure at the bottom of the trench is about 1.1 × 10⁸ Pa. A steel ball of initial volume 0.32 m³ is dropped into the ocean and falls to the bottom of the trench. What is the change in the volume of the ball when it reaches to the bottom?",
@@ -12057,8 +12236,8 @@
   "chapter_no": 9,
   "chapter_title": "Mechanical Properties of Solids",
   "term": "Example 9.3",
-  "defined_in": "p_H21LZD",
-  "defined_at": "N#008.002.027",
+  "defined_in": "p_hGh4YR",
+  "defined_at": "N#008.002.028",
   "list_key": "TERM#example-9-3",
   "topic_no": "9.6",
   "topic_title": "ELASTIC MODULI",
@@ -12123,8 +12302,8 @@
   "chapter_no": 9,
   "chapter_title": "Mechanical Properties of Solids",
   "term": "hydraulic stress",
-  "defined_in": "p_nSalJo",
-  "defined_at": "N#005.016",
+  "defined_in": "p_jOAfr7",
+  "defined_at": "N#005.017",
   "list_key": "TERM#hydraulic-stress",
   "topic_no": "9.3",
   "topic_title": "STRESS AND STRAIN"
@@ -12389,8 +12568,8 @@
   "chapter_no": 9,
   "chapter_title": "Mechanical Properties of Solids",
   "term": "shearing strain",
-  "defined_in": "p_aasukv",
-  "defined_at": "N#005.010",
+  "defined_in": "p_l0EsZu",
+  "defined_at": "N#005.011",
   "list_key": "TERM#shearing-strain",
   "topic_no": "9.3",
   "topic_title": "STRESS AND STRAIN"
@@ -12509,8 +12688,8 @@
   "chapter_no": 9,
   "chapter_title": "Mechanical Properties of Solids",
   "term": "Ut tensio, sic vis",
-  "defined_in": "p_MNXxDH",
-  "defined_at": "N#005.009",
+  "defined_in": "p_aasukv",
+  "defined_at": "N#005.010",
   "list_key": "TERM#ut-tensio-sic-vis",
   "topic_no": "9.3",
   "topic_title": "STRESS AND STRAIN"
@@ -12529,8 +12708,8 @@
   "chapter_no": 9,
   "chapter_title": "Mechanical Properties of Solids",
   "term": "volume strain",
-  "defined_in": "p_0s9q6n",
-  "defined_at": "N#005.018",
+  "defined_in": "p_lqoMgB",
+  "defined_at": "N#005.019",
   "list_key": "TERM#volume-strain",
   "topic_no": "9.3",
   "topic_title": "STRESS AND STRAIN"
@@ -12716,7 +12895,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P04",
   "node_ids": [
-   "p_FGVIer"
+   "p_U8ZIdb"
   ],
   "pages": [
    236
@@ -12950,7 +13129,7 @@
   "passage_id": "PHY11O-CH09-P12",
   "node_ids": [
    "p_1V9FWA",
-   "p_MNXxDH"
+   "p_aasukv"
   ],
   "pages": [
    237
@@ -12979,9 +13158,9 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P13",
   "node_ids": [
-   "p_aasukv",
    "p_l0EsZu",
-   "p_B0kVBj"
+   "p_B0kVBj",
+   "p_7AKnay"
   ],
   "pages": [
    237
@@ -13011,8 +13190,8 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P14",
   "node_ids": [
-   "p_7AKnay",
-   "p_mfcRtD"
+   "p_mfcRtD",
+   "p_FXyrCk"
   ],
   "pages": [
    237
@@ -13041,8 +13220,8 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P15",
   "node_ids": [
-   "p_FXyrCk",
-   "p_nSalJo"
+   "p_nSalJo",
+   "p_jOAfr7"
   ],
   "pages": [
    237,
@@ -13072,7 +13251,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P16",
   "node_ids": [
-   "f_jOAfr7"
+   "f_0s9q6n"
   ],
   "pages": [
    237
@@ -13100,9 +13279,9 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P17",
   "node_ids": [
-   "p_0s9q6n",
    "p_lqoMgB",
-   "p_3MDEul"
+   "p_3MDEul",
+   "p_16ciZl"
   ],
   "pages": [
    238
@@ -13569,7 +13748,7 @@
    "p_PGyeBI",
    "p_Nm4kZ9",
    "p_GYLhfM",
-   "p_b7XDQA"
+   "p_H21LZD"
   ],
   "pages": [
    240
@@ -13607,8 +13786,8 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P33",
   "node_ids": [
-   "p_H21LZD",
-   "p_7LSBDX"
+   "p_hGh4YR",
+   "p_AVJjTP"
   ],
   "pages": [
    240,
@@ -13639,7 +13818,7 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P34",
   "node_ids": [
-   "f_hGh4YR"
+   "f_7LSBDX"
   ],
   "pages": [
    240
@@ -14357,14 +14536,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P57",
   "node_ids": [
-   "f_5vki6v"
+   "f_MNXxDH"
   ],
   "pages": [
-   245
+   237
   ],
-  "body": "Fig. 9.9 Different cross-sectional shapes of a beam. (a) Rectangular section of a bar; (b) A thin bar and how it can buckle; (c) Commonly used section for a load bearing bar.",
+  "body": "",
   "a3_blocks": [
-   9
+   8
   ],
   "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
   "source": "a3-agent",
@@ -14385,14 +14564,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P58",
   "node_ids": [
-   "p_uYbYIr"
+   "f_5vki6v"
   ],
   "pages": [
    245
   ],
-  "body": "The use of pillars or columns is also very common in buildings and bridges. A pillar with rounded ends as shown in Fig. 9.10(a) supports less load than that with a distributed shape at the ends [Fig. 9.10(b)]. The precise design of a bridge or a building has to take into account the conditions under which it will function, the cost and long period, reliability of usable material, etc.",
+  "body": "Fig. 9.9 Different cross-sectional shapes of a beam. (a) Rectangular section of a bar; (b) A thin bar and how it can buckle; (c) Commonly used section for a load bearing bar.",
   "a3_blocks": [
-   10
+   9
   ],
   "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
   "source": "a3-agent",
@@ -14413,14 +14592,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P59",
   "node_ids": [
-   "f_EW2aeN"
+   "p_uYbYIr"
   ],
   "pages": [
    245
   ],
-  "body": "Fig. 9.8 A beam supported at the ends and loaded at the centre.",
+  "body": "The use of pillars or columns is also very common in buildings and bridges. A pillar with rounded ends as shown in Fig. 9.10(a) supports less load than that with a distributed shape at the ends [Fig. 9.10(b)]. The precise design of a bridge or a building has to take into account the conditions under which it will function, the cost and long period, reliability of usable material, etc.",
   "a3_blocks": [
-   11
+   10
   ],
   "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
   "source": "a3-agent",
@@ -14441,14 +14620,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P60",
   "node_ids": [
-   "f_LDpKJO"
+   "f_EW2aeN"
   ],
   "pages": [
    245
   ],
-  "body": "Fig. 9.10 Pillars or columns: (a) a pillar with rounded ends, (b) Pillar with distributed ends.",
+  "body": "Fig. 9.8 A beam supported at the ends and loaded at the centre.",
   "a3_blocks": [
-   13
+   11
   ],
   "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
   "source": "a3-agent",
@@ -14469,21 +14648,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P61",
   "node_ids": [
-   "p_97uxpk",
-   "p_pJrB8Q",
-   "p_XlLDMe",
-   "p_Lbe1dx"
+   "f_LDpKJO"
   ],
   "pages": [
-   245,
-   246
+   245
   ],
-  "body": "The answer to the question why the maximum height of a mountain on earth is ~10 km can also be provided by considering the elastic properties of rocks. A mountain base is not under uniform compression and this provides some shearing stress to the rocks under which they can flow. The stress due to all the material on the top should be less than the critical shearing stress at which the rocks flow. At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration 30 × 107 N m-2. Equating this to hρg, with ρ = 3 × 103 kg m-3 gives due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is 30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives hρ g = 30 × 10⁷ ~N~m⁻² .\nh = 30 × 10⁷ ~N~m⁻² / (3 × 10³ ~kg~m⁻³ × 10 ~m~s⁻²)\n= 10 ~km which is more than the height of Mt. Everest!",
+  "body": "Fig. 9.10 Pillars or columns: (a) a pillar with rounded ends, (b) Pillar with distributed ends.",
   "a3_blocks": [
-   14,
-   15,
-   16,
-   17
+   13
   ],
   "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
   "source": "a3-agent",
@@ -14504,17 +14676,21 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P62",
   "node_ids": [
-   "l_DItBHm",
-   "l_h705dG"
+   "p_97uxpk",
+   "p_pJrB8Q",
+   "p_Lbe1dx",
+   "p_DItBHm"
   ],
   "pages": [
-   246,
-   247
+   245,
+   246
   ],
-  "body": "SUMMARY 1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress. 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli viz., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law. 3. When an object is under tension or compression, the Hooke’s law takes the form F/A = Y∆L/L where ∆L/L is the tensile or compressive strain of the object, F is the magnitude of the applied force causing the strain, A is the cross-sectional area over which F is applied (perpendicular to A) and Y is the Young’s modulus for the object. The stress is F/A. 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆L of the upper face is perpendicular to the vertical height L. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form F/A = G × ∆L/L where ∆L is the displacement of one end of object in the direction of the applied force F, and G is the shear modulus. 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form p = B (∆V/V), where p is the pressure (hydraulic stress) on the object due to the fluid, ∆V/V (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and B is the bulk modulus of the object. POINTS TO PONDER 1. In the case of a wire, suspended from celing and stretched under the action of a weight (F) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section A of the wire is just F and not 2F. Hence, tensile stress which is equal to the tension per unit area is equal to F/A. 2. Hooke’s law is valid only in the linear part of stress-strain curve. 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes. 4. Bulk modulus is relevant for solids, liquid and gases. It refers to the change in volume when every part of the body is under the uniform stress so that the shape of the body remains unchanged. 5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called Poisson ratio). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
+  "body": "The answer to the question why the maximum height of a mountain on earth is ~10 km can also be provided by considering the elastic properties of rocks. A mountain base is not under uniform compression and this provides some shearing stress to the rocks under which they can flow. The stress due to all the material on the top should be less than the critical shearing stress at which the rocks flow. At the bottom of a mountain of height h, the force per unit area due to the weight of the mountain is hρg where ρ is the density of the material of the mountain and g is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately hρg itself. Now the elastic limit for a typical rock is hρ g = 30 × 10⁷ ~N~m⁻² .\nh = 30 × 10⁷ ~N~m⁻² / (3 × 10³ ~kg~m⁻³ × 10 ~m~s⁻²)\n= 10 ~km which is more than the height of Mt. Everest!",
   "a3_blocks": [
-   18,
-   19
+   14,
+   15,
+   16,
+   17
   ],
   "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
   "source": "a3-agent",
@@ -14535,18 +14711,17 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P63",
   "node_ids": [
-   "s_cpMhwY",
-   "q_7UWCqL"
+   "l_nKCmuB"
   ],
   "pages": [
    247
   ],
-  "body": "Exercises 9.1. A steel wire of length 4.7 m and cross-sectional area 3.0 × 10⁻⁵ m² stretches by the same amount as a copper wire of length 3.5 m and cross-sectional area of 4.0 × 10⁻⁵ m² under a given load. What is the ratio of the Young’s modulus of steel to that of copper?",
+  "body": "5. Metals have larger values of Young’s modulus than alloys and elastomers. A material with large value of Young’s modulus requires a large force to produce small changes in its length. 6. In daily life, we feel that a material which stretches more is more elastic, but it a is misnomer. In fact material which stretches to a lesser extent for a given load is considered to be more elastic. 7. In general, a deforming force in one direction can produce strains in other directions also. The proportionality between stress and strain in such situations cannot be described by just one elastic constant. For example, for a wire under longitudinal strain, the lateral dimensions (radius of cross section) will undergo a small change, which is described by another elastic constant of the material (called Poisson ratio). 8. Stress is not a vector quantity since, unlike a force, the stress cannot be assigned a specific direction. Force acting on the portion of a body on a specified side of a section has a definite direction.",
   "a3_blocks": [
-   1,
-   2
+   18,
+   19
   ],
-  "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
+  "note": "Block 12 ('This relation can be derived...') continues the bending-of-beam paragraph 6 and its equation 7 after figures 8/9 and the pillar paragraph 10 interrupt it, so it is joined with 6 and 7. Block 8 is a figure with empty text (likely the image of Fig. 9.8 or 9.9 whose captions are blocks 11 and 9); kept as its own passage. Block 15 contains a stray duplicated fragment ('30 × 107 N m-2. Equating this to hρg, with') mid-sentence, left as is. Block 18 holds both the SUMMARY and POINTS TO PONDER 1-4, and block 19 continues POINTS TO PONDER 5-8, so they are kept together; this end-of-chapter material is not part of section 9.7 and looks like an upstream sectioning gap.",
   "source": "a3-agent",
   "list_key": "PHY11#EN#passage"
  },
@@ -14565,14 +14740,16 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P64",
   "node_ids": [
-   "q_pxyxfC"
+   "s_hoRCM8",
+   "q_DAGOaW"
   ],
   "pages": [
    247
   ],
-  "body": "9.2. Figure 9.11 shows the strain-stress curve for a given material. What are (a) Young’s modulus and (b) approximate yield strength for this material?",
+  "body": "Exercises 9.1. A steel wire of length 4.7 m and cross-sectional area 3.0 × 10⁻⁵ m² stretches by the same amount as a copper wire of length 3.5 m and cross-sectional area of 4.0 × 10⁻⁵ m² under a given load. What is the ratio of the Young’s modulus of steel to that of copper?",
   "a3_blocks": [
-   3
+   1,
+   2
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14593,14 +14770,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P65",
   "node_ids": [
-   "f_QAB6GT"
+   "q_UKmxTa"
   ],
   "pages": [
    247
   ],
-  "body": "Fig. 9.11",
+  "body": "9.2. Figure 9.11 shows the strain-stress curve for a given material. What are (a) Young’s modulus and (b) approximate yield strength for this material?",
   "a3_blocks": [
-   4
+   3
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14621,17 +14798,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P66",
   "node_ids": [
-   "q_nKCmuB",
-   "l_U7F0pS"
+   "f_NtGK4y"
   ],
   "pages": [
-   247,
-   248
+   247
   ],
-  "body": "9.3. The stress-strain graphs for materials A and B are shown in Fig. 9.12. The graphs are drawn to the same scale. (a) Which of the materials has the greater Young’s modulus? (b) Which of the two is the stronger material? 9.4 Read the following two statements below carefully and state, with reasons, if it is true or false. (a) The Young’s modulus of rubber is greater than that of steel; (b) The stretching of a coil is determined by its shear modulus. 9.5 Two wires of diameter 0.25 cm, one made of steel and the other made of brass are loaded as shown in Fig. 9.13. The unloaded length of steel wire is 1.5 m and that of brass wire is 1.0 m. Compute the elongations of the steel and the brass wires.",
+  "body": "Fig. 9.11",
   "a3_blocks": [
-   5,
-   7
+   4
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14652,14 +14826,17 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P67",
   "node_ids": [
-   "f_4ZktHD"
+   "q_RCeC6J",
+   "l_AJp34k"
   ],
   "pages": [
-   247
+   247,
+   248
   ],
-  "body": "Fig. 9.12",
+  "body": "9.3. The stress-strain graphs for materials A and B are shown in Fig. 9.12. The graphs are drawn to the same scale. (a) Which of the materials has the greater Young’s modulus? (b) Which of the two is the stronger material? 9.4 Read the following two statements below carefully and state, with reasons, if it is true or false. (a) The Young’s modulus of rubber is greater than that of steel; (b) The stretching of a coil is determined by its shear modulus. 9.5 Two wires of diameter 0.25 cm, one made of steel and the other made of brass are loaded as shown in Fig. 9.13. The unloaded length of steel wire is 1.5 m and that of brass wire is 1.0 m. Compute the elongations of the steel and the brass wires.",
   "a3_blocks": [
-   6
+   5,
+   7
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14680,14 +14857,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P68",
   "node_ids": [
-   "f_gWbKht"
+   "f_ks2LPg"
   ],
   "pages": [
-   248
+   247
   ],
-  "body": "Fig. 9.13",
+  "body": "Fig. 9.12",
   "a3_blocks": [
-   8
+   6
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14708,14 +14885,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P69",
   "node_ids": [
-   "q_rFoCF3"
+   "f_E9bTXD"
   ],
   "pages": [
    248
   ],
-  "body": "9.6. The edge of an aluminium cube is 10 cm long. One face of the cube is firmly fixed to a vertical wall. A mass of 100 kg is then attached to the opposite face of the cube. The shear modulus of aluminium is 25 GPa. What is the vertical deflection of this face?",
+  "body": "Fig. 9.13",
   "a3_blocks": [
-   9
+   8
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14736,14 +14913,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P70",
   "node_ids": [
-   "q_qWtbqZ"
+   "q_SgNgDl"
   ],
   "pages": [
    248
   ],
-  "body": "9.7. Four identical hollow cylindrical columns of mild steel support a big structure of mass 50,000 kg. The inner and outer radii of each column are 30 and 60 cm respectively. Assuming the load distribution to be uniform, calculate the compressional strain of each column.",
+  "body": "9.6. The edge of an aluminium cube is 10 cm long. One face of the cube is firmly fixed to a vertical wall. A mass of 100 kg is then attached to the opposite face of the cube. The shear modulus of aluminium is 25 GPa. What is the vertical deflection of this face?",
   "a3_blocks": [
-   10
+   9
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14764,14 +14941,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P71",
   "node_ids": [
-   "q_wIxOy0"
+   "q_Bcj5a8"
   ],
   "pages": [
    248
   ],
-  "body": "9.8. A piece of copper having a rectangular cross-section of 15.2 mm × 19.1 mm is pulled in tension with 44,500 N force, producing only elastic deformation. Calculate the resulting strain?",
+  "body": "9.7. Four identical hollow cylindrical columns of mild steel support a big structure of mass 50,000 kg. The inner and outer radii of each column are 30 and 60 cm respectively. Assuming the load distribution to be uniform, calculate the compressional strain of each column.",
   "a3_blocks": [
-   11
+   10
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14792,14 +14969,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P72",
   "node_ids": [
-   "q_qZGYxU"
+   "q_XFpiAt"
   ],
   "pages": [
    248
   ],
-  "body": "9.9. A steel cable with a radius of 1.5 cm supports a chairlift at a ski area. If the maximum stress is not to exceed 10⁸ N m⁻², what is the maximum load the cable can support ?",
+  "body": "9.8. A piece of copper having a rectangular cross-section of 15.2 mm × 19.1 mm is pulled in tension with 44,500 N force, producing only elastic deformation. Calculate the resulting strain?",
   "a3_blocks": [
-   12
+   11
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14820,14 +14997,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P73",
   "node_ids": [
-   "q_mWI502"
+   "q_JNwcvq"
   ],
   "pages": [
    248
   ],
-  "body": "9.10. A rigid bar of mass 15 kg is supported symmetrically by three wires each 2.0 m long. Those at each end are of copper and the middle one is of iron. Determine the ratios of their diameters if each is to have the same tension.",
+  "body": "9.9. A steel cable with a radius of 1.5 cm supports a chairlift at a ski area. If the maximum stress is not to exceed 10⁸ N m⁻², what is the maximum load the cable can support ?",
   "a3_blocks": [
-   13
+   12
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14848,14 +15025,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P74",
   "node_ids": [
-   "q_BrH4br"
+   "q_CNlDET"
   ],
   "pages": [
    248
   ],
-  "body": "9.11. A 14.5 kg mass, fastened to the end of a steel wire of unstretched length 1.0 m, is whirled in a vertical circle with an angular velocity of 2 rev/s at the bottom of the circle. The cross-sectional area of the wire is 0.065 cm². Calculate the elongation of the wire when the mass is at the lowest point of its path.",
+  "body": "9.10. A rigid bar of mass 15 kg is supported symmetrically by three wires each 2.0 m long. Those at each end are of copper and the middle one is of iron. Determine the ratios of their diameters if each is to have the same tension.",
   "a3_blocks": [
-   14
+   13
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14876,14 +15053,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P75",
   "node_ids": [
-   "q_Zp7IGI"
+   "q_kPNFFo"
   ],
   "pages": [
    248
   ],
-  "body": "9.12. Compute the bulk modulus of water from the following data: Initial volume = 100.0 litre, Pressure increase = 100.0 atm (1 atm = 1.013 × 10⁵ Pa), Final volume = 100.5 litre. Compare the bulk modulus of water with that of air (at constant temperature). Explain in simple terms why the ratio is so large.",
+  "body": "9.11. A 14.5 kg mass, fastened to the end of a steel wire of unstretched length 1.0 m, is whirled in a vertical circle with an angular velocity of 2 rev/s at the bottom of the circle. The cross-sectional area of the wire is 0.065 cm². Calculate the elongation of the wire when the mass is at the lowest point of its path.",
   "a3_blocks": [
-   15
+   14
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14904,14 +15081,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P76",
   "node_ids": [
-   "q_npouBU"
+   "q_UlKFb8"
   ],
   "pages": [
    248
   ],
-  "body": "9.13. What is the density of water at a depth where pressure is 80.0 atm, given that its density at the surface is 1.03 × 103 kg m⁻³?",
+  "body": "9.12. Compute the bulk modulus of water from the following data: Initial volume = 100.0 litre, Pressure increase = 100.0 atm (1 atm = 1.013 × 10⁵ Pa), Final volume = 100.5 litre. Compare the bulk modulus of water with that of air (at constant temperature). Explain in simple terms why the ratio is so large.",
   "a3_blocks": [
-   16
+   15
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14932,14 +15109,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P77",
   "node_ids": [
-   "q_bRSp4P"
+   "q_4ycXMA"
   ],
   "pages": [
    248
   ],
-  "body": "9.14. Compute the fractional change in volume of a glass slab, when subjected to a hydraulic pressure of 10 atm.",
+  "body": "9.13. What is the density of water at a depth where pressure is 80.0 atm, given that its density at the surface is 1.03 × 103 kg m⁻³?",
   "a3_blocks": [
-   17
+   16
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14960,14 +15137,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P78",
   "node_ids": [
-   "q_qbgOmw"
+   "q_fxq3Sd"
   ],
   "pages": [
    248
   ],
-  "body": "9.15. Determine the volume contraction of a solid copper cube, 10 cm on an edge, when subjected to a hydraulic pressure of 7.0 × 10⁶ Pa.",
+  "body": "9.14. Compute the fractional change in volume of a glass slab, when subjected to a hydraulic pressure of 10 atm.",
   "a3_blocks": [
-   18
+   17
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -14988,14 +15165,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P79",
   "node_ids": [
-   "q_spLITr"
+   "q_7H0azr"
   ],
   "pages": [
    248
   ],
-  "body": "9.16. How much should the pressure on a litre of water be changed to compress it by 0.10%?",
+  "body": "9.15. Determine the volume contraction of a solid copper cube, 10 cm on an edge, when subjected to a hydraulic pressure of 7.0 × 10⁶ Pa.",
   "a3_blocks": [
-   19
+   18
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15016,14 +15193,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P80",
   "node_ids": [
-   "q_Y6Vzvo"
+   "q_5NMldM"
   ],
   "pages": [
-   249
+   248
   ],
-  "body": "9.17. Anvils made of single crystals of diamond, with the shape as shown in Fig. 9.14, are used to investigate behaviour of materials under very high pressures. Flat faces at the narrow end of the anvil have a diameter of 0.50 mm, and the wide ends are subjected to a compressional force of 50,000 N. What is the pressure at the tip of the anvil?",
+  "body": "9.16. How much should the pressure on a litre of water be changed to compress it by 0.10%?",
   "a3_blocks": [
-   20
+   19
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15044,15 +15221,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P81",
   "node_ids": [
-   "f_Inlzqt"
+   "q_s9QYnh"
   ],
   "pages": [
    249
   ],
-  "body": "Fig. 9.14",
+  "body": "9.17. Anvils made of single crystals of diamond, with the shape as shown in Fig. 9.14, are used to investigate behaviour of materials under very high pressures. Flat faces at the narrow end of the anvil have a diameter of 0.50 mm, and the wide ends are subjected to a compressional force of 50,000 N. What is the pressure at the tip of the anvil?",
   "a3_blocks": [
-   21,
-   22
+   20
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15073,14 +15249,17 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P82",
   "node_ids": [
-   "q_lh8Fwj"
+   "f_N5eqSw",
+   "f_MNXxDH"
   ],
   "pages": [
+   237,
    249
   ],
-  "body": "9.18. A rod of length 1.05 m having negligible mass is supported at its ends by two wires of steel (wire A) and aluminium (wire B) of equal lengths as shown in Fig. 9.15. The cross-sectional areas of wires A and B are 1.0 mm² and 2.0 mm², respectively. At what point along the rod should a mass m be suspended in order to produce (a) equal stresses and (b) equal strains in both steel and aluminium wires.",
+  "body": "Fig. 9.14",
   "a3_blocks": [
-   23
+   21,
+   22
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15101,14 +15280,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P83",
   "node_ids": [
-   "f_nJJvk2"
+   "q_1cHtJC"
   ],
   "pages": [
    249
   ],
-  "body": "Fig. 9.15",
+  "body": "9.18. A rod of length 1.05 m having negligible mass is supported at its ends by two wires of steel (wire A) and aluminium (wire B) of equal lengths as shown in Fig. 9.15. The cross-sectional areas of wires A and B are 1.0 mm² and 2.0 mm², respectively. At what point along the rod should a mass m be suspended in order to produce (a) equal stresses and (b) equal strains in both steel and aluminium wires.",
   "a3_blocks": [
-   24
+   23
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15129,14 +15308,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P84",
   "node_ids": [
-   "q_9zNjbN"
+   "f_o0Mwma"
   ],
   "pages": [
    249
   ],
-  "body": "9.19. A mild steel wire of length 1.0 m and cross-sectional area 0.50 × 10⁻² cm² is stretched, well within its elastic limit, horizontally between two pillars. A mass of 100 g is suspended from the mid-point of the wire. Calculate the depression at the mid-point.",
+  "body": "Fig. 9.15",
   "a3_blocks": [
-   25
+   24
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15157,14 +15336,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P85",
   "node_ids": [
-   "q_QzV9A7"
+   "q_uT2aZD"
   ],
   "pages": [
    249
   ],
-  "body": "9.20. Two strips of metal are riveted together at their ends by four rivets, each of diameter 6.0 mm. What is the maximum tension that can be exerted by the riveted strip if the shearing stress on the rivet is not to exceed 6.9 × 10⁷ Pa? Assume that each rivet is to carry one quarter of the load.",
+  "body": "9.19. A mild steel wire of length 1.0 m and cross-sectional area 0.50 × 10⁻² cm² is stretched, well within its elastic limit, horizontally between two pillars. A mass of 100 g is suspended from the mid-point of the wire. Calculate the depression at the mid-point.",
   "a3_blocks": [
-   26
+   25
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15185,14 +15364,14 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P86",
   "node_ids": [
-   "q_YfvWbr"
+   "q_n49WDw"
   ],
   "pages": [
    249
   ],
-  "body": "9.21. The Marina trench is located in the Pacific Ocean, and at one place it is nearly eleven km beneath the surface of water. The water pressure at the bottom of the trench is about 1.1 × 10⁸ Pa. A steel ball of initial volume 0.32 m³ is dropped into the ocean and falls to the bottom of the trench. What is the change in the volume of the ball when it reaches to the bottom?",
+  "body": "9.20. Two strips of metal are riveted together at their ends by four rivets, each of diameter 6.0 mm. What is the maximum tension that can be exerted by the riveted strip if the shearing stress on the rivet is not to exceed 6.9 × 10⁷ Pa? Assume that each rivet is to carry one quarter of the load.",
   "a3_blocks": [
-   27
+   26
   ],
   "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
   "source": "a3-agent",
@@ -15213,7 +15392,35 @@
   "chapter_title": "Mechanical Properties of Solids",
   "passage_id": "PHY11O-CH09-P87",
   "node_ids": [
-   "s_KcASyU"
+   "q_IG6nb4"
+  ],
+  "pages": [
+   249
+  ],
+  "body": "9.21. The Marina trench is located in the Pacific Ocean, and at one place it is nearly eleven km beneath the surface of water. The water pressure at the bottom of the trench is about 1.1 × 10⁸ Pa. A steel ball of initial volume 0.32 m³ is dropped into the ocean and falls to the bottom of the trench. What is the change in the volume of the ball when it reaches to the bottom?",
+  "a3_blocks": [
+   27
+  ],
+  "note": "Block 7 (kind list) merges the end of exercise 9.3 with all of 9.4 and 9.5, so it cannot be split; it is joined to block 5 (start of 9.3) around figure 9.12 (block 6). Block 22 is an empty-text figure placed right after Fig. 9.14 and is kept with it.",
+  "source": "a3-agent",
+  "list_key": "PHY11#EN#passage"
+ },
+ {
+  "PK": "CH#PHY11-09#EN",
+  "SK": "PS#PHY11O-CH09-P88",
+  "kind": "passage",
+  "book": "PHY11",
+  "book_id": "PHY11O",
+  "grade": 11,
+  "subject": "physics",
+  "edition": "older",
+  "lang": "EN",
+  "reprint": "2022-23",
+  "chapter_no": 9,
+  "chapter_title": "Mechanical Properties of Solids",
+  "passage_id": "PHY11O-CH09-P88",
+  "node_ids": [
+   "s_VfmZlH"
   ],
   "pages": [
    249
@@ -15621,12 +15828,14 @@
    249
   ],
   "counts": {
-   "section": 15,
+   "section": 16,
    "chapter_title": 1,
-   "para": 109,
-   "figure": 15,
+   "para": 111,
+   "box": 1,
+   "figure": 16,
    "table": 6,
-   "list": 3,
+   "summary": 1,
+   "list": 4,
    "exercises": 1,
    "question": 19
   },
@@ -15640,33 +15849,36 @@
   "text_join": {
    "pages": 15,
    "pages_with_agent": 15,
-   "blocks_replaced": 137,
-   "blocks_unmatched_agent": 3,
-   "blocks_kept_pdf": 60,
+   "blocks_replaced": 141,
+   "blocks_unmatched_agent": 2,
+   "blocks_kept_pdf": 57,
    "pages_missing": [],
    "column_continuations": 3,
-   "lines_joined_to_agent": 5,
    "paragraphs_kept_apart": 1,
-   "blocks_absorbed": 21,
-   "equation_twins_dropped": 6,
+   "blocks_absorbed": 20,
+   "equation_twins_dropped": 5,
+   "lines_joined_to_agent": 2,
    "figures": {
     "figures_merged": 1,
     "fragments_absorbed": 1,
-    "labels_absorbed": 1,
+    "labels_absorbed": 0,
     "vector_figures_built": 4,
     "equations_gathered": 33,
-    "figures_dropped": 3,
+    "figures_dropped": 2,
+    "photos_unlisted": 1,
     "figures_grown_to_drawn_labels": 7,
     "panels": 7,
     "undersized_regrown": 1,
     "figures_cut_at_caption": 1
    },
    "cross_column": {
-    "blocks_split": 6,
-    "lines_moved": 6,
+    "blocks_split": 7,
+    "lines_moved": 7,
     "rejoined": 3
    },
-   "equation_scraps_dropped": 3,
+   "equation_scraps_dropped": 1,
+   "inline_math_scraps_dropped": 0,
+   "scrambled_headings_fixed": 0,
    "tables_snapped_to_panels": 0
   },
   "layout_join": {
@@ -15683,19 +15895,18 @@
    "table_pieces_absorbed": 3,
    "equation_letters_dropped": 6,
    "equations_measured": 33,
-   "prose_boxes_off_equations": 6,
-   "equation_layer_copies_dropped": 5,
-   "equation_layer_lines_cut": 2,
-   "equation_boxes_off_text": 1
+   "equation_layer_copies_dropped": 4,
+   "equation_boxes_off_text": 1,
+   "prose_boxes_off_equations": 1
   },
   "structure_join": {
-   "passages": 87,
-   "passage_nodes": 167,
+   "passages": 88,
+   "passage_nodes": 168,
    "subtopics": 17,
    "subtopic_links": 0,
    "source": "tree"
   },
-  "passages": 87,
+  "passages": 88,
   "subtopics": 17
  },
  {

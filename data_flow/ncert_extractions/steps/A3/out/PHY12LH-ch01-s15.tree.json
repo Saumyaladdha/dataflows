@@ -1,0 +1,14 @@
+{
+  "passages": [
+    [1, 2],
+    [3, 4],
+    [5],
+    [6],
+    [7, 13, 14],
+    [8],
+    [9],
+    [10, 11, 12],
+    [15, 16, 17]
+  ],
+  "note": "Block 4 is the footnote marked * in block 3, so it is kept with block 3. Blocks 13 and 14 are boxes that together read as one line, the rest of the caption of figure 1.16 (block 7), so they are kept with block 7."
+}

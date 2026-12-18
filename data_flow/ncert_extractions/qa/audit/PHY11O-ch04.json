@@ -1,0 +1,151 @@
+{
+ "chapter_id": "PHY11O-ch04",
+ "pages": 24,
+ "book_pages": 24,
+ "counts": {
+  "missing_words": 9,
+  "missing": 5,
+  "line_end": 10,
+  "extra": 1
+ },
+ "by_page": {
+  "p01": {
+   "missing_words": [
+    "our"
+   ]
+  },
+  "p06": {
+   "missing": [
+    {
+     "book": "vector A . Note that A x is itself not a vector, but",
+     "y": 187
+    }
+   ],
+   "line_end": [
+    {
+     "book": "We can now resolve a vector A in terms",
+     "render": "We can now resolve a vector A in terms of",
+     "y": 431
+    },
+    {
+     "book": "i ˆ and  j .  Consider a vector A that lies in x-y",
+     "render": "and ĵ . Consider a vector A that lies in x-y plane",
+     "y": 454
+    },
+    {
+     "book": "the head of A perpendicular to the coordinate",
+     "render": "head of A perpendicular to the coordinate axes",
+     "y": 486
+    }
+   ],
+   "missing_words": [
+    "thus"
+   ]
+  },
+  "p09": {
+   "line_end": [
+    {
+     "book": "The average velocity ( )",
+     "render": "The average velocity (v) of an object is the ratio",
+     "y": 236
+    }
+   ]
+  },
+  "p10": {
+   "missing_words": [
+    "have",
+    "since"
+   ]
+  },
+  "p12": {
+   "line_end": [
+    {
+     "book": "satisfies the condition that at t =0, r = r o .",
+     "render": "Equation (4.34a) can be written in component",
+     "y": 178
+    }
+   ]
+  },
+  "p14": {
+   "extra": [
+    "physics"
+   ]
+  },
+  "p15": {
+   "line_end": [
+    {
+     "book": "The velocity components are v x = v ox and",
+     "render": "The velocity components are v ​ = v ​ and v ​ = v ​ − g t | x ox y oy",
+     "y": 266
+    }
+   ]
+  },
+  "p16": {
+   "line_end": [
+    {
+     "book": "average acceleration is along ∆ v a =",
+     "render": "average acceleration is along ∆ v (ā = ∆ v/ ∆ t), the",
+     "y": 422
+    }
+   ]
+  },
+  "p18": {
+   "line_end": [
+    {
+     "book": "The unit vectors  ",
+     "render": "The unit vectors î , ĵ , k̂ are vectors of unit magnitude and point in the direction of",
+     "y": 438
+    }
+   ],
+   "missing": [
+    {
+     "book": "where A x , A y are its components along x- , and y - axes.  If vector A makes an angle θ",
+     "y": 494
+    },
+    {
+     "book": "with the x -axis, then A x = A cos θ , A y = A sin θ and",
+     "y": 521
+    }
+   ],
+   "missing_words": [
+    "angle",
+    "axis",
+    "components",
+    "cos",
+    "makes"
+   ]
+  },
+  "p22": {
+   "missing": [
+    {
+     "book": "When does the equality sign above apply?",
+     "y": 114
+    }
+   ]
+  },
+  "p23": {
+   "missing": [
+    {
+     "book": "(a) Find the v and a of the particle? (b) What is the magnitude and direction of",
+     "y": 372
+    }
+   ],
+   "line_end": [
+    {
+     "book": "and direction of the vectors  ",
+     "render": "and direction of the vectors î + ĵ , and î − ĵ ? What are the components of a vector",
+     "y": 473
+    }
+   ]
+  },
+  "p24": {
+   "line_end": [
+    {
+     "book": "(b) Shows that the projection angle θ 0 for a projectile launched from the origin is",
+     "render": "given by",
+     "y": 387
+    }
+   ]
+  }
+ }
+}

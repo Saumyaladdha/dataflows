@@ -245,24 +245,28 @@
     {
      "kind": "qr code",
      "z": 26,
-     "file": "figures/i001_qr.png",
+     "file": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/i001_qr_07122026_a40da143.png",
      "bbox": [
       0.7566,
       0.0557,
       0.9063,
       0.1664
-     ]
+     ],
+     "sha256": "577fe00403d351dc6ea1c3b918d5890db3ac19dabd19c5cc4167937f01fdd84f",
+     "url": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/i001_qr_07122026_a40da143.png"
     },
     {
      "kind": "opener art",
      "z": null,
-     "file": "figures/i001_fig01.png",
+     "file": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/i001_fig01_07122026_fa4e4f5f.png",
      "bbox": [
       0.7566,
       0.0556,
       0.9064,
       0.1664
-     ]
+     ],
+     "sha256": "0bf75be91abf5aa6f398a277c5ad9ac67d12c92ca1cb703eca0b9be03c1704bd",
+     "url": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/i001_fig01_07122026_fa4e4f5f.png"
     }
    ],
    "belongs": "chapter",
@@ -12379,7 +12383,6 @@
          "size_rel": 1.0,
          "path": "005.004.009.007",
          "belongs": "chapter",
-         "image_local": "figures/p282_fig02.png",
          "image_bbox": [
           0.1583,
           0.1481,
@@ -12388,7 +12391,9 @@
          ],
          "page_files": [
           "009"
-         ]
+         ],
+         "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/p282_fig02_07122026_87b9be13.png",
+         "image_sha256": "2c81e7bc2a62ad7ffa1bf81dde6d6b6bbb807776ef903adb8a456898825b09f4"
         },
         {
          "kind": "list",
@@ -16771,7 +16776,6 @@
      "size_rel": 1.0,
      "path": "007.003",
      "belongs": "chapter",
-     "image_local": "figures/p285_fig02.png",
      "image_bbox": [
       0.6764,
       0.1565,
@@ -16780,7 +16784,9 @@
      ],
      "page_files": [
       "012"
-     ]
+     ],
+     "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/p285_fig02_07122026_9108809e.png",
+     "image_sha256": "aa426023eb7ed7089d029247353b93d780234d2a6a02a5d8b132e0ff92b8a6e5"
     },
     {
      "kind": "box",
@@ -20667,7 +20673,6 @@
      "line_count": 2,
      "path": "008.005",
      "belongs": "chapter",
-     "image_local": "figures/p288_table01.png",
      "image_bbox": [
       0.277,
       0.1294,
@@ -20681,7 +20686,9 @@
      "table_text": "Physical Quantity | Symbol | Dimensions | Unit | Remarks\nPlanck's constant | $h$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-1}]$ | J s | $E = h\\nu$\nStopping potential | $V_0$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-3}\\mathrm{A}^{-1}]$ | V | $e V_0 = K_{\\mathrm{max}}$\nWork function | $\\phi_0$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-2}]$ | J; eV | $K_{max} = E - \\phi_0$\nThreshold frequency | $\\nu_0$ | $[\\mathrm{T}^{-1}]$ | Hz | $\\nu_0 = \\phi_0 / h$\nde Broglie wavelength | $\\lambda$ | $[\\mathrm{L}]$ | m | $\\lambda = h/p$",
      "body": "Physical Quantity | Symbol | Dimensions | Unit | Remarks\nPlanck's constant | $h$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-1}]$ | J s | $E = h\\nu$\nStopping potential | $V_0$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-3}\\mathrm{A}^{-1}]$ | V | $e V_0 = K_{\\mathrm{max}}$\nWork function | $\\phi_0$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-2}]$ | J; eV | $K_{max} = E - \\phi_0$\nThreshold frequency | $\\nu_0$ | $[\\mathrm{T}^{-1}]$ | Hz | $\\nu_0 = \\phi_0 / h$\nde Broglie wavelength | $\\lambda$ | $[\\mathrm{L}]$ | m | $\\lambda = h/p$",
      "body_md": "Physical Quantity | Symbol | Dimensions | Unit | Remarks\nPlanck's constant | $h$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-1}]$ | J s | $E = h\\nu$\nStopping potential | $V_0$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-3}\\mathrm{A}^{-1}]$ | V | $e V_0 = K_{\\mathrm{max}}$\nWork function | $\\phi_0$ | $[\\mathrm{ML}^{2}\\mathrm{T}^{-2}]$ | J; eV | $K_{max} = E - \\phi_0$\nThreshold frequency | $\\nu_0$ | $[\\mathrm{T}^{-1}]$ | Hz | $\\nu_0 = \\phi_0 / h$\nde Broglie wavelength | $\\lambda$ | $[\\mathrm{L}]$ | m | $\\lambda = h/p$",
-     "passage_id": "PHY12L-CH11-P55"
+     "passage_id": "PHY12L-CH11-P55",
+     "image": "https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2026-27/PHY12L/ch11/p288_table01-151748d9_07122026_00b3eb91.png",
+     "image_sha256": "151748d94fdae5db5201ebaeb3f287282eb76cfd020c11d8ae897df1f37bdf0b"
     },
     {
      "kind": "section",

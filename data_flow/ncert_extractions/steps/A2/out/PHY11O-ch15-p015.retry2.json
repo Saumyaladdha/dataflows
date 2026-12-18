@@ -1,0 +1,119 @@
+{
+ "blocks": [
+  {
+   "n": 1,
+   "kind": "paragraph",
+   "text": "and so on. We can label the various harmonics by the symbol νₙ ( n = 1, 2, ...).",
+   "continues_from_previous": true,
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 2,
+   "kind": "paragraph",
+   "text": "Fig. 15.13 shows the first six harmonics of a stretched string fixed at either end. A string need not vibrate in one of these modes only. Generally, the vibration of a string will be a superposition of different modes; some modes may be more strongly excited and some less. Musical instruments like sitar or violin are based on this principle. Where the string is plucked or bowed, determines which modes are more prominent than others.",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 3,
+   "kind": "figure",
+   "needs_special": true,
+   "bbox": [
+    636,
+    241,
+    1454,
+    1310
+   ],
+   "text": ""
+  },
+  {
+   "n": 4,
+   "kind": "figure_caption",
+   "text": "Fig. 15.13 The first six harmonics of vibrations of a stretched string fixed at both ends."
+  },
+  {
+   "n": 5,
+   "kind": "paragraph",
+   "text": "Let us next consider normal modes of oscillation of an air column with one end closed and the other open. A glass tube partially filled with water illustrates this system. The end in contact with water is a node, while the open end is an antinode. At the node the pressure changes are the largest, while the displacement is minimum (zero). At the open end - the antinode, it is just the other way - least pressure change and maximum amplitude of displacement. Taking the end in contact with water to be x = 0, the node condition (Eq. 15.38) is already satisfied. If the other end x = L is an antinode, Eq. (15.39) gives",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 6,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    139,
+    1410,
+    777,
+    1488
+   ],
+   "text": ""
+  },
+  {
+   "n": 7,
+   "kind": "paragraph",
+   "text": "The possible wavelengths are then restricted by the relation :",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 8,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    139,
+    1598,
+    777,
+    1693
+   ],
+   "text": ""
+  },
+  {
+   "n": 9,
+   "kind": "paragraph",
+   "text": "The normal modes – the natural frequencies – of the system are",
+   "bold_terms": [],
+   "italic_terms": []
+  },
+  {
+   "n": 10,
+   "kind": "equation",
+   "needs_special": true,
+   "bbox": [
+    139,
+    1826,
+    777,
+    1909
+   ],
+   "text": ""
+  },
+  {
+   "n": 11,
+   "kind": "paragraph",
+   "text": "The fundamental frequency corresponds to n = 0, and is given by $\\frac{v}{4L}$. The higher frequencies are odd harmonics, i.e., odd multiples of the fundamental frequency : $3\\frac{v}{4L}$, $5\\frac{v}{4L}$, etc. Fig. 15.14 shows the first six odd harmonics of air column with one end closed and the other open. For a pipe open at both ends, each end is an antinode. It is then easily seen that an open air column at both ends generates all harmonics (See Fig. 15.15).",
+   "bold_terms": [
+    "odd harmonics"
+   ],
+   "italic_terms": []
+  },
+  {
+   "n": 12,
+   "kind": "paragraph",
+   "text": "The systems above, strings and air columns, can also undergo forced oscillations (Chapter 14). If the external frequency is close to one of the natural frequencies, the system shows resonance.",
+   "bold_terms": [
+    "resonance"
+   ],
+   "italic_terms": []
+  }
+ ],
+ "first_block_continues_from_previous": true,
+ "last_block_continues_on_next": false,
+ "running_header_footer_removed": [
+  "WAVES",
+  "381",
+  "2022-23"
+ ],
+ "note": "Page opens mid-sentence ('and so on.') although previous_page_last_block is null; continuation flagged from the page itself. Equations (unnumbered L = (n + 1/2) λ/2, 15.43, 15.44) deferred to A2S. Inline fractions v/4L, 3v/4L, 5v/4L are printed as stacked fractions on the page and written here with a slash. Block 11 spans from the bottom of the left column into the right column. | retry2: v/4L, 3v/4L, 5v/4L are stacked fractions in the line."
+}

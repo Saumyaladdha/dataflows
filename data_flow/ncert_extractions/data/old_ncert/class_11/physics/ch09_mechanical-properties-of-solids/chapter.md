@@ -9,9 +9,8 @@
 - *9.3 Stress and strain*
 - *9.4 Hooke’s law*
 - *9.5 Stress-strain curve*
-- *9.6 Elastic moduli of elastic*
-- *9.7 Applications behaviour of materials*
-- *Summary Points to ponder Exercises Additional exercises*
+- *9.6 Elastic moduli*
+- *9.7 of elastic Applications behaviour of materials*
 
 ## Chapter Nine
 
@@ -20,6 +19,8 @@
 In Chapter 7, we studied the rotation of the bodies and then realised that the motion of a body depends on how mass is distributed within the body. We restricted ourselves to simpler situations of rigid bodies. A rigid body generally means a hard solid object having a definite shape and size. But in reality, bodies can be stretched, compressed and bent. Even the appreciably rigid steel bar can be deformed when a sufficiently large external force is applied on it. This means that solid bodies are not perfectly rigid.
 
 A solid has definite shape and size. In order to change (or deform) the shape or size of a body, a force is required. If you stretch a helical spring by gently pulling its ends, the length of the spring increases slightly. When you leave the ends of the spring, it regains its original size and shape. The property of a body, by virtue of which it tends to regain its original size and shape when the applied force is removed, is known as **elasticity** and the deformation caused is known as **elastic** deformation. However, if you apply force to a lump of putty or mud, they have no gross tendency to regain their previous shape, and they get permanently deformed. Such substances are called **plastic** and this property is called **plasticity**. Putty and mud are close to ideal plastics.
+
+Summary Points to ponder Exercises Additional exercises
 
 The elastic behaviour of materials plays an important role in engineering design. For example, while designing a building, knowledge of elastic properties of materials like steel, concrete etc. is essential. The same is true in the design of bridges, automobiles, ropeways etc. One could also ask — Can we design an aeroplane which is very light but sufficiently strong? Can we design an artificial limb which is lighter but stronger? Why does a railway track have a particular shape like **I**? Why is glass brittle while brass is not? Answers to such questions begin with the study of how relatively simple kinds of loads or forces act to deform different solids bodies. In this chapter, we shall study the elastic behaviour and mechanical properties of solids which would answer many such questions.
 
@@ -55,6 +56,8 @@ However, if two equal and opposite deforming forces are applied parallel to the 
 
 **Robert Hooke (1635 – 1703 A.D.)** Robert Hooke was born on July 18, 1635 in Freshwater, Isle of Wight. He was one of the most brilliant and versatile seventeenth century English scientists. He attended Oxford University but never graduated. Yet he was an extremely talented inventor, instrument-maker and building designer. He assisted Robert Boyle in the construction of Boylean air pump. In 1662, he was appointed as Curator of Experiments to the newly founded Royal Society. In 1665, he became Professor of Geometry in Gresham College where he carried out his astronomical observations. He built a Gregorian reflecting telescope; discovered the fifth star in the trapezium and an asterism in the constellation Orion; suggested that Jupiter rotates on its axis; plotted detailed sketches of Mars which were later used in the 19ᵗʰ century to determine the planet’s rate of rotation; stated the inverse square law to describe planetary motion, which Newton modified later etc. He was elected Fellow of Royal Society and also served as the Society’s Secretary from 1667 to 1682. In his series of observations presented in Micrographia, he suggested wave theory of light and first used the word ‘cell’ in a biological context as a result of his studies of cork.
 
+![](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig01_07122026_e82e82a8.png)
+
 Robert Hooke is best known to physicists for his discovery of law of elasticity: **Ut tensio, sic vis** (This is a Latin expression and it means as the distortion, so the force). This law laid the basis for studies of stress and strain and for understanding the elastic materials.
 
 As a result of applied tangential force, there is a relative displacement ∆*x* between opposite faces of the cylinder as shown in the Fig. 9.2(b). The strain so produced is known as **shearing strain** and it is defined as the ratio of relative displacement of the faces ∆*x* to the length of the cylinder *L*.
@@ -75,13 +78,13 @@ In Fig. 9.2 (d), a solid sphere placed in the fluid under high pressure is compr
 
 The body develops internal restoring forces that are equal and opposite to the forces applied by the fluid (the body restores its original shape and size when taken out from the fluid). The internal restoring force per unit area in this case is known as **hydraulic stress** and in magnitude is equal to the hydraulic pressure (applied force per unit area).
 
-![Figure 9.2 (a)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01a_06112026.png)
+![Figure 9.2 (a)](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02a_07122026_edc3c6b5.png)
 
-![Figure 9.2 (b)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01b_06112026.png)
+![Figure 9.2 (b)](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02b_07122026_c23641a0.png)
 
-![Figure 9.2 (c)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01c_06112026.png)
+![Figure 9.2 (c)](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02c_07122026_62e9a363.png)
 
-![Figure 9.2 (d)](https://d30lmobgrc5gb8.cloudfront.net/general/06112026/ncert/2022-23/PHY11O/ch09/p237_fig01d_06112026.png)
+![Figure 9.2 (d)](https://d30lmobgrc5gb8.cloudfront.net/general/07122026/ncert/2022-23/PHY11O/ch09/p237_fig02d_07122026_ee558223.png)
 
 **Fig. 9.2** *(a) A cylindrical body under tensile stress elongates by* ∆*L (b) Shearing stress on a cylinder deforming it by an angle* θ *(c) A body subjected to shearing stress (d) A solid body under a stress normal to the surface at every point (hydraulic stress). The volumetric strain is* ∆*V/V, but there is no change in shape*.
 
@@ -208,6 +211,8 @@ Solving the above equations,
 $$
 \Delta L_c = 5.0 \times 10^{-4} \text{ m}, \quad \text{and} \quad \Delta L_s = 2.0 \times 10^{-4} \text{ m}.
 $$
+
+Therefore
 
 $$
 W = (A \times Y_c \times \Delta L_c)/L_c \\ = \pi \, (1.5 \times 10^{-3})^2 \times [(5.0 \times 10^{-4} \times 1.1 \times 10^{11})/2.2] \\ = 1.8 \times 10^2 \text{ N}
@@ -375,7 +380,7 @@ Careful observations with the Young’s modulus experiment (explained in section
 When a wire is put under a tensile stress, work is done against the inter-atomic forces. This work is stored in the wire in the form of elastic potential energy. When a wire of original length *L* and area of cross-section *A* is subjected to a deforming force *F* along the length of the wire, let the length of the wire be elongated by *l*. Then from Eq. (9.8), we have *F = YA ×* (*l/L*). Here *Y* is the Young’s modulus of the material of the wire. Now for a further elongation of infinitesimal small length d*l*, work done d*W* is *F ×* d*l* or *YAl*d*l/L*. Therefore, the amount of work done (*W*) in increasing the length of the wire from *L* to *L + l*, that is from *l =* 0 to *l = l* is
 
 $$
-W = \int_{0}^{l} \frac{YAl}{L} dl = \frac{YA}{2} \times \frac{l^{2}}{L} \\ W = \frac{1}{2} \times Y \times \left(\frac{l}{L}\right)^{2} \times AL \\ = \frac{1}{2} \times \text{Young's modulus} \times \text{strain}^{2} \times \text{volume of the wire}
+W = \int_{0}^{l} \frac{YAl}{L} dl = \frac{YA}{2} \times \frac{l^{2}}{L} \\ W = \frac{1}{2} \times Y \times \left(\frac{l}{L}\right)^{2} \times AL \\ = \frac{1}{2} \times \text{Young's modulus} \times \text{strain}^{2} \times \\ \qquad \text{volume of the wire}
 $$
 
 $$
@@ -428,7 +433,9 @@ The use of pillars or columns is also very common in buildings and bridges. A pi
 
 The answer to the question why the maximum height of a mountain on earth is ~10 km can also be provided by considering the elastic properties of rocks. A mountain base is not under uniform compression and this provides some shearing stress to the rocks under which they can flow. The stress due to all the material on the top should be less than the critical shearing stress at which the rocks flow.
 
-At the bottom of a mountain of height *h*, the force per unit area due to the weight of the mountain is *h*ρ*g* where ρ is the density of the material of the mountain and *g* is the acceleration 30 × 10<sup>7</sup> N m<sup>-2</sup>. Equating this to *h*ρ*g*, with ρ = 3 × 10<sup>3</sup> kg m<sup>-3</sup> gives due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately *h*ρ*g* itself. Now the elastic limit for a typical rock is 30 × 10⁷ N m⁻². Equating this to hρg, with ρ = 3 × 10³ kg m⁻³ gives
+At the bottom of a mountain of height *h*, the force per unit area due to the weight of the mountain is *h*ρ*g* where ρ is the density of the material of the mountain and *g* is the acceleration due to gravity. The material at the bottom experiences this force in the vertical direction, and the sides of the mountain are free. Therefore, this is not a case of pressure or bulk compression. There is a shear component, approximately *h*ρ*g* itself. Now the elastic limit for a typical rock is
+
+30 × 10⁷ N m⁻². Equating this to *h*ρ*g*, with ρ = 3 × 10³ kg m⁻³ gives
 
 $$
 \begin{aligned} h\rho g &= 30 \times 10^{7} \mathrm{~N~m^{-2}} . \\ h &= 30 \times 10^{7} \mathrm{~N~m^{-2}} / (3 \times 10^{3} \mathrm{~kg~m^{-3}} \times 10 \mathrm{~m~s^{-2}}) \\ &= 10 \mathrm{~km} \end{aligned}
@@ -436,13 +443,16 @@ $$
 
 which is more than the height of Mt. Everest!
 
-   SUMMARY
+## Summary
+
 1. Stress is the restoring force per unit area and strain is the fractional change in dimension. In general there are three types of stresses (a) tensile stress — longitudinal stress (associated with stretching) or compressive stress (associated with compression), (b) shearing stress, and (c) hydraulic stress.
 2. For small deformations, stress is directly proportional to the strain for many materials. This is known as Hooke’s law. The constant of proportionality is called modulus of elasticity. Three elastic moduli *viz*., Young’s modulus, shear modulus and bulk modulus are used to describe the elastic behaviour of objects as they respond to deforming forces that act on them. A class of solids called elastomers does not obey Hooke’s law.
 3. When an object is under tension or compression, the Hooke’s law takes the form *F/A* = *Y*∆*L/L* where ∆*L/L* is the tensile or compressive strain of the object, *F* is the magnitude of the applied force causing the strain, *A* is the cross-sectional area over which *F* is applied (perpendicular to *A*) and *Y* is the Young’s modulus for the object. The stress is *F/A*.
 4. A pair of forces when applied parallel to the upper and lower faces, the solid deforms so that the upper face moves sideways with respect to the lower. The horizontal displacement ∆*L* of the upper face is perpendicular to the vertical height *L*. This type of deformation is called shear and the corresponding stress is the shearing stress. This type of stress is possible only in solids. In this kind of deformation the Hooke’s law takes the form *F/A = G* × ∆*L/L* where ∆*L* is the displacement of one end of object in the direction of the applied force *F*, and *G* is the shear modulus.
 5. When an object undergoes hydraulic compression due to a stress exerted by a surrounding fluid, the Hooke’s law takes the form *p* = *B* (∆*V/V*), where *p* is the pressure (hydraulic stress) on the object due to the fluid, ∆*V/V* (the volume strain) is the absolute fractional change in the object’s volume due to that pressure and *B* is the bulk modulus of the object.
-   **POINTS TO PONDER**
+
+### POINTS TO PONDER
+
 1. In the case of a wire, suspended from celing and stretched under the action of a weight (*F*) suspended from its other end, the force exerted by the ceiling on it is equal and opposite to the weight. However, the tension at any cross-section *A* of the wire is just *F* and not 2*F*. Hence, tensile stress which is equal to the tension per unit area is equal to *F/A*.
 2. Hooke’s law is valid only in the linear part of stress-strain curve.
 3. The Young’s modulus and shear modulus are relevant only for solids since only solids have lengths and shapes.
